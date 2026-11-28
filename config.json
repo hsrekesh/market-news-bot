@@ -1,0 +1,209 @@
+{
+  "sources": [
+    {
+      "name": "RBI Press Releases",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "official": true,
+      "naive_tz": "IST",
+      "min_rule_score": 0,
+      "max_age_hours": 48
+    },
+    {
+      "name": "RBI Notifications",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "official": true,
+      "naive_tz": "IST",
+      "min_rule_score": 1,
+      "max_age_hours": 48
+    },
+    {
+      "name": "SEBI",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "official": true,
+      "naive_tz": "IST",
+      "min_rule_score": 2,
+      "max_age_hours": 48
+    },
+    {
+      "name": "BSE Notices",
+      "url": "https://www.bseindia.com/data/xml/notices.xml",
+      "official": true,
+      "naive_tz": "IST",
+      "min_rule_score": 2,
+      "max_age_hours": 48
+    },
+    {
+      "name": "News: RBI and rates",
+      "url": "https://news.google.com/rss/search?q=RBI%20OR%20%22repo%20rate%22%20OR%20%22monetary%20policy%22%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: Indian markets",
+      "url": "https://news.google.com/rss/search?q=Sensex%20OR%20Nifty%20OR%20%22stock%20market%20India%22%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: Oil and energy",
+      "url": "https://news.google.com/rss/search?q=%22crude%20oil%22%20OR%20Brent%20OR%20OPEC%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: US Fed and global",
+      "url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20%22US%20inflation%22%20OR%20%22Treasury%20yields%22%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: Foreign investors",
+      "url": "https://news.google.com/rss/search?q=FII%20OR%20FPI%20OR%20%22foreign%20investors%22%20India%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: Trade and geopolitics",
+      "url": "https://news.google.com/rss/search?q=tariff%20OR%20sanctions%20OR%20ceasefire%20OR%20%22trade%20deal%22%20India%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    },
+    {
+      "name": "News: Rupee and economy",
+      "url": "https://news.google.com/rss/search?q=rupee%20OR%20%22India%20inflation%22%20OR%20%22India%20GDP%22%20OR%20%22GST%20collection%22%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+      "official": false,
+      "naive_tz": "UTC",
+      "min_rule_score": 3,
+      "max_age_hours": 6
+    }
+  ],
+  "keywords": {
+    "high": [
+      "repo rate",
+      "rate cut",
+      "rate hike",
+      "monetary policy",
+      "mpc",
+      "federal reserve",
+      "fomc",
+      "interest rate",
+      "tariff",
+      "sanction",
+      "default",
+      "opec",
+      "brent",
+      "crude oil",
+      "oil price",
+      "ceasefire",
+      "recession",
+      "bank failure",
+      "bailout",
+      "circuit breaker",
+      "trading halt",
+      "rbi governor",
+      "gst council",
+      "union budget",
+      "downgrade",
+      "crr",
+      "fpi",
+      "fii"
+    ],
+    "medium": [
+      "rbi",
+      "sebi",
+      "inflation",
+      "cpi",
+      "gdp",
+      "rupee",
+      "nifty",
+      "sensex",
+      "bank nifty",
+      "gold",
+      "oil",
+      "fed",
+      "yield",
+      "war",
+      "attack",
+      "strike",
+      "budget",
+      "gst",
+      "ipo",
+      "merger",
+      "acquisition",
+      "earnings",
+      "results",
+      "dividend",
+      "liquidity",
+      "fraud",
+      "insider trading",
+      "mutual fund",
+      "derivatives",
+      "f&o",
+      "election",
+      "trade deal",
+      "india vix"
+    ],
+    "ignore": [
+      "horoscope",
+      "cricket",
+      "bollywood",
+      "movie",
+      "recipe",
+      "celebrity",
+      "ipl"
+    ]
+  },
+  "alerts": {
+    "flash_min_impact": 8,
+    "official_flash_min_impact": 7,
+    "unconfirmed_flash_min_impact": 9,
+    "digest_min_impact": 5,
+    "context_min_impact": 7,
+    "max_flash_per_hour": 5,
+    "digest_every_hours": 3,
+    "digest_from_hour": 8,
+    "digest_to_hour": 22,
+    "digest_max_items": 10,
+    "morning_brief_time_ist": "07:30",
+    "feed_fail_alert_after": 12
+  },
+  "ai": {
+    "model": "gemini-flash-lite-latest",
+    "fallback_models": [
+      "gemini-flash-latest"
+    ],
+    "max_items_per_run": 6,
+    "pause_seconds": 5
+  },
+  "market_symbols": {
+    "Nifty 50": "^NSEI",
+    "Sensex": "^BSESN",
+    "Bank Nifty": "^NSEBANK",
+    "India VIX": "^INDIAVIX",
+    "USD/INR": "INR=X",
+    "Brent crude": "BZ=F",
+    "Gold": "GC=F",
+    "US 10Y yield": "^TNX",
+    "Dollar index": "DX-Y.NYB"
+  },
+  "mood": {
+    "threshold": 1.0
+  },
+  "state": {
+    "max_seen": 4000,
+    "max_events": 400,
+    "keep_event_days": 45
+  }
+}
