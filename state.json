@@ -17,6 +17,15 @@
    "ts": "2026-11-30T17:23:47.242632+00:00",
    "verdict": "mixed",
    "why": "Higher borrowing costs mean it gets more expensive for businesses and people to take new loans or service existing ones."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+   "src": "Official source (RBI Notifications)",
+   "title": "The Reserve Bank of India has issued new guidelines for licensing urban co-operative banks.",
+   "ts": "2026-11-30T17:24:45.751688+00:00",
+   "verdict": "positive",
+   "why": "This establishes a clear, transparent framework for well-run co-operative societies to become full-fledged banks after years of a licensing freeze. It helps strengthen the co-operative banking sector by allowing only financially healthy societies to grow."
   }
  ],
  "events": [
@@ -613,13 +622,85 @@
    "ts": "2026-11-30T12:05:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "bdd490e21bdd3895",
+   "impact": 4,
+   "line": "India's home prices rose by 1.9 percent in the second quarter of 2026-27.",
+   "norm": "all india house price index for q2 2026 27",
+   "official": true,
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "All-India House Price Index for Q2:2026-27",
+   "topic": "Housing Price Index",
+   "ts": "2026-11-30T12:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7e20b152b93ef6c1",
+   "impact": 5,
+   "line": "The Reserve Bank of India has issued new guidelines for licensing urban co-operative banks.",
+   "norm": "reserve bank of india urban co operative banks licensing scheduling and regulatory classification guidelines 2026",
+   "official": true,
+   "sentiment": 1,
+   "sources": [
+    "RBI Notifications"
+   ],
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+   "topic": "RBI UCB Licensing Guidelines",
+   "ts": "2026-11-30T12:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "af4097e7ad47dd78",
+   "impact": 3,
+   "line": "The merger date for Emirates NBD's Indian branches into RBL Bank has been moved to April 1, 2027.",
+   "norm": "revision of effective date of amalgamation of indian branches of emirates nbd bank p j s c with rbl bank limited",
+   "official": true,
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
+   "topic": "Bank Merger Delay",
+   "ts": "2026-11-30T13:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e4f03a5d6d7c83ec",
+   "impact": 4,
+   "line": "The Reserve Bank of India announced an auction to sell government bonds worth ₹36,000 crore.",
+   "norm": "auction of government of india dated securities",
+   "official": true,
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of Government of India Dated Securities",
+   "topic": "Government securities auction",
+   "ts": "2026-11-30T12:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "SEBI": {
    "error": "mismatched tag: line 146, column 2",
-   "fails": 9
+   "fails": 10
   }
  },
  "initialized": true,
@@ -2656,6 +2737,64 @@
   "ba1fa346c8b2c56c",
   "f2e503df92fba622",
   "1bbcb4f270b24dca",
-  "8ac1f0c2508acd15"
+  "8ac1f0c2508acd15",
+  "d297db730f279fde",
+  "6e66171f48a2cd7a",
+  "1793c4b5662c5ae3",
+  "5cc3f9c88f03bad7",
+  "2f021cfc88a8107f",
+  "f433d79ed8705ba5",
+  "6b758c13c7611546",
+  "12d3484a08256373",
+  "8b5b1cc4da4db6b3",
+  "cf871bad6a8b3979",
+  "f09337fa05a3d05f",
+  "10f4825cbe1d2b5b",
+  "7ab71be04fc89be7",
+  "dd5110a9fdaefe0a",
+  "ef04d8ef99733d8f",
+  "4509c71e2beac43d",
+  "0c87cd083fb083e8",
+  "fb4f60874f87dc7c",
+  "c8b8b88d8129f5ec",
+  "3865c325e4d69814",
+  "fefaf7ba1eff5ead",
+  "55eaaad7d21c3b99",
+  "b6370bc92de66962",
+  "c4811fb025ec149b",
+  "7a5483f066c109c3",
+  "fc248d1e28a7cdd4",
+  "2aebd5f3f88874be",
+  "c300a7a67e781f70",
+  "9b652231fa63e1a3",
+  "5755ec2e90c3db6f",
+  "0d8a20955df0123e",
+  "b31df4378b194f64",
+  "b45aebcef7c920a0",
+  "6117b0a3ca5c04f3",
+  "beefcbe11bd27cc1",
+  "16f584f19393d45a",
+  "84488590d5fe5621",
+  "e3742f6fd6f054c6",
+  "3c56e40e89cafaa6",
+  "de48f48ec490f7e0",
+  "e8bcdcd2c9dc9528",
+  "f0b46e6134bc7915",
+  "166ea63f0fc6709c",
+  "9a4166597e044f4e",
+  "847a833e852ba5aa",
+  "20fbc1bdf59259bb",
+  "0d84d164efb95b18",
+  "7ec5228a6f63b336",
+  "1510f57aaa23769f",
+  "c55f2d0330a3ed7e",
+  "c26fa54e2bbfb03c",
+  "0107575556539060",
+  "bdd490e21bdd3895",
+  "7e20b152b93ef6c1",
+  "7097e9ff986b55bd",
+  "3caad7c766409b78",
+  "af4097e7ad47dd78",
+  "e4f03a5d6d7c83ec"
  ]
 }
