@@ -1839,68 +1839,107 @@
    "ts": "2026-12-08T02:53:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7f4e4590523074e0",
+   "impact": 4,
+   "line": "The Reserve Bank of India has proposed unified rules for how banks and lenders must disclose interest rates on loans.",
+   "norm": "rbi issues draft amendment directions for disclosure of interest rates on loans by regulated entities",
+   "official": true,
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "topic": "loan interest disclosure",
+   "ts": "2026-12-08T10:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ad41b7e8846ab6e2",
+   "impact": 3,
+   "line": "The Reserve Bank of India released data on daily money market operations and bank liquidity for December 7, 2026.",
+   "norm": "money market operations as on december 07 2026",
+   "official": true,
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Money Market Operations as on December 07, 2026",
+   "topic": "RBI money market",
+   "ts": "2026-12-08T03:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9609c945bb26fbe8",
+   "impact": 3,
+   "line": "State governments raised nearly 29,567 crore rupees by selling bonds through a Reserve Bank of India auction.",
+   "norm": "result of yield price based auction of state government securities",
+   "official": true,
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "topic": "State Government Borrowing",
+   "ts": "2026-12-08T09:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
-  "RBI Press Releases": {
-   "error": "HTTP 418",
+  "News: Foreign investors": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Indian markets": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Oil and energy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: RBI and rates": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Rupee and economy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Trade and geopolitics": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: US Fed and global": {
+   "error": "HTTP 503",
    "fails": 1
   },
   "SEBI": {
    "error": "mismatched tag: line 146, column 2",
-   "fails": 26
+   "fails": 27
   }
  },
  "initialized": true,
  "last_brief": "2026-12-08",
  "last_digest": "2026-12-08T03:29:39.303136+00:00",
  "retries": {
+  "44ef2ba232cc32f9": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
-  "a3f5455efd96e73f": 1,
   "e98e1e6495e13124": 2
  },
  "seen": [
-  "1f06fa8b6cb8278f",
-  "160513cb80e73c8a",
-  "0d682d3c8f9bcb7a",
-  "d917a5a8c427f730",
-  "485c2540ec5c3ef5",
-  "c8c1825561cf4dbf",
-  "5bf652991f540e7a",
-  "911a403fa2088109",
-  "e90dc1cac783a515",
-  "a3245ba50c320650",
-  "c53370fad5ee8daf",
-  "53e6fa65b29252d3",
-  "cd4ef851f7651017",
-  "d6cfd0a8eb3e7c6b",
-  "c535e8e0e45b7b54",
-  "2930b76212f72c8f",
-  "ff42fd5a539c75d9",
-  "b08d8f9376c87596",
-  "f010d3a74816649e",
-  "15127b43a0249978",
-  "c87059561104891b",
-  "d3d1a4d58b98712b",
-  "c2c48bf463eb9a80",
-  "883b74bf8cd43311",
-  "6e890e4649055a80",
-  "b18fe06d61951af3",
-  "c51e4afb21d3dc42",
-  "6b736b577dc82853",
-  "08cd2cfd6ee1315d",
-  "fd074211b5a47ad8",
-  "cffdd81d4caca5f4",
-  "c46b0d004485d218",
-  "26e471d777022d87",
-  "ed8e0d3c26a20770",
-  "b440244c1dded48d",
-  "eb777e643792d7e0",
-  "6afcf9b9fbac1936",
-  "bf1132ae7afc7dde",
-  "67ebe7b0e7ecd3ab",
   "7e0a0528af6930fc",
   "726366fdbc79b732",
   "82404f13e8726a5c",
@@ -5861,6 +5900,45 @@
   "0566c3eb4c59d14c",
   "e09230f009c9a19f",
   "3bf59ff81c6b20ad",
-  "3bdd4cddb82520f4"
+  "3bdd4cddb82520f4",
+  "0ed52e15b68b707f",
+  "071db6afcb492551",
+  "2cbad64133bdd7ac",
+  "be3bd9861082e172",
+  "8c050229e8b3dc26",
+  "df42ca6b89d99a6f",
+  "7f51f4b4b5de3910",
+  "4247623b1b1ec2a7",
+  "de62fd3fe0fed763",
+  "5189221799b1245d",
+  "b2762d8e0eb00761",
+  "90bdbc3d56516986",
+  "5071f52bc0413731",
+  "4af16e67714c37ab",
+  "67b9954fafc2d9b9",
+  "527de466814994b9",
+  "9f4bf5fded24337f",
+  "a1c065c242fead81",
+  "20cb00830f6ea786",
+  "ec25232f5f38a6a3",
+  "df8743202a8c651c",
+  "95a12a087f13a17b",
+  "9afaac53db5b010d",
+  "090136e2e48f2bd5",
+  "a086880c22b1b3ce",
+  "7d8c2a1c8ab25636",
+  "d8e739b05bbe7739",
+  "3b7c889dbc768325",
+  "41ed8d57845c700c",
+  "b0fcb858b24a3c37",
+  "cc37cb14bc0c2fa9",
+  "08c9e2d1208d2cda",
+  "4d46d1e455120eb8",
+  "374d2ec4875dca41",
+  "7f4e4590523074e0",
+  "ad41b7e8846ab6e2",
+  "a3f5455efd96e73f",
+  "9609c945bb26fbe8",
+  "440157ad5899f9e0"
  ]
 }
