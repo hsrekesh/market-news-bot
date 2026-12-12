@@ -20,11 +20,6 @@
  "polite_delay_sec": 0.4,
  "gemini_models": [],
  "report_cards_per_day": 5,
- "report_weights": {
-  "technical": 0.4,
-  "sentiment": 0.3,
-  "fundamentals": 0.3
- },
  "indianapi_base": "https://stock.indianapi.in",
  "indianapi_monthly_budget": 400,
  "indianapi_daily_budget": 15,
@@ -32,7 +27,7 @@
  "accuracy_window_days": 28,
  "_plan_help": "Your own rules for plans. capital = amount you'd invest in total (Rs).",
  "capital": 5000,
- "risk_per_idea_pct": 10.0,
+ "risk_per_idea_pct": 1.0,
  "max_position_pct": 20,
  "max_stop_pct": 8.0,
  "max_atr_pct": 4.0,
@@ -40,6 +35,15 @@
  "max_plans_per_sector": 2,
  "plan_expiry_days": 15,
  "evening_time_ist": "21:30",
+ "_mode_help": "Market modes. Playbooks override defaults per mode, e.g. {\"uptrend\": {\"min_overall\": 60}}.",
+ "vix_fear_level": 20,
+ "fear_daily_swing_pct": 1.6,
+ "regime_confirm_days": 2,
+ "playbooks": {},
+ "lock_weights": false,
+ "tune_min_samples": 30,
+ "tune_max_step": 0.1,
+ "min_reward_risk": 1.0,
  "universe": [
   {
    "name": "Reliance Industries",
