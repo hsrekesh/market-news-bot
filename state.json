@@ -129,6 +129,16 @@
    "ts": "2026-12-12T17:15:43.854856+00:00",
    "verdict": "positive",
    "why": "Financial markets care because tax relief can attract more foreign money into Indian bonds, helping companies raise funds easier."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1JRVWwxQ0ZGbFJzUmNaeEhsTk41RldMOUk3dDJab3FzN0RLZjQzM1FrRi1PbU51MFdmVEVqVy1kOVcySGRTRmVrQ1JHRHRpN1Byb0t4SWJZZmF1bG9YdndKd3l1QXlTb09VYVFTM1NHMjViaktGUG9tQ2h0VW9uc2JYVk50Q1JWM3dpRlM4OUdBLXFzWlJGYmZqMUpxdUNmSW9pTTVGSUxjaXRoR05YemNXWDQxeUgxZzh1cTBqUFdMTk9Xck5sUGZnc3prZw?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "Trump blamed the Federal Reserve for a stock market drop as Bitcoin fell and AI funding worries grew.",
+   "ts": "2026-12-12T17:31:00.553073+00:00",
+   "verdict": "negative",
+   "why": "Global stock drops and shifts in investor mood often cause foreign investors to sell Indian shares, affecting local wealth."
   }
  ],
  "events": [
@@ -2919,6 +2929,78 @@
    "ts": "2026-12-12T12:46:16+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d9ea2becd9849e73",
+   "impact": 3,
+   "line": "In India, prices of used plastic bottle bundles rose because collections slowed down.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3BGcmxvVC1ZWHVwT1hnS2FZNVhaaW1ZaG5XNThicW1tWUpwOE5GZVZtejlQaGFwSmxjU1hvY3J0VG9GcllqX051eGVQRE1odTJ2allINHJZU0dOQjRSQXdNdzg4WXctaW5lU0l2cll5cFdmc0lWZGZXZnpmalVtR2U3RmNvbk5YVDBKaHRkdzcwM05jNGQ1eldxNzJkTHJRaUdkOHVXUjZqQXJiOFN1YU16YjhwUWlsQ3pScjU0LUROc3dpOUlGcktaNVAxdmQ3NXByZF9xY2ZHdFhMMVNsOGln?oc=5",
+   "norm": "india rpet bottle bale prices rise on slow scrap collection crude oil decline weighs on flakes pellets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil price declines weigh on related petroleum and plastic products.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigMint"
+   ],
+   "title": "India: rPET bottle-bale prices rise on slow scrap collection; Crude oil decline weighs on flakes, pellets - BigMint",
+   "topic": "rPET bottle prices",
+   "ts": "2026-12-12T12:20:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "469d43c773466189",
+   "impact": 5,
+   "line": "Trump blamed the Federal Reserve for a stock market drop as Bitcoin fell and AI funding worries grew.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1JRVWwxQ0ZGbFJzUmNaeEhsTk41RldMOUk3dDJab3FzN0RLZjQzM1FrRi1PbU51MFdmVEVqVy1kOVcySGRTRmVrQ1JHRHRpN1Byb0t4SWJZZmF1bG9YdndKd3l1QXlTb09VYVFTM1NHMjViaktGUG9tQ2h0VW9uc2JYVk50Q1JWM3dpRlM4OUdBLXFzWlJGYmZqMUpxdUNmSW9pTTVGSUxjaXRoR05YemNXWDQxeUgxZzh1cTBqUFdMTk9Xck5sUGZnc3prZw?oc=5",
+   "norm": "trump blames federal reserve for stock market rout as bitcoin falls below 47 000 and ai funding concerns grow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Worries about artificial intelligence funding can impact technology sector sentiment globally.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "Trump Blames Federal Reserve for Stock Market Rout as Bitcoin Falls Below $47,000 and AI Funding Concerns Grow - Tekedia",
+   "topic": "US Market Rout",
+   "ts": "2026-12-12T12:22:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f5d163ef5081257a",
+   "impact": 3,
+   "line": "Indian whisky brand Royal Stag is facing a tariff dispute involving India and the UK.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORHRsX01idnJkekFQYzNpRW90dVhPY2xtdWlhMVBFNF9GSlh1LTFWM2FkYVhzNXY1cXlWSnRuVFRCZF80M1RyU0MyT1RCSzhyeVRQYVI5MEg1X3pxdkNnUS1MNXU1eC0ySmlrWEpELWlfWUFGT29kUTRiY21hdHRrb0lFWUVXNFI2eGtQYWlDdG9GVnNKS1RZdWhiWWhpblFWVEh2ZlMzQm1EWmtzSF9FM0VKWV9ZSjlyeFQwNkh1NUtqUXp4bGRaMEFqVk1YcE84bWN1dWZXVzlvaHVIN3NSMjRPdWY0N3lHT01ib2d3cmdOVFdIYlHSAfsBQVVfeXFMTXU1bVpMTEdMM3lrbV9sNUpqREJvRnRyWVNfeDJCS1Fxd2FXVGFNcGhLY3J1Vkdkemotc3BYWm1laHB0d1FuOGh3aU1NckdPWHVPajNBZWNuQXNHdDBjMDBOaEZsWUg4bGU1SmlFUmVVTDVoekJzZ1IxVGgxeF81dndKYVdpV3h4SmwtQjBmTFV5Vml3QTlrVENGVFc2cHZIQ014S0RlX29iZmVWcVVQRV9XNUp2R0JLV2F2TDJ5QjUtVUU4WlJmSWZNcGpQX181R2ZQX2dGYXFJOE5MSmg4b1Z2THhZbG1TS0k2cE5uU1RGOVRsdnZnQW44czg?oc=5",
+   "norm": "royal stag outsells johnnie walker by 60 globally why is the indian whisky brand facing an india uk tariff row",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Royal Stag outsells Johnnie Walker by 60% globally: Why is the Indian whisky brand facing an India-UK tariff row? - Livemint",
+   "topic": "Whisky tariff row",
+   "ts": "2026-12-12T17:06:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -2943,22 +3025,6 @@
   }
  ],
  "seen": [
-  "55eec26374c469c9",
-  "13f11d0d957af0e2",
-  "7912175bf1ecd006",
-  "1648d38855f23cec",
-  "7c9fbcca390abbb5",
-  "1dd0000fb7eba080",
-  "0d3f324a43717bef",
-  "c095e7df537c59fc",
-  "f69a82f79591c822",
-  "0a7229609cdb5d19",
-  "ba07526c5cf06843",
-  "b64e56ebb9170097",
-  "2824f300d7d37577",
-  "5c0758325d25dd14",
-  "79197a63cdeb5568",
-  "3e0d4040284e835c",
   "e83b028700073ec2",
   "73d25f4946ad41ca",
   "45475368a94c1b3f",
@@ -6942,6 +7008,22 @@
   "0a1fefe1cb0f1e87",
   "8dba975c00e81bca",
   "1c63dd76e19360e4",
-  "d62ac916e10fa942"
+  "d62ac916e10fa942",
+  "f3b41302c6425635",
+  "0b089a25bf27d5c9",
+  "d14230b6ae45ceea",
+  "b495a205334d9901",
+  "9cef557c9844c95e",
+  "7ce0cc4c87cc7f50",
+  "003268e00cd363a7",
+  "9cf8091a952648d6",
+  "1e500544118d873c",
+  "5840c9b7e95780c8",
+  "d9ea2becd9849e73",
+  "4c5e017dada1fade",
+  "ebb045d6cb10d911",
+  "26fd6c4fb853f19d",
+  "469d43c773466189",
+  "f5d163ef5081257a"
  ]
 }
