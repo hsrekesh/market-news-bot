@@ -370,6 +370,16 @@ def build_card(cfg, state, stock):
         extra.append(s)
     if extra:
         L.append(R.esc(" | ".join(extra)))
+    import planner as P
+    plan = P.make_plan(cfg, bars)
+    verdict = None
+    if plan:
+        if "_nifty" not in state:
+            state["_nifty"] = P.nifty_trend()
+        verdict, items = P.risk_check(cfg, state, stock, plan, overall, chg, sent, state["_nifty"])
+        L += ["", P.render_plan(plan, verdict, items)]
+        P.record_plan(state, stock, plan, verdict, overall,
+                      dt.datetime.fromtimestamp(last["t"], R.IST).strftime("%Y-%m-%d"))
     L += ["", "<i>Signals summarise data; they are not buy/sell advice and can be wrong. "
           "Prices: free unofficial source, last close.</i>"]
 
@@ -377,7 +387,7 @@ def build_card(cfg, state, stock):
     log_ = state.setdefault("card_log", [])
     log_.append({"sym": stock["yahoo"], "name": stock["name"], "date": dt.datetime.fromtimestamp(
         last["t"], R.IST).strftime("%Y-%m-%d"), "close": last["c"], "overall": overall,
-        "tech": tech, "sent": sent_score, "fund": fund})
+        "tech": tech, "sent": sent_score, "fund": fund, "verdict": verdict})
     del log_[:-600]
     return "\n".join(L)
 
@@ -386,6 +396,7 @@ def run_report_cards(cfg, state):
     names = {s["yahoo"]: s for s in cfg["universe"]}
     wl = [names[y] for y in state.get("watchlist", []) if y in names]
     sent_n = 0
+    state.pop("_nifty", None)
     for s in wl[: cfg.get("report_cards_per_day", 5)]:
         try:
             R.tg_send(build_card(cfg, state, s), cfg)
@@ -393,6 +404,7 @@ def run_report_cards(cfg, state):
         except Exception as e:  # noqa: BLE001
             R.log("report card failed %s: %s" % (s["name"], e))
         time.sleep(1)
+    state.pop("_nifty", None)
     return sent_n
 
 
