@@ -565,6 +565,73 @@ BSE_HEADERS = {"Referer": "https://www.bseindia.com/", "Origin": "https://www.bs
                "Sec-Fetch-Mode": "cors", "Sec-Fetch-Dest": "empty"}
 
 
+BSE_FEEDS = [
+    "https://www.bseindia.com/Data/XML/FinancialResultsFeed.aspx",
+    "https://www.bseindia.com/data/xml/announcements.xml",
+    "https://beta.bseindia.com/data/xml/announcements.xml",
+]
+RESULT_WORDS = re.compile(r"(financial results?|results for the quarter|quarter ended|unaudited|audited)", re.I)
+
+
+def find_pdf(url):
+    """If a feed link is a BSE page, look inside it for the attached PDF."""
+    if not url:
+        return ""
+    if url.lower().endswith(".pdf"):
+        return url
+    try:
+        page = http_get(url, {"Referer": "https://www.bseindia.com/"}, timeout=25, retries=0).decode("utf-8", "ignore")
+    except Exception:  # noqa: BLE001
+        return ""
+    m = re.search(r"(https?://www\.bseindia\.com)?(/xml-data/corpfiling/Attach(?:Live|His)/[\w\-\.]+\.pdf)", page, re.I)
+    return ("https://www.bseindia.com" + m.group(2)) if m else ""
+
+
+def bse_results_rss(cfg):
+    """Official BSE RSS feeds (same website the main bot already reads)."""
+    codes = {s["bse"]: s for s in cfg["universe"] if s.get("bse")}
+    names = [(s["bse"], re.sub(r"[^a-z]", "", s["news_name"].lower())[:10]) for s in cfg["universe"]]
+    out, errors, worked = [], [], False
+    for feed in cfg.get("bse_result_feeds", BSE_FEEDS):
+        try:
+            root = ET.fromstring(http_get(feed, {"Referer": "https://www.bseindia.com/"}, timeout=30, retries=1))
+            worked = True
+        except Exception as e:  # noqa: BLE001
+            errors.append("%s: %s" % (feed.split("/")[-1], e))
+            continue
+        results_feed = "FinancialResults" in feed
+        for it in root.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            desc = re.sub(r"<[^>]+>", " ", it.findtext("description") or "")
+            lnk = (it.findtext("link") or "").strip()
+            text = "%s %s %s" % (title, desc, lnk)
+            if not results_feed and not RESULT_WORDS.search(text):
+                continue
+            code = ""
+            for c in re.findall(r"\b(5\d{5})\b", text):
+                if c in codes:
+                    code = c
+                    break
+            if not code:
+                flat = re.sub(r"[^a-z]", "", (title + desc).lower())
+                for c, n in names:
+                    if n and n in flat:
+                        code = c
+                        break
+            out.append({"id": "rss:" + (it.findtext("guid") or lnk or title)[:200], "code": code,
+                        "company": codes[code]["name"] if code in codes else title[:80],
+                        "headline": (title + " - " + desc.strip())[:300], "pdf": "", "page": lnk,
+                        "time": it.findtext("pubDate") or ""})
+    if not worked:
+        raise RuntimeError("; ".join(errors)[:300])
+    seen, uniq = set(), []
+    for o in out:
+        if o["id"] not in seen:
+            seen.add(o["id"])
+            uniq.append(o)
+    return uniq
+
+
 def news_results(cfg):
     """Backup when BSE blocks GitHub: results headlines from Google News."""
     names = [s for s in cfg["universe"]]
@@ -699,13 +766,20 @@ def run_results_radar(cfg, state, now, sample_only=False):
     for c in cfg.get("results_extra_bse_codes", []):
         codes.setdefault(str(c), {"name": str(c)})
     seen = state.setdefault("results_seen", [])
+    items = None
     try:
-        items = bse_results(now - dt.timedelta(days=1), now)
-        state["results_source"] = "BSE filings"
+        items = bse_results_rss(cfg)
+        state["results_source"] = "BSE official RSS feeds"
     except Exception as e:  # noqa: BLE001
-        log("BSE blocked (%s) - using news backup" % e)
-        state["results_source"] = "news backup (BSE blocked)"
-        items = news_results(cfg)
+        log("BSE RSS failed (%s)" % e)
+    if items is None:
+        try:
+            items = bse_results(now - dt.timedelta(days=1), now)
+            state["results_source"] = "BSE filings API"
+        except Exception as e:  # noqa: BLE001
+            log("BSE API blocked (%s) - using news backup" % e)
+            state["results_source"] = "news backup (BSE blocked)"
+            items = news_results(cfg)
     mine = [i for i in items if i["code"] in codes]
     if sample_only:  # first run: mark all seen, return newest for sample
         for i in items:
@@ -724,6 +798,14 @@ def run_results_radar(cfg, state, now, sample_only=False):
                        link(item["link"])), cfg)
             done += 1
             continue
+        if not item["pdf"] and item.get("page"):
+            item["pdf"] = find_pdf(item["page"])
+            if not item["pdf"]:
+                tg_send("📊 <b>RESULTS FILED - %s</b>\n%s\n<i>Official BSE feed. The bot couldn't open "
+                        "the PDF automatically, so no scorecard this time.</i>\n%s" % (
+                            esc(item["company"]), esc(item["headline"][:250]), link(item["page"], "open on BSE")), cfg)
+                done += 1
+                continue
         try:
             if not item["pdf"]:
                 raise ValueError("no PDF attached")
@@ -799,6 +881,8 @@ def first_run(cfg, state, now):
     report += ["", "Morning radar: weekdays after %s IST. Price alerts: market hours. "
                "Results: checked every %d min." % (cfg["morning_time_ist"], cfg["results_check_minutes"])]
     tg_send("\n".join(report), cfg)
+    if sample and not sample[0].get("pdf") and sample[0].get("page"):
+        sample[0]["pdf"] = find_pdf(sample[0]["page"])
     if sample and sample[0].get("pdf"):
         try:
             item = sample[0]
