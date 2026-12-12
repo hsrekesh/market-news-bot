@@ -199,6 +199,26 @@
    "ts": "2026-12-12T19:45:41.238622+00:00",
    "verdict": "negative",
    "why": "Global interest rate changes by the US Federal Reserve can influence foreign investments and technology stock valuations in India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNExxbHBZVzRPZUp1S0xUYlBITlhGNUhrM3g3cEJoakJaSTFfZjY3dlY3ZGlpN283YVFXR21WcENFUWRaMzVTVmoza3NmS1ZJWVVvY3ViMEdLRFlBVmdYbXYyb1lqNjhZXzloZXkxaDFPb1QxUXQ5SXlYQWZ1RHNXdV9fcDh4UG1LWWx2aHlBbzlUa2FYUzZrbUJYbHU5WUw4T19CSE15blRYaUgwLW5MNzFn?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "The Reserve Bank of India kept the repo rate unchanged at 5.25 percent and kept its policy stance neutral.",
+   "ts": "2026-12-12T20:30:59.844351+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets care because the repo rate influences the cost of borrowing for banks, which in turn affects loan and deposit rates across the economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtOTjNfeVNNUkstQU14WDgxZWxtaGlfRG1Ka2c3Sy0zM3lyRGVSS0tZN1VzQXplbHVFa2RkU3BtNHVDUG9wc0o5Wk1aWlBpaTViYXgxY042YXFoV0RmcGlYWlQwcUJKZkFHUWtGcHRVZGxaN2M2d0lmX2haVUFBVFhHVGlwemF6V21Ub1dKRFVKeVNmUWpOVmlsd1VlQlFFclQ1SF9vbk5kRWhpdEE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "The stock market barometer Sensex dropped nearly 700 points due to rising crude prices and foreign investors pulling money out.",
+   "ts": "2026-12-12T20:30:59.844351+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising crude prices and foreign investors pulling money out put downward pressure on stock prices."
   }
  ],
  "events": [
@@ -3290,6 +3310,63 @@
    "ts": "2026-12-12T19:38:03+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "788f1424aa4df8f9",
+   "impact": 7,
+   "line": "The Reserve Bank of India kept the repo rate unchanged at 5.25 percent and kept its policy stance neutral.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNExxbHBZVzRPZUp1S0xUYlBITlhGNUhrM3g3cEJoakJaSTFfZjY3dlY3ZGlpN283YVFXR21WcENFUWRaMzVTVmoza3NmS1ZJWVVvY3ViMEdLRFlBVmdYbXYyb1lqNjhZXzloZXkxaDFPb1QxUXQ5SXlYQWZ1RHNXdV9fcDh4UG1LWWx2aHlBbzlUa2FYUzZrbUJYbHU5WUw4T19CSE15blRYaUgwLW5MNzFn?oc=5",
+   "norm": "rbi keeps repo rate unchanged at 5 25 retains neutral stance amid global uncertainties",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady rates mean borrowing costs for banks remain unchanged, keeping loan and deposit pricing stable.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Unchanged interest rates provide relief to home buyers, supporting property demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "DD News"
+   ],
+   "title": "RBI keeps repo rate unchanged at 5.25%; retains neutral stance amid global uncertainties - DD News",
+   "topic": "RBI repo rate",
+   "ts": "2026-12-12T18:38:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "17a44c3c8f25a728",
+   "impact": 7,
+   "line": "The stock market barometer Sensex dropped nearly 700 points due to rising crude prices and foreign investors pulling money out.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtOTjNfeVNNUkstQU14WDgxZWxtaGlfRG1Ka2c3Sy0zM3lyRGVSS0tZN1VzQXplbHVFa2RkU3BtNHVDUG9wc0o5Wk1aWlBpaTViYXgxY042YXFoV0RmcGlYWlQwcUJKZkFHUWtGcHRVZGxaN2M2d0lmX2haVUFBVFhHVGlwemF6V21Ub1dKRFVKeVNmUWpOVmlsd1VlQlFFclQ1SF9vbk5kRWhpdEE?oc=5",
+   "norm": "sensex falls nearly 700 points as rising crude prices fpi outflows weigh on markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude prices create cost pressures.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets - DD News",
+   "topic": "Sensex market fall",
+   "ts": "2026-12-12T18:37:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -3314,16 +3391,6 @@
   }
  ],
  "seen": [
-  "d79c42c336f435fd",
-  "73c2f4e88ad541af",
-  "9883e2d7aa14cd02",
-  "587d08034c37f49b",
-  "44d5bc6df5b67489",
-  "572aaf92e33e60ff",
-  "ddd1b37ce2e33410",
-  "ed56e813f8cbc2dc",
-  "7fb9e4ab4539ce9a",
-  "cf2e90da823d495b",
   "31b4ec4e3dffe0d0",
   "0591e83559a02ee9",
   "67c0d20820e11533",
@@ -7313,6 +7380,16 @@
   "fcf49b30a1b38487",
   "7fe294af62e1d970",
   "4cd2bcedf9b73e8f",
-  "3271153bb1ba5d01"
+  "3271153bb1ba5d01",
+  "01d39af6502c6a02",
+  "ecab7ca609226e7f",
+  "904038790d89519f",
+  "fd58b4240bb6d6da",
+  "52165a66b914cff8",
+  "baaa4b651eea7871",
+  "cb3cff1c3394fb51",
+  "c2c6582e7c7d6ba9",
+  "788f1424aa4df8f9",
+  "17a44c3c8f25a728"
  ]
 }
