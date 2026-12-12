@@ -403,6 +403,16 @@ def build_morning_report(cfg, state):
     if not rows:
         raise RuntimeError("no price data at all")
 
+    mode_block = ""
+    try:
+        import regime as RG
+        changed = RG.update(cfg, state, rows)
+        if changed:
+            tg_send(RG.change_alert(cfg, state, *changed), cfg)
+        mode_block = RG.section(cfg, state)
+    except Exception as e:  # noqa: BLE001
+        log("market mode failed: %s" % e)
+
     rows.sort(key=lambda r: r["score"], reverse=True)
     n = cfg.get("watchlist_size", 15)
     always = set(cfg.get("always_watch", []))
@@ -448,8 +458,10 @@ def build_morning_report(cfg, state):
     L = ["📡 <b>MARKET RADAR - %s</b>" % d,
          "<i>Prices are the last close (%s), from a free unofficial source.</i>" % esc(rows[0]["bar_date"]),
          ""]
+    if mode_block:
+        L += [mode_block, ""]
     if ai and ai.get("overview"):
-        L += ["🧭 <b>WHAT'S DRIVING STOCKS</b>", esc(ai["overview"]), ""]
+        L += ["🗞 <b>WHAT'S DRIVING STOCKS</b>", esc(ai["overview"]), ""]
     L.append("👀 <b>TODAY'S WATCHLIST</b> (picked by the bot: most news, biggest moves, unusual volume)")
     for r in chosen:
         s = r["stock"]
@@ -878,6 +890,10 @@ def main():
             import planner as P
             tg_send(RC.accuracy_report(state, cfg.get("accuracy_window_days", 28))
                     + "\n\n🎯 <b>PLANS</b>\n" + esc(P.plan_stats(state)), cfg)
+            import regime as RG
+            tune = RG.monthly_tune(cfg, state)
+            if tune:
+                tg_send(tune, cfg)
             u = state.get("indianapi_usage", {})
             tg_send("🔋 IndianAPI credits used this month: %s of budget %s" % (
                 u.get("used", 0), cfg.get("indianapi_monthly_budget")), cfg)
