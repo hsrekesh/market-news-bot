@@ -303,7 +303,9 @@ def build_card(cfg, state, stock):
     except Exception as e:  # noqa: BLE001
         R.log("sentiment failed: %s" % e)
 
-    w = dict(cfg.get("report_weights", {"technical": 0.4, "sentiment": 0.3, "fundamentals": 0.3}))
+    import regime as RG
+    pb = RG.playbook(cfg, state)
+    w = dict(pb["weights"])
     parts = {"technical": tech}
     sent_score = None
     if sent and sent["n"] > 0:
@@ -326,7 +328,8 @@ def build_card(cfg, state, stock):
     chg = R.pct(last["c"], prev["c"])
     L = ["📋 <b>REPORT CARD - %s</b>   ₹%.2f (%+.1f%%)" % (R.esc(stock["name"]), last["c"], chg),
          "Overall: <b>%s (%d/100)</b>" % (label, overall),
-         "<i>Uses: %s</i>" % ", ".join(sorted(parts)), ""]
+         "<i>Uses: %s</i>" % ", ".join(sorted(parts)),
+         "Mode: %s %s → %s" % (RG.MODES[pb["mode"]][0], RG.MODES[pb["mode"]][1], R.esc(pb["name"])), ""]
     L.append("📈 <b>Technical %d/100</b>" % tech)
     L.append(R.esc("; ".join(tnotes)))
     for p in pats[:3]:
@@ -371,15 +374,15 @@ def build_card(cfg, state, stock):
     if extra:
         L.append(R.esc(" | ".join(extra)))
     import planner as P
-    plan = P.make_plan(cfg, bars)
+    plan = P.make_plan(cfg, bars, pb)
     verdict = None
     if plan:
         if "_nifty" not in state:
             state["_nifty"] = P.nifty_trend()
-        verdict, items = P.risk_check(cfg, state, stock, plan, overall, chg, sent, state["_nifty"])
+        verdict, items = P.risk_check(cfg, state, stock, plan, overall, chg, sent, state["_nifty"], pb)
         L += ["", P.render_plan(plan, verdict, items)]
         P.record_plan(state, stock, plan, verdict, overall,
-                      dt.datetime.fromtimestamp(last["t"], R.IST).strftime("%Y-%m-%d"))
+                      dt.datetime.fromtimestamp(last["t"], R.IST).strftime("%Y-%m-%d"), pb)
     L += ["", "<i>Signals summarise data; they are not buy/sell advice and can be wrong. "
           "Prices: free unofficial source, last close.</i>"]
 
@@ -387,7 +390,7 @@ def build_card(cfg, state, stock):
     log_ = state.setdefault("card_log", [])
     log_.append({"sym": stock["yahoo"], "name": stock["name"], "date": dt.datetime.fromtimestamp(
         last["t"], R.IST).strftime("%Y-%m-%d"), "close": last["c"], "overall": overall,
-        "tech": tech, "sent": sent_score, "fund": fund, "verdict": verdict})
+        "tech": tech, "sent": sent_score, "fund": fund, "verdict": verdict, "regime": pb["mode"]})
     del log_[:-600]
     return "\n".join(L)
 
