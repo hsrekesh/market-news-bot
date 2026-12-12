@@ -149,6 +149,16 @@
    "ts": "2026-12-12T18:45:41.968633+00:00",
    "verdict": "negative",
    "why": "Global borrowing costs influence foreign investments in India and the value of the rupee against the US dollar."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS21kNmtWUDdCWkdjV01uS2wwMkFoMnJQc2ZWZW5DbjNZcnI0cThIc0l4RGl1WVZFTjZUNEpURVFoMS1VUXlpSTZNc1FicGdmbmlDdWVoLWlsb0FBOXJIR2FsZ05WeHdNX0MzLVduVUk1bjVGa3RIbnVDX3E5N3BobUlkNXFLbm55Z0F0QkhfREcwMF80WlJrQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Libya Observer)",
+   "title": "Libya's oil production has declined, leading to a drop in total supplies from OPEC.",
+   "ts": "2026-12-12T19:01:20.433065+00:00",
+   "verdict": "negative",
+   "why": "Global oil supply changes can influence international crude prices, which matter greatly for oil-importing countries like India."
   }
  ],
  "events": [
@@ -3090,6 +3100,32 @@
    "ts": "2026-12-12T18:37:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "10ee95c29e8de016",
+   "impact": 5,
+   "line": "Libya's oil production has declined, leading to a drop in total supplies from OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS21kNmtWUDdCWkdjV01uS2wwMkFoMnJQc2ZWZW5DbjNZcnI0cThIc0l4RGl1WVZFTjZUNEpURVFoMS1VUXlpSTZNc1FicGdmbmlDdWVoLWlsb0FBOXJIR2FsZ05WeHdNX0MzLVduVUk1bjVGa3RIbnVDX3E5N3BobUlkNXFLbm55Z0F0QkhfREcwMF80WlJrQQ?oc=5",
+   "norm": "decline in libyan oil production contributes to a drop in opec supplies",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower global oil supply can push up crude prices and affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Libya Observer"
+   ],
+   "title": "Decline in Libyan oil production contributes to a drop in OPEC supplies - The Libya Observer",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-12T18:43:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -3114,30 +3150,6 @@
   }
  ],
  "seen": [
-  "d9d7077a4eb4bc00",
-  "d7ac443b6593f813",
-  "06d7c7f2f2bef904",
-  "7cdef368e058de99",
-  "cab0b978222aff68",
-  "d159c9c34796c5f7",
-  "40dea457bdc2d559",
-  "9d4bec5688e2d4cf",
-  "72a5efe1bb94158b",
-  "bfd9bb795812e026",
-  "69358185c1acf469",
-  "7e20b152b93ef6c1",
-  "7097e9ff986b55bd",
-  "3caad7c766409b78",
-  "b4d3b58df06ad6aa",
-  "423ccd9b3cf4f96a",
-  "e2d9bdaa9824e6c3",
-  "2c07a814102a9498",
-  "ef81429016fa6a4f",
-  "88f845fe870068e8",
-  "81a1d1aaccc5d125",
-  "52f39aa4f9754f2d",
-  "8cd9a89c41e3513b",
-  "9880733b219a6a5b",
   "568841487c5cf56c",
   "434c111ad41a98e6",
   "a4a473af6e73eeda",
@@ -7113,6 +7125,30 @@
   "e1cacb3f592343fe",
   "5de75df152a85883",
   "f5d36c5da01f19fb",
-  "fabdef007a884721"
+  "fabdef007a884721",
+  "648afb5d5bed9ee1",
+  "521438edf5fbd955",
+  "b72243abe0d4cf51",
+  "23a4dbf2f64c7eda",
+  "002592037c1bfb5c",
+  "f74d2172bfce8746",
+  "89a3aaf68d75cc48",
+  "5e6cf4607d1397c6",
+  "a0bdff91daf84c44",
+  "588bd8960ce02e01",
+  "1595e8770b4ed0ae",
+  "bc1801d8993a8797",
+  "cc805fd5b8c064e5",
+  "45e6c5a95f6b805f",
+  "9eea2425ff9e03e2",
+  "e0db03fc70ad6e23",
+  "1a174e83d35b17ea",
+  "16f8f131123b7d00",
+  "b1e206fb4c9ad5aa",
+  "42ace54a6b3b246f",
+  "931d33fd978e12a2",
+  "b224c6b21afc53f2",
+  "10ee95c29e8de016",
+  "a246b29e714b5844"
  ]
 }
