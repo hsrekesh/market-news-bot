@@ -179,6 +179,26 @@
    "ts": "2026-12-12T19:29:11.335402+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence import bills, inflation pressures, and the trade balance for net-importers like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (bsinews.id)",
+   "title": "Borrowing costs rise as the US Federal Reserve increases interest rates, deepening a selloff in artificial intelligence debt.",
+   "ts": "2026-12-12T19:45:41.238622+00:00",
+   "verdict": "negative",
+   "why": "Global interest rate hikes can trigger risk aversion across international markets, influencing foreign investments in Indian technology and financial sectors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Peradaban.id)",
+   "title": "Artificial intelligence debt bonds faced pressure following an interest rate hike by the Federal Reserve.",
+   "ts": "2026-12-12T19:45:41.238622+00:00",
+   "verdict": "negative",
+   "why": "Global interest rate changes by the US Federal Reserve can influence foreign investments and technology stock valuations in India."
   }
  ],
  "events": [
@@ -3198,6 +3218,58 @@
    "ts": "2026-12-12T19:19:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e004dd313a1d5635",
+   "impact": 5,
+   "line": "Borrowing costs rise as the US Federal Reserve increases interest rates, deepening a selloff in artificial intelligence debt.",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
+   "norm": "ai debt selloff deepens after federal reserve rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global tech and AI sentiment can weigh on technology-related stocks.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "bsinews.id"
+   ],
+   "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
+   "topic": "AI debt selloff",
+   "ts": "2026-12-12T19:36:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "1e60fb81f844ea67",
+   "impact": 5,
+   "line": "Artificial intelligence debt bonds faced pressure following an interest rate hike by the Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
+   "norm": "ai debt bonds face pressure after federal reserve rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global funding pressures on AI and tech bonds can impact technology sentiment.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Peradaban.id"
+   ],
+   "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike - Peradaban.id",
+   "topic": "AI debt bonds",
+   "ts": "2026-12-12T19:36:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -3222,18 +3294,6 @@
   }
  ],
  "seen": [
-  "d35b182012e89ca7",
-  "a65364791fa58460",
-  "64da621020c8a71c",
-  "3b9fbdc99bfce63c",
-  "a7bcb79e5cac52c0",
-  "43247e6bbc912c0c",
-  "9b894f2cd266f492",
-  "db610548bb0fb2b5",
-  "6fae594b42322595",
-  "e9f9476429d2e982",
-  "169c5d03b63153ff",
-  "67e6855c769afe8f",
   "2ac31fac7b92cc2d",
   "96eb3a409154db7f",
   "2d195f354e2e86fc",
@@ -7221,6 +7281,18 @@
   "40010e3a6c7bc8c6",
   "39be0450e6b4c902",
   "d03be1529cecf80c",
-  "08c0df5125e734c5"
+  "08c0df5125e734c5",
+  "2780ce245ea9d088",
+  "cdb3f67656238a15",
+  "e18b764004705146",
+  "f7de348421b58158",
+  "11e63beb1a3c1f02",
+  "a3a1c3117777072a",
+  "6544ba824700f0a5",
+  "4c1721bafe5e214e",
+  "c6ae08f2ca9b41b8",
+  "e004dd313a1d5635",
+  "1e60fb81f844ea67",
+  "bbd99f89d325ca27"
  ]
 }
