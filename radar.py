@@ -296,12 +296,44 @@ def google_news(query, max_items=8):
 # --------------------------------------------------------------------------- #
 # Gemini
 # --------------------------------------------------------------------------- #
+_MODELS = []
+
+
+def gemini_models(cfg, key):
+    """Ask Google which models this key can use; prefer cheap 'flash' ones."""
+    if _MODELS:
+        return _MODELS
+    found = []
+    try:
+        raw = json.loads(http_get("https://generativelanguage.googleapis.com/v1beta/models"
+                                  "?pageSize=200&key=%s" % key).decode("utf-8"))
+        for m in raw.get("models", []):
+            name = m.get("name", "").replace("models/", "")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            if any(x in name for x in ("embedding", "image", "tts", "audio", "live", "vision", "aqa")):
+                continue
+            found.append(name)
+    except Exception as e:  # noqa: BLE001
+        log("model list failed: %s" % e)
+    def rank(n):
+        return (0 if "flash" in n and "lite" not in n else 1 if "flash" in n else 2,
+                1 if ("preview" in n or "exp" in n) else 0, -len(n))
+    found.sort(key=rank)
+    pref = [m for m in cfg.get("gemini_models", []) if m in found]
+    _MODELS[:] = pref + [m for m in found if m not in pref][:4]
+    if not _MODELS:
+        _MODELS[:] = cfg.get("gemini_models", ["gemini-flash-latest"])
+    log("Gemini models to try: %s" % _MODELS)
+    return _MODELS
+
+
 def gemini(cfg, parts, want_json=True):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise RuntimeError("GEMINI_API_KEY missing")
     last = None
-    for model in cfg.get("gemini_models", ["gemini-2.5-flash"]):
+    for model in gemini_models(cfg, key):
         url = ("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s"
                % (model, key))
         body = {"contents": [{"parts": parts}],
@@ -516,7 +548,36 @@ def run_price_alerts(cfg, state, now):
 # Feature 5: Results Radar (BSE results filings -> Gemini reads PDF)
 # --------------------------------------------------------------------------- #
 BSE_HEADERS = {"Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com",
-               "Accept": "application/json, text/plain, */*"}
+               "Accept": "application/json, text/plain, */*",
+               "Accept-Language": "en-US,en;q=0.9", "Sec-Fetch-Site": "same-site",
+               "Sec-Fetch-Mode": "cors", "Sec-Fetch-Dest": "empty"}
+
+
+def news_results(cfg):
+    """Backup when BSE blocks GitHub: results headlines from Google News."""
+    names = [s for s in cfg["universe"]]
+    out = []
+    for i in range(0, len(names), 8):
+        grp = names[i:i + 8]
+        q = "(%s) (results OR profit OR earnings) quarter when:1d" % " OR ".join(
+            '"%s"' % s["news_name"] for s in grp)
+        try:
+            items = google_news(q, 20)
+        except Exception as e:  # noqa: BLE001
+            log("news results failed: %s" % e)
+            continue
+        for it in items:
+            t = it["title"].lower()
+            if not re.search(r"\b(q[1-4]|quarter|results?|net profit|earnings)\b", t):
+                continue
+            for s in grp:
+                if s["news_name"].lower().split()[0] in t:
+                    out.append({"id": "news:" + it["title"][:120], "code": s["bse"],
+                                "company": s["name"], "headline": it["title"],
+                                "pdf": "", "link": it["link"], "source": it["source"]})
+                    break
+        time.sleep(0.5)
+    return out
 
 
 def bse_results(day_from, day_to):
@@ -626,7 +687,13 @@ def run_results_radar(cfg, state, now, sample_only=False):
     for c in cfg.get("results_extra_bse_codes", []):
         codes.setdefault(str(c), {"name": str(c)})
     seen = state.setdefault("results_seen", [])
-    items = bse_results(now - dt.timedelta(days=1), now)
+    try:
+        items = bse_results(now - dt.timedelta(days=1), now)
+        state["results_source"] = "BSE filings"
+    except Exception as e:  # noqa: BLE001
+        log("BSE blocked (%s) - using news backup" % e)
+        state["results_source"] = "news backup (BSE blocked)"
+        items = news_results(cfg)
     mine = [i for i in items if i["code"] in codes]
     if sample_only:  # first run: mark all seen, return newest for sample
         for i in items:
@@ -638,6 +705,13 @@ def run_results_radar(cfg, state, now, sample_only=False):
     done = 0
     for item in new[: cfg.get("max_results_per_run", 3)]:
         seen.append(item["id"])
+        if item.get("link") and not item["pdf"]:
+            tg_send("📊 <b>RESULTS NEWS - %s</b>\n%s\n<i>From %s (news, not the official filing). "
+                    "The full scorecard needs the BSE filing, which GitHub can't reach right now.</i>\n%s"
+                    % (esc(item["company"]), esc(item["headline"]), esc(item.get("source") or "news"),
+                       link(item["link"])), cfg)
+            done += 1
+            continue
         try:
             if not item["pdf"]:
                 raise ValueError("no PDF attached")
@@ -692,12 +766,13 @@ def first_run(cfg, state, now):
     sample = []
     try:
         sample = run_results_radar(cfg, state, now, sample_only=True)
-        report.append("Results Radar (BSE): working - %d filings seen in the last day" % len(state["results_seen"]))
+        report.append("Results Radar: working via %s - %d items in the last day" % (
+            esc(state.get("results_source")), len(state["results_seen"])))
     except Exception as e:  # noqa: BLE001
         report.append("Results Radar (BSE): FAILING - %s" % esc(e))
     try:
         gemini(cfg, [{"text": 'Return JSON {"ok": true}'}])
-        report.append("AI (Gemini): working")
+        report.append("AI (Gemini): working - model %s" % esc(_MODELS[0] if _MODELS else "?"))
     except Exception as e:  # noqa: BLE001
         report.append("AI (Gemini): FAILING - %s" % esc(e))
     report.append("Telegram: working (you are reading this)")
