@@ -18,7 +18,7 @@
     },
     {
       "name": "SEBI",
-      "url": "https://sebi.gov.in/sebirss.xml",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
       "official": true,
       "naive_tz": "IST",
       "min_rule_score": 2,
@@ -196,7 +196,15 @@
     "Brent crude": "BZ=F",
     "Gold": "GC=F",
     "US 10Y yield": "^TNX",
-    "Dollar index": "DX-Y.NYB"
+    "Dollar index": "DX-Y.NYB",
+    "S&P 500": "^GSPC",
+    "Nasdaq": "^IXIC",
+    "Dow Jones": "^DJI",
+    "Nikkei 225": "^N225",
+    "Hang Seng": "^HSI",
+    "Shanghai": "000001.SS",
+    "FTSE 100": "^FTSE",
+    "DAX": "^GDAXI"
   },
   "mood": {
     "threshold": 1.0
@@ -205,5 +213,34 @@
     "max_seen": 4000,
     "max_events": 400,
     "keep_event_days": 45
+  },
+  "brief_groups": {
+    "🇺🇸 US MARKETS (last close)": [
+      "S&P 500",
+      "Nasdaq",
+      "Dow Jones"
+    ],
+    "🌏 ASIA (today)": [
+      "Nikkei 225",
+      "Hang Seng",
+      "Shanghai"
+    ],
+    "🇪🇺 EUROPE (last close)": [
+      "FTSE 100",
+      "DAX"
+    ],
+    "🇮🇳 INDIA, RUPEE AND FEAR GAUGE": [
+      "Nifty 50",
+      "Sensex",
+      "Bank Nifty",
+      "India VIX",
+      "USD/INR"
+    ],
+    "🛢️ COMMODITIES, RATES, DOLLAR": [
+      "Brent crude",
+      "Gold",
+      "US 10Y yield",
+      "Dollar index"
+    ]
   }
 }
