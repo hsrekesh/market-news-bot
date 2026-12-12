@@ -2238,63 +2238,109 @@
    "ts": "2026-12-11T12:25:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c1a1c4340d246e63",
+   "impact": 5,
+   "line": "The Reserve Bank of India released weekly statistical data covering bank credit, deposits, and foreign exchange reserves.",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+   "norm": "reserve bank of india bulletin weekly statistical supplement extract",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady double-digit growth in bank credit and aggregate deposits.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Continued expansion in credit and banking operations.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "topic": "RBI weekly money supply",
+   "ts": "2026-12-11T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7a2f0699e3c18315",
+   "impact": 3,
+   "line": "The Reserve Bank of India has announced an auction to raise 23,000 crore rupees through Treasury Bills.",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+   "norm": "auction of 91 day 182 day and 364 day treasury bills",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks participate in government debt auctions to manage short-term liquidity and cash requirements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "topic": "Treasury Bills Auction",
+   "ts": "2026-12-11T12:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "41388862eaf7c8cf",
+   "impact": 5,
+   "line": "Next week's stock market triggers include inflation data, crude oil prices, and foreign investor flows.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmZaR0pEaDhsdXpzT05UdEI3T0Nrd2hoTnRJSVZUYTdGaFhZcnctZTB0TWFEMjlrSmRuNGRyUHNVQ2pySG5DS1k1eE5OSGdCX25VVlliWk92Q1hZOU12NWM0UkgtQjl3R0xFUG1JT25GTmMwTXc4Z3RZczJ2cmg0OFIzMm9HRHdDYXFJZHE3azVlX2wxbXhqUDYtSVV1TXU4djhPckcxM09lSy1BYnpGNUVscF9LTnQ5ZzBTWmtLU3JmRWQ1TzhmVVlfV2dITXJkUm4zZ0dVR211QjBOMEhzbW1Ib2R0YWRXVFhXNtIB8gFBVV95cUxQYjlaV215TnZUMzlremMwVkFGZC1JUFE1VFRZUnprZ01VNG9EZmFpSTRLaXlneHRRNWhoNFV5cFlkYlQwb1RVMGNjejVBd291ZUVvYVpsd28tdXowaUlKUzdZTUhLa0x5OC1PV2UzcVN2dnIwNDFBdDRIV0ZxVHV5aHpBQ2VoZ0xnaWdGTEd0bEc1RmlLaXZQcmJXenNmVU1yXzRnWWh1RFlaV2dmVzloRGZQMnJTaW1RcENJWVlFVURabXExQ0pGR0J4ZXRzZ0NBN01CMjJKempEcmdyU25JNjRXNGhFejdpbkdzY2ZjY3pVdw?oc=5",
+   "norm": "stock market triggers next week cpi inflation data crude oil prices fii flows among key factors to watch",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Stock market triggers next week: CPI inflation data, crude oil prices, FII flows among key factors to watch - ET Now",
+   "topic": "market triggers next week",
+   "ts": "2026-12-12T11:14:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
  "last_brief": "2026-12-12",
- "last_digest": "2026-12-09T13:33:19.433416+00:00",
+ "last_digest": "2026-12-12T16:01:15.759994+00:00",
+ "last_risk_check": "2026-12-12T16:01:15.759994+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
  },
+ "risk_history": [
+  {
+   "score": 35,
+   "ts": "2026-12-12T16:01:15.759994+00:00"
+  }
+ ],
  "seen": [
-  "50816827ffef283a",
-  "6fa46a006058010f",
-  "6fdae7bf03ce6705",
-  "68109df4aab89d6b",
-  "9874acee40406e9e",
-  "870737434942c7ae",
-  "4c37b740f7214179",
-  "b638bac94286a56c",
-  "606e4ae0a9edc74b",
-  "a46d4f54e62b84c5",
-  "de81b27ae05aab30",
-  "91b3a896d34581bb",
-  "6b66968d19f453d2",
-  "0c05d68d2efd431a",
-  "e3d6f0fa76c1ce9f",
-  "c4ee38da62f26d6b",
-  "da292477a610f003",
-  "bc8bdabd4ecee86d",
-  "c22146626a35020e",
-  "3391e16e8ef8b4ed",
-  "1ee018d56729ad2f",
-  "3240b7c36b151308",
-  "ca8cf8c79cb7bfc9",
-  "963a4d8ca217047a",
-  "2b85063ab71cb4fb",
-  "3c94ddae769a1b3c",
-  "07dce40e201de39d",
-  "e9d212836e736c67",
-  "0271b052290f75e6",
-  "cd54aff2e015ace7",
-  "96a10c0ea1e922c0",
-  "19bf3a1a04bf9cd7",
-  "43d11b89ce58b2fd",
-  "12f35d364f8cb6cf",
-  "80325a64f5aaac87",
-  "a7fb736f35256ab6",
-  "0c061f1b6ea380ab",
-  "4433c906d0578e20",
-  "c4196cc9bbc0f01f",
-  "4b8f1d1b4bc96d03",
-  "3439d29aadee8187",
-  "2c1cd1fc3e224b8f",
-  "1bd478205e853636",
-  "91faf22925eded14",
   "48f56b12459ee2c3",
   "858f70a73d613e7d",
   "39b968461b975de9",
@@ -6250,6 +6296,50 @@
   "d850f42eeaeb2931",
   "a7dbeda641316714",
   "11263cd44115148e",
-  "585793aec57a2aa8"
+  "585793aec57a2aa8",
+  "2fb1e3f191b19a37",
+  "8b23b3b5b2e8d582",
+  "ca9ae6d29ee48504",
+  "82423e9886fd3f9b",
+  "c50ad9533063f9dd",
+  "673fead8e96a2886",
+  "e1e24fd0f6233fcd",
+  "524995e13a6995d3",
+  "aafdee394a78850c",
+  "fb352c47b6c9584b",
+  "86eeb2c291b70a8f",
+  "f86f392c7b8e33fa",
+  "289ac582be296c69",
+  "58ad990149cf55d2",
+  "4cc5b963e16c8264",
+  "73e741d8d3689fbd",
+  "273d8c516e09b7bf",
+  "2e9d1946de0e39d8",
+  "7918d831d0869edd",
+  "8424569aa0f5ba80",
+  "cedb3646283b1f46",
+  "3e8cb76f96a8f8b0",
+  "758cfcb5223354aa",
+  "d57aeb917e9f7547",
+  "6dd8e70a95f00163",
+  "cef16b6ceedc02e7",
+  "d6e87bbac0f42111",
+  "590e57afcf3640d3",
+  "699206d66bec38d0",
+  "97e7065d689aea7a",
+  "7045998fd9ffdae3",
+  "4c7f1b269366b19b",
+  "8254d2b477218c30",
+  "2638cbb20df365d3",
+  "6ef901c19521ff87",
+  "18e4f2a1e90a7328",
+  "c49f321fc7e3055c",
+  "4f381ab98abeecc1",
+  "2002ed44f416d4f9",
+  "b59afa68725222c3",
+  "2e1fe69f866e61d8",
+  "c1a1c4340d246e63",
+  "7a2f0699e3c18315",
+  "41388862eaf7c8cf"
  ]
 }
