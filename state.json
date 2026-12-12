@@ -139,6 +139,16 @@
    "ts": "2026-12-12T17:31:00.553073+00:00",
    "verdict": "negative",
    "why": "Global stock drops and shifts in investor mood often cause foreign investors to sell Indian shares, affecting local wealth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BTklCWEdMTUhYWm94d3lORUFEdUgyenRmaS1UTmZqN2JwUEs4VllOekozWkFpTndoRDd4MzhaM3VTcDZNakpOREoyMFNVeHJiR2FiSW5FbzJCMEJxQVAtc2VIWlpJU2UyT1E1U3BYQnpsSmpYTEZSemxUZ20?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Hokanews)",
+   "title": "The US central bank hints at keeping interest rates higher for a longer period.",
+   "ts": "2026-12-12T18:45:41.968633+00:00",
+   "verdict": "negative",
+   "why": "Global borrowing costs influence foreign investments in India and the value of the rupee against the US dollar."
   }
  ],
  "events": [
@@ -3054,6 +3064,32 @@
    "ts": "2026-12-12T13:15:35+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fabdef007a884721",
+   "impact": 5,
+   "line": "The US central bank hints at keeping interest rates higher for a longer period.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BTklCWEdMTUhYWm94d3lORUFEdUgyenRmaS1UTmZqN2JwUEs4VllOekozWkFpTndoRDd4MzhaM3VTcDZNakpOREoyMFNVeHJiR2FiSW5FbzJCMEJxQVAtc2VIWlpJU2UyT1E1U3BYQnpsSmpYTEZSemxUZ20?oc=5",
+   "norm": "federal reserve signals higher for longer rates as neutral rate hits 11 year high raising risks for ai and crypto markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US interest rates can reduce tech spending and pressure valuations.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Hokanews"
+   ],
+   "title": "Federal Reserve Signals Higher-for-Longer Rates as Neutral Rate Hits 11-Year High, Raising Risks for AI and Crypto Markets - Hokanews",
+   "topic": "US interest rates",
+   "ts": "2026-12-12T18:37:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -3078,15 +3114,6 @@
   }
  ],
  "seen": [
-  "794207d27e863b46",
-  "2cfd0e3d8cd5ed95",
-  "cc1b4dccb4d8448e",
-  "ffe425f297e6d871",
-  "2a762aa57fc2f6aa",
-  "4872679397b27b3c",
-  "932bc9098aa8fa94",
-  "a70091190344edc3",
-  "072beaf48258916a",
   "d9d7077a4eb4bc00",
   "d7ac443b6593f813",
   "06d7c7f2f2bef904",
@@ -7077,6 +7104,15 @@
   "02eeee0e0b97c57b",
   "be6c8299d846b887",
   "52b1b131cd9b4730",
-  "d31c5228f1bec5e4"
+  "d31c5228f1bec5e4",
+  "87b75549eae8a5f9",
+  "2ba10ebbcd6f6ef1",
+  "fdddca3d2f90e27a",
+  "2b27d5fd5527cbb1",
+  "b8fe5501bda33637",
+  "e1cacb3f592343fe",
+  "5de75df152a85883",
+  "f5d36c5da01f19fb",
+  "fabdef007a884721"
  ]
 }
