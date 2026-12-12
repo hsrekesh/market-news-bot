@@ -1,0 +1,322 @@
+{
+ "_help": "Edit values with the pencil icon in GitHub. Keep quotes and commas. Times are IST.",
+ "paused": false,
+ "morning_time_ist": "08:45",
+ "watchlist_size": 15,
+ "always_watch": [],
+ "price_levels": {
+  "_example.NS": {
+   "above": 0,
+   "below": 0
+  }
+ },
+ "sharp_move_pct": 3.0,
+ "max_setups": 8,
+ "backtest_horizon_days": 5,
+ "results_check_minutes": 30,
+ "max_results_per_run": 3,
+ "max_pdf_mb": 15,
+ "results_extra_bse_codes": [],
+ "polite_delay_sec": 0.4,
+ "gemini_models": [
+  "gemini-2.5-flash",
+  "gemini-2.0-flash",
+  "gemini-2.5-flash-lite"
+ ],
+ "universe": [
+  {
+   "name": "Reliance Industries",
+   "yahoo": "RELIANCE.NS",
+   "bse": "500325",
+   "news_name": "Reliance Industries"
+  },
+  {
+   "name": "HDFC Bank",
+   "yahoo": "HDFCBANK.NS",
+   "bse": "500180",
+   "news_name": "HDFC Bank"
+  },
+  {
+   "name": "ICICI Bank",
+   "yahoo": "ICICIBANK.NS",
+   "bse": "532174",
+   "news_name": "ICICI Bank"
+  },
+  {
+   "name": "Infosys",
+   "yahoo": "INFY.NS",
+   "bse": "500209",
+   "news_name": "Infosys"
+  },
+  {
+   "name": "TCS",
+   "yahoo": "TCS.NS",
+   "bse": "532540",
+   "news_name": "TCS"
+  },
+  {
+   "name": "Bharti Airtel",
+   "yahoo": "BHARTIARTL.NS",
+   "bse": "532454",
+   "news_name": "Bharti Airtel"
+  },
+  {
+   "name": "State Bank of India",
+   "yahoo": "SBIN.NS",
+   "bse": "500112",
+   "news_name": "SBI"
+  },
+  {
+   "name": "ITC",
+   "yahoo": "ITC.NS",
+   "bse": "500875",
+   "news_name": "ITC"
+  },
+  {
+   "name": "Larsen & Toubro",
+   "yahoo": "LT.NS",
+   "bse": "500510",
+   "news_name": "Larsen & Toubro"
+  },
+  {
+   "name": "Hindustan Unilever",
+   "yahoo": "HINDUNILVR.NS",
+   "bse": "500696",
+   "news_name": "Hindustan Unilever"
+  },
+  {
+   "name": "Kotak Mahindra Bank",
+   "yahoo": "KOTAKBANK.NS",
+   "bse": "500247",
+   "news_name": "Kotak Mahindra Bank"
+  },
+  {
+   "name": "Axis Bank",
+   "yahoo": "AXISBANK.NS",
+   "bse": "532215",
+   "news_name": "Axis Bank"
+  },
+  {
+   "name": "Bajaj Finance",
+   "yahoo": "BAJFINANCE.NS",
+   "bse": "500034",
+   "news_name": "Bajaj Finance"
+  },
+  {
+   "name": "HCL Technologies",
+   "yahoo": "HCLTECH.NS",
+   "bse": "532281",
+   "news_name": "HCLTech"
+  },
+  {
+   "name": "Maruti Suzuki",
+   "yahoo": "MARUTI.NS",
+   "bse": "532500",
+   "news_name": "Maruti Suzuki"
+  },
+  {
+   "name": "Mahindra & Mahindra",
+   "yahoo": "M&M.NS",
+   "bse": "500520",
+   "news_name": "Mahindra & Mahindra"
+  },
+  {
+   "name": "Sun Pharma",
+   "yahoo": "SUNPHARMA.NS",
+   "bse": "524715",
+   "news_name": "Sun Pharma"
+  },
+  {
+   "name": "NTPC",
+   "yahoo": "NTPC.NS",
+   "bse": "532555",
+   "news_name": "NTPC"
+  },
+  {
+   "name": "UltraTech Cement",
+   "yahoo": "ULTRACEMCO.NS",
+   "bse": "532538",
+   "news_name": "UltraTech Cement"
+  },
+  {
+   "name": "Titan",
+   "yahoo": "TITAN.NS",
+   "bse": "500114",
+   "news_name": "Titan Company"
+  },
+  {
+   "name": "Power Grid",
+   "yahoo": "POWERGRID.NS",
+   "bse": "532898",
+   "news_name": "Power Grid"
+  },
+  {
+   "name": "Tata Steel",
+   "yahoo": "TATASTEEL.NS",
+   "bse": "500470",
+   "news_name": "Tata Steel"
+  },
+  {
+   "name": "ONGC",
+   "yahoo": "ONGC.NS",
+   "bse": "500312",
+   "news_name": "ONGC"
+  },
+  {
+   "name": "Asian Paints",
+   "yahoo": "ASIANPAINT.NS",
+   "bse": "500820",
+   "news_name": "Asian Paints"
+  },
+  {
+   "name": "Adani Ports",
+   "yahoo": "ADANIPORTS.NS",
+   "bse": "532921",
+   "news_name": "Adani Ports"
+  },
+  {
+   "name": "Adani Enterprises",
+   "yahoo": "ADANIENT.NS",
+   "bse": "512599",
+   "news_name": "Adani Enterprises"
+  },
+  {
+   "name": "Bajaj Finserv",
+   "yahoo": "BAJAJFINSV.NS",
+   "bse": "532978",
+   "news_name": "Bajaj Finserv"
+  },
+  {
+   "name": "Coal India",
+   "yahoo": "COALINDIA.NS",
+   "bse": "533278",
+   "news_name": "Coal India"
+  },
+  {
+   "name": "JSW Steel",
+   "yahoo": "JSWSTEEL.NS",
+   "bse": "500228",
+   "news_name": "JSW Steel"
+  },
+  {
+   "name": "Wipro",
+   "yahoo": "WIPRO.NS",
+   "bse": "507685",
+   "news_name": "Wipro"
+  },
+  {
+   "name": "Nestle India",
+   "yahoo": "NESTLEIND.NS",
+   "bse": "500790",
+   "news_name": "Nestle India"
+  },
+  {
+   "name": "Grasim",
+   "yahoo": "GRASIM.NS",
+   "bse": "500300",
+   "news_name": "Grasim"
+  },
+  {
+   "name": "Tech Mahindra",
+   "yahoo": "TECHM.NS",
+   "bse": "532755",
+   "news_name": "Tech Mahindra"
+  },
+  {
+   "name": "Hindalco",
+   "yahoo": "HINDALCO.NS",
+   "bse": "500440",
+   "news_name": "Hindalco"
+  },
+  {
+   "name": "Bharat Electronics",
+   "yahoo": "BEL.NS",
+   "bse": "500049",
+   "news_name": "Bharat Electronics"
+  },
+  {
+   "name": "Trent",
+   "yahoo": "TRENT.NS",
+   "bse": "500251",
+   "news_name": "Trent"
+  },
+  {
+   "name": "Eternal (Zomato)",
+   "yahoo": "ETERNAL.NS",
+   "bse": "543320",
+   "news_name": "Eternal Zomato"
+  },
+  {
+   "name": "Shriram Finance",
+   "yahoo": "SHRIRAMFIN.NS",
+   "bse": "511218",
+   "news_name": "Shriram Finance"
+  },
+  {
+   "name": "Cipla",
+   "yahoo": "CIPLA.NS",
+   "bse": "500087",
+   "news_name": "Cipla"
+  },
+  {
+   "name": "Dr Reddy's",
+   "yahoo": "DRREDDY.NS",
+   "bse": "500124",
+   "news_name": "Dr Reddy's"
+  },
+  {
+   "name": "Eicher Motors",
+   "yahoo": "EICHERMOT.NS",
+   "bse": "505200",
+   "news_name": "Eicher Motors"
+  },
+  {
+   "name": "Bajaj Auto",
+   "yahoo": "BAJAJ-AUTO.NS",
+   "bse": "532977",
+   "news_name": "Bajaj Auto"
+  },
+  {
+   "name": "Hero MotoCorp",
+   "yahoo": "HEROMOTOCO.NS",
+   "bse": "500182",
+   "news_name": "Hero MotoCorp"
+  },
+  {
+   "name": "Apollo Hospitals",
+   "yahoo": "APOLLOHOSP.NS",
+   "bse": "508869",
+   "news_name": "Apollo Hospitals"
+  },
+  {
+   "name": "Tata Consumer",
+   "yahoo": "TATACONSUM.NS",
+   "bse": "500800",
+   "news_name": "Tata Consumer"
+  },
+  {
+   "name": "SBI Life",
+   "yahoo": "SBILIFE.NS",
+   "bse": "540719",
+   "news_name": "SBI Life"
+  },
+  {
+   "name": "HDFC Life",
+   "yahoo": "HDFCLIFE.NS",
+   "bse": "540777",
+   "news_name": "HDFC Life"
+  },
+  {
+   "name": "IndusInd Bank",
+   "yahoo": "INDUSINDBK.NS",
+   "bse": "532187",
+   "news_name": "IndusInd Bank"
+  },
+  {
+   "name": "Britannia",
+   "yahoo": "BRITANNIA.NS",
+   "bse": "500825",
+   "news_name": "Britannia"
+  }
+ ]
+}
