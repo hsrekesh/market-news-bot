@@ -219,6 +219,26 @@
    "ts": "2026-12-12T20:30:59.844351+00:00",
    "verdict": "negative",
    "why": "Markets care because rising crude prices and foreign investors pulling money out put downward pressure on stock prices."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZE5Gdm5KcGtkanY4SFoxU0c5MVUtRUlHSkpsNS1fZm40U3VtbHdDaXJnTEpqNTd1LWFRb1l0eHprZ1BkdnVzRFJBekU3aUoyMnZSazNn?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Fox News)",
+   "title": "The US central bank is looking to increase interest rates.",
+   "ts": "2026-12-12T21:01:13.076272+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in US interest rates influence global money flows and currency values."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTQ4X2taajRyX3dEZ3RsLWhmOGlMdjI1S2R0S1o5ejJWMENlZ0szdkswUWhuUzNRVHN2XzdnZFVIM0dsZVVuNlZDdjkxSWtfSW91b2ZmbDFkMTVyRG1NWl9MbDdvMlVFdlloNXNIRHJ1em9yQjN0T0dxd3JoTDI0dlMyUUVtNzlBOUJPMVVyaFFmTVBuZ2xqeHlkQ1k2SlJ3azF0Xw?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "RBI Governor Malhotra says a 0.50 percent interest rate hike will not majorly hurt economic growth.",
+   "ts": "2026-12-12T21:01:13.076272+00:00",
+   "verdict": "mixed",
+   "why": "Markets closely track central bank commentary to gauge the balance between controlling inflation and supporting economic expansion."
   }
  ],
  "events": [
@@ -3367,39 +3387,98 @@
    "ts": "2026-12-12T18:37:55+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b3b063a76d45ed99",
+   "impact": 4,
+   "line": "Indian stock markets rose for a second day due to foreign investor buying and moderate crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQkx3SVVjclN2WldFNHFtekc4OU8tTi11UUhubXFtN3FJaVNFaDRGXzN2b1BpWUhucjE3ZDNaelJoRjN1VURpN01sd0Z1NjYzRXRyUlFJNXNEZWdNNlYxTjY2ZEtjbDA1QmZ1Tlg5SUlPbDh5a081OGV1REQ4czc3aHZBbmhXYW14OHR0OW92MFphZTlsb3R0eGZXM2dROWNNSmt4a2FPY0E0T1U?oc=5",
+   "norm": "stock markets rally for 2nd day on foreign fund inflows moderate crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Moderate crude prices limit raw material volatility for oil refiners and consumers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable fuel prices help support vehicle sales and running costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Stock markets rally for 2nd day on foreign fund inflows, moderate crude oil prices - DD News",
+   "topic": "Stock Market Rally",
+   "ts": "2026-12-12T18:38:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ab4be2457f3408a9",
+   "impact": 6,
+   "line": "The US central bank is looking to increase interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZE5Gdm5KcGtkanY4SFoxU0c5MVUtRUlHSkpsNS1fZm40U3VtbHdDaXJnTEpqNTd1LWFRb1l0eHprZ1BkdnVzRFJBekU3aUoyMnZSazNn?oc=5",
+   "norm": "federal reserve looks to raise interest rates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global rate hikes can lead to tighter liquidity and pressure on financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Fox News"
+   ],
+   "title": "Federal Reserve looks to raise interest rates - Fox News",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-12T20:31:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3bc6fd2593f25f3e",
+   "impact": 7,
+   "line": "RBI Governor Malhotra says a 0.50 percent interest rate hike will not majorly hurt economic growth.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTQ4X2taajRyX3dEZ3RsLWhmOGlMdjI1S2R0S1o5ejJWMENlZ0szdkswUWhuUzNRVHN2XzdnZFVIM0dsZVVuNlZDdjkxSWtfSW91b2ZmbDFkMTVyRG1NWl9MbDdvMlVFdlloNXNIRHJ1em9yQjN0T0dxd3JoTDI0dlMyUUVtNzlBOUJPMVVyaFFmTVBuZ2xqeHlkQ1k2SlJ3azF0Xw?oc=5",
+   "norm": "rbi sees no major impact of 50 bps rate hike on gdp growth governor malhotra",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates impact loan growth and borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher borrowing costs can slow down home purchases.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "DD News"
+   ],
+   "title": "RBI sees no major impact of 50 bps rate hike on GDP growth: Governor Malhotra - DD News",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-12T18:38:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
@@ -3420,23 +3499,6 @@
   }
  ],
  "seen": [
-  "31b4ec4e3dffe0d0",
-  "0591e83559a02ee9",
-  "67c0d20820e11533",
-  "3a1ebf06b80961b3",
-  "c6614de0266cf8e7",
-  "9e2bbef16c95801a",
-  "8fb40bfc04e0e8a9",
-  "0848674911b896a5",
-  "cccd13b73aed2d82",
-  "651dcaa17c9f70f6",
-  "6661d51f17e1e2ee",
-  "ca1520384896683a",
-  "4f82f4309e794544",
-  "3e983322ac351f3d",
-  "3c8aa93ba59f8cd2",
-  "00b5ab8077616d43",
-  "e08f637ebf601fe5",
   "b33bc3aa15052f1a",
   "03ec416c250606a4",
   "2c2c791ca8653310",
@@ -7419,6 +7481,23 @@
   "cb3cff1c3394fb51",
   "c2c6582e7c7d6ba9",
   "788f1424aa4df8f9",
-  "17a44c3c8f25a728"
+  "17a44c3c8f25a728",
+  "723645e170303b56",
+  "ca6c2e309d06a23d",
+  "737036a11ed26ddd",
+  "7dbb3a710fc04b30",
+  "d472b8c3d4a2e3e1",
+  "1900521dae8bed42",
+  "236d7358149801e3",
+  "4e450f22871c18f3",
+  "defbc4eb8e1700dd",
+  "3491b08ad0f83ee6",
+  "1b42f0ff4ae3aa6b",
+  "b3b063a76d45ed99",
+  "ab4be2457f3408a9",
+  "3bc6fd2593f25f3e",
+  "b928832bf0074bd7",
+  "8fec795499c223b8",
+  "c809a1cb436bd411"
  ]
 }
