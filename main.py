@@ -512,7 +512,7 @@ def process_item(cfg, state, item, now, ctxm, force=False, sample=False):
           "topic": a["topic"], "category": a["category"], "impact": a["impact"],
           "sentiment": a["sentiment"], "verdict": a["verdict"], "official": item["official"],
           "sources": [item["publisher"]], "alerted": False, "unconfirmed": False,
-          "line": (a["headline"] or item["title"])[:160]}
+          "line": (a["headline"] or item["title"])[:160], "link": item["link"]}
     if a["impact"] >= 3 and a["relevant"]:
         events.append(ev)
     if sample:
@@ -567,30 +567,49 @@ def send_morning_brief(cfg, state, now, snap):
     label, score = mood(cfg, events, snap, now)
     L = ["☀️ MORNING BRIEF - %s IST" % now.astimezone(IST).strftime("%a %d %b"), "",
          "Market mood: " + label, ""]
-    px = snapshot_line(snap, list(snap.keys()))
-    if px:
-        L += ["📊 LATEST CLOSE / LEVELS (day change)", px, ""]
-    summary = ""
-    if top:
+    groups = cfg.get("brief_groups", {})
+    price_lines = []
+    for title, names in groups.items():
+        line = snapshot_line(snap, names)
+        if line:
+            L += [title, line, ""]
+            price_lines.append("%s: %s" % (title, line))
+    if not price_lines:
+        L += ["(Price data was not available this morning.)", ""]
+    if top or price_lines:
         try:
-            lines = "\n".join("- [impact %d, %s] %s" % (e["impact"], e["verdict"], e["title"][:140]) for e in top)
-            prompt = ("Here are the most important market events of the last 24 hours and the latest price moves:\n"
-                      "%s\n\nPrices: %s\n\nWrite a plain-English overview for a non-finance reader. "
-                      "Return JSON with key \"overview\": 3 short sentences on the overall picture for Indian markets today, "
-                      "using only the information above. Do not invent scheduled events." % (lines, px))
+            ev_lines = "\n".join("- [impact %d, %s] %s" % (e["impact"], e["verdict"], e["title"][:140]) for e in top) or "(none recorded)"
+            prompt = ("Overnight price moves (percent change, latest session):\n%s\n\n"
+                      "Important news recorded in the last 24 hours:\n%s\n\n"
+                      "Write a plain-English morning note for a non-finance reader in India. "
+                      "Return JSON with keys: \"overview\" (3 short sentences on how global markets did overnight) and "
+                      "\"india_impact\" (a list of up to 3 objects, each with \"point\": how it may affect Indian markets or "
+                      "everyday life today, and \"reason\": the link to the data above, in one short sentence). "
+                      "Use only the data above. Use cautious words like may or could. Never predict exact index levels. "
+                      "Do not invent events or scheduled releases." % ("\n".join(price_lines) or "(unavailable)", ev_lines))
             r, _ = gemini_json(cfg, prompt)
-            summary = re.sub(r"\s+", " ", str(r.get("overview", ""))).strip()[:600]
+            ov = re.sub(r"\s+", " ", str(r.get("overview", ""))).strip()[:600]
+            if ov:
+                L += ["🧭 THE GLOBAL PICTURE", ov, ""]
+            pts = []
+            for p in (r.get("india_impact") or [])[:3]:
+                if isinstance(p, dict):
+                    pt = re.sub(r"\s+", " ", str(p.get("point", ""))).strip()[:260]
+                    rs = re.sub(r"\s+", " ", str(p.get("reason", ""))).strip()[:260]
+                    if pt:
+                        pts.append("- %s%s" % (pt, (" (Because: %s)" % rs) if rs else ""))
+            if pts:
+                L += ["🇮🇳 HOW THIS MAY AFFECT INDIA TODAY"] + pts + [""]
         except Exception as e:
             log("brief AI failed", str(e)[:150])
-        if summary:
-            L += ["🧭 THE PICTURE", summary, ""]
-        L.append("🔝 TOP STORIES (last 24h)")
-        for e in top[:3]:
+    if top:
+        L.append("🔝 KEY STORIES (last 24h) - references")
+        for e in top[:5]:
             L.append("%s | %s" % (VERDICT[e["verdict"]], e["line"]))
+            if e.get("link"):
+                L.append(e["link"])
         L.append("")
-    else:
-        L += ["No high-impact events recorded in the last 24 hours.", ""]
-    L.append("This is information, not investment advice.")
+    L.append("Prices are from a free, unofficial source and may lag. Information only, not investment advice.")
     return tg_send("\n".join(L))
 
 
