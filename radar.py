@@ -775,6 +775,14 @@ def first_run(cfg, state, now):
         report.append("AI (Gemini): working - model %s" % esc(_MODELS[0] if _MODELS else "?"))
     except Exception as e:  # noqa: BLE001
         report.append("AI (Gemini): FAILING - %s" % esc(e))
+    try:
+        import reportcard as RC
+        d = RC.indianapi_stock(cfg, state, cfg["universe"][0].get("indianapi_name") or cfg["universe"][0]["news_name"])
+        m = RC.extract_metrics(d)
+        report.append("IndianAPI.in: working - found %d of %d key figures for %s (%s)" % (
+            len(m), len(RC.METRICS), esc(cfg["universe"][0]["name"]), esc(", ".join(sorted(m)) or "none")))
+    except Exception as e:  # noqa: BLE001
+        report.append("IndianAPI.in: FAILING - %s" % esc(e))
     report.append("Telegram: working (you are reading this)")
     report += ["", "Morning radar: weekdays after %s IST. Price alerts: market hours. "
                "Results: checked every %d min." % (cfg["morning_time_ist"], cfg["results_check_minutes"])]
@@ -819,6 +827,16 @@ def main():
         except Exception as e:  # noqa: BLE001
             log("morning radar failed: %s" % e)
         save_json(STATE_FILE, state)
+        import reportcard as RC
+        try:
+            RC.update_accuracy(cfg, state)
+        except Exception as e:  # noqa: BLE001
+            log("accuracy update failed: %s" % e)
+        try:
+            log("report cards sent: %d" % RC.run_report_cards(cfg, state))
+        except Exception as e:  # noqa: BLE001
+            log("report cards failed: %s" % e)
+        save_json(STATE_FILE, state)
 
     # 2) price alerts
     if market_open(now) and state.get("watchlist"):
@@ -842,8 +860,17 @@ def main():
                 tg_send("⚠️ Market Radar: BSE results feed has failed 12 times in a row (%s)." % esc(e))
         state["last_results_check"] = time.time()
 
-    # 4) weekly heartbeat (Sunday)
+    # 4) weekly heartbeat + accuracy report (Sunday)
     if now.weekday() == 6 and state.get("last_heartbeat") != now.strftime("%Y-%m-%d") and now.hour >= 10:
+        try:
+            import reportcard as RC
+            RC.update_accuracy(cfg, state)
+            tg_send(RC.accuracy_report(state, cfg.get("accuracy_window_days", 28)), cfg)
+            u = state.get("indianapi_usage", {})
+            tg_send("🔋 IndianAPI credits used this month: %s of budget %s" % (
+                u.get("used", 0), cfg.get("indianapi_monthly_budget")), cfg)
+        except Exception as e:  # noqa: BLE001
+            log("accuracy report failed: %s" % e)
         tg_send("💓 Market Radar is alive. Watchlist: %d stocks. Results tracked: %d companies." % (
             len(state.get("watchlist", [])), len(state.get("results_history", {}))))
         state["last_heartbeat"] = now.strftime("%Y-%m-%d")
