@@ -159,6 +159,26 @@
    "ts": "2026-12-12T19:01:20.433065+00:00",
    "verdict": "negative",
    "why": "Global oil supply changes can influence international crude prices, which matter greatly for oil-importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (KVNU News Talk)",
+   "title": "The US Federal Reserve has raised interest rates to fight rising prices.",
+   "ts": "2026-12-12T19:29:11.335402+00:00",
+   "verdict": "negative",
+   "why": "Global markets watch US interest rate decisions closely because they influence the flow of money between countries, including emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJYUlRkNE9CYlNuTzJUQ1cyMUN6em01QmppR1c5UkxKcjZGeDVpb3lOYVZYYjZ1Q0xocGZIbHhGXzlRWXBpRDVjQTlKWjI4ODU0MGg4MW1vM0lScTZabEZuWDAwTGNxQ243d3NMMC1ZMnQ4UGZkZXU2OUxfUzBjYXZBbkdRNVVGakp2eDJFdVZyN3FWdkozelVJTF9DZ0dHdE0tOFhab0Y2OW02ZVJaUC1NMEtnOVJiX21PT2xmcmg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.equiti.com)",
+   "title": "Global crude oil prices fell because of rising supplies and lower tension in the world.",
+   "ts": "2026-12-12T19:29:11.335402+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import bills, inflation pressures, and the trade balance for net-importers like India."
   }
  ],
  "events": [
@@ -3126,6 +3146,58 @@
    "ts": "2026-12-12T18:43:03+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "40010e3a6c7bc8c6",
+   "impact": 6,
+   "line": "The US Federal Reserve has raised interest rates to fight rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5",
+   "norm": "federal reserve raises interest rates ratcheting up inflation fight",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "KVNU News Talk"
+   ],
+   "title": "Federal Reserve raises interest rates, ratcheting up inflation fight - KVNU News Talk",
+   "topic": "US interest rates",
+   "ts": "2026-12-12T16:53:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "39be0450e6b4c902",
+   "impact": 5,
+   "line": "Global crude oil prices fell because of rising supplies and lower tension in the world.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJYUlRkNE9CYlNuTzJUQ1cyMUN6em01QmppR1c5UkxKcjZGeDVpb3lOYVZYYjZ1Q0xocGZIbHhGXzlRWXBpRDVjQTlKWjI4ODU0MGg4MW1vM0lScTZabEZuWDAwTGNxQ243d3NMMC1ZMnQ4UGZkZXU2OUxfUzBjYXZBbkdRNVVGakp2eDJFdVZyN3FWdkozelVJTF9DZ0dHdE0tOFhab0Y2OW02ZVJaUC1NMEtnOVJiX21PT2xmcmg?oc=5",
+   "norm": "brent crude slides as inventories rise and geopolitical risk premium eases",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude prices reduce revenues for exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "www.equiti.com"
+   ],
+   "title": "Brent crude slides as inventories rise and geopolitical risk premium eases - www.equiti.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-12T19:19:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -3150,15 +3222,6 @@
   }
  ],
  "seen": [
-  "8294a8c02fc8fd40",
-  "492a0bbb0c937a34",
-  "68290612c1642758",
-  "a580aa6bfa91ef17",
-  "742b2c8eff8b7b3c",
-  "8d606e691570216c",
-  "41800cd5fdb17bec",
-  "371f4066826bb0aa",
-  "438e9b572826f3f1",
   "34e99090e71ddc2b",
   "3f9698efd4a77d1c",
   "d35b182012e89ca7",
@@ -7149,6 +7212,15 @@
   "e1516774bdd1dd07",
   "b6713ac3c86adc1d",
   "e56ad48db27a492b",
-  "13d79beb2892290e"
+  "13d79beb2892290e",
+  "4217f1f5f789520c",
+  "5eb62866b1e96a54",
+  "39ecac70200d9dae",
+  "fea4d177d7b7e7f2",
+  "4661182a245fd6bb",
+  "07de5b7d6ad92bc1",
+  "aaedd0f52d5ed73a",
+  "40010e3a6c7bc8c6",
+  "39be0450e6b4c902"
  ]
 }
