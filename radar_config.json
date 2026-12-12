@@ -314,5 +314,16 @@
    "bse": "500825",
    "news_name": "Britannia"
   }
- ]
+ ],
+ "report_cards_per_day": 5,
+ "report_weights": {
+  "technical": 0.4,
+  "sentiment": 0.3,
+  "fundamentals": 0.3
+ },
+ "indianapi_base": "https://stock.indianapi.in",
+ "indianapi_monthly_budget": 400,
+ "indianapi_daily_budget": 15,
+ "fundamentals_cache_days": 7,
+ "accuracy_window_days": 28
 }
