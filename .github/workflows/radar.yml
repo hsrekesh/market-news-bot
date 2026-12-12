@@ -30,6 +30,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INDIANAPI_KEY: ${{ secrets.INDIANAPI_KEY }}
         run: python radar.py
 
       - name: Save radar memory
@@ -38,6 +39,7 @@ jobs:
           git config user.name "market-radar"
           git config user.email "market-radar@users.noreply.github.com"
           git add radar_state.json
+          [ -f indianapi_sample.json ] && git add indianapi_sample.json || true
           if git diff --cached --quiet; then
             echo "No memory changes"
             exit 0
