@@ -27,31 +27,42 @@ def atr(bars, n=14):
     return sum(trs) / n
 
 
-def make_plan(cfg, bars):
+def make_plan(cfg, bars, pb=None):
+    pb = pb or {}
+    style = pb.get("style", "breakout")
     a = atr(bars)
     if not a:
         return None
-    entry = bars[-1]["c"]
+    close = bars[-1]["c"]
     support = min(b["l"] for b in bars[-20:])
     resistance = max(b["h"] for b in bars[-20:])
+    if style == "pullback":
+        # range mode: wait for a dip toward support instead of buying at the close
+        ma20 = sum(b["c"] for b in bars[-20:]) / 20
+        entry = min(close, max(support + 0.5 * a, min(ma20, close - 0.5 * a)))
+    else:
+        entry = close
     stop = support - 0.25 * a
     stop = min(stop, entry - 1.0 * a)   # at least 1 ATR room
-    stop = max(stop, entry - 3.0 * a)   # at most 3 ATR risk
+    stop = max(stop, entry - pb.get("max_stop_atr", 3.0) * a)   # cap the risk
     risk = entry - stop
-    t1, t2 = entry + 1.5 * risk, entry + 3.0 * risk
+    t1, t2 = entry + pb.get("t1_r", 1.5) * risk, entry + pb.get("t2_r", 3.0) * risk
+    if style == "pullback" and resistance > t1:
+        t2 = max(t1, min(t2, resistance))  # in a range, the top of the range is the realistic target
     capital = float(cfg.get("capital", 100000))
-    risk_money = capital * cfg.get("risk_per_idea_pct", 1.0) / 100
+    risk_money = capital * cfg.get("risk_per_idea_pct", 1.0) / 100 * pb.get("size_mult", 1.0)
     shares = int(risk_money // risk) if risk > 0 else 0
     max_shares = int(capital * cfg.get("max_position_pct", 20) / 100 // entry)
     capped = shares > max_shares
     shares = min(shares, max_shares)
     hi52 = max(b["h"] for b in bars[-250:])
     return {
+        "style": style, "close": round(close, 2),
         "entry": round(entry, 2), "zone_lo": round(entry - 0.5 * a, 2), "zone_hi": round(entry + 0.5 * a, 2),
         "stop": round(stop, 2), "t1": round(t1, 2), "t2": round(t2, 2),
         "atr": round(a, 2), "atr_pct": round(100 * a / entry, 2),
         "risk_per_share": round(risk, 2), "risk_pct": round(100 * risk / entry, 2),
-        "rr_t1": 1.5, "rr_t2": 3.0,
+        "rr_t1": round((t1 - entry) / risk, 2) if risk else 0, "rr_t2": round((t2 - entry) / risk, 2) if risk else 0,
         "resistance": round(resistance, 2), "resistance_before_t1": resistance < t1 and resistance > entry * 1.003,
         "hi52": round(hi52, 2), "t2_above_52w_high": t2 > hi52,
         "shares": shares, "capped": capped,
@@ -69,9 +80,18 @@ def nifty_trend():
         return None, None
 
 
-def risk_check(cfg, state, stock, plan, overall, chg_pct, sent, nifty):
+def risk_check(cfg, state, stock, plan, overall, chg_pct, sent, nifty, pb=None):
     """Returns (verdict, [(level, reason)]). BLOCK beats WARN beats PASS."""
+    pb = pb or {}
     items = []
+    if pb.get("min_overall") and overall < pb["min_overall"] and overall >= 45:
+        items.append(("BLOCK", "in this market mode the bot only plans for scores %d+ (this one: %d)"
+                      % (pb["min_overall"], overall)))
+    today_n = sum(1 for p in state.get("plans", []) if p.get("created") == dt.datetime.now(R.IST).strftime("%Y-%m-%d"))
+    if pb.get("max_new_plans") is not None and today_n >= pb["max_new_plans"]:
+        items.append(("BLOCK", "already %d new plans today, the limit in this market mode" % today_n))
+    if plan["rr_t1"] < cfg.get("min_reward_risk", 1.0):
+        items.append(("BLOCK", "target 1 is too close: only %.1fx the risk" % plan["rr_t1"]))
     if plan["atr_pct"] > cfg.get("max_atr_pct", 4.0):
         items.append(("WARN", "very jumpy: normally moves %.1f%% a day" % plan["atr_pct"]))
     if plan["risk_pct"] > cfg.get("max_stop_pct", 8.0):
@@ -111,12 +131,20 @@ def risk_check(cfg, state, stock, plan, overall, chg_pct, sent, nifty):
 
 def render_plan(plan, verdict, items):
     icon = {"PASS": "✅ PASS", "WARN": "⚠️ WARN", "BLOCK": "⛔ BLOCK"}[verdict]
-    L = ["🎯 <b>PLAN (if you were interested)</b>",
-         "Entry: ₹%.2f, only if tomorrow opens between ₹%.2f and ₹%.2f" % (plan["entry"], plan["zone_lo"], plan["zone_hi"]),
+    if plan.get("style") == "pullback":
+        entry_line = ("Entry: wait for a dip to ₹%.2f (now ₹%.2f) within the next %d trading days; "
+                      "skipped if it never dips" % (plan["entry"], plan["close"], 3))
+    else:
+        entry_line = "Entry: ₹%.2f, only if tomorrow opens between ₹%.2f and ₹%.2f" % (
+            plan["entry"], plan["zone_lo"], plan["zone_hi"])
+    L = ["🎯 <b>PLAN - %s style (if you were interested)</b>" % (
+             "dip-buy" if plan.get("style") == "pullback" else "follow-strength"),
+         entry_line,
          "Stop: ₹%.2f (−%.1f%%) - exit here if wrong" % (plan["stop"], plan["risk_pct"]),
          "Target 1: ₹%.2f (+%.1f%%) | Target 2: ₹%.2f (+%.1f%%)" % (
-             plan["t1"], 1.5 * plan["risk_pct"], plan["t2"], 3 * plan["risk_pct"]),
-         "Risk ₹1 to aim for ₹1.5 (T1) or ₹3 (T2). Normal daily move: ₹%.2f (%.1f%%)" % (plan["atr"], plan["atr_pct"]),
+             plan["t1"], R.pct(plan["t1"], plan["entry"]), plan["t2"], R.pct(plan["t2"], plan["entry"])),
+         "Risk ₹1 to aim for ₹%.1f (T1) or ₹%.1f (T2). Normal daily move: ₹%.2f (%.1f%%)" % (
+             plan["rr_t1"], plan["rr_t2"], plan["atr"], plan["atr_pct"]),
          "Size for your rules: %d shares ≈ ₹%s, money at risk ≈ ₹%s%s" % (
              plan["shares"], format(plan["position_value"], ","), format(plan["money_at_risk"], ","),
              " (capped by max position)" if plan["capped"] else "")]
@@ -131,7 +159,8 @@ def render_plan(plan, verdict, items):
     return "\n".join(L)
 
 
-def record_plan(state, stock, plan, verdict, overall, date):
+def record_plan(state, stock, plan, verdict, overall, date, pb=None):
+    pb = pb or {}
     plans = state.setdefault("plans", [])
     for p in plans:  # one active plan per stock
         if p["sym"] == stock["yahoo"] and p.get("status") in ("waiting", "open"):
@@ -140,6 +169,8 @@ def record_plan(state, stock, plan, verdict, overall, date):
         return
     plans.append({"sym": stock["yahoo"], "name": stock["name"], "sector": stock.get("sector"),
                   "date": date, "verdict": verdict, "overall": overall, "status": "waiting",
+                  "style": plan.get("style", "breakout"), "regime": pb.get("mode"),
+                  "created": dt.datetime.now(R.IST).strftime("%Y-%m-%d"),
                   **{k: plan[k] for k in ("entry", "zone_lo", "zone_hi", "stop", "t1", "t2")}})
     del plans[:-300]
 
@@ -164,7 +195,21 @@ def update_plans(cfg, state):
             after = [(d, b) for d, b in zip(days, bars) if d > p["date"]]
             if not after:
                 continue
-            if p["status"] == "waiting":
+            if p["status"] == "waiting" and p.get("style") == "pullback":
+                for d0, b0 in after[:3]:
+                    if b0["l"] <= p["entry"]:
+                        fill = min(b0["o"], p["entry"])
+                        p.update(status="open", fill=round(fill, 2), fill_date=d0)
+                        changes.append("▶️ %s: dipped to the entry, in at ₹%.2f" % (p["name"], fill))
+                        break
+                else:
+                    if len(after) >= 3:
+                        p.update(status="missed", closed=after[2][0])
+                        changes.append("⏭ %s: never dipped to ₹%.2f in 3 days - plan skipped" % (p["name"], p["entry"]))
+                    continue
+                if p["status"] != "open":
+                    continue
+            elif p["status"] == "waiting":
                 d0, b0 = after[0]
                 if p["zone_lo"] <= b0["o"] <= p["zone_hi"]:
                     p.update(status="open", fill=round(b0["o"], 2), fill_date=d0)
@@ -213,6 +258,11 @@ def plan_stats(state, days=60):
         len(closed), wins, round(100 * wins / len(closed)), t1, avg_r)]
     for v, rs in sorted(by.items()):
         L.append("  %s plans: %d, average %+.2fR" % (v, len(rs), sum(rs) / len(rs)))
+    bym = {}
+    for p in closed:
+        bym.setdefault((p.get("regime") or "?", p.get("style", "breakout")), []).append(p["r"])
+    for (mode, style), rs in sorted(bym.items()):
+        L.append("  %s mode, %s style: %d plans, average %+.2fR" % (mode, style, len(rs), sum(rs) / len(rs)))
     L.append("(R = the amount risked. +1R means you gained what you risked. Above 0 on average "
              "over 30+ plans would mean the rules are working.)")
     return "\n".join(L)
@@ -224,6 +274,13 @@ def plan_stats(state, days=60):
 def evening_plan(cfg, state):
     names = {s["yahoo"]: s for s in cfg["universe"]}
     L = ["🌙 <b>EVENING PLAN - %s</b>" % dt.datetime.now(R.IST).strftime("%a %d %b"), ""]
+    try:
+        import regime as RG
+        sec = RG.section(cfg, state)
+        if sec:
+            L += [sec, ""]
+    except Exception as e:  # noqa: BLE001
+        R.log("mode section failed: %s" % e)
     try:
         nb = R.bars_from_chart(R.yahoo_chart("^NSEI", "1y", "1d"))
         c = [b["c"] for b in nb]
