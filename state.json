@@ -3370,7 +3370,36 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Indian markets": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Oil and energy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: RBI and rates": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Rupee and economy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Trade and geopolitics": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: US Fed and global": {
+   "error": "HTTP 503",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
