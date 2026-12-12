@@ -177,7 +177,8 @@
     "digest_to_hour": 22,
     "digest_max_items": 10,
     "morning_brief_time_ist": "07:30",
-    "feed_fail_alert_after": 12
+    "feed_fail_alert_after": 12,
+    "evening_wrap_time_ist": "16:15"
   },
   "ai": {
     "model": "gemini-flash-lite-latest",
@@ -241,6 +242,69 @@
       "Gold",
       "US 10Y yield",
       "Dollar index"
+    ]
+  },
+  "sector_symbols": {
+    "Banks": "^NSEBANK",
+    "IT": "^CNXIT",
+    "Auto": "^CNXAUTO",
+    "Pharma": "^CNXPHARMA",
+    "FMCG": "^CNXFMCG",
+    "Metals": "^CNXMETAL",
+    "Energy": "^CNXENERGY",
+    "Realty": "^CNXREALTY",
+    "Infra": "^CNXINFRA",
+    "PSU Banks": "^CNXPSUBANK"
+  },
+  "risk": {
+    "weights": {
+      "fear": 0.25,
+      "global": 0.2,
+      "currency": 0.1,
+      "commodities": 0.1,
+      "news": 0.2,
+      "density": 0.05,
+      "breadth": 0.1
+    },
+    "check_every_minutes": 60,
+    "jump_alert_points": 15
+  },
+  "category_markets": {
+    "monetary_policy": [
+      "Nifty 50",
+      "Bank Nifty",
+      "USD/INR",
+      "US 10Y yield",
+      "India VIX"
+    ],
+    "inflation_growth": [
+      "Nifty 50",
+      "USD/INR",
+      "US 10Y yield",
+      "India VIX"
+    ],
+    "oil_energy": [
+      "Brent crude",
+      "USD/INR",
+      "Nifty 50",
+      "India VIX"
+    ],
+    "currency": [
+      "USD/INR",
+      "Dollar index",
+      "Nifty 50"
+    ],
+    "geopolitics": [
+      "Brent crude",
+      "Gold",
+      "India VIX",
+      "Nifty 50"
+    ],
+    "global_macro": [
+      "S&P 500",
+      "Dollar index",
+      "US 10Y yield",
+      "Nifty 50"
     ]
   }
 }
