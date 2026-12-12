@@ -119,6 +119,16 @@
    "ts": "2026-12-12T17:01:14.068136+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in loan default rules affect how banks handle bad loans and recover money."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVI5SkVyMjNXck1INnpQZ1RVaU1OamVab01qYzZzVWlYRGh4QjdHYTNHS3lBTVlva0p1VHBlbEYzY09lN001cW1uNTFFb3lmSDMzSzFwZmdQcDZ0MkVUbFl2T1UyUEV1R1dPUGpzeFE5S2lpZnZJdVpHUnpJWDNZVEk0d1E3R3QxOHM1czNzQ0daOU1Za0dZQlRWdVdKZVN6WlZzTkJiQVNGOEZVdE8yRA?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Inshorts)",
+   "title": "Tax exemptions for foreign investors on corporate bonds may help grow India's debt market.",
+   "ts": "2026-12-12T17:15:43.854856+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because tax relief can attract more foreign money into Indian bonds, helping companies raise funds easier."
   }
  ],
  "events": [
@@ -2857,19 +2867,66 @@
    "ts": "2026-12-12T16:39:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "0a1fefe1cb0f1e87",
+   "impact": 3,
+   "line": "Jay Bharat Maruti shares fell by 5.68 percent following a downgrade and mixed technical signals.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdDd6VnQ1azd2LVJHQklKWG1tQl9RaS1NNlY2Zl9hX0pNY1NwOEREbVRVSW5OV3RUeVRHYm9GeVI1LXhkWW5lT3F6R0Q1ZS1QU1NGUVlicmkxbkwwLXRrVnc4OHNPYWF1NkRQbm9ycmF3STJaenRBbFVwd1U4dExxbS1sQzRRbFdWR0NlbUk2Y2VVbEFtWkQwUXcxQVEtVDdJZmd5UVlaakUtdkFJMmNZTFJRM2Y2WmF6VE10VUtmSEFubDF5c2VURk1lMUpaZXVpcWN1ajlhRG5PUQ?oc=5",
+   "norm": "jay bharat maruti ltd falls 5 68 downgrade and mixed technical signals shape the week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Jay Bharat Maruti Ltd experienced a share price fall and downgrade.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "MarketsMojo"
+   ],
+   "title": "Jay Bharat Maruti Ltd Falls 5.68%: Downgrade and Mixed Technical Signals Shape the Week - MarketsMojo",
+   "topic": "Jay Bharat Maruti stock",
+   "ts": "2026-12-12T13:28:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1c63dd76e19360e4",
+   "impact": 5,
+   "line": "Tax exemptions for foreign investors on corporate bonds may help grow India's debt market.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVI5SkVyMjNXck1INnpQZ1RVaU1OamVab01qYzZzVWlYRGh4QjdHYTNHS3lBTVlva0p1VHBlbEYzY09lN001cW1uNTFFb3lmSDMzSzFwZmdQcDZ0MkVUbFl2T1UyUEV1R1dPUGpzeFE5S2lpZnZJdVpHUnpJWDNZVEk0d1E3R3QxOHM1czNzQ0daOU1Za0dZQlRWdVdKZVN6WlZzTkJiQVNGOEZVdE8yRA?oc=5",
+   "norm": "fpi tax exemption on corporate bonds could boost india s debt market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier access to corporate debt funding for projects.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Inshorts"
+   ],
+   "title": "FPI tax exemption on corporate bonds could boost India's debt market - Inshorts",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-12T12:46:16+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
- "last_risk_check": "2026-12-12T16:01:15.759994+00:00",
+ "last_risk_check": "2026-12-12T17:15:43.854856+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -2879,30 +2936,13 @@
   {
    "score": 35,
    "ts": "2026-12-12T16:01:15.759994+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-12T17:15:43.854856+00:00"
   }
  ],
  "seen": [
-  "1fc0bb1c82f3e5cd",
-  "f9e3e9dee9e995d7",
-  "d073fa828fe6f4f2",
-  "db26556dea29b0b8",
-  "ad7a034bf6ba9fc7",
-  "8bc6150527b02eb8",
-  "ac13112e23fffc12",
-  "5cb2df9f2f0355af",
-  "d9434377a84f94da",
-  "aad99e5e1e115a17",
-  "f632e58a85534333",
-  "28d4db117428cd15",
-  "258bc27632e5aeca",
-  "f89f3f4afd3842df",
-  "291a8181c803948a",
-  "47234ba4650468f8",
-  "80cf971f4ad392c2",
-  "cad53570789489e6",
-  "72e8a919e57d5b28",
-  "419348fbb247c0e3",
-  "23c7b00424bb30c4",
   "55eec26374c469c9",
   "13f11d0d957af0e2",
   "7912175bf1ecd006",
@@ -6881,6 +6921,27 @@
   "dae7d272bcd82c84",
   "abc02b38a6a313bc",
   "30f0a0f73093de85",
-  "816933a330b13f29"
+  "816933a330b13f29",
+  "6366fff2c6157775",
+  "0e59f31e8a386b33",
+  "4f473188bc6ee4e9",
+  "54f45f8f47297d85",
+  "dba2e84a6464f5ec",
+  "88c7c730a55c064d",
+  "836e6fcf42f0beb9",
+  "337f4370b810d17f",
+  "89ce75890a4777b9",
+  "8b6da7c54f44e997",
+  "7f7d35b0e7bd6ada",
+  "bcd0509c92a0ddda",
+  "8486fb6782f4f9cd",
+  "836aa8159132d547",
+  "28ba4705f653df03",
+  "a15bfb2af4e3ea83",
+  "ea842de3134196b5",
+  "0a1fefe1cb0f1e87",
+  "8dba975c00e81bca",
+  "1c63dd76e19360e4",
+  "d62ac916e10fa942"
  ]
 }
