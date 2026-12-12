@@ -838,6 +838,16 @@ def main():
             log("report cards failed: %s" % e)
         save_json(STATE_FILE, state)
 
+    # 1b) evening plan
+    if due_daily(state, "last_evening", now, cfg.get("evening_time_ist", "21:30")):
+        try:
+            import planner as P
+            tg_send(P.evening_plan(cfg, state), cfg)
+            state["last_evening"] = now.strftime("%Y-%m-%d")
+        except Exception as e:  # noqa: BLE001
+            log("evening plan failed: %s" % e)
+        save_json(STATE_FILE, state)
+
     # 2) price alerts
     if market_open(now) and state.get("watchlist"):
         try:
@@ -865,7 +875,9 @@ def main():
         try:
             import reportcard as RC
             RC.update_accuracy(cfg, state)
-            tg_send(RC.accuracy_report(state, cfg.get("accuracy_window_days", 28)), cfg)
+            import planner as P
+            tg_send(RC.accuracy_report(state, cfg.get("accuracy_window_days", 28))
+                    + "\n\n🎯 <b>PLANS</b>\n" + esc(P.plan_stats(state)), cfg)
             u = state.get("indianapi_usage", {})
             tg_send("🔋 IndianAPI credits used this month: %s of budget %s" % (
                 u.get("used", 0), cfg.get("indianapi_monthly_budget")), cfg)
