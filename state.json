@@ -1,5 +1,36 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nc083bjBrd1ZJWmlpVk43bWZQMHk0NUs3a3ROdjdCWEFYY2FiLUNLX1NHbm1HSFp3cEcyWFFDLXhFMFVMTk01TkhFSG9RVEthRFN4VWt0UDBOZDQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (AzerNews)",
+   "title": "Rating agency Fitch expects global Brent oil prices to average $80 per barrel in the year 2027.",
+   "ts": "2026-12-12T16:15:43.481983+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices heavily influence global energy costs, inflation, and import bills for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNakt6cER3UmJrc3Zpc3d4U0tFX3F3NU5MLTRMdmRaX1drdGNkVHFWbGdkSmM5OHFZQ0hxS1JvMGdjZmh0N1JxOTY2ZVFQV0M4LWJWd2tuaTNJVFlRTlZtUEJMQjJJUGdmUE5hZmR2N01oUTRxc1REV01rVFJOaEVHRTdnMUx0YU1ZMkg3SXJuVTdYd1UzaGVHemQ5TTVsWlJkSU13VVVfMzAzSHBoYnp5QVJPaUhPTUJZUzEwd2plNXJlSEtTdzdHYWtFcHBaWUJOOVh4WEVMSWRnUWRa?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "The Indian rupee strengthened against the US dollar despite a US interest rate hike, aided by foreign investments and crude oil factors.",
+   "ts": "2026-12-12T16:15:43.481983+00:00",
+   "verdict": "positive",
+   "why": "Markets care because the strength of the rupee affects import bills, foreign fund flows, and the overall economic stability of the country."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNEtMbnFfY2tRZDdvcjlDX1dsRWtTTUFsZF80Y0NCTUZfcFp4UEJEY0pQN1JOY095aDd2Ynk0NzlENkZHY3RENS1PT0daeVppekFqSHYyS3NHTU1FUk5uVFpzTUt6b3N3UnBWRFV6Z1hSVEVpOC0yTW9IekppaGpjdy16MkNXM2FyN3pSaEVIcXQ4WUp0VmYzQmhQU05nc2o3M2JuVFBKY2JZYTZNNjJ5dGkxOTh2c194by15d2JtbndVZ2JNUDE5X05VblZtc0pybUQ3dnhTZDdZMUdLSk52ZzB4aGE1ZDVwbnfSAe8BQVVfeXFMTlpQR0FXNlBRRmt3R21IS1FwMFlhRENuOHpEMVctNGhtbExSajFhYm9NQXdEdi1rWTQ5Y0NCajVEbG5RNF9iV3Y2alNnMS02TS1DQXA3UnAxY0gyT2swTURyVl8xd2NpZm1UZFZURmdvaFV4MjY0VjctN2x6QXNhQlFKbHRnYjRsVzdBMDJKRzdsRGN5aVZQWGk2Z2Q2ZFFSbFZoZU1GckZiSGduM2ZxRE1Wd3RlbUk4NDdzRGVOZ0hKdzF6V1k5TXlTZ19DRWdNcGZ2R002NlMzay1NV0F0UE11LWRNbDVNdDVJTG90eGs?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Times Now)",
+   "title": "SBI Research expects the Reserve Bank of India to keep the repo rate steady at 6 percent through the financial year 2027.",
+   "ts": "2026-12-12T16:15:43.481983+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and borrowers track central bank interest rate forecasts closely because they set the direction for loan EMIs and overall economic growth."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -2321,6 +2352,142 @@
    "ts": "2026-12-12T11:14:47+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bfe7a0f5d01ad1b3",
+   "impact": 3,
+   "line": "Global crude oil prices showed a mixed trend in international markets.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYW4xOHB2YXdDWUx3OWQzVzAxelJPSHNjeTZGVEpISEJkeEVjWjZET2JwNDhYaXBCNkEyNnhtRURXTnp0eUZKM0Z5OTZCVk5UR0FrTkFXSlFsZXN3STJRcU16WWotQXp3ektsZHB4TDZKS3BEdnl2UUVqeFNiTkdqM3BWZEVPNnBIOTV0WDRqTTlDOHVqYS0zLWJn?oc=5",
+   "norm": "global crude oil prices witness mixed trend in international markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices showed a mixed trend.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "Global crude oil prices witness mixed trend in international markets - News On AIR",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-12T14:03:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6769f2fd8451cc73",
+   "impact": 5,
+   "line": "Rating agency Fitch expects global Brent oil prices to average $80 per barrel in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nc083bjBrd1ZJWmlpVk43bWZQMHk0NUs3a3ROdjdCWEFYY2FiLUNLX1NHbm1HSFp3cEcyWFFDLXhFMFVMTk01TkhFSG9RVEthRFN4VWt0UDBOZDQ?oc=5",
+   "norm": "fitch expects brent oil prices to average 80 per barrel in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price forecasts impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "AzerNews"
+   ],
+   "title": "Fitch expects Brent oil prices to average $80 per barrel in 2027 - AzerNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-12T15:01:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "245fb8f94dd5a475",
+   "impact": 4,
+   "line": "Stock markets are expected to trade in a narrow range due to global signals and weak crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTl9lLVZVUkI0TWl1R3J3Um9tNW1VUW9EMEtGbE51Q2lWaDZMUV9qdkxRWWFYT3RrS0paMldaSmw5Y0hDbWZNdUtRaUxoZkNFZ1FrQzdTTnFabzByS2l1OXlNTUtLZExTZUpjQjBiai1MQ3RUWnVjVU16d0lpLWhtUkkwWEROeXUxc3c2RENBU1h3ZTNQN3B4dlFjS0RJUmRJYWVqY19lSXpVdVZlX19fTFBnQ2xqbUsxeV93REVIOVlXVEZvSmxZRC1icUI4dkNwYW0tbzdYaDB1TF84ZlkxMktneWhsNHVERUww0gHrAUFVX3lxTE5OX2UtVlVSQjRNaXVHcndSb201bVVRb0QwS0ZsTnVDaVZoNkxRX2p2TFFZYVhPdGtLSloyV1pKbDljSENtZk11S1FpTGhmQ0VnUWtDN1NOcVpvMHJLaXU5eU1NS0tkTFNlSmNCMGJqLUxDdFRadWNVTXp3SWktaG1SSTBYRE55dTFzdzZEQ0FTWHdlM1A3cHh2UWNLRElSZElhZWpjX2VJelV1VmVfX19MUGdDbGptSzF5X3dERUg5WVdURm9KbFlELWJxQjh2Q3BhbS1vN1hoMHVMXzhmWTEyS2d5aGw0dURFTDA?oc=5",
+   "norm": "markets likely to remain range bound amid global cues crude oil weakness nifty faces key resistance at 26 150",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil weakness affects energy companies differently.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune",
+    "Lokmat Times"
+   ],
+   "title": "Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key resistance at 26,150 - The Tribune",
+   "topic": "Stock market range",
+   "ts": "2026-12-12T12:53:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "1a8c9e8e22a22b47",
+   "impact": 5,
+   "line": "The Indian rupee strengthened against the US dollar despite a US interest rate hike, aided by foreign investments and crude oil factors.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNakt6cER3UmJrc3Zpc3d4U0tFX3F3NU5MLTRMdmRaX1drdGNkVHFWbGdkSmM5OHFZQ0hxS1JvMGdjZmh0N1JxOTY2ZVFQV0M4LWJWd2tuaTNJVFlRTlZtUEJMQjJJUGdmUE5hZmR2N01oUTRxc1REV01rVFJOaEVHRTdnMUx0YU1ZMkg3SXJuVTdYd1UzaGVHemQ5TTVsWlJkSU13VVVfMzAzSHBoYnp5QVJPaUhPTUJZUzEwd2plNXJlSEtTdzdHYWtFcHBaWUJOOVh4WEVMSWRnUWRa?oc=5",
+   "norm": "rupee gains despite fed hike crude fpis support",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil support helps energy sector stability.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Rupee Gains Despite Fed Hike; Crude, FPIs Support - HDFC Sky",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-12T11:15:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ae18779a59c45348",
+   "impact": 6,
+   "line": "SBI Research expects the Reserve Bank of India to keep the repo rate steady at 6 percent through the financial year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNEtMbnFfY2tRZDdvcjlDX1dsRWtTTUFsZF80Y0NCTUZfcFp4UEJEY0pQN1JOY095aDd2Ynk0NzlENkZHY3RENS1PT0daeVppekFqSHYyS3NHTU1FUk5uVFpzTUt6b3N3UnBWRFV6Z1hSVEVpOC0yTW9IekppaGpjdy16MkNXM2FyN3pSaEVIcXQ4WUp0VmYzQmhQU05nc2o3M2JuVFBKY2JZYTZNNjJ5dGkxOTh2c194by15d2JtbndVZ2JNUDE5X05VblZtc0pybUQ3dnhTZDdZMUdLSk52ZzB4aGE1ZDVwbnfSAe8BQVVfeXFMTlpQR0FXNlBRRmt3R21IS1FwMFlhRENuOHpEMVctNGhtbExSajFhYm9NQXdEdi1rWTQ5Y0NCajVEbG5RNF9iV3Y2alNnMS02TS1DQXA3UnAxY0gyT2swTURyVl8xd2NpZm1UZFZURmdvaFV4MjY0VjctN2x6QXNhQlFKbHRnYjRsVzdBMDJKRzdsRGN5aVZQWGk2Z2Q2ZFFSbFZoZU1GckZiSGduM2ZxRE1Wd3RlbUk4NDdzRGVOZ0hKdzF6V1k5TXlTZ19DRWdNcGZ2R002NlMzay1NV0F0UE11LWRNbDVNdDVJTG90eGs?oc=5",
+   "norm": "rbi to hold repo rate at 6 through fy27 rupee may strengthen to 90 92 sbi research",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady repo rates influence loan and deposit pricing stability.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Predictable interest rates help support home buyer confidence and housing demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Times Now"
+   ],
+   "title": "RBI To Hold Repo Rate At 6% Through FY27, Rupee May Strengthen To 90-92: SBI Research - Times Now",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-12T11:06:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -2341,62 +2508,6 @@
   }
  ],
  "seen": [
-  "48f56b12459ee2c3",
-  "858f70a73d613e7d",
-  "39b968461b975de9",
-  "5aa62f9607864925",
-  "5e14cb01adad3f93",
-  "dc25b9740a1d6ab4",
-  "de0aecec13d08d84",
-  "8664a83d3e314f47",
-  "5962e387083b8aa4",
-  "0ea5e15a49436a0b",
-  "94dd52d0badca82f",
-  "bc8361e5345b13c3",
-  "3b80d569d975fff2",
-  "042755ae4db0ff10",
-  "31c4e580aa75cc52",
-  "1ef4845093fc34f7",
-  "b85cd52dc57670c0",
-  "e3344d1601cfae7b",
-  "d98281f509d202eb",
-  "c4efa6d2a61683f0",
-  "10bc48d2c73614a8",
-  "9eaa31961aad139b",
-  "23e8812860ff77c6",
-  "aba371760b285c0f",
-  "b76085a0d23878a7",
-  "0dff204706b1c75b",
-  "70b271af20f5ad6b",
-  "789ae0060607f109",
-  "22262e092a38dd88",
-  "8acdbdd7d6fb0d72",
-  "ac209a20d493c198",
-  "1ac44dd944fbda75",
-  "3d92fd5e400b86a6",
-  "2c21d5f878e01804",
-  "693d97b6b70e5e13",
-  "0543b91c07db29e1",
-  "ccf3db4e8cbfa631",
-  "b2423ad8b2049fdf",
-  "beb11b645ae5be5f",
-  "f6c699f9e9502415",
-  "b0b14980fc0d5771",
-  "2671ddbeb4fec8c8",
-  "c5b5d50778af57d1",
-  "46c16e2da4a2ee3d",
-  "ecdee1188d305c57",
-  "eb18542a779b3c00",
-  "dcdc4d77f49e8e80",
-  "da062fa88c523c44",
-  "324a6a3dca29606f",
-  "b406e1da95eaa3b3",
-  "842a0fff93ec7433",
-  "39f387f78cbd26a4",
-  "09c5d9ab8fc5a32f",
-  "f0baa2d5fb108882",
-  "9e24fc1219a071e6",
-  "69a59a440ac2eb41",
   "9b99972a2a69e9a2",
   "ad861830cae3ee28",
   "c27523f4c2a8d797",
@@ -6340,6 +6451,62 @@
   "2e1fe69f866e61d8",
   "c1a1c4340d246e63",
   "7a2f0699e3c18315",
-  "41388862eaf7c8cf"
+  "41388862eaf7c8cf",
+  "9780d5432bb4d2eb",
+  "51f7bccd4789deb3",
+  "3b96e046378f4b12",
+  "402621dc62d10d13",
+  "5311d98519a7a077",
+  "db9c346b64306276",
+  "41de44eb6ad95da6",
+  "367c2652cc5fc17d",
+  "8383300c865f3c81",
+  "9f4e051f3f1c88fc",
+  "27383466f75c6e41",
+  "2782a5d09def5c3c",
+  "70e404faed4462e8",
+  "6b58bee73726f45e",
+  "634e9374cbff089c",
+  "f485fe567328260f",
+  "95e91715eb89b5a0",
+  "3339562f318970f4",
+  "7ec23f9697039ccf",
+  "0d660c734854553e",
+  "090c23615de6186e",
+  "36c6c7181fa855d3",
+  "37778db9541c6ea9",
+  "5d743859eec89868",
+  "682c0f22bd206950",
+  "f7432c9a29cd508b",
+  "64980a7108709e3e",
+  "d1422bdc71a3de05",
+  "812fbda3f89137da",
+  "c3f087448c7a75b8",
+  "bf5b901aad0e0ca2",
+  "0e444714255de47d",
+  "b4138dbd4d013491",
+  "7353a47ae65fa86d",
+  "2aa977d39650211d",
+  "cc45db5cee1433d8",
+  "62490fc76c7804d5",
+  "1614140fbb45f9f6",
+  "267109e87b8828d1",
+  "e1867a15ab5f4279",
+  "5f0407f0f8378c04",
+  "f9e404050c53830f",
+  "7380822f3c698c4d",
+  "89d66932101f1ea5",
+  "51d330d0a2524423",
+  "5d13301112c11c60",
+  "b41a440c63fae9b6",
+  "03c32caf92d15c5e",
+  "5306e3431be89638",
+  "5bb0cb5161658841",
+  "bfe7a0f5d01ad1b3",
+  "6769f2fd8451cc73",
+  "245fb8f94dd5a475",
+  "c8129dca1c56c97b",
+  "1a8c9e8e22a22b47",
+  "ae18779a59c45348"
  ]
 }
