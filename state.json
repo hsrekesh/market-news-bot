@@ -109,6 +109,16 @@
    "ts": "2026-12-12T16:45:42.158985+00:00",
    "verdict": "negative",
    "why": "Markets care because a weaker rupee makes imported goods and raw materials more expensive for the country, while a prolonged interest rate pause influences borrowing costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZllaRWI3STBnRU9zeUxGR1lubG12NS1aWExCblk5SlJSa2stX3ljODlXM2Fqdi1ielJJQ2tacXRDODZOZDJzclFtTjNMbzluWUYyZkMtSHdzaFJ5aWNyWkxpT0M2WlZvdEx2cGhYdDNZQlFQNWRYek8xOHJkZzA0dW12WkQzWU5lZWdiU3l4SU1xcHpRdGVGSV9IUVVkQlgzdkdzSV9WMWl4WTNKWHNVZWxWaDlOeGo0RFVEQmZaRjd3cGZscVB5QVJVd2RyRTZxYW90d0I0NmxqTjM0ekhIdWtyemptQjcyZXB6LUlDZnU1WjZhQXFBR0Q4NGY4XzdyWnlXZNIBiwJBVV95cUxNQ185ZlVvT2FjZVpEMWpFRjJQU2d6Q2d6dHM5dEpFZ2dtenZvMVdtekdBZXdGZ0FUSVMyQi1iV01WOXp1XzVwN1ZBWVNWbXJGdXB3dkZMX0RYRUFPb052SXlxRnNfNFRyVGpTNDA5SU95ZWdySmFBNDI1MHdnd2JVWkpZZmVTQ3BvUDZNZkp2alhUR2ZXR0hnZHNWbmx1R2p6Q1h4eG4yODZMYUtQdFF3MnVuTVUzOHpwaG5TTUpFcURnTnVpcndJd2ZWYU43TFB4dG42Y1ZNdmdxZkhFNXIzbzBXdmFtMmljLUJ6dnBobHVyaGxBZTN3MkN5STRSdm10NU4wMFdtSURLbk0?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "The Reserve Bank of India has proposed new rules for dealing with missed home loan payments.",
+   "ts": "2026-12-12T17:01:14.068136+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in loan default rules affect how banks handle bad loans and recover money."
   }
  ],
  "events": [
@@ -2816,10 +2826,46 @@
    "ts": "2026-12-12T12:06:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e362ce86d0d76ae7",
+   "impact": 5,
+   "line": "The Reserve Bank of India has proposed new rules for dealing with missed home loan payments.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZllaRWI3STBnRU9zeUxGR1lubG12NS1aWExCblk5SlJSa2stX3ljODlXM2Fqdi1ielJJQ2tacXRDODZOZDJzclFtTjNMbzluWUYyZkMtSHdzaFJ5aWNyWkxpT0M2WlZvdEx2cGhYdDNZQlFQNWRYek8xOHJkZzA0dW12WkQzWU5lZWdiU3l4SU1xcHpRdGVGSV9IUVVkQlgzdkdzSV9WMWl4WTNKWHNVZWxWaDlOeGo0RFVEQmZaRjd3cGZscVB5QVJVd2RyRTZxYW90d0I0NmxqTjM0ekhIdWtyemptQjcyZXB6LUlDZnU1WjZhQXFBR0Q4NGY4XzdyWnlXZNIBiwJBVV95cUxNQ185ZlVvT2FjZVpEMWpFRjJQU2d6Q2d6dHM5dEpFZ2dtenZvMVdtekdBZXdGZ0FUSVMyQi1iV01WOXp1XzVwN1ZBWVNWbXJGdXB3dkZMX0RYRUFPb052SXlxRnNfNFRyVGpTNDA5SU95ZWdySmFBNDI1MHdnd2JVWkpZZmVTQ3BvUDZNZkp2alhUR2ZXR0hnZHNWbmx1R2p6Q1h4eG4yODZMYUtQdFF3MnVuTVUzOHpwaG5TTUpFcURnTnVpcndJd2ZWYU43TFB4dG42Y1ZNdmdxZkhFNXIzbzBXdmFtMmljLUJ6dnBobHVyaGxBZTN3MkN5STRSdm10NU4wMFdtSURLbk0?oc=5",
+   "norm": "missed your home loan emis here s what rbi s proposed default rules mean",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New default rules affect how lenders manage unpaid loans.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Home loan regulations impact property buying and borrower sentiment.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Missed Your Home Loan EMIs? Here’s What RBI’s Proposed Default Rules Mean - BusinessLine",
+   "topic": "RBI loan default rules",
+   "ts": "2026-12-12T16:39:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
@@ -2836,31 +2882,6 @@
   }
  ],
  "seen": [
-  "66928dba0e282ce6",
-  "e95ab59deadd4702",
-  "02e9ec15e4d0a078",
-  "aebb0d438ba5fb4b",
-  "fc425ffbf3b05bda",
-  "2a5baf2769306c02",
-  "0828e12b49840236",
-  "02a9ec2e60961e21",
-  "e6292a3e5daf45e7",
-  "ce109732601507fa",
-  "2c64d8b84362843d",
-  "d85339c66ecc2557",
-  "8b7ec1c5f145b762",
-  "5e44d0628042ad1d",
-  "f0a35a8f32250321",
-  "0d432e80ba61159f",
-  "ccd641518a90911d",
-  "b991fa63d2089d87",
-  "d360a829e7c2d6ec",
-  "ea1f2cc6912d55f9",
-  "b390c0ff7076ea1b",
-  "43d7b81ba8a54aa7",
-  "2bfb0de2383990ac",
-  "03b647e37ce98113",
-  "9c39635efabc7fcd",
   "1fc0bb1c82f3e5cd",
   "f9e3e9dee9e995d7",
   "d073fa828fe6f4f2",
@@ -6835,6 +6856,31 @@
   "930f25e13ae47844",
   "812fe82b0d0ec625",
   "0aad8d0d6309509c",
-  "3044791f9305a9cc"
+  "3044791f9305a9cc",
+  "9b3b335091179b1b",
+  "887bf51679a94286",
+  "286b71fb3613d666",
+  "6f7d4802056518ed",
+  "661b34398576010a",
+  "3cdd1b8e0e1f1173",
+  "c9571448e5301450",
+  "2bfbad0ad17d36bc",
+  "b48f71143c738c30",
+  "a1d940cad48ce2d8",
+  "fa330f793d1c67d3",
+  "a0a8033b72928154",
+  "cc874404c9e82220",
+  "b19f7f1a4bf46c75",
+  "11e6af7edba36b7e",
+  "301f8ff02346cea6",
+  "079841425293b0e8",
+  "f415f5fcd7540b42",
+  "48e05b339095fb5d",
+  "e362ce86d0d76ae7",
+  "0300e83c8f3ce91c",
+  "dae7d272bcd82c84",
+  "abc02b38a6a313bc",
+  "30f0a0f73093de85",
+  "816933a330b13f29"
  ]
 }
