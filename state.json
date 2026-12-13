@@ -1,5 +1,26 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelhUeFFmdTU1dVlxN1FLVlR6VWY2TGlqNUh2MzAxd0tvQ2hBRS1kSGxFRUlKVnFtMnJaRm9xNmRrRi1mempOSmh6WjVpZzM5eGhCNjBJeUZ6VFRqd3o4T0JPMEE4X2hfYmhQaXUxdlI4RzhKZkxFNE9CYlBndXlBQ1hDN1h6UzR5ek5WdXNtVXdOWGJsS2I0dG1vYkh0T0U4WWJ3aDFuaWx1dGk5ak1xNzYxTjY2UdIBuwFBVV95cUxNWE5Qazdva0N3eGhvV21uUG9aQlhWQXVyeEg1RktmWVgxMXBWZmJMZGZoMmZqc2xvbU5DWWlody00RXA4djZQejFQTzBhMlZta291NWNWY1FfTXpkQ0Nha2tLT0FUek1IeXFqTU80aXNrSUxqWkJzTkJjM2xPcEw5UGdiclBjZy04amVROGJOcUZuVlNFZXVmTGszakxSTXBtLWl0d3RuWkk1eG1TaU1SZktMVDYwN25GcGlV?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Crude oil prices turned bearish due to a supply surplus and geopolitical risks.",
+   "ts": "2026-12-13T12:31:04.099339+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil prices directly affect import bills and inflation in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2VqNW9oUk1tZV9uV0Q1MFFvS3B5R2FoeWNWUHVfYmIzZzJlcHhkVXZOX21lbXYteUpZV2FHcG1GOGV2SnlXaGw2M2Z0Wlk3ZE5pNVFUeWpXaURtRFEzaVg1dVNqZ3oxN0tBNnJUWG9WRVFsMV84V2cweUF6OWtkMUZfY25jZFpYai1fMVg2MmJIanEyTEozQ0JtQjdwRHpMX0QwZg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (MyJoyOnline)",
+   "title": "Canada and India plan to cut or eliminate most bilateral taxes on imported goods.",
+   "ts": "2026-12-13T12:31:04.099339+00:00",
+   "verdict": "positive",
+   "why": "Markets care about tariff reductions because lower trade barriers can boost exports and improve business for companies trading between nations."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -5274,6 +5295,57 @@
    "ts": "2026-12-13T10:30:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "413ef9063c9de68f",
+   "impact": 5,
+   "line": "Crude oil prices turned bearish due to a supply surplus and geopolitical risks.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelhUeFFmdTU1dVlxN1FLVlR6VWY2TGlqNUh2MzAxd0tvQ2hBRS1kSGxFRUlKVnFtMnJaRm9xNmRrRi1mempOSmh6WjVpZzM5eGhCNjBJeUZ6VFRqd3o4T0JPMEE4X2hfYmhQaXUxdlI4RzhKZkxFNE9CYlBndXlBQ1hDN1h6UzR5ek5WdXNtVXdOWGJsS2I0dG1vYkh0T0U4WWJ3aDFuaWx1dGk5ak1xNzYxTjY2UdIBuwFBVV95cUxNWE5Qazdva0N3eGhvV21uUG9aQlhWQXVyeEg1RktmWVgxMXBWZmJMZGZoMmZqc2xvbU5DWWlody00RXA4djZQejFQTzBhMlZta291NWNWY1FfTXpkQ0Nha2tLT0FUek1IeXFqTU80aXNrSUxqWkJzTkJjM2xPcEw5UGdiclBjZy04amVROGJOcUZuVlNFZXVmTGszakxSTXBtLWl0d3RuWkk1eG1TaU1SZktMVDYwN25GcGlV?oc=5",
+   "norm": "crude oil prices bearish amid supply surplus geopolitical risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper oil can lower input and transport pressures.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Crude Oil Prices Bearish Amid Supply Surplus & Geopolitical Risks - Rediff MoneyWiz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T12:24:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7525e5e9030df0dd",
+   "impact": 5,
+   "line": "Canada and India plan to cut or eliminate most bilateral taxes on imported goods.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2VqNW9oUk1tZV9uV0Q1MFFvS3B5R2FoeWNWUHVfYmIzZzJlcHhkVXZOX21lbXYteUpZV2FHcG1GOGV2SnlXaGw2M2Z0Wlk3ZE5pNVFUeWpXaURtRFEzaVg1dVNqZ3oxN0tBNnJUWG9WRVFsMV84V2cweUF6OWtkMUZfY25jZFpYai1fMVg2MmJIanEyTEozQ0JtQjdwRHpMX0QwZg?oc=5",
+   "norm": "canada and india will cut or eliminate most bilateral tariffs carney says",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "MyJoyOnline"
+   ],
+   "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says - MyJoyOnline",
+   "topic": "India Canada tariffs",
+   "ts": "2026-12-13T11:58:07+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5346,16 +5418,6 @@
   }
  ],
  "seen": [
-  "973305beded7510b",
-  "cf4f6608dbec6b21",
-  "33299941e96c2540",
-  "553e296c4e673b3f",
-  "ad87960702fd60eb",
-  "60ad29b21544a929",
-  "7c8340e160e2c4ab",
-  "08d852acb5fc5201",
-  "4d61f33d2640af1c",
-  "83206636350e644a",
   "391ceefdbb730f1b",
   "bc2f5815831ce5a8",
   "f05807d4f8baa79b",
@@ -9345,6 +9407,16 @@
   "638dce97bde204f7",
   "59b1a80d80cf51eb",
   "112c271b6632cac3",
-  "18d2c044c40bf14b"
+  "18d2c044c40bf14b",
+  "5a428f3a3955926b",
+  "90413bdf2889c76f",
+  "5f5d6158e7f8a281",
+  "aa05fa588f0853a8",
+  "1d584a6578a133cf",
+  "675b6862bd778fe6",
+  "413ef9063c9de68f",
+  "aeb81235becd6155",
+  "2f58fa05936c2957",
+  "7525e5e9030df0dd"
  ]
 }
