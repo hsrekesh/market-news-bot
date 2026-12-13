@@ -169,6 +169,16 @@
    "ts": "2026-12-13T11:15:43.733137+00:00",
    "verdict": "negative",
    "why": "Markets track oil price forecasts closely because higher crude prices increase costs for energy-importing countries and can fuel domestic inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUNpZE1sdnUxSUlNRkhaR0x3MTBZNWYtLVA1R3ZOTVdUaFJPWXRSVjZSWk13SmpUbjFvendUMElST041MU8zVFNNQVcybHFwTlhiZ0RwUV9EQ0tUSWpDMGdNU0llY3Y2bnhMSW5Ta194S1dGZVd4ZnN0QmdoSGFMeXVtUDdlcUxTa0ctMUVKWk9YQTFWbnNtUmJPMmxTOHM?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "Foreign investors put ₹16,743 crore into Indian stocks in December.",
+   "ts": "2026-12-13T11:45:45.449845+00:00",
+   "verdict": "positive",
+   "why": "Markets care because money coming in from overseas investors helps support share prices and shows confidence in the Indian economy."
   }
  ],
  "events": [
@@ -5353,6 +5363,32 @@
    "ts": "2026-12-13T09:13:47+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7781ae971e9f675c",
+   "impact": 5,
+   "line": "Foreign investors put ₹16,743 crore into Indian stocks in December.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUNpZE1sdnUxSUlNRkhaR0x3MTBZNWYtLVA1R3ZOTVdUaFJPWXRSVjZSWk13SmpUbjFvendUMElST041MU8zVFNNQVcybHFwTlhiZ0RwUV9EQ0tUSWpDMGdNU0llY3Y2bnhMSW5Ta194S1dGZVd4ZnN0QmdoSGFMeXVtUDdlcUxTa0ctMUVKWk9YQTFWbnNtUmJPMmxTOHM?oc=5",
+   "norm": "fpis infuse 16 743 crore into indian equities in december so far",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Foreign capital inflows generally support broad market sentiment including large companies.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "FPIs infuse ₹16,743 crore into Indian equities in December so far - News On AIR",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-13T11:33:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5360,7 +5396,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T08:45:45.546417+00:00",
- "last_risk_check": "2026-12-13T10:31:04.820714+00:00",
+ "last_risk_check": "2026-12-13T11:45:45.449845+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -5418,14 +5454,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T10:31:04.820714+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T11:45:45.449845+00:00"
   }
  ],
  "seen": [
-  "0fe54f5bb07a6bbb",
-  "dd6da914d0ba9e22",
-  "61b7bdf4d7188ca1",
-  "8ddb64e2896289f1",
-  "ba1916e77cab6106",
   "1be563e57a9e0340",
   "708abc20cb0b3782",
   "1248c900b32581ec",
@@ -9420,6 +9455,11 @@
   "671ee824fa36691f",
   "c7505e879de2bbbc",
   "b5974874da088768",
-  "fb1b1c8b55a69628"
+  "fb1b1c8b55a69628",
+  "3389245ef3430807",
+  "6683fd522976e80e",
+  "f8b92a4a4f8e1bca",
+  "415cf626cfb2870b",
+  "7781ae971e9f675c"
  ]
 }
