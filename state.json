@@ -229,6 +229,16 @@
    "ts": "2026-12-13T22:15:41.248764+00:00",
    "verdict": "mixed",
    "why": "Energy markets care because any restriction in oil transport or production can push up crude prices, affecting import-dependent nations like India."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdMb1VqRXhaelNDckI2Ukhadno4QnM0Z1FFaXNMZ01IdVBXSXo0SnFjU3lIallIMVliOVZDWDlzZ1c2ck5RVkhWWVctT1RubVE2QmY4TS1ab0xISWFmanZNaUMyUF92WVRwN29ib0NScVZIdXhRMWVKUjQtYkpVNGtmekxXeEhIaUU2dmFVOWVnX0RGeWY1OHVwRG9nbk5QcDlLTWlSS0FSSUcxZ1dCTlpOX2p2SHhSUG84?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Deccan Herald)",
+   "title": "The Reserve Bank of India raised its key lending rate by 50 basis points.",
+   "ts": "2026-12-13T22:45:48.186594+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, affecting overall economic activity and credit growth."
   }
  ],
  "events": [
@@ -6946,19 +6956,41 @@
    "ts": "2026-12-13T21:55:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c2485391666915e0",
+   "impact": 8,
+   "line": "The Reserve Bank of India raised its key lending rate by 50 basis points.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdMb1VqRXhaelNDckI2Ukhadno4QnM0Z1FFaXNMZ01IdVBXSXo0SnFjU3lIallIMVliOVZDWDlzZ1c2ck5RVkhWWVctT1RubVE2QmY4TS1ab0xISWFmanZNaUMyUF92WVRwN29ib0NScVZIdXhRMWVKUjQtYkpVNGtmekxXeEhIaUU2dmFVOWVnX0RGeWY1OHVwRG9nbk5QcDlLTWlSS0FSSUcxZ1dCTlpOX2p2SHhSUG84?oc=5",
+   "norm": "hawkish and confident decoding the rbi s 50 basis points rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates change borrowing and lending dynamics for banks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans more expensive, which can slow down property sales.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Deccan Herald"
+   ],
+   "title": "Hawkish and confident: Decoding the RBI's 50-basis points rate hike - Deccan Herald",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-13T22:36:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
@@ -7046,13 +7078,6 @@
   }
  ],
  "seen": [
-  "b8ed0b59e56b011a",
-  "33f1623982763e1c",
-  "d79105d6bbaa16d0",
-  "31e197d4f0a98311",
-  "cd07c097f407011b",
-  "1455b58a3c302a17",
-  "73f3abaff1cd8550",
   "19f390fc90a613fa",
   "8df955f3f10332b2",
   "6b9300fc6b228596",
@@ -11045,6 +11070,13 @@
   "7519617bbdce3d40",
   "3f6bcebead9b0164",
   "4336872aeb73356e",
-  "034f2b6dc92fa9d7"
+  "034f2b6dc92fa9d7",
+  "16d64b65dcb14a00",
+  "4e90e520093edb7f",
+  "720cc2491c652b93",
+  "c2485391666915e0",
+  "bcd1991999bbc018",
+  "7bc153598cd5e804",
+  "d78c29c6d267aa3e"
  ]
 }
