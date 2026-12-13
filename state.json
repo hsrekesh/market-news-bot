@@ -39,6 +39,16 @@
    "ts": "2026-12-13T06:15:46.763049+00:00",
    "verdict": "mixed",
    "why": "Changes in crude oil import values affect energy costs and trade balances for the country."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSDIxVUJhQVVzMUQwdHNxMl93Mzg2eEZVNGUzUV9idS1ScEI5dFdkM09YZWxUVXc5TmJnZjJNdU05VHN2YlRob0RncDFIV29odEJyLVZjTGdzaDg?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (www.tokenpost.com)",
+   "title": "A US central bank official says more interest rate hikes might be needed because price rises are continuing.",
+   "ts": "2026-12-13T06:45:48.262255+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates there draw money away from emerging markets like India."
   }
  ],
  "events": [
@@ -4372,7 +4382,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Dailyhunt"
+    "Dailyhunt",
+    "Mathrubhumi English"
    ],
    "title": "India-Canada trade deal: Potash, crude oil, maple syrup to get zero-duty access; dairy, poultry excluded - Dailyhunt",
    "topic": "India Canada Trade",
@@ -4399,6 +4410,37 @@
    "ts": "2026-12-13T06:12:13+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b46651c7c495205c",
+   "impact": 5,
+   "line": "A US central bank official says more interest rate hikes might be needed because price rises are continuing.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zSDIxVUJhQVVzMUQwdHNxMl93Mzg2eEZVNGUzUV9idS1ScEI5dFdkM09YZWxUVXc5TmJnZjJNdU05VHN2YlRob0RncDFIV29odEJyLVZjTGdzaDg?oc=5",
+   "norm": "waller indicates more fed rate hikes may be needed as inflation persists",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global borrowing costs can tighten liquidity.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "US rate trends impact foreign client spending.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.tokenpost.com"
+   ],
+   "title": "Waller Indicates More Fed Rate Hikes May Be Needed as Inflation Persists - www.tokenpost.com",
+   "topic": "US interest rates",
+   "ts": "2026-12-13T00:54:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -4451,17 +4493,6 @@
   }
  ],
  "seen": [
-  "f1644471334c3e71",
-  "73003ddccef066c5",
-  "a276a47c0b9c0fe4",
-  "9bc3ee4c13b326a7",
-  "5a997e6f3de99326",
-  "dbd564d3cf12f07f",
-  "c836f170bcca891f",
-  "63526620f298856f",
-  "7b7ada89c9d79ec0",
-  "fed43418579b5305",
-  "591753d67b59b7f3",
   "f1bde66e04dd645e",
   "3f1e2b6ff1407de9",
   "0598cbdc398c3274",
@@ -8450,6 +8481,17 @@
   "526f9d48701e4385",
   "53440e76279abd5f",
   "c031e19741caad54",
-  "daba063181ce7a7a"
+  "daba063181ce7a7a",
+  "e2625671b815d021",
+  "4fd4bc8611f5de7b",
+  "92a03afd61545702",
+  "1a934734917149f3",
+  "f72bed8f125c8aee",
+  "a0aa36cf31652c2d",
+  "3eb9c4dd03923425",
+  "9bc472f8df3f3c46",
+  "b9427c59920fedda",
+  "09fd276941f4c11b",
+  "b46651c7c495205c"
  ]
 }
