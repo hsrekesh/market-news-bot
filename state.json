@@ -149,6 +149,26 @@
    "ts": "2026-12-13T11:01:19.241022+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade barriers can increase profits and export orders for Indian manufacturing sectors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbG1ENmsydm9yYlFROHFyMjlCNVU5RTV4WUJUdDB4a2lROTI2UzV1VzZYV3FUc3o3dlVpMmltV3g2X3hFQ25JdDltQkRBYWpINXhWYzdsRkNfN0Nzb1lmRmRHSWRxbGZ6MXdCcjRDeDhReTNXNjZISko0V3g3MUdROW5CRUR4WUF3RGlwT2ZIZjhXUjB3WExBaGdrNUdPSkpjekdHczBHQk5lam5NY0NOQmo1WTh4Wm9hRkRpZEtoU09tbVJfQWlscURMRGRIeEFDVWVzQzA4eE5vbVRCRzZQa1pmZzZnNEt1MU1PUUF0c09ja3ZIXzZSTDJoeGZBU28?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (Dailyhunt)",
+   "title": "Markets look ahead to upcoming Indian inflation data, central bank meeting minutes, and global interest rate decisions.",
+   "ts": "2026-12-13T11:15:43.733137+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because inflation numbers and central bank decisions dictate the direction of interest rates and borrowing costs. These factors directly influence stock prices and investor confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Foreign bank Barclays raised its 2027 crude oil price forecast to $88 a barrel.",
+   "ts": "2026-12-13T11:15:43.733137+00:00",
+   "verdict": "negative",
+   "why": "Markets track oil price forecasts closely because higher crude prices increase costs for energy-importing countries and can fuel domestic inflation."
   }
  ],
  "events": [
@@ -5273,6 +5293,63 @@
    "ts": "2026-12-13T10:46:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2c794d283910aba1",
+   "impact": 5,
+   "line": "Markets look ahead to upcoming Indian inflation data, central bank meeting minutes, and global interest rate decisions.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbG1ENmsydm9yYlFROHFyMjlCNVU5RTV4WUJUdDB4a2lROTI2UzV1VzZYV3FUc3o3dlVpMmltV3g2X3hFQ25JdDltQkRBYWpINXhWYzdsRkNfN0Nzb1lmRmRHSWRxbGZ6MXdCcjRDeDhReTNXNjZISko0V3g3MUdROW5CRUR4WUF3RGlwT2ZIZjhXUjB3WExBaGdrNUdPSkpjekdHczBHQk5lam5NY0NOQmo1WTh4Wm9hRkRpZEtoU09tbVJfQWlscURMRGRIeEFDVWVzQzA4eE5vbVRCRzZQa1pmZzZnNEt1MU1PUUF0c09ja3ZIXzZSTDJoeGZBU28?oc=5",
+   "norm": "week ahead india inflation rbi minutes us tech earnings and global rate decisions in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Waiting for interest rate clues and inflation data.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Tracking global tech earnings and international cues.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Week ahead: India inflation, RBI minutes, US tech earnings and global rate decisions in focus - Dailyhunt",
+   "topic": "Upcoming economic data",
+   "ts": "2026-12-13T11:10:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "56b2932b731bfd72",
+   "impact": 5,
+   "line": "Foreign bank Barclays raised its 2027 crude oil price forecast to $88 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5",
+   "norm": "outlook raised barclays raises 2027 brent crude outlook to 88 bbl on tight supply outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil price forecasts benefit energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T09:13:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -5341,16 +5418,6 @@
   }
  ],
  "seen": [
-  "0f562078a2c008d3",
-  "eb19b0ad4709f132",
-  "d1aa0c5f6f2cebc0",
-  "4118db712b982018",
-  "a00e4fd879a55abb",
-  "696daba3a8c7e5d3",
-  "95dce528c8f706ef",
-  "119ff1d8a2ab9637",
-  "8d3e923c629b01f3",
-  "2a66d0f569685c83",
   "f3d1fd0c90d4bca5",
   "21dad8aa72437d22",
   "c4009b8ccbf992c7",
@@ -9340,6 +9407,16 @@
   "9029b17d6a6f67e5",
   "6e790b19c2524e36",
   "82125188aa10840a",
-  "b83462423703b876"
+  "b83462423703b876",
+  "5b7eb68ccd9894b2",
+  "eedcbbd816c617bd",
+  "1a8a91e86f9c78fc",
+  "cf5bff504928e941",
+  "b7989592f56a2303",
+  "97cb88067b5450b1",
+  "2c794d283910aba1",
+  "56b2932b731bfd72",
+  "1ea0331ca10eb426",
+  "cdd40a6899f22fd0"
  ]
 }
