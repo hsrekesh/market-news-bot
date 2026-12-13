@@ -1,5 +1,16 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHJ3bE5jZXlPT0lpYUpmOUR6VzJOX21OWG1taXpsVENoYjRNMU8wRjdsOXlEZm1HNG9MaVNMakdJYWQ2b3pfSmZQeFhON2lzN1VNWGJDVHFqQlhvVjdERl9EbW5ocW5HMW8tQ0ZSakFWOVRxeV84cmxsOTFhX2J1QkN1QzhxMHNkWmRucVhWR3Y1bDAxMUhhbjloSUMzTmU3aDlsazVPbk9VMGc5SVZrSld3?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "The US central bank raised interest rates again and hinted at more increases.",
+   "ts": "2026-12-13T05:45:47.210997+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets closely watch US interest rate decisions because they dictate how money moves across the world, affecting currencies and stock markets everywhere."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -4181,6 +4192,63 @@
    "ts": "2026-12-13T04:30:15+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "354ebca3943260a5",
+   "impact": 3,
+   "line": "Foreign institutional investors sold 1,500 crore rupees worth of Indian shares last week amid falling oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
+   "norm": "fii sell rs 1 500 crore worth of indian shares last week will falling oil prices offer a year end repriev",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Falling crude oil prices impact refiners and producers differently.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
+   "topic": "Foreign investor selling",
+   "ts": "2026-12-13T05:29:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "553b10a0bac1df07",
+   "impact": 6,
+   "line": "The US central bank raised interest rates again and hinted at more increases.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHJ3bE5jZXlPT0lpYUpmOUR6VzJOX21OWG1taXpsVENoYjRNMU8wRjdsOXlEZm1HNG9MaVNMakdJYWQ2b3pfSmZQeFhON2lzN1VNWGJDVHFqQlhvVjdERl9EbW5ocW5HMW8tQ0ZSakFWOVRxeV84cmxsOTFhX2J1QkN1QzhxMHNkWmRucVhWR3Y1bDAxMUhhbjloSUMzTmU3aDlsazVPbk9VMGc5SVZrSld3?oc=5",
+   "norm": "us federal reserve raises rates again and signals more increases",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten local liquidity and drive up borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Global macroeconomic tightening influences spending behavior in overseas markets.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "US Federal Reserve raises rates again and signals more increases - NewsBytes",
+   "topic": "US interest rates",
+   "ts": "2026-12-13T05:31:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -4229,22 +4297,6 @@
   }
  ],
  "seen": [
-  "b5a4fd88f0447894",
-  "c94902045a52fff9",
-  "fadf21c5e57a218d",
-  "686225b2c5aea005",
-  "c3f3d4402e4d745c",
-  "58ce6ee795a5bddc",
-  "2cf12226b921bcb5",
-  "96faa341410ffb09",
-  "ae6a0dce91287bca",
-  "a863a26f9d53d5bd",
-  "71a580f6567a59d7",
-  "0f56c4f6e969d06a",
-  "bb649964d71f8325",
-  "718e8b27b50924e4",
-  "a0bdaf9c3aa760ac",
-  "b0e21dc00484c38e",
   "ed43b19d9b5261cb",
   "ffc3de8e09a307dc",
   "722695032430b7d0",
@@ -8228,6 +8280,22 @@
   "9131d59d9e715263",
   "41523cf8b90099d1",
   "5a87dae7ebfad279",
-  "3ed7b52a9b78d373"
+  "3ed7b52a9b78d373",
+  "d915d38bba7c4c38",
+  "fee1c2701b3282df",
+  "61cd05e4c23ead82",
+  "9f494d78ff0d469b",
+  "b8c820ff734382b0",
+  "f29f49878721249f",
+  "bbdf04badeeede38",
+  "a3440497ff1267d8",
+  "295722f7e25f6b33",
+  "4d03f72e746d3980",
+  "bc2a06710d83f906",
+  "704468af91c19fbb",
+  "5cd227da2dfff954",
+  "459acb15e46d1f6f",
+  "354ebca3943260a5",
+  "553b10a0bac1df07"
  ]
 }
