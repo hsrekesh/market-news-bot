@@ -49,6 +49,16 @@
    "ts": "2026-12-13T15:45:47.062330+00:00",
    "verdict": "positive",
    "why": "Changes in crude oil prices affect import costs and overall economic stability in energy-importing nations like India. Markets monitor winter volatility as it can impact fuel demand and supply."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUWRTWXllZWt2WjFhRU5RREh5cU5PalNMeENIYmdUUkhnYlhzOElIMmRoQlZNV2dIXzdfb1BKWlAwcERseExEQzNTdGRLV0hqRmx1b0xCckM2Zm0xb0lrMV9weGsyQXJXMXEwN2twM2hDZ3B5LUtYUjNxQTlLRFd0Qkh3MVdhNThOY1hrRmVxd1duMy1KcjlSUlNvUkVqZDN1ZVRlSGVGMDFfUVZLZWxXVHd3T1ZHY29yWGY4NllLd2RBZElZVmdVTkZYUTFKNkQzbkFIMG82cDdoR1nSAeABQVVfeXFMTXo3ZjJmWkpvT0JjWWJIcXdyQVZ0WHVQaVljYjBSLXNwTi1lbDlDWkJYOFR1RE41TDgwMnYwRUhmbnFTMWhGREZ2amtaODVyT2FHeWVZSG9XdGl2aDRKODl4ZG1QMUJKbnQza2s2Y0hGcXNVN25MWVZQYnBXaURyYjJQb25STk1OcUYydlNyZlJVdzZ5dGVrbXVPcDBMRkUySUU3Qmg0VTM3S0cwMTZxdWVwSHBKYklHRzEzZDBRaDlodlRWV2J2bGdxX1l4QnFodENjNTBqTm0wbHRXSVFfT0I?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ET Now)",
+   "title": "Crude oil prices may drop to $80 per barrel next week due to an expected supply surplus in 2027.",
+   "ts": "2026-12-13T16:01:14.381589+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower global crude prices help reduce the country's import costs and can ease inflation."
   }
  ],
  "events": [
@@ -5501,7 +5511,8 @@
    ],
    "sentiment": 4,
    "sources": [
-    "NDTV Profit"
+    "NDTV Profit",
+    "شبكة تواصل الإخبارية"
    ],
    "title": "From Rs 97 To Rs 92: How Foreign Inflows And Crude Oil’s Slide Rescued The Rupee - NDTV Profit",
    "topic": "Rupee strength",
@@ -5890,6 +5901,32 @@
    "ts": "2026-12-13T15:18:18+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "61b84c390358cd04",
+   "impact": 5,
+   "line": "Crude oil prices may drop to $80 per barrel next week due to an expected supply surplus in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUWRTWXllZWt2WjFhRU5RREh5cU5PalNMeENIYmdUUkhnYlhzOElIMmRoQlZNV2dIXzdfb1BKWlAwcERseExEQzNTdGRLV0hqRmx1b0xCckM2Zm0xb0lrMV9weGsyQXJXMXEwN2twM2hDZ3B5LUtYUjNxQTlLRFd0Qkh3MVdhNThOY1hrRmVxd1duMy1KcjlSUlNvUkVqZDN1ZVRlSGVGMDFfUVZLZWxXVHd3T1ZHY29yWGY4NllLd2RBZElZVmdVTkZYUTFKNkQzbkFIMG82cDdoR1nSAeABQVVfeXFMTXo3ZjJmWkpvT0JjWWJIcXdyQVZ0WHVQaVljYjBSLXNwTi1lbDlDWkJYOFR1RE41TDgwMnYwRUhmbnFTMWhGREZ2amtaODVyT2FHeWVZSG9XdGl2aDRKODl4ZG1QMUJKbnQza2s2Y0hGcXNVN25MWVZQYnBXaURyYjJQb25STk1OcUYydlNyZlJVdzZ5dGVrbXVPcDBMRkUySUU3Qmg0VTM3S0cwMTZxdWVwSHBKYklHRzEzZDBRaDlodlRWV2J2bGdxX1l4QnFodENjNTBqTm0wbHRXSVFfT0I?oc=5",
+   "norm": "crude oil price outlook brent may fall to 80 next week 2027 supply surplus weighs on prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Crude oil price outlook: Brent may fall to $80 next week; 2027 supply surplus weighs on prices - ET Now",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T13:51:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5899,7 +5936,6 @@
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
  "last_risk_check": "2026-12-13T15:01:22.126080+00:00",
  "retries": {
-  "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
  },
@@ -5974,27 +6010,6 @@
   }
  ],
  "seen": [
-  "8f7d779a18152cd2",
-  "7ab5b21864335f04",
-  "c7ee505a91d4764d",
-  "67a77507b0d94808",
-  "a28194658ece6f64",
-  "c7f90f770417424a",
-  "469b56d1f8ab0e69",
-  "ff4704c9e270e668",
-  "73881ba64896afc2",
-  "257aa2d8bc4e68d8",
-  "104ed9e7caa5f731",
-  "bdd630f10a620935",
-  "5367d6035283bc62",
-  "30f01f6aabf4e78a",
-  "3676ba1d71b1b65b",
-  "ac6f9e9c98121008",
-  "584a3b678272c1ad",
-  "cdd52251746084ad",
-  "5454340d1ab65acd",
-  "6fb1f9a0e76b918b",
-  "a7abc967b8fdcb55",
   "9c830684cc054964",
   "de818cc1f78a4269",
   "b23fbbde75d4377c",
@@ -9973,6 +9988,27 @@
   "c0ef579e2191dc4f",
   "6465f1aeae9e3ec5",
   "4b1debf9a32f320c",
-  "19d49ad7ec648a0b"
+  "19d49ad7ec648a0b",
+  "00efe1f7d384d125",
+  "3b74dd571ecd55c0",
+  "8566db3135d5f416",
+  "611e0fdc4cfe7899",
+  "c204d9c729a30d78",
+  "da5674506a931512",
+  "f5568d9e5a145c4a",
+  "b0aec1555127b57c",
+  "13ac33f913fae5a1",
+  "e7a01661467d2026",
+  "428bad4bdb26a889",
+  "0ed52e15b68b707f",
+  "008f9863f1e875fa",
+  "026c46cac509d9d6",
+  "a8a983f8d9df77c7",
+  "277358b52ae0982a",
+  "cda0a66dac0384ba",
+  "61b84c390358cd04",
+  "6ed2a8d22767476e",
+  "6858374223fe8fe0",
+  "32038e3e1616bf0d"
  ]
 }
