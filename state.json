@@ -79,6 +79,16 @@
    "ts": "2026-12-13T14:15:44.540013+00:00",
    "verdict": "positive",
    "why": "Markets care because lower oil prices can reduce import costs for countries like India and help lower inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlSldqcWRXR1VWU0s3a3lKZEJBQnIwZHVGSHJibGxhTVNCTGlseXp2VklKRXRUbTNZWFdJTjgzaVhwX19zUG40bnRhM1E5ZVR2Ry02NFJjZ1d2UzRjQ2FOTU9DM085VklLTkE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Daijiworld)",
+   "title": "India's imports of crude oil from Russia dropped by 18 percent in November.",
+   "ts": "2026-12-13T14:45:45.165392+00:00",
+   "verdict": "mixed",
+   "why": "Markets track oil supply changes because they can influence the country's import bills and energy costs."
   }
  ],
  "events": [
@@ -5672,6 +5682,58 @@
    "ts": "2026-12-13T14:14:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "45110478ef97485a",
+   "impact": 5,
+   "line": "India's imports of crude oil from Russia dropped by 18 percent in November.",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlSldqcWRXR1VWU0s3a3lKZEJBQnIwZHVGSHJibGxhTVNCTGlseXp2VklKRXRUbTNZWFdJTjgzaVhwX19zUG40bnRhM1E5ZVR2Ry02NFJjZ1d2UzRjQ2FOTU9DM085VklLTkE?oc=5",
+   "norm": "india s russian crude oil imports fall 18 in november report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude imports from Russia may alter sourcing costs for oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Daijiworld"
+   ],
+   "title": "India's Russian crude oil imports fall 18% in November: Report - Daijiworld",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T14:35:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "379679c68a07e007",
+   "impact": 3,
+   "line": "About 1 million litres of Scotch whisky were released in India after a tariff dispute was resolved.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16OEt4elRrTFhTRG9CLXhrTTFidVBmMHJ5SVVseXFRTGZYak03djdYMHE1N2k0cjduR2hKTkNROXB6SmFMVWRyLW9uQmlXSzVab0tpNThaVS1CU1BYQ2JULTNwdjlWSGdPX3FNc2lnV3RSOUN4QWNrb1VFUzJ2QQ?oc=5",
+   "norm": "uk says around 1 million litres of scotch whisky released after india tariff dispute",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Release of imported beverages points to smoother consumer goods trade.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Yahoo Finance UK",
+   "topic": "UK India trade",
+   "ts": "2026-12-13T14:28:11+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5752,12 +5814,6 @@
   }
  ],
  "seen": [
-  "3329e96a090616f1",
-  "ce0dcba9f3fad997",
-  "00106c9fdaf930d5",
-  "cd473b0559dd69e3",
-  "2de8c4892a53053b",
-  "9424bd349a72a033",
   "e0963f68e5f48ac9",
   "3548174d21a356c9",
   "752dbb3f461bfabd",
@@ -9751,6 +9807,12 @@
   "ee1b8817d4f7192b",
   "ed4ace73eb57cde1",
   "35e9a061d99589b8",
-  "e73dbe587c8984cc"
+  "e73dbe587c8984cc",
+  "b167635f0feb4a07",
+  "e1c23ae2cdf072e9",
+  "dd885566e34eda29",
+  "b62f7dba8e554048",
+  "45110478ef97485a",
+  "379679c68a07e007"
  ]
 }
