@@ -189,6 +189,16 @@
    "ts": "2026-12-13T21:01:11.635833+00:00",
    "verdict": "negative",
    "why": "Markets care because heavy taxes on exports can hurt the revenues of Indian companies selling to the US, affecting overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2Fld09GSHFzRXU1TDFneGJYNlZMQVoxXzJsdWEwbXh4eDdOX2VLOUVsb0RLZGRaQzFuakhVMFY3R0ppUlBIVFJIU25qNF9ramlDSXQ0MVhiX0pTZFFxX3g5WTJsV2hjRWhhcEgwNVRKTlkySWc0Wml4OVFmaDNybk1ZVWNpemZzRXNKa180dVhsbC1MX3BpeG1pVzJ0RS1JWDd2WVU1MmEwVHlyd3BzSXJvNUYtcWxxcWtDeDBYQ3ZJLXZISHM0bnlBbHNXbTcxdmfSAdcBQVVfeXFMTmUtYWlxNXc0ZlJoMzBzdDlyb1RnQkE5WVlSRXVqUXl6ZEJHMkZyRXVXX3NCODhWaE9CTElkOWctcm01MGU4R0htQndQMzYtUVFFck5TbHpqSWJ6NTRaRHk0TVVIOUdUNy0tYUdOWUNfbmk0clVWTUFvS0U5STZDaTBqMHpxaUF1ZUZldXFWV0t3SHphM05yVlF5RjJMbmdsSzRpcFJlUkhTaTlVd0x0akJ5VjVOamlTQXh5RDRaWG4xSFk3anZMV0hJelNkWUU1QXNMSGZRZlk?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "India has received duty relief through tariff quotas for steel exports or imports.",
+   "ts": "2026-12-13T21:45:43.134044+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in steel duties affect the profit margins of metal companies and raw material costs for manufacturing."
   }
  ],
  "events": [
@@ -6751,6 +6761,32 @@
    "ts": "2026-12-13T20:55:15+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "6bb378ad945946ea",
+   "impact": 5,
+   "line": "India has received duty relief through tariff quotas for steel exports or imports.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2Fld09GSHFzRXU1TDFneGJYNlZMQVoxXzJsdWEwbXh4eDdOX2VLOUVsb0RLZGRaQzFuakhVMFY3R0ppUlBIVFJIU25qNF9ramlDSXQ0MVhiX0pTZFFxX3g5WTJsV2hjRWhhcEgwNVRKTlkySWc0Wml4OVFmaDNybk1ZVWNpemZzRXNKa180dVhsbC1MX3BpeG1pVzJ0RS1JWDd2WVU1MmEwVHlyd3BzSXJvNUYtcWxxcWtDeDBYQ3ZJLXZISHM0bnlBbHNXbTcxdmfSAdcBQVVfeXFMTmUtYWlxNXc0ZlJoMzBzdDlyb1RnQkE5WVlSRXVqUXl6ZEJHMkZyRXVXX3NCODhWaE9CTElkOWctcm01MGU4R0htQndQMzYtUVFFck5TbHpqSWJ6NTRaRHk0TVVIOUdUNy0tYUdOWUNfbmk0clVWTUFvS0U5STZDaTBqMHpxaUF1ZUZldXFWV0t3SHphM05yVlF5RjJMbmdsSzRpcFJlUkhTaTlVd0x0akJ5VjVOamlTQXh5RDRaWG4xSFk3anZMV0hJelNkWUU1QXNMSGZRZlk?oc=5",
+   "norm": "india gets duty relief via tariff quotas for steel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Duty relief on steel generally supports the sector.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "India gets duty relief via tariff quotas for steel - The Times of India",
+   "topic": "Steel tariff quotas",
+   "ts": "2026-12-13T21:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6842,14 +6878,6 @@
   }
  ],
  "seen": [
-  "903bf69a00e1aab8",
-  "7086867b81618497",
-  "29590c54bcdbdeca",
-  "fc5a02c5fcec6b44",
-  "2e6af7c5e28926f2",
-  "22e23ed9a3a1ffbe",
-  "68f96574488d7a78",
-  "2f8d0301a1e9cbcb",
   "64f143b5d533b5de",
   "58f13fa7a8f7d274",
   "1404ca8dc15bcafe",
@@ -10841,6 +10869,14 @@
   "f0ec5979cf1949b1",
   "60138021628e9207",
   "7df9570e8d923f36",
-  "0ba1e2ae0e34026f"
+  "0ba1e2ae0e34026f",
+  "d2cb410bc5d917be",
+  "68d3afd92954e895",
+  "ca5934eb2425da88",
+  "633ae082daa5d75c",
+  "c2e7d55e13469a7e",
+  "9e9239b344a601c7",
+  "eb48035cdbedac31",
+  "6bb378ad945946ea"
  ]
 }
