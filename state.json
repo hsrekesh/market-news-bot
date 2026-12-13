@@ -219,6 +219,16 @@
    "ts": "2026-12-13T22:01:15.630937+00:00",
    "verdict": "negative",
    "why": "The US is a major trading partner, so a 25% tariff could hurt Indian export revenues and business earnings. Markets worry that trade barriers could weigh on economic growth and foreign currency inflows."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVV9ydURjVXFpSTZ5QnN0VXhiSjdsZXkzV25LcFpmdUxCUF9KS1J2dkM4UE5WM25mT1p1Z25RbVprenhJa2JDcGpRRV8xMWZ4MTRjdUFNSUxvX0tzZWItUzl5Tk5IbUVNNGdOR2JRZ3lNbU1tZXZYZjkyajB2TElzblRKUE5fT3F4T0p3VHlZVmFRck9PRDR4bDE4d084ZzF2cHFHM0tVQUZ5blhPR09uemtKbDFGbHNXOVFfWk5temxlTkMtd2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com)",
+   "title": "A potential global shortage of oil tankers raises questions about future crude oil production.",
+   "ts": "2026-12-13T22:15:41.248764+00:00",
+   "verdict": "mixed",
+   "why": "Energy markets care because any restriction in oil transport or production can push up crude prices, affecting import-dependent nations like India."
   }
  ],
  "events": [
@@ -6858,6 +6868,58 @@
    "ts": "2026-12-13T21:56:25+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0da0efcc0d75fee7",
+   "impact": 5,
+   "line": "A potential global shortage of oil tankers raises questions about future crude oil production.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVV9ydURjVXFpSTZ5QnN0VXhiSjdsZXkzV25LcFpmdUxCUF9KS1J2dkM4UE5WM25mT1p1Z25RbVprenhJa2JDcGpRRV8xMWZ4MTRjdUFNSUxvX0tzZWItUzl5Tk5IbUVNNGdOR2JRZ3lNbU1tZXZYZjkyajB2TElzblRKUE5fT3F4T0p3VHlZVmFRck9PRDR4bDE4d084ZzF2cHFHM0tVQUZ5blhPR09uemtKbDFGbHNXOVFfWk5temxlTkMtd2c?oc=5",
+   "norm": "will a global tanker shortage eventually constrain crude oil production",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Transport constraints could impact oil production and shipping costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Investing.com"
+   ],
+   "title": "Will a global tanker shortage eventually constrain crude oil production? - Investing.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T21:50:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8ff3fa6b2e0982ee",
+   "impact": 4,
+   "line": "Iraq has announced it will remain a member of OPEC despite a deadlock in oil quota discussions.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5OGpEaERrRzIzZGpzRk5JRWc3akVWTFM3Mkp3bWhqZjhBR3BZbzBNd0RhcEVtUGw5UjJEcHRkMEtlM21JMjR2aUlmZ0l0NE03WFFPdUpfcmJmWGxJNVNvX0J2elk?oc=5",
+   "norm": "despite deadlock in oil quota talks iraq says we won t leave opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Ongoing quota talks and OPEC stability directly impact oil companies and energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "아시아경제"
+   ],
+   "title": "Despite Deadlock in Oil Quota Talks, Iraq Says \"We Won't Leave OPEC\" - 아시아경제",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T21:43:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -6867,7 +6929,6 @@
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
  "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
-  "0da0efcc0d75fee7": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
  },
@@ -6950,17 +7011,6 @@
   }
  ],
  "seen": [
-  "86820ff368a7d751",
-  "5748b024ae50b95d",
-  "4b69811fd8d66c3a",
-  "cfd6d1409d0a92d4",
-  "3ecda5460d8ce323",
-  "80a7b9efb81bcc1e",
-  "6952d05e0459fc64",
-  "f0a435d5e54198ce",
-  "682309cc3847c1b6",
-  "842ceed0cbcb99b7",
-  "1d399d3d6b2d9f0e",
   "8bab71baf9943f52",
   "f46d3fae5acec25f",
   "48022ef8b2717b13",
@@ -10949,6 +10999,17 @@
   "1b8928f8c58c25e0",
   "5b7d3c3c20eb138e",
   "7f643de806aa3b97",
-  "151a55e049c501dd"
+  "151a55e049c501dd",
+  "529372651973f601",
+  "207e1f55629061b1",
+  "a69607fe77d80f6e",
+  "40c55857dd8c16c8",
+  "367444360c8533b0",
+  "0da0efcc0d75fee7",
+  "8ff3fa6b2e0982ee",
+  "56245a7b9030dc82",
+  "62e10f9813c5bd9c",
+  "75e0696cd5649189",
+  "97d30cfbd3762fdb"
  ]
 }
