@@ -5927,6 +5927,32 @@
    "ts": "2026-12-13T13:51:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c181fb0acc1cf7f4",
+   "impact": 3,
+   "line": "Nigeria successfully met its oil production quota set by OPEC for the seventh month in a row.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNU9VN1pEeTJla256c1B5OEhxWjY3WGhJNzNYVmQ0YVY5ek0wUERPdkYtbE9FYXNJRmtma1l1MENGMTk5UHJkb1liaTBBRHp4V3FTSEFPajV0enJINmFiZmpqOUVvSlBsai1lT290ZFpkY3pyYmhkWFl3Z2xXemw3OU9OSlhRdWtDUXhRUm5LOA?oc=5",
+   "norm": "nigeria meets opec quota for seventh consecutive month",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady global oil supply influences crude prices and energy company operations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Nigerian NewsDirect"
+   ],
+   "title": "Nigeria meets OPEC quota for seventh consecutive month - Nigerian NewsDirect",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T16:03:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -5934,7 +5960,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
- "last_risk_check": "2026-12-13T15:01:22.126080+00:00",
+ "last_risk_check": "2026-12-13T16:15:48.328198+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
@@ -6007,19 +6033,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T15:01:22.126080+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T16:15:48.328198+00:00"
   }
  ],
  "seen": [
-  "9c830684cc054964",
-  "de818cc1f78a4269",
-  "b23fbbde75d4377c",
-  "ad9092e4abcfe7ec",
-  "03569006fbdc35f1",
-  "56e12bb267aed531",
-  "f7bb65a208ec75fe",
-  "ea49385a16b388b8",
-  "0eac00ab7d41902e",
-  "e16c20d79727d6f9",
   "4b3430594822c1fb",
   "de44928a547b4935",
   "50366fb8daea64f5",
@@ -10009,6 +10029,16 @@
   "61b84c390358cd04",
   "6ed2a8d22767476e",
   "6858374223fe8fe0",
-  "32038e3e1616bf0d"
+  "32038e3e1616bf0d",
+  "e37e04a8c32896ca",
+  "1c8c1c9cd79fde83",
+  "7c9cf76c36fd450b",
+  "50e0c6058651e1a7",
+  "a6909845b8f6f664",
+  "2621299a926a308b",
+  "efa75667b8fe8325",
+  "da72666074064678",
+  "d9baf23d8d363709",
+  "c181fb0acc1cf7f4"
  ]
 }
