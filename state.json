@@ -29,6 +29,26 @@
    "ts": "2026-12-13T03:15:45.498829+00:00",
    "verdict": "positive",
    "why": "Cheaper crude oil lowers overall inflation and production costs, which is positive for the economy and energy sector."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjhEUWFGcUJmNUZIeXVibGtsemo0RTNfekhUWE9GZHpCbXc5QkF5a1d5NThuV2tWaEpua1JCT2NROE1KclY5Z2UyQVlKdUo3Z2t6c1JFV2JlRTlldmZCVmdXRXEyalBJcnA0bU02Q20weHE5VGhvM3BzU1BZd0VSM1VaNHV3dDZxdmp1Y25mWWl1RUF5RURkSEZ0RWNoWlBoNjZyemQtRDkwWXY4eko1UHY3bW5HZ0JNZmVrTkpMMTZyQ1JaaUHSAcsBQVVfeXFMTkZsa08zbmtnY1N5ekFxZGxWcVBVRHZ1Q3RMMHNFbTRxN0VDT3N3dE5zTmlzMDlSVVhMVG5FVVhlNnhyR0V3RUEtckh0bW1lMU10cy1id0pFUS02ZFpKbG5CeXBubjBualpSQkF3NlFtVmQtY1hwd2stSW1IbDB5eWpDcDRRcGduZVMzel82QnJFWERuUlplNEdQSkJTeVJLR1NvSFE3WWpIV21jTFAtWWxONEpWVW1VZkRKYnRQOENkZDUxeWRBSlRZLUE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (India Today)",
+   "title": "Experts say that while an India-US trade deal is close, Trump tariffs have widened the trust deficit.",
+   "ts": "2026-12-13T03:31:08.498444+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because trade relations and tariffs directly influence international business, exports, and economic cooperation between India and the US."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODl3bUc2QkdrT0Q4Zzg2TnJPcmZpWUNfWlQ2Q3c4bGtKWXU4T2U2eFNjdG9WRmxPSHVvU0NWeVgwT2laWkU2WFYwZEVzY3JhRGoyTE4xWEpUZmp5NU9abVdjYTl0Tnd1ZGhuZ1d1eWgyeXczbU1QSkkxUEdPaWRndUZGdFhpZE1iNkkwcmctVk93Tnh6N1BHUjhZenJWSDQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Vietnam.vn)",
+   "title": "Major global central banks might tighten money policies in 2027.",
+   "ts": "2026-12-13T03:31:08.498444+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets care because shifts in global interest rates influence where international money flows, affecting currency values and borrowing costs worldwide."
   }
  ],
  "events": [
@@ -3113,7 +3133,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "Fox News"
+    "Fox News",
+    "Social News XYZ"
    ],
    "title": "Trump says Federal Reserve is 'absolutely killing the market' - Fox News",
    "topic": "US Federal Reserve",
@@ -3494,7 +3515,9 @@
     "www.marketscreener.com",
     "Investing.com",
     "The Lufkin Daily News",
-    "Yahoo! Finance Canada"
+    "Yahoo! Finance Canada",
+    "The Business Standard",
+    "Merced Sun-Star"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -3853,6 +3876,52 @@
    "ts": "2026-12-13T03:08:27+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "60eb9cfc87b4ce1f",
+   "impact": 5,
+   "line": "Experts say that while an India-US trade deal is close, Trump tariffs have widened the trust deficit.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjhEUWFGcUJmNUZIeXVibGtsemo0RTNfekhUWE9GZHpCbXc5QkF5a1d5NThuV2tWaEpua1JCT2NROE1KclY5Z2UyQVlKdUo3Z2t6c1JFV2JlRTlldmZCVmdXRXEyalBJcnA0bU02Q20weHE5VGhvM3BzU1BZd0VSM1VaNHV3dDZxdmp1Y25mWWl1RUF5RURkSEZ0RWNoWlBoNjZyemQtRDkwWXY4eko1UHY3bW5HZ0JNZmVrTkpMMTZyQ1JaaUHSAcsBQVVfeXFMTkZsa08zbmtnY1N5ekFxZGxWcVBVRHZ1Q3RMMHNFbTRxN0VDT3N3dE5zTmlzMDlSVVhMVG5FVVhlNnhyR0V3RUEtckh0bW1lMU10cy1id0pFUS02ZFpKbG5CeXBubjBualpSQkF3NlFtVmQtY1hwd2stSW1IbDB5eWpDcDRRcGduZVMzel82QnJFWERuUlplNEdQSkJTeVJLR1NvSFE3WWpIV21jTFAtWWxONEpWVW1VZkRKYnRQOENkZDUxeWRBSlRZLUE?oc=5",
+   "norm": "trade deal close but trump tariffs have widened india us trust deficit experts",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "India Today"
+   ],
+   "title": "Trade deal close, but Trump tariffs have widened India-US trust deficit: Experts - India Today",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-13T03:20:08+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "600894467dc7b718",
+   "impact": 5,
+   "line": "Major global central banks might tighten money policies in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODl3bUc2QkdrT0Q4Zzg2TnJPcmZpWUNfWlQ2Q3c4bGtKWXU4T2U2eFNjdG9WRmxPSHVvU0NWeVgwT2laWkU2WFYwZEVzY3JhRGoyTE4xWEpUZmp5NU9abVdjYTl0Tnd1ZGhuZ1d1eWgyeXczbU1QSkkxUEdPaWRndUZGdFhpZE1iNkkwcmctVk93Tnh6N1BHUjhZenJWSDQ?oc=5",
+   "norm": "major central banks face the prospect of tightening monetary policy in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global rate trends can influence domestic borrowing costs and foreign fund flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Major central banks face the prospect of tightening monetary policy in 2027. - Vietnam.vn",
+   "topic": "Global Central Banks",
+   "ts": "2026-12-13T02:53:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -3893,20 +3962,6 @@
   }
  ],
  "seen": [
-  "8d34dc33b056bb9c",
-  "f421ea6aa66b6a56",
-  "d1b9754e1559a7b3",
-  "65eb30703a183952",
-  "66a0ab994f84f2b8",
-  "5907ef2428bcde52",
-  "048423292c09cfeb",
-  "3e9bbd26f98f0b5f",
-  "3a1a5600ef97d986",
-  "bffaf425cf43195c",
-  "032931de31994f13",
-  "5151e68f40a192cc",
-  "ff6c8c6a41332991",
-  "18a0b7839681038f",
   "1fe63bdbe2eedd05",
   "8accce050a7ad7be",
   "401464451c450e23",
@@ -7892,6 +7947,20 @@
   "9fb0fd2feec8e3cd",
   "e77acf2aa8d617e3",
   "80c6238a7c1014c0",
-  "a763a16ebec589db"
+  "a763a16ebec589db",
+  "b0b383cb531770b8",
+  "797cd564d45321dd",
+  "05cfde776cae7d31",
+  "170cab4abfe6df54",
+  "3d9b976266bd0f9c",
+  "efad1560a1638872",
+  "e4dc9b2096d428ae",
+  "18f6fffaa3ede6ce",
+  "12f34d41ae56efb1",
+  "60eb9cfc87b4ce1f",
+  "8e560a069dbccbdc",
+  "b7e3afa048e8e0a5",
+  "600894467dc7b718",
+  "bb5eef6cdd536d3d"
  ]
 }
