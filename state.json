@@ -199,6 +199,26 @@
    "ts": "2026-12-13T21:45:43.134044+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in steel duties affect the profit margins of metal companies and raw material costs for manufacturing."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "A State Bank of India report says crude oil prices could drop to $70 a barrel in 2027.",
+   "ts": "2026-12-13T22:01:15.630937+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce import costs and inflation pressures for an oil-importing country like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJlX2h6X204Zk5VRUtQXzZVMjc4MjRycVhSUUlubVliUkVnUU9RRURRNkFGdVlaSUZqZkczeVBSaVF1TWg1YzlwM0tsUlVna2JVaFZJZU14RS1jbVM4OEtCX2ZZaUo0bjV6SWNFSWtqaWhtODJRbkRwb2RLWXB2djQ0T3BaNzFweU5INFZtdw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "The US is planning tariffs of up to 25% on goods from India and Brazil.",
+   "ts": "2026-12-13T22:01:15.630937+00:00",
+   "verdict": "negative",
+   "why": "The US is a major trading partner, so a 25% tariff could hurt Indian export revenues and business earnings. Markets worry that trade barriers could weigh on economic growth and foreign currency inflows."
   }
  ],
  "events": [
@@ -6787,6 +6807,57 @@
    "ts": "2026-12-13T21:38:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b2ac5fdb30c5502d",
+   "impact": 6,
+   "line": "A State Bank of India report says crude oil prices could drop to $70 a barrel in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5",
+   "norm": "crude oil prices may fall to 70 barrel in 2027 as external conditions improve sbi report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower oil prices affect oil exploration companies and refiners differently.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can support transport and vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Crude oil prices may fall to $70/barrel in 2027 as external conditions improve: SBI Report - DD News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T19:07:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "151a55e049c501dd",
+   "impact": 6,
+   "line": "The US is planning tariffs of up to 25% on goods from India and Brazil.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJlX2h6X204Zk5VRUtQXzZVMjc4MjRycVhSUUlubVliUkVnUU9RRURRNkFGdVlaSUZqZkczeVBSaVF1TWg1YzlwM0tsUlVna2JVaFZJZU14RS1jbVM4OEtCX2ZZaUo0bjV6SWNFSWtqaWhtODJRbkRwb2RLWXB2djQ0T3BaNzFweU5INFZtdw?oc=5",
+   "norm": "india and brazil see us tariff rates up to 25 in plans",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "India and Brazil See US Tariff Rates Up to 25% in Plans - Multibagg AI",
+   "topic": "US Tariff Plans",
+   "ts": "2026-12-13T21:56:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -6796,6 +6867,7 @@
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
  "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
+  "0da0efcc0d75fee7": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
  },
@@ -6878,13 +6950,6 @@
   }
  ],
  "seen": [
-  "64f143b5d533b5de",
-  "58f13fa7a8f7d274",
-  "1404ca8dc15bcafe",
-  "5ab78bc77e46bf68",
-  "bd564097627c84b6",
-  "a165e60052780922",
-  "0f23ad05d68750ef",
   "86820ff368a7d751",
   "5748b024ae50b95d",
   "4b69811fd8d66c3a",
@@ -10877,6 +10942,13 @@
   "c2e7d55e13469a7e",
   "9e9239b344a601c7",
   "eb48035cdbedac31",
-  "6bb378ad945946ea"
+  "6bb378ad945946ea",
+  "ae5b5b28bb8cf087",
+  "b7e7487b64de9baf",
+  "b2ac5fdb30c5502d",
+  "1b8928f8c58c25e0",
+  "5b7d3c3c20eb138e",
+  "7f643de806aa3b97",
+  "151a55e049c501dd"
  ]
 }
