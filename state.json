@@ -5700,7 +5700,8 @@
    "sources": [
     "Yahoo Finance UK",
     "Reuters",
-    "The Economic Times"
+    "The Economic Times",
+    "Devdiscourse"
    ],
    "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Yahoo Finance UK",
    "topic": "UK India trade",
@@ -5953,6 +5954,37 @@
    "ts": "2026-12-13T16:03:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "36a724d5cdae3558",
+   "impact": 3,
+   "line": "Iraq has stated it will not leave OPEC and is asking for a higher oil output limit.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1k4eUdvTDVHNzBzUW9kR0t6SG1QVENfQWNTbk04WEwwcFNQNFNpcE9uV19NZWJEemk2MnpzcWJWQ2FrR0tPRFN3WXd6TkEzbW5vMkl4NVBleWw3TTBnWXcxc09UaXdQVEt3R2ZvYTVSSzBoVU5sV1UzcnlxLV9vbmc1c0lqUXI4Qzc0NFh3?oc=5",
+   "norm": "iraq rules out opec exit seeks higher production quota",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher supply could pressure crude prices, affecting oil producers and refiners differently",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable fuel prices support vehicle usage and buyer sentiment",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Egypt Oil & Gas"
+   ],
+   "title": "Iraq Rules Out OPEC Exit, Seeks Higher Production Quota - Egypt Oil & Gas",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T16:17:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6040,10 +6072,6 @@
   }
  ],
  "seen": [
-  "4b3430594822c1fb",
-  "de44928a547b4935",
-  "50366fb8daea64f5",
-  "f46ccebfdb4b21e2",
   "7db67b2b8429c23a",
   "71f561cde3cbaf13",
   "51adadef5d154cd8",
@@ -10039,6 +10067,10 @@
   "efa75667b8fe8325",
   "da72666074064678",
   "d9baf23d8d363709",
-  "c181fb0acc1cf7f4"
+  "c181fb0acc1cf7f4",
+  "20033ac31c469f9f",
+  "50165347a39faf81",
+  "36a724d5cdae3558",
+  "7a412db183d382f4"
  ]
 }
