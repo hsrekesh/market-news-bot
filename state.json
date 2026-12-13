@@ -5812,7 +5812,8 @@
     "Yahoo Finance UK",
     "Reuters",
     "The Economic Times",
-    "Devdiscourse"
+    "Devdiscourse",
+    "Firstpost"
    ],
    "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Yahoo Finance UK",
    "topic": "UK India trade",
@@ -6508,7 +6509,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Bangladesh Sangbad Sangstha (BSS)"
+    "Bangladesh Sangbad Sangstha (BSS)",
+    "Vanguard News"
    ],
    "title": "Iraq says not planning to quit OPEC - Bangladesh Sangbad Sangstha (BSS)",
    "topic": "Crude oil supply",
@@ -6619,6 +6621,42 @@
    "ts": "2026-12-13T19:03:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "73f2a331da0b6289",
+   "impact": 3,
+   "line": "Iraq is holding talks with OPEC to increase its crude oil production.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2hlLWQ5SGZhSjc1Y3FrMUMwSFY2aHhuTXdzdjQtbklMRFlXdWF6U2Q4aWVpc0dFMGZkNTIwNVFuM0VleXVpLVI2bHZoQlQydV9EUUNWNGU3d2Nld0QwZUpDVUZHck9XRUtoQmlZdXZ4SHlueFQ2R2Rxa083OHkxRlJQR1Awa1ZfZW9PY2JldGZHQQ?oc=5",
+   "norm": "iraq continues discussions with opec to raise oil output",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher production can soften crude prices, impacting oil refiners and producers differently.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper fuel can encourage more vehicle usage and car sales.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower transport and packaging costs help protect company profits.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "IraqiNews"
+   ],
+   "title": "Iraq continues discussions with OPEC to raise oil output - IraqiNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T19:15:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6710,16 +6748,6 @@
   }
  ],
  "seen": [
-  "2ea57c936a5872c6",
-  "70e6fb4cdf729e91",
-  "9cfffbf42578d1e5",
-  "436b493e09c0ba78",
-  "5b852144fc822476",
-  "89038e9a2fcebd05",
-  "31557d9083a848bd",
-  "b65de490b003a247",
-  "eefb916bc2c0427e",
-  "70c7e5ec3c6b14b0",
   "586fa15eacf5c939",
   "e8cf05a2079bd0fe",
   "fadc4784f800b58f",
@@ -10709,6 +10737,16 @@
   "4de5ee3c51eca879",
   "5b342361207cc496",
   "26d2203eeba949ee",
-  "4f65120f5c9d1279"
+  "4f65120f5c9d1279",
+  "ba3e70fe6f75a842",
+  "be49d334509fb563",
+  "0f4da1b80d01d7e5",
+  "130b8a21c3cf0b2a",
+  "b993cc7d952f79eb",
+  "73f2a331da0b6289",
+  "6982bd670fa4a2f0",
+  "58a9e16dc5f829a1",
+  "950da6fe9f16fd08",
+  "c07198f4f380e1ec"
  ]
 }
