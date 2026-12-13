@@ -89,6 +89,16 @@
    "ts": "2026-12-13T17:15:43.230163+00:00",
    "verdict": "mixed",
    "why": "Changes in global monetary policies can influence foreign investments and overall borrowing costs in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXRNUFN2UnI3Y2l6T09EeDVtbXBoUlRqbUwwdk9sNjAxazJiS01XLVBoTktoYzZTOUNmb0tiRlIyOTlpR0hZV25VLW9vc1Z0N0JSdUNJRGpoMllXQWt4ZDNzeURZX3VwYjFvREdmekZ2Ul9vRXFHQlp3aC1kM3YwUVNNZ3kyOU5FT1FkdEJHRVp5Tnc2SXRUcS1lcnZHdFg3WjZmVHdrZURTUE9xc1VCcnZpUUxzVUx2TkRyenRHYVVQNXZmYlJjTF81Q1NfUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Global crude oil prices have fallen due to technical market patterns.",
+   "ts": "2026-12-13T17:31:01.326086+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil, so cheaper oil can reduce import bills and help stabilize the economy."
   }
  ],
  "events": [
@@ -6120,6 +6130,32 @@
    "ts": "2026-12-13T15:50:57+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c3a37129f2dcc07d",
+   "impact": 5,
+   "line": "Global crude oil prices have fallen due to technical market patterns.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXRNUFN2UnI3Y2l6T09EeDVtbXBoUlRqbUwwdk9sNjAxazJiS01XLVBoTktoYzZTOUNmb0tiRlIyOTlpR0hZV25VLW9vc1Z0N0JSdUNJRGpoMllXQWt4ZDNzeURZX3VwYjFvREdmekZ2Ul9vRXFHQlp3aC1kM3YwUVNNZ3kyOU5FT1FkdEJHRVp5Tnc2SXRUcS1lcnZHdFg3WjZmVHdrZURTUE9xc1VCcnZpUUxzVUx2TkRyenRHYVVQNXZmYlJjTF81Q1NfUQ?oc=5",
+   "norm": "crude oil slides as a rare chart pattern signals a possible drop below 50",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-13T17:15:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6127,7 +6163,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
- "last_risk_check": "2026-12-13T16:15:48.328198+00:00",
+ "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1
@@ -6204,14 +6240,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T16:15:48.328198+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T17:31:01.326086+00:00"
   }
  ],
  "seen": [
-  "be15b2b3a1b157e3",
-  "f3fd187101d572da",
-  "0bbeb40d14c48299",
-  "bd4a2cd2db773a7c",
-  "c318a7e587a8aa13",
   "6aa2ba52404e216a",
   "e463a83ef765f328",
   "d1a17b9135e4ff63",
@@ -10206,6 +10241,11 @@
   "c2332cb2611baee7",
   "8d93e10517b4f56a",
   "0814f19efa4b9c9a",
-  "bc5174c8f5f9471d"
+  "bc5174c8f5f9471d",
+  "401951191decbed9",
+  "279924439e02ccb6",
+  "2d67f58efd7c38ab",
+  "83e192e4fdccb21a",
+  "c3a37129f2dcc07d"
  ]
 }
