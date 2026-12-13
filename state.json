@@ -59,6 +59,26 @@
    "ts": "2026-12-13T07:15:47.695668+00:00",
    "verdict": "positive",
    "why": "Lower oil prices help reduce import bills and can ease inflation pressures in energy-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeThPYURyR3d0S2tjNE83TjJESGQ1d1ZxdnVUdUxEdzVucUlZSU1qWVhmdF83bW54QlZJRG1xY1RWWk9fcENEakdpbE5OUGt1MjNCcWdQU1dGSS0zU0Nub3VadjlwYWNadGw3a3NfRTdMYmM1MlNfSUp3RmZucGdBTVRLNmVIbWRJZ3dFalJxLVUxcXlGNENWZW8tYlpaSjRWbWR5QWxWWmNqM1BMM3RsNzNvbUhmM3hTZjY5YnpzMHdaYlF3dGFmTGlqeDlCZXB3NWk0ZWt1YjfSAd4BQVVfeXFMUEwzU2xLbkh1TzFvUF9KamhTZWhBaWNoLWVoVWRZV3lGd3R4RjVVY2lhWi10c1JZb213dG40RmRnb1EzWlBGUkp0b2dYTXRjM1RhTXFoTWE3dnNiWVhlTHROR2x0SW93aHNScnFFMjNhblk5Yl95a1BEcFJocE55S2x0NENQUW9IbVJOQmVCVkhqYndXVGgtTlh0eU9nMkt6VnZRaDktY2NGd2J1dlNhQmNEeHJ0NHQ2UzBocnNpVEZkaWpVVVBVeXptRDJVYkN4TmVZbGtXenE0bXphRG9n?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Times Now)",
+   "title": "Crude oil prices have dropped to their lowest level since August due to worries about demand.",
+   "ts": "2026-12-13T07:31:08.055092+00:00",
+   "verdict": "positive",
+   "why": "Oil prices affect import costs and inflation, which matter to the broader economy and markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHVSTmZ4UUpSM1NoUXZINmY1WFJXWU9aM0ZxZzlteVo3TDgtLXdnckxneVZWN1UtXzlsMEF0OVdHSER3ZFlkaHBUaE5sZEMzZ0JhVDJzNkJoNFE5Sy16ekhvV0Y2SHRqZnVoZWl0aUphcGdKcTYxYUNZbktSeXFWeW04NnBVd05NNTJLQTZjc2F4WTk1VE4zcDFXcHdGQXM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "Global oil prices dropped to their lowest level since August due to growing worries about demand.",
+   "ts": "2026-12-13T07:31:08.055092+00:00",
+   "verdict": "positive",
+   "why": "Oil prices influence the cost of energy imports and inflation globally, which matters to the broader economy."
   }
  ],
  "events": [
@@ -4502,6 +4522,84 @@
    "ts": "2026-12-13T06:59:04+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "44ea6c56219c9ff9",
+   "impact": 5,
+   "line": "Crude oil prices have dropped to their lowest level since August due to worries about demand.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeThPYURyR3d0S2tjNE83TjJESGQ1d1ZxdnVUdUxEdzVucUlZSU1qWVhmdF83bW54QlZJRG1xY1RWWk9fcENEakdpbE5OUGt1MjNCcWdQU1dGSS0zU0Nub3VadjlwYWNadGw3a3NfRTdMYmM1MlNfSUp3RmZucGdBTVRLNmVIbWRJZ3dFalJxLVUxcXlGNENWZW8tYlpaSjRWbWR5QWxWWmNqM1BMM3RsNzNvbUhmM3hTZjY5YnpzMHdaYlF3dGFmTGlqeDlCZXB3NWk0ZWt1YjfSAd4BQVVfeXFMUEwzU2xLbkh1TzFvUF9KamhTZWhBaWNoLWVoVWRZV3lGd3R4RjVVY2lhWi10c1JZb213dG40RmRnb1EzWlBGUkp0b2dYTXRjM1RhTXFoTWE3dnNiWVhlTHROR2x0SW93aHNScnFFMjNhblk5Yl95a1BEcFJocE55S2x0NENQUW9IbVJOQmVCVkhqYndXVGgtTlh0eU9nMkt6VnZRaDktY2NGd2J1dlNhQmNEeHJ0NHQ2UzBocnNpVEZkaWpVVVBVeXptRDJVYkN4TmVZbGtXenE0bXphRG9n?oc=5",
+   "norm": "crude oil prices fall to lowest level since august on demand concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Times Now"
+   ],
+   "title": "Crude Oil Prices Fall To Lowest Level Since August On Demand Concerns - Times Now",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-13T07:02:31+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a0efd067640f5a08",
+   "impact": 3,
+   "line": "US crude oil imports from Iraq have dropped to zero according to the EIA.",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rZ2xKbXFDUG9JSnBYX2hwZm9zUDYyejRqLU5FZ0tKTUNlRWp0QkhWQ0NFRlpvMGhMQTVmZEtvc2FzdXVaZmN2cDlhRmZUQ2VtYnBMbUtJbjlDTHE2RHZMSEZBWkpqdGhWNmNOVW9sLVkyMEEz?oc=5",
+   "norm": "shafaq news eia us crude oil imports from iraq drop to zero",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in global oil trade routes can affect overall energy market dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "شفق نيوز"
+   ],
+   "title": "Shafaq News..EIA: US crude oil imports from Iraq drop to zero - شفق نيوز",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T07:00:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fee940f391bac537",
+   "impact": 5,
+   "line": "Global oil prices dropped to their lowest level since August due to growing worries about demand.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHVSTmZ4UUpSM1NoUXZINmY1WFJXWU9aM0ZxZzlteVo3TDgtLXdnckxneVZWN1UtXzlsMEF0OVdHSER3ZFlkaHBUaE5sZEMzZ0JhVDJzNkJoNFE5Sy16ekhvV0Y2SHRqZnVoZWl0aUphcGdKcTYxYUNZbktSeXFWeW04NnBVd05NNTJLQTZjc2F4WTk1VE4zcDFXcHdGQXM?oc=5",
+   "norm": "oil prices fall to august low as demand fears grow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Oil prices fall to August low as demand fears grow - NewsBytes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T07:20:16+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -4558,20 +4656,6 @@
   }
  ],
  "seen": [
-  "fb3a56cee72f932c",
-  "72e18bbb910da168",
-  "e3ef39509eb92274",
-  "345d8b307ec9d8b1",
-  "286901a2889e564c",
-  "6178ddd40559bfef",
-  "a4a1a21811e64f26",
-  "da73e6c978d6c007",
-  "7e2c62b950dc2a5a",
-  "7f334fb30a284c36",
-  "6a811ce649880195",
-  "84ba84cdfabae4c5",
-  "1a41939c650e126c",
-  "7d9eccd393e34768",
   "6fcce51d768b943c",
   "c8300eca9da50208",
   "833ff2c292933b81",
@@ -8557,6 +8641,20 @@
   "17e610a80f5fe4c0",
   "cc2881053b365e92",
   "353a47fb12c1a7d8",
-  "c7074c93db0ac2fe"
+  "c7074c93db0ac2fe",
+  "aaaa458e662ede5a",
+  "18d2fd0e61e06878",
+  "6283b753c110062d",
+  "a1a4b9df4c3fc01b",
+  "9d1aedd38d43e82f",
+  "f552dcf9879310f5",
+  "b0ef6b3be37f3ec8",
+  "49c858f354a70e7a",
+  "50e0b195c95bdfc7",
+  "1280fc59d727b7be",
+  "c287c0681826611b",
+  "44ea6c56219c9ff9",
+  "a0efd067640f5a08",
+  "fee940f391bac537"
  ]
 }
