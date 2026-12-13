@@ -119,6 +119,16 @@
    "ts": "2026-12-13T10:15:46.323893+00:00",
    "verdict": "positive",
    "why": "Markets care because global interest rate changes and foreign money movements can affect the stability of Indian stock prices and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmw4bnJ4ck5JcHVkcjVHZnI2VTNnNkpRS1FpQm9HZVRNMlR5TFZwWHNfaEVuRUg4SWZxNHVXNlNDYXRKTmZCYi1POVpiajJiQmlack1Za19NV2JJTXZ6SFlUUGI3UmZsT3dudlY0OXA3WWYtZlI0NnprX0w4dldFbmFBbVFlRzZSWl9tcTNhT0lQUmFzMkhneS1TeHZHcGlCZHo4?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (India News Network)",
+   "title": "Canada and India have agreed to cut most taxes on goods traded between the two countries.",
+   "ts": "2026-12-13T10:31:04.820714+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lowering trade barriers can open new business opportunities and boost exports for companies."
   }
  ],
  "events": [
@@ -5168,6 +5178,26 @@
    "ts": "2026-12-13T10:01:35+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "84e6a87d3fcf2eb2",
+   "impact": 5,
+   "line": "Canada and India have agreed to cut most taxes on goods traded between the two countries.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmw4bnJ4ck5JcHVkcjVHZnI2VTNnNkpRS1FpQm9HZVRNMlR5TFZwWHNfaEVuRUg4SWZxNHVXNlNDYXRKTmZCYi1POVpiajJiQmlack1Za19NV2JJTXZ6SFlUUGI3UmZsT3dudlY0OXA3WWYtZlI0NnprX0w4dldFbmFBbVFlRzZSWl9tcTNhT0lQUmFzMkhneS1TeHZHcGlCZHo4?oc=5",
+   "norm": "canada and india agree to cut most bilateral tariffs in trade deal",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "India News Network"
+   ],
+   "title": "Canada and India agree to cut most bilateral tariffs in trade deal - India News Network",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T10:01:28+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5175,7 +5205,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T08:45:45.546417+00:00",
- "last_risk_check": "2026-12-13T09:31:03.890474+00:00",
+ "last_risk_check": "2026-12-13T10:31:04.820714+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -5229,20 +5259,13 @@
   {
    "score": 36,
    "ts": "2026-12-13T09:31:03.890474+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T10:31:04.820714+00:00"
   }
  ],
  "seen": [
-  "3b343c902e751716",
-  "ce4beb250799f6fd",
-  "7cae805095ca88d9",
-  "d8e271d1928993f7",
-  "341fc7a6187e8797",
-  "837bb472b834ccdf",
-  "3f264050f02f4227",
-  "2731daf5bd4b46b0",
-  "66340c557244a63d",
-  "e13326f7c5bb5ea9",
-  "2c2e981855a97487",
   "0699f83edee59fb2",
   "613a8eddb700acbd",
   "2a965e1a911fc2c2",
@@ -9231,6 +9254,17 @@
   "9e9565fb9fc97177",
   "c13920dec4e1906a",
   "73efa871d7b18e32",
-  "6942f7222c6c1543"
+  "6942f7222c6c1543",
+  "610438c1d7809177",
+  "00c9e9bb4181fae5",
+  "3a7155bf24bdd6eb",
+  "faa5a8681d4343c6",
+  "7f440420cebabfa2",
+  "98fe738b42dfa9fe",
+  "f6cadacd35d4c7ee",
+  "42e546995b039265",
+  "3e17cb028da71311",
+  "1b303bb9da62eb62",
+  "84e6a87d3fcf2eb2"
  ]
 }
