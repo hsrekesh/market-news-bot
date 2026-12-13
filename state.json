@@ -139,6 +139,16 @@
    "ts": "2026-12-13T10:45:50.000994+00:00",
    "verdict": "mixed",
    "why": "Markets care because inflation affects household budgets and interest rates, crude oil changes import costs, and foreign money movements drive stock prices up or down."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN3U5OWxtOHNnU2t3dExBeFpmdmFQVHR0dGVWbUF1eTFac3hnTmx3emlxTmh4SWRneGdMdFVicTE3MWpGM3ZCandCUEpkaUNXbk85R3ZZbmlSSERPUXkxa2NFbXI3MWYtV1gteG96cGdIWS03NjFLdUZnNlBhWWhsaVg3VktxWWZOczhlUGoya2w5Mzk3eWFxakJWeE9qOWVMMFZLT0tyQ0ZzeVIxb2h2M0IwdklJdHVnN0VVbThhcUZDc09sNVhMcVBBSE9CQVBYMmlKRWphYS1rRGJFa2FneE41YVRBem1US25aLWtSYXc2alF2MUZyMkwtZkdBU1BURWM1QUtGRzlHY2JaQVHSAZMCQVVfeXFMT1hzZTNfYkZDcHhBT0hlRk5DMUJmY2VsTF95b2dIRFMxMEJVMDlVMGJpZVIwOTdwSUpGS0tfMlVZeE9XRnp3REpibWxUNWdxcGNZT3hSa3ROeUpKbHo3ZnJVTUFFTDhnb3BPOXV6emJkRUhuUkZVQVU3TUM4ZnJzaHItYWtMMDBCcmdacUF6UFRHLXk0NjVPWm9GaWhoM1BfWi1DR2VlSlNEM2ludEZ3MmVoZEIwZ0R3a2FiRWpoMkFNRmthUVRwNVY5a01nLVMzQlU2SW14b1I2YlByelZ1US02dG9WNFF0eTVkdDB1UjVSczdyenJULUE3bEY5VlNwTzkxbjExNVpxYmxybzF0QWlURmM?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "An India-Canada trade deal could lower import taxes, benefiting Indian textiles and auto parts makers.",
+   "ts": "2026-12-13T11:01:19.241022+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade barriers can increase profits and export orders for Indian manufacturing sectors."
   }
  ],
  "events": [
@@ -5116,7 +5126,8 @@
    "sentiment": 0,
    "sources": [
     "ET BFSI",
-    "BusinessLine"
+    "BusinessLine",
+    "MillenniumPost"
    ],
    "title": "Stock markets to track inflation data, oil prices, trading activity of foreign investors: Analysts - ET BFSI",
    "topic": "Market tracking factors",
@@ -5228,13 +5239,40 @@
    ],
    "sentiment": 0,
    "sources": [
-    "The Hawk"
+    "The Hawk",
+    "Free Press Journal"
    ],
    "title": "Inflation data, crude oil prices, FII flows likely to drive stock market this week - The Hawk",
    "topic": "Market weekly drivers",
    "ts": "2026-12-13T10:36:33+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "b83462423703b876",
+   "impact": 5,
+   "line": "An India-Canada trade deal could lower import taxes, benefiting Indian textiles and auto parts makers.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN3U5OWxtOHNnU2t3dExBeFpmdmFQVHR0dGVWbUF1eTFac3hnTmx3emlxTmh4SWRneGdMdFVicTE3MWpGM3ZCandCUEpkaUNXbk85R3ZZbmlSSERPUXkxa2NFbXI3MWYtV1gteG96cGdIWS03NjFLdUZnNlBhWWhsaVg3VktxWWZOczhlUGoya2w5Mzk3eWFxakJWeE9qOWVMMFZLT0tyQ0ZzeVIxb2h2M0IwdklJdHVnN0VVbThhcUZDc09sNVhMcVBBSE9CQVBYMmlKRWphYS1rRGJFa2FneE41YVRBem1US25aLWtSYXc2alF2MUZyMkwtZkdBU1BURWM1QUtGRzlHY2JaQVHSAZMCQVVfeXFMT1hzZTNfYkZDcHhBT0hlRk5DMUJmY2VsTF95b2dIRFMxMEJVMDlVMGJpZVIwOTdwSUpGS0tfMlVZeE9XRnp3REpibWxUNWdxcGNZT3hSa3ROeUpKbHo3ZnJVTUFFTDhnb3BPOXV6emJkRUhuUkZVQVU3TUM4ZnJzaHItYWtMMDBCcmdacUF6UFRHLXk0NjVPWm9GaWhoM1BfWi1DR2VlSlNEM2ludEZ3MmVoZEIwZ0R3a2FiRWpoMkFNRmthUVRwNVY5a01nLVMzQlU2SW14b1I2YlByelZ1US02dG9WNFF0eTVkdDB1UjVSczdyenJULUE3bEY5VlNwTzkxbjExNVpxYmxybzF0QWlURmM?oc=5",
+   "norm": "india canada trade deal textiles auto components likely to gain most from tariff cuts says gtri",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Auto components expected to gain from tariff cuts.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI - The Times of India",
+   "topic": "India-Canada trade",
+   "ts": "2026-12-13T10:46:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5303,21 +5341,6 @@
   }
  ],
  "seen": [
-  "b0b9602549ab8527",
-  "462816e498d54626",
-  "3ad381f383eabea9",
-  "f0f834e443298db3",
-  "2b91d664340c5ef1",
-  "696225ef0776dd86",
-  "8e034e2f304adfdd",
-  "0f1edb171246abf3",
-  "3d60a1e77eae9b8b",
-  "6a4bcfe85c5e8929",
-  "d352a70fdb099d40",
-  "77d77ef4dc645eb6",
-  "9dcda40c3ad52eb3",
-  "dd668a9b92371940",
-  "b0ef9308a8e799c2",
   "0f562078a2c008d3",
   "eb19b0ad4709f132",
   "d1aa0c5f6f2cebc0",
@@ -9302,6 +9325,21 @@
   "06cce19b88c1ad76",
   "76247be0699218d9",
   "d6e0bb60b77fedb6",
-  "1944389f6ba7fac0"
+  "1944389f6ba7fac0",
+  "04489582d6a32bc2",
+  "0acafdf6c168bae7",
+  "d7da39d16558deaf",
+  "cc41cf21b9d93427",
+  "4d29ac1cf57362da",
+  "fa4ee3e0a1a6d73f",
+  "7c37433f6d45d02b",
+  "af331593b2af79b7",
+  "5a34b63f8dbb118d",
+  "6e885799c1ddf1f9",
+  "428ca86b359b9cc4",
+  "9029b17d6a6f67e5",
+  "6e790b19c2524e36",
+  "82125188aa10840a",
+  "b83462423703b876"
  ]
 }
