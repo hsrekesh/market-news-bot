@@ -389,6 +389,16 @@
    "ts": "2026-12-13T02:01:19.067365+00:00",
    "verdict": "positive",
    "why": "Markets care because lower taxes on exports can boost business for Indian companies selling abroad. This can increase their earnings and support economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVc3cnlXaXNXbzhqanJiYXdpMTFyQ0tEQlY4M05fZ3dMNTNzclhSaS03TlBUYW1idF9WbDBJVEw4R05yeWFlb2IxMldJM1lSSHg4UGJyY2tkSkJwM1lEYUl3bXBsMFJUSTR6U3hpVWVscF9QNDZYVkVPYmtjUUFISmw0MUM?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "New US trade taxes leave Indian sellers exposed while the broader market stays cushioned.",
+   "ts": "2026-12-13T02:15:46.272594+00:00",
+   "verdict": "negative",
+   "why": "Markets care because businesses that sell goods abroad bring money into the country and create jobs, so trade taxes can slow down their growth."
   }
  ],
  "events": [
@@ -4067,6 +4077,32 @@
    "ts": "2026-12-13T00:54:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "4bf58080cf1d6cb3",
+   "impact": 5,
+   "line": "New US trade taxes leave Indian sellers exposed while the broader market stays cushioned.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVc3cnlXaXNXbzhqanJiYXdpMTFyQ0tEQlY4M05fZ3dMNTNzclhSaS03TlBUYW1idF9WbDBJVEw4R05yeWFlb2IxMldJM1lSSHg4UGJyY2tkSkJwM1lEYUl3bXBsMFJUSTR6U3hpVWVscF9QNDZYVkVPYmtjUUFISmw0MUM?oc=5",
+   "norm": "us tariffs leave indian exporters exposed market cushioned",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Exporters face external pressure from new US trade taxes.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "US tariffs leave Indian exporters exposed, market cushioned - Multibagg AI",
+   "topic": "US trade tariffs",
+   "ts": "2026-12-13T02:00:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -4103,13 +4139,6 @@
   }
  ],
  "seen": [
-  "9ff2edfcd47d602c",
-  "4ba35ae17dd3094f",
-  "4d501b505c630cc3",
-  "817ab93a626e402e",
-  "4a898d0cd2098bcf",
-  "5f1db70ca5aff01a",
-  "b8e4794473edc698",
   "22224aeb4efe2be6",
   "f3db46d7d2783d76",
   "3656e36a516fe779",
@@ -8102,6 +8131,13 @@
   "af0123b1bf85ed03",
   "42c65c4af62d5cfa",
   "1355911451777281",
-  "b06748047a28cd78"
+  "b06748047a28cd78",
+  "f06be11332533e4c",
+  "cca0ab6c14020e97",
+  "53a445a6f9af5996",
+  "f215e1b100163266",
+  "a9b88bd6dca12a25",
+  "810a695b8507bdf4",
+  "4bf58080cf1d6cb3"
  ]
 }
