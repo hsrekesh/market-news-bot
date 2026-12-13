@@ -59,6 +59,26 @@
    "ts": "2026-12-13T13:31:01.158794+00:00",
    "verdict": "positive",
    "why": "A stronger rupee makes imports cheaper for the country, which helps control inflation and stabilizes the domestic economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlZRVURlYmZlcHFzSU80ODNkUjRqZkdDMFZRNS04ZExxMXpRYXR0WmxQNERWVl9zeHlHb0tqYzAwY1dkV1BYZU9vMkJsLXRmeHM2SUlCQnFYM1J1NUlXQzVHTE1wYXR2T1MzQkNVLXkwTkE3TkI3ZW9ScGNabWVub3hIZnlGRVlPWjdEeG9wRjl3M0IwWWFlNHNsajZSaWlWaEg0Q0lqTmdLbUxCV3JCcmZjZ2VEVEg4RERnM0lqcmNDUGNpV3pxVnQxaTl0N05qclFvbFBlY3NYRjBFVmkwWnN1VQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "SBI Research expects the Reserve Bank of India to keep the repo rate steady at 6 percent until March 2027.",
+   "ts": "2026-12-13T14:15:44.540013+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because steady interest rates provide predictability for bank lending and business planning. It removes the fear of sudden loan cost increases."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaGtzMjN1c2tMTWN4VUZhX293TGdjbWRMd1FMc3RPWi1PLUhZN0kzWUNtRWU4QnlDUTRQWFFSMWdYdTBVS1hLZk12UGY5eVAwVHBwWjdSUEcxMUU3aVRlcXBRWVo5OTJESDZTZHdsN1dvQ1Zodl9nVVRxU1dIWWJBYUhCZ3V4WVVIU25xYS1iOG1SM2xXVFl1U2QtcDJDQ3ZiR2gwUUdjamhKT1hkc2UtX3VHWWVESEdieWtTbkR6OTl2YXhnVXlNYldkaXVCcmdRZnVObTVMU2RaNDlUVzZSMWxKRjFOTElQbW1fcG41WmFKUTRUanJ5TE5rZndNTzViWDR2UzFidENZRjhCcW1pc9IBlgJBVV95cUxQYkhwb19hcFdrNUtwRURyelFXUWNzMGhKcTRhWHRjZVg0WUdOMVMxZ3hJUE5ReENyVFFyZFctZUtueFRSTTZ0ekpxMGVLTHZId1JHTHpybkwxWXR1bEpXYk1TUHpFaWRVY0lqOUdpalZ0UFJHQVQyVWZwZHRoM3FZVVkyMnBNN3hqY1FtZlBUM2hzaEVxVXNoeHozMlgwdVduSHExVE95VXhFaWk2RzlJSHNRdUIyS0lUclBkX19XcVdUMDVkQmJJeWtINmdLRHdqNl9BR3gxQldRS3p6U0NnY19NYkpzeERKMldOSTVhdjJqSlp3ekhBNFB3dWJfWjdnbGliakZXMS1vOXZCcmc2dmRWVjhOUQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "Crude oil prices may stay low because world supply is higher than demand.",
+   "ts": "2026-12-13T14:15:44.540013+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices can reduce import costs for countries like India and help lower inflation."
   }
  ],
  "events": [
@@ -5570,15 +5590,72 @@
    "ts": "2026-12-13T13:34:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fe5f277b52948f33",
+   "impact": 5,
+   "line": "SBI Research expects the Reserve Bank of India to keep the repo rate steady at 6 percent until March 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlZRVURlYmZlcHFzSU80ODNkUjRqZkdDMFZRNS04ZExxMXpRYXR0WmxQNERWVl9zeHlHb0tqYzAwY1dkV1BYZU9vMkJsLXRmeHM2SUlCQnFYM1J1NUlXQzVHTE1wYXR2T1MzQkNVLXkwTkE3TkI3ZW9ScGNabWVub3hIZnlGRVlPWjdEeG9wRjl3M0IwWWFlNHNsajZSaWlWaEg0Q0lqTmdLbUxCV3JCcmZjZ2VEVEg4RERnM0lqcmNDUGNpV3pxVnQxaTl0N05qclFvbFBlY3NYRjBFVmkwWnN1VQ?oc=5",
+   "norm": "sbi research expects no more rbi rate hikes in fy27 as repo rate remains at 6 until march 2027 rate outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Stable interest rates provide a predictable lending environment.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Steady borrowing costs can support home buyer demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "SBI Research Expects No More RBI Rate Hikes in FY27 as Repo Rate Remains at 6% Until March 2027 Rate Outlook - Kotak Neo",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-13T08:35:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6af9947ccf0912bb",
+   "impact": 5,
+   "line": "Crude oil prices may stay low because world supply is higher than demand.",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaGtzMjN1c2tMTWN4VUZhX293TGdjbWRMd1FMc3RPWi1PLUhZN0kzWUNtRWU4QnlDUTRQWFFSMWdYdTBVS1hLZk12UGY5eVAwVHBwWjdSUEcxMUU3aVRlcXBRWVo5OTJESDZTZHdsN1dvQ1Zodl9nVVRxU1dIWWJBYUhCZ3V4WVVIU25xYS1iOG1SM2xXVFl1U2QtcDJDQ3ZiR2gwUUdjamhKT1hkc2UtX3VHWWVESEdieWtTbkR6OTl2YXhnVXlNYldkaXVCcmdRZnVObTVMU2RaNDlUVzZSMWxKRjFOTElQbW1fcG41WmFKUTRUanJ5TE5rZndNTzViWDR2UzFidENZRjhCcW1pc9IBlgJBVV95cUxQYkhwb19hcFdrNUtwRURyelFXUWNzMGhKcTRhWHRjZVg0WUdOMVMxZ3hJUE5ReENyVFFyZFctZUtueFRSTTZ0ekpxMGVLTHZId1JHTHpybkwxWXR1bEpXYk1TUHpFaWRVY0lqOUdpalZ0UFJHQVQyVWZwZHRoM3FZVVkyMnBNN3hqY1FtZlBUM2hzaEVxVXNoeHozMlgwdVduSHExVE95VXhFaWk2RzlJSHNRdUIyS0lUclBkX19XcVdUMDVkQmJJeWtINmdLRHdqNl9BR3gxQldRS3p6U0NnY19NYkpzeERKMldOSTVhdjJqSlp3ekhBNFB3dWJfWjdnbGliakZXMS1vOXZCcmc2dmRWVjhOUQ?oc=5",
+   "norm": "crude oil prices may remain under pressure as supply surplus concerns outweigh geopolitical risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and producing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper oil can lower input and operating costs, benefiting vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Crude oil prices may remain under pressure as supply surplus concerns outweigh geopolitical risks - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T14:02:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T12:01:14.222115+00:00",
@@ -5655,13 +5732,6 @@
   }
  ],
  "seen": [
-  "4506d5c4bfbcfac1",
-  "70b43e6c3c8569fe",
-  "6f905e588e465c05",
-  "1bfe0cf003cf326c",
-  "be5f6870450ad95e",
-  "7c6fbc2b84c176b9",
-  "734ae94379f37916",
   "cd922b655ff71ba6",
   "b2e2e0ecc28136d0",
   "4f81137806fa597f",
@@ -9654,6 +9724,13 @@
   "fdbc74287afba83a",
   "0a2889b37a27a657",
   "075bb325e17cbc9c",
-  "eba14049c84769c8"
+  "eba14049c84769c8",
+  "322de46c24d7f2c3",
+  "75e8ec7973772903",
+  "8c40d711a1fb05e1",
+  "cb267a41b16d5184",
+  "0f72e3de11c261a0",
+  "fe5f277b52948f33",
+  "6af9947ccf0912bb"
  ]
 }
