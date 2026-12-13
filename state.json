@@ -5142,7 +5142,8 @@
    "sources": [
     "The Hawk",
     "Free Press Journal",
-    "The Hans India"
+    "The Hans India",
+    "IBTimes India"
    ],
    "title": "Inflation data, crude oil prices, FII flows likely to drive stock market this week - The Hawk",
    "topic": "Market weekly drivers",
@@ -5483,7 +5484,16 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T12:01:14.222115+00:00",
@@ -5556,12 +5566,6 @@
   }
  ],
  "seen": [
-  "03a049a87a1e2fbf",
-  "40e6b9059c50f523",
-  "3a11e28e8dbdeb72",
-  "6c1dbcf30489fcc3",
-  "431a3e2396f2be1d",
-  "a016f0650def1e5a",
   "4fcc40d017a2a665",
   "45e16af9a3e3f72f",
   "b8e943e4d4019a96",
@@ -9555,6 +9559,12 @@
   "1e205dd7c57ecb7e",
   "a4bcfd988dd18fc8",
   "d375bec7e15f8206",
-  "41942c6b5b401d1c"
+  "41942c6b5b401d1c",
+  "2776b94d31cc9d84",
+  "9956aaf0505a8f9b",
+  "356339c452c20a27",
+  "b2a983853d3de012",
+  "764b6987501a581d",
+  "24f5de0b33a16edd"
  ]
 }
