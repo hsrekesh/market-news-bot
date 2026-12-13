@@ -129,6 +129,26 @@
    "ts": "2026-12-13T04:45:45.570700+00:00",
    "verdict": "positive",
    "why": "Markets care because cheaper imports of key materials like crude oil and farming inputs can lower costs for businesses. This trade agreement affects international trade flows between India and Canada."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Global oil prices dropped by six percent to their lowest level since August.",
+   "ts": "2026-12-13T05:01:22.464052+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce import costs and inflation pressures for oil-importing countries like India. This can improve profit margins for companies that use a lot of energy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdmQ3X3lrZVN3TTROc2d3TXBWUEdxRUtNdHZQdW10TDVYODhEeVF5dUlFREVGa2JTRlhXNkJfYlMyTUFFN0VqUDk0NnEwN3lwdnhDVS1sU3IyYllocjhvVnlUNW84d2o1WndsT1dhQnRHVFhXZzlMYnVWSGhUR0hETmx1NkstTmdDNlYxODdubTByVGhic3ZCaHRWbWluX0FtenVneXdhVUpFRDBFSnVGbmtHNk5hUXVHRFpsSmQwWENjZw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Inshorts)",
+   "title": "India and Canada have finalised a trade agreement with Canada removing tariffs on 95% of items.",
+   "ts": "2026-12-13T05:01:22.464052+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade barriers can help export-oriented companies sell more goods abroad, boosting their revenues."
   }
  ],
  "events": [
@@ -4214,6 +4234,78 @@
    "ts": "2026-12-13T03:45:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5ee27bd2ad0d1487",
+   "impact": 5,
+   "line": "Global oil prices dropped by six percent to their lowest level since August.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVVJU09hYmgxSUdtckVZc3RmRUtkZHZ0b0tydzFtaDB1Uzd2aVZCRElpNGg2bVI3MmljWlZ1X09lNTRaMjhybEtRLXZrSHpFVUtKckgxc3NxWTRubFBDN2ppcUd0ZDdJV3hJTnlIVHJ2OUV3YTJIZ0tUOUszY3dyRl9PU0k3bzdTZ2ZaRFE1YlkxUnU0b1RRS3FXLUdIaG5LVG1KTk1DYkJVdG1ELVpYOXdONzhDU29WbHJWY2xCbGI5NGJxXzhPYjdtZlE2X0laT1NCSnBobzJfb1XSAeABQVVfeXFMTVpWUkdzUGVpQjJOWkN3NVNwVEUzUTFVdk5YNHQxMnlCdThMbTl0NW9UVlh5ZWpYT0FsSnNIU3RJNncxLUhMX0lRZF9HYVB6VVZtekZwYVNDQ0FUSEwyMHI0V0tGakxFb21JcmwxWlJ5WnA4cTVpandwYnhNY3RZdm95T0JBWnlYTzI4eFkyLWxxMHZTMktwbE9GWEhIOS1mSmlENW9waGFVT2RPTXNKUWxlRzZPUjhUd3U4ck5Jb3NTbmQ2c3dSUEJ4SjhhTzVaVlVJdXhqMHotVUhZVzE5a0w?oc=5",
+   "norm": "oil prices slump 6 to lowest since august on easing iran war concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producing and exploring companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil prices slump 6% to lowest since August on easing Iran war concerns - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T03:48:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "ebb4ff253892e008",
+   "impact": 3,
+   "line": "India and Canada decided to keep dairy, meat, and poultry out of tax cuts in their trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzVYWHlBWUhKa1RZSzJmRU44ZW9pWlVqa2l6THkzV3lZZlI1N1l0d3c4ZFVIMFBrZkpZV0loMGRnWGc5ek9xRG9LOWRSQk4zTTlXWHBTVjhmb2FDaVVOUW51b2p1U0dBVzN0YnBtUF83aHJ3am9jNG00UWZvTzQ4Z05zMDV6Mnd4cFp0M21NZmxmdUw4X1lfUzRNVnFtYTFNeXZzWVNvd01jVkxQRUF0VzFXa0kwam1mMTlveWpDamZhbG5ScWN5OU94bkRhWk9h0gHYAUFVX3lxTFB2dUd0WmdWRzBHNVV1NmI4QVVUT1llUEgxTGpiWG5lcXdTZnlzR0poc2tvcTRMV19jdDVLMUMzNVd5eEMzNU5yeVZMRkQweEZnMW5xcW1RQjBRUEVSWElBclpBSWFIQ2EwMUNuMzJ4Y1cxT1dETm5McXJMT3ZEUTY3NktWRFR0SGRqS2FMeFI3Y2tsU3hXaE9qeUtxelNZMUdFSXltRGE3QTN6eFpJMWpKLU1UUkhJNUt3RHdjUHZ1WUJuX25hbm04SFR3V0dadWMtSWlaczVPdA?oc=5",
+   "norm": "india canada trade deal no tariff concessions on dairy meat poultry and other farm products",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Agricultural and food product markets are shielded from direct tax concessions.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "India-Canada Trade Deal: No Tariff Concessions On Dairy, Meat, Poultry And Other Farm Products - NDTV Profit",
+   "topic": "India-Canada trade deal",
+   "ts": "2026-12-13T04:36:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0cd05c57108c067f",
+   "impact": 6,
+   "line": "India and Canada have finalised a trade agreement with Canada removing tariffs on 95% of items.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdmQ3X3lrZVN3TTROc2d3TXBWUEdxRUtNdHZQdW10TDVYODhEeVF5dUlFREVGa2JTRlhXNkJfYlMyTUFFN0VqUDk0NnEwN3lwdnhDVS1sU3IyYllocjhvVnlUNW84d2o1WndsT1dhQnRHVFhXZzlMYnVWSGhUR0hETmx1NkstTmdDNlYxODdubTByVGhic3ZCaHRWbWluX0FtenVneXdhVUpFRDBFSnVGbmtHNk5hUXVHRFpsSmQwWENjZw?oc=5",
+   "norm": "india canada finalise trade agreement canada to remove tariffs on 95 items",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "Inshorts"
+   ],
+   "title": "India & Canada finalise trade agreement, Canada to remove tariffs on 95% items - Inshorts",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T02:53:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -4221,7 +4313,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T02:31:03.966950+00:00",
- "last_risk_check": "2026-12-13T04:01:17.583851+00:00",
+ "last_risk_check": "2026-12-13T05:01:22.464052+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -4255,31 +4347,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T04:01:17.583851+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T05:01:22.464052+00:00"
   }
  ],
  "seen": [
-  "cbb766f568e5b197",
-  "48a3d1bea2f2b5f3",
-  "bad6d2b414102bbe",
-  "632f805ea4c51a5f",
-  "606507f868e90ba6",
-  "71bbb83ded857c2f",
-  "41d8dad37456bc97",
-  "026c9217bbac1df2",
-  "570c6a27edbde6a3",
-  "1e7d7c0526e1da8d",
-  "9ce80a2099f2a483",
-  "c97b4d9ffb645e93",
-  "237ede2031dcfe47",
-  "bc7629aeed4ff78f",
-  "56c23ba4a06725c7",
-  "bcd7589d024c076c",
-  "6dbdb34c170c0fce",
-  "29d38d4a011259d3",
-  "d1eceb6d00955bab",
-  "170f59cb3a8e860c",
-  "82238d3432461bc0",
-  "65508a4805104197",
   "ed2342f3f694186f",
   "2eea0707df7ab050",
   "735ffcca956c1a4e",
@@ -8257,6 +8331,28 @@
   "cdb8a282a100fa03",
   "5e963c31225c8958",
   "5558b9a4a3febd09",
-  "900af683f0ce3fe9"
+  "900af683f0ce3fe9",
+  "7496cc3495b50063",
+  "7ec376a5d7642088",
+  "24776a92782cf6c9",
+  "f9de85711b89db44",
+  "ea3033ab1fdadd6f",
+  "1daff1f62f58af34",
+  "d47806b18b81dcd7",
+  "65b50644bfec5608",
+  "dd60c6cbab485ad7",
+  "9bdfd43fdf7ed30c",
+  "de416ff54770eaef",
+  "04f970b3c5f0e8b1",
+  "669f8ef636196f15",
+  "0e98cf4d83d0041d",
+  "15e2b42ea4e91ef6",
+  "fffcce735c4510b9",
+  "07fa6b993accd87f",
+  "5ee27bd2ad0d1487",
+  "ebb4ff253892e008",
+  "d73f0846a53b9f82",
+  "55605e2adf708722",
+  "0cd05c57108c067f"
  ]
 }
