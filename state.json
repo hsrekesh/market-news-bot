@@ -129,6 +129,36 @@
    "ts": "2026-12-13T18:31:02.338228+00:00",
    "verdict": "positive",
    "why": "Markets care because cheaper oil reduces India's import costs, which helps stabilize the local currency and supports the broader economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5ycE10Q2xzbXM1ck1PLUZ3TVpVNm9nMHJyLVRCek5CaVVJdHdXNFUyZ09lbEN3UVItUzJBUEUwZTcwNGNUMHNnbWlBSExFZTMxZnlnNFNZMkNUdHlwVXlnNm9RU0E5YkxSNjZjX2pWLUlaRDV4RVBvd01FQ1lpQnNlX25iNWZ5TmZVNzk1c19yNlU4d2VaR25R0gGfAUFVX3lxTE9MUGk3Ul9Wbi16OW9BMHluY09hVi1kS2dKSnZmaURTTjJJNDU2ZFFYV1U1NmtuRTRRYXhhcWNocUw5QXJMM0YxMXktcEV1RmVlSWZiZE9BZmJIZ1BqWFNNU0dzY2x1MVpPckt4bTJjVXgtVHJPZmN3SUU2WmdLUGlZZGFoYjMwb2FOUWhnakxhUmtWdnJqYlJKeXk5cGdacw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Forex Factory)",
+   "title": "The US central bank raised its key interest rate and hinted at further increases.",
+   "ts": "2026-12-13T18:45:41.125001+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US interest rates can pull foreign money out of Indian stocks and weaken the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUzNCa1VzYzdFX2x0WmNvRlJNLXlPeWg4by1oaURfX2k1REdHcU5GT3FxVUliV1BpSVY4MndfenNBemVTZ0pzTV9TTzJ3RkxtQnlpSVh2R0FqWnlxOHdSaVVxRmNIV1k4QzJuaU1MWGppWmEwYmRrTVFxRm1QaVlOSFlmd0U2R2lFM0VtdTVMWVNkVll2ZEozRnFyLWNWSmxuOXY0WEpsdFA1MkVsY1FJcmtmSTQ4U2xjbjIyc2VJaWprQXdUZmtwMnR3?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (FXLeaders)",
+   "title": "Crude oil prices dropped to four-month lows due to expectations of a supply surplus in 2027.",
+   "ts": "2026-12-13T18:45:41.125001+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and inflation pressures for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHdIRXdpVzl3MXVOSU9PRTl0ckpITkl6ZlVVZXliam1YZDgza3lKeEFIT3JxUVRNYV9YUjRwektSSW0yVUFZb2gyQ0NOeWQ3QzJDQm1KeVhMWjJnaGlHOVdFdmdpVld5OG9sWHVyV0FmcC0tTk5rSHJvd3pYb1lVQi13c1NvWFpM?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (PressReader)",
+   "title": "Credit card debt has become more expensive due to a rate hike.",
+   "ts": "2026-12-13T18:45:41.125001+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher borrowing costs can slow down consumer spending, which affects overall economic growth and bank revenues."
   }
  ],
  "events": [
@@ -6392,6 +6422,115 @@
    "ts": "2026-12-13T18:25:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "44eefcc2f85080bd",
+   "impact": 6,
+   "line": "The US central bank raised its key interest rate and hinted at further increases.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5ycE10Q2xzbXM1ck1PLUZ3TVpVNm9nMHJyLVRCek5CaVVJdHdXNFUyZ09lbEN3UVItUzJBUEUwZTcwNGNUMHNnbWlBSExFZTMxZnlnNFNZMkNUdHlwVXlnNm9RU0E5YkxSNjZjX2pWLUlaRDV4RVBvd01FQ1lpQnNlX25iNWZ5TmZVNzk1c19yNlU4d2VaR25R0gGfAUFVX3lxTE9MUGk3Ul9Wbi16OW9BMHluY09hVi1kS2dKSnZmaURTTjJJNDU2ZFFYV1U1NmtuRTRRYXhhcWNocUw5QXJMM0YxMXktcEV1RmVlSWZiZE9BZmJIZ1BqWFNNU0dzY2x1MVpPckt4bTJjVXgtVHJPZmN3SUU2WmdLUGlZZGFoYjMwb2FOUWhnakxhUmtWdnJqYlJKeXk5cGdacw?oc=5",
+   "norm": "federal reserve lifts key interest rate signals more hikes to come despite trump s pressure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global rate hikes can lead to tighter liquidity conditions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Forex Factory"
+   ],
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - Forex Factory",
+   "topic": "US interest rates",
+   "ts": "2026-12-13T16:54:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "aa5e01ffe50b43a5",
+   "impact": 5,
+   "line": "Crude oil prices dropped to four-month lows due to expectations of a supply surplus in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUzNCa1VzYzdFX2x0WmNvRlJNLXlPeWg4by1oaURfX2k1REdHcU5GT3FxVUliV1BpSVY4MndfenNBemVTZ0pzTV9TTzJ3RkxtQnlpSVh2R0FqWnlxOHdSaVVxRmNIV1k4QzJuaU1MWGppWmEwYmRrTVFxRm1QaVlOSFlmd0U2R2lFM0VtdTVMWVNkVll2ZEozRnFyLWNWSmxuOXY0WEpsdFA1MkVsY1FJcmtmSTQ4U2xjbjIyc2VJaWprQXdUZmtwMnR3?oc=5",
+   "norm": "crude oil slips to four month lows as 2027 supply surplus looms over geopolitical risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper oil can lower input and fuel costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FXLeaders"
+   ],
+   "title": "Crude Oil Slips to Four-Month Lows as 2027 Supply Surplus Looms Over Geopolitical Risks - FXLeaders",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T18:31:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a68e3aacfa15432a",
+   "impact": 3,
+   "line": "Iraq has announced that it has no plans to leave the Organization of the Petroleum Exporting Countries.",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LNHlxREljZE1CZlZodGFsWk9IRml1TGpBbEFMUnlsVXE2UzVzS2VKNXFRTjJWV3JWVWVGM01MZmhjTjN5ZUF2VG1MYk05aDExSWZIbkdXbw?oc=5",
+   "norm": "iraq says not planning to quit opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Iraq staying in OPEC keeps oil supply policies steady, impacting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Bangladesh Sangbad Sangstha (BSS)"
+   ],
+   "title": "Iraq says not planning to quit OPEC - Bangladesh Sangbad Sangstha (BSS)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T18:20:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7b98f32f9d46015e",
+   "impact": 5,
+   "line": "Credit card debt has become more expensive due to a rate hike.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHdIRXdpVzl3MXVOSU9PRTl0ckpITkl6ZlVVZXliam1YZDgza3lKeEFIT3JxUVRNYV9YUjRwektSSW0yVUFZb2gyQ0NOeWQ3QzJDQm1KeVhMWjJnaGlHOVdFdmdpVld5OG9sWHVyV0FmcC0tTk5rSHJvd3pYb1lVQi13c1NvWFpM?oc=5",
+   "norm": "credit card debt more costly with rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher rates increase borrowing costs, which can reduce consumer credit demand but may alter margins.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "PressReader"
+   ],
+   "title": "Credit card debt more costly with rate hike - PressReader",
+   "topic": "credit card debt",
+   "ts": "2026-12-13T18:22:59+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -6402,8 +6541,7 @@
  "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
   "599e3532d388e311": 1,
-  "63121390eab5080e": 1,
-  "a68e3aacfa15432a": 1
+  "63121390eab5080e": 1
  },
  "risk_history": [
   {
@@ -6484,15 +6622,6 @@
   }
  ],
  "seen": [
-  "a912a055f7b10d42",
-  "3dfe3fb8c67a9fb8",
-  "06040be710a22dcd",
-  "02c0ac174adcfe32",
-  "bba3645c161fcddf",
-  "1f660c4218591028",
-  "a2251f889968ead0",
-  "f56a39c6030ac8ab",
-  "150f5758b647b741",
   "4ffef86706bf7482",
   "3728de1fc937caa5",
   "9c02502115d3ae00",
@@ -10483,6 +10612,15 @@
   "7f8e5a476aebf03b",
   "f692369dc976b740",
   "62c085d21c88577d",
-  "adb6ee5fcde6ce38"
+  "adb6ee5fcde6ce38",
+  "18d98126bb9827ce",
+  "20c9aa69a516d089",
+  "98cfa61858932246",
+  "c27ef8f09d7ec2bd",
+  "d62089879f10a1a5",
+  "44eefcc2f85080bd",
+  "aa5e01ffe50b43a5",
+  "a68e3aacfa15432a",
+  "7b98f32f9d46015e"
  ]
 }
