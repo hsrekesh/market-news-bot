@@ -5518,6 +5518,58 @@
    "ts": "2026-12-13T12:48:34+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b995ef646e104d45",
+   "impact": 3,
+   "line": "Financial markets are expecting the US central bank to raise interest rates further in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VVnBEQnhmQU5NTzdFWURDVm1OWUNDeWI0Z0RTbUVrY3BjMzJ3ZUs4U2hDVW5jcDgyVXlBbmRuQk1HMTVxaDc2YjAwVWZqMVhlNlQtUXA2emtDcC1nNTBqOFo1LUktc09QVUFqT1kyNWcyaXF5QUxQc1BPTXE?oc=5",
+   "norm": "wall street is pricing more fed rate hikes in 2027 here s how it affects my investing strategy",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate expectations influence tech spending and market movements.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "AOL.com"
+   ],
+   "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - AOL.com",
+   "topic": "US interest rates",
+   "ts": "2026-12-13T13:20:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "ac0181b686ee4094",
+   "impact": 4,
+   "line": "Gold and silver prices are seeing ups and downs as people wait for US inflation numbers and guidance from the US central bank.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHI1dmN1OXRYOERJSjBMeEcta0lWMGhxbjVaeHlGM0gtREhTSnRqc2djeDV4UWZpZGl5R3JpdHhHWE4zektCV0hmdmo3T2RndWJUSFdRb1Q3Ull6cTFKU0JPN1dvZmdQNlV5d04yVTJEVURDeVB0aFZTU09NY1pvSjZQQjVfZ1ZfNjE1MG9BN1VoS3BSUWxtT0lmTHVWOVR1Yk5oRk9EMTVEdVdJ0gGyAUFVX3lxTE40WnRfSUE3Y3NhaTVSQVVZWXg2bVNneGtkYlVkWWliXzh4TzlTc2VFeF9HZWxOMXBJeU9hY0RyRng1OU1FTl9hbmNPeTFEcXpvd013Tkl0OTluc1ZQeU1OSURhUFlIQ1lvYzhNcUIwUk8yamx4MG9GTDhNdldFU0kwRU9MbGQ4NVhfUFJ5RVBaX0NielVxTHNGQnVGZTlvbWpidXRIRC1ybGFsQUpmVkxjY1E?oc=5",
+   "norm": "gold silver volatility us inflation fed guidance awaited",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Gold and silver prices are facing volatility due to global cues.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Gold & Silver Volatility: US Inflation & Fed Guidance Awaited - Rediff MoneyWiz",
+   "topic": "Gold and silver volatility",
+   "ts": "2026-12-13T13:34:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -5594,13 +5646,6 @@
   }
  ],
  "seen": [
-  "b382962f6f9a0f21",
-  "200bcd1305e28869",
-  "d8d6ee0ac230bc96",
-  "e011401338bcc3f8",
-  "628649ef76b12e19",
-  "d02261e80b591bf0",
-  "f4e1d1508c336afa",
   "09c4894d2e0c6b1d",
   "8415f45693ac528c",
   "b097eac557eecf9c",
@@ -9593,6 +9638,13 @@
   "c87f9519f8e5c755",
   "47548dadce0af2ee",
   "eae1dedfcc592fb9",
-  "ad5ed7add9fd0699"
+  "ad5ed7add9fd0699",
+  "46ff32f336ff831c",
+  "138038e15528984b",
+  "cb2cbb28af549ab8",
+  "aa57841fbc4399fb",
+  "b995ef646e104d45",
+  "800f84901686ace8",
+  "ac0181b686ee4094"
  ]
 }
