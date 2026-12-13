@@ -6008,7 +6008,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Nigerian NewsDirect"
+    "Nigerian NewsDirect",
+    "The Sun Nigeria"
    ],
    "title": "Nigeria meets OPEC quota for seventh consecutive month - Nigerian NewsDirect",
    "topic": "Crude oil supply",
@@ -6197,7 +6198,8 @@
    "sources": [
     "Limapagi",
     "cwibc.co.id",
-    "bsinews.id"
+    "bsinews.id",
+    "BeritaJejaring.co.id"
    ],
    "title": "Fed Officials Signal More Rate Hikes as Inflation Persists - Limapagi",
    "topic": "US interest rates",
@@ -6250,6 +6252,52 @@
    "ts": "2026-12-13T17:44:13+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a3ec18d1d434d8ac",
+   "impact": 3,
+   "line": "Nigeria's crude oil production went past its OPEC limit in November 2026.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON0xhTER1ZWYzMGRDT1lVRXJJWDMxeDRpUDVZU3dIdWRWaE16WkJ4WlIySnlpdUlJT1VoMTRseWp2Qk9OdkhNWmUxSktFVzRyTVF3YnlJUlJnZVJmVzVMNXI1dEV1eHJMN0JxcDMzT1Q3NzNPZjc4bmdfRVdUMUhiWXc2bUtaUkRwQkRJX2c5MzVFUExDWU5zQ2VCckxYV3lV?oc=5",
+   "norm": "nigeria crude oil production exceeds opec quota in november 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in crude oil production impact global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Head Topics"
+   ],
+   "title": "Nigeria Crude Oil Production Exceeds OPEC Quota in November 2026 - Head Topics",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T16:13:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9f84d28c545a5817",
+   "impact": 3,
+   "line": "India and Canada aim for major tariff cuts and a fifty billion dollar bilateral trade target by 2030.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcU1hdEd3WGRLdjVLcGtjdUg5Q1FWcThaMjB5cDctWjFhZkpNUWJXSFR3dXdhUURJWFRCend3UnNselg1QmNXYjdkZjE1ME8zMUZTTG1aODdwSDZpQ0l1M1Y1UUllTl91OEhCOFQyYWxFR2xKVWl4MGFka0x5a3dRNkVhYVUtQXJFX2FUZlBvbzdjMVBHc3liVEpvbXA5dkFkZTA0U2xkV2tmUVZH?oc=5",
+   "norm": "video india canada trade deal major tariff cuts 50 billion trade target by 2030",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "NDTV"
+   ],
+   "title": "Video | India-Canada Trade Deal: Major Tariff Cuts, $50 Billion Trade Target By 2030 - NDTV",
+   "topic": "India Canada Trade",
+   "ts": "2026-12-13T17:39:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6341,12 +6389,6 @@
   }
  ],
  "seen": [
-  "b57a07c9a1cb7f1c",
-  "5cce835f280afffe",
-  "150d2044f3a5a110",
-  "1a7a25fbe66a3a76",
-  "bfcdd4b1b172a5bb",
-  "4d89afffc377ddc2",
   "81cecf3d850382d8",
   "1cbe41f76d3cd390",
   "bedebf09f5b82058",
@@ -10340,6 +10382,12 @@
   "85acf2a112bb9aeb",
   "a25f9759ea8808d4",
   "a2ec982296d18604",
-  "a8a821150b8a2a47"
+  "a8a821150b8a2a47",
+  "44a236d401c4f2af",
+  "59f31f916d49246d",
+  "a3ec18d1d434d8ac",
+  "dc583e88461d0b98",
+  "9f84d28c545a5817",
+  "6fd4afd2e896ba61"
  ]
 }
