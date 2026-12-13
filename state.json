@@ -19,6 +19,16 @@
    "ts": "2026-12-13T03:01:21.302831+00:00",
    "verdict": "positive",
    "why": "Markets care because India imports most of its oil, and lower crude prices reduce import costs and inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NrdGpUMk9xVWFQQzRKLVVNbkItU2JIa09ZSGZKUkVhNU5kVy1uQThDSVp5djJUbmVfaVIyOERQd0VQOU41akVfVjRFRHNHa1FZVk1RZF91YzRyWTd2bUtrMHIxTmltaHBxbU5JZThmQ2xxc0IwdThTY29FaHhWUVJoUHJBZkVTRlBqZVpSYzZCMzlrYUhMenNnWk1FS0ZRSFg1SDFveUpraGc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (www.utkalpost.com)",
+   "title": "Petrol and diesel prices may drop soon because crude oil has become 5 percent cheaper.",
+   "ts": "2026-12-13T03:15:45.498829+00:00",
+   "verdict": "positive",
+   "why": "Cheaper crude oil lowers overall inflation and production costs, which is positive for the economy and energy sector."
   }
  ],
  "events": [
@@ -3812,6 +3822,37 @@
    "ts": "2026-12-12T23:43:52+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a763a16ebec589db",
+   "impact": 5,
+   "line": "Petrol and diesel prices may drop soon because crude oil has become 5 percent cheaper.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NrdGpUMk9xVWFQQzRKLVVNbkItU2JIa09ZSGZKUkVhNU5kVy1uQThDSVp5djJUbmVfaVIyOERQd0VQOU41akVfVjRFRHNHa1FZVk1RZF91YzRyWTd2bUtrMHIxTmltaHBxbU5JZThmQ2xxc0IwdThTY29FaHhWUVJoUHJBZkVTRlBqZVpSYzZCMzlrYUhMenNnWk1FS0ZRSFg1SDFveUpraGc?oc=5",
+   "norm": "likely fall in petrol and diesel prices soon as crude oil gets 5 percent cheaper",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce input and product values for energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper fuel can encourage vehicle usage and sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "www.utkalpost.com"
+   ],
+   "title": "Likely fall in Petrol and Diesel prices soon as crude oil gets 5 percent cheaper! - www.utkalpost.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-13T03:08:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -3852,18 +3893,6 @@
   }
  ],
  "seen": [
-  "a3f5455efd96e73f",
-  "9609c945bb26fbe8",
-  "440157ad5899f9e0",
-  "23e5e02ed76e9f34",
-  "ebcfa44be4b9c5a4",
-  "a5269834ac3a908a",
-  "1633ee085168757a",
-  "6e63e832322b2aaf",
-  "88bd940fd0b6e05f",
-  "f8aea50f2ded8950",
-  "9e71262a3065cfd1",
-  "36a90aa4fa62c3c6",
   "8d34dc33b056bb9c",
   "f421ea6aa66b6a56",
   "d1b9754e1559a7b3",
@@ -7851,6 +7880,18 @@
   "0a2475b179f4b736",
   "74a76fb3b3820e66",
   "52ad9dd1cb0c949c",
-  "c2cdf1c8cebc26b8"
+  "c2cdf1c8cebc26b8",
+  "d631965bdac8bb6b",
+  "f6c4fe17afcb41a3",
+  "4675f6162aa4ad49",
+  "610d1850a59f3e67",
+  "369ad54c1951decf",
+  "accba33c9115205a",
+  "243e5219d41f0535",
+  "90e8751f2f6efc1f",
+  "9fb0fd2feec8e3cd",
+  "e77acf2aa8d617e3",
+  "80c6238a7c1014c0",
+  "a763a16ebec589db"
  ]
 }
