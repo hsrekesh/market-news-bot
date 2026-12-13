@@ -3890,6 +3890,42 @@
    "ts": "2026-12-13T01:08:01+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "93fe6a9b1a8c0d95",
+   "impact": 4,
+   "line": "Brent and WTI crude oil prices are heading for their largest one-day fall since early November.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnA4VWoybnU3d2wwZXd1Z1V1MV9BZkJqWVhPNjE5Y3J3cHZGTEFuUVFJdnVqSFFsdFdweTdCMzlDMGxyR2pNT0dYNWFfWVotRWpMQ1JuUFJoN0w4UEpUazQzVU5jM2Q3TWRUQjZsOWpfZk5feTh0UVlJLTc3U2k5U0tYcW53bkExcVRKWW1BNVZ2aXpicUlhek5BUExSbXQ1WUVob3VjbDAybEk?oc=5",
+   "norm": "brent and wti crude prices poised for biggest one day drop since early november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs make vehicle ownership more attractive to buyers.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper crude lowers packaging and distribution costs for consumer brands.",
+     "sector": "FMCG"
+    },
+    {
+     "direction": "down",
+     "reason": "Crude oil exploration and extraction companies earn less revenue when oil prices fall.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "title": "Brent and WTI crude prices poised for biggest one-day drop since early November - Crypto Briefing",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-13T01:40:23+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -3922,11 +3958,6 @@
   }
  ],
  "seen": [
-  "88a314b239b3f8ba",
-  "baac175ab3c7b044",
-  "5cf7f23f115772f4",
-  "90979da0291e3021",
-  "974988c052eb9c7e",
   "ea301b6b4f711a2d",
   "05d247fe785f70b5",
   "1e31f9a2b7160bc8",
@@ -7921,6 +7952,11 @@
   "6b3a1314d23bd378",
   "9badd3643544b2b7",
   "dbcc3d2df10eeafe",
-  "ccef7c958033a889"
+  "ccef7c958033a889",
+  "9272d15599ec0c93",
+  "9dfaf2560fcf445c",
+  "1220dde54762812c",
+  "648de19ec84d6c89",
+  "93fe6a9b1a8c0d95"
  ]
 }
