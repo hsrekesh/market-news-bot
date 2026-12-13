@@ -19,6 +19,26 @@
    "ts": "2026-12-13T06:01:20.924895+00:00",
    "verdict": "positive",
    "why": "Markets care because easier trade rules and lower taxes can boost exports for Indian companies. Better access to the large US market can support growth in various sectors."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXZ4SFIzZl9yRUswakZWVVEwYndDRllmeWVuZm81Nnp4V29YYlE3MmxZT2l4WVhLUnB6OEZieVJxZEtTS2pDWV9aR01TOHd2MWV0VmU3U2Y3dENoMEtfZTAzNkwwQy1OLU5ycTdjMm0yeEk5MHRQUGdvYTRQOTJmMQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (WE News English)",
+   "title": "Global oil prices dropped by over 7 percent following hopes of a de-escalation in the Iran war.",
+   "ts": "2026-12-13T06:15:46.763049+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil is a major raw material and a large import expense for India. Cheaper oil reduces import costs and can ease inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjllQkZqSndFbVhiSjB3M0w0RWZORUxxZGJqd1Q4bmtuSnVNOE91N1VxcnpKOGEzLW1wOFJRcFAza0R2aThnVXUtdzN4bHc4ZG03aWRUTHRBOUFLQkliWVE1MDd2Z2lqUWN3VXRvQUJaeEtqV0sxVkZkMlE0eV9peER0cjlJSlRTRm1INkkyYVRZQ3pzMUdCcFpCUFRRSkJjdFNSVkRGQdIBrwFBVV95cUxOUWVvMm1JbkUxNDZvQkpzaHRzYTBzNlFZc0tNajU5VDhmaEJDc1hOOVhoZXpOWUVwZkd4TU9jWXo2NHFnRm5FdFlPWnNMRzNyeE1SV2VpMnFybWtjUGpIWFRkTm1qbGEwaHpLd1kyWDUxbXZTVUdVbDFZUzBvTVdFQlZBUXV5VDVRY0xYM0c0SG9QUVNUeWpYcVMweWFsTlNyNy1GZUxqSnJ4Wk1yZGY0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "India's imports of crude oil from Russia dropped significantly in value.",
+   "ts": "2026-12-13T06:15:46.763049+00:00",
+   "verdict": "mixed",
+   "why": "Changes in crude oil import values affect energy costs and trade balances for the country."
   }
  ],
  "events": [
@@ -3490,7 +3510,8 @@
     "The Business Standard",
     "Merced Sun-Star",
     "The Jakarta Post",
-    "U.S. News & World Report"
+    "U.S. News & World Report",
+    "Yahoo Finance"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -4280,19 +4301,66 @@
    "ts": "2026-12-13T05:48:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cd3723436b556326",
+   "impact": 6,
+   "line": "Global oil prices dropped by over 7 percent following hopes of a de-escalation in the Iran war.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXZ4SFIzZl9yRUswakZWVVEwYndDRllmeWVuZm81Nnp4V29YYlE3MmxZT2l4WVhLUnB6OEZieVJxZEtTS2pDWV9aR01TOHd2MWV0VmU3U2Y3dENoMEtfZTAzNkwwQy1OLU5ycTdjMm0yeEk5MHRQUGdvYTRQOTJmMQ?oc=5",
+   "norm": "oil prices fall more than 7 on hopes of iran war de escalation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil exploration and producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "WE News English"
+   ],
+   "title": "Oil Prices Fall More Than 7% On Hopes Of Iran War De-escalation - WE News English",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T06:03:53+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d17e082c5ad48767",
+   "impact": 5,
+   "line": "India's imports of crude oil from Russia dropped significantly in value.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjllQkZqSndFbVhiSjB3M0w0RWZORUxxZGJqd1Q4bmtuSnVNOE91N1VxcnpKOGEzLW1wOFJRcFAza0R2aThnVXUtdzN4bHc4ZG03aWRUTHRBOUFLQkliWVE1MDd2Z2lqUWN3VXRvQUJaeEtqV0sxVkZkMlE0eV9peER0cjlJSlRTRm1INkkyYVRZQ3pzMUdCcFpCUFRRSkJjdFNSVkRGQdIBrwFBVV95cUxOUWVvMm1JbkUxNDZvQkpzaHRzYTBzNlFZc0tNajU5VDhmaEJDc1hOOVhoZXpOWUVwZkd4TU9jWXo2NHFnRm5FdFlPWnNMRzNyeE1SV2VpMnFybWtjUGpIWFRkTm1qbGEwaHpLd1kyWDUxbXZTVUdVbDFZUzBvTVdFQlZBUXV5VDVRY0xYM0c0SG9QUVNUeWpYcVMweWFsTlNyNy1GZUxqSnJ4Wk1yZGY0?oc=5",
+   "norm": "india s russian crude oil imports plunge 41 in value",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower import values of crude oil directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "India's Russian Crude Oil Imports Plunge 41% In Value - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T06:00:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T05:31:05.705623+00:00",
- "last_risk_check": "2026-12-13T05:01:22.464052+00:00",
+ "last_risk_check": "2026-12-13T06:15:46.763049+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -4330,23 +4398,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T05:01:22.464052+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T06:15:46.763049+00:00"
   }
  ],
  "seen": [
-  "30ae3619430d61e3",
-  "c9f6b13f79891067",
-  "bb5a43cb0d37f9bc",
-  "27f346f48ec9a917",
-  "cf7492250deeda2d",
-  "4452f9b00ff6ebb9",
-  "f2249215810e0d86",
-  "6dcfcb1517c57ef7",
-  "307dd6c0b476f558",
-  "655f0ec3dccd44e6",
-  "34b9a95a77bf84f5",
-  "24e64385ed750a47",
-  "06fe00639c1fcf2d",
-  "fe2e20b1364808a4",
   "d92f1253a2e6b25f",
   "a522cda3b79523df",
   "a468e7af9a5ec61b",
@@ -8332,6 +8390,20 @@
   "04874618e023f4b5",
   "c65b597454116de3",
   "9fc60234e46965dc",
-  "b9a38307d566dfa1"
+  "b9a38307d566dfa1",
+  "412b6a3dede33bc6",
+  "9304f08356b6ab87",
+  "be7db5fb5fc38f6f",
+  "1a7459fd9bf19cff",
+  "4d1e543d7f1f99e5",
+  "cd614e52828b6bd7",
+  "57f91f0fde5b2857",
+  "10e93294e2a4e8ae",
+  "fc90ece89ea642b3",
+  "d8acbcbed72ce9d8",
+  "40b5d283d71325af",
+  "cd3723436b556326",
+  "d17e082c5ad48767",
+  "efbf62ba1fbc0388"
  ]
 }
