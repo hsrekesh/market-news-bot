@@ -319,6 +319,16 @@
    "ts": "2026-12-13T00:15:48.342217+00:00",
    "verdict": "positive",
    "why": "Markets care because removing trade taxes can boost export revenues for domestic companies selling goods abroad."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFhVMmg0MGVzSkJrQTUtVUV5bFpoRnhxS2dtdWROY2tPZEVxM2VGcEh1SzJCbUhBcml1eTZvTzdJUVBNVW9kOEpVMXd5Y1kzalJuOUtraXpkZGlSYUhjb2FhdkhCN1RGYWsyX3NiLUpJYlhUY3FPMmhPbTNSSzFBQjR2ek5KZEdKaU50cDZzbjFJakRoc0Y1ZHBqczdlYjVtVnF2MEdDVVBkNVhaSXJ4bXE3Z2pEbnM2MWJTSWhrZG9PLWt2bDc4Y2lHMHdsa081a20xeFhYVExmRkVGSlA5S08tTllfWE9taUk3RkJB0gHzAUFVX3lxTE1TYmtjLTJPMENWM09KTzNFOEY3djd5TjZMaVpXd2dzakhydWRBLTcwVWxqRjJmTk0xU0ZQenB4bFlTbFhIUXcwQzZnR0M2Z05WS3hpYXA2VWpnUnJvRlVCV2p0SVJUZG8tdm55cldxM1U0UjZ6WC1Ya3dLZlQ2TmxRdUxkTkpPT3F4S2xCSUJnOGZwRFVDTmlBeUo1WEZpSUJGUno1WnF2OVdQaDhKc0VWdEFXS2t1dEp3NjdpcFgzcUx1UlNYdDJqaUJvZ2RzTG5tZXBSNVM1ZmRtalhCX1U2WXFPZjdBMWZSUDAtWXdBSVhqSQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Crude oil prices, upcoming Budget hopes, and a rush of new share offerings will guide Indian stock markets next week.",
+   "ts": "2026-12-13T00:45:46.590489+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil affect import costs, Budget hopes drive specific sector stocks, and IPOs shift liquidity around the market."
   }
  ],
  "events": [
@@ -3742,10 +3752,41 @@
    "ts": "2026-12-13T00:05:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "72108dc2afd7ae53",
+   "impact": 5,
+   "line": "Crude oil prices, upcoming Budget hopes, and a rush of new share offerings will guide Indian stock markets next week.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFhVMmg0MGVzSkJrQTUtVUV5bFpoRnhxS2dtdWROY2tPZEVxM2VGcEh1SzJCbUhBcml1eTZvTzdJUVBNVW9kOEpVMXd5Y1kzalJuOUtraXpkZGlSYUhjb2FhdkhCN1RGYWsyX3NiLUpJYlhUY3FPMmhPbTNSSzFBQjR2ek5KZEdKaU50cDZzbjFJakRoc0Y1ZHBqczdlYjVtVnF2MEdDVVBkNVhaSXJ4bXE3Z2pEbnM2MWJTSWhrZG9PLWt2bDc4Y2lHMHdsa081a20xeFhYVExmRkVGSlA5S08tTllfWE9taUk3RkJB0gHzAUFVX3lxTE1TYmtjLTJPMENWM09KTzNFOEY3djd5TjZMaVpXd2dzakhydWRBLTcwVWxqRjJmTk0xU0ZQenB4bFlTbFhIUXcwQzZnR0M2Z05WS3hpYXA2VWpnUnJvRlVCV2p0SVJUZG8tdm55cldxM1U0UjZ6WC1Ya3dLZlQ2TmxRdUxkTkpPT3F4S2xCSUJnOGZwRFVDTmlBeUo1WEZpSUJGUno1WnF2OVdQaDhKc0VWdEFXS2t1dEp3NjdpcFgzcUx1UlNYdDJqaUJvZ2RzTG5tZXBSNVM1ZmRtalhCX1U2WXFPZjdBMWZSUDAtWXdBSVhqSQ?oc=5",
+   "norm": "markets next week crude oil budget hopes and ipo rush to steer sentiment what experts say",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "Markets Next Week: Crude oil, Budget hopes and IPO rush to steer sentiment; what experts say - Business Today",
+   "topic": "Market weekly outlook",
+   "ts": "2026-12-13T00:30:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "SEBI": {
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
@@ -3770,18 +3811,6 @@
   }
  ],
  "seen": [
-  "de1329b15c21ccb7",
-  "7cf9f181f7a85083",
-  "3004cbf7b74ab0c3",
-  "88b435e0d5b775ab",
-  "734e279f33bb6304",
-  "69726c9c2160f63a",
-  "cdab871b3e303b05",
-  "b067b4666424149c",
-  "3a8e8aca7b504593",
-  "8fcf7182d3f7df4a",
-  "7cf82bb592c6ffad",
-  "b47328aa35ad9d38",
   "89453b463ef35644",
   "a2f67747e4fa44db",
   "cf06d878fd1ac627",
@@ -7769,6 +7798,18 @@
   "e94a75ebd03faea0",
   "4264cb7d17d6aba0",
   "8a54d5bf60474310",
-  "f679545c7373aa55"
+  "f679545c7373aa55",
+  "33d6088a9cb4d06c",
+  "56d6cd82470c7dd5",
+  "a1e4b1ce1faa978b",
+  "9525d162e102f69c",
+  "27da7080ac11c360",
+  "fde506dbc7c13a68",
+  "a1a78ce8b2e4f1dc",
+  "8a607f7fecefb667",
+  "8f7a2facb169fd24",
+  "36c86b57eaeac5ee",
+  "95ffd162ffad0085",
+  "72108dc2afd7ae53"
  ]
 }
