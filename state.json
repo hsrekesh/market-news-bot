@@ -49,6 +49,16 @@
    "ts": "2026-12-13T13:01:13.981187+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices reduce the cost of imported energy, which helps control inflation and supports the country's trade balance."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNlMGF2V1d0SkNGSzFlNkNzUnpPajBKU1h1a1hNa0RfSTdZSjVleWNRdXo1N09DbFhyU0VNWUhGaFc0QUZKT2FuMUw1XzFaeHZreU1hMy1wZjJxYkI2ek1OQ0tvdVVyU2JuX1I0czZtR08wem1mNFNLU216N05ORldEeEZsRkdxTU5VQk1VS2JUc043TVdxbDdxdXR4NjB5M1pYNEQxV3U0OXh5UnVjS0NFOHZIX1o3WG9IVDdRUzjSAcgBQVVfeXFMUDZLaW9RcF82TmUwaVZJa2NGQlJucDRxcUdDT1A1WmsyVExnQ2lvdkFDbU1XcU96bUp2SVdLb0lqcWw2eDlsZ0RoV2NmQWlSVV81dE1HMklVNnFYWXVfejdNbVotVktESGU2UERUamdRUEYxLUZrYms0YUtjamJxOVg0RmptTjdaS3lySUNKME13d1JCZUEySmZmV0tIVEk5cmQtdHF3dVZkRHc3bExOZEd1dHVJV1VGZ2YzN0NaUm9RZkZMTjItLTE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "The Indian rupee strengthened from Rs 97 to Rs 92 against the US dollar.",
+   "ts": "2026-12-13T13:31:01.158794+00:00",
+   "verdict": "positive",
+   "why": "A stronger rupee makes imports cheaper for the country, which helps control inflation and stabilizes the domestic economy."
   }
  ],
  "events": [
@@ -3250,7 +3260,8 @@
    "sentiment": -3,
    "sources": [
     "Fox News",
-    "Yahoo"
+    "Yahoo",
+    "InsuranceNewsNet"
    ],
    "title": "Federal Reserve looks to raise interest rates - Fox News",
    "topic": "US Federal Reserve",
@@ -5481,19 +5492,36 @@
    "ts": "2026-12-13T12:50:59+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "eae1dedfcc592fb9",
+   "impact": 7,
+   "line": "The Indian rupee strengthened from Rs 97 to Rs 92 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNlMGF2V1d0SkNGSzFlNkNzUnpPajBKU1h1a1hNa0RfSTdZSjVleWNRdXo1N09DbFhyU0VNWUhGaFc0QUZKT2FuMUw1XzFaeHZreU1hMy1wZjJxYkI2ek1OQ0tvdVVyU2JuX1I0czZtR08wem1mNFNLU216N05ORldEeEZsRkdxTU5VQk1VS2JUc043TVdxbDdxdXR4NjB5M1pYNEQxV3U0OXh5UnVjS0NFOHZIX1o3WG9IVDdRUzjSAcgBQVVfeXFMUDZLaW9RcF82TmUwaVZJa2NGQlJucDRxcUdDT1A1WmsyVExnQ2lvdkFDbU1XcU96bUp2SVdLb0lqcWw2eDlsZ0RoV2NmQWlSVV81dE1HMklVNnFYWXVfejdNbVotVktESGU2UERUamdRUEYxLUZrYms0YUtjamJxOVg0RmptTjdaS3lySUNKME13d1JCZUEySmZmV0tIVEk5cmQtdHF3dVZkRHc3bExOZEd1dHVJV1VGZ2YzN0NaUm9RZkZMTjItLTE?oc=5",
+   "norm": "from rs 97 to rs 92 how foreign inflows and crude oil s slide rescued the rupee",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices and a stronger rupee reduce import costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "From Rs 97 To Rs 92: How Foreign Inflows And Crude Oil’s Slide Rescued The Rupee - NDTV Profit",
+   "topic": "Rupee strength",
+   "ts": "2026-12-13T12:48:34+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T12:01:14.222115+00:00",
@@ -5566,16 +5594,6 @@
   }
  ],
  "seen": [
-  "4fcc40d017a2a665",
-  "45e16af9a3e3f72f",
-  "b8e943e4d4019a96",
-  "f5fb2d4fd746fa99",
-  "cbe008aae821d19b",
-  "b2b885fd29f3b736",
-  "03de13da4ad09736",
-  "fa468701476d3a10",
-  "ca02e65319970772",
-  "ee2d04156ad8d93e",
   "b382962f6f9a0f21",
   "200bcd1305e28869",
   "d8d6ee0ac230bc96",
@@ -9565,6 +9583,16 @@
   "356339c452c20a27",
   "b2a983853d3de012",
   "764b6987501a581d",
-  "24f5de0b33a16edd"
+  "24f5de0b33a16edd",
+  "9f1bf5d703978a1d",
+  "4c824a04b1831282",
+  "ebbb8d4fd49b08a9",
+  "d87c094daeadeb3b",
+  "1911b7f1c34ded7a",
+  "ec3f5e0b5dccdfb0",
+  "c87f9519f8e5c755",
+  "47548dadce0af2ee",
+  "eae1dedfcc592fb9",
+  "ad5ed7add9fd0699"
  ]
 }
