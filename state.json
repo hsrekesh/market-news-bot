@@ -49,6 +49,16 @@
    "ts": "2026-12-13T09:31:03.890474+00:00",
    "verdict": "positive",
    "why": "India is a major importer of crude oil, so lower global prices reduce import costs and help control inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakVDSFNNWlk2NlB0TGM2dWc3SllmWTROYzlQaFcweUY2VHNzaVZNZkF3UlJ0aGViVkhOckhsODY5TURGTkt2Zk8tWXRZMktDMXlkVFFkYTFCNks0RU93UVY5MXVvZ0dINFF4anJ2cVI0WWVsVmYxSEk3NThmd2V6U3R4d3E2a1prVlROcW9FYTVLa05LeFZnag?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Siasat Daily)",
+   "title": "Analysts say stock markets will closely watch upcoming inflation data and crude oil prices.",
+   "ts": "2026-12-13T09:45:49.893541+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about inflation and crude oil because they directly influence overall business costs, profit margins, and interest rate decisions."
   }
  ],
  "events": [
@@ -4897,6 +4907,58 @@
    "ts": "2026-12-13T07:51:01+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "bc538a28dd7fde24",
+   "impact": 5,
+   "line": "Analysts say stock markets will closely watch upcoming inflation data and crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakVDSFNNWlk2NlB0TGM2dWc3SllmWTROYzlQaFcweUY2VHNzaVZNZkF3UlJ0aGViVkhOckhsODY5TURGTkt2Zk8tWXRZMktDMXlkVFFkYTFCNks0RU93UVY5MXVvZ0dINFF4anJ2cVI0WWVsVmYxSEk3NThmd2V6U3R4d3E2a1prVlROcW9FYTVLa05LeFZnag?oc=5",
+   "norm": "stock markets to track inflation data crude oil prices analysts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and overall market costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Siasat Daily"
+   ],
+   "title": "Stock markets to track inflation data, crude oil prices: Analysts - The Siasat Daily",
+   "topic": "inflation data crude",
+   "ts": "2026-12-13T09:38:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "dd437746c08c8e63",
+   "impact": 3,
+   "line": "A news article discussed the impact of Canada-India tariff shifts on Tata Consumer Products stock.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTlB1Y0Z5cU96OUZBMzB4Q2p6THJVcnlDaTVUSHVUemtOcFRrWElFTUg3TjNDSWtBWFNkZ093ekFNSHNkeV9rbEVYSWlJZFp3TUxwVHdQRGw2a1pRbFNKVDRPTmVhTGxwMFdoTV82YmwyTTdaajJ4aFVPYkNJQzBONGV5bUwtMTVTeGNVbjE4dFVFUGZQc3NjUS1kNGFGbTI0UGc?oc=5",
+   "norm": "tata consumer products stock and the canada india tariff shift",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Potential impact of tariff shifts on consumer goods companies operating internationally.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "Tata Consumer Products Stock And The Canada India Tariff Shift - Yahoo Finance",
+   "topic": "Tata Consumer tariffs",
+   "ts": "2026-12-13T09:08:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -4908,7 +4970,8 @@
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
-  "63121390eab5080e": 1
+  "63121390eab5080e": 1,
+  "a27842b8b852030f": 1
  },
  "risk_history": [
   {
@@ -4961,14 +5024,6 @@
   }
  ],
  "seen": [
-  "9e6aefa549418367",
-  "8f75a9a1830dae3c",
-  "a2d6fc7354540faf",
-  "a497cdf7a155934c",
-  "ef109112bfdf8fda",
-  "cf4181a813e451d5",
-  "d07c79b153b1846b",
-  "1610a42d1a15b046",
   "468948dc2827b1bf",
   "f42076c6cf525ae7",
   "4de74e622d5b236b",
@@ -8960,6 +9015,14 @@
   "de072c701311bc88",
   "f0a584a65ce6c7d3",
   "7e6a5cef5fa49082",
-  "443741ae9e84a7b7"
+  "443741ae9e84a7b7",
+  "5699810a1098f673",
+  "4627dc1f5c3472b4",
+  "1ca93ec5b81e6f74",
+  "7f06f1aaa0217d5b",
+  "bc538a28dd7fde24",
+  "eca5bc023770890e",
+  "1e0dd829473b04ad",
+  "dd437746c08c8e63"
  ]
 }
