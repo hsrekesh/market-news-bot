@@ -249,6 +249,16 @@
    "ts": "2026-12-13T23:15:47.112090+00:00",
    "verdict": "positive",
    "why": "Markets care because crude oil is a major cost for economies like India, and lower prices can reduce import bills and ease inflation pressures."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmNlZEtZSmJmZzNZYnNDbVp5NGlKc2d1YWw3OVF2V3ItVE9zQlh0NVFXZEpfWXZlUHRZVlhfTUxnTGhhUF9ERFRuUlBubUIxY2lMaFlDdEg0MFIyYVV3WWZHRTA1ekZBUl9IcklCZVJ3VU43TVVleVVUNElrODB1cg?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (ET BFSI)",
+   "title": "The Reserve Bank of India held a live stream for its monetary policy committee update.",
+   "ts": "2026-12-13T23:45:49.210594+00:00",
+   "verdict": "mixed",
+   "why": "Changes in central bank policies dictate borrowing costs and market liquidity in India. Investors and citizens closely track these updates to understand where interest rates are heading."
   }
  ],
  "events": [
@@ -7028,6 +7038,37 @@
    "ts": "2026-12-13T23:11:33+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c6607580de2cb593",
+   "impact": 7,
+   "line": "The Reserve Bank of India held a live stream for its monetary policy committee update.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmNlZEtZSmJmZzNZYnNDbVp5NGlKc2d1YWw3OVF2V3ItVE9zQlh0NVFXZEpfWXZlUHRZVlhfTUxnTGhhUF9ERFRuUlBubUIxY2lMaFlDdEg0MFIyYVV3WWZHRTA1ekZBUl9IcklCZVJ3VU43TVVleVVUNElrODB1cg?oc=5",
+   "norm": "rbi mpc policy live streaming",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate adjustments impact loan demand and deposit costs for financial institutions.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher lending rates can slow down home sales and property buying.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "ET BFSI"
+   ],
+   "title": "rbi mpc policy live streaming - ET BFSI",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-13T18:08:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -7119,19 +7160,6 @@
   }
  ],
  "seen": [
-  "44d57df6f863032c",
-  "2659f94a107144a6",
-  "5d6b6d55b2ef7618",
-  "66702c17068eacfe",
-  "a8b8a98ec33a9193",
-  "61b976056fc183e8",
-  "eb6f475bfee6dcf2",
-  "c5d9e61a7ec6965c",
-  "630c5b690937250e",
-  "b50f198d975bf90b",
-  "9e638acf4b2b2fc3",
-  "e8e21f5d18ac572f",
-  "6d68ea92e277ec47",
   "9d304cc8ac4f0f76",
   "41fbbe8e0ec29e6c",
   "b1810937e184f047",
@@ -11118,6 +11146,19 @@
   "49e5cdeae9ed0e8c",
   "435c54cd86af42c5",
   "8fa51e4935ee6844",
-  "657c4c265b45a5fa"
+  "657c4c265b45a5fa",
+  "3f3cc988b2edf698",
+  "679a64e066f1a348",
+  "54e942a1ff9f0aae",
+  "9676c572b7cb5bbe",
+  "82903ea952098241",
+  "0cbc94e6d853e47f",
+  "35ce81ab0402f9ec",
+  "c6607580de2cb593",
+  "f27502255e52a72a",
+  "45f3653a98fddff8",
+  "4bfb0830217690d3",
+  "bf4ed9b8ba754eb0",
+  "2fa5151d81ad9e61"
  ]
 }
