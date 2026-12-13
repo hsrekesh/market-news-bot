@@ -99,6 +99,26 @@
    "ts": "2026-12-13T17:31:01.326086+00:00",
    "verdict": "positive",
    "why": "India imports most of its crude oil, so cheaper oil can reduce import bills and help stabilize the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Limapagi)",
+   "title": "US central bank officials hint at further interest rate increases because price rises continue.",
+   "ts": "2026-12-13T18:01:19.076240+00:00",
+   "verdict": "negative",
+   "why": "Global markets pay close attention to US interest rates because they influence where global money flows and how expensive it is to borrow across the world."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbDVRNTRrRUplbGw5SVFPTWNXY3VEUnNKcjdiSlM3LVZoRDZkakZ6aXJseHZjVEVTZVVacGlHbEhVTmswN1piOGNmbmRMVXo5NGpaYnhxM3RZbngzcmhCMWQxV2Y4d0ZvRUNnTWwwVDJpa055Y0d3TzlKSQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Cryptonomist)",
+   "title": "Risks to the stock market are rising due to slowing company earnings and US central bank policies.",
+   "ts": "2026-12-13T18:01:19.076240+00:00",
+   "verdict": "mixed",
+   "why": "Global market trends heavily influence foreign investments in India, affecting local stock prices and currency strength."
   }
  ],
  "events": [
@@ -6156,6 +6176,80 @@
    "ts": "2026-12-13T17:15:06+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "300d2c2f99ef7e27",
+   "impact": 5,
+   "line": "US central bank officials hint at further interest rate increases because price rises continue.",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5",
+   "norm": "fed officials signal more rate hikes as inflation persists",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten liquidity and increase borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Limapagi",
+    "cwibc.co.id",
+    "bsinews.id"
+   ],
+   "title": "Fed Officials Signal More Rate Hikes as Inflation Persists - Limapagi",
+   "topic": "US interest rates",
+   "ts": "2026-12-13T17:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a2ec982296d18604",
+   "impact": 3,
+   "line": "Iraq has confirmed it will stay in OPEC while asking for a higher oil production quota.",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcjZuS1YzN1JiVkxWWGhDVzdjNFJRZGNnT3F6Y1RNZHd4VFBIb09oSWZab1A3cVlwdzUxTG5RWVc4RzBoY1RROFJGdU5LdUxJ?oc=5",
+   "norm": "iraq rules out leaving opec seeks higher oil quota",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude supply can influence global oil prices, affecting refiners and fuel producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Basnews"
+   ],
+   "title": "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Quota - Basnews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T15:03:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a8a821150b8a2a47",
+   "impact": 5,
+   "line": "Risks to the stock market are rising due to slowing company earnings and US central bank policies.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbDVRNTRrRUplbGw5SVFPTWNXY3VEUnNKcjdiSlM3LVZoRDZkakZ6aXJseHZjVEVTZVVacGlHbEhVTmswN1piOGNmbmRMVXo5NGpaYnhxM3RZbngzcmhCMWQxV2Y4d0ZvRUNnTWwwVDJpa055Y0d3TzlKSQ?oc=5",
+   "norm": "federal reserve bull market risk rises with earnings slowdown",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "The Cryptonomist"
+   ],
+   "title": "Federal Reserve Bull Market Risk Rises With Earnings Slowdown - The Cryptonomist",
+   "topic": "Federal Reserve risk",
+   "ts": "2026-12-13T17:44:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -6247,15 +6341,6 @@
   }
  ],
  "seen": [
-  "efb3e072540e60c1",
-  "4ba7aa8967bbb9b0",
-  "43bdda6ae27d7786",
-  "ae02542ec3f35212",
-  "9b082714b39b51d2",
-  "bc7b0e2b0a69db37",
-  "a6f0e60f19288625",
-  "4c27897975585bbd",
-  "c04b7cdce2db8abc",
   "b57a07c9a1cb7f1c",
   "5cce835f280afffe",
   "150d2044f3a5a110",
@@ -10246,6 +10331,15 @@
   "c3a37129f2dcc07d",
   "494f5c6b767cc99b",
   "c76ccbd9e29f4268",
-  "1f8e72f72c2fb7f6"
+  "1f8e72f72c2fb7f6",
+  "90ab363641bf679e",
+  "fb0076686f061087",
+  "54e67fd5e40892af",
+  "7c08ccbf62d91aca",
+  "300d2c2f99ef7e27",
+  "85acf2a112bb9aeb",
+  "a25f9759ea8808d4",
+  "a2ec982296d18604",
+  "a8a821150b8a2a47"
  ]
 }
