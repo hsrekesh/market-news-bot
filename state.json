@@ -129,6 +129,16 @@
    "ts": "2026-12-13T10:31:04.820714+00:00",
    "verdict": "positive",
    "why": "Markets care because lowering trade barriers can open new business opportunities and boost exports for companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOENfcWtxNEsyOTJ0TmlqUXNJNmNRc3hyUUJKUmdfVHQwcTJ6Rm1wb3QyVkcxa2VzOG9xNWRweGM0eE9QdWdfUGQ3UjNmdWtpOEVYSllrOGJDc0pIeTJIazRjc0ZVTlJXWlZfZlZCRG51ZHdEeEJfU2p2QnRSNTdRYVJwdHJ1ODJZQzl0UUdyeDJPX0p6ZW1HZ05ReUpCVkpRNkxRdURTdlBHYlBTTmFlaHY4N2xrRG9VMkJEQ1k0NEtVRGdEcF9JUg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Hawk)",
+   "title": "Upcoming inflation figures, crude oil prices, and foreign investor money movements will guide the stock market this week.",
+   "ts": "2026-12-13T10:45:50.000994+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because inflation affects household budgets and interest rates, crude oil changes import costs, and foreign money movements drive stock prices up or down."
   }
  ],
  "events": [
@@ -5105,7 +5115,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "ET BFSI"
+    "ET BFSI",
+    "BusinessLine"
    ],
    "title": "Stock markets to track inflation data, oil prices, trading activity of foreign investors: Analysts - ET BFSI",
    "topic": "Market tracking factors",
@@ -5198,6 +5209,32 @@
    "ts": "2026-12-13T10:01:28+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "76247be0699218d9",
+   "impact": 5,
+   "line": "Upcoming inflation figures, crude oil prices, and foreign investor money movements will guide the stock market this week.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOENfcWtxNEsyOTJ0TmlqUXNJNmNRc3hyUUJKUmdfVHQwcTJ6Rm1wb3QyVkcxa2VzOG9xNWRweGM0eE9QdWdfUGQ3UjNmdWtpOEVYSllrOGJDc0pIeTJIazRjc0ZVTlJXWlZfZlZCRG51ZHdEeEJfU2p2QnRSNTdRYVJwdHJ1ODJZQzl0UUdyeDJPX0p6ZW1HZ05ReUpCVkpRNkxRdURTdlBHYlBTTmFlaHY4N2xrRG9VMkJEQ1k0NEtVRGdEcF9JUg?oc=5",
+   "norm": "inflation data crude oil prices fii flows likely to drive stock market this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices directly affect energy companies and overall market costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "Inflation data, crude oil prices, FII flows likely to drive stock market this week - The Hawk",
+   "topic": "Market weekly drivers",
+   "ts": "2026-12-13T10:36:33+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -5266,20 +5303,6 @@
   }
  ],
  "seen": [
-  "0699f83edee59fb2",
-  "613a8eddb700acbd",
-  "2a965e1a911fc2c2",
-  "0507c1d29ef0802c",
-  "355c167cf3481c3f",
-  "835eb529767d1947",
-  "dbb8f68f31a52631",
-  "2c56dd464001953d",
-  "250f3139c8bf4ac3",
-  "b313c728e1924307",
-  "8910b5a3af092a50",
-  "531ef4aaa3b53d30",
-  "5001e464dd2a6620",
-  "4946477176480bb1",
   "b0b9602549ab8527",
   "462816e498d54626",
   "3ad381f383eabea9",
@@ -9265,6 +9288,20 @@
   "42e546995b039265",
   "3e17cb028da71311",
   "1b303bb9da62eb62",
-  "84e6a87d3fcf2eb2"
+  "84e6a87d3fcf2eb2",
+  "771f4da8f2075fec",
+  "b37c08d08006e6bc",
+  "d90d3a8326d00730",
+  "c42da6cc4e2a18a2",
+  "a123b9e68d1ad520",
+  "8ce714d2b1b75e63",
+  "0ef5017ebc6c2d65",
+  "a61a0a70ba45bdad",
+  "7a18d8fe2afca193",
+  "26ff9c58a5fe5878",
+  "06cce19b88c1ad76",
+  "76247be0699218d9",
+  "d6e0bb60b77fedb6",
+  "1944389f6ba7fac0"
  ]
 }
