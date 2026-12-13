@@ -109,6 +109,16 @@
    "ts": "2026-12-13T04:15:49.264576+00:00",
    "verdict": "positive",
    "why": "Markets care because international trade deals affect how easily companies can sell goods abroad and how local industries face foreign competition."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzAtZkhzbWd1Z0F5RVRBZkVXUGdzZEFPZXQ4T1ZLejJ3MkRacDJKaWJVSDhkYXVaOEpPUHlmVGZsdUFQRTRkWjl4clNhSktxM2pyZlYweFRFM3Fkd01iN0RPQ1J1aHkydGg5MXlNbjZqMEhfWU9wblJsZGoyWE82UjB6clRFYXVYUXZuMExNREwwckpsbml1OFBlOUFYajJvaEVTZVJ5aUdnWTQ0aXlMZ3ZBQWxKeVhN0gHGAUFVX3lxTE1ZbmJJcXBQaW4tMTA2ZUJEYVFtOFVFclpqcl8xZlc3RFh6blhoajE0V0RLZzBUTzFMdTR6MUNKUXdpUTlWUjEyalYtaG1CZXR0VFAtckc4QUhBb284UXp0V0tTd0ZrMzZRb2xkS2lzdmc1YXgycTF0QWs0aE5LazgxX0FVRnRmRTc4TGlzWUNtT19lOUlpUlVpU2ZXYWhFejdKbjA0Z2hsc0ZKTV8wLTNIQkkyeEEzdktJc0tTX2JMVGRpRnNaQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (National Herald)",
+   "title": "Iran is facing a severe winter energy shortage due to ongoing war and sanctions.",
+   "ts": "2026-12-13T04:31:06.253015+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any stress in major energy-producing regions can disrupt global supplies and push up oil prices."
   }
  ],
  "events": [
@@ -3578,7 +3588,8 @@
     "The Lufkin Daily News",
     "Yahoo! Finance Canada",
     "The Business Standard",
-    "Merced Sun-Star"
+    "Merced Sun-Star",
+    "The Jakarta Post"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -4141,6 +4152,32 @@
    "ts": "2026-12-13T03:15:40+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4336fe248fc40309",
+   "impact": 5,
+   "line": "Iran is facing a severe winter energy shortage due to ongoing war and sanctions.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzAtZkhzbWd1Z0F5RVRBZkVXUGdzZEFPZXQ4T1ZLejJ3MkRacDJKaWJVSDhkYXVaOEpPUHlmVGZsdUFQRTRkWjl4clNhSktxM2pyZlYweFRFM3Fkd01iN0RPQ1J1aHkydGg5MXlNbjZqMEhfWU9wblJsZGoyWE82UjB6clRFYXVYUXZuMExNREwwckpsbml1OFBlOUFYajJvaEVTZVJ5aUdnWTQ0aXlMZ3ZBQWxKeVhN0gHGAUFVX3lxTE1ZbmJJcXBQaW4tMTA2ZUJEYVFtOFVFclpqcl8xZlc3RFh6blhoajE0V0RLZzBUTzFMdTR6MUNKUXdpUTlWUjEyalYtaG1CZXR0VFAtckc4QUhBb284UXp0V0tTd0ZrMzZRb2xkS2lzdmc1YXgycTF0QWs0aE5LazgxX0FVRnRmRTc4TGlzWUNtT19lOUlpUlVpU2ZXYWhFejdKbjA0Z2hsc0ZKTV8wLTNIQkkyeEEzdktJc0tTX2JMVGRpRnNaQQ?oc=5",
+   "norm": "iran faces deepening winter energy crisis amid us sanctions and war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global energy supply tensions can cause volatility in energy sector stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "National Herald"
+   ],
+   "title": "Iran faces deepening winter energy crisis amid US sanctions and war - National Herald",
+   "topic": "Iran energy crisis",
+   "ts": "2026-12-13T03:55:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -4185,12 +4222,6 @@
   }
  ],
  "seen": [
-  "7eceb2e3154383fa",
-  "834a8337760474da",
-  "aed3be15c433050c",
-  "67f89f602afe69ca",
-  "67d1290988d3f624",
-  "8785aee546f98845",
   "70a95f2b11a75ef9",
   "9a757e925d68b45c",
   "aa77a414fffa843c",
@@ -8184,6 +8215,12 @@
   "f81754b791482402",
   "102a34f35c31e865",
   "b193c3106d26d00a",
-  "4429f1745eca4c92"
+  "4429f1745eca4c92",
+  "5f647b481b404073",
+  "8ef79992c6874ff9",
+  "9c2b1e089427c822",
+  "a51b1f1e26146d54",
+  "f75c2447c67aff5b",
+  "4336fe248fc40309"
  ]
 }
