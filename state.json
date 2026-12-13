@@ -49,6 +49,16 @@
    "ts": "2026-12-13T06:45:48.262255+00:00",
    "verdict": "negative",
    "why": "Global investors watch US interest rates closely because higher rates there draw money away from emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSng5dWh3QWZXWnBEOHAwQUJqd0ZXU2pwZGxtZGdzY3ltV0lZV1QtcDI5R1QweDNxWW9zMkJpX3FqU3JsQk5VLUZpMlNJQ2laVDlDR2V2MGxEUWw1WnVOV2Z6N1JLbURxZlJXQXdSYUZZc2tRTGVmUFhuejFSNGw2NExwNEwwQVRDY1pkV3h1LTAxWjNLSENvTm40d2QxS1pLNWoza25LekNBbEJaNVRKR1BLa0J6VjNSelE?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (FinanceFeeds)",
+   "title": "Brent crude oil prices dropped to $84.77, marking the lowest settlement price since August.",
+   "ts": "2026-12-13T07:15:47.695668+00:00",
+   "verdict": "positive",
+   "why": "Lower oil prices help reduce import bills and can ease inflation pressures in energy-importing nations like India."
   }
  ],
  "events": [
@@ -4441,43 +4451,65 @@
    "ts": "2026-12-13T00:54:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "17e610a80f5fe4c0",
+   "impact": 5,
+   "line": "Brent crude oil prices dropped to $84.77, marking the lowest settlement price since August.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSng5dWh3QWZXWnBEOHAwQUJqd0ZXU2pwZGxtZGdzY3ltV0lZV1QtcDI5R1QweDNxWW9zMkJpX3FqU3JsQk5VLUZpMlNJQ2laVDlDR2V2MGxEUWw1WnVOV2Z6N1JLbURxZlJXQXdSYUZZc2tRTGVmUFhuejFSNGw2NExwNEwwQVRDY1pkV3h1LTAxWjNLSENvTm40d2QxS1pLNWoza25LekNBbEJaNVRKR1BLa0J6VjNSelE?oc=5",
+   "norm": "oil price today brent 84 77 lowest settle since august",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper fuel prospects can support consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Oil Price Today: Brent $84.77, Lowest Settle Since August - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T06:51:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c7074c93db0ac2fe",
+   "impact": 4,
+   "line": "India and Canada have concluded their trade agreement talks covering tariffs and services.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQV9YR1N0QTNzRm93YXRTbTd3UUpLeDh0d283cm03S0ZwcGRxUS1qVTc1dEx2SFk4N200Ykx3WFNNSW55UEdmZ2txMllYSTZZamc2VzVHaWQ3cXFuLXZWY1JiUnh0MUJrdE1jQjU4Z0RIb1ZhWkl4RmVGaDRlYkItYnIwX25jbUliYk1NZ3dVZnpRUjBNSks0eENndHh6TTdRdFFmZQ?oc=5",
+   "norm": "india canada cepa talks conclude with broad tariff and services commitments",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Policy Edge"
+   ],
+   "title": "India–Canada CEPA Talks Conclude With Broad Tariff and Services Commitments - The Policy Edge",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T06:59:04+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T05:31:05.705623+00:00",
- "last_risk_check": "2026-12-13T06:15:46.763049+00:00",
+ "last_risk_check": "2026-12-13T07:15:47.695668+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -4519,25 +4551,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T06:15:46.763049+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-13T07:15:47.695668+00:00"
   }
  ],
  "seen": [
-  "f1bde66e04dd645e",
-  "3f1e2b6ff1407de9",
-  "0598cbdc398c3274",
-  "5d75915a384839cf",
-  "4aacebd5e9673d53",
-  "d21753b805a80706",
-  "e9af61aee78c7f1f",
-  "a33ce06a55721635",
-  "5851b579999ca4b2",
-  "afc5c7669fc63b6e",
-  "74225c70d8df385b",
-  "fb6387008e8e5a97",
-  "2c1c4911c3695cdb",
-  "52f494a64b8f37f7",
-  "a9c6c6f64cea45d9",
-  "789aeb41395d99f5",
   "fb3a56cee72f932c",
   "72e18bbb910da168",
   "e3ef39509eb92274",
@@ -8521,6 +8541,22 @@
   "9bc472f8df3f3c46",
   "b9427c59920fedda",
   "09fd276941f4c11b",
-  "b46651c7c495205c"
+  "b46651c7c495205c",
+  "8218b8303e238605",
+  "c0dd146db903dfdf",
+  "5d26ee4650b2a77e",
+  "07da2c79852ff732",
+  "a412d2f21caeae27",
+  "debe14b3b66a92ae",
+  "1202fafd7a16c8a4",
+  "c836f170bcca891f",
+  "3f084fceadb178ee",
+  "80a5f79502d51d13",
+  "53cf64491fa96f3b",
+  "27dfa93817ff320b",
+  "17e610a80f5fe4c0",
+  "cc2881053b365e92",
+  "353a47fb12c1a7d8",
+  "c7074c93db0ac2fe"
  ]
 }
