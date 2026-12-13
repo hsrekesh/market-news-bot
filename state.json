@@ -329,6 +329,26 @@
    "ts": "2026-12-13T00:45:46.590489+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in crude oil affect import costs, Budget hopes drive specific sector stocks, and IPOs shift liquidity around the market."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVjAyVVRBeGJCMUkxbHVkS1hFenB0dlpFbnZPYmhhMEJ5ek41Uk1rcHpzd05qUy1ZQmtMbUk2R2Y4S3dPLS0wSXVVQTVGWXhOa1l0MDdKMVNuTnM4TVEwQ2tDY2IxRm5jUllHcXlKeDZNOURnWER6dDJuSEt3QlA1S2RYMTJCSUg3X3pjaGI2ZkdWZy1aaFpxR1NPTG4yUFZ4aUVQVEYwTUs2OGNSZ1ZYbF9nczdHWUxvaFdlSDRlY3JwdGRCbUdPb3hxb1RwQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (www.marketscreener.com)",
+   "title": "Canada and India have reached a trade deal involving farm tax concessions and investment promises.",
+   "ts": "2026-12-13T01:01:29.608195+00:00",
+   "verdict": "positive",
+   "why": "Trade agreements can open up new business opportunities and affect specific industries that trade internationally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXJpX21FVjlMR280RGRRekI1VmIyVnZaTERhMVNKZ3ZQQ2VqcGEtTUs2ZlYtaks0Mkc1R3UydFdHVmdudUVadEdCSHNUMVZWMXhhRVdCR1FCWnNsQkl2ZjRNU2xucUo1YnlVOF9ta0RYc0Nncm1GS1VDZlk5amY2YWtIM2plcjdJeXJ5RGt1S3ZVamxWTHlGWnlLN0pzSWFqVmFyNTNrTzMyTW42bUlZYy1GREFWcVgtYjNpcHpjZw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (联合早报)",
+   "title": "Canada and India have reached a trade agreement to reduce or remove taxes on most traded goods.",
+   "ts": "2026-12-13T01:01:29.608195+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade taxes can boost exports and business revenues for companies trading between Canada and India."
   }
  ],
  "events": [
@@ -3778,15 +3798,50 @@
    "ts": "2026-12-13T00:30:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f3f78b724da58db5",
+   "impact": 5,
+   "line": "Canada and India have reached a trade deal involving farm tax concessions and investment promises.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVjAyVVRBeGJCMUkxbHVkS1hFenB0dlpFbnZPYmhhMEJ5ek41Uk1rcHpzd05qUy1ZQmtMbUk2R2Y4S3dPLS0wSXVVQTVGWXhOa1l0MDdKMVNuTnM4TVEwQ2tDY2IxRm5jUllHcXlKeDZNOURnWER6dDJuSEt3QlA1S2RYMTJCSUg3X3pjaGI2ZkdWZy1aaFpxR1NPTG4yUFZ4aUVQVEYwTUs2OGNSZ1ZYbF9nczdHWUxvaFdlSDRlY3JwdGRCbUdPb3hxb1RwQQ?oc=5",
+   "norm": "canada clinches india trade deal with farm tariff concessions investment pledges",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T00:58:15+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f4aacdb2daa854a4",
+   "impact": 5,
+   "line": "Canada and India have reached a trade agreement to reduce or remove taxes on most traded goods.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXJpX21FVjlMR280RGRRekI1VmIyVnZaTERhMVNKZ3ZQQ2VqcGEtTUs2ZlYtaks0Mkc1R3UydFdHVmdudUVadEdCSHNUMVZWMXhhRVdCR1FCWnNsQkl2ZjRNU2xucUo1YnlVOF9ta0RYc0Nncm1GS1VDZlk5amY2YWtIM2plcjdJeXJ5RGt1S3ZVamxWTHlGWnlLN0pzSWFqVmFyNTNrTzMyTW42bUlZYy1GREFWcVgtYjNpcHpjZw?oc=5",
+   "norm": "canada and india reach trade deal to cut or eliminate tariffs on over 95 of bilateral trade",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "联合早报"
+   ],
+   "title": "Canada and India reach trade deal to cut or eliminate tariffs on over 95% of bilateral trade - 联合早报",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T00:46:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "SEBI": {
-   "error": "URLError: <urlopen error timed out>",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-12",
  "last_digest": "2026-12-12T16:01:15.759994+00:00",
@@ -3811,13 +3866,6 @@
   }
  ],
  "seen": [
-  "89453b463ef35644",
-  "a2f67747e4fa44db",
-  "cf06d878fd1ac627",
-  "3364142b412a1fd8",
-  "33955675f4941a7a",
-  "0535772d9f36835a",
-  "7465f98473184f8b",
   "91e0734d94730fff",
   "b3fc9f218f5ae773",
   "e508ae228888bd08",
@@ -7810,6 +7858,13 @@
   "8f7a2facb169fd24",
   "36c86b57eaeac5ee",
   "95ffd162ffad0085",
-  "72108dc2afd7ae53"
+  "72108dc2afd7ae53",
+  "3734b9d3cc1692e5",
+  "11f67f38d00279b2",
+  "91fbccbcaa116e70",
+  "3bbc9064d4663fe7",
+  "76b292f6708221c6",
+  "f3f78b724da58db5",
+  "f4aacdb2daa854a4"
  ]
 }
