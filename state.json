@@ -6920,10 +6920,45 @@
    "ts": "2026-12-13T21:43:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "034f2b6dc92fa9d7",
+   "impact": 3,
+   "line": "India released nearly one million liters of Scotch whisky following a tariff disagreement with the United Kingdom.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sZl9vVVBlWG51bkFOckxGblNGNDFWZ2hqTktWWGppMU9BSm13bENoaldoeEg4dkM0dVNVRlk1ZFN3MHYyeTVQeDkyY0tGNzltQTRLeDg2RW1ZVDFoVHVaMFN5R1ppMTM4Y1FaZmF6ZGstTndhdlE?oc=5",
+   "norm": "india releases nearly 1 million liters of scotch whisky after tariff standoff with uk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Resolution of tariff issues allows blocked imported beverages to enter the market.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "India Releases Nearly 1 Million Liters of Scotch Whisky After Tariff Standoff With UK - BigGo Finance",
+   "topic": "UK India tariffs",
+   "ts": "2026-12-13T21:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
@@ -7011,15 +7046,6 @@
   }
  ],
  "seen": [
-  "8bab71baf9943f52",
-  "f46d3fae5acec25f",
-  "48022ef8b2717b13",
-  "97757286cad1bacc",
-  "f83c9fd4ecb8e8aa",
-  "b79b13fdf4fea873",
-  "6cf9ce5044a1e839",
-  "e05a0d455ca0d63c",
-  "af76972b887d0f24",
   "b8ed0b59e56b011a",
   "33f1623982763e1c",
   "d79105d6bbaa16d0",
@@ -11010,6 +11036,15 @@
   "56245a7b9030dc82",
   "62e10f9813c5bd9c",
   "75e0696cd5649189",
-  "97d30cfbd3762fdb"
+  "97d30cfbd3762fdb",
+  "e62ecc7635568506",
+  "2fba904fcc0d954b",
+  "3759b9b99e867f5f",
+  "cfe952912a2d9822",
+  "a745adefadb48217",
+  "7519617bbdce3d40",
+  "3f6bcebead9b0164",
+  "4336872aeb73356e",
+  "034f2b6dc92fa9d7"
  ]
 }
