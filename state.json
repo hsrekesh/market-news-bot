@@ -1,5 +1,26 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Washington Post)",
+   "title": "Canada and India have reached a trade deal to eliminate almost all taxes on imported goods.",
+   "ts": "2026-12-13T15:15:44.717737+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lowering taxes on trade can boost business between the two countries, helping companies that export goods. However, the short text lacks specific figures or dates to measure the exact effect."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWU9nMzFOVVI2YUtJZ2JHQWVxSUg3Vko0ZzBQQ09WTlRLMEhiNUNpODlMUDlBRm9udlBQOEp3Nk5VdUR4am94eUw3T1RrSWxJZEw0Y2wtbTBfMWlVdVVoN0oyUEU0eVdBM2ZSQzBXVHZSMXk1Z01KTkd2VmEyUmhxa0o5OXZTdWZIczU0VUtadXQyaUZ3RkE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DD India)",
+   "title": "Indian stock market indices opened flat following news that the US central bank signaled two more interest rate hikes in 2027.",
+   "ts": "2026-12-13T15:15:44.717737+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because actions by the US central bank influence how global investors move their money across the world, including India."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -5664,6 +5685,46 @@
    "ts": "2026-12-13T14:45:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "307abb9e52e3db00",
+   "impact": 5,
+   "line": "Canada and India have reached a trade deal to eliminate almost all taxes on imported goods.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
+   "norm": "canada and india reach trade deal to eliminate almost all tariffs",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Washington Post"
+   ],
+   "title": "Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T15:02:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "bfa76c01e4be6c70",
+   "impact": 5,
+   "line": "Indian stock market indices opened flat following news that the US central bank signaled two more interest rate hikes in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWU9nMzFOVVI2YUtJZ2JHQWVxSUg3Vko0ZzBQQ09WTlRLMEhiNUNpODlMUDlBRm9udlBQOEp3Nk5VdUR4am94eUw3T1RrSWxJZEw0Y2wtbTBfMWlVdVVoN0oyUEU0eVdBM2ZSQzBXVHZSMXk1Z01KTkd2VmEyUmhxa0o5OXZTdWZIczU0VUtadXQyaUZ3RkE?oc=5",
+   "norm": "sensex nifty open flat as fed signals two more hikes in 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "DD India"
+   ],
+   "title": "Sensex, Nifty open flat as Fed signals two more hikes in 2027 - DD India",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-13T14:07:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -5748,16 +5809,6 @@
   }
  ],
  "seen": [
-  "1a0cf059c2bab1a8",
-  "dea4ac8879164ef3",
-  "cd3c1c0ac7f6662b",
-  "6be6dfa00b981074",
-  "6fd752bbf01ec2d7",
-  "1e69ad7c6ecb9108",
-  "4bdb198837fe42f8",
-  "cda4325b67d8c316",
-  "c330d612ed6a43a1",
-  "4ac8fa1f7c545f91",
   "db7fbf1a965448ca",
   "095aaed8fb17b286",
   "f312a9b9e44fb677",
@@ -9747,6 +9798,16 @@
   "9619edf490ece30f",
   "b30506a11190a4ae",
   "1cd3598632b7c35a",
-  "5fd2c5dc9996ce58"
+  "5fd2c5dc9996ce58",
+  "7597230095223cd1",
+  "b280b161a2bc8d20",
+  "2f7fbb16baec3d08",
+  "7d3ee957a11e79f1",
+  "adb60aefb3d89520",
+  "8a275965898d79a0",
+  "517ca3090bd9ee88",
+  "52f6052f5d11522d",
+  "307abb9e52e3db00",
+  "bfa76c01e4be6c70"
  ]
 }
