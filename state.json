@@ -19,6 +19,26 @@
    "ts": "2026-12-13T15:15:44.717737+00:00",
    "verdict": "mixed",
    "why": "Markets care because actions by the US central bank influence how global investors move their money across the world, including India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLWFLWHdPRWZ0WXZmc3FOS041WExfV0tCdm9KWkZrRGRLQWgybjF2TE5rdDZLNWhHOV9DcXZXSjdHWlk4WlpxWlpmNlltaTFNN012V2xRWHVZSnhCQ25ORWpDMHVveW1SMGhZdlk5RzhFaU5qLTFfS1JQZlVzUXMxYmJFM1ZpM1RNT2Fr?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Wisevoter)",
+   "title": "Global crude oil prices have fallen 26 percent from their October high.",
+   "ts": "2026-12-13T15:31:01.071051+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and help ease overall inflation pressures in energy-importing nations."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemVoX3F6Y2ZCc3BfblNIRjhoRjBpV3NTMUNhcTlUX3IwUjluNkE2NWdoOFVmQUNPbFA5cm5raXFsbEhjQTI2em9FSkFUN3Jtc3J6TV9TblEzVV9QdUZpOU5SeUsyYzFLdUk2TWtiS0xERHl6ZVdpLXN6MWRweG44UVVFNk8yeXlkcm5jaGM0RUZiVExSNWk3QU54QkI3RmpDNExfSG95Rm4tUUZLLUlHSDVn0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Fox Business)",
+   "title": "The US Federal Reserve has raised interest rates to protect consumer buying power.",
+   "ts": "2026-12-13T15:31:01.071051+00:00",
+   "verdict": "mixed",
+   "why": "Global markets pay close attention to US interest rate decisions because they influence foreign money movement and currency values worldwide."
   }
  ],
  "events": [
@@ -5725,6 +5745,83 @@
    "ts": "2026-12-13T14:07:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9a89e075b828eebf",
+   "impact": 6,
+   "line": "Global crude oil prices have fallen 26 percent from their October high.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLWFLWHdPRWZ0WXZmc3FOS041WExfV0tCdm9KWkZrRGRLQWgybjF2TE5rdDZLNWhHOV9DcXZXSjdHWlk4WlpxWlpmNlltaTFNN012V2xRWHVZSnhCQ25ORWpDMHVveW1SMGhZdlk5RzhFaU5qLTFfS1JQZlVzUXMxYmJFM1ZpM1RNT2Fr?oc=5",
+   "norm": "crude oil falls 26 from october high as gasoline drops 18 to near 3 40 a gallon",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers and refiners.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can encourage vehicle sales and reduce operating expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Wisevoter"
+   ],
+   "title": "Crude Oil Falls 26% From October High as Gasoline Drops 18% to Near $3.40 a Gallon - Wisevoter",
+   "topic": "Crude oil price drop",
+   "ts": "2026-12-13T14:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3b14969e56426916",
+   "impact": 5,
+   "line": "The US Federal Reserve has raised interest rates to protect consumer buying power.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemVoX3F6Y2ZCc3BfblNIRjhoRjBpV3NTMUNhcTlUX3IwUjluNkE2NWdoOFVmQUNPbFA5cm5raXFsbEhjQTI2em9FSkFUN3Jtc3J6TV9TblEzVV9QdUZpOU5SeUsyYzFLdUk2TWtiS0xERHl6ZVdpLXN6MWRweG44UVVFNk8yeXlkcm5jaGM0RUZiVExSNWk3QU54QkI3RmpDNExfSG95Rm4tUUZLLUlHSDVn0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
+   "norm": "fed chair kevin warsh says rate hike aims to protect americans buying power",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global rate changes can influence borrowing costs and foreign fund flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Fox Business"
+   ],
+   "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
+   "topic": "US interest rate",
+   "ts": "2026-12-13T14:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3d59bc5a965dfa13",
+   "impact": 4,
+   "line": "Experts say a proposed India-Canada trade deal could help Indian exporters reduce their reliance on the United States.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNelZqSzhobXhlWkluWTdmcERQN181M3l0SmZQZmg5aHcwNEtMM0JYRks1ZEhyeHplM3R6NkJPUllIaW9zeHFNX1I0OFUxNFhLOVVYZ3VSNzgwZnhYTmtMeXh6YkUxY0drN0JSYUVyZkxmU0RVTzNqdVRZa0Rramh0NUhVbndLYWZyY184cWNmaDhSNy11d051Zm5qNFdOZTVWU0RabGN3R2MtbFRGODVpZTZJU0xPeVZndEFta2tQYnRXc19JZ2Jram5fb2NMY25PRjViWUxwNV9oZFQxV3dxWVJLTG9JZFFkMXQ3UFNCRmTSAfYBQVVfeXFMTUNVTlFFdVBrc1hXYS1XVWhFZ3o5UHppbF9rR1RhY2hnUXZTcFN4SHl6QXFiWGRLNkVvX3I4cjFybGlzLXZfNjNXcHNwRElyS1BTRV83TTFrek13TDV5cEF3Zjl6bkVyX2xJNjZoTFN4Ym1uTzBvYS1NdU1qaXpoeUVzYmhDMHp6WWhjalJHcjhoRkVFbXhFTGF3TzFibldSZDNuRnU4Nm0xX245OEk1UHkwSVZKLWRnRlpYX0o5bUhhMnRGYkVJVHJiWjJ0MllZaGFsZTFvSnpPa3FlZDVTNk9adU9WbFZRdi03YzU2TVdHZmZiLUlR?oc=5",
+   "norm": "india canada trade deal to help indian exporters diversify amid us tariff uncertainty experts india news",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Hindustan Times"
+   ],
+   "title": "India-Canada trade deal to help Indian exporters diversify amid US tariff uncertainty: Experts | India News - Hindustan Times",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T15:13:55+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5809,18 +5906,6 @@
   }
  ],
  "seen": [
-  "db7fbf1a965448ca",
-  "095aaed8fb17b286",
-  "f312a9b9e44fb677",
-  "a2d783b0b81fd3cf",
-  "1f685c4cd551b243",
-  "60bfe5a044e3c412",
-  "d4265f845fd1e5c5",
-  "876dc476f014dc91",
-  "6cb9763df922b7c2",
-  "7e87aa7071f912bc",
-  "bc94a0eb2a882423",
-  "c555809c08040af3",
   "01f0fdfcf5d36c1f",
   "3bb9524e1013322a",
   "579665c4cb5659fd",
@@ -9808,6 +9893,18 @@
   "517ca3090bd9ee88",
   "52f6052f5d11522d",
   "307abb9e52e3db00",
-  "bfa76c01e4be6c70"
+  "bfa76c01e4be6c70",
+  "a1e1f86f2a10991f",
+  "ac0f9351e6172254",
+  "ee3cbf1db7c776bf",
+  "2a8ada745c39c2cc",
+  "6a7f750292cac71b",
+  "6464029f0a9716ba",
+  "d4867e0c89d2af40",
+  "f5fd8d5ebe029e9d",
+  "356802f49729963a",
+  "9a89e075b828eebf",
+  "3b14969e56426916",
+  "3d59bc5a965dfa13"
  ]
 }
