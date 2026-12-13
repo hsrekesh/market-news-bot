@@ -119,6 +119,16 @@
    "ts": "2026-12-13T18:01:19.076240+00:00",
    "verdict": "mixed",
    "why": "Global market trends heavily influence foreign investments in India, affecting local stock prices and currency strength."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGxEWTlLSl91SDU3QnktaUNXZVUwZThNa0FsOWttSWVSNWVKSWVRM1Y3VjV1bnFQUnZQSXFhdDNtako1WU81NkdlRTROSGtxLTdvY1Z6SEFGREJqXy1va0hCdUMzN3VJOGhTMHNXVG1qeHlMeDE1bHZiSzFpZEkzd2x2dTRrNXJINmJycUIzUW9yUHFSYWdmUVBrcWxqX2FDREgyMDdDYkdJMGlSWDNYTjJSWTFWZ2xyeVFR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Exchange Rates UK)",
+   "title": "A drop in oil prices helped the Indian rupee strengthen against the US dollar.",
+   "ts": "2026-12-13T18:31:02.338228+00:00",
+   "verdict": "positive",
+   "why": "Markets care because cheaper oil reduces India's import costs, which helps stabilize the local currency and supports the broader economy."
   }
  ],
  "events": [
@@ -6225,7 +6235,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "Basnews"
+    "Basnews",
+    "Kurdistan24"
    ],
    "title": "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Quota - Basnews",
    "topic": "Crude oil supply",
@@ -6298,6 +6309,89 @@
    "ts": "2026-12-13T17:39:22+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "863c5ed10cb336b5",
+   "impact": 3,
+   "line": "Iraq confirmed it will stay in OPEC while pushing to increase its crude oil production.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeDVMTGpieEs0c3B5MjBONjNPUnpUczJ1eHY4UFdqbmY5RV9FYUZIc0pZbEtVcVpJR1hETGhPaEF5X0hUWW1PMG1hRHdaMklrcUVqRm54dmtidzduazNBTFRqcFNLRmtxbmlzMVd0TTJOb3h0WTh3OGJ1MWt6T1VpZ0VVR3RrZHJ1dWQxcGVlcnEzQmtUOTlPX0RWcHRuMW9Hc3pWMWNuTG1vVnQtdVZnRFhKQ0dDMnpZc3BwWUdtaFhLTXdhRzNwZXNUV3BhMGRCTVFYckdkQXAxZXJhZ1JJWHNXZ3NVa2lueGNoaHAwWk5PaDBmN2xtTmE2SdIBgAJBVV95cUxOeWdTel9GUlhFOGZhZEUwUTFUTXhodXVkYXFBWUJUSnp2QmowT0ZhNHpHejlBT1JfcEx4R2NJU3lGUjhQbFBwZmZlQjF3WkdpSDN6V09nX0lPaXJlNkctMUlBN3NyYTVNcEZ4SV8zQmtBQnZYc2lPTl92bjdEaENaUXVEQjFIUU8tVkdSQ2lRNm9pQjAtUjVnejFXRGx2NDFLSDNER1o4bi1WX0w0QmpyWnRCaS1jNFRlQmp0T1VTVnA1eWstQnRzMUZOWDlSZWJGb3c1dE1RSWVoYWMwQlBEVTRVak85NzBfMlR0Tkh0WVBySEdUcEZ1dEdfS2NBTEZt?oc=5",
+   "norm": "iraq rules out quitting opec seeks higher oil output amid war hit exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices reduce costs for refiners but reduce earnings for oil-drilling companies",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable or lower fuel prices support consumer demand for vehicles",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Iraq rules out quitting OPEC, seeks higher oil output amid war-hit exports - The Times of India",
+   "topic": "OPEC Oil Supply",
+   "ts": "2026-12-13T18:18:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "f692369dc976b740",
+   "impact": 5,
+   "line": "A drop in oil prices helped the Indian rupee strengthen against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGxEWTlLSl91SDU3QnktaUNXZVUwZThNa0FsOWttSWVSNWVKSWVRM1Y3VjV1bnFQUnZQSXFhdDNtako1WU81NkdlRTROSGtxLTdvY1Z6SEFGREJqXy1va0hCdUMzN3VJOGhTMHNXVG1qeHlMeDE1bHZiSzFpZEkzd2x2dTRrNXJINmJycUIzUW9yUHFSYWdmUVBrcWxqX2FDREgyMDdDYkdJMGlSWDNYTjJSWTFWZ2xyeVFR?oc=5",
+   "norm": "usd to inr week ahead forecast oil price slump boosts rupee",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global oil prices reduce costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Exchange Rates UK"
+   ],
+   "title": "USD To INR Week-Ahead Forecast: Oil Price Slump Boosts Rupee - Exchange Rates UK",
+   "topic": "Rupee and oil prices",
+   "ts": "2026-12-13T18:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "62c085d21c88577d",
+   "impact": 3,
+   "line": "Iraq is asking OPEC for a higher oil production quota while stating it will not leave the group.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53RmI0U2hPc1lRYklTZTBBb0ZDLUhxY0xzQVluUmJfTHFBcnlSQ3NBTW1hU2x6Mlc1MGZvYWZhY1NqZnNIZzc4Nkc3dWdjdXd1TW42NzhTSkE3X2Z5WWk4OFVHOA?oc=5",
+   "norm": "iraq presses opec for higher oil production quota rules out withdrawal",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "OPEC quota discussions directly impact global crude oil production levels and energy company dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rudaw"
+   ],
+   "title": "Iraq presses OPEC for higher oil production quota, rules out withdrawal - Rudaw",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T18:25:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -6308,7 +6402,8 @@
  "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
   "599e3532d388e311": 1,
-  "63121390eab5080e": 1
+  "63121390eab5080e": 1,
+  "a68e3aacfa15432a": 1
  },
  "risk_history": [
   {
@@ -6389,20 +6484,6 @@
   }
  ],
  "seen": [
-  "81cecf3d850382d8",
-  "1cbe41f76d3cd390",
-  "bedebf09f5b82058",
-  "41c51c3fdf2fbd5c",
-  "987db46ed69ae60a",
-  "0c748ce4fbea636b",
-  "8de067f653da11c5",
-  "0154939882863cb4",
-  "b28caf355b587229",
-  "2847077a4d001284",
-  "a7b24fa5cc6712c2",
-  "4e3fa926b50022a9",
-  "8afb01db42a3d182",
-  "761bf23a8bd6a015",
   "a912a055f7b10d42",
   "3dfe3fb8c67a9fb8",
   "06040be710a22dcd",
@@ -10388,6 +10469,20 @@
   "a3ec18d1d434d8ac",
   "dc583e88461d0b98",
   "9f84d28c545a5817",
-  "6fd4afd2e896ba61"
+  "6fd4afd2e896ba61",
+  "fe33dbe80ef4bdec",
+  "538d5017762ea20c",
+  "3653ec165352f71b",
+  "b42518d8e86065d5",
+  "96e499caf465a85c",
+  "62f19b54660c824c",
+  "fba5df40e98985f1",
+  "cac4d48385ff89d8",
+  "109a8094bc6305ff",
+  "863c5ed10cb336b5",
+  "7f8e5a476aebf03b",
+  "f692369dc976b740",
+  "62c085d21c88577d",
+  "adb6ee5fcde6ce38"
  ]
 }
