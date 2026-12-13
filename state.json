@@ -4750,6 +4750,52 @@
    "ts": "2026-12-13T07:50:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a4ae9a4915976913",
+   "impact": 4,
+   "line": "India and Canada have wrapped up trade talks for a CEPA agreement in nine months.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1dyWkVqRUFjZjZsUUs1Z0FEcUE1YXM2dFpJYUpGQm1hT041Y3RTNHphZ2lyZm05bjZBeExLVnE3MkhLZGhWcEN4d0Nsa2pKNXB2MmRNQmRWbkJPbFNKaHZ3ZW04OXFJRkl2dXVsWk9YTGwyTG5CdDkzaXdtYm5TVmxSQ3pHemduTmUxM19rY2ZXWEdKN1A5VFNNYlNTaVdxTXluMVl0blJ5TGItRDU1WG5CXzBuajJGVFhFZGV30gHCAUFVX3lxTFBFb0tMWEVhNUZBZmgwWE80VFhMR0tha2t6aW9WR0IwN1I0ZXM2M2k4Vm9YNzA4RDVGbFFTWWFuRlVMX1JnV083S1U0SjBXV1NnRUl6NU5qVm9QbHVQLUZGS2tHOWxWUHJhYVpEY01Zd0VDbWRUdk93TmFpUXd3dmRqNEllaURiNzJyS2taVHpmSXFkZk1oLVVRY0lXdWVZdy1PYjRBYXF0cnJ5UEY2NDVHeVhKT0lUMkdRekpIajZqZHl3?oc=5",
+   "norm": "india canada wrap up cepa talks in 9 months amid us tariff push key takeaways",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Indian Express"
+   ],
+   "title": "India, Canada wrap up CEPA talks in 9 months amid US tariff push: Key takeaways - The Indian Express",
+   "topic": "India Canada trade",
+   "ts": "2026-12-13T04:17:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "39e352855052885a",
+   "impact": 3,
+   "line": "A dispute over tariffs between Indian whisky and the UK is raising questions about prices and imports.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDdsXzMzRDNqMWo5SmVBUlV3Rk1jb0xRU2J6RmxTUFhyV0hfYUlYSWwtSENmT2loam1BTWZyOVRwdGRFbkNsYnd0ZlpIQXVQVWJ6SE5tU21HTF9sMmFJOEhMcmdybDdRZE5PckRrOTBSTE4zZjJ4QUZsYzhvSXhTSVNlVV9nNG1ldGtGZ2pQbEc5bGt6Vjh5VUdsRk1Wdm1fTlhqT2RUWVpPZDhJZ01PbG1tbWFqUE9EWWdsdGhfNVRDM3JSWHY1ZXRhd1JuQWJuS2NVTNIB2gFBVV95cUxPM2JOUTlNblRKMmJtMzlXWlJWYVl6Y1RGWXpRX1FzUFpwRXZHd2dYcEZEMFd3cExlOTZ0SjhEaThFZk1uek5YZFVOczRXaXlieUxTckRLSFpVYnJaanNqMzMwbWNPT0M2LXpfa2hHdlJpVmxUbXh1N2JoTEFJck44OXl4U2twNmM0S2gtdHowWFVyaFlPbFhmangwMXVyQ0hyeTJDSklienh5VG1zdi1zSFJzcG5MYWRZUFJpaTNmOUpqazMtb2ZRSWZQVG1WM0tXbG9vWlJLQUpsdw?oc=5",
+   "norm": "indian whisky and uk tariff dispute what it could mean for prices imports and what to buy now",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariff disputes can impact beverage and consumer goods prices and imports.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Slurrp"
+   ],
+   "title": "Indian Whisky And UK Tariff Dispute: What It Could Mean For Prices, Imports, And What To Buy Now - Slurrp",
+   "topic": "UK Tariff Dispute",
+   "ts": "2026-12-13T08:10:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -4757,7 +4803,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T05:31:05.705623+00:00",
- "last_risk_check": "2026-12-13T07:15:47.695668+00:00",
+ "last_risk_check": "2026-12-13T08:15:48.214925+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -4803,17 +4849,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T07:15:47.695668+00:00"
+  },
+  {
+   "score": 36,
+   "ts": "2026-12-13T08:15:48.214925+00:00"
   }
  ],
  "seen": [
-  "e792592487c76379",
-  "d4da782475cbf01e",
-  "c3d116056463db56",
-  "ae6db5effd657cc9",
-  "a47e9a07004bad93",
-  "be78468b531ba08d",
-  "33de153560ca12dc",
-  "f02be334aa1b85cd",
   "f11c2fd32277dd88",
   "1f3088271b17cd78",
   "cab34ce5479a9923",
@@ -8805,6 +8847,14 @@
   "47c79ada4bf0e351",
   "d5aa14f16398bb0d",
   "54f02c43b19d0b50",
-  "bf4b408efcc61781"
+  "bf4b408efcc61781",
+  "ca49e09038c6f75c",
+  "69c5ce54f5217f84",
+  "2f025d9e65c45d54",
+  "0a29f6b3015eb651",
+  "482a2fca4baf6bf9",
+  "3a10649c99408ec2",
+  "a4ae9a4915976913",
+  "39e352855052885a"
  ]
 }
