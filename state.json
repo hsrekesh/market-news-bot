@@ -239,6 +239,16 @@
    "ts": "2026-12-13T22:45:48.186594+00:00",
    "verdict": "mixed",
    "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, affecting overall economic activity and credit growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVlvUHFsMmRYNzlHQ1ZIT3VqUERLVUpobElueVRxSkNuZWVGYUVsU01idTByV0JfZE9ZUW1GeG1CclFobXBXQVdHdFZoWkFfSHdvNmFSUmtPWEEyNTYxbkVDYXRuQkFjRDVHOGFQZkZndHI0YUMybmE1bHBIYk1acHdrUGZFWkJVWUpuY21WVDJGbXVFX3Judm1Ocm5SbXN0czNNdk1LanVnWmNQY1g3d0tnVzByS19oay1lT3lxNGVHN2RqUWRMbloyUGpIbkx6ZXIzNEhaRExQMG1mU21F?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (FXLeaders)",
+   "title": "Global crude oil prices fell further due to record supply from Iraq and hopes of peace in the Middle East.",
+   "ts": "2026-12-13T23:15:47.112090+00:00",
+   "verdict": "positive",
+   "why": "Markets care because crude oil is a major cost for economies like India, and lower prices can reduce import bills and ease inflation pressures."
   }
  ],
  "events": [
@@ -6987,6 +6997,37 @@
    "ts": "2026-12-13T22:36:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e5ee446c1a615cb9",
+   "impact": 5,
+   "line": "Global crude oil prices fell further due to record supply from Iraq and hopes of peace in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVlvUHFsMmRYNzlHQ1ZIT3VqUERLVUpobElueVRxSkNuZWVGYUVsU01idTByV0JfZE9ZUW1GeG1CclFobXBXQVdHdFZoWkFfSHdvNmFSUmtPWEEyNTYxbkVDYXRuQkFjRDVHOGFQZkZndHI0YUMybmE1bHBIYk1acHdrUGZFWkJVWUpuY21WVDJGbXVFX3Judm1Ocm5SbXN0czNNdk1LanVnWmNQY1g3d0tnVzByS19oay1lT3lxNGVHN2RqUWRMbloyUGpIbkx6ZXIzNEhaRExQMG1mU21F?oc=5",
+   "norm": "brent and wti crude oil price extend decline on iraq s record supply and middle east de escalation hopes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can benefit vehicle demand and transport economics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FXLeaders"
+   ],
+   "title": "Brent and WTI Crude Oil Price Extend Decline on Iraq's Record Supply and Middle East De-escalation Hopes - FXLeaders",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T23:11:33+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -7078,11 +7119,6 @@
   }
  ],
  "seen": [
-  "a7daf6e5618d2fbc",
-  "e98223bfae0dc92b",
-  "01740f20e3314df7",
-  "90c0cd978d1d0555",
-  "1d99c4082a816eb9",
   "bffb7ad5258e6a23",
   "7af305f2c233f196",
   "ce94889434b93c06",
@@ -11077,6 +11113,11 @@
   "20b790aaac0557e1",
   "7f36caf65f6900d5",
   "9a875970e3789c57",
-  "2ddb1caf64d41a58"
+  "2ddb1caf64d41a58",
+  "e11faa4b075863e4",
+  "e5ee446c1a615cb9",
+  "31ff75068def0cc0",
+  "9ef67a0d7442232c",
+  "7b2e4b3ef20a4290"
  ]
 }
