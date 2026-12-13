@@ -1,5 +1,26 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1TLWNLcmFFbl9oTHkzVXNOZ3Q4cGdNY2QtSkRxem9hWTZuSDQ5T0tmRnVHbGlpeExMNHBxbU11akttLU5VODBsZ1UyMWZSYkxydlZoeVFFSWllRnpBQVBhX18tYkNMQnZKWmczQ2cyc09iM2V6VnBUelFNRFJpTWNIUzdGOGZGZUlmMlR2QzVxSDVvRHBHSnBsR2tXMldwdFVnSnN3WWtLT2M3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dosya Haber)",
+   "title": "The price of international crude oil dropped below $85 because people hope tensions in the Middle East will ease.",
+   "ts": "2026-12-13T03:01:21.302831+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so cheaper crude helps reduce import costs and supports the broader economy. Lower oil prices can ease inflation pressures over time."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXAyN2pjN2hMOFZkZGc2LWtoVl9wTGtoVjdDNmIySzluRzg3MGEyaktkTnJabG9CejA5c0gxRGU4c3ZrYjdrM2lWQ3FSanNJZ0VRa3g3ZEdjSGFLdTFnT0FXaEppaF9uSE90a01CMjZsN2x5QnhDZ3YtNkxHTXpmamVzdWE5X3lTUDA5MG9kcnhoYjlkR0MtR3NB?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Dosya Haber)",
+   "title": "Brent crude oil prices dropped by 7 percent to $84 per barrel as risks in the Middle East eased.",
+   "ts": "2026-12-13T03:01:21.302831+00:00",
+   "verdict": "positive",
+   "why": "Markets care because India imports most of its oil, and lower crude prices reduce import costs and inflation pressures."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -3734,6 +3755,63 @@
    "ts": "2026-12-13T02:22:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "52ad9dd1cb0c949c",
+   "impact": 5,
+   "line": "The price of international crude oil dropped below $85 because people hope tensions in the Middle East will ease.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1TLWNLcmFFbl9oTHkzVXNOZ3Q4cGdNY2QtSkRxem9hWTZuSDQ5T0tmRnVHbGlpeExMNHBxbU11akttLU5VODBsZ1UyMWZSYkxydlZoeVFFSWllRnpBQVBhX18tYkNMQnZKWmczQ2cyc09iM2V6VnBUelFNRFJpTWNIUzdGOGZGZUlmMlR2QzVxSDVvRHBHSnBsR2tXMldwdFVnSnN3WWtLT2M3?oc=5",
+   "norm": "brent crude slides below 85 on hopes of middle east de escalation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Dosya Haber"
+   ],
+   "title": "Brent crude slides below $85 on hopes of Middle East de-escalation - Dosya Haber",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-12T23:50:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c2cdf1c8cebc26b8",
+   "impact": 6,
+   "line": "Brent crude oil prices dropped by 7 percent to $84 per barrel as risks in the Middle East eased.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXAyN2pjN2hMOFZkZGc2LWtoVl9wTGtoVjdDNmIySzluRzg3MGEyaktkTnJabG9CejA5c0gxRGU4c3ZrYjdrM2lWQ3FSanNJZ0VRa3g3ZEdjSGFLdTFnT0FXaEppaF9uSE90a01CMjZsN2x5QnhDZ3YtNkxHTXpmamVzdWE5X3lTUDA5MG9kcnhoYjlkR0MtR3NB?oc=5",
+   "norm": "brent crude drops 7 to 84 as middle east risks ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil exploration and producing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower oil prices can reduce raw material costs and improve sentiment for transport-related sectors.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Dosya Haber"
+   ],
+   "title": "Brent Crude Drops 7% to $84 as Middle East Risks Ease - Dosya Haber",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-12T23:43:52+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -3774,22 +3852,6 @@
   }
  ],
  "seen": [
-  "df8743202a8c651c",
-  "95a12a087f13a17b",
-  "9afaac53db5b010d",
-  "090136e2e48f2bd5",
-  "a086880c22b1b3ce",
-  "7d8c2a1c8ab25636",
-  "d8e739b05bbe7739",
-  "3b7c889dbc768325",
-  "41ed8d57845c700c",
-  "b0fcb858b24a3c37",
-  "cc37cb14bc0c2fa9",
-  "08c9e2d1208d2cda",
-  "4d46d1e455120eb8",
-  "374d2ec4875dca41",
-  "7f4e4590523074e0",
-  "ad41b7e8846ab6e2",
   "a3f5455efd96e73f",
   "9609c945bb26fbe8",
   "440157ad5899f9e0",
@@ -7773,6 +7835,22 @@
   "27355cd3d17c30e3",
   "455a02279d6ce0a8",
   "0131cf6d535896f9",
-  "76b9ac407f26047b"
+  "76b9ac407f26047b",
+  "4369e44d4df8e53a",
+  "83a1e9e04d8430dc",
+  "da9040377be0c89e",
+  "1cfe53a404392f6d",
+  "46f51b84aa983dad",
+  "6da7c455592bbe13",
+  "f6f2b6672509a65f",
+  "e6e405a3fd8d5ae1",
+  "761ebb92b3410c23",
+  "9e390c1889a1baab",
+  "f427d18f35f9f004",
+  "3f9a621466429494",
+  "0a2475b179f4b736",
+  "74a76fb3b3820e66",
+  "52ad9dd1cb0c949c",
+  "c2cdf1c8cebc26b8"
  ]
 }
