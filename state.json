@@ -9,6 +9,16 @@
    "ts": "2026-12-13T05:45:47.210997+00:00",
    "verdict": "negative",
    "why": "Global financial markets closely watch US interest rate decisions because they dictate how money moves across the world, affecting currencies and stock markets everywhere."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1QzMjVmc2RFdnFVMkZ4SWxMZzNvYXJicUg1cVZDdGJLSlRKb1ZBRGRiem9YMmlTSnpZLVBOcTNMeU80TzRtRi1nZTdhSFRIZG8yUUxWRHptcmNVRDl4d0FRMTBaZ1VNUThIOFA5R2p5ZzhlVEZsWG82UUxweTlsWldvUU4yRVM2VHlSazM2T09EV3Rud2hucHBBMmVDdm1oU0hpTWc2cS1hT0kzMGdQWEdzZVIweW1kRWhIeVQ1dVhXS1FzOTJUNENZeGNGd9IB0wFBVV95cUxOZDZBRnJBeUF6OUo1RE9hTHVwOVI5cV9talVzdDFOTjgwbUVoUU04dUhPd2VmenVfMUI0WU5EVGNfNnBRR19ZZDJNRUptemFmS3RpTG11YUZ0TUdaN3g4d2taZ19YNDRyd2ZTNDVuYUE1ZlBfd0l2dEVTZk54Ync3MXN3RGwwVGNlWnhBRENaYnpkaFh5Tm03OEdJOFNQa1p1WjNEeFlsTzFqMVM2X1htVXd3d3hlY20zaGIxakI2RjgzMkMyT3NGbExRb3NFX3dXcVNj?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "India and the US are discussing a trade pact involving tariff advantages and market access.",
+   "ts": "2026-12-13T06:01:20.924895+00:00",
+   "verdict": "positive",
+   "why": "Markets care because easier trade rules and lower taxes can boost exports for Indian companies. Better access to the large US market can support growth in various sectors."
   }
  ],
  "events": [
@@ -3479,7 +3489,8 @@
     "Yahoo! Finance Canada",
     "The Business Standard",
     "Merced Sun-Star",
-    "The Jakarta Post"
+    "The Jakarta Post",
+    "U.S. News & World Report"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -4249,10 +4260,35 @@
    "ts": "2026-12-13T05:31:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "b9a38307d566dfa1",
+   "impact": 5,
+   "line": "India and the US are discussing a trade pact involving tariff advantages and market access.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1QzMjVmc2RFdnFVMkZ4SWxMZzNvYXJicUg1cVZDdGJLSlRKb1ZBRGRiem9YMmlTSnpZLVBOcTNMeU80TzRtRi1nZTdhSFRIZG8yUUxWRHptcmNVRDl4d0FRMTBaZ1VNUThIOFA5R2p5ZzhlVEZsWG82UUxweTlsWldvUU4yRVM2VHlSazM2T09EV3Rud2hucHBBMmVDdm1oU0hpTWc2cS1hT0kzMGdQWEdzZVIweW1kRWhIeVQ1dVhXS1FzOTJUNENZeGNGd9IB0wFBVV95cUxOZDZBRnJBeUF6OUo1RE9hTHVwOVI5cV9talVzdDFOTjgwbUVoUU04dUhPd2VmenVfMUI0WU5EVGNfNnBRR19ZZDJNRUptemFmS3RpTG11YUZ0TUdaN3g4d2taZ19YNDRyd2ZTNDVuYUE1ZlBfd0l2dEVTZk54Ync3MXN3RGwwVGNlWnhBRENaYnpkaFh5Tm03OEdJOFNQa1p1WjNEeFlsTzFqMVM2X1htVXd3d3hlY20zaGIxakI2RjgzMkMyT3NGbExRb3NFX3dXcVNj?oc=5",
+   "norm": "india us trade pact why tariff advantages and market access matter for new delhi",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "India-US trade pact: Why tariff advantages and market access matter for New Delhi - CNBC TV18",
+   "topic": "India US trade pact",
+   "ts": "2026-12-13T05:48:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T05:31:05.705623+00:00",
@@ -4297,23 +4333,6 @@
   }
  ],
  "seen": [
-  "ed43b19d9b5261cb",
-  "ffc3de8e09a307dc",
-  "722695032430b7d0",
-  "ad8249fa2e433013",
-  "90eb5b34a92160a6",
-  "91fb4d1666d8ac12",
-  "e0d7a455a640c28f",
-  "7a3f781bdeb0ee18",
-  "8cd8f1414630c6cd",
-  "4e4e6b1152fbc56e",
-  "a79af32da132633c",
-  "598e6919efd01f81",
-  "fdbca64f08053f13",
-  "7f0b224a52fb5d4d",
-  "ba560ff721369136",
-  "9f5cd586f22a4714",
-  "f82dd11870808ed6",
   "30ae3619430d61e3",
   "c9f6b13f79891067",
   "bb5a43cb0d37f9bc",
@@ -8296,6 +8315,23 @@
   "5cd227da2dfff954",
   "459acb15e46d1f6f",
   "354ebca3943260a5",
-  "553b10a0bac1df07"
+  "553b10a0bac1df07",
+  "51d2ce140cd38727",
+  "d59b78cd0b8ced3f",
+  "7e707f090e0ab5e4",
+  "f4f7ee62e9f3a445",
+  "1aa704a161b4438a",
+  "c85c5e165816ed71",
+  "1563cbbcae232ff8",
+  "43701143ddd056ba",
+  "5864e04cc8c243b8",
+  "4c394c95c50367df",
+  "53e84e40e2e6caba",
+  "ee43447bf16a2c48",
+  "f3881dc9a54f064d",
+  "04874618e023f4b5",
+  "c65b597454116de3",
+  "9fc60234e46965dc",
+  "b9a38307d566dfa1"
  ]
 }
