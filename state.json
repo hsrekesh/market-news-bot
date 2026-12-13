@@ -39,6 +39,16 @@
    "ts": "2026-12-13T15:31:01.071051+00:00",
    "verdict": "mixed",
    "why": "Global markets pay close attention to US interest rate decisions because they influence foreign money movement and currency values worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnVRQndkbFkwNTZVNnZUc09NVndtLXhMQ3VOTTNTMjZTRnRZYmo3RVIweDVsY1E4blFVUDJsVm90YlFkVkVwMWJzS2U5M0haeVFxaUZFYlJ6SlBuNWt1N2w2SHZ3UzYtRm5ZeGRhVWRpYXk2Y3J6Z2JEWlhBUkZCRnllNzRwNHZSMktTS203NzhqMjFsUWhOZ3V4OVlVT2l5VVlZcVJjSHdtNGMxejhyRV9HMGVPYU5NV3BSbW5TcVNCUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Crude oil prices plunged sharply as global markets prepare for winter volatility.",
+   "ts": "2026-12-13T15:45:47.062330+00:00",
+   "verdict": "positive",
+   "why": "Changes in crude oil prices affect import costs and overall economic stability in energy-importing nations like India. Markets monitor winter volatility as it can impact fuel demand and supply."
   }
  ],
  "events": [
@@ -5678,7 +5688,8 @@
    "sentiment": 2,
    "sources": [
     "Yahoo Finance UK",
-    "Reuters"
+    "Reuters",
+    "The Economic Times"
    ],
    "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Yahoo Finance UK",
    "topic": "UK India trade",
@@ -5822,6 +5833,63 @@
    "ts": "2026-12-13T15:13:55+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6465f1aeae9e3ec5",
+   "impact": 4,
+   "line": "The Reserve Bank of India has proposed raising the threshold for wilful defaults to ₹50 lakh.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEtXX2xNbEVncVVUdFZuSjJjQWN3V1RwMlNCMmxhRG1jSno3c3kxTXNYLXhFMS1GV1hZS0NLdmdNNUpjTlJaVzZ5RFhNd01GQm9YLTcyV3BwY1VEcS1GNkJJOFJkR3Fpem4wSHJ1SlU3dkRYSVc1bXFmaGd6VkVNS0FoczE5YkNldWppNkp0SENuUzg?oc=5",
+   "norm": "rbi proposes raising wilful default threshold to 50 lakh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes how financial institutions classify and handle large loan defaults.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "State-owned lenders deal with large corporate loans and default tracking.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "GK Today"
+   ],
+   "title": "RBI Proposes Raising Wilful Default Threshold to ₹50 Lakh - GK Today",
+   "topic": "RBI Wilful Default",
+   "ts": "2026-12-13T15:42:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4b1debf9a32f320c",
+   "impact": 5,
+   "line": "Crude oil prices plunged sharply as global markets prepare for winter volatility.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnVRQndkbFkwNTZVNnZUc09NVndtLXhMQ3VOTTNTMjZTRnRZYmo3RVIweDVsY1E4blFVUDJsVm90YlFkVkVwMWJzS2U5M0haeVFxaUZFYlJ6SlBuNWt1N2w2SHZ3UzYtRm5ZeGRhVWRpYXk2Y3J6Z2JEWlhBUkZCRnllNzRwNHZSMktTS203NzhqMjFsUWhOZ3V4OVlVT2l5VVlZcVJjSHdtNGMxejhyRV9HMGVPYU5NV3BSbW5TcVNCUQ?oc=5",
+   "norm": "weekly column crude oil plunges as global markets brace for winter volatility",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices generally reduce revenues for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Weekly column: Crude oil plunges as global markets brace for winter volatility - FXStreet",
+   "topic": "Crude oil plunges",
+   "ts": "2026-12-13T15:18:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -5906,21 +5974,6 @@
   }
  ],
  "seen": [
-  "01f0fdfcf5d36c1f",
-  "3bb9524e1013322a",
-  "579665c4cb5659fd",
-  "3d79d213c13f7153",
-  "998b8457c56be138",
-  "b61c095d82fc3cb8",
-  "4dd67d1f78cbb56d",
-  "61d64a81ff37dd1a",
-  "816742d1bfddd403",
-  "689fe309c911606e",
-  "695d834b40007348",
-  "a36c69acf05c31bd",
-  "3ebd5ddd97a0237c",
-  "09788db04cfed758",
-  "b2b634bdbcded4ab",
   "8f7d779a18152cd2",
   "7ab5b21864335f04",
   "c7ee505a91d4764d",
@@ -9905,6 +9958,21 @@
   "356802f49729963a",
   "9a89e075b828eebf",
   "3b14969e56426916",
-  "3d59bc5a965dfa13"
+  "3d59bc5a965dfa13",
+  "30ef90bdc88ff008",
+  "8f2c30c58f9b4bdc",
+  "1e9f871628a26d1f",
+  "38f6817c3a74857a",
+  "26f0062d0ac54de5",
+  "5c3047f181dc211a",
+  "d9c3c3eef5e16346",
+  "2af19e097e8449cf",
+  "228c35535fbb0f9a",
+  "3edd8c11f44f9c10",
+  "b6f22b8227482d74",
+  "c0ef579e2191dc4f",
+  "6465f1aeae9e3ec5",
+  "4b1debf9a32f320c",
+  "19d49ad7ec648a0b"
  ]
 }
