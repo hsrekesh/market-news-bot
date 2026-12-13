@@ -29,6 +29,26 @@
    "ts": "2026-12-13T09:15:45.659335+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in crude import bills directly affect the country's trade balance and the earnings of major energy companies like Reliance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMU9oZjZvQTZrTW4yZF9PbWdVdlRRMHVpcHBScW1JQl9IMFpiTFhHVGZBWmd1UVdNWDNQMUJuMjlQeUZFNldMUkZFUy0xb3A5cmNDTUJSQmtkd1dsT3RfWGcyMDZNdmRDX0tMSTNsXzhxVUluMTBQeXVyclgtSWRNMEhjS2x0NVZ4VG9BSmUxUnlwWkpNdW1oai10Q3hkYnpFeGVvZXNYakw5UjFrRDV1bElCbVhiTEZfeGY2OHAxb1BTZ01qV19kY2NsaWlybS1HQXk4V9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Upcoming inflation data and crude oil prices will guide the Indian stock markets this week.",
+   "ts": "2026-12-13T09:31:03.890474+00:00",
+   "verdict": "mixed",
+   "why": "Markets closely watch inflation, oil prices, and foreign money movements because they directly influence corporate earnings and investor sentiment. Knowing these trends helps investors figure out where the broader economy is heading."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHNhODBwTWNWS280c1U1dVZEeS1kWDRlY185ODZUQUMyZVFqUGhaOVJkOERHTUdySlY0LV9NSEMtWVRjc3NXZHljdmtXN29zV3lyN0Jn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (وكالة صدى نيوز)",
+   "title": "Brent crude oil prices dropped to $84.54 per barrel, reaching their lowest levels since August.",
+   "ts": "2026-12-13T09:31:03.890474+00:00",
+   "verdict": "positive",
+   "why": "India is a major importer of crude oil, so lower global prices reduce import costs and help control inflation."
   }
  ],
  "events": [
@@ -4825,6 +4845,58 @@
    "ts": "2026-12-13T08:59:48+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "f0a584a65ce6c7d3",
+   "impact": 5,
+   "line": "Upcoming inflation data and crude oil prices will guide the Indian stock markets this week.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMU9oZjZvQTZrTW4yZF9PbWdVdlRRMHVpcHBScW1JQl9IMFpiTFhHVGZBWmd1UVdNWDNQMUJuMjlQeUZFNldMUkZFUy0xb3A5cmNDTUJSQmtkd1dsT3RfWGcyMDZNdmRDX0tMSTNsXzhxVUluMTBQeXVyclgtSWRNMEhjS2x0NVZ4VG9BSmUxUnlwWkpNdW1oai10Q3hkYnpFeGVvZXNYakw5UjFrRDV1bElCbVhiTEZfeGY2OHAxb1BTZ01qV19kY2NsaWlybS1HQXk4V9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+   "norm": "cpi wpi inflation crude oil prices fii flows to guide markets this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices will guide energy sector movements.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard",
+   "topic": "Market guiding factors",
+   "ts": "2026-12-13T09:18:40+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7e6a5cef5fa49082",
+   "impact": 5,
+   "line": "Brent crude oil prices dropped to $84.54 per barrel, reaching their lowest levels since August.",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fZHNhODBwTWNWS280c1U1dVZEeS1kWDRlY185ODZUQUMyZVFqUGhaOVJkOERHTUdySlY0LV9NSEMtWVRjc3NXZHljdmtXN29zV3lyN0Jn?oc=5",
+   "norm": "brent crude at 84 54 per barrel as oil prices drop to their lowest levels since august",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "وكالة صدى نيوز"
+   ],
+   "title": "Brent crude at $84.54 per barrel as oil prices drop to their lowest levels since August - وكالة صدى نيوز",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-13T07:51:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -4832,7 +4904,7 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T08:45:45.546417+00:00",
- "last_risk_check": "2026-12-13T08:15:48.214925+00:00",
+ "last_risk_check": "2026-12-13T09:31:03.890474+00:00",
  "retries": {
   "428bad4bdb26a889": 1,
   "599e3532d388e311": 1,
@@ -4882,23 +4954,13 @@
   {
    "score": 36,
    "ts": "2026-12-13T08:15:48.214925+00:00"
+  },
+  {
+   "score": 36,
+   "ts": "2026-12-13T09:31:03.890474+00:00"
   }
  ],
  "seen": [
-  "c07bfb0047315212",
-  "bc44f56c20008e8b",
-  "f7fb6df7e1799012",
-  "5ebd80b6c621365b",
-  "64c51e0c7cee2038",
-  "4e5a4b4ad56f4708",
-  "ed8d78431e77ac20",
-  "04f52bb2ee7d4ded",
-  "50c0722fd349ab68",
-  "8abe3dd960ae42af",
-  "07d3f7b0925537f8",
-  "71e5098ca071b88d",
-  "59da17a9c4b55b68",
-  "a5a6370abc52f307",
   "9e6aefa549418367",
   "8f75a9a1830dae3c",
   "a2d6fc7354540faf",
@@ -8884,6 +8946,20 @@
   "4837745a368612ee",
   "08e40ac8ec90ab98",
   "082b2d7bc0212b4a",
-  "5f55ffeccfb7f14b"
+  "5f55ffeccfb7f14b",
+  "23d399631cb2792b",
+  "b65803d882a32591",
+  "22b9321655e85caf",
+  "eab1f0f3f401939e",
+  "da5f5f6895786dfb",
+  "a9fdaeab53c68b75",
+  "1bb7ae0be05138bf",
+  "a997a35e3c31c740",
+  "f329c7c807b744db",
+  "c39de29f58fd5717",
+  "de072c701311bc88",
+  "f0a584a65ce6c7d3",
+  "7e6a5cef5fa49082",
+  "443741ae9e84a7b7"
  ]
 }
