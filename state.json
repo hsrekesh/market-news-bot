@@ -169,6 +169,26 @@
    "ts": "2026-12-13T19:15:41.965823+00:00",
    "verdict": "positive",
    "why": "Markets care because a major trade deal can boost export revenues for Indian companies and strengthen international trade ties."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSi1tckpWaExhVEdYc3lBTjFUNU95TlpWRUZVQ0Y4NnQxejRhSW8wUnVzVHhaeW9rTEVEQWFlSm9ReDVjNzhSVm9xR3pNUnFYNHdVVlMzbTViamowQ2VOVVpfT1J1QXVzODZjWGhYN3lUUmFxY1dkYlc3Q2FrQXhjOFFtcElBcDRWWGtmUG4yTENCNlZzMVl1bWx6LTRXNDFwMGtGaE5hUS1jOGl4Wk9rUFVieXVOdGF4d2FBcXF1V0h6NDg?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "The US Federal Reserve signaled more interest rate increases in 2027.",
+   "ts": "2026-12-13T21:01:11.635833+00:00",
+   "verdict": "negative",
+   "why": "Global markets care because higher US interest rates can pull money away from emerging economies like India, affecting currency values and investment flows."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTZGTHhubnNDZ1JjMmJOdTdCcjFiZU1VT1pzcFpyWmdTSHN4ZXFlOXlReUNmZ1BPRFY5T1ZDTlExUDNKa1lhUjI0MTk1cm9CSlNQNjhiWVdkODNGRk5iWlRmY250ZmFVWmpFa1ZEbkNiTXhmRkdDa1pvejg4MkYwSg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "Reports suggest India could face a 50 percent US tariff alongside Brazil in 2026.",
+   "ts": "2026-12-13T21:01:11.635833+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy taxes on exports can hurt the revenues of Indian companies selling to the US, affecting overall economic growth."
   }
  ],
  "events": [
@@ -6684,6 +6704,52 @@
    "ts": "2026-12-13T19:51:12+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d24747f14da45702",
+   "impact": 5,
+   "line": "The US Federal Reserve signaled more interest rate increases in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSi1tckpWaExhVEdYc3lBTjFUNU95TlpWRUZVQ0Y4NnQxejRhSW8wUnVzVHhaeW9rTEVEQWFlSm9ReDVjNzhSVm9xR3pNUnFYNHdVVlMzbTViamowQ2VOVVpfT1J1QXVzODZjWGhYN3lUUmFxY1dkYlc3Q2FrQXhjOFFtcElBcDRWWGtmUG4yTENCNlZzMVl1bWx6LTRXNDFwMGtGaE5hUS1jOGl4Wk9rUFVieXVOdGF4d2FBcXF1V0h6NDg?oc=5",
+   "norm": "federal reserve signals more interest rate increases in 2027 delivering a hawkish message to markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global monetary tightening can lead to tighter liquidity conditions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "Federal Reserve Signals More Interest Rate Increases in 2027, Delivering a Hawkish Message to Markets - Tekedia",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-13T15:51:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2befdc39f9872b65",
+   "impact": 7,
+   "line": "Reports suggest India could face a 50 percent US tariff alongside Brazil in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTZGTHhubnNDZ1JjMmJOdTdCcjFiZU1VT1pzcFpyWmdTSHN4ZXFlOXlReUNmZ1BPRFY5T1ZDTlExUDNKa1lhUjI0MTk1cm9CSlNQNjhiWVdkODNGRk5iWlRmY250ZmFVWmpFa1ZEbkNiTXhmRkdDa1pvejg4MkYwSg?oc=5",
+   "norm": "india faces 50 us tariff alongside brazil in 2026 reports",
+   "official": false,
+   "sectors": [],
+   "sentiment": -4,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "India Faces 50% US Tariff Alongside Brazil in 2026 Reports - Multibagg AI",
+   "topic": "US Tariffs on India",
+   "ts": "2026-12-13T20:55:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -6775,12 +6841,6 @@
   }
  ],
  "seen": [
-  "df29a54d0905d615",
-  "56de3511b80c5b0f",
-  "9227ccd168944112",
-  "8975f45a4fb910a4",
-  "1dedaf726f8db165",
-  "e3cef422dee9fa2c",
   "249a2e371ba94f67",
   "49b63efb462fca8f",
   "06825289556bdb3f",
@@ -10774,6 +10834,12 @@
   "f2f9fb8f5b9a7582",
   "99f34b40ef73bfc0",
   "f6d741ff9a77fd6b",
-  "15c94cf690f50325"
+  "15c94cf690f50325",
+  "4a6573aa6e5704c1",
+  "5437578b61e19712",
+  "a0ba00c52ef32ddb",
+  "b3ffecbf05a742a8",
+  "d24747f14da45702",
+  "2befdc39f9872b65"
  ]
 }
