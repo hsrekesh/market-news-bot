@@ -59,6 +59,16 @@
    "ts": "2026-12-13T16:01:14.381589+00:00",
    "verdict": "positive",
    "why": "India imports most of its oil, so lower global crude prices help reduce the country's import costs and can ease inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNR2hYQzFFcWtjSFFyal90R3FBZ3ROd01Bb2JSS3owZ0ZwdVFwejV0Y1N5dDR0Wl9xNXppUXFLOW5KOUdYS0JJbFNpTQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The New Region)",
+   "title": "Iraq is in talks with OPEC to increase its oil production and export limits.",
+   "ts": "2026-12-13T16:45:43.570544+00:00",
+   "verdict": "positive",
+   "why": "Global crude supply changes affect international oil prices, which directly impact India's import bill and inflation."
   }
  ],
  "events": [
@@ -5154,7 +5164,8 @@
     "The Hawk",
     "Free Press Journal",
     "The Hans India",
-    "IBTimes India"
+    "IBTimes India",
+    "Social News XYZ"
    ],
    "title": "Inflation data, crude oil prices, FII flows likely to drive stock market this week - The Hawk",
    "topic": "Market weekly drivers",
@@ -5985,6 +5996,32 @@
    "ts": "2026-12-13T16:17:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8e0010961620767e",
+   "impact": 5,
+   "line": "Iraq is in talks with OPEC to increase its oil production and export limits.",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNR2hYQzFFcWtjSFFyal90R3FBZ3ROd01Bb2JSS3owZ0ZwdVFwejV0Y1N5dDR0Wl9xNXppUXFLOW5KOUdYS0JJbFNpTQ?oc=5",
+   "norm": "iraq in talks with opec to increase oil production export quotas minister",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher export quotas affect global crude supply and oil company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The New Region"
+   ],
+   "title": "Iraq in talks with OPEC to increase oil production, export quotas: Minister - The New Region",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T16:38:34+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -6072,19 +6109,6 @@
   }
  ],
  "seen": [
-  "7db67b2b8429c23a",
-  "71f561cde3cbaf13",
-  "51adadef5d154cd8",
-  "dfe756e64b01a931",
-  "361027c5188f7bd4",
-  "402bd805caf2cd26",
-  "d111c488b45ddc2d",
-  "f395fd5d950d6874",
-  "d78cea6032220dca",
-  "856aa6c8571163c6",
-  "4cbf56757ebb6bc5",
-  "9cf7913f7e324d1c",
-  "3f0da6f4b4669403",
   "d2899af1f15dbc51",
   "5531e9a902bcbc33",
   "40f44318d267ffd7",
@@ -10071,6 +10095,19 @@
   "20033ac31c469f9f",
   "50165347a39faf81",
   "36a724d5cdae3558",
-  "7a412db183d382f4"
+  "7a412db183d382f4",
+  "14e4211e6967206d",
+  "21925d3b944eb043",
+  "f9ca32e23864b078",
+  "a1eeea670a219499",
+  "562b4a177648606a",
+  "fe508b95b11147e8",
+  "3e28eb92b0440db3",
+  "3165db9e5ef46c69",
+  "21b737319576f8af",
+  "76c13753e384a051",
+  "8e0010961620767e",
+  "e127e546bbd17218",
+  "8e2f499e12ecc7e9"
  ]
 }
