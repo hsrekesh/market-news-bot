@@ -49,6 +49,16 @@
    "ts": "2026-12-14T06:45:43.132922+00:00",
    "verdict": "negative",
    "why": "Markets worry that attacks on major oil producers will reduce global oil supplies and push prices higher, driving up inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHRhS1BBNktLd3haV3hjRmY0Ql83VVlpTFNKcUlWZm4wZWhLOEQ1ZXBTQlV2bG5WUEpIdjF4N0ZjazJmbnRJbGxlalBCLUZJVjd2SHV5ZHBOMWpOQ2NMUXlJWUhIMTZDNXlSZjdISWM2OXlRQUdjWkNSbUxJSUJva0pDSGFFRmZTSU9CS1F2Z2RzNjRJQmdSZmlxMS1JVExJZGFZWHFOdEt6WXZjNUJ0UFhUbGJmSm9NR09aWmxxUGJuRlJDU0c5Ym81QTU0UHNM0gHWAUFVX3lxTE5tNDlhUVNZcjVpRU83aUZLbzQzdEZ3MnN0eUZqc0tmblhWeF9lSWdsV29kQThUS2VVTVNVVTBhbUd0STFGWkJWZDBfQ3FROG1MZ3Joc1RKNWZlajFUd0xsMkg1VVV6QWlWSWRMOEFkWE1wYnJkRE1UMEdwbkNELWtWNGt0MHAwVzBhcXM3aE9HenJuSUpSTldacW1GeWl0UEJzZDU5OTNzWlFkUHhXUU9yLVZQMHdQN2NfSFhFUS1Nd0NhZV9TOG1mUW1xWW5uLVBNMEFsQnc?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Car bookings saw cancellations following an RBI interest rate hike, while buyers paying with cash benefited.",
+   "ts": "2026-12-14T07:01:17.729878+00:00",
+   "verdict": "mixed",
+   "why": "Markets track vehicle bookings closely because they indicate consumer demand and spending health. A drop in loan-backed purchases can slow down growth for automobile companies."
   }
  ],
  "events": [
@@ -8456,7 +8466,8 @@
    "sentiment": 0,
    "sources": [
     "TradingView",
-    "ETCFO.com"
+    "ETCFO.com",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "India FX derivatives volumes shrink after RBI's rupee-support move - TradingView",
    "topic": "RBI rupee support",
@@ -8539,6 +8550,89 @@
    "title": "Rupee opens higher on softer crude, FPI inflows - Investment Guru",
    "topic": "Rupee exchange rate",
    "ts": "2026-12-14T06:39:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d746fd9c92e5d151",
+   "impact": 5,
+   "line": "Car bookings saw cancellations following an RBI interest rate hike, while buyers paying with cash benefited.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUHRhS1BBNktLd3haV3hjRmY0Ql83VVlpTFNKcUlWZm4wZWhLOEQ1ZXBTQlV2bG5WUEpIdjF4N0ZjazJmbnRJbGxlalBCLUZJVjd2SHV5ZHBOMWpOQ2NMUXlJWUhIMTZDNXlSZjdISWM2OXlRQUdjWkNSbUxJSUJva0pDSGFFRmZTSU9CS1F2Z2RzNjRJQmdSZmlxMS1JVExJZGFZWHFOdEt6WXZjNUJ0UFhUbGJmSm9NR09aWmxxUGJuRlJDU0c5Ym81QTU0UHNM0gHWAUFVX3lxTE5tNDlhUVNZcjVpRU83aUZLbzQzdEZ3MnN0eUZqc0tmblhWeF9lSWdsV29kQThUS2VVTVNVVTBhbUd0STFGWkJWZDBfQ3FROG1MZ3Joc1RKNWZlajFUd0xsMkg1VVV6QWlWSWRMOEFkWE1wYnJkRE1UMEdwbkNELWtWNGt0MHAwVzBhcXM3aE9HenJuSUpSTldacW1GeWl0UEJzZDU5OTNzWlFkUHhXUU9yLVZQMHdQN2NfSFhFUS1Nd0NhZV9TOG1mUW1xWW5uLVBNMEFsQnc?oc=5",
+   "norm": "car booking cancellations hit after rbi rate hike but cash buyers benefit",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Car booking cancellations rise as loan rates increase, hurting vehicle sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Car booking cancellations hit after RBI rate hike, but cash buyers benefit - Moneycontrol.com",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-14T06:47:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bde5fff08b865c14",
+   "impact": 3,
+   "line": "Falling crude oil prices pulled down energy stocks while tech shares gained from the artificial intelligence wave.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWml1V2JOLUhRNzNnc3RnekxRczQ2ekFwYXRYb2s0TFdxd0RNTXRwLUxBOXQtT3dYZ1kxTF9vY1E0VXN3V0g2Qzh2U29WNjNGM0JPNUVUek1GTi1Ic3JNSzREeGYwdmI1M3dVbnR5TjVBU2VFTTFzWVVHOUxTRm5ycjJwZnZKNlBOd3YzWVY2akxZLThhVVlmcWgwaXNVZDZPYjZSSC1TTHJaT2s?oc=5",
+   "norm": "evening wrap asx 200 dips as falling crude oil sinks energy stocks tech and critical minerals ride the ai wave",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling crude oil prices sank energy stocks.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Tech stocks rode the artificial intelligence wave.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Market Index"
+   ],
+   "title": "Evening Wrap: ASX 200 dips as falling crude oil sinks energy stocks – tech and critical minerals ride the AI wave - Market Index",
+   "topic": "Crude oil and tech",
+   "ts": "2026-12-14T06:28:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "d91ed49de6b842c0",
+   "impact": 4,
+   "line": "The Indian rupee gained 23 paise to reach 92.62 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVkR5VmtoUnFyd242NEwtRTRldXlLODF6dVV0eXRMNkRWNGNNaEg1MGR4ZnFWUnUwdE1uS1lzVEk2V1lDRWpEZ1FTWUtxTkJQdnpBT1BmNVEyd0NJZzd0Vm9fcGRsOUJiY2RqREFoQ0N3WXFGWHo4V0RDUXVKOWo2SzJxd0pJdENKQkZCd3lPa3FxclVpQmlXTnNGMkw5eGNYOU5OVW1GSzRKMzVzUXZEbjZEMVptM3FqRnpTeVFUeVVXTkhpanVJdXln?oc=5",
+   "norm": "rupee gains 23 paise to 92 62 against us dollar amid fii inflows mid day",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "A stronger rupee reduces the cost of importing crude oil.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Mid-Day"
+   ],
+   "title": "Rupee gains 23 paise to 92.62 against US dollar amid FII inflows - Mid-Day",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-14T01:58:58+00:00",
    "unconfirmed": false,
    "verdict": "positive"
   }
@@ -8662,26 +8756,6 @@
   }
  ],
  "seen": [
-  "cd758aff3544e87a",
-  "157262b1e665d1a9",
-  "a3345032f936c9ab",
-  "fdc8448da9486a9b",
-  "ca296dcd60b0bbb1",
-  "db777f692ea858ad",
-  "a029fc3497f8a47d",
-  "03ef4b8a24f88ca2",
-  "98058aa38bdac589",
-  "9864d541984e985e",
-  "87411bcd7332a910",
-  "ea98109e8df89a2e",
-  "2e437cf1a750a69b",
-  "2238b5f562baed4b",
-  "57dad4805d668062",
-  "6b5d64c28898c2b8",
-  "8c45ec776999a040",
-  "89cad506c396fd27",
-  "5a7cbb58290820d7",
-  "7b4bf654fa9d0a17",
   "0c0ada0502287331",
   "ef3ee6e2c5fb9762",
   "5969b6e60520d6e2",
@@ -12661,6 +12735,26 @@
   "7ed3458a722d1247",
   "eee7333a75867c84",
   "4004e0742bdf6f76",
-  "b0eadcf168edd6bb"
+  "b0eadcf168edd6bb",
+  "bfb3f4f71c329f3d",
+  "f0927d7804aa723a",
+  "13b712ee8afbec1b",
+  "d7a406440d646162",
+  "e30c36299ebbac47",
+  "f85c5ea6841cee00",
+  "836f14909714dfd0",
+  "046153402fbef872",
+  "e696675b648fabc0",
+  "14f9f50f60324efd",
+  "05d73628eebb1233",
+  "aa917e37779fb6c4",
+  "51265f1e0f8535e2",
+  "a2b9436e7db45aef",
+  "a8e5687e14c37d68",
+  "d746fd9c92e5d151",
+  "bde5fff08b865c14",
+  "d91ed49de6b842c0",
+  "a2d384aeeae6320d",
+  "8116cdbc78e3c68a"
  ]
 }
