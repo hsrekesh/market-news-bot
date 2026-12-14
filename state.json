@@ -189,6 +189,16 @@
    "ts": "2026-12-14T04:45:42.559028+00:00",
    "verdict": "mixed",
    "why": "Oil prices influence inflation and the cost of importing fuel, which directly impacts the broader economy and household expenses."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaDVrVllFZEtkMXJodHp2cy11Rmh5aGp1V3FZeTREYzZ4NUlITk51QjJCaHJ4bk5TV01yN3ppM244dDRHbnlHLWc3X2NRYjlpY2dwcmRyd3ItQUxEOUdoRUVqZTloaXJsUHRXNl9SdXdNSkdET1czcFUzQWVaRlJNYnE0cmprQjZqY1dGMC0xZXpWNTVqUEF6UWU2MHZ5LXZqUnNfWHRQYzQyRFVWTkR6aFNYVFd1UzNNMWUyQTZURk50NWVTbEJpYw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "A news report suggests that Brent crude oil prices might crash significantly by 2027 based on a chart pattern.",
+   "ts": "2026-12-14T05:01:20.788883+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil prices because they directly influence inflation, transport costs, and import bills for countries like India."
   }
  ],
  "events": [
@@ -8193,6 +8203,104 @@
    "ts": "2026-12-14T04:32:19+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7a2056e1ae5dc84c",
+   "impact": 5,
+   "line": "A news report suggests that Brent crude oil prices might crash significantly by 2027 based on a chart pattern.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaDVrVllFZEtkMXJodHp2cy11Rmh5aGp1V3FZeTREYzZ4NUlITk51QjJCaHJ4bk5TV01yN3ppM244dDRHbnlHLWc3X2NRYjlpY2dwcmRyd3ItQUxEOUdoRUVqZTloaXJsUHRXNl9SdXdNSkdET1czcFUzQWVaRlJNYnE0cmprQjZqY1dGMC0xZXpWNTVqUEF6UWU2MHZ5LXZqUnNfWHRQYzQyRFVWTkR6aFNYVFd1UzNNMWUyQTZURk50NWVTbEJpYw?oc=5",
+   "norm": "brent crude oil price has formed a rare pattern pointing to a crash to 23 in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices negatively impact revenues of oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027 - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T04:58:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f1d44428a6165a25",
+   "impact": 3,
+   "line": "Analysts look at how past US central bank interest rate decisions could affect future gold prices.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5",
+   "norm": "gold prices impact of past fed interest rate decisions indicate how yellow metal could fare in future check outlook",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook - Livemint",
+   "topic": "Gold price outlook",
+   "ts": "2026-12-14T04:16:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3eabc01bfa411bf2",
+   "impact": 4,
+   "line": "An India-Canada trade deal is planned to reduce tariffs for clothing and car part exporters.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVdiWkI3TzE4bW8xNkpDV3JBSFdhMl8tZEpwU0N5MzFJWlBDME03N3k5UVI5Q3oxLXZyWjRXcXEtdGhVNzQycDRsbG9JUl84LWtQLUFmeXg3ZDFpRkxBR1l1ZHI5SVZ5azl2dnBGdDNFQUhUUnlldlBNREhWaThSYmpraTF6X19hQkZsUlZMcUdUSnc0MHFCaExydnZQRUR0NGNjS0JPZ2tNWHliTV9XcURTQld5eHlWY1E?oc=5",
+   "norm": "india canada trade deal puts apparel and auto parts exporters in line for tariff cuts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Tariff cuts on auto parts could boost export business for car part makers.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Maritime Gateway"
+   ],
+   "title": "India–Canada trade deal puts apparel and auto parts exporters in line for tariff cuts - Maritime Gateway",
+   "topic": "India Canada trade",
+   "ts": "2026-12-14T00:37:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1e3804a86f5960c5",
+   "impact": 4,
+   "line": "Brent crude oil prices recovered from a four-month low due to concerns over supply risks from Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGYwWXJ5TTAtR2VmM3V2ZUlpM3JPQll0RkFuYTVPeGxLUXg3Vm5kd2s2NVJYYW42U0hObzFfdkFVRUhhN0hTMHp0a2F1SXNZRDJZMHNmODd5Q05QTTFnYnVGX0dKem4wdWwwVGZIZnNXeHZNZHFkTVU5SUJtYzl6VXp0OXVXQWtBTkhYeVZKdmlCOHVkMzZkODBLT0Y?oc=5",
+   "norm": "brent rebounds from four month low as traders assess saudi supply risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price rebounds directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Brent rebounds from four-month low as traders assess Saudi supply risk - Goa Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T04:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -8200,7 +8308,7 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T02:30:59.473668+00:00",
- "last_risk_check": "2026-12-14T03:45:47.728243+00:00",
+ "last_risk_check": "2026-12-14T05:01:20.788883+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
@@ -8303,34 +8411,13 @@
   {
    "score": 41,
    "ts": "2026-12-14T03:45:47.728243+00:00"
+  },
+  {
+   "score": 40,
+   "ts": "2026-12-14T05:01:20.788883+00:00"
   }
  ],
  "seen": [
-  "1e46b5a8b864d305",
-  "273195ba99f6c24e",
-  "e890d4b9c7586ef3",
-  "152c8c4cfe9153ff",
-  "c440753938d9b14b",
-  "d4aa6e847dafee04",
-  "ff4a74ec8b3516c4",
-  "dd8ab823ce06ee13",
-  "9b1dae9279ebde61",
-  "854ada590ae35c01",
-  "4bd3312f562db9f7",
-  "3a45223090d945b0",
-  "4fff88dfe70b2474",
-  "a2de51dc9a5dbdc0",
-  "4cad5f87c332f6e5",
-  "0317ef3d2479a799",
-  "ac02d162891f7c3e",
-  "8fb28e62f5b2a231",
-  "e0bf60bba979593c",
-  "18b2b44d8c27f002",
-  "dacc10071b29d4c7",
-  "f131a5ad47d247dc",
-  "b4e59d06d3030325",
-  "2e44427862fd2c13",
-  "3ef32b3b9920daa8",
   "6c88a06b4a47f7cd",
   "30a3c5050c2a00af",
   "52fc8484ce38db68",
@@ -12305,6 +12392,31 @@
   "84c4b5d6a0782fa9",
   "1972783e36d657e3",
   "8fc4bef1a3be6a90",
-  "bbbfe954104e5c47"
+  "bbbfe954104e5c47",
+  "f8fcb6f3b83ad226",
+  "1801bc2669b9e298",
+  "e07fcb366ebd4fcb",
+  "6921777a772ed3c2",
+  "6130a638e6f78156",
+  "baefbcaa85e393b7",
+  "baac60e27dc67fa0",
+  "98208e92dd69ec0e",
+  "4b10af94ec2b0a3e",
+  "099bc67ab0fba5ea",
+  "d49a9785da14c4d4",
+  "ccbda769b6a84a29",
+  "56d58480015c51ee",
+  "1a7c810a6521d18e",
+  "300ad1e227d14c8b",
+  "426bbd6f8ce98b8a",
+  "b8996690db7fac21",
+  "042696812b627de3",
+  "c7535d7c38d1d19b",
+  "9b6bc3d9b46e16da",
+  "7a2056e1ae5dc84c",
+  "14ad87e1e078633a",
+  "f1d44428a6165a25",
+  "3eabc01bfa411bf2",
+  "1e3804a86f5960c5"
  ]
 }
