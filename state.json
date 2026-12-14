@@ -1,5 +1,46 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekJTUHpPOE5xQVQtSFpuX214bUFHVjctRm9HTHFLbllsVTFPYWtLUEdZZ19POXVjdnNHaVUwNEdDeGo5RTZwQ0Z0aDEyX2MwQk5xRENCRGV2Vzd2SDZYcWN5T3FnS2VoSTdDNTBEUklkTzVxa2ktTW9PVHVNTUQ2dm1XTjQ2ZjB5RHdBUFVkNTNPTFktUGc3enhEV1FJdmVWOFNjbWN3UQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CMB News)",
+   "title": "Global crude oil prices have fallen.",
+   "ts": "2026-12-14T08:45:47.341856+00:00",
+   "verdict": "positive",
+   "why": "Markets care about crude oil prices because lower energy costs can reduce overall inflation pressures and lower import bills for India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUFKZzZPNTVmQW5MaXJlYlJla0Z5RG5ZWjdETkluZGI1V191cjJQdHI0bjVkVW5GUUhJU0FaR1BXTVhNWUFueHZZQS1JM29xSXgtWmhKQkQzcEdsTHIxTmk3amNYRVRyQ2xuYU9kSEYyWjFWRG9FWklnU0NCZm5CZjQ4b1lpSngyWDBj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (UkrMedia News)",
+   "title": "Global oil prices bounced back after a sharp drop, with Brent crude rising back above $85.",
+   "ts": "2026-12-14T08:45:47.341856+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil price swings directly influence inflation, import bills, and company costs. This can shift stock prices for energy firms and affect the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTZWa1k3aXJhRDR4X1BEVzB3ZTY4aFVJS2xES0p5ZmYyRmNUYWwyX08tdnZ6RTEwOWVCWm1FMW1zRU8zRkpaZi1rYk5BeklJR2lJdmQ3dEZNdndSZUhOSk9MNzBibi1mUUNZYUFib2dlR05pWU0yX1E5Vnc5aWwydG5JQjI0UUxOQ01kbmtHejFmY1FQQlR2TmVfaWF6aGZjRVZLUGZXRU9qb0E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Analysts are discussing whether Brent oil prices can hold a floor of 80 dollars despite recent selling.",
+   "ts": "2026-12-14T08:45:47.341856+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil prices matter because they influence India's import bills, inflation, and macro stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDQ1cXJKNDFOTTV1bHB5UTc2TzNLLTlpSDl1NkgzdzkxUFNlMmg4akprRDNxa3Z2UkF1blFaU094dVR4TG0yS2RhOTZUWjlDY2l1WlBxczQwbkVXMy1EUVE2elhTcjhhNFE0OXZMbkFSXzhpODRQRUZmczBvLTZTc21R?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NiftyTrader)",
+   "title": "India and Canada are discussing a trade deal that includes tax cuts of up to 20 percent.",
+   "ts": "2026-12-14T08:45:47.341856+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower taxes on trade can help certain companies grow their business across borders."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -8408,7 +8449,8 @@
     "TradingView",
     "ETCFO.com",
     "bfsi.economictimes.indiatimes.com",
-    "Howl.Link"
+    "Howl.Link",
+    "Reuters"
    ],
    "title": "India FX derivatives volumes shrink after RBI's rupee-support move - TradingView",
    "topic": "RBI rupee support",
@@ -9039,6 +9081,104 @@
    "ts": "2026-12-14T04:31:29+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1eecb26710fb7d0c",
+   "impact": 5,
+   "line": "Global crude oil prices have fallen.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekJTUHpPOE5xQVQtSFpuX214bUFHVjctRm9HTHFLbllsVTFPYWtLUEdZZ19POXVjdnNHaVUwNEdDeGo5RTZwQ0Z0aDEyX2MwQk5xRENCRGV2Vzd2SDZYcWN5T3FnS2VoSTdDNTBEUklkTzVxa2ktTW9PVHVNTUQ2dm1XTjQ2ZjB5RHdBUFVkNTNPTFktUGc3enhEV1FJdmVWOFNjbWN3UQ?oc=5",
+   "norm": "crude oil prices fall globally 14 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global crude oil prices have decreased.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Crude Oil Prices Fall Globally, 14 Dec 2026 - CMB News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T07:46:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3f6c4a3be6c82709",
+   "impact": 5,
+   "line": "Global oil prices bounced back after a sharp drop, with Brent crude rising back above $85.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUFKZzZPNTVmQW5MaXJlYlJla0Z5RG5ZWjdETkluZGI1V191cjJQdHI0bjVkVW5GUUhJU0FaR1BXTVhNWUFueHZZQS1JM29xSXgtWmhKQkQzcEdsTHIxTmk3amNYRVRyQ2xuYU9kSEYyWjFWRG9FWklnU0NCZm5CZjQ4b1lpSngyWDBj?oc=5",
+   "norm": "oil prices rebound after 6 slump as brent climbs back above 85",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rebounding oil prices support energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "UkrMedia News"
+   ],
+   "title": "Oil prices rebound after 6% slump as Brent climbs back above $85 - UkrMedia News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T07:17:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c2ab82cf9e34b3d8",
+   "impact": 5,
+   "line": "Analysts are discussing whether Brent oil prices can hold a floor of 80 dollars despite recent selling.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTZWa1k3aXJhRDR4X1BEVzB3ZTY4aFVJS2xES0p5ZmYyRmNUYWwyX08tdnZ6RTEwOWVCWm1FMW1zRU8zRkpaZi1rYk5BeklJR2lJdmQ3dEZNdndSZUhOSk9MNzBibi1mUUNZYUFib2dlR05pWU0yX1E5Vnc5aWwydG5JQjI0UUxOQ01kbmtHejFmY1FQQlR2TmVfaWF6aGZjRVZLUGZXRU9qb0E?oc=5",
+   "norm": "could brent oil find an 80 floor despite the selloff by investing com",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Could Brent oil find an $80 floor despite the selloff? By Investing.com - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T08:37:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3432b3fff6a7d49f",
+   "impact": 5,
+   "line": "India and Canada are discussing a trade deal that includes tax cuts of up to 20 percent.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDQ1cXJKNDFOTTV1bHB5UTc2TzNLLTlpSDl1NkgzdzkxUFNlMmg4akprRDNxa3Z2UkF1blFaU094dVR4TG0yS2RhOTZUWjlDY2l1WlBxczQwbkVXMy1EUVE2elhTcjhhNFE0OXZMbkFSXzhpODRQRUZmczBvLTZTc21R?oc=5",
+   "norm": "india canada trade deal tariff cuts up to 20 which stocks could gain",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "India-Canada Trade Deal: Tariff Cuts Up to 20%, Which Stocks Could Gain? - NiftyTrader",
+   "topic": "India Canada Trade",
+   "ts": "2026-12-14T06:31:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -9168,18 +9308,6 @@
   }
  ],
  "seen": [
-  "1169c34b1e1e0ea1",
-  "3b9cc82189b98880",
-  "77ab20cf653907b1",
-  "22b30c00f720e25d",
-  "a74cd0c87eb3a76a",
-  "f4b6de70c48595f6",
-  "5ba53c4d5343465b",
-  "1e4befb4a62fdf5f",
-  "8f0dc8431ba3e58c",
-  "3e5cc6403dc0293e",
-  "771a364f999e9a25",
-  "652d81d8700a7af3",
   "33fd86ddf05bd223",
   "989c4d40bcbf4af9",
   "0ba7cb237f1c10f3",
@@ -13167,6 +13295,18 @@
   "a0258516173e7a09",
   "6866a97991ed8f97",
   "91d76a2031eab78b",
-  "a927180f7f0d37c7"
+  "a927180f7f0d37c7",
+  "27033f99a472b22f",
+  "702d1e6382fc5290",
+  "b681aea9a4ec86c1",
+  "59bd13947f24065a",
+  "e9640dd4807c043c",
+  "bd160a55bf9d61ed",
+  "1eecb26710fb7d0c",
+  "3f6c4a3be6c82709",
+  "c2ab82cf9e34b3d8",
+  "3432b3fff6a7d49f",
+  "cafc7de3dcdf420d",
+  "0a3ac576c860c7ee"
  ]
 }
