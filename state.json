@@ -319,45 +319,19 @@
    "ts": "2026-12-14T19:45:45.284178+00:00",
    "verdict": "positive",
    "why": "Markets care because it involves major public sector banks lending to a prominent, debt-laden telecom player whose financial health affects the broader market stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkRXUElaYU1KNEtHS0Y3c3JQcXdCLWVCXzk2azZURVI2RXRrdEJZSUhnd1JHeEhiWWhRaXB6Y0EtR2VHN04zNmtnX0wxdk5jRTV1YmFfcUNpX2RULWVhMUFPSkVfakE0eU10OE9oN0duYkFwTzR3MFMybDFWdVhBa0lVd0t0VnhET1E?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (energynews.pro)",
+   "title": "Global crude oil prices have fallen to their lowest levels since the summer.",
+   "ts": "2026-12-14T21:15:46.509057+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import bills, inflation rates, and profit margins for companies that use energy or transport goods. Lower crude prices generally ease cost pressures for oil-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "4563de7051e71aeb",
-   "impact": 6,
-   "line": "The US central bank is expected to raise interest rates.",
-   "norm": "federal reserve expected to raise interest rates again wednesday",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "kcentv.com"
-   ],
-   "title": "Federal Reserve expected to raise interest rates again Wednesday - kcentv.com",
-   "topic": "US interest rates",
-   "ts": "2026-12-08T23:08:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c67a77ac15c5b5d0",
-   "impact": 4,
-   "line": "The Reserve Bank of India raised ₹21,850 crore by selling short-term government debt known as Treasury Bills.",
-   "norm": "treasury bills full auction result",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Treasury Bills: Full Auction Result",
-   "topic": "Government borrowing auctions",
-   "ts": "2026-12-09T09:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10483,6 +10457,57 @@
    "ts": "2026-12-14T17:39:44+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e4877fbda7feb6bc",
+   "impact": 5,
+   "line": "Global crude oil prices have fallen to their lowest levels since the summer.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkRXUElaYU1KNEtHS0Y3c3JQcXdCLWVCXzk2azZURVI2RXRrdEJZSUhnd1JHeEhiWWhRaXB6Y0EtR2VHN04zNmtnX0wxdk5jRTV1YmFfcUNpX2RULWVhMUFPSkVfakE0eU10OE9oN0duYkFwTzR3MFMybDFWdVhBa0lVd0t0VnhET1E?oc=5",
+   "norm": "brent and wti settle at their lowest levels since summer",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper oil can reduce transport costs and potentially boost vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "energynews.pro"
+   ],
+   "title": "Brent and WTI Settle at Their Lowest Levels Since Summer - energynews.pro",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-14T18:31:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e66e53ffcd116bef",
+   "impact": 3,
+   "line": "US central bank guidance keeps risk high for Apple shares as traders study policy impacts.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTkzMWxEanZSaHVtcHJVZE91cWNkNnVFWW14eXVUa1FmMG02WWJ2ODNERzN4QUlPaWtZZ3UtRTZRUi0wSzJfZ0kyU01xOGVKOXNsbmxvX0gxRTlLdGZMcG1JdmZrQlJCQTFsVDloNnJIaE5iQllHcjRMTFZ2eXFBcEFCVzV6bmc?oc=5",
+   "norm": "federal reserve s guidance keeps risk context elevated for apple as traders assess policy impact",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Federal Reserve’s guidance keeps risk context elevated for Apple as traders assess policy impact - Traders Union",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T20:57:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10499,7 +10524,6 @@
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
-  "766d832ea99227c9": 1,
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10656,21 +10680,6 @@
   }
  ],
  "seen": [
-  "cc7da7f759e5562b",
-  "15b565b9046680d6",
-  "393083b9e32ba7a7",
-  "5db7bcca3ef887a4",
-  "e8ceb3ed1b9b4cb9",
-  "0b81954812427f3f",
-  "2879db3c03247570",
-  "5b21edc1bc3f321c",
-  "1217d864ea41de90",
-  "3fbd9ef943e077ba",
-  "25f65908be298bab",
-  "d1cfe6b3d6a72868",
-  "59c230d305830d16",
-  "c4f3e67d936998b5",
-  "7adc0c2ae9bc1cb2",
   "5dc5bb3a75d2c3c4",
   "b36a16c7347b8312",
   "a96795b998747a90",
@@ -14655,6 +14664,21 @@
   "6b3a00ac7527015f",
   "36c4cfd5ed8171af",
   "3954741fa4512216",
-  "8bb8a47393eb683e"
+  "8bb8a47393eb683e",
+  "2b1b6f1a176cb285",
+  "0fe63b4d32ad9aac",
+  "8bb8babe9674b66c",
+  "07bbdf71769fa372",
+  "f18212646282d360",
+  "f083c021b0a8fa09",
+  "9817ee2b8461ad17",
+  "4962de51841acf48",
+  "53a58e545e0b7732",
+  "ca93b121ecea10d3",
+  "071546c375696e35",
+  "766d832ea99227c9",
+  "e4877fbda7feb6bc",
+  "e66e53ffcd116bef",
+  "147fd0c34606ffc7"
  ]
 }
