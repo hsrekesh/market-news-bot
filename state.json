@@ -339,6 +339,26 @@
    "ts": "2026-12-14T01:45:48.223245+00:00",
    "verdict": "mixed",
    "why": "Oil prices dictate import costs for India, impacting the country's trade balance and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk9ucm9XbS1NV2dQd040aHJVQnZoSHpfY09XQzZZcnh3a3BqbHMyZEZKTHJ3a2tZZHlSRGlvRkI0QWlaSW95YU9xT01HaTBzS0hkWE9kenc2YUxvdU85Zzl5NEp3andJY2NCTmNTbDVzUHJTa3ItNmRTUFF3N25peTA1S0NFTi1EbFBrYkkzeDZnMnVFczBEQUlaa1I0a21Gd0VKU1JOU3RscG9SYnpQQlBzdC16TXVLQ3pGZmc5Ums5VHV6V0otMXJqbXRsQ1htNDZJaF93S3k1aE8wSWZlV0tKQkIzd1BLUzVxbS1TSGVUMnNrcnZPX9IB_gFBVV95cUxQZkdXajNkV0ZPRk52OENSWUlDVU5XYktOaXR6TUU3eUZoMjVaWjUzU1F3RTdnM2xiUlFQblVraVRsRGoxQWROcnpiMHc2aVZSenZLR2FxNUlkTGxZVVlsYzBpMG1ldE9wWWhZTmJpQVpPb3pzLTBjYVphbFJ5VHYzMGNsT21ibXFSNWowY0Joa1BzNFZ5b05jSnlhTmFhU3Y3cEYwNTVDMGUzQk5FaWxLSXZtM2hlSWFNY3Nrb0pRY0dKcTlYZlZFMHdhZW1JLWMxVlFHUnU0cGFQSjl4cDI0UGJBVkhaVjNhODJ6S21WVXpZcGJINGM4allzM2J4Zw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "Brent crude oil is trading near $85 per barrel.",
+   "ts": "2026-12-14T02:15:45.484131+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about crude oil prices because they directly influence inflation and the cost of doing business in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYnJPREtEX09HVlIxaXdVdnVTOFYtLXQwUjBlVk9TOTg4QlhkcnVSOEd3c3pzZExHTTVJa0NuV2M5NGczQVowNHlRX25vSzhyMzVXRER6d3FNWElBa2ZYZDJ4UzZRM2ZhUUU5Z0tDOHBhclR2a2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Brent crude oil prices rose above $85 per barrel in Asian trading.",
+   "ts": "2026-12-14T02:15:45.484131+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices dictate the cost of importing energy for India, which affects inflation and the trade balance."
   }
  ],
  "events": [
@@ -7426,39 +7446,88 @@
    "ts": "2026-12-14T01:31:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9fe5c2c6474e5344",
+   "impact": 5,
+   "line": "Brent crude oil is trading near $85 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk9ucm9XbS1NV2dQd040aHJVQnZoSHpfY09XQzZZcnh3a3BqbHMyZEZKTHJ3a2tZZHlSRGlvRkI0QWlaSW95YU9xT01HaTBzS0hkWE9kenc2YUxvdU85Zzl5NEp3andJY2NCTmNTbDVzUHJTa3ItNmRTUFF3N25peTA1S0NFTi1EbFBrYkkzeDZnMnVFczBEQUlaa1I0a21Gd0VKU1JOU3RscG9SYnpQQlBzdC16TXVLQ3pGZmc5Ums5VHV6V0otMXJqbXRsQ1htNDZJaF93S3k1aE8wSWZlV0tKQkIzd1BLUzVxbS1TSGVUMnNrcnZPX9IB_gFBVV95cUxQZkdXajNkV0ZPRk52OENSWUlDVU5XYktOaXR6TUU3eUZoMjVaWjUzU1F3RTdnM2xiUlFQblVraVRsRGoxQWROcnpiMHc2aVZSenZLR2FxNUlkTGxZVVlsYzBpMG1ldE9wWWhZTmJpQVpPb3pzLTBjYVphbFJ5VHYzMGNsT21ibXFSNWowY0Joa1BzNFZ5b05jSnlhTmFhU3Y3cEYwNTVDMGUzQk5FaWxLSXZtM2hlSWFNY3Nrb0pRY0dKcTlYZlZFMHdhZW1JLWMxVlFHUnU0cGFQSjl4cDI0UGJBVkhaVjNhODJ6S21WVXpZcGJINGM4allzM2J4Zw?oc=5",
+   "norm": "crude oil price today brent trades near 85 per barrel what s the outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Crude oil price today: Brent trades near $85 per barrel; what's the outlook - The Times of India",
+   "topic": "Crude oil price",
+   "ts": "2026-12-14T01:44:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9fe69566c0890d21",
+   "impact": 5,
+   "line": "Brent crude oil prices rose above $85 per barrel in Asian trading.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYnJPREtEX09HVlIxaXdVdnVTOFYtLXQwUjBlVk9TOTg4QlhkcnVSOEd3c3pzZExHTTVJa0NuV2M5NGczQVowNHlRX25vSzhyMzVXRER6d3FNWElBa2ZYZDJ4UzZRM2ZhUUU5Z0tDOHBhclR2a2c?oc=5",
+   "norm": "middle east war fears ease as brent crude rebounds above 85 in asian trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Middle East War Fears Ease as Brent Crude Rebounds Above $85 in Asian Trading - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T02:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "03db9341a23ef033",
+   "impact": 3,
+   "line": "Iraq's oil minister stated that the country has no plans to leave OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGcnRfYXN5N0tzNUlSWk5zaVJCMVM2VmxqM3dVVnBuTzVhemlycGd1bTJXOXNaTGNIeFhhRjFCMlJoSGhJNTNHRWFQbmV1Vk1HTTZHbUZNQUt0b0Y2dmVkb3RuQ0tmeHJh?oc=5",
+   "norm": "iraq has no plans to leave opec oil minister says en bd pratidin com",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Iraq's continued membership keeps OPEC production policies stable without major disruptions.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "en.bd-pratidin.com"
+   ],
+   "title": "Iraq has no plans to leave OPEC, oil minister says - en.bd-pratidin.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T02:05:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
@@ -7560,42 +7629,6 @@
   }
  ],
  "seen": [
-  "4111512e4182d2bb",
-  "a0e451bcfc7d2095",
-  "cb196ad724e0eb4f",
-  "366a055c7f3eeaca",
-  "6b94a376b0c17671",
-  "0029c2883442e8e3",
-  "6c9b888fcef3f55e",
-  "88e8d5badcba9876",
-  "60ae81e37b997622",
-  "c1b7d4d4e2df6073",
-  "c0e12fd155501ea4",
-  "c9a3e365e5244f57",
-  "500b0a334996b37b",
-  "c55fd54bc35fa6f6",
-  "1ea3a71e8078ba2c",
-  "66d6cd2062172306",
-  "6bbbed37a21a226f",
-  "7d5cf91b60f1603d",
-  "b8b9a6f8a10f3398",
-  "5332a465820a6b7f",
-  "f67ee8576a3c9b3d",
-  "a43c2a066a3083ff",
-  "40f0b325f05f63bf",
-  "bb2d765efea45e13",
-  "5f4a4be9492d9041",
-  "6faebd07b9e16402",
-  "c3b1c51f10111603",
-  "1fc548b744a0718c",
-  "65d71c85718b323b",
-  "bb64fa8cc84881aa",
-  "9e43f8e853e29bcd",
-  "b95a9336b89a84f4",
-  "0a55cf2ebe2efc93",
-  "ca9e24011a501350",
-  "daf900292a239212",
-  "944f047c60c678f5",
   "c0d9ec19c6086f29",
   "ccd2701bb37a2a28",
   "6976c030c8845ea0",
@@ -11559,6 +11592,42 @@
   "165a3d22bdf15970",
   "e45048f8e4d27d8a",
   "992cc144532054d1",
-  "cee1d73b3ad8b8ab"
+  "cee1d73b3ad8b8ab",
+  "b8d1cc8af1358807",
+  "d722051fcd252f2d",
+  "9cd52656eb07db07",
+  "e459a231d85bcc08",
+  "9fcca1b679e07e0a",
+  "5d2d61112a1eb1e4",
+  "143312238155684c",
+  "d76a68c5857f31d0",
+  "9cce7a14ca17da1f",
+  "dbfefdbd4b0ad6e6",
+  "566bc5a105c97cfb",
+  "d4093c347f40f1c8",
+  "bcecfab2a7a8992e",
+  "c342a772edfcf844",
+  "c25cf423df7de1bf",
+  "022a9b16fc3276e1",
+  "f121f4478d93b156",
+  "6321c11704813de9",
+  "81b45a98e63518f2",
+  "ec01fcc787905bf9",
+  "2931741d4cf63498",
+  "574c0b7ea58e8053",
+  "9250a7ffe8ef997a",
+  "798a2f9b4c79bb00",
+  "fd0b9dcf10fe2ead",
+  "b69ce8183cb552d1",
+  "6ab70f9f4e5e3364",
+  "9cd2528a0b0b7848",
+  "8e3fb53cd372d33e",
+  "086b1d33f656676a",
+  "9fe5c2c6474e5344",
+  "9fe69566c0890d21",
+  "03db9341a23ef033",
+  "365f9f7694790643",
+  "c67720136308e4be",
+  "74a586efb68d1861"
  ]
 }
