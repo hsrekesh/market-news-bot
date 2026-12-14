@@ -109,27 +109,19 @@
    "ts": "2026-12-14T10:01:15.277573+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase inflation [general rise in prices of things you buy] and put pressure on the country's import costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "The US central bank raised interest rates by a quarter point, causing stock markets to fall.",
+   "ts": "2026-12-14T10:15:47.661289+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US interest rates draw money away from developing countries like India and can trigger global stock sell-offs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a80d5cec6801ddd9",
-   "impact": 7,
-   "line": "Global crude oil prices crossed $96 per barrel due to Middle East tensions.",
-   "norm": "brent crude tops 96 as middle east risks rise ahead of opec quota decision",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "VT Markets"
-   ],
-   "title": "Brent crude tops $96 as Middle East risks rise ahead of OPEC+ quota decision - VT Markets",
-   "topic": "Crude oil supply",
-   "ts": "2026-11-28T17:27:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -5665,7 +5657,8 @@
     "Reuters",
     "The Economic Times",
     "Devdiscourse",
-    "Firstpost"
+    "Firstpost",
+    "ET Retail"
    ],
    "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Yahoo Finance UK",
    "topic": "UK India trade",
@@ -9422,6 +9415,32 @@
    "ts": "2026-12-14T09:35:49+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "5a0a7d5e52837d28",
+   "impact": 6,
+   "line": "The US central bank raised interest rates by a quarter point, causing stock markets to fall.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
+   "norm": "federal reserve hikes again by a quarter point s p 500 falls 3 19 for the week as wall street fears a repeat of the 2018 christmas crash",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "US interest rate hikes and market falls often impact tech spending budgets.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T09:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -9432,12 +9451,14 @@
  "last_risk_check": "2026-12-14T09:31:04.669902+00:00",
  "retries": {
   "1d4fb4ccd613357e": 1,
+  "3b000dc76554072e": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5a0a7d5e52837d28": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "a0160c860af80316": 1,
+  "bda6eb788249ee8b": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -9559,18 +9580,6 @@
   }
  ],
  "seen": [
-  "ea503657d34302a3",
-  "24c50ad8b6c663a6",
-  "f7da43e7669d3018",
-  "bbb9f1ebf5f2dcc5",
-  "0ad3a5e5b74a91c5",
-  "021957e28082808d",
-  "7d5d42cc312d9a48",
-  "2b44580d057e5b60",
-  "40aee117674c597e",
-  "87e2356cda66298e",
-  "a61776327978346d",
-  "77ef57c35f38851e",
   "2c199eda48c269fb",
   "4f29bbfdbfdb015e",
   "212b0479ce644317",
@@ -13558,6 +13567,18 @@
   "936c4fcbf6e92ca5",
   "565c4f5a3cae5936",
   "3a578aa4f071430d",
-  "3d859abcdab0c992"
+  "3d859abcdab0c992",
+  "dbbf097e1513df96",
+  "c72db21ace14a9dc",
+  "da2e08f799510a05",
+  "4554773b937f41cf",
+  "eedd64f3de7523b3",
+  "ef20deee9d52c978",
+  "55a2dbb0f394b15e",
+  "f59f68ca4d9b1ca8",
+  "b930eee7ff9da9df",
+  "5a0a7d5e52837d28",
+  "bf7168eab8054664",
+  "e0b54ca4729063be"
  ]
 }
