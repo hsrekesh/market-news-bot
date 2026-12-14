@@ -1,96 +1,37 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ba1fa346c8b2c56c",
-   "impact": 3,
-   "line": "The Reserve Bank of India has fixed the premature exit price for the 2021-22 Sovereign Gold Bond Series II at Rs 12,469 per unit.",
-   "norm": "premature redemption under sovereign gold bond sgb scheme redemption price for premature redemption of sgb 2021 22 series ii due on december 01 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
-   "topic": "Sovereign Gold Bond",
-   "ts": "2026-11-30T12:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "f2e503df92fba622",
-   "impact": 6,
-   "line": "RBI data shows strong sales and profit growth for listed private companies in the second quarter.",
-   "norm": "performance of private corporate business sector during q2 2026 27",
-   "official": true,
-   "sentiment": 2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Performance of Private Corporate Business Sector during Q2:2026-27",
-   "topic": "Corporate Earnings Growth",
-   "ts": "2026-11-30T11:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1bbcb4f270b24dca",
-   "impact": 4,
-   "line": "The Reserve Bank of India has released final rules to allow new urban cooperative banks to open more easily.",
-   "norm": "rbi issues final guidelines for on tap licensing of urban co operative banks",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-   "topic": "Urban Cooperative Banks",
-   "ts": "2026-11-30T12:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "8ac1f0c2508acd15",
    "impact": 5,
-   "line": "Commercial banks increased interest rates on both loans and fixed deposits in recent months.",
-   "norm": "lending and deposit rates of scheduled commercial banks november 2026",
-   "official": true,
-   "sentiment": -2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
-   "topic": "Bank lending rates",
-   "ts": "2026-11-30T12:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeFNvdFVZcmZUeFlvQzBBS1R0WndES2ZoS1VwOHpuVzlVZ010Wl9UWVVzeExkVVNabUU2TW9UaWdOWTRxSlRUUk9HbXZIMzZDdWF0MFJmSFRhdUk3R0VNaXV4NjQ5dTlJOXAyNHF3VUY0ZEpjNG5wSkJvS2M5QUxJSUtwMzFFR2kwR2xCQVRpakMxN1V2NUxaRFd4ZUVzRUtWRElZTjNLaTV5OXZCM3dTVGdFWTAxSWk4SlNXTV83TnJKYTE3YlFLX2RkUTNxUlBnRG4xVjJ2WWdCR2NpYUlvUkNBNk85d2NvU0E?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "Indian stock market indices Sensex and Nifty 50 traded in the negative zone during midday on December 14, 2026.",
+   "ts": "2026-12-14T12:01:18.166909+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by overseas investors and profit-taking by traders can push stock prices down across the board, impacting investor wealth."
   },
   {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "bdd490e21bdd3895",
-   "impact": 4,
-   "line": "India's home prices rose by 1.9 percent in the second quarter of 2026-27.",
-   "norm": "all india house price index for q2 2026 27",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "All-India House Price Index for Q2:2026-27",
-   "topic": "Housing Price Index",
-   "ts": "2026-11-30T12:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdllwUzA3MUZ3c1V4UjdyalFhd1dsdWdlZ1IwZE5OYURwY01ZWHFObzBhcmFSZWFPNlJ6WHlQQmZTZzNxVVk2RUo5akRQMXFmY1BBWkxYWndrYk9TSWJFOERwaXR2WG8yTTN4N0hEWEVBTDJQRFNHN1A5Wjk3NnhDMkhBblg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Yahoo Finance UK)",
+   "title": "Global oil prices rose as worries about supply from the Middle East outweighed expectations of an oil surplus.",
+   "ts": "2026-12-14T12:01:18.166909+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil prices affect global energy costs, inflation rates, and the financial health of oil-importing countries like India."
   },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdXh3Um0tNUtfLVMxYm82LTZCT0dILW55WmxYY3R5MUZadzkzVFM4c0ZQRzUzeDZ5RC1vN251YmVuWnB4UmpIaFlXZERrQW1HTlBTdDh5RVFsVXJCTWUxby1sbEZfczc3U2t6Y2x2TGhxVXEydU1qMExMR00xOTg2aVpFVk9IQmVOSkVRS2JEemdLV1ZuZ1R3WmZEWFdEZnVCTk1BTlEzZmJzQUxsRFpvR0x6eDVtOXY4SlM0Z3NLei11bm1STklWMk5pQVRwUlFfNlEwai1XVGdycFhoSVdDLVprbWdReHR0NVQtMUZRaTVWSFh3SkpGYVRiTmxjdkdtdjJZ0gGIAkFVX3lxTE1XVWUwY1BFaVFGdm0wNEZhR05EeTNkeDFMRFF5bXJ6b3poOW1QLURGRW1hUHRGVFBRRE5Wa3RESWxYT1JBY0xFQm9hZUlUTUQzZ3BvUUl6WmtVNTkzcGNIbWhNS2xNUlBFSW12a1pXczlEcU5aZnJMRjZIX2I2dEh3MFNGeGJkX19WLWcwRTlHY0F1Ym9hdGIyWWlJNks1N2xRZGM0MkFOUDhLTXdsRGxqR3BnZEpxSlJDdkw4WGVwNHZsd0JvVW1HNllIWmx2UGk2SmVQLV9VbFdyNjFuNDY2QlpKOFNfVVdrY0YyRUJONEVSdnN3T1FHc0R5QWhqUHBwWWNPTFc1Ng?oc=5",
+   "sec": "IT, Pharma",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "India and US trade deal talks are almost finished, but signing depends on clear US tax rules.",
+   "ts": "2026-12-14T12:01:18.166909+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because a trade deal with the US can boost exports and improve business for Indian companies selling goods abroad."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9511,6 +9452,135 @@
    "ts": "2026-12-14T09:37:10+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "7a846f4f25f9b24b",
+   "impact": 4,
+   "line": "The Indian rupee opened higher against the US dollar due to lower crude oil prices and foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMUZpbDVlMmxLWG5oRXpuUkJrMDlsU2piYUtWbVhjNldGS2kxaU50UkxKYWpQRDcxcDNzUTFScHhFQkJOUHg3QjFMbXoyQ0g5MjR1YW56WU9BWTRWUXczNFg1UWVqdlZlSmVSNlFIZ0tWdjM5cXpVRTZGbm45VXlZakZxQUNtbzg5OE1jOHdzNDQ4VVZydlVuNEpFR2w4aldvZmxVUmE1eHQ2R3V5RFhLazdyME14U284Q3Aza1hZOERjcmpMWWhR0gHHAUFVX3lxTE8xRmlsNWUybEtYbmhFem5SQmswOWxTamJhS1ZtWGM2V0ZLaTFpTnRSTEphalBENzFwM3NRMVJweEVCQk5QeDdCMUxtejJDSDkyNHVhbnpZT0FZNFZRdzM0WDVRZWp2VmVKZVI2UUhnS1Z2MzlxelVFNkZubjlVeVlqRnFBQ21vODk4TWM4d3M0NDhVVnJ2VW40SkVHbDhqV29mbFVSYTV4dDZHdXlEWEtrN3IwTXhTbzhDcDNrWFk4RGNyakxZaFE?oc=5",
+   "norm": "rupee opens higher against us dollar on softer crude oil prices fpi inflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Lokmat Times"
+   ],
+   "title": "Rupee opens higher against US dollar on softer crude oil prices, FPI inflows - Lokmat Times",
+   "topic": "Rupee strengthens",
+   "ts": "2026-12-14T10:03:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0fecf84d292f2e67",
+   "impact": 4,
+   "line": "Gold prices dropped because people expect the US central bank to raise interest rates further.",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qdURraVE1SW9jNFR0NDFTN2VlS1RaVDB4RTF3Y3JfUG9YSXNwZnd6aW1HSDdPYi1qd19pbmU5WDhEclRqTldEWjhrSkY3Tms?oc=5",
+   "norm": "gold falls on expectations of further fed rate hikes ahead of us inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global gold prices fell due to US rate hike expectations.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "MTV Lebanon"
+   ],
+   "title": "Gold falls on expectations of further Fed rate hikes ahead of US inflation data - MTV Lebanon",
+   "topic": "Gold price fall",
+   "ts": "2026-12-14T11:47:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c5b2e716b25dfedf",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty 50 traded in the negative zone during midday on December 14, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeFNvdFVZcmZUeFlvQzBBS1R0WndES2ZoS1VwOHpuVzlVZ010Wl9UWVVzeExkVVNabUU2TW9UaWdOWTRxSlRUUk9HbXZIMzZDdWF0MFJmSFRhdUk3R0VNaXV4NjQ5dTlJOXAyNHF3VUY0ZEpjNG5wSkJvS2M5QUxJSUtwMzFFR2kwR2xCQVRpakMxN1V2NUxaRFd4ZUVzRUtWRElZTjNLaTV5OXZCM3dTVGdFWTAxSWk4SlNXTV83TnJKYTE3YlFLX2RkUTNxUlBnRG4xVjJ2WWdCR2NpYUlvUkNBNk85d2NvU0E?oc=5",
+   "norm": "market midday 14 december 2026 sensex and nifty 50 trade in red as profit booking and fii selling hit sentiment",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Market Midday, 14 December 2026: Sensex and Nifty 50 Trade in Red as Profit Booking and FII Selling Hit Sentiment - Kotak Neo",
+   "topic": "Stock market midday",
+   "ts": "2026-12-14T07:13:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "435d2460ba864463",
+   "impact": 5,
+   "line": "Global oil prices rose as worries about supply from the Middle East outweighed expectations of an oil surplus.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdllwUzA3MUZ3c1V4UjdyalFhd1dsdWdlZ1IwZE5OYURwY01ZWHFObzBhcmFSZWFPNlJ6WHlQQmZTZzNxVVk2RUo5akRQMXFmY1BBWkxYWndrYk9TSWJFOERwaXR2WG8yTTN4N0hEWEVBTDJQRFNHN1A5Wjk3NnhDMkhBblg?oc=5",
+   "norm": "brent and wti advance as middle east supply risks offset expectations of a global oil surplus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher global crude prices directly affect the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "title": "Brent and WTI Advance as Middle East Supply Risks Offset Expectations of a Global Oil Surplus - Yahoo Finance UK",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T09:59:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "7a3f24e00fddf1e5",
+   "impact": 5,
+   "line": "India and US trade deal talks are almost finished, but signing depends on clear US tax rules.",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdXh3Um0tNUtfLVMxYm82LTZCT0dILW55WmxYY3R5MUZadzkzVFM4c0ZQRzUzeDZ5RC1vN251YmVuWnB4UmpIaFlXZERrQW1HTlBTdDh5RVFsVXJCTWUxby1sbEZfczc3U2t6Y2x2TGhxVXEydU1qMExMR00xOTg2aVpFVk9IQmVOSkVRS2JEemdLV1ZuZ1R3WmZEWFdEZnVCTk1BTlEzZmJzQUxsRFpvR0x6eDVtOXY4SlM0Z3NLei11bm1STklWMk5pQVRwUlFfNlEwai1XVGdycFhoSVdDLVprbWdReHR0NVQtMUZRaTVWSFh3SkpGYVRiTmxjdkdtdjJZ0gGIAkFVX3lxTE1XVWUwY1BFaVFGdm0wNEZhR05EeTNkeDFMRFF5bXJ6b3poOW1QLURGRW1hUHRGVFBRRE5Wa3RESWxYT1JBY0xFQm9hZUlUTUQzZ3BvUUl6WmtVNTkzcGNIbWhNS2xNUlBFSW12a1pXczlEcU5aZnJMRjZIX2I2dEh3MFNGeGJkX19WLWcwRTlHY0F1Ym9hdGIyWWlJNks1N2xRZGM0MkFOUDhLTXdsRGxqR3BnZEpxSlJDdkw4WGVwNHZsd0JvVW1HNllIWmx2UGk2SmVQLV9VbFdyNjFuNDY2QlpKOFNfVVdrY0YyRUJONEVSdnN3T1FHc0R5QWhqUHBwWWNPTFc1Ng?oc=5",
+   "norm": "india us trade deal talks in final stages but signing awaits clarity on us tariffs commerce secretary",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Trade agreements can impact service exports and business ties with the US.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "US import rules and tariffs directly affect Indian medicine sales abroad.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "India-US trade deal talks in final stages, but signing awaits clarity on US tariffs: Commerce Secretary... - Moneycontrol.com",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-14T11:42:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9661,31 +9731,6 @@
   }
  ],
  "seen": [
-  "28516e9db3342270",
-  "465abb8a311771f4",
-  "6b67079c3fee5a7a",
-  "f28296626c34069c",
-  "8a4c50df8d4a3bba",
-  "eb61b28c894918f5",
-  "6b2c4f91570fe732",
-  "42aafe181ce598c7",
-  "ab6e5a762e4adfd5",
-  "22a7f5e9a9ff6b9b",
-  "f8324a3b5454d119",
-  "3441ab75305c7686",
-  "a031b110274fddd7",
-  "d8e2b174fe00a91b",
-  "987921e8411d9374",
-  "37e6ff254924d247",
-  "a3541b4eca109c07",
-  "9dac18de0419dcd6",
-  "a24c7ba1512360af",
-  "0fb6b3031f5f5591",
-  "42e655e00c78ce19",
-  "8c35077dbf8eb40a",
-  "5c4c7230d7fd23fb",
-  "b03e0fdacf276737",
-  "aa39c14dc81b7a9e",
   "9821393f4ac53e2d",
   "115b19ee44ab876c",
   "fc0112a39b79bf15",
@@ -13660,6 +13705,31 @@
   "aaca7c9b98b377d0",
   "975c34164449f672",
   "aa87e94ae90c9a3e",
-  "8dce7f44edcaed22"
+  "8dce7f44edcaed22",
+  "ba7b288b23465353",
+  "984d472227bbe1ae",
+  "7de243be3821d63d",
+  "4aa2cb7026a16f12",
+  "cbcbe4917312c63a",
+  "5799875a2ee730fe",
+  "920ea58de7acf535",
+  "aa85b53023c91b77",
+  "f76d603c36c1061b",
+  "da00be6be6ec62de",
+  "50d0f3aace931e2b",
+  "e813b2e0bc950acd",
+  "59f26cc00df713a9",
+  "a60c03aa5dd2cb90",
+  "59fb0289ae38df22",
+  "0cd8e0c6375d6bc1",
+  "d4ec3cd3c7abd122",
+  "d47bb02e89890278",
+  "50730e17c31d0693",
+  "7a846f4f25f9b24b",
+  "0fecf84d292f2e67",
+  "c5b2e716b25dfedf",
+  "435d2460ba864463",
+  "13ba1194e389af21",
+  "7a3f24e00fddf1e5"
  ]
 }
