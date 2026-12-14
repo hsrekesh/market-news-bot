@@ -1,24 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "23054a33df32c4fd",
-   "impact": 3,
-   "line": "Thirteen state governments are together raising ₹31,960 crore through an auction conducted by the RBI.",
-   "norm": "auction of state government securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of State Government Securities",
-   "topic": "State Government Securities Auction",
-   "ts": "2026-12-04T13:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUVRHcmI3QU1VWlRyY3gtajVJUk5pOVI4RHJtUTFNckxqWGN0N3VhQWFVT3ltNmdfWGpLdFAzcTVOVG0xZGdtdjg1S0dveUs1N0ZqVTROM0d0WUdDSnVnQjZXTk1mSEpKajdPV1RWLWRLMDlzMmZiMFpkeFFLRkRhZVRpSHdTcjVtQXVVdQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (صحيفة سبق الإلكترونية)",
+   "title": "Saudi Arabia has restored its oil production back to the levels seen before the Iran war.",
+   "ts": "2026-12-14T15:31:02.779248+00:00",
+   "verdict": "positive",
+   "why": "Energy markets closely watch Saudi production because it influences global crude oil supplies and prices, which directly affect India's import costs."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9772,39 +9765,36 @@
    "ts": "2026-12-14T14:55:17+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1b86b9e619d9a6f3",
+   "impact": 5,
+   "line": "Saudi Arabia has restored its oil production back to the levels seen before the Iran war.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUVRHcmI3QU1VWlRyY3gtajVJUk5pOVI4RHJtUTFNckxqWGN0N3VhQWFVT3ltNmdfWGpLdFAzcTVOVG0xZGdtdjg1S0dveUs1N0ZqVTROM0d0WUdDSnVnQjZXTk1mSEpKajdPV1RWLWRLMDlzMmZiMFpkeFFLRkRhZVRpSHdTcjVtQXVVdQ?oc=5",
+   "norm": "opec saudi oil production returns to pre iran war levels",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Restored Saudi oil production stabilizes global energy supplies and crude availability.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "صحيفة سبق الإلكترونية"
+   ],
+   "title": "OPEC: Saudi Oil Production Returns to Pre-Iran War Levels - صحيفة سبق الإلكترونية",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T15:05:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -9815,6 +9805,7 @@
   "1d4fb4ccd613357e": 1,
   "210996eee9aa9215": 1,
   "2723ff97c3f1faba": 1,
+  "2ff4e36595bfe203": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
@@ -9825,6 +9816,8 @@
   "a867d0e6611c1b31": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "c77411f16944e5fa": 1,
+  "deca86a0cd56a9f7": 1,
   "ee73408efaa7668b": 1,
   "f80f5a5d2d0c533a": 1
  },
@@ -9971,28 +9964,6 @@
   }
  ],
  "seen": [
-  "f158128bf7a21621",
-  "17a14cca516013f5",
-  "4cf44d8ba7dfaabc",
-  "ee9ac69e0e263d50",
-  "f14fa787055e22f6",
-  "d7cdaca53b6a3ab3",
-  "8672bc861d521713",
-  "dc01aa90582b3c7f",
-  "99c7cbc8c82ce1c0",
-  "57a0cee02b878214",
-  "8a7a9125b80ee2ac",
-  "bbb6c73a32389b6b",
-  "b5b43df507f34807",
-  "aaaec24ac669dde7",
-  "42df8c1927da9b8b",
-  "f33634349e2b67db",
-  "4b610bc89cf6ffdf",
-  "be02d5517c02ab46",
-  "8c60e1329a950e6f",
-  "66ffa562cb280fbc",
-  "8c9c872d87af71a6",
-  "d49cd96e998e2380",
   "1d31149fcb9c3e4e",
   "a92b1bf2ff366c1e",
   "46366657d9e9323f",
@@ -13970,6 +13941,28 @@
   "2276fac81d8ad0a1",
   "c4742e331377b211",
   "258608e185c69c4a",
-  "463eba3bd309d7c3"
+  "463eba3bd309d7c3",
+  "325fbd69987d2f7c",
+  "fb365657adfdd181",
+  "46df2ee443827660",
+  "69f868cb1f4aed13",
+  "22b52d46dc722089",
+  "eea315ea0c095211",
+  "171c0a6d1537268f",
+  "05c97f1ea3d10d75",
+  "cd1b716beb345283",
+  "6195dd95b31efa21",
+  "20a69be9d93c8256",
+  "2d6af78c520b9c96",
+  "d71849749995354c",
+  "3a7f5c5834cad5d1",
+  "550600863ada96db",
+  "fb02762c40a44bda",
+  "225457c764288c4d",
+  "0dc9fdf9cb23177d",
+  "39e05a06922da809",
+  "7644aa42ea9f10dd",
+  "5bb3f6413a365872",
+  "1b86b9e619d9a6f3"
  ]
 }
