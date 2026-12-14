@@ -189,45 +189,19 @@
    "ts": "2026-12-14T14:31:07.507829+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in global oil demand alter the supply-demand balance, which directly influences international crude prices."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTU9wbDA0Q0xYVkpGV05rNU54NXR5dWF3cmtRZld2Vmg2VHE2YkNKRDVZdTk1U0VWazlYdGRkeVJiWnljZEpDU1VBR2hIclU4WVVmblZTNFVEeHUyR1pmY1JTVXZmVmczRWZwTUh1U0hmTmRVSlI0YUMwY1VKU0czSmxn?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (NiftyTrader)",
+   "title": "Foreign investors pulled out ₹5.61 lakh crore following strict disclosure rules by India's market regulator.",
+   "ts": "2026-12-14T14:45:42.504163+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because a steady flow of foreign money helps keep stock prices high, while massive withdrawals can pull the market down."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "721f3300d848e002",
-   "impact": 5,
-   "line": "The Reserve Bank of India has removed caps and simplified rules for foreigners investing in Indian corporate bonds.",
-   "norm": "reserve bank of india non resident investment in debt instruments directions 2026",
-   "official": true,
-   "sentiment": 3,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-   "topic": "Foreign Debt Investment",
-   "ts": "2026-12-04T12:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d7246470e385030c",
-   "impact": 4,
-   "line": "The Reserve Bank of India will conduct a short-term cash injection auction on December 7, 2026.",
-   "norm": "rbi to conduct overnight variable rate repo vrr auction under laf on december 07 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
-   "topic": "RBI liquidity management",
-   "ts": "2026-12-04T13:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9939,6 +9913,58 @@
    "ts": "2026-12-14T13:54:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a1aa2cd4039acb64",
+   "impact": 4,
+   "line": "Saudi Arabia increased its oil supplies to 9.534 million barrels per day in November.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDd5VDNoMHByTG5GZlFucmFHR2tNYzBibi1McGQ4OVNuOTdYdHU3elRwMVJYdnZ5THNSLUl2cHBOWTEtbW5FMlNHQkcxWHhBdkhHd2VFbjV6SXRWc2c5X01Mdm9iaTk4bFFxNkluY0N2RUY0U0laUEl4Zy1LbEVhbUxyRENPQTB3SGViUFpBa3BjemxSU1N1bU5ON0FLM01wUXhZWVBVVGVWVFh6TkpGRFpxUFROMWNQTlZEMkNlMzNsclpmY2Jj?oc=5",
+   "norm": "saudi oil supplies rise to 9 534 million barrels per day in november opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in Saudi oil supply directly impact global crude availability and energy company valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Saudi Gazette"
+   ],
+   "title": "Saudi oil supplies rise to 9.534 million barrels per day in November: OPEC - Saudi Gazette",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:29:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a6c2fa8ebd55775f",
+   "impact": 6,
+   "line": "Foreign investors pulled out ₹5.61 lakh crore following strict disclosure rules by India's market regulator.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTU9wbDA0Q0xYVkpGV05rNU54NXR5dWF3cmtRZld2Vmg2VHE2YkNKRDVZdTk1U0VWazlYdGRkeVJiWnljZEpDU1VBR2hIclU4WVVmblZTNFVEeHUyR1pmY1JTVXZmVmczRWZwTUh1U0hmTmRVSlI0YUMwY1VKU0czSmxn?oc=5",
+   "norm": "sebi fpi disclosure rules after 5 61 lakh crore exit can foreign buying sustain",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Foreign investors hold large stakes in major Indian banks, so their exits affect bank shares.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "SEBI FPI Disclosure Rules: After ₹5.61 Lakh Crore Exit, Can Foreign Buying Sustain? - NiftyTrader",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-14T09:06:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9951,15 +9977,16 @@
  "retries": {
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "210996eee9aa9215": 1,
+  "2723ff97c3f1faba": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
+  "7b95e84b955e6c80": 1,
   "8770d6c3026de17f": 1,
   "96b3253f690a1aee": 1,
-  "a6c2fa8ebd55775f": 1,
   "ac649e20e7f13197": 1,
-  "aecf6819c7c2ce12": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10101,27 +10128,6 @@
   }
  ],
  "seen": [
-  "62af9078e9d5e4c6",
-  "f51b8eefdc4fa51f",
-  "5241241f3e94ec8f",
-  "aef90dc90ff513c1",
-  "0ba178b9fc2ef53b",
-  "fb1aa913e938f364",
-  "b9e212e6ad2490cf",
-  "d5633d64418d7c95",
-  "d69f567d1efde81d",
-  "9ad5c25f01742962",
-  "281aeab41e438290",
-  "58b70c4c9c7cc89e",
-  "913e17d5c2bfa139",
-  "a40d1f867f701765",
-  "67bdf10ee2c9c156",
-  "2aee596a70ce3b70",
-  "4bc4bd652d66d6d3",
-  "676ee17879cc0d70",
-  "1a58a3c3da3e474a",
-  "95bebf7db4f48f92",
-  "53438e17b86f6760",
   "70afd1d72e199492",
   "fa773392031f39ad",
   "b2a70461bc7830ed",
@@ -14100,6 +14106,27 @@
   "1560253f784ac789",
   "7e788cfc927330e6",
   "3c4a2530e5963d98",
-  "467dc282c8165788"
+  "467dc282c8165788",
+  "c66a9158330e6c52",
+  "0137ba31d65ec88e",
+  "b6fb46f7afa8899e",
+  "6437ae2d807943e9",
+  "e3a596af3dcfcd02",
+  "70f1e30670f47be1",
+  "4c23a22929db2d97",
+  "4e176c2ec7b38826",
+  "c85c95a670fe93ac",
+  "e3454df432b84981",
+  "37d16511ad163e3f",
+  "f99eeff229d77b2f",
+  "8dd882b23ef1b3d0",
+  "aa32834ce68bb0c2",
+  "facd4ef301377a74",
+  "7f677f453840fac2",
+  "5e0ecc2cf0763a8c",
+  "f908769f5ba97794",
+  "a1aa2cd4039acb64",
+  "a6c2fa8ebd55775f",
+  "aecf6819c7c2ce12"
  ]
 }
