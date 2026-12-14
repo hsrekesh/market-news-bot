@@ -7072,14 +7072,20 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
  "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
  "retries": {
   "599e3532d388e311": 1,
-  "63121390eab5080e": 1
+  "63121390eab5080e": 1,
+  "8770d6c3026de17f": 1
  },
  "risk_history": [
   {
@@ -7160,12 +7166,6 @@
   }
  ],
  "seen": [
-  "9d304cc8ac4f0f76",
-  "41fbbe8e0ec29e6c",
-  "b1810937e184f047",
-  "e85234ebffdbde78",
-  "7143e5afbdde8c02",
-  "607abee3bad56d7d",
   "6ad13e0c16cd4d8b",
   "1fcba95558d552bf",
   "e22b16ad91a7eb6c",
@@ -11159,6 +11159,12 @@
   "45f3653a98fddff8",
   "4bfb0830217690d3",
   "bf4ed9b8ba754eb0",
-  "2fa5151d81ad9e61"
+  "2fa5151d81ad9e61",
+  "97854073e9e80144",
+  "b6c1f4a6a198bdb4",
+  "6fb93dd11a7183c8",
+  "eb5b6c0061dbc7aa",
+  "67eb7c348904078e",
+  "1887eea44f5662a4"
  ]
 }
