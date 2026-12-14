@@ -119,6 +119,16 @@
    "ts": "2026-12-14T07:30:58.575656+00:00",
    "verdict": "positive",
    "why": "Lower global crude and bunker prices help reduce energy import costs, which can ease broader inflationary pressures in an oil-importing country like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcUpKZnBkYnJwSGNMZ0x1eXNWWG13Q0hNMVRzYmJsSGc0a2QzN0NjNGtvNXBCX1JUTlNCcXphMWxDYkw4akZzYThBNWUxRHZNOGNBZlJKY3J2Zl9SQWRZZTJUM3BDd01pSndYNm5ZNUJhU21jZEZrNnF3M3RnOGtuWGhiUFEwdVE1ekdFWmxaY1VqSFpKUmZyUFc2NmRxLVFlY29xX0xiVnhCZXBhZEFLMVlRQkxXM0VtSDBZZ2g0UzlGWEZNNGFNeExIN3p0T3lyRFAyVEN3Y2tTQi1jNEJqZjVwM3pJMDJLZkFLeg?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (المتداول العربي)",
+   "title": "A US central bank official stated that inflation remains high and the fight against rising prices is ongoing.",
+   "ts": "2026-12-14T07:45:44.524268+00:00",
+   "verdict": "negative",
+   "why": "Global markets watch US inflation views because they influence global borrowing costs and foreign investment flows into India."
   }
  ],
  "events": [
@@ -8605,7 +8615,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Investment Guru"
+    "Investment Guru",
+    "Social News XYZ"
    ],
    "title": "Rupee opens higher on softer crude, FPI inflows - Investment Guru",
    "topic": "Rupee exchange rate",
@@ -8910,6 +8921,32 @@
    "ts": "2026-12-14T05:26:05+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "c9591714755c3f5f",
+   "impact": 5,
+   "line": "A US central bank official stated that inflation remains high and the fight against rising prices is ongoing.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcUpKZnBkYnJwSGNMZ0x1eXNWWG13Q0hNMVRzYmJsSGc0a2QzN0NjNGtvNXBCX1JUTlNCcXphMWxDYkw4akZzYThBNWUxRHZNOGNBZlJKY3J2Zl9SQWRZZTJUM3BDd01pSndYNm5ZNUJhU21jZEZrNnF3M3RnOGtuWGhiUFEwdVE1ekdFWmxaY1VqSFpKUmZyUFc2NmRxLVFlY29xX0xiVnhCZXBhZEFLMVlRQkxXM0VtSDBZZ2g0UzlGWEZNNGFNeExIN3p0T3lyRFAyVEN3Y2tTQi1jNEJqZjVwM3pJMDJLZkFLeg?oc=5",
+   "norm": "us federal reserve member inflation is still high and the battle to rein in prices is not over yet",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US interest rates can reduce spending power of US clients, affecting Indian tech companies.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "المتداول العربي"
+   ],
+   "title": "US Federal Reserve Member: Inflation is still high and the battle to rein in prices is not over yet - المتداول العربي",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T06:17:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -8921,6 +8958,7 @@
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
+  "6866a97991ed8f97": 1,
   "8770d6c3026de17f": 1,
   "ee73408efaa7668b": 1
  },
@@ -9035,25 +9073,6 @@
   }
  ],
  "seen": [
-  "671903e2972d0c5d",
-  "34b6df5ba4937020",
-  "818b91883dbfbf2c",
-  "015f2915c12d58d9",
-  "2bc9df08c7787588",
-  "f59a67ab8815d6e1",
-  "f39105baf1274059",
-  "7e45cb7b2bbfcf60",
-  "14a1d7e5810a457d",
-  "73764d30bfee256f",
-  "0207635e192960a4",
-  "cd7fa747e9fdba37",
-  "edc812def81d185e",
-  "53823d7fcb7f0a2c",
-  "91533adc02d43bae",
-  "c2b4716670589b62",
-  "b05ac659baa1a726",
-  "f0826b88337bdc65",
-  "5d65f147e7f9468d",
   "26cf375475b1ff21",
   "75f8c15e42c4a888",
   "cc240a4b12f027dc",
@@ -13034,6 +13053,25 @@
   "503978d764f3cf4c",
   "da6494b15611e3c1",
   "4846a2fb2f588595",
-  "ee7492dfb8e9bd35"
+  "ee7492dfb8e9bd35",
+  "672e146dc8f6b11e",
+  "e74a7e5ce72463f9",
+  "cce0ac7f8b5ef0a4",
+  "0773bec807f511ff",
+  "fb1758026cffc549",
+  "de1ab7ed73285c48",
+  "8f19824b2095373d",
+  "9d2d50ead15b791c",
+  "325fbfd5ca4a0ad2",
+  "a2c9b337db472d90",
+  "05d1ad6856b5b2a2",
+  "bd69aacfe86fd728",
+  "0e497b9d196f1cef",
+  "ecab087dbdfc5f8d",
+  "c7fd84a68f0616cf",
+  "ecab63d1252db03f",
+  "490e839faf78a53c",
+  "c9591714755c3f5f",
+  "7baf1fbd0507d2f3"
  ]
 }
