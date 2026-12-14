@@ -129,6 +129,16 @@
    "ts": "2026-12-14T03:30:59.560393+00:00",
    "verdict": "positive",
    "why": "Markets care because it shows local money is driving the stock market's new share sales, reducing dependence on foreign funds that can leave quickly."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWU2X0s4dUppM196ZDhXU2xBY2pETDM3QmN3ZUFaTGVhN3dqMGxSQk5iR3Q5R2hreVVON1cyN3VHSDFJVk1WdkEtaS1VZ3AydU1IYU5rUlZIX0U2Y1dnNVZSdFh1ZTQ0QlRncWlTTG5neHlteTV3aG1VdktubnowdGg0bVQyRVlJTkxnM2hfUzlmVUhVeGZYTXhxYWhxbmZDZFNWU0Y2Z1IxbUNWcHBYbVloaW1DVUVWbXZGY3BrOXMtWFFVSEVwR2FiLUw5QdIB0wFBVV95cUxPd0Z6cFB3THhvclhreU9RNXlPZUtPNjI2ZXZfU3lmWFBhNDc5RTROV3prREwtelBBV200ZHN3VTNMR0w5ZXZaUWYzSEJDMUNnR0lfRDUtYTk0a3JiaDNhYkphaVNvVXRGeVhOVnE5NmlERG51NUhmUkZ0d2ZGSFd0T0tsakFMNzVlNldmcWk2ODZwUWNQaTFxS3Q4Vl9RdEFzX2hZdmxOeXBaUkZpNF9KY2p4MzljSGdVcWNWMHRwOUZHZ3R5ODdlSlNFUlYxNEJyd2gw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "A news report lists eight major risks for the global economy in the year 2027.",
+   "ts": "2026-12-14T03:45:47.728243+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about global risks because they can shift investor confidence and alter the cost of doing business worldwide."
   }
  ],
  "events": [
@@ -7723,7 +7733,9 @@
    "sentiment": 2,
    "sources": [
     "Reuters",
-    "marketscreener.com"
+    "marketscreener.com",
+    "TradingView",
+    "Business Recorder"
    ],
    "title": "Indian shares set for positive start; focus on crude oil prices, inflation data - Reuters",
    "topic": "Indian market opening",
@@ -7782,6 +7794,58 @@
    "ts": "2026-12-14T03:24:22+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ec8fe8d5dec3a4ec",
+   "impact": 3,
+   "line": "Gift Nifty, Asian markets, and crude oil prices are in focus for traders today.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDFpdThJbEVYNWZmMTlkNmRIQjY2Z05JdmJNal9nNUNUZU9PRWJ5eU1qOVZFMUpaZHNXMV9GVmhIUDdwRjFVTlp1N2JjU1EtQkpQUkpNVDRGNHExZEZNdzhSc2hMYmZyOE9xY0tSSW04Y3lDOVpHTHppbHZLNVlrczczczRpaXpyRDJ2T2JUX0F6bzJYQ1VyT2UzRjRPQUNSdE1YVTgwemYycml3T2ljak5lUktlVUJQSV9n?oc=5",
+   "norm": "gift nifty asian markets and crude oil in focus today",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are in focus.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Gift Nifty, Asian Markets and Crude Oil in Focus Today - HDFC Sky",
+   "topic": "Market opening cues",
+   "ts": "2026-12-14T03:25:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "d9be84aef6521c4a",
+   "impact": 5,
+   "line": "A news report lists eight major risks for the global economy in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWU2X0s4dUppM196ZDhXU2xBY2pETDM3QmN3ZUFaTGVhN3dqMGxSQk5iR3Q5R2hreVVON1cyN3VHSDFJVk1WdkEtaS1VZ3AydU1IYU5rUlZIX0U2Y1dnNVZSdFh1ZTQ0QlRncWlTTG5neHlteTV3aG1VdktubnowdGg0bVQyRVlJTkxnM2hfUzlmVUhVeGZYTXhxYWhxbmZDZFNWU0Y2Z1IxbUNWcHBYbVloaW1DVUVWbXZGY3BrOXMtWFFVSEVwR2FiLUw5QdIB0wFBVV95cUxPd0Z6cFB3THhvclhreU9RNXlPZUtPNjI2ZXZfU3lmWFBhNDc5RTROV3prREwtelBBV200ZHN3VTNMR0w5ZXZaUWYzSEJDMUNnR0lfRDUtYTk0a3JiaDNhYkphaVNvVXRGeVhOVnE5NmlERG51NUhmUkZ0d2ZGSFd0T0tsakFMNzVlNldmcWk2ODZwUWNQaTFxS3Q4Vl9RdEFzX2hZdmxOeXBaUkZpNF9KY2p4MzljSGdVcWNWMHRwOUZHZ3R5ODdlSlNFUlYxNEJyd2gw?oc=5",
+   "norm": "ai crude oil debt and war eight risks for the global economy in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil is listed as a risk factor.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "AI, crude oil, debt, and war: Eight risks for the global economy in 2027 - Business Standard",
+   "topic": "global economic risks",
+   "ts": "2026-12-14T03:33:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -7789,7 +7853,7 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T02:30:59.473668+00:00",
- "last_risk_check": "2026-12-14T02:45:44.026198+00:00",
+ "last_risk_check": "2026-12-14T03:45:47.728243+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
@@ -7888,31 +7952,13 @@
   {
    "score": 41,
    "ts": "2026-12-14T02:45:44.026198+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-14T03:45:47.728243+00:00"
   }
  ],
  "seen": [
-  "0aaa887d16c1e4c5",
-  "7ca2e5db921887b4",
-  "13eb4497fa8c0d21",
-  "6c93663e11144b05",
-  "7a3ba00808102283",
-  "ec0b486caba1e8e0",
-  "9ce02e1cac0eb20e",
-  "fa0221d968ce02c4",
-  "307aa9151a2ce5f4",
-  "000600b211afb3b6",
-  "e3a2fdaec686edaf",
-  "d5cefb1eac959314",
-  "568eaf793483fdee",
-  "af76147def6ff38b",
-  "fdc69def91ff2845",
-  "afb102bce863bf3c",
-  "60db7236379652a6",
-  "293c97fb4e08f4c4",
-  "2496609ebee5bf94",
-  "025c221fdfe5b6ba",
-  "0762af971fd6b4aa",
-  "cbef8d4660c1285e",
   "6ed1e3efb74a5180",
   "a8db09f07b3a6d20",
   "409165579c22db93",
@@ -11890,6 +11936,28 @@
   "02d21325b6e98c00",
   "d4f132d670785d6a",
   "abcaa208aaa53c44",
-  "ec9fceb0e1b67801"
+  "ec9fceb0e1b67801",
+  "4261ded72aef5382",
+  "1aa5caa0c3db31e8",
+  "7b293bcc4ef45c50",
+  "4cbd819d3d8d2871",
+  "5a020c88e5cabbf8",
+  "335f0d25571a3958",
+  "262e993b49104bab",
+  "7395cdff7ea71ed2",
+  "c6c0849c298e9971",
+  "2aeb1be6d5815b8c",
+  "2eb39260b8d14e1e",
+  "49e4504d8f9fc80f",
+  "3d61807eaa9f3165",
+  "9f7ad17c4858fe43",
+  "18babeb8dcfdc333",
+  "3d0d25ceef8c6e2b",
+  "a89d2b3367d9baa5",
+  "eeb2f0c3d9b77d3d",
+  "b34fa4639f914980",
+  "6e56b4e29a54ff7b",
+  "ec8fe8d5dec3a4ec",
+  "d9be84aef6521c4a"
  ]
 }
