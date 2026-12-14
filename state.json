@@ -1,5 +1,36 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFlhdEhKTTQ5cHkyWF9DdmRPQm9Seklfa0hOYlhKcVRyQWtwM2psUVkzNERrNnlaYjNiZkE4R1hFZUw1blpXcHZlanVWOXZsMVNLYmU2T252MVlWaUVNNzk0RHo5VEtXSUdfT0Rsd0Y0Q0lJNjl2QkZJUDA3RnZKR3B5c0JTRV9pNFg4Rm10ZEJUZDlWSGh1V0YybUF5YzRqU1h4WWR1Mks3MnpZR3VSNHg2b0RwT3lqY3dKYUVkU1dUQdIBygFBVV95cUxNamRfem9mYksxYkd2dTJ2Y0toemFlZW9LaXF0bm9zM1JycmpodkpOMUhycWtyY2g4cE9CNUNtNzBYRURsSGRkcmtYb3YzdjJqZGdxdjhUQzN3ZFc3aXVQNjk2a0NfX2N3anBqUmRqSlhvTmU4dmRENVVPMURkYnUwVlRNNHIxbldLZDBSbllnVUJncXpVcENnR3hGNFRPWkROZllUQ00yX0VLbURpLVdIeEdFY1loZEpqaXl6NU5EcWtEbExUaFZfelZn?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Non-banking financial companies have increased their fixed deposit rates following the Reserve Bank of India repo rate hike.",
+   "ts": "2026-12-14T05:45:44.786816+00:00",
+   "verdict": "positive",
+   "why": "Financial markets and companies care because shifting deposit rates affect how institutions raise money and how much interest they have to pay to attract funds."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY3J1ZUNNdTdscTgyWXN4S2xqQnhsWkVCZHJBOTczZ3BmcnNyd1BtV2M3NUtOUndhWjEzZ3lqZnRaTGtIVXpiNzNWZUVTOU0wcDNEUEVBN2U0SzRIa09LTUNlVXVhYzlRckNKWXE4WFRZOHh1cVZaYlBrbXYtZ0ozeU5QSlI3NXFpM3dLSGlad1JHcEdZVUE4czlYMm5nSFJwVHZHM2tZR1dqTGdmenBBcFhuNTRrSGU5b0ZFOURwQndBS2ljZG92bXZZbk5DQW1w?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices fell after a US House vote aimed at curbing conflict with Iran.",
+   "ts": "2026-12-14T05:45:44.786816+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs for countries like India, which helps control inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanl4UUhxaDg3eFAyMnh5TGgtMmNscjR2eXZMZWhDcEZicFpCZl9rc0pSRk5uRG5CbmdUUFM3ZXcybVR3Z3o4d2o3ZDFFT2NwcHhtNnBXWnVEVE1HNXJjZ3ZPMGNUQ003Nm9udHk5eEZ6QjB4aTk0VlZiTktwYWZ4d0xCdGJwMnFlMC1vMDhYOUV3eTdla0gwYnhXd3RGVHllejBzMmd1bmZ2ZDRnN0cwdWVvZE1TNW44ek1OSjRNSDVfUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "An article discusses how independent India's interest rate policy is compared to the US Federal Reserve.",
+   "ts": "2026-12-14T05:45:44.786816+00:00",
+   "verdict": "mixed",
+   "why": "Markets closely watch how independent central banks are when setting interest rates, as it affects currency values and borrowing costs."
+  }
+ ],
  "events": [
   {
    "alerted": false,
@@ -8155,6 +8186,110 @@
    "ts": "2026-12-14T04:22:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "81e237c70dfcafb1",
+   "impact": 5,
+   "line": "Non-banking financial companies have increased their fixed deposit rates following the Reserve Bank of India repo rate hike.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFlhdEhKTTQ5cHkyWF9DdmRPQm9Seklfa0hOYlhKcVRyQWtwM2psUVkzNERrNnlaYjNiZkE4R1hFZUw1blpXcHZlanVWOXZsMVNLYmU2T252MVlWaUVNNzk0RHo5VEtXSUdfT0Rsd0Y0Q0lJNjl2QkZJUDA3RnZKR3B5c0JTRV9pNFg4Rm10ZEJUZDlWSGh1V0YybUF5YzRqU1h4WWR1Mks3MnpZR3VSNHg2b0RwT3lqY3dKYUVkU1dUQdIBygFBVV95cUxNamRfem9mYksxYkd2dTJ2Y0toemFlZW9LaXF0bm9zM1JycmpodkpOMUhycWtyY2g4cE9CNUNtNzBYRURsSGRkcmtYb3YzdjJqZGdxdjhUQzN3ZFc3aXVQNjk2a0NfX2N3anBqUmRqSlhvTmU4dmRENVVPMURkYnUwVlRNNHIxbldLZDBSbllnVUJncXpVcENnR3hGNFRPWkROZllUQ00yX0VLbURpLVdIeEdFY1loZEpqaXl6NU5EcWtEbExUaFZfelZn?oc=5",
+   "norm": "nbfc fd rates turn attractive after rbi repo rate hike check top offers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher interest rate environment affects deposit mobilization and loan pricing.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "NBFC FD Rates Turn Attractive After RBI Repo Rate Hike: Check Top Offers - NDTV Profit",
+   "topic": "NBFC FD rates",
+   "ts": "2026-12-14T05:39:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "20706abf65bdb2e2",
+   "impact": 5,
+   "line": "Crude oil prices fell after a US House vote aimed at curbing conflict with Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY3J1ZUNNdTdscTgyWXN4S2xqQnhsWkVCZHJBOTczZ3BmcnNyd1BtV2M3NUtOUndhWjEzZ3lqZnRaTGtIVXpiNzNWZUVTOU0wcDNEUEVBN2U0SzRIa09LTUNlVXVhYzlRckNKWXE4WFRZOHh1cVZaYlBrbXYtZ0ozeU5QSlI3NXFpM3dLSGlad1JHcEdZVUE4czlYMm5nSFJwVHZHM2tZR1dqTGdmenBBcFhuNTRrSGU5b0ZFOURwQndBS2ljZG92bXZZbk5DQW1w?oc=5",
+   "norm": "crude oil prices fall after us house vote seeking to curb the conflict with iran by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for exploration companies but benefit consumers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Prices Fall After US House Vote Seeking To Curb The Conflict With Iran By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T05:40:02+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "03e7e4871afb3d71",
+   "impact": 3,
+   "line": "Indian stock market indices Sensex and Nifty stayed flat as oil prices increased.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTI1MzkxSTM1X0hMUTFVTENOcVl0MDhHdmxKMlkwU2R0OWNXVEFya2FsQTBsLW9PQk5maEVydmd6SkhubUFEV01oTjRyYnU3WkQzaUhTUTFpalI1WWthYUI1cnlYdUJlN054dkRKb2FaVmdhQmlsTHJSMlZvZldfUmN0Y09sN1ZTa056UHNpa2ZNSjlNaEVQNHN6NlI0Z05rLVladElLVWVTX2c2VHN5aHNJdGMxOGkwbnF4aWRHZExKcXhiVWZpclFwOFI1UQ?oc=5",
+   "norm": "sensex nifty flat as oil prices rise sun pharma gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Sun Pharma shares gained ground.",
+     "sector": "Pharma"
+    },
+    {
+     "direction": "up",
+     "reason": "Oil prices rose.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Sensex, Nifty Flat as Oil Prices Rise; Sun Pharma Gains - HDFC Sky",
+   "topic": "Stock market movement",
+   "ts": "2026-12-14T04:52:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ed3c335a207e1de7",
+   "impact": 5,
+   "line": "An article discusses how independent India's interest rate policy is compared to the US Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanl4UUhxaDg3eFAyMnh5TGgtMmNscjR2eXZMZWhDcEZicFpCZl9rc0pSRk5uRG5CbmdUUFM3ZXcybVR3Z3o4d2o3ZDFFT2NwcHhtNnBXWnVEVE1HNXJjZ3ZPMGNUQ003Nm9udHk5eEZ6QjB4aTk0VlZiTktwYWZ4d0xCdGJwMnFlMC1vMDhYOUV3eTdla0gwYnhXd3RGVHllejBzMmd1bmZ2ZDRnN0cwdWVvZE1TNW44ek1OSjRNSDVfUQ?oc=5",
+   "norm": "rbi vs us fed how independent is india s interest rate policy",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "TradingView",
+    "Moneycontrol.com"
+   ],
+   "title": "RBI vs US Fed: How independent is India's interest rate policy? - TradingView",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-14T05:11:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -8164,7 +8299,6 @@
  "last_digest": "2026-12-14T05:31:01.586916+00:00",
  "last_risk_check": "2026-12-14T05:01:20.788883+00:00",
  "retries": {
-  "03e7e4871afb3d71": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "8770d6c3026de17f": 1,
@@ -8273,24 +8407,6 @@
   }
  ],
  "seen": [
-  "19cf03801003562f",
-  "60fd0d09ab4c6545",
-  "067746a827a55c55",
-  "7e967895d800b5e8",
-  "e8fbdd17e9ad53cb",
-  "8d9adca0569ade1a",
-  "3cc87ef225a530bc",
-  "55e7893817a4d49b",
-  "7399f2063649c2b8",
-  "83beff22f7bca37a",
-  "b52e4e59a1528fa5",
-  "f9b686d085999299",
-  "50b158c6cce9025f",
-  "ca1f8c449121ee7c",
-  "4de35936f3d043ad",
-  "9f8ba0c38e9dd960",
-  "9898784c03758eec",
-  "5733fdf3dc3670af",
   "baff3acf53cc0b2a",
   "1a22aa9f226519bd",
   "afbf430e0a27a352",
@@ -12272,6 +12388,24 @@
   "2321c65469428264",
   "a26b9e10b7121cde",
   "397817dcadec445c",
-  "b11f5d9bc5084fd8"
+  "b11f5d9bc5084fd8",
+  "6ad0172165cb29bc",
+  "850a7381beab916c",
+  "29073f9c0ae26d34",
+  "5ab9511b37090c12",
+  "dd7ed264ce183044",
+  "a149cccbca0adf2c",
+  "6a647500fb371c66",
+  "ce4d4d575fa22775",
+  "031e6b1ee33542a7",
+  "6c77e1f3f7900eea",
+  "86923a5345ef070b",
+  "f1c69b10ec4b53a0",
+  "48d1139f539b466d",
+  "81e237c70dfcafb1",
+  "20706abf65bdb2e2",
+  "03e7e4871afb3d71",
+  "ed3c335a207e1de7",
+  "271930d4090f7691"
  ]
 }
