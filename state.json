@@ -94,24 +94,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "26e471d777022d87",
-   "impact": 4,
-   "line": "India's digital payments index rose to 536.85 in March 2026, showing steady growth in online transactions.",
-   "norm": "rbi digital payments index for march 2026",
-   "official": true,
-   "sentiment": 3,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI – Digital Payments Index for March 2026",
-   "topic": "Digital Payments Growth",
-   "ts": "2026-12-01T09:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "0224f8ed0f3ff68b",
    "impact": 3,
@@ -9576,7 +9558,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "The Lufkin Daily News"
+    "The Lufkin Daily News",
+    "Reuters"
    ],
    "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - The Lufkin Daily News",
    "topic": "RBI rate hike",
@@ -9721,6 +9704,32 @@
    "ts": "2026-12-14T12:21:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2cca2e2a9e347cf7",
+   "impact": 4,
+   "line": "Russia's crude oil production started falling again in November according to OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXhCazAzVmlmUVRsQ0N4b1hya0VMNkNQbGtJMS1KdzZ3ZUo4ZFV1UjcyZUVvM25ISnpQSEJpMVVfVGR3eEx2V2lRR3VDV19HWDdwQS1meUxNOUxFMlMwNTFwcHc1RkJuRWhHUVdrOS1qdnV5WWZyclRzRi15NWF4WU1vT2JFOGc4Rjh5dFIwRFZQWlFMU0FSTHRoa1Y2TXQza19TWHBjMUg5SXNXNnNYTWNqaw?oc=5",
+   "norm": "russian crude oil output resumed decline in november opec says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Declining Russian oil output affects global energy supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Bloomberg"
+   ],
+   "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9733,13 +9742,14 @@
  "retries": {
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "45d4e35ddd3019b8": 1,
+  "45d4e35ddd3019b8": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "aecf6819c7c2ce12": 1,
+  "b8291f7849d921d8": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -9877,21 +9887,6 @@
   }
  ],
  "seen": [
-  "9b7683ba9ba5e44f",
-  "4b8d0fd72e5b74a4",
-  "22687823c0e5ac78",
-  "8f0a877fa85c871b",
-  "1e6499772b4b89fc",
-  "aba6e5e2615c5d78",
-  "82e2f5aa10569e59",
-  "e1258ea467fa666d",
-  "6fd416b8aa3c8fb5",
-  "e45bd3e1e616be03",
-  "c36a07e303db55c3",
-  "818f31977abaeddf",
-  "6d4e0720aad2b094",
-  "c45553610f1d4aa2",
-  "35df01175a4694ba",
   "4061e8d167d7e118",
   "5ab33c1e48959080",
   "7a1deb54aadedca4",
@@ -13876,6 +13871,21 @@
   "84c7a7904956d358",
   "22c480f529f358ae",
   "a521faa01b799025",
-  "b72f79d361979112"
+  "b72f79d361979112",
+  "e77f8a2a2b90fac6",
+  "feb0c2eeaeb65345",
+  "4e6111690dc4267e",
+  "546e24fefae50b91",
+  "f188a18d159dba51",
+  "4762836b24c67a8e",
+  "aff5ed6e41e9fb4a",
+  "60b043a377b1e1d7",
+  "9e5d1fcaf1afc38c",
+  "b31413770a81f422",
+  "7b285b5e5f51dfd1",
+  "f1286cb93061f8d1",
+  "2cca2e2a9e347cf7",
+  "a9f54257b224a4a5",
+  "48ee460bb67ff5b3"
  ]
 }
