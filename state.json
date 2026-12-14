@@ -119,117 +119,49 @@
    "ts": "2026-12-14T13:31:02.655793+00:00",
    "verdict": "mixed",
    "why": "Markets watch interest rate changes closely because they directly alter borrowing costs for companies and returns for savers."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India announced an auction of Government of India dated securities.",
+   "ts": "2026-12-14T13:53:39.593410+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch government bond auctions to understand how much the government is borrowing and how it affects interest rates."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3haQ2FVQ3RST1REUE1KNC1pTDVmaTBYSFZqV0stY3c5VjJpMnVMenRKSEdzTERWNmR4YWgwQUk2cHg0ZHExWHQwV0JXMVlRa1hLQ0dlTUkyMXBzSUttV2U5VExUUEYzQ1pHeTN1U01POHVqaGZQS2I5eXl0c3FCQUtOaGY4NERUMEFMT0xNak1ObVRpdHRSdExPcDJTeGFaU3R3dWU0Qm9aNWxIRm9UMXhwLURCOEViOHMwSm5ZWmV5dWl3RVRxbzJ6RjUyM00?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "Crude oil prices have dropped below $90 per barrel, impacting Indian stocks and sectors.",
+   "ts": "2026-12-14T13:53:39.593410+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil, so lower prices generally help lower import costs and can ease inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVdCYjFHa0dmWk1La3JPZ0JjSi1FQ213bmtTaHYzUjZkNy1TVjBOdy1sLV9aWEZ0U0lCMWRpWksyQ0VxQXBveW1YQWtYOXhESUJBUXJLU3llVVd6b1VkODB2MVVWSThSTXJ1SlFYZlN5cFFROEoxTkF5QXV6ZmZNVGMzZEJSNlJHSHVqR0Nzcw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Breakingthenews.net)",
+   "title": "OPEC reduced its growth forecast for oil demand for the year 2026.",
+   "ts": "2026-12-14T13:53:39.593410+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in global oil demand forecasts can influence international crude prices, which affect import costs for net-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUJvQVhZb20xLTRqNVFmb2ozTHRKRTIwWFo3cmFHS3M1UnVXT25zdUxHRkJweTlmT1AxT1FKc01mSVMxNGVYaWtJTUJoUW56REJQa00wU0pQeERzdlRhVl95Q20yWWczaGpoQXZ2RDJmcmx6SDNWTmI2cklodUxBTU9fNnpOMHlzTFNURnFfcEJTV1pSbGwwdy13UVR3YU1GRFBERXZRQXh2SXo3MXRxTENkb1RZQVFpTlMwWEcwZm5Qemd2WDZwLW1R?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (marketscreener.com)",
+   "title": "OPEC data shows Russia's oil production fell by 218,000 barrels per day in November.",
+   "ts": "2026-12-14T13:53:39.593410+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because any drop in oil production from major suppliers can influence global crude prices, which affect import costs for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "6b3fef67ae0aae7e",
-   "impact": 6,
-   "line": "India's foreign exchange reserves rose sharply during the second quarter of 2026-27.",
-   "norm": "developments in india s balance of payments during the second quarter july september of 2026 27",
-   "official": true,
-   "sentiment": 2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
-   "topic": "India Balance of Payments",
-   "ts": "2026-12-01T12:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e43f80739d571f74",
-   "impact": 4,
-   "line": "The Reserve Bank of India has proposed raising the threshold for classifying wilful loan defaulters from ₹25 lakh to ₹50 lakh.",
-   "norm": "rbi invites public comments on the draft reserve bank of india treatment of wilful defaulters and large defaulters directions 2026",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-   "topic": "RBI Wilful Defaulters Rules",
-   "ts": "2026-12-02T14:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2db8c9e0c5b68662",
-   "impact": 3,
-   "line": "The Reserve Bank of India has issued new guidelines on managing risks in financial models.",
-   "norm": "rbi issues guidance on regulatory principles for model risk management 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
-   "topic": "RBI model risk",
-   "ts": "2026-12-03T13:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "73e904b5dd47be9d",
-   "impact": 4,
-   "line": "The Reserve Bank of India has issued updated rules to help Small Finance Banks become full-scale Universal Banks.",
-   "norm": "rbi issues reserve bank of india universal banks licensing amendment guidelines 2026 on voluntary transition of small finance banks to universal banks",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
-   "topic": "Bank Licensing Rules",
-   "ts": "2026-12-03T13:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": true,
-   "category": "monetary_policy",
-   "id": "137c90521d4fa214",
-   "impact": 8,
-   "line": "The Reserve Bank of India increased its key lending rate by 0.50% to 6.00%.",
-   "norm": "liquidity adjustment facility change in rates",
-   "official": true,
-   "sentiment": -3,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Liquidity Adjustment Facility- Change in rates",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-04T05:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": true,
-   "category": "monetary_policy",
-   "id": "3052e2078b570b35",
-   "impact": 8,
-   "line": "The Reserve Bank of India increased its main lending rate by 0.50% to 6.00% to control rising inflation.",
-   "norm": "monetary policy statement 2026 27 resolution of the monetary policy committee december 2 to 4 2026",
-   "official": true,
-   "sentiment": -3,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-04T04:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9785,6 +9717,162 @@
    "ts": "2026-12-14T12:47:32+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e732adac1ff31c6e",
+   "impact": 5,
+   "line": "The Reserve Bank of India announced an auction of Government of India dated securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+   "norm": "auction of government of india dated securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks invest heavily in government securities, which affects their treasury portfolios.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of Government of India Dated Securities",
+   "topic": "Government bond auction",
+   "ts": "2026-12-14T13:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3643c54db1b9bcd8",
+   "impact": 5,
+   "line": "Crude oil prices have dropped below $90 per barrel, impacting Indian stocks and sectors.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3haQ2FVQ3RST1REUE1KNC1pTDVmaTBYSFZqV0stY3c5VjJpMnVMenRKSEdzTERWNmR4YWgwQUk2cHg0ZHExWHQwV0JXMVlRa1hLQ0dlTUkyMXBzSUttV2U5VExUUEYzQ1pHeTN1U01POHVqaGZQS2I5eXl0c3FCQUtOaGY4NERUMEFMT0xNak1ObVRpdHRSdExPcDJTeGFaU3R3dWU0Qm9aNWxIRm9UMXhwLURCOEViOHMwSm5ZWmV5dWl3RVRxbzJ6RjUyM00?oc=5",
+   "norm": "crude oil price below 90 impact on indian stocks and sectors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices affect energy companies differently depending on whether they produce or refine oil.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Crude Oil Price Below $90: Impact on Indian Stocks and Sectors - Univest",
+   "topic": "Crude oil price",
+   "ts": "2026-12-14T11:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b8291f7849d921d8",
+   "impact": 3,
+   "line": "An article discussed a seasonal buying pattern for crude oil based on past trends.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVFhRFNSbUo5eWsyY0JjVFdLX1YzZ2xOQU9lWHBlTDB2R2JWbnVoUmVycWJIMlBsTUlUUEd5dWhoeThWaHdOOXRILWFRVlB3a01hYVlYdFM4bTNiQkxwUHVvalVVRW9iVmx3NTF0NHhINXdlN1l3bzF1aDJRTkRIemZrbDd0dm1OR0lMLVljX3UydWhaNmZ6SThFaFdIZFlFR3BhT1E0eVFhY0I4aW9Yam5zanljWG12bVVLMw?oc=5",
+   "norm": "crude oil s 87 seasonal buy pattern what s behind its remarkable consistency",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price trends directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil's 87% Seasonal Buy Pattern: What's Behind Its Remarkable Consistency? - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:00:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f0c525bf676614e0",
+   "impact": 4,
+   "line": "OPEC kept its growth forecast for global oil demand unchanged.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVdhZHJmMGlVSEMtQmJOa3E5MzI5YkJHUFBjNmhPdmxjM3ctandrdnNQd0lLd0JqXzVBTlRKWEtQVGhtVmtTREYxZzI0YlJid2E3UGFWUFhYOWVvQmdIV0sxdEktV0puVjlBZHpDMDdERmRMU1RfNXJndEJOaG5qTmJRcU51cnhITVRZZEsyM09NSW5YemFqcmtOMmdCZUpLbEkwcw?oc=5",
+   "norm": "opec keeps fy27 global oil demand growth forecast",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady demand forecasts keep crude oil expectations balanced.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "OPEC Keeps FY27 Global Oil Demand Growth Forecast - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:22:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2b83e2d6626136e2",
+   "impact": 5,
+   "line": "OPEC reduced its growth forecast for oil demand for the year 2026.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVdCYjFHa0dmWk1La3JPZ0JjSi1FQ213bmtTaHYzUjZkNy1TVjBOdy1sLV9aWEZ0U0lCMWRpWksyQ0VxQXBveW1YQWtYOXhESUJBUXJLU3llVVd6b1VkODB2MVVWSThSTXJ1SlFYZlN5cFFROEoxTkF5QXV6ZmZNVGMzZEJSNlJHSHVqR0Nzcw?oc=5",
+   "norm": "opec cuts 2026 oil demand growth forecast",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in oil demand forecasts can influence energy sector sentiment and global crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Breakingthenews.net"
+   ],
+   "title": "OPEC cuts 2026 oil demand growth forecast - Breakingthenews.net",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:07:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b0371f797b166270",
+   "impact": 5,
+   "line": "OPEC data shows Russia's oil production fell by 218,000 barrels per day in November.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUJvQVhZb20xLTRqNVFmb2ozTHRKRTIwWFo3cmFHS3M1UnVXT25zdUxHRkJweTlmT1AxT1FKc01mSVMxNGVYaWtJTUJoUW56REJQa00wU0pQeERzdlRhVl95Q20yWWczaGpoQXZ2RDJmcmx6SDNWTmI2cklodUxBTU9fNnpOMHlzTFNURnFfcEJTV1pSbGwwdy13UVR3YU1GRFBERXZRQXh2SXo3MXRxTENkb1RZQVFpTlMwWEcwZm5Qemd2WDZwLW1R?oc=5",
+   "norm": "russia s oil output down 218 000 bpd in november from october opec data shows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower production can push up oil prices, affecting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Russia's oil output down 218,000 bpd in November from October, OPEC data shows - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:03:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9803,7 +9891,6 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "aecf6819c7c2ce12": 1,
-  "b8291f7849d921d8": 3,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -9941,29 +10028,6 @@
   }
  ],
  "seen": [
-  "690f4bc9e2b87bf7",
-  "20855f1262149096",
-  "68478b56068f5e32",
-  "d83bab2f0ef8473f",
-  "e9378ffb585213c6",
-  "8db65cd9818afd83",
-  "1beaacbbd5f247ce",
-  "eb090a7083576b6f",
-  "a3dcc244a1d9f60d",
-  "885cfcd4c4beae06",
-  "01fb26dd824a5991",
-  "16cdacb4de77d28c",
-  "6957e07499a1579f",
-  "5a4d02efe3f7ee66",
-  "134b9d0ba903c792",
-  "9cde6a168e174add",
-  "a57ba17d13ad38a0",
-  "c54c61b0c7ec1adf",
-  "8226c6a8fd9c9642",
-  "b4f6438a54291a59",
-  "53c2f3f16a9b6b01",
-  "65b6dd93176f8283",
-  "b29c8b2b2b560ef9",
   "94cd1b736bf3577a",
   "9dedfd4a6833aab3",
   "6b5f395c03c0b6e7",
@@ -13940,6 +14004,29 @@
   "8963da621a09d13a",
   "e476512dedc80567",
   "d1da2cdfaaa646d2",
-  "4d4ba9bb1273cdea"
+  "4d4ba9bb1273cdea",
+  "2946df39f61297bd",
+  "a62deecde88cf8dd",
+  "c491ee7485fda9a9",
+  "e30d32e2ceedc934",
+  "a7158da67fdcb17a",
+  "a9f15617a919c541",
+  "18f1c53df8dec6c9",
+  "fb8c416c078fc885",
+  "782ed67bec681298",
+  "50ab078cfe58f541",
+  "2c8160b145099f62",
+  "766ce13015832c9d",
+  "a667334608f237cc",
+  "1e9d4fa6769738d3",
+  "3b5c12c6cf1d4d81",
+  "eac0599b2bb77767",
+  "248d61ea95ffd95b",
+  "e732adac1ff31c6e",
+  "3643c54db1b9bcd8",
+  "b8291f7849d921d8",
+  "f0c525bf676614e0",
+  "2b83e2d6626136e2",
+  "b0371f797b166270"
  ]
 }
