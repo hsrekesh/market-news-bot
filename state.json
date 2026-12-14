@@ -169,45 +169,29 @@
    "ts": "2026-12-14T18:01:17.615339+00:00",
    "verdict": "negative",
    "why": "Global interest rate changes affect how expensive it is to borrow money across the world."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnQwaVF6U0dPaEtydWdaUXlxcnA3dmI2UGVRekY4ejVpVXRYM0V3T3ByRGxhak42aUVkOGZxRDh5bVFGNDQtSWhjS0hXY1ZPT2FyS1JMajBraXBLT0EwX1NJek95MkpkSjRRaFVHUkVLR0Q4SFlmX2NoZDM2QjFvUEVRS3BXbXk0UXJYUE5sWGY2U1BzWFo2YWxSTGxpWVlWMDJ6RDBDenIzMGpTekhNOF84RDZubzJ3U09lVHhOOHltanJ4aFR0MnNHYVFBQQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (www.tmgm.com)",
+   "title": "Deutsche Bank expects the US central bank to raise interest rates in January and March.",
+   "ts": "2026-12-14T18:15:54.843395+00:00",
+   "verdict": "negative",
+   "why": "Global markets care because US interest rate changes affect the flow of money across the world, including India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXdOWlN3eU5HbGkyUWJHa0VGNUZncEsyMkxLbEdSekdRYnpNelM2X0E5eXdGLVlPTFVfQXczaUM3Q190Y1J1SFcyQ3g0SGYyQWhCZWlrNWpoc1dVWkxaTjM3OWZvc2VLamJVc0VlVzBUWE1rYnkwdDVXUXZGZm5NZTFDYWl2SW5XaC1fMmctaVdSWm5MSng1R2pBSmlwUdIBowFBVV95cUxQT1l2b1l0YTdmT3NfVmpnV2FiSk9XLWNobGlLdkpVWXZNSDlfVFlGa01fU2RvY2F6VzItYmRFMC1MWnRmRWl3ckV4OGxhbmlLbVBEb2VnR1Y4S05LRkYyVGw4endhVTBDYXFjOU50amFwSUFBdkFRcmVUTDYwOF9xZ1VHeTdDMDl1a21BcUVVaUF1RFN5Ti1GVjdoVldXUVltRnAw?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "November inflation came in lower than expected, but economists still anticipate more interest rate hikes from the RBI.",
+   "ts": "2026-12-14T18:15:54.843395+00:00",
+   "verdict": "mixed",
+   "why": "Slowing inflation is good news, but ongoing rate hikes mean borrowing costs will keep climbing. Higher loan costs can weigh on corporate profit margins and slow down stock market momentum."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "255aed51f0e743e0",
-   "impact": 5,
-   "line": "US leader Trump has publicly demanded that the US central bank make large interest rate cuts.",
-   "norm": "trump demands federal reserve make major interest rate cuts ahead of fomc finance jkn",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "재경일보"
-   ],
-   "title": "Trump demands Federal Reserve make \"major interest rate cuts\" ahead of FOMC : Finance : JKN - 재경일보",
-   "topic": "US interest rates",
-   "ts": "2026-12-06T20:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "771a476e021b5bec",
-   "impact": 5,
-   "line": "US President Trump wants the US central bank to lower its high interest rates significantly.",
-   "norm": "trump criticizes the federal reserve for excessively high interest rates and calls for significant rate cuts",
-   "official": false,
-   "sentiment": 1,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "Trump criticizes the Federal Reserve for excessively high interest rates and calls for significant rate cuts. - 富途牛牛",
-   "topic": "US interest rates",
-   "ts": "2026-12-06T18:11:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10140,15 +10124,73 @@
    "ts": "2026-12-14T17:08:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "8f437a68e6ad778b",
+   "impact": 5,
+   "line": "Deutsche Bank expects the US central bank to raise interest rates in January and March.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnQwaVF6U0dPaEtydWdaUXlxcnA3dmI2UGVRekY4ejVpVXRYM0V3T3ByRGxhak42aUVkOGZxRDh5bVFGNDQtSWhjS0hXY1ZPT2FyS1JMajBraXBLT0EwX1NJek95MkpkSjRRaFVHUkVLR0Q4SFlmX2NoZDM2QjFvUEVRS3BXbXk0UXJYUE5sWGY2U1BzWFo2YWxSTGxpWVlWMDJ6RDBDenIzMGpTekhNOF84RDZubzJ3U09lVHhOOHltanJ4aFR0MnNHYVFBQQ?oc=5",
+   "norm": "january and march deutsche bank expects federal reserve rate hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten financial conditions everywhere.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.tmgm.com",
+    "FXStreet"
+   ],
+   "title": "January and March: Deutsche Bank expects Federal Reserve rate hikes - www.tmgm.com",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T18:13:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "c3d46d70f47dae94",
+   "impact": 5,
+   "line": "November inflation came in lower than expected, but economists still anticipate more interest rate hikes from the RBI.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXdOWlN3eU5HbGkyUWJHa0VGNUZncEsyMkxLbEdSekdRYnpNelM2X0E5eXdGLVlPTFVfQXczaUM3Q190Y1J1SFcyQ3g0SGYyQWhCZWlrNWpoc1dVWkxaTjM3OWZvc2VLamJVc0VlVzBUWE1rYnkwdDVXUXZGZm5NZTFDYWl2SW5XaC1fMmctaVdSWm5MSng1R2pBSmlwUdIBowFBVV95cUxQT1l2b1l0YTdmT3NfVmpnV2FiSk9XLWNobGlLdkpVWXZNSDlfVFlGa01fU2RvY2F6VzItYmRFMC1MWnRmRWl3ckV4OGxhbmlLbVBEb2VnR1Y4S05LRkYyVGw4endhVTBDYXFjOU50amFwSUFBdkFRcmVUTDYwOF9xZ1VHeTdDMDl1a21BcUVVaUF1RFN5Ti1GVjdoVldXUVltRnAw?oc=5",
+   "norm": "november inflation comes below estimates but economists see more rbi rate hikes ahead",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates help lending margins but can hurt total loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans costlier, discouraging new property buyers.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising loan rates make vehicle EMIs expensive, which can hurt sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "November inflation comes below estimates, but economists see more RBI rate hikes ahead - CNBC TV18",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-14T17:11:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -10165,9 +10207,8 @@
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "c3d46d70f47dae94": 1,
   "ee73408efaa7668b": 1,
-  "fdbad5238664db97": 1
+  "fdbad5238664db97": 2
  },
  "risk_history": [
   {
@@ -10320,22 +10361,6 @@
   }
  ],
  "seen": [
-  "919c618041c29629",
-  "fd0529177f9542de",
-  "d2a89c112b238cc8",
-  "51884c7d7d793d76",
-  "3f1a892b956a787f",
-  "ed275862ec1f096c",
-  "9c6f5e6746126fce",
-  "fa84d935ccf4a980",
-  "1c76016779c9046b",
-  "d8c4bcbe20e3c2ef",
-  "0bfd6b10260b7298",
-  "9bda76e0d16fb4aa",
-  "268eef3cdd8fe885",
-  "574ba84b514b9494",
-  "a2c66b9cf760715c",
-  "eedf9532ab9e12f3",
   "7e3484777a272acf",
   "427aae8cd73127fc",
   "820e8b598a4309b7",
@@ -14319,6 +14344,22 @@
   "d9768826ac222205",
   "18d616ced9f4931a",
   "eb632ebdc1fc3a86",
-  "0ad988482463cf89"
+  "0ad988482463cf89",
+  "36285802258f295b",
+  "96d972d7d154ca06",
+  "741700398739955b",
+  "815527087c5b6304",
+  "65eb931df7a498ab",
+  "99244073fe0f4efc",
+  "a3ccc72a96535b23",
+  "58ad15c7f375528d",
+  "a127eb1932e2cac2",
+  "17a2c9cb04ef4656",
+  "5969ef8d66796143",
+  "3e4fd850cbda74c5",
+  "2fd684960a3e6307",
+  "8f437a68e6ad778b",
+  "50f1310814116b35",
+  "c3d46d70f47dae94"
  ]
 }
