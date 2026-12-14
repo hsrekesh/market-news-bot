@@ -109,27 +109,19 @@
    "ts": "2026-12-14T17:15:45.552771+00:00",
    "verdict": "mixed",
    "why": "Markets pay attention when global leaders discuss major trade and geopolitical issues or criticize central banks, as it can cause shifts in investor mood."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMGdqR1dVZlVfc3BJQzIwdUgwMk91eXBxVFJBYzZMc3BCaTZ0eUk4a2lLNjFGdl9OTUVwMXdaVm9TaFoxZ29tRG5JdGZqTko5XzczdU9qVl9FVXg0M1NPNFVXZmd3V2NjTmowUExwS0l6c2w2LTFKbFJIYlgyWWoxTk9ndTQ0c0o2Vml2RW9GNTVUWGxPNmt4TTFsMXVheHBBSmZVdmRoS3NPY2duYUtwc21mN3JPeXBtS05TeVR4Umhmc21VdHdZ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Tapmad)",
+   "title": "The State Bank kept its interest rate unchanged at 12% in its final monetary policy announcement of the year.",
+   "ts": "2026-12-14T17:31:09.070746+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets closely watch central bank interest rate decisions to gauge the direction of borrowing costs and economic health."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f99cc5271da06c2d",
-   "impact": 5,
-   "line": "Upcoming events like the US Federal Reserve meeting and the Indian Budget 2027 will decide stock market direction next week.",
-   "norm": "stock market next week will sensex and nifty rise further fed meeting budget 2027 and crude oil in focus",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus - theopenpress.in",
-   "topic": "Stock market outlook",
-   "ts": "2026-12-06T03:49:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10007,6 +9999,32 @@
    "ts": "2026-12-14T13:08:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e3d2ddef9fa78df5",
+   "impact": 5,
+   "line": "The State Bank kept its interest rate unchanged at 12% in its final monetary policy announcement of the year.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMGdqR1dVZlVfc3BJQzIwdUgwMk91eXBxVFJBYzZMc3BCaTZ0eUk4a2lLNjFGdl9OTUVwMXdaVm9TaFoxZ29tRG5JdGZqTko5XzczdU9qVl9FVXg0M1NPNFVXZmd3V2NjTmowUExwS0l6c2w2LTFKbFJIYlgyWWoxTk9ndTQ0c0o2Vml2RW9GNTVUWGxPNmt4TTFsMXVheHBBSmZVdmRoS3NPY2duYUtwc21mN3JPeXBtS05TeVR4Umhmc21VdHdZ?oc=5",
+   "norm": "state bank keeps interest rate unchanged at 12 announces final monetary policy of the year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rates remain steady at 12%.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Tapmad"
+   ],
+   "title": "State Bank Keeps Interest Rate Unchanged at 12%, Announces Final Monetary Policy of the Year - Tapmad",
+   "topic": "Central bank interest rate",
+   "ts": "2026-12-14T15:58:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10014,7 +10032,7 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
- "last_risk_check": "2026-12-14T16:31:03.694200+00:00",
+ "last_risk_check": "2026-12-14T17:31:09.070746+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
@@ -10024,6 +10042,7 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8a1efc69f6a053d2": 1,
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10173,27 +10192,13 @@
   {
    "score": 46,
    "ts": "2026-12-14T16:31:03.694200+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-14T17:31:09.070746+00:00"
   }
  ],
  "seen": [
-  "7a177af413373a96",
-  "ac782ea576f66f69",
-  "622bc358ac190ca1",
-  "bac1c93fc93f92f8",
-  "c675326c503a365d",
-  "d48884c7ca62e391",
-  "6c335702e4799f00",
-  "cee4c9b24ceddc59",
-  "057003f20265d4c0",
-  "8932593effca7399",
-  "9de26bdae636be2f",
-  "ac5a9daafa521ca8",
-  "a3acdc00619c3863",
-  "230c4d3a4cbcd384",
-  "ed0e14b566a8f4c8",
-  "c835a9a9468a447c",
-  "0819bcdb5e2ed919",
-  "df4b18eb6dada7b5",
   "dc47e6e58591cf8e",
   "2c2ff36f80973992",
   "3c7aaea50eb6e1bf",
@@ -14175,6 +14180,24 @@
   "f4c540993c393186",
   "9437fac5aa652019",
   "a3bb00965aa67d79",
-  "3e015234c5bcc4f1"
+  "3e015234c5bcc4f1",
+  "f43e206c304b53c5",
+  "9bd2d6383f830c5c",
+  "574e2b02eeeee49b",
+  "3ba36c872f84b019",
+  "22b5ac4cc4be7561",
+  "7b2f152ba65bfc60",
+  "6a6d199b052c141f",
+  "0ae7bc945a3d744c",
+  "5f0890c07112cb6c",
+  "338e94b462d2357b",
+  "bf721561f430b166",
+  "4d14e534a083caef",
+  "adc6336bfa9d4d81",
+  "9fa451b2253a4b27",
+  "1a7d2c616164a92a",
+  "04a440c6f91d1b17",
+  "f2dd8f6fda338243",
+  "e3d2ddef9fa78df5"
  ]
 }
