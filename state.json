@@ -59,6 +59,16 @@
    "ts": "2026-12-14T09:15:43.143685+00:00",
    "verdict": "positive",
    "why": "Foreign investments can influence share prices in Indian stock markets, though the text lacks specifics."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzlCbjhkTlJoT3g2WHdxcHMzd0ROM2RIQVZkRzZCUDJiM25GUEdIcFlRamhzejZleXZBeHFJc2gzVE0zbVN3aE0zSjhGNlE4bENvaWRHTFFMM2lUUTJyV19ISkF0SEFKb2dNRHpFRWVnMVdlalZxM2FLUEc5aWhmMnBteEo1X2NqcXBhUDZoVncySUh3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices are consolidating near the $85.1 support level due to ongoing selling pressure.",
+   "ts": "2026-12-14T09:31:04.669902+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about crude oil levels because energy costs influence broader inflation and corporate expenses."
   }
  ],
  "events": [
@@ -9172,7 +9182,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Investing.com India"
+    "Investing.com India",
+    "Investing.com"
    ],
    "title": "Could Brent oil find an $80 floor despite the selloff? By Investing.com - Investing.com India",
    "topic": "Crude oil supply",
@@ -9245,6 +9256,58 @@
    "ts": "2026-12-14T08:30:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "05b7d2806f59a582",
+   "impact": 4,
+   "line": "Iraq has stated it will remain in OPEC while pushing to increase its oil production.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOGJnZEtYTnFMQlNFM2toMUFOclh4dGhnamtjXzdqUHhtUzg4cWtONWlWU05ZZmpUMmRlcks3UTdvaGwtOWlzVDIxTkJCSnFEUDZ6ZkF5alhNMExxVWdaNjlTN1JIYjhHaUdCd2QwSElpNjVwTS0zbzdKVF9tWGdwdERiS09PNXpXbzhEbzZUVVRHcTVSeVJQSURXcnd4REQteWhEcFdEOVN3N1dLWnBNTzB1VVRVZ3lpYVpPZtIBwgFBVV95cUxOVnVIQ3p0Z1oxNEVTbWwxQi1EX2xyNjVIcWloZXhZV3VPNTBEcHdyeTVFZkE1d2NuZ1Y2cnJsUUFZX3FoRnJTazgxdTJXMzVtT1NsckVmanozeDQ2X0NabkNPSmFUZHdsUC1oZDZoby1TaFF5YzVKM2pYei1wdmNyTUdHTGhfQXhkRTRNUktseHVaWHNCNUNmd0Z2OWRpY292VDRKRzhkOGVmTHlmRGR5ektXQXNxNE9OcGZKYWRSZGI0dw?oc=5",
+   "norm": "iraq vows to stay in opec as it pushes for higher oil production",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Iraq wanting higher production affects global oil supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production - Crude Oil Prices Today | OilPrice.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T09:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9de7c013fe924e68",
+   "impact": 5,
+   "line": "Brent crude oil prices are consolidating near the $85.1 support level due to ongoing selling pressure.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzlCbjhkTlJoT3g2WHdxcHMzd0ROM2RIQVZkRzZCUDJiM25GUEdIcFlRamhzejZleXZBeHFJc2gzVE0zbVN3aE0zSjhGNlE4bENvaWRHTFFMM2lUUTJyV19ISkF0SEFKb2dNRHpFRWVnMVdlalZxM2FLUEc5aWhmMnBteEo1X2NqcXBhUDZoVncySUh3?oc=5",
+   "norm": "brent crude technical analysis consolidation near 85 1 support as seller pressure persists",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude technical analysis: Consolidation near $85.1 support as seller pressure persists - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-14T09:20:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9252,14 +9315,14 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T08:31:02.728471+00:00",
- "last_risk_check": "2026-12-14T08:31:02.728471+00:00",
+ "last_risk_check": "2026-12-14T09:31:04.669902+00:00",
  "retries": {
-  "07b0f0c8385d44c3": 1,
+  "06982cfd40c1af0f": 1,
+  "1d4fb4ccd613357e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "c15e428ebed2ec87": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -9374,19 +9437,13 @@
   {
    "score": 44,
    "ts": "2026-12-14T08:31:02.728471+00:00"
+  },
+  {
+   "score": 44,
+   "ts": "2026-12-14T09:31:04.669902+00:00"
   }
  ],
  "seen": [
-  "bc0fd40c8bc46cd7",
-  "e1d71575bc5302b7",
-  "8c69c25da086a30b",
-  "2014c7024eec18be",
-  "ea69137565f6f6be",
-  "8e2145d354cfe7ff",
-  "11d96825a57712ff",
-  "3b4605485f7f7e59",
-  "a62a86cacd957252",
-  "4a4431432ff83009",
   "96bc8494c83cd67b",
   "b9e9a8c37c116423",
   "d38611db668b1edb",
@@ -13376,6 +13433,16 @@
   "b3ad80228497ddd4",
   "355f92a7be21bdae",
   "e1dbe78d9af6b5d0",
-  "326153f918c336fb"
+  "326153f918c336fb",
+  "9672da3a9a6f246b",
+  "a61f35447524ed56",
+  "616f4dd88af3f364",
+  "5a20d64dfb6f2e90",
+  "07b0f0c8385d44c3",
+  "1d58aa89cdb564a2",
+  "05b7d2806f59a582",
+  "c15e428ebed2ec87",
+  "1543b9114b2a06d8",
+  "9de7c013fe924e68"
  ]
 }
