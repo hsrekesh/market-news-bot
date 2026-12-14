@@ -159,63 +159,29 @@
    "ts": "2026-12-14T13:53:39.593410+00:00",
    "verdict": "mixed",
    "why": "Markets care because any drop in oil production from major suppliers can influence global crude prices, which affect import costs for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTdsdTV4ZzU5eDJ3RkFTSU9TVWFWWUtGRHFua3lOVVZWVFBj?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (95.1 The Bull)",
+   "title": "The US Federal Reserve raised interest rates while farm debt increases.",
+   "ts": "2026-12-14T14:15:46.604186+00:00",
+   "verdict": "negative",
+   "why": "Changes in US interest rates can influence global financial markets and foreign investments in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXZqUHhLY2w3azJYc285bXQteUJHTkw3MGNMZFV4OE5SSXJISU04c0FwekJfVFhGS1hMZGY4NnBIeW5KYW15bU9BdDE4Wml5bmhocktLYnNnOFRCY1VleHpySC1zY0t6b1ljbXlibzhjVUtLcnVaRFpxdFFnRmh2SXBTUmU3SGhqNlF0RmQ1TzFQaTZWWDFRb0ZFTnJBQ28?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "WTI crude oil is testing the eighty dollar price mark.",
+   "ts": "2026-12-14T14:15:46.604186+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil price levels because they influence energy costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "44ddcbe6e429aace",
-   "impact": 3,
-   "line": "The Reserve Bank of India reported daily money market operations and bank liquidity figures for December 3, 2026.",
-   "norm": "money market operations as on december 03 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Money Market Operations as on December 03, 2026",
-   "topic": "RBI money market operations",
-   "ts": "2026-12-04T03:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "92e778c9d8233c62",
-   "impact": 5,
-   "line": "The Reserve Bank of India announced new rules to make borrowing, foreign investments, and banking processes easier.",
-   "norm": "statement on developmental and regulatory policies december 4 2026",
-   "official": true,
-   "sentiment": 3,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Statement on Developmental and Regulatory Policies December 4, 2026",
-   "topic": "RBI regulatory policy updates",
-   "ts": "2026-12-04T05:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": true,
-   "category": "monetary_policy",
-   "id": "37858413fd3b53e1",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key lending rate by 0.50% to 6.00% to control rising inflation.",
-   "norm": "governor s statement december 4 2026",
-   "official": true,
-   "sentiment": -2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Governor’s Statement, December 4, 2026",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-04T04:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9874,6 +9840,78 @@
    "ts": "2026-12-14T13:03:07+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "41178dc849d774d4",
+   "impact": 4,
+   "line": "Saudi Arabia's crude oil production fell in November according to an OPEC report.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW9PUGNIUW96aVRWYVlvWVpJazdlRG9uY1VJRUhGekNEYmhTTkZjUHpSNzdPSzNIelltZWcwNmtJdHRRbGU1RC1Hd1dZUWdRcjNwWEtVNEgtMUZTclFXc3JxMWNGaGJhWGpvd095cURvRTUyNXVPV0JuRDFSQ1VnbEtab0R5MmhRblZjOUVTN1Q1dERXcnFWUkxEUG9YZXBjSWM3SUt4LXk1eGlNZFFuSFcySE1mSUlM?oc=5",
+   "norm": "saudi crude oil production drops in november opec report says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower production affects global crude oil supplies and prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com"
+   ],
+   "title": "Saudi crude oil production drops in November, OPEC report says - Investing.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:05:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "21ffab34d62cb674",
+   "impact": 5,
+   "line": "The US Federal Reserve raised interest rates while farm debt increases.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTdsdTV4ZzU5eDJ3RkFTSU9TVWFWWUtGRHFua3lOVVZWVFBj?oc=5",
+   "norm": "federal reserve raises interest rates as farm debt mounts",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "95.1 The Bull"
+   ],
+   "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts - 95.1 The Bull",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T14:00:13+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7323fb9e4687580f",
+   "impact": 5,
+   "line": "WTI crude oil is testing the eighty dollar price mark.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXZqUHhLY2w3azJYc285bXQteUJHTkw3MGNMZFV4OE5SSXJISU04c0FwekJfVFhGS1hMZGY4NnBIeW5KYW15bU9BdDE4Wml5bmhocktLYnNnOFRCY1VleHpySC1zY0t6b1ljbXlibzhjVUtLcnVaRFpxdFFnRmh2SXBTUmU3SGhqNlF0RmQ1TzFQaTZWWDFRb0ZFTnJBQ28?oc=5",
+   "norm": "wti crude oil faces 80 retest raises short risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "WTI Crude Oil Faces $80 Retest Raises Short Risk - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:56:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9884,6 +9922,7 @@
  "last_risk_check": "2026-12-14T14:01:20.506453+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
+  "1560253f784ac789": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "51fe4f27c648e85e": 1,
@@ -9891,8 +9930,8 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "96b3253f690a1aee": 1,
   "aecf6819c7c2ce12": 1,
-  "e56df289edabdb8d": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10034,29 +10073,6 @@
   }
  ],
  "seen": [
-  "59f2bbd1e0f38e53",
-  "6918b8f16b9714d7",
-  "f61c7e5a7d347114",
-  "3d579704cc040ae6",
-  "ec6c74404f93fab4",
-  "1be188b919c72eae",
-  "8995371f241831c6",
-  "57af515d3c774700",
-  "35983c3fe1750cef",
-  "a0f09520ae9f5367",
-  "a28cab7d7deb90ab",
-  "aafee0802de62a3a",
-  "43dece6aa5dbb09a",
-  "b05e239488e337d9",
-  "cf9f748d5f885be9",
-  "c49cf9a6d469d7f5",
-  "fa97eedeb0f14901",
-  "29a973bdbdc600fa",
-  "9ec3341d74a3c2cf",
-  "1f1e62cfb2a4f3c8",
-  "3a1c3fd690c9dcb1",
-  "f8df270dca174cd2",
-  "73f2c8d068912b3b",
   "bee7bd0e22849c2b",
   "70f1e30670f47be1",
   "bd3769cb0cc8f53f",
@@ -14033,6 +14049,29 @@
   "8905eb062a7d52b4",
   "798549346182d801",
   "e67572299ecf7ab1",
-  "c91b95d6784649f4"
+  "c91b95d6784649f4",
+  "37510aee058a28cd",
+  "527ba5ae9323038d",
+  "3942b2f90112a3ca",
+  "f966abcf02ff3e9b",
+  "aabfb4b66dd6d3ec",
+  "7e55c3b1e0ca68b4",
+  "0dd449a3d2b1aae4",
+  "0d0fb1fc2ed64caf",
+  "d020ac988dbf9dc3",
+  "dc13c64a124924ea",
+  "0e7bebbd4a8ef7f5",
+  "07ec39e32cce8084",
+  "b0abfde65f66bb31",
+  "ce515877ce3314be",
+  "95751c20a40bdec3",
+  "fb866d961b30f532",
+  "de6e32e9ad81197e",
+  "5846990a42110846",
+  "0071a671109e8b55",
+  "41178dc849d774d4",
+  "21ffab34d62cb674",
+  "7323fb9e4687580f",
+  "e56df289edabdb8d"
  ]
 }
