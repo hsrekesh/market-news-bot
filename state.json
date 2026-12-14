@@ -29,6 +29,16 @@
    "ts": "2026-12-14T05:45:44.786816+00:00",
    "verdict": "mixed",
    "why": "Markets closely watch how independent central banks are when setting interest rates, as it affects currency values and borrowing costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQktWZnNLcHU2SDk5dER2X1dYVFpsbF9RUmFnVklJemRJR0F6Mm5ETjh0V3hJYmRhdmQ3cFN3eG1kcmlOUzdDVUZESFRuQ1ZCSHlnYkYzNmE5NF84TTgxNzNHeS1XRHpEWVB6dzlWcDhfeFJfdzlZbXlCU1VDREJIcXJGb3BNaUVDZVZReFF6NnhGb3RaRDhHdVNDX3B3QWpHSzhJYjlGb0dDQ05IamdNUENNYnFSRjNLTXNfNVFpWENzMkp4NHFaa29xT3JaSmtRa0E?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Trading in India's foreign exchange derivatives decreased following steps taken by the Reserve Bank of India to support the rupee.",
+   "ts": "2026-12-14T06:31:06.435808+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in trading volumes show how central bank rules affect financial market activity. It reflects shifts in how traders handle currency risk."
   }
  ],
  "events": [
@@ -8416,10 +8426,68 @@
    "ts": "2026-12-14T05:20:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "e6379af19d02544c",
+   "impact": 5,
+   "line": "Trading in India's foreign exchange derivatives decreased following steps taken by the Reserve Bank of India to support the rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQktWZnNLcHU2SDk5dER2X1dYVFpsbF9RUmFnVklJemRJR0F6Mm5ETjh0V3hJYmRhdmQ3cFN3eG1kcmlOUzdDVUZESFRuQ1ZCSHlnYkYzNmE5NF84TTgxNzNHeS1XRHpEWVB6dzlWcDhfeFJfdzlZbXlCU1VDREJIcXJGb3BNaUVDZVZReFF6NnhGb3RaRDhHdVNDX3B3QWpHSzhJYjlGb0dDQ05IamdNUENNYnFSRjNLTXNfNVFpWENzMkp4NHFaa29xT3JaSmtRa0E?oc=5",
+   "norm": "india fx derivatives volumes shrink after rbi s rupee support move",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks handle currency trading and derivatives for clients.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView",
+    "ETCFO.com"
+   ],
+   "title": "India FX derivatives volumes shrink after RBI's rupee-support move - TradingView",
+   "topic": "RBI rupee support",
+   "ts": "2026-12-14T05:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "6da9e3e7690d025a",
+   "impact": 4,
+   "line": "Banks are increasing the interest rates offered on fixed deposits.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNkxsQkJieFIyNFZrRUFzX0VyMjEyend6VkFmSlZURGZsWElHVEUzZk9ZNUE1aEh0WmgxUUkxVGJDdEJXeU5MVXpRMWdZRzJnQjU2SWZneWNnaWFRbzlPN0FnNVV2VW9KYXVoOGRTaWNzYTN3bDlDZ25qS1RSYWpjQXpTcUNpY2pTWDMwRVRDaW5XQUlpQm1BWHNaeE5nQzJacGlZWEluZUYtbC1VQmtMMU9NQ3dKX2trLXRkY2ttNWdkclRwZ1BSdHNlYUg2YmJaRUYtQUpVVVdXUmQ5MEhsZVAtb2hHNmozbTNLM1RCQVc4akZpVG5VSmdnRGJlR1hvN3E5atIBigJBVV95cUxOckE4WGZnYUNBT2ZiM216VU96VjdQcjBsaXlQbV9sOVVleDdqaG1LUWhQdzJjQktYVHJXRHFreFE5OWtNQjg0dzU5Z1FXNXhOYWxrVkQzUzNRUC1KM0hmUkNONm5jOU1CSHY3UHBCbXBpaDd6THR5VnF2VDlMaW5SOFlNemQyS21nZ1VYSzRyUjZZRjRtM0hiZFZKM0xmclR3cDBJYm93ejRyaFlqLVJuQkpLSngzaUpEVDRJWmI5VDF0SDViTEt3YzFYOFJMVTQ5QWU4NzVlX0ctbzF0WXc1S3hLbHJ1RmpydDdndG9mLTZpV0F5V2tNLWxsUkJ1N3dKemJHaU53bGtndw?oc=5",
+   "norm": "banks are raising interest rates on fixed deposits is this the right time to start an fd",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher deposit rates attract more funds but can increase costs for banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Banks are raising interest rates on fixed deposits; is this the right time to start an FD? - The Times of India",
+   "topic": "bank fixed deposits",
+   "ts": "2026-12-14T04:21:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T05:31:01.586916+00:00",
@@ -8537,24 +8605,6 @@
   }
  ],
  "seen": [
-  "5ec5673edd5f6e3e",
-  "64f4a3a0f5247b67",
-  "c3ee9db10504e4cc",
-  "b349cd8a2ba6faf4",
-  "c82d214dd7b4f032",
-  "cf8e6c8cec43068a",
-  "563b8fb9b27fc378",
-  "d3ee476f1ac97b89",
-  "174b6f3cc957507d",
-  "d1fbdf10d9a0be00",
-  "14e01f360bf602cd",
-  "1871f10f09a8654a",
-  "93c909e21a5b6b99",
-  "7c42547fd8b99bd4",
-  "dd65967142bc41bf",
-  "711c853ec55b2f94",
-  "772c509b0981f2f6",
-  "6b9a9fb400ecbce6",
   "f8a4da4c5d5d6aea",
   "3caf47aa0bc8e6a4",
   "a6d78644d4315efb",
@@ -12536,6 +12586,24 @@
   "fb21e662ce0efd84",
   "7269bd75c827d4b0",
   "bcfa95c53f0929a9",
-  "fe72a3095aba70bd"
+  "fe72a3095aba70bd",
+  "16adc94dcfcc9a4f",
+  "174cc8dba6c10af4",
+  "a55e055412c18991",
+  "d7585f2166a8803a",
+  "e06ea69818423e6c",
+  "6173fa6254891d4b",
+  "b60dd9e1b1b394b1",
+  "08557aa231fd4077",
+  "8991e9106c8e34a9",
+  "17198547b37fd4d9",
+  "dd1f09bbc4f7d71c",
+  "cd4d9d1c5b4be57f",
+  "e9d25698ab19c565",
+  "2a57a7207f652306",
+  "d7f79b7964a8340e",
+  "e6379af19d02544c",
+  "690ccb88c9299d4d",
+  "6da9e3e7690d025a"
  ]
 }
