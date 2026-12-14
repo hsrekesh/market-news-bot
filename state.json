@@ -39,6 +39,16 @@
    "ts": "2026-12-14T06:31:06.435808+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in trading volumes show how central bank rules affect financial market activity. It reflects shifts in how traders handle currency risk."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNNdXlkZlFxMXFuU0dWTERJQk9XODhKdnBhb3FFZ1RUV1NPc29CenNJNTVfcEMwLUZMOWhvUlVxdExVTTNBYjVGbmg1WlcxWU5sYjE3RERqeHU2RWtOSjZsVkhxNlVkN0pzMTFhYk1MTy1zdXhmaklNUVJzaVZFOFh0RXhfcVRvUWVKT2U0bmwyV2NIWllyWHpn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Crypto Briefing)",
+   "title": "Global oil prices bounced back following reports of attacks on Saudi Arabia by Houthi groups.",
+   "ts": "2026-12-14T06:45:43.132922+00:00",
+   "verdict": "negative",
+   "why": "Markets worry that attacks on major oil producers will reduce global oil supplies and push prices higher, driving up inflation."
   }
  ],
  "events": [
@@ -8479,15 +8489,62 @@
    "ts": "2026-12-14T04:21:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "18df28400739dbe7",
+   "impact": 5,
+   "line": "Global oil prices bounced back following reports of attacks on Saudi Arabia by Houthi groups.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNNdXlkZlFxMXFuU0dWTERJQk9XODhKdnBhb3FFZ1RUV1NPc29CenNJNTVfcEMwLUZMOWhvUlVxdExVTTNBYjVGbmg1WlcxWU5sYjE3RERqeHU2RWtOSjZsVkhxNlVkN0pzMTFhYk1MTy1zdXhmaklNUVJzaVZFOFh0RXhfcVRvUWVKT2U0bmwyV2NIWllyWHpn?oc=5",
+   "norm": "oil prices rebound after reports of houthi attacks on saudi arabia",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices increase revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "title": "Oil prices rebound after reports of Houthi attacks on Saudi Arabia - Crypto Briefing",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T06:06:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "7ed3458a722d1247",
+   "impact": 4,
+   "line": "The Indian rupee opened higher against the US dollar due to lower crude oil prices and foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU9vT254a1FySkNqd0FWcjczbUJuOGhnWUxRbFJzVHJ6WFdtX0M2b1p2YlY4SVdPZS15QlBNRTBZeFBmOVdRY01wZVVRc214UFpZOHVyWkZGNkdLdVhJZmRFNmNHRlRVVFoyV2tpQlYwbFBSQXZwQ1R3U0wxVUhyVkllOHpBbW5yemg2WWNKei1jZUpfVlV5SkJ2aGxlXzVv?oc=5",
+   "norm": "rupee opens higher on softer crude fpi inflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Softer crude oil prices reduce input costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Investment Guru"
+   ],
+   "title": "Rupee opens higher on softer crude, FPI inflows - Investment Guru",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-14T06:39:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T05:31:01.586916+00:00",
@@ -8605,25 +8662,6 @@
   }
  ],
  "seen": [
-  "f8a4da4c5d5d6aea",
-  "3caf47aa0bc8e6a4",
-  "a6d78644d4315efb",
-  "90120958f37fe7fe",
-  "fbe9124cc9de33af",
-  "f145cfb49f60bb6a",
-  "1b9e6f343b361e73",
-  "0a14fb075df1d9eb",
-  "2aeae9dc5764fa64",
-  "eba54a352561dee2",
-  "55748a14d2cacefb",
-  "1045735923646be2",
-  "4898a5f8b57b5d8b",
-  "7addda3f8d9ec449",
-  "e6939255359fd48c",
-  "3cc258959815467d",
-  "c118f7c88a83c404",
-  "4dc02a2fd6e1e563",
-  "3eea01504d87079a",
   "cd758aff3544e87a",
   "157262b1e665d1a9",
   "a3345032f936c9ab",
@@ -12604,6 +12642,25 @@
   "d7f79b7964a8340e",
   "e6379af19d02544c",
   "690ccb88c9299d4d",
-  "6da9e3e7690d025a"
+  "6da9e3e7690d025a",
+  "5ec5673edd5f6e3e",
+  "1906627be8f348e9",
+  "190170acefb8556c",
+  "bce7a9d54c791c8c",
+  "de0103119a4d12d6",
+  "db1b99cb9064b9d9",
+  "63cb3f6e708b1a9a",
+  "c7649cb552835560",
+  "86d3118bef9004c2",
+  "9952161ee51bcd8f",
+  "32ea99f2ac92c86f",
+  "e94871dc9538775d",
+  "52419db691434c80",
+  "1048fe4d0fe95c75",
+  "18df28400739dbe7",
+  "7ed3458a722d1247",
+  "eee7333a75867c84",
+  "4004e0742bdf6f76",
+  "b0eadcf168edd6bb"
  ]
 }
