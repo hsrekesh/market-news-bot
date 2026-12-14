@@ -169,63 +169,29 @@
    "ts": "2026-12-14T10:31:01.612245+00:00",
    "verdict": "positive",
    "why": "Oil prices affect manufacturing costs, transport, and overall inflation in the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU8zdmJkekdPVTJ0emlSclVIT1ctLWlZY3BZSnNWYmxqTkZ2TmZJb2pFQ0hQQ3A1cnFheFlTdE8tNGVFUEhoamRaWlo1NnNCelhsLWpSNkpVRlZDNmFxa0x6S1hlY21PNW1MSXEzT1pyNEhQcW1tOURYUUdkZ3IwNHg3Rjk4RTlYdVA5SHRIZWpWSnVNYUtJQkFPNENGbnJuS1VKanRIUGVZN1U0OXZvSXNnZm1JWjBwOEYtUUl2TXBHZ0h3d1FENjVwazU2RkNidThESWRtNm5qdTVZSGJJT2ozOTJkNkFsb3Jn0gHrAUFVX3lxTE1hTzN2YmR6R09VMnR6aVJyVUhPVy0taVljcFlKc1ZibGpORnZOZklvakVDSFBDcDVycWF4WVN0Ty00ZUVQSGhqZFpaWjU2c0J6WGwtalI2SlVGVkM2YXFrTHpLWGVjbU81bUxJcTNPWnI0SFBxbW05RFhRR2RncjA0eDdGOThFOVh1UDlIdEhlalZKdU1hS0lCQU80Q0Zucm5LVUpqdEhQZVk3VTQ5dm9Jc2dmbUlaMHA4Ri1RSXZNcEdnSHd3UUQ2NXBrNTZGQ2J1OERJZG02bmp1NVlIYklPajM5MmQ2QWxvcmc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (ET EnergyWorld)",
+   "title": "Crude oil prices bounced back because of supply risks in Saudi Arabia.",
+   "ts": "2026-12-14T10:45:42.162984+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import bills and stoke inflation pressures for net-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0pKcFNQN25MRUNNMjZ5aGxQaWt0VEJPS0xrU3RuNFhfbzJOcEktTW5xckwwOWc2Ri1DdUo2RHJ3dFJXRFU5RTVOOGs0aWtCUHFwT0EtRTRyeG1SZXlSUzFkRGhJSXYyNFVTYTdScVFlbWhpdjdMQ3QzdjFrRWhPOUNIcWQ2eTFjeUpCVExtSlFmVGRyazRjVUd6Z0hYYXpfMk5rajl2LVZjVHV6UkhRbFhaRzE?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (SME Futures)",
+   "title": "A free trade agreement between India and Canada could lower taxes on textiles and automobiles.",
+   "ts": "2026-12-14T10:45:42.162984+00:00",
+   "verdict": "positive",
+   "why": "Markets care because tariff cuts can boost revenues and export opportunities for major industries like automobiles and textiles."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "72f0c181c47099d0",
-   "impact": 8,
-   "line": "Crude oil prices near $100 per barrel due to Middle East attacks.",
-   "norm": "crude oil prices brent nears 100 as middle east attacks end three week slide",
-   "official": false,
-   "sentiment": -4,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Crude Oil Prices: Brent Nears $100 as Middle East Attacks End Three-Week Slide - theopenpress.in",
-   "topic": "Crude oil prices",
-   "ts": "2026-11-29T04:57:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "c7f62203dcde7a2b",
-   "impact": 5,
-   "line": "Crude oil prices, foreign investments, and the rupee are key triggers for Indian stock markets this week.",
-   "norm": "stock market outlook this week crude oil fii flows rupee among 4 key triggers for sensex nifty",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Stock Market Outlook This Week, Crude Oil, FII Flows & Rupee Among 4 Key Triggers For Sensex & Nifty - Free Press Journal",
-   "topic": "market triggers outlook",
-   "ts": "2026-11-29T09:17:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "4d95d60950a0d6a1",
-   "impact": 5,
-   "line": "Upcoming RBI policy, foreign investor flows, and oil prices will be the main factors driving Indian stock markets.",
-   "norm": "indian markets rbi policy fiis oil prices key drivers",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Indian Markets: RBI Policy, FIIs, Oil Prices Key Drivers - Rediff MoneyWiz",
-   "topic": "Indian market drivers",
-   "ts": "2026-11-29T09:03:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9541,6 +9507,89 @@
    "ts": "2026-12-14T10:22:23+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "da5a4fffad68c80e",
+   "impact": 5,
+   "line": "Crude oil prices bounced back because of supply risks in Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU8zdmJkekdPVTJ0emlSclVIT1ctLWlZY3BZSnNWYmxqTkZ2TmZJb2pFQ0hQQ3A1cnFheFlTdE8tNGVFUEhoamRaWlo1NnNCelhsLWpSNkpVRlZDNmFxa0x6S1hlY21PNW1MSXEzT1pyNEhQcW1tOURYUUdkZ3IwNHg3Rjk4RTlYdVA5SHRIZWpWSnVNYUtJQkFPNENGbnJuS1VKanRIUGVZN1U0OXZvSXNnZm1JWjBwOEYtUUl2TXBHZ0h3d1FENjVwazU2RkNidThESWRtNm5qdTVZSGJJT2ozOTJkNkFsb3Jn0gHrAUFVX3lxTE1hTzN2YmR6R09VMnR6aVJyVUhPVy0taVljcFlKc1ZibGpORnZOZklvakVDSFBDcDVycWF4WVN0Ty00ZUVQSGhqZFpaWjU2c0J6WGwtalI2SlVGVkM2YXFrTHpLWGVjbU81bUxJcTNPWnI0SFBxbW05RFhRR2RncjA0eDdGOThFOVh1UDlIdEhlalZKdU1hS0lCQU80Q0Zucm5LVUpqdEhQZVk3VTQ5dm9Jc2dmbUlaMHA4Ri1RSXZNcEdnSHd3UUQ2NXBrNTZGQ2J1OERJZG02bmp1NVlIYklPajM5MmQ2QWxvcmc?oc=5",
+   "norm": "crude oil rebounds as saudi supply risks offset hopes of west asia de escalation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues and asset values for energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier fuel can dampen vehicle demand and squeeze margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "ET EnergyWorld"
+   ],
+   "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET EnergyWorld",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T09:46:56+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f2a39142700c5ce2",
+   "impact": 3,
+   "line": "Food safety regulator FSSAI has sanctioned legal action against D-Mart after finding its Premia rice flour unsafe.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVFB0U0Z5RTM4MjhpY05iQ1pqZGhqbHhxWGdMZHl5aUhNMTN1bEJxQlVyRzRRY1ppOWpUR2syRUpNZkxzS2hWRzJyamdmVk1NZDk0S28yanBrTTgzS2gzRUpRbWxfMEduMFVoQkpudURBM1JKRE5NaXdwQ3R2Q21wX2pkemFsczBOTDNfc0Nla1V0blY1Znk4SEs0YUdlX012ZDdadGxGZHFxWHpKTUtTamhiX3NrYTdPTURNdWhfckJDaFRhZDdtVtIBzgFBVV95cUxOaDdhUFBmZEdva3ByaU9kMGtiUmRNVGdoX2d1NklaSm85X3NzOGpMMzFxUEpYZ2NEWmRNNG00NlJDdWMxdGVsNDBWNU1VazNXN2hxckg5VFV3eTJkSjQyaTN3OHJQdWtfRURWNXZVb2NqOEtrczFHYTRJakR0WmhPRkUzWE56aTB0WlNQLWNuNW5oRUs3UHRUZ2pQLWk1eXZVX0lpZHo5QWs2X25nckxCWUZxcTBpU1VOelhTNGNjYTV4ckZBeFpzeWEyQkRodw?oc=5",
+   "norm": "d mart premia rice flour unsafe fssai sanctions prosecution against firm",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Safety prosecution against a major retailer's private-label grocery product",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "India Today"
+   ],
+   "title": "D'Mart Premia rice flour unsafe; FSSAI sanctions prosecution against firm - India Today",
+   "topic": "DMart Food Safety",
+   "ts": "2026-12-14T07:58:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "fe4245bc71c2afed",
+   "impact": 5,
+   "line": "A free trade agreement between India and Canada could lower taxes on textiles and automobiles.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0pKcFNQN25MRUNNMjZ5aGxQaWt0VEJPS0xrU3RuNFhfbzJOcEktTW5xckwwOWc2Ri1DdUo2RHJ3dFJXRFU5RTVOOGs0aWtCUHFwT0EtRTRyeG1SZXlSUzFkRGhJSXYyNFVTYTdScVFlbWhpdjdMQ3QzdjFrRWhPOUNIcWQ2eTFjeUpCVExtSlFmVGRyazRjVUd6Z0hYYXpfMk5rajl2LVZjVHV6UkhRbFhaRzE?oc=5",
+   "norm": "india canada fta textiles automobiles among biggest beneficiaries of tariff cuts says gtri",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Automobiles are expected to be among the biggest beneficiaries of tariff cuts.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "SME Futures"
+   ],
+   "title": "India-Canada FTA: Textiles, automobiles among biggest beneficiaries of tariff cuts, says GTRI - SME Futures",
+   "topic": "India-Canada FTA",
+   "ts": "2026-12-14T08:35:07+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -9548,13 +9597,16 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T08:31:02.728471+00:00",
- "last_risk_check": "2026-12-14T09:31:04.669902+00:00",
+ "last_risk_check": "2026-12-14T10:45:42.162984+00:00",
+ "last_wrap": "2026-12-14",
  "retries": {
+  "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
+  "82dfa4bf9bf4afcd": 1,
   "8770d6c3026de17f": 1,
   "bda6eb788249ee8b": 1,
   "ee73408efaa7668b": 1
@@ -9675,27 +9727,17 @@
   {
    "score": 44,
    "ts": "2026-12-14T09:31:04.669902+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-14T10:45:42.162984+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-14T10:45:42.162984+00:00"
   }
  ],
  "seen": [
-  "eed914c3fa0a8d44",
-  "20341c908d189f13",
-  "1514ae088aff4e4e",
-  "f2b4c14ea31ea72e",
-  "f54114bce580267d",
-  "2a8dd64a185eb298",
-  "41c7dd3b49ec8f69",
-  "cc150800e8305ca3",
-  "f1642848b81ce831",
-  "ea72252052f4c5be",
-  "64e547990e77a176",
-  "c52e0893ed9215b2",
-  "2ba70ca654649e8b",
-  "5e1b64a297046db2",
-  "0c3545e06221c869",
-  "0edf309faba18799",
-  "c2425a7ca5b6d579",
-  "d68942487d18ef6c",
   "f643a6161c58cdbe",
   "33ac840d7bc81a21",
   "bd17042bc2271c2f",
@@ -13677,6 +13719,24 @@
   "339bb60df71c31ff",
   "a0160c860af80316",
   "4a45488ab331d1a9",
-  "cee4fb716113e486"
+  "cee4fb716113e486",
+  "5a3bb28ce77b5c8d",
+  "4611e6d8fd752abc",
+  "71ed73cff5f18577",
+  "e5d6defd144f5e12",
+  "42d77c61d2845d3e",
+  "937c5061c6d93bc5",
+  "ed408a769a808319",
+  "64329cdece7f9915",
+  "baa258b40e491a0d",
+  "19706847b47a3db7",
+  "708da40e6ac4cdf9",
+  "eb5419618624a0e7",
+  "895f7375860cd0be",
+  "79e57df4b913be0f",
+  "da5a4fffad68c80e",
+  "f2a39142700c5ce2",
+  "bd920afe53698fb6",
+  "fe4245bc71c2afed"
  ]
 }
