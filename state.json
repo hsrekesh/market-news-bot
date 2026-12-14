@@ -335,24 +335,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "7399f2063649c2b8",
-   "impact": 3,
-   "line": "The Reserve Bank of India's payment board met to discuss digital payment safety and fraud control.",
-   "norm": "second meeting of payments regulatory board",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Second Meeting of Payments Regulatory Board",
-   "topic": "Digital Payments Regulation",
-   "ts": "2026-12-09T13:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "83beff22f7bca37a",
    "impact": 4,
    "line": "The Reserve Bank of India released a report on preparing the financial sector for future quantum computing technologies.",
@@ -10518,6 +10500,32 @@
    "ts": "2026-12-14T21:35:46+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "81cb822e1652ee89",
+   "impact": 3,
+   "line": "Silver prices dropped because people expect the US central bank to raise interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakVGb0FjMnBmZ0VZMkI2c0puS1BwbG1PUmtPMThlYjRfcVU1NWhlY2QzU3ZLaUdnd3lrYlZRVjVIZ1ZIbHhEcVJ3MkFMaWNELVpZLV9TZ1VIdkNfQUNJSlhkaFpwYWV0Z1ZUcU92S3hNQWlxMEZYZkhBcWNNLUlpV2hvLTAxU0pjNExqRzlOVXBCdw?oc=5",
+   "norm": "silver slips amid ongoing federal reserve rate hike expectations and yield driven rotation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global silver prices put pressure on metal and mining sentiment.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Silver slips amid ongoing Federal Reserve rate hike expectations and yield-driven rotation - Traders Union",
+   "topic": "Silver price drop",
+   "ts": "2026-12-14T18:36:45+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10532,6 +10540,7 @@
   "1d4fb4ccd613357e": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "618bf0cab6a8776a": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10690,14 +10699,6 @@
   }
  ],
  "seen": [
-  "48b0496deb135be7",
-  "2d82a04ebffa6041",
-  "9acd88de636bc7a1",
-  "fb0c7a08c1deb9d5",
-  "a2fb117b2ac4dfb8",
-  "3165807c362ebc59",
-  "065b832d9ad72eee",
-  "365f5730d8be1a51",
   "5c170ec07853fb48",
   "08ffa18939dfbc67",
   "059f2409496fc4f9",
@@ -14689,6 +14690,14 @@
   "07508e810bac7c8c",
   "1ca8ae1d9ef393b1",
   "452d229bacf4c05e",
-  "f8908ff1b2835a96"
+  "f8908ff1b2835a96",
+  "aedcfad24d0c82e1",
+  "6e4c3e87c85f704c",
+  "c462ec1915821a84",
+  "2c1bd9d0c0020d55",
+  "ac68342a53b2f002",
+  "aaa36dec0a984176",
+  "4f3ac7536e80b5a7",
+  "81cb822e1652ee89"
  ]
 }
