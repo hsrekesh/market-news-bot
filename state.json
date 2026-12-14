@@ -119,99 +119,39 @@
    "ts": "2026-12-14T17:31:09.070746+00:00",
    "verdict": "mixed",
    "why": "Financial markets closely watch central bank interest rate decisions to gauge the direction of borrowing costs and economic health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3FlSGZoQmVBTktmQTNzaXYzeTdmZUUza3lJNFp4RlJPQ0dJYnRscWd1VUVueTE4MWJzYlIxVmpFN05WTFpPLVhnWVhEbk1OOUNSUmc2NTFOR3hUUU5MUVFnWjN1YXR1SngzODNPMnVmckxMVTB4UXNfNl9kTWFEc2otTm9sX1R5NFB5dWhUbmZpVXdveUI0YTZXQ21ZNlJZekxudl9xU2F6bkd1RUZLdg?oc=5",
+   "sec": "Banks, PSU Banks",
+   "src": "UNCONFIRMED - single source (Inshorts)",
+   "title": "The Reserve Bank of India has proposed a 50 lakh rupee threshold to classify wilful loan defaults.",
+   "ts": "2026-12-14T17:45:44.675638+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because clearer rules on bad loans help banks reduce their risk and improve their financial health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Y3RVOGdCX2NleFZUaWR5eGhiWDhFelhxTE9qZ0ZJaFlpTHVwVkdUMVd3bURhNjJqZVJkb1ZQNE11NHRqampMVy1kQmRqVmVTYUdHZFNKcG1sMzg5Vm9rcVRGVmI?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Transport Topics)",
+   "title": "Global oil prices dropped close to a four-month low because there is too much oil supply.",
+   "ts": "2026-12-14T17:45:44.675638+00:00",
+   "verdict": "positive",
+   "why": "Markets care because crude oil is a major import for India, and lower prices can reduce import bills and control inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLVFUdDc3VjA1d3hFQ0RWNGgtTjBNOW1oWkVZbFpuY09hdHFnM2t0VW1uS1E3WExfbjVFeVc4QzJDTnkyLXI1dFUtWDR5bVl3NklvUUM1WXNxX1lmc1puMGJEeW9Wc0Y3Wi1ka3drTkg5ZHpuM1VwSFpZZzJ4dDNMSXQtRUktdGZl?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude prices are reacting to rising stockpiles and safety concerns in the Hormuz region.",
+   "ts": "2026-12-14T17:45:44.675638+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil prices matter because they influence fuel costs, inflation, and the cost of doing business across the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "699a64413c2a1056",
-   "impact": 7,
-   "line": "The Reserve Bank of India raised its key lending rate to 6 percent, impacting various business sectors.",
-   "norm": "rbi repo rate hike 6 sectors likely to be hit",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "RBI Repo Rate Hike: 6 Sectors Likely to Be Hit - HDFC Sky",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-06T03:30:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "21a5002a29cf42aa",
-   "impact": 7,
-   "line": "The Reserve Bank of India raised its key lending rate by 0.50 percent to 6 percent.",
-   "norm": "home loan emi calculator what a 50 bps repo rate hike means for your monthly budget",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "Home Loan EMI Calculator: What A 50 Bps Repo Rate Hike Means For Your Monthly Budget - شبكة تواصل الإخبارية",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-06T02:03:57+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ab01195492e86da2",
-   "impact": 5,
-   "line": "Home loan borrowers feel RBI rate hikes faster than fixed deposit investors.",
-   "norm": "fd investors may not benefit as quickly as home loan borrowers after rbi rate hike here s why",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "FD Investors May Not Benefit As Quickly As Home Loan Borrowers After RBI Rate Hike: Here's Why - شبكة تواصل الإخبارية",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-06T02:01:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "08bb1bbee4e75cad",
-   "impact": 5,
-   "line": "Saudi Arabia has reduced the selling prices for all types of crude oil it exports to Asia.",
-   "norm": "saudi arabia cuts prices for all crude oil grades exported to asia",
-   "official": false,
-   "sentiment": 3,
-   "sources": [
-    "Nation Thailand"
-   ],
-   "title": "Saudi Arabia cuts prices for all crude oil grades exported to Asia - Nation Thailand",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-06T00:13:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "dc280a8e0039000d",
-   "impact": 5,
-   "line": "Upcoming US central bank decisions, foreign money movement, and oil prices will shape Indian stock markets this week.",
-   "norm": "fed policy decision fpi flows crude oil prices to guide markets this week",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Fed policy decision, FPI flows, crude oil prices to guide markets this week - Business Standard",
-   "topic": "market guiding factors",
-   "ts": "2026-12-06T09:27:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10025,6 +9965,146 @@
    "ts": "2026-12-14T15:58:24+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8a1efc69f6a053d2",
+   "impact": 5,
+   "line": "The Reserve Bank of India has proposed a 50 lakh rupee threshold to classify wilful loan defaults.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3FlSGZoQmVBTktmQTNzaXYzeTdmZUUza3lJNFp4RlJPQ0dJYnRscWd1VUVueTE4MWJzYlIxVmpFN05WTFpPLVhnWVhEbk1OOUNSUmc2NTFOR3hUUU5MUVFnWjN1YXR1SngzODNPMnVmckxMVTB4UXNfNl9kTWFEc2otTm9sX1R5NFB5dWhUbmZpVXdveUI0YTZXQ21ZNlJZekxudl9xU2F6bkd1RUZLdg?oc=5",
+   "norm": "rbi proposes 50 lakh threshold for classifying wilful loan defaults",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Clearer rules on wilful defaults help lenders manage bad loans better.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "State-owned lenders often face higher default issues and benefit from strict classification rules.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Inshorts"
+   ],
+   "title": "RBI proposes ₹50 lakh threshold for classifying wilful loan defaults - Inshorts",
+   "topic": "RBI loan default threshold",
+   "ts": "2026-12-14T16:02:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d1eb1618f366ca5c",
+   "impact": 5,
+   "line": "Global oil prices dropped close to a four-month low because there is too much oil supply.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Y3RVOGdCX2NleFZUaWR5eGhiWDhFelhxTE9qZ0ZJaFlpTHVwVkdUMVd3bURhNjJqZVJkb1ZQNE11NHRqampMVy1kQmRqVmVTYUdHZFNKcG1sMzg5Vm9rcVRGVmI?oc=5",
+   "norm": "oil prices near 4 month low as glut concerns outweigh hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact the realization values for oil producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper oil can ease input cost pressures and support transport economics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Transport Topics"
+   ],
+   "title": "Oil prices near 4-month low as glut concerns outweigh Hormuz - Transport Topics",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:08:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0dc6ea92f55d6f95",
+   "impact": 4,
+   "line": "A US central bank official stated that borrowing costs need to go higher.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1AtU3dYVTN2anc4X1I2cnpuTF83Q2hUVnZHaU9LdXZmSWJHd2RfbmltaGJBQUNMU19DcThDZGd3WW5wNmRnYmE2dTVialc0VGFLZjJOc0VUbnVhNVRQQVVGUzVFS0gxMEpEenZjamJLaTREdHRmRmJLUHRIOXNTZGx5VURERS1oc3hySm5ELVRrM29DbjdyY2hnVGNveWpZeUJzeXRFdlZOSDQ?oc=5",
+   "norm": "fed s musalem says interest rates need to rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten financial conditions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Newsmax"
+   ],
+   "title": "Fed's Musalem Says Interest Rates Need to Rise - Newsmax",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T14:59:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b97822b55a5fc783",
+   "impact": 3,
+   "line": "Nigeria maintained its crude oil production quota at 1.5 million barrels per day in November.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalgwenkxOHE2V0VfdHVLSEdtOVM4UjA5ZDd6ZkVUQk9sLUNrUlFsNDFjZUlOMU95aUtoT19UNmEyME9kbFZyeklLQ01Yamo4cFR4T2t0ZHU4LWlFWno3bnk2OHZsWGJPTk1oVWVfSlptX3Y3NHloUVJhWWNfNy1xWFpZOXRIRU5pQW5wNzNUUjQ4d290dGlPaA?oc=5",
+   "norm": "nigeria sustains 1 5mbpd opec quota in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady global oil production levels help balance international crude oil supplies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "CNBC Africa"
+   ],
+   "title": "Nigeria sustains 1.5mbpd OPEC quota in November - CNBC Africa",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T15:11:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "214ee6cfbb7d138e",
+   "impact": 5,
+   "line": "Brent crude prices are reacting to rising stockpiles and safety concerns in the Hormuz region.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLVFUdDc3VjA1d3hFQ0RWNGgtTjBNOW1oWkVZbFpuY09hdHFnM2t0VW1uS1E3WExfbjVFeVc4QzJDTnkyLXI1dFUtWDR5bVl3NklvUUM1WXNxX1lmc1puMGJEeW9Wc0Y3Wi1ka3drTkg5ZHpuM1VwSFpZZzJ4dDNMSXQtRUktdGZl?oc=5",
+   "norm": "brent crude wrestles with inventory rise and hormuz security situation can supply risks limit downside",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements affect energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude wrestles with inventory rise and Hormuz security situation: Can supply risks limit downside? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T17:27:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10042,10 +10122,10 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "8a1efc69f6a053d2": 1,
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "c3d46d70f47dae94": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10199,20 +10279,6 @@
   }
  ],
  "seen": [
-  "dc47e6e58591cf8e",
-  "2c2ff36f80973992",
-  "3c7aaea50eb6e1bf",
-  "6a26078aec245302",
-  "ab9aaa6f7ba05d67",
-  "30e93a254aef8031",
-  "0c7cc1f5a432167e",
-  "2d4acd9a041003ee",
-  "a51f8313f2a51add",
-  "54a8f0c771fd4cf5",
-  "fa17f5895e082c52",
-  "5520d1020536a524",
-  "1b642709e15b6a13",
-  "e74c84468d9e547c",
   "aab80377a33e15a8",
   "7271eb77694906b6",
   "f54ae0b05a349c44",
@@ -14198,6 +14264,20 @@
   "1a7d2c616164a92a",
   "04a440c6f91d1b17",
   "f2dd8f6fda338243",
-  "e3d2ddef9fa78df5"
+  "e3d2ddef9fa78df5",
+  "97a0d45b6e3d7046",
+  "5bd1e80995a5c3a8",
+  "3d29ee97c3850df9",
+  "fcc88e772f5677b4",
+  "5468ee13dcb3278c",
+  "ca4a09442904b5bb",
+  "bf8cd25b7c712173",
+  "470c791898ae8539",
+  "8d01045b5bad591a",
+  "8a1efc69f6a053d2",
+  "d1eb1618f366ca5c",
+  "0dc6ea92f55d6f95",
+  "b97822b55a5fc783",
+  "214ee6cfbb7d138e"
  ]
 }
