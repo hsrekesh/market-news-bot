@@ -79,45 +79,19 @@
    "ts": "2026-12-14T12:31:02.192602+00:00",
    "verdict": "mixed",
    "why": "Markets care because oil prices directly affect manufacturing costs, inflation, and the cost of importing energy into countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeF80YnJpREVXNHUwSEJVLWtwSFZ5R2xId2tvaXVJZFoxXzZpQ2o1cDJ1OUZjaEVXUXliS28xTlF2aEJUR1hkSUNtOWFkdmd5WmxEUFlaenZXX2o4d1NJVlNLVm9palFJOTVhajNQVTUyRmJITlJGNUpBWG9lQXhCSU5EZU80LVJ0YnFzR1l3aUYxXzVXaUZQU253RnNIV3ZERUJPUDVnd2FoSEZfcW82ODBybnZFbVRQM3YzYU9ZQULSAcYBQVVfeXFMTjEzc2pCd3JlRm95ZV9oSmtIQU8tTHlXUjY1Q3dBN3poajladEJvUUFRclI3dlREV2ZmbG9VLVB1bC1WRFlMM3pmcnh1aXdxM09wdVFIb0ZwQmVoV3NtaU5ycVFnd2tRNnJFLXlrMGd2c2VmbmVfMXQ2U2ZJNEhhSHRTNHJtZ25VU3V5SFJaWkVpeEpySEVfMVJrWE9DX3A3S3E0RmJzQ0F5cmdQeW9OaVFPczNfNWRkVTE5Mjc3dHcwNHdVYW5B?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Firstpost)",
+   "title": "Prime Minister Modi discusses potential trade deals and China tariffs at the G20 summit.",
+   "ts": "2026-12-14T12:45:44.383955+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in international trade rules and tariffs can alter export opportunities for Indian companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "cffdd81d4caca5f4",
-   "impact": 3,
-   "line": "Several Indian states successfully raised money by auctioning government securities through the Reserve Bank of India.",
-   "norm": "state government securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "State Government Securities - Full Auction Result",
-   "topic": "State Government Borrowings",
-   "ts": "2026-12-01T11:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c46b0d004485d218",
-   "impact": 4,
-   "line": "State governments raised over 20,000 crore rupees by selling bonds to the market.",
-   "norm": "result of yield price based auction of state government securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "topic": "State government loans",
-   "ts": "2026-12-01T09:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9700,6 +9674,52 @@
    "ts": "2026-12-14T06:58:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "40e2504d77dfc173",
+   "impact": 5,
+   "line": "Prime Minister Modi discusses potential trade deals and China tariffs at the G20 summit.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeF80YnJpREVXNHUwSEJVLWtwSFZ5R2xId2tvaXVJZFoxXzZpQ2o1cDJ1OUZjaEVXUXliS28xTlF2aEJUR1hkSUNtOWFkdmd5WmxEUFlaenZXX2o4d1NJVlNLVm9palFJOTVhajNQVTUyRmJITlJGNUpBWG9lQXhCSU5EZU80LVJ0YnFzR1l3aUYxXzVXaUZQU253RnNIV3ZERUJPUDVnd2FoSEZfcW82ODBybnZFbVRQM3YzYU9ZQULSAcYBQVVfeXFMTjEzc2pCd3JlRm95ZV9oSmtIQU8tTHlXUjY1Q3dBN3poajladEJvUUFRclI3dlREV2ZmbG9VLVB1bC1WRFlMM3pmcnh1aXdxM09wdVFIb0ZwQmVoV3NtaU5ycVFnd2tRNnJFLXlrMGd2c2VmbmVfMXQ2U2ZJNEhhSHRTNHJtZ25VU3V5SFJaWkVpeEpySEVfMVJrWE9DX3A3S3E0RmJzQ0F5cmdQeW9OaVFPczNfNWRkVTE5Mjc3dHcwNHdVYW5B?oc=5",
+   "norm": "modi at g20 as trade deal nears can india gain from trump s china tariffs",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Firstpost"
+   ],
+   "title": "Modi at G20: As trade deal nears, can India gain from Trump’s China tariffs? - Firstpost",
+   "topic": "India US trade",
+   "ts": "2026-12-14T10:09:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "30dffb453edd6c90",
+   "impact": 3,
+   "line": "Nigeria met its oil production quota for the seventh straight month in November.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEVXOElJbml0YU50aVhIUnpsSWNiWWN4bmRUcDNRd3dSTnNNVm5kU0pZQ3Y2ejU0emdWdVpOamU5UE9Hdlh3MU92eUw3elZSZF90ZEVWdXlfUlItbmsxclJYM3VCRDJNSEtCMjFvOUxCU3g0eHRDWVhiZUo5TmNOVDBLZ2JxY2d4S0ZfZUh3U1RyMU1pczhJdnctNmk?oc=5",
+   "norm": "nigeria met opec quota for 7th consecutive month in november says nuprc",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady global crude oil supplies help stabilize energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TheCable"
+   ],
+   "title": "Nigeria met OPEC quota for 7th consecutive month in November, says NUPRC - TheCable",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T12:21:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -9850,28 +9870,6 @@
   }
  ],
  "seen": [
-  "37b7af02c5a6dd07",
-  "3041cd07aa052ebb",
-  "b8378c270ef065ec",
-  "d479adaa950804ab",
-  "b3a9f9e6a73a24ce",
-  "6b6bcadf7d3e942e",
-  "32b3bb3b83a095b8",
-  "b27e07cc2fd05bb9",
-  "3716523d77e85d74",
-  "5f5f9428ca8c1848",
-  "58485dee4b7db42c",
-  "8c499c5b9735fd49",
-  "bcd32a66c4e2a20a",
-  "8b6464e6d2501bcc",
-  "0137cd6dfefce842",
-  "e0aa7af4aa16fa1f",
-  "77e5118764b334d7",
-  "a3d5729fd0896549",
-  "4b23e97bf36fac4d",
-  "8fffff5eb5420dfc",
-  "e6d841bde7fd3066",
-  "7e4f655a49c85e32",
   "5df15407fe33e860",
   "58ff28ee0f8c57d0",
   "cf9a30833053cdd1",
@@ -13849,6 +13847,28 @@
   "4138ab4b49117019",
   "da7485c51d74dac1",
   "37ac2f626bcf68f1",
-  "9b70819e57f809ad"
+  "9b70819e57f809ad",
+  "d38476017340412d",
+  "721f3300d848e002",
+  "65cfd774d2630a3d",
+  "64a7b93fdf46ab95",
+  "b58b05359759f36d",
+  "5b680be5a001a6dd",
+  "062138bf9cb521ce",
+  "9cbe085f06794d2b",
+  "8e341eeccff6e8e8",
+  "d74dfd625a0f9138",
+  "64156e8bb742ccff",
+  "f5f0eed6423dc854",
+  "f48530826c5ea694",
+  "36565b41673bcc94",
+  "a0ed20f19f9fdd55",
+  "7924a9f77fb45cd9",
+  "1f72a3beb3d02caf",
+  "40e2504d77dfc173",
+  "436a5feb8e2491fd",
+  "6db2f8512e9823f1",
+  "30dffb453edd6c90",
+  "c5f9bdb788ba15f0"
  ]
 }
