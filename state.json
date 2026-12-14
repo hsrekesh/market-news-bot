@@ -299,27 +299,19 @@
    "ts": "2026-12-14T19:15:44.610446+00:00",
    "verdict": "negative",
    "why": "Markets care because the Strait of Hormuz is a vital chokepoint for global oil shipments, and any threat to supply pushes up energy costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFMxaHhTU0xyWVVtOUlnNG53SG85VXNLajJHOWFYdmxfUlVRRzk4MTJ2eTNTdnVDM1ZLYjl6djVwcmlqOXNwOGdiU0k?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Norada Real Estate Investments)",
+   "title": "The US Federal Reserve raised its benchmark interest rate to a range of 4% to 4.25% following a December hike.",
+   "ts": "2026-12-14T19:31:01.044374+00:00",
+   "verdict": "mixed",
+   "why": "Global markets and the Indian economy watch US interest rates because they influence how foreign money moves across the world and affect currency exchange rates."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ad41b7e8846ab6e2",
-   "impact": 3,
-   "line": "The Reserve Bank of India released data on daily money market operations and bank liquidity for December 7, 2026.",
-   "norm": "money market operations as on december 07 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Money Market Operations as on December 07, 2026",
-   "topic": "RBI money market",
-   "ts": "2026-12-08T03:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10415,6 +10407,32 @@
    "ts": "2026-12-14T19:02:36+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "05de7dd2642db23b",
+   "impact": 6,
+   "line": "The US Federal Reserve raised its benchmark interest rate to a range of 4% to 4.25% following a December hike.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFMxaHhTU0xyWVVtOUlnNG53SG85VXNLajJHOWFYdmxfUlVRRzk4MTJ2eTNTdnVDM1ZLYjl6djVwcmlqOXNwOGdiU0k?oc=5",
+   "norm": "federal reserve interest rates now at 4 4 25 after the december hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate shifts can influence borrowing costs and foreign capital flows for financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Norada Real Estate Investments"
+   ],
+   "title": "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-14T19:23:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10432,6 +10450,7 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8cf0f20885fa839c": 1,
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10588,19 +10607,6 @@
   }
  ],
  "seen": [
-  "25ab912405c2f114",
-  "931bda1c64e52915",
-  "5840196058595cb6",
-  "3ee32a3d3f6ea17a",
-  "60b3f668dd5c62f3",
-  "64ca1299a8e4969e",
-  "74cab8dd356eab7e",
-  "076c3f3644a2314f",
-  "8e01ba1c37d34c7e",
-  "5a5e9f7ad40d9e6c",
-  "519045c127980c35",
-  "5b1faa66f9116d1d",
-  "e1bd0583062f3f03",
   "33a1632a3940836a",
   "3d6cdd2151eb8c4e",
   "48c9b1835cf71634",
@@ -14587,6 +14593,19 @@
   "9a9001f892552112",
   "2a23c05e551f16d9",
   "9339dc1786757368",
-  "f4d9c7c04c323151"
+  "f4d9c7c04c323151",
+  "3203724d5e7f35ac",
+  "f3878c86a7484e02",
+  "22d817e0686d1223",
+  "94beca64cff13692",
+  "4a223632ef6170ce",
+  "bd8d39f7e6987b85",
+  "ad9a5be49e460980",
+  "16ffbe4aa046b821",
+  "a8c5ee64b43102db",
+  "05de7dd2642db23b",
+  "0774cfb647e91cde",
+  "1fcad348aae77b41",
+  "cd83ce558fd4bebe"
  ]
 }
