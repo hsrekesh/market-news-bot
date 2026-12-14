@@ -109,6 +109,26 @@
    "ts": "2026-12-14T03:15:42.242840+00:00",
    "verdict": "positive",
    "why": "Markets care about trade deals because they can open up new business opportunities and improve economic ties between countries."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "Indian stock markets are expected to open higher with attention on crude oil prices and inflation data.",
+   "ts": "2026-12-14T03:30:59.560393+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil prices and inflation because they dictate business costs and interest rate decisions by the central bank."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblI5TXYtMFExeDZUSko1b3FzTV90UlpKNVdjSGZheGdMMXZoOGFRa0Vtck14eTVHenNOSU0zSU1MNlk2MGJyU29iaG5wMHE5UlI2M2hvVDItdkhZQUhJWDRBblU3SkNickxjVGQ3clN0OHR2OEdUb25GZ3NJcklYUkVzeGtPRHFvOTh5cUNJcFlyOW94d3RqQ9IBpgFBVV95cUxOYk5OOGNLbTZnNFdUd2VySEk1RHVHbmx4dHNMZUZMWHRqQkszOVRxcmxoTUtKZ0VFUno0NUZJekRVQmhqUUE2RG9lVFBQU3VQVkZMYkxPR29rcUNxMFdVVVJDa1RWUEoyZWxteHY2U2pBR1JnT2E5WlByaTNfcklYNEoxY2hWSWJ1UVRxVU1YUklQTm9ROWRDdXBzcWVtVnVPY1lMVTB3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The New Indian Express)",
+   "title": "Local Indian investment funds have surpassed foreign portfolio investors in backing new share sales as anchor investors.",
+   "ts": "2026-12-14T03:30:59.560393+00:00",
+   "verdict": "positive",
+   "why": "Markets care because it shows local money is driving the stock market's new share sales, reducing dependence on foreign funds that can leave quickly."
   }
  ],
  "events": [
@@ -7657,6 +7677,111 @@
    "ts": "2026-12-14T00:36:14+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "a7fd39d0b5680209",
+   "impact": 4,
+   "line": "The Reserve Bank of India released data on money market operations and liquidity conditions as of December 11, 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
+   "norm": "money market operations as on december 11 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Liquidity absorption and short-term rates reflect daily funding conditions for commercial banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Money Market Operations as on December 11, 2026",
+   "topic": "RBI money market",
+   "ts": "2026-12-14T03:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "02d21325b6e98c00",
+   "impact": 5,
+   "line": "Indian stock markets are expected to open higher with attention on crude oil prices and inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5",
+   "norm": "indian shares set for positive start focus on crude oil prices inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are a major focus for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Reuters",
+    "marketscreener.com"
+   ],
+   "title": "Indian shares set for positive start; focus on crude oil prices, inflation data - Reuters",
+   "topic": "Indian market opening",
+   "ts": "2026-12-14T03:19:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "abcaa208aaa53c44",
+   "impact": 3,
+   "line": "The stock market is expected to open on a positive note today.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbV92a2N4YXh1Zlh5am5xRzVWVjBhemdmMXJIazVpQ25vY0ZXTG9sVWJlNzRqYXRQSldDV2JOWTc4eHktcHhTZmtNX096WGRVYXFXV3AzcXdwc0pTRVFfVmZjYmdwLThIQmp6YmZxNUlSOUE2THZTZ29YWDdaMzJqQkd0bWVBa05zVW1EOEpkZWotckh1YWZjbTh1S21VanJUeUpCRWU0eHZKTUtDRWpsSnpiYWRpMWZ5OVcyOGlGZWVFVmo1Wl95NVoyN0hWQ1dFZjh6VzlkRmtwaFNnRk05emNIbDBSOWYxbjZr?oc=5",
+   "norm": "pre market update gift nifty signals positive start for indian markets crude oil g20 summit in focus today",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are in focus today.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Pre-Market Update: GIFT Nifty Signals Positive Start for Indian Markets: Crude Oil, G20 Summit in Focus Today - Dalal Street Investment Journal",
+   "topic": "Pre-Market Update",
+   "ts": "2026-12-14T02:11:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ec9fceb0e1b67801",
+   "impact": 5,
+   "line": "Local Indian investment funds have surpassed foreign portfolio investors in backing new share sales as anchor investors.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblI5TXYtMFExeDZUSko1b3FzTV90UlpKNVdjSGZheGdMMXZoOGFRa0Vtck14eTVHenNOSU0zSU1MNlk2MGJyU29iaG5wMHE5UlI2M2hvVDItdkhZQUhJWDRBblU3SkNickxjVGQ3clN0OHR2OEdUb25GZ3NJcklYUkVzeGtPRHFvOTh5cUNJcFlyOW94d3RqQ9IBpgFBVV95cUxOYk5OOGNLbTZnNFdUd2VySEk1RHVHbmx4dHNMZUZMWHRqQkszOVRxcmxoTUtKZ0VFUno0NUZJekRVQmhqUUE2RG9lVFBQU3VQVkZMYkxPR29rcUNxMFdVVVJDa1RWUEoyZWxteHY2U2pBR1JnT2E5WlByaTNfcklYNEoxY2hWSWJ1UVRxVU1YUklQTm9ROWRDdXBzcWVtVnVPY1lMVTB3?oc=5",
+   "norm": "domestic funds beat fpis as ipo anchors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Increased capital market activity benefits financial institutions handling public offers.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The New Indian Express"
+   ],
+   "title": "Domestic funds beat FPIs as IPO anchors - The New Indian Express",
+   "topic": "IPO anchor investors",
+   "ts": "2026-12-14T03:24:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -7766,29 +7891,6 @@
   }
  ],
  "seen": [
-  "4c512b88c86f422f",
-  "6865b275e1ca0495",
-  "afc9d4dd7662ad7a",
-  "8c4646941fad04a9",
-  "b8c823020aac29f5",
-  "e7f952f6517b2241",
-  "4e5428c204c23ca0",
-  "73966e65dd607435",
-  "fffb41b716f4b1bf",
-  "4d981df8610a1c43",
-  "b363b48a910b1c10",
-  "c6cfb6e635be62a4",
-  "315ab42ce5298248",
-  "f84b89a16a9b6f3d",
-  "961b148ae91c97f7",
-  "27448e13b32d863e",
-  "95256abba76c9065",
-  "0772eeb613919cb4",
-  "870dcae2f7e1abcb",
-  "9acbcb81b791a0c5",
-  "3c3b97bb36ff49fd",
-  "878ddcfef4296d9d",
-  "c696062f0c50b205",
   "0aaa887d16c1e4c5",
   "7ca2e5db921887b4",
   "13eb4497fa8c0d21",
@@ -11765,6 +11867,29 @@
   "12ba88e8a592d236",
   "77d20563c4f4c7f5",
   "432de929ace6fab2",
-  "ddeedf8dd332e7dd"
+  "ddeedf8dd332e7dd",
+  "5de0feafb5e655d0",
+  "9be82721f361a794",
+  "48c4fa16a8eecd84",
+  "ab86d7591df25cfc",
+  "17c2542f08a35a96",
+  "eff370f9911e9bd3",
+  "f1d7d6cdfc007b4b",
+  "80bb5fc6e01eb8af",
+  "3075e40b3dc2c78d",
+  "a76502c2afb708d3",
+  "65c753d1d38d9d27",
+  "8a755731e0ea6d54",
+  "3dc9750ccca723d5",
+  "6a1d689edfa2f3eb",
+  "d73017bb90096f8b",
+  "e70c173b91621fe0",
+  "53a9c315f6845b95",
+  "a7fd39d0b5680209",
+  "ff95bd40472af0d2",
+  "02d21325b6e98c00",
+  "d4f132d670785d6a",
+  "abcaa208aaa53c44",
+  "ec9fceb0e1b67801"
  ]
 }
