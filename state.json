@@ -179,45 +179,19 @@
    "ts": "2026-12-14T14:15:46.604186+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil price levels because they influence energy costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEVOQ2YtbFBNY0dkejllMTRhbWg2MnlTSVJxWVZrdzhSc3M5QmZRdkRmVHVQQkYzUzNmTzVGTzFXRWlETDFnN0VpbTJteW1jZFNIUXlxNzRRZWtEbll2NVVja2hweG9iMHJBMVloQjdsc2VVVmswbFE3OTlpRUdSUXFzaUJXNzdmZjlZcXN6VHpDaVJYVHRWUG82T1d4T3ZIVWhCMm5xWEtBSHQ1R0p0QTR6cWJOUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Report.az)",
+   "title": "OPEC reduced its global oil demand growth prediction for the year 2026.",
+   "ts": "2026-12-14T14:31:07.507829+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in global oil demand alter the supply-demand balance, which directly influences international crude prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "65cfd774d2630a3d",
-   "impact": 6,
-   "line": "The Reserve Bank of India has raised its benchmark Bank Rate by 0.50 percent, making it costlier for banks to fall short of mandatory cash reserves.",
-   "norm": "penal interest on shortfall in crr and slr requirements",
-   "official": true,
-   "sentiment": -2,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-   "topic": "RBI bank rate",
-   "ts": "2026-12-04T10:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "e748f2f4666d0a7d",
-   "impact": 4,
-   "line": "The Reserve Bank of India has published its regular surveys on what urban and rural consumers think about the economy and prices.",
-   "norm": "rbi releases the results of forward looking surveys",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI releases the results of Forward Looking Surveys",
-   "topic": "RBI consumer surveys",
-   "ts": "2026-12-04T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9780,7 +9754,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "Argaam"
    ],
    "title": "OPEC Keeps FY27 Global Oil Demand Growth Forecast - marketscreener.com",
    "topic": "Crude oil supply",
@@ -9912,6 +9887,58 @@
    "ts": "2026-12-14T13:56:49+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7e788cfc927330e6",
+   "impact": 4,
+   "line": "Saudi Arabia reduced its crude oil production in November.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHVxcnI3dy1rdTJsWVZVekc0b241LVNYWWhVMERTMGNGbWRVSW1iYUdiSjlHSjUzMUM5MVNWY1JtNkVYck9yWjJQaE5tMmxkTkd0Y0FiVkc0YjF4cmRSVW5HUHVxSXRkS2NYT1dJSWNJN2RTcUxva1liN0dxRnhoZzJJNkVwYVdzUDUwakxYMFl1X011QlMxWVktN3VJdHdENTNJX1dWa2l3Vm1rTXFfcktpd0IzZWc?oc=5",
+   "norm": "opec saudi arabia monthly crude oil production down in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower production impacts global crude oil supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "OPEC: Saudi Arabia Monthly Crude Oil Production Down in November - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:20:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3c4a2530e5963d98",
+   "impact": 5,
+   "line": "OPEC reduced its global oil demand growth prediction for the year 2026.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEVOQ2YtbFBNY0dkejllMTRhbWg2MnlTSVJxWVZrdzhSc3M5QmZRdkRmVHVQQkYzUzNmTzVGTzFXRWlETDFnN0VpbTJteW1jZFNIUXlxNzRRZWtEbll2NVVja2hweG9iMHJBMVloQjdsc2VVVmswbFE3OTlpRUdSUXFzaUJXNzdmZjlZcXN6VHpDaVJYVHRWUG82T1d4T3ZIVWhCMm5xWEtBSHQ1R0p0QTR6cWJOUQ?oc=5",
+   "norm": "opec lowers its forecast for global oil demand growth in 2026 to 105 6m barrels per day",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower demand growth forecasts can pressure crude oil prices and energy company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Report.az"
+   ],
+   "title": "OPEC lowers its forecast for global oil demand growth in 2026 to 105.6M barrels per day - Report.az",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-14T13:54:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -9922,7 +9949,6 @@
  "last_risk_check": "2026-12-14T14:01:20.506453+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
-  "1560253f784ac789": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "51fe4f27c648e85e": 1,
@@ -9931,6 +9957,8 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "96b3253f690a1aee": 1,
+  "a6c2fa8ebd55775f": 1,
+  "ac649e20e7f13197": 1,
   "aecf6819c7c2ce12": 1,
   "ee73408efaa7668b": 1
  },
@@ -10073,26 +10101,6 @@
   }
  ],
  "seen": [
-  "bee7bd0e22849c2b",
-  "70f1e30670f47be1",
-  "bd3769cb0cc8f53f",
-  "b66d9e25dacf80b9",
-  "c66441fb89a609d5",
-  "dc99240d28898011",
-  "c634db3226913937",
-  "cb84abb0d94f883b",
-  "a2858221ca053ba2",
-  "87d5167013f4919c",
-  "3070ab7644e2c1fc",
-  "dc16f1d666e69ea1",
-  "8bf7c767f145d817",
-  "8ab1fee5b5d2ec47",
-  "4f1bf0ef2bd44992",
-  "b954b3f90e47c737",
-  "1471dc2bf044c591",
-  "6235f149a9ca2940",
-  "8605ae2c602fae75",
-  "cc32f3e23f5d07c7",
   "62af9078e9d5e4c6",
   "f51b8eefdc4fa51f",
   "5241241f3e94ec8f",
@@ -14072,6 +14080,26 @@
   "41178dc849d774d4",
   "21ffab34d62cb674",
   "7323fb9e4687580f",
-  "e56df289edabdb8d"
+  "e56df289edabdb8d",
+  "1ef7211e4322be2e",
+  "bb91ecc2582eee3e",
+  "74662b50c19fc957",
+  "357aac99ebab159d",
+  "0ad5d0e954ed3e0b",
+  "0e9133e314415a60",
+  "063944160c0ce544",
+  "411c15ac4739f532",
+  "04fcc72871f842e3",
+  "af9c7f8bc538b113",
+  "a16fa7cb7b6b681e",
+  "9eedd7cf99245492",
+  "36b6551c6a8832f3",
+  "75e984d835b06564",
+  "4de89e8d105612b3",
+  "584b97578ed2b3f1",
+  "1560253f784ac789",
+  "7e788cfc927330e6",
+  "3c4a2530e5963d98",
+  "467dc282c8165788"
  ]
 }
