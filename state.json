@@ -29,81 +29,19 @@
    "ts": "2026-12-14T12:01:18.166909+00:00",
    "verdict": "mixed",
    "why": "Markets care because a trade deal with the US can boost exports and improve business for Indian companies selling goods abroad."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWREQkpPZW1acXJHS2Q1RHhwd3o5d201bUNsZDRra1NqNEdQR2E3SHNMSWg4T3dlam9Cd2hpS2NQOVBsWklwU3VFbDlCM0tXQkpGZVlaNW5ieUVCZ0NzQTk3UjlvVnNTTmVCYWYtRlZHRUFqcGFkX0V5bEZ3UEZzbVhhUWRlaUo5bzBvbl91SFI4QkRUZDktSmtZbXVfWC1QRGlaUkR6MGVHNmZ1U2tfOW5ONzRhcU9sYWtDU3hZYmJiQmZ6VHBDV0p1VdIB0gFBVV95cUxNd1FzRG1oVGYxQjNUXzNqdF9TWHJ1M0NPX0JsbWhwbmZDdkhYblBUMm5oakVNMjdPdjhHM3dwS0VWRnVxa1pweE1GRmNxellMam1CeDRnZVptdVlydHo5WF9mZlpzN092U3g1SllUR0Z5czNkUE5adGlWUFpUYV9CTlRoQ1htZUp5Z016LTg2emFKWXhhUXdNcUJORnFfUGNnLU5lRVdGWWxkWmFnVk0yZDk2UHhwOGJXcmJ3X2hJdWREMWlOVmIydzgxUUFMbFpkNFE?oc=5",
+   "sec": "FMCG, Banks",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "Stock markets ended flat as retail inflation rose above 6 percent in November.",
+   "ts": "2026-12-14T12:15:45.105618+00:00",
+   "verdict": "negative",
+   "why": "Markets care because high inflation reduces the chances of interest rate cuts and hurts corporate profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7e20b152b93ef6c1",
-   "impact": 5,
-   "line": "The Reserve Bank of India has issued new guidelines for licensing urban co-operative banks.",
-   "norm": "reserve bank of india urban co operative banks licensing scheduling and regulatory classification guidelines 2026",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-   "topic": "RBI UCB Licensing Guidelines",
-   "ts": "2026-11-30T12:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "af4097e7ad47dd78",
-   "impact": 3,
-   "line": "The merger date for Emirates NBD's Indian branches into RBL Bank has been moved to April 1, 2027.",
-   "norm": "revision of effective date of amalgamation of indian branches of emirates nbd bank p j s c with rbl bank limited",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
-   "topic": "Bank Merger Delay",
-   "ts": "2026-11-30T13:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e4f03a5d6d7c83ec",
-   "impact": 4,
-   "line": "The Reserve Bank of India announced an auction to sell government bonds worth ₹36,000 crore.",
-   "norm": "auction of government of india dated securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of Government of India Dated Securities",
-   "topic": "Government securities auction",
-   "ts": "2026-11-30T12:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "5bca298bb74c63e8",
-   "impact": 4,
-   "line": "India's service exports and imports both grew in October 2026 compared to last year.",
-   "norm": "monthly data on india s international trade in services for the month of october 2026",
-   "official": true,
-   "sentiment": 2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
-   "topic": "Services Trade Data",
-   "ts": "2026-11-30T12:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9581,6 +9519,109 @@
    "ts": "2026-12-14T11:42:37+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c7265a95494cb2d3",
+   "impact": 4,
+   "line": "Market participants support removing certain foreign investor disclosure rules.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGJiSlBsMVVGekxiNFJCeUZuWnBpWm1YX1UxZmpOb0luNDRTclpsZWNwb29vMTF0cDNEQUx6dFJtSGJsaml3UlJOYjJ0VHB0d2gxM1E3OW1JME83Y2d0WjB4SjFfb1lmeXY2NzZVenBPRkpxeVFwT1JzeUZEN2EtRnFZenlJUllEQUNwYjRsV2EwOFdKSldMLTFpNjVxRHI2RWFhcG1wM2Y4MDha0gGyAUFVX3lxTE9TYTZOUDNGMENQWC1NQ2FDMk1DYS02OVVaWnVrMUxOaHdackJZbjdxbTl5b3FjeXp0bkw4anpqWUw4M05LSWp6bTF0bHRreHFHZThrdWxPQ19WVXNUSUtlS1dXSUhHM2VSanFCNkh1ZmlFenNyNXZaYjdoNFJyMy03S3Y4M0YxSG1MTVIzdlZuR2FMaV9iWDI5YTF5d3ZsMzdUaFNXMDA2NWJYNDctZk45cnc?oc=5",
+   "norm": "sebi fpi disclosure norms stakeholders support scrapping",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Simpler rules can increase foreign fund activity through financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Sebi FPI Disclosure Norms: Stakeholders Support Scrapping - Rediff MoneyWiz",
+   "topic": "FPI Disclosure Norms",
+   "ts": "2026-12-14T12:05:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6a37f99d32007b01",
+   "impact": 4,
+   "line": "China's central bank and finance ministry have promised more support for their economy.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbk9nY2tRdGdNczF4RHFiQnBvWDM0d3BRajRTV3NCRHdSc0p3T0h1aWVMVEYwdEJ5Y1BSalJwbzI5azFSdjBvcTVoZ3JjSHlTZE1mZkg4MFhtVk9rT0hUN0RoTHpqdFhtZnpnSG5vX0d4TWVLa0d6bXZmUmpGYWFLU3k2UXpIdw?oc=5",
+   "norm": "ubs pboc reiterates moderately loose monetary policy ministry of finance says support to be stepped up",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "China is a major consumer of metals, and extra economic support can boost demand.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "AAstocks"
+   ],
+   "title": "UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up - AAstocks",
+   "topic": "China economic stimulus",
+   "ts": "2026-12-14T08:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "f5639f7acb21b738",
+   "impact": 3,
+   "line": "Indian stock market indices Sensex and Nifty ended almost flat as investors secured profits before inflation numbers.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeHVkYzB6UnpYeFpoQUtZbmNNMm55X2tibWUzUktEZXptc191OHp3Zk9fN0RDTkJUZlNfNXU3eHdZeVZNRnNaM0dBaGFfT3E2YzNRZWgwM1NMV0FoYzVfSlZNTEk1ZExnaGRwOFctbkc2QnJGWGExSEFiUzFhU3B6WWRaWkJXSi1wNnV0V0xyRFFyN0s0ZjBpZEs2bVFoSTZxbzNsWFBFdXZzaG9zY052YVVncHo3RG5rSVdFcncxRnVtV3k4cXZydUxB0gHPAUFVX3lxTFBoQkRkNDd4RUM2WnY2Wk4zRWcwZGxPUTFiREgxR2U3OWstMG1qeXh6U3JaSGdwMFM3aGhWVm0tNkR5NU1Fbm9pbDFadTBFZGlHQ24yTktDdWpMdGNuN1V4OUNhSDJxUUhYeUZ2Q051am1QM2JQOXZSYjlJaTFNQV9nTWdEbm1NZWtUZ1RjcktiRzNRQjdRczVXR21wZVNuVm0tZUZXcVEyaGwxRFNlWXJTTzRZUmZ1NVRNbGl5cUdZNnRsY0lJX0pJTGRTb2t1MA?oc=5",
+   "norm": "sensex nifty end nearly flat as investors book profits ahead of inflation data",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "Sensex, Nifty end nearly flat as investors book profits ahead of inflation data - Telegraph India",
+   "topic": "market profit booking",
+   "ts": "2026-12-14T11:39:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "68b965814bc9bfbb",
+   "impact": 5,
+   "line": "Stock markets ended flat as retail inflation rose above 6 percent in November.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWREQkpPZW1acXJHS2Q1RHhwd3o5d201bUNsZDRra1NqNEdQR2E3SHNMSWg4T3dlam9Cd2hpS2NQOVBsWklwU3VFbDlCM0tXQkpGZVlaNW5ieUVCZ0NzQTk3UjlvVnNTTmVCYWYtRlZHRUFqcGFkX0V5bEZ3UEZzbVhhUWRlaUo5bzBvbl91SFI4QkRUZDktSmtZbXVfWC1QRGlaUkR6MGVHNmZ1U2tfOW5ONzRhcU9sYWtDU3hZYmJiQmZ6VHBDV0p1VdIB0gFBVV95cUxNd1FzRG1oVGYxQjNUXzNqdF9TWHJ1M0NPX0JsbWhwbmZDdkhYblBUMm5oakVNMjdPdjhHM3dwS0VWRnVxa1pweE1GRmNxellMam1CeDRnZVptdVlydHo5WF9mZlpzN092U3g1SllUR0Z5czNkUE5adGlWUFpUYV9CTlRoQ1htZUp5Z016LTg2emFKWXhhUXdNcUJORnFfUGNnLU5lRVdGWWxkWmFnVk0yZDk2UHhwOGJXcmJ3X2hJdWREMWlOVmIydzgxUUFMbFpkNFE?oc=5",
+   "norm": "sensex nifty end flat as retail inflation rises over 6 in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher inflation increases raw material costs and hits consumer spending.",
+     "sector": "FMCG"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Persistent inflation lowers hopes of immediate loan interest rate cuts.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Sensex, Nifty end flat as retail inflation rises over 6% in November - BusinessLine",
+   "topic": "November retail inflation",
+   "ts": "2026-12-14T11:14:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -9731,28 +9772,6 @@
   }
  ],
  "seen": [
-  "9821393f4ac53e2d",
-  "115b19ee44ab876c",
-  "fc0112a39b79bf15",
-  "b4e892fbeedcb3ae",
-  "aa00ce1c21a9a4ff",
-  "6310e80f5e59ce5c",
-  "b6b057e81ead260d",
-  "2833aac55ee40d3e",
-  "e3d86027597f08d2",
-  "e3090deb889cf5a8",
-  "cab575f2d7fb0fc1",
-  "31747d16a84dcc7b",
-  "c9d50fc8f951394b",
-  "aa97d6229b7291d8",
-  "7490f494be01be75",
-  "87409c377cc49a13",
-  "a09bff826401801c",
-  "4bf00c690067a244",
-  "995bd336624e1cce",
-  "ea9e6581078f80b1",
-  "ac143057483a141d",
-  "ba8803eb89ef5a22",
   "d38476017340412d",
   "721f3300d848e002",
   "65cfd774d2630a3d",
@@ -13730,6 +13749,28 @@
   "c5b2e716b25dfedf",
   "435d2460ba864463",
   "13ba1194e389af21",
-  "7a3f24e00fddf1e5"
+  "7a3f24e00fddf1e5",
+  "58d2d6f22ee40aa1",
+  "bb0514882a02f9d8",
+  "dfc0cba23a6cdff0",
+  "09db82ad75b24a6f",
+  "1781030d784f2134",
+  "345f2b663163752f",
+  "dd96953d872a8096",
+  "064471856a548ea7",
+  "b22d14a0b017f1a9",
+  "dab6ab7dd70994aa",
+  "cfd2be1b190e0785",
+  "cf73d4819209344a",
+  "843e625f5b8a7911",
+  "9020cc62988183f7",
+  "e7de2ff455d545ea",
+  "d885b43ca278f881",
+  "35d44b284c90cb83",
+  "c7265a95494cb2d3",
+  "6a37f99d32007b01",
+  "03fb49087ecfcb75",
+  "f5639f7acb21b738",
+  "68b965814bc9bfbb"
  ]
 }
