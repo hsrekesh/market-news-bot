@@ -9,63 +9,29 @@
    "ts": "2026-12-14T15:31:02.779248+00:00",
    "verdict": "positive",
    "why": "Energy markets closely watch Saudi production because it influences global crude oil supplies and prices, which directly affect India's import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjRhTVJvcmRCNER5R1B2N3dsNDRYVi1BVnFSYmc1NXc5alJONVRQenlIUk1FellvTlYwVmVmNUtOV29kekRDYVJfQ0kwbV9pelVfalNieXdwcVpmWERsSF8wSFZXbG9yQ2JhWnpkVDNuWjdVUFZPTF81LXZvdTZadmNBaktPUDJoWFYyclJSNWhDT2hDR0FJaGE4SXVfNDVtaXRMNjd4QlN3NW9vamxsUnowSQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "OPEC has lowered its oil demand growth forecast for 2026 as Saudi Arabia reduced its oil output.",
+   "ts": "2026-12-14T15:45:50.402582+00:00",
+   "verdict": "mixed",
+   "why": "Changes in oil demand and supply can influence global energy markets and crude oil prices. India imports most of its oil, so global shifts matter for the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVlRVlN5ZGZXTjF5VGJxVFVobUtfWW9UcEpFUHFvbWprQlNQUXZpNjZNaF8zVWtndXg4ZEI0aWRTUkpOUWp5WGIybkROOERJSmcyR2FkT0tYZUJjSExnUTlxUWl6R2hCLWZDLXpKeks5YlFIUGstRVhvb2NNdjdRbzJ3UTNxWE9ZYy1uRUZ3QmwyMU85VGkyblBZTk03MkhMbE4yRmtEaEhFQS1ULUE?oc=5",
+   "sec": "Banks, PSU Banks",
+   "src": "UNCONFIRMED - single source (TaxCorp AI)",
+   "title": "The Reserve Bank of India proposed new rules to make loan interest rate disclosures clearer for borrowers.",
+   "ts": "2026-12-14T15:45:50.402582+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because stricter transparency rules can change how lenders operate and interact with customers, potentially impacting lending practices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7884ecdd70a258d5",
-   "impact": 3,
-   "line": "The Reserve Bank of India has placed strict financial curbs on Nagar Sahakari Bank Ltd due to its weak financial health.",
-   "norm": "directions under section 35 a read with section 56 of the banking regulation act 1949 nagar sahakari bank ltd maharajganj u p",
-   "official": true,
-   "sentiment": -2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
-   "topic": "Co-operative Bank Restrictions",
-   "ts": "2026-12-04T13:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "79c2c5e0868bc129",
-   "impact": 3,
-   "line": "The interest rate for the government's floating rate bonds due in 2031 is set at 7.55% for the next half-year.",
-   "norm": "rate of interest on government of india floating rate bond 2031",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Rate of interest on Government of India Floating Rate Bond 2031",
-   "topic": "Government bond interest",
-   "ts": "2026-12-04T12:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "b5dc8d0081cb43c3",
-   "impact": 3,
-   "line": "The Reserve Bank of India has placed strict curbs on Nirmal Urban Cooperative Bank due to a poor cash position.",
-   "norm": "directions under section 35 a read with section 56 of the banking regulation act 1949 nirmal urban cooperative bank ltd nagpur",
-   "official": true,
-   "sentiment": -2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
-   "topic": "Cooperative Bank Restrictions",
-   "ts": "2026-12-04T12:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9791,10 +9757,98 @@
    "ts": "2026-12-14T15:05:19+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c7ccf900540c7e0d",
+   "impact": 5,
+   "line": "OPEC has lowered its oil demand growth forecast for 2026 as Saudi Arabia reduced its oil output.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjRhTVJvcmRCNER5R1B2N3dsNDRYVi1BVnFSYmc1NXc5alJONVRQenlIUk1FellvTlYwVmVmNUtOV29kekRDYVJfQ0kwbV9pelVfalNieXdwcVpmWERsSF8wSFZXbG9yQ2JhWnpkVDNuWjdVUFZPTF81LXZvdTZadmNBaktPUDJoWFYyclJSNWhDT2hDR0FJaGE4SXVfNDVtaXRMNjd4QlN3NW9vamxsUnowSQ?oc=5",
+   "norm": "oil price today opec cuts 2026 demand growth view as saudi output falls",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower demand growth and falling Saudi output affect oil markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T15:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "aab30f5864f494b5",
+   "impact": 5,
+   "line": "The Reserve Bank of India proposed new rules to make loan interest rate disclosures clearer for borrowers.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVlRVlN5ZGZXTjF5VGJxVFVobUtfWW9UcEpFUHFvbWprQlNQUXZpNjZNaF8zVWtndXg4ZEI0aWRTUkpOUWp5WGIybkROOERJSmcyR2FkT0tYZUJjSExnUTlxUWl6R2hCLWZDLXpKeks5YlFIUGstRVhvb2NNdjdRbzJ3UTNxWE9ZYy1uRUZ3QmwyMU85VGkyblBZTk03MkhMbE4yRmtEaEhFQS1ULUE?oc=5",
+   "norm": "rbi issues nine draft amendment directions on loan interest rate disclosures by regulated entities proposed to take effect from april 1 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New disclosure rules may increase compliance requirements for lenders.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "State-owned lenders will also need to adopt the new interest rate disclosure standards.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TaxCorp AI"
+   ],
+   "title": "RBI Issues Nine Draft Amendment Directions on Loan Interest Rate Disclosures by Regulated Entities, Proposed to Take Effect from April 1, 2027 - TaxCorp AI",
+   "topic": "RBI loan disclosures",
+   "ts": "2026-12-14T14:44:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f80f5a5d2d0c533a",
+   "impact": 3,
+   "line": "Canada will receive tariff preferences over Russia for yellow pea imports under a trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOEdXRlVaY0NKai1hUlhyNXVlQTU1U1JXOU5ZMi1vS0xIYWRRakE0TmNhWmN2TGR2TEh2UU01VEF3SFNKNDJYNDRoN3hYZHRjZmNNY29mdmFuVUt1MXlTeU84dmhqelptU3hfUXBQeW1yMTFETkduZjBVemVzNEg1RE1FUWlHRGVxRnlZVkh5ZXFDbEg1V3MxbXF5MWpWN2F2eENLN0RyaXc0cmJKcV94TURjVXVJQkhZUkw5Y01hNkV4bWV5QnZXUC04Rk5IcVBMWlcyZktUWXI5VDNfRlM3NGVrZEkzaTdoaFF1dVFSUQ?oc=5",
+   "norm": "canada to get tariff preference over russia on yellow pea imports under trade deal says commerce secretary",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in import duties for agricultural commodities like yellow peas can alter raw material costs for food makers.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "Canada to get tariff preference over Russia on yellow pea imports under trade deal, says Commerce Secretary - ANI News",
+   "topic": "Yellow Pea Imports",
+   "ts": "2026-12-14T14:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -9816,10 +9870,8 @@
   "a867d0e6611c1b31": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "c77411f16944e5fa": 1,
-  "deca86a0cd56a9f7": 1,
-  "ee73408efaa7668b": 1,
-  "f80f5a5d2d0c533a": 1
+  "deca86a0cd56a9f7": 2,
+  "ee73408efaa7668b": 1
  },
  "risk_history": [
   {
@@ -9964,35 +10016,6 @@
   }
  ],
  "seen": [
-  "1d31149fcb9c3e4e",
-  "a92b1bf2ff366c1e",
-  "46366657d9e9323f",
-  "1ae13d523fcfe1b5",
-  "2440edfc4e679b74",
-  "1aa5059f3a511fdc",
-  "04a62dce44a00655",
-  "bc3ef2062e587f75",
-  "fdbc3ef938998b68",
-  "2dc0c4d9e824d915",
-  "ec4dedf7fef2e179",
-  "1cba22a401105e5f",
-  "c547fca1d5792e34",
-  "a72fe4745c56852f",
-  "96e802cb75c8bd59",
-  "f2ea131e280353f0",
-  "b87e4587c0c5ed6e",
-  "8bc093bc6bde7e54",
-  "d3d15af580fac7c0",
-  "5eaf216248ae0c60",
-  "c5b6b1c5d3320bf6",
-  "fdddc2f9afd8b67f",
-  "aa21a6cc2eaaf726",
-  "5e8ffa127f039cb0",
-  "a27e2168794e09ba",
-  "1b5f64ddeeb4914d",
-  "18385ce376250c97",
-  "2cf0da7821f11196",
-  "ae16f522bf7f0be9",
   "a9fc94cfe6e04769",
   "27b596804dc1cdd9",
   "4b5ac109b112dd72",
@@ -13963,6 +13986,35 @@
   "39e05a06922da809",
   "7644aa42ea9f10dd",
   "5bb3f6413a365872",
-  "1b86b9e619d9a6f3"
+  "1b86b9e619d9a6f3",
+  "045c419cc5306426",
+  "97e287c7288aa761",
+  "52f426d85433d274",
+  "a1ebf99de4dfe7d6",
+  "18a15e9e378394ee",
+  "4916c14bdea298b5",
+  "6bb921ba88083210",
+  "5f0136acf00e5ed6",
+  "0391d0e8208b4c66",
+  "d184791629e14344",
+  "2c909a291bbb4f2f",
+  "6da94a49c0abfc35",
+  "a67872ab1654f660",
+  "b4abc15d39f5ee2e",
+  "575f5529ada332fe",
+  "6145e79ed14bdb14",
+  "1be7429fa6a57a00",
+  "3f4acae5158c2801",
+  "40cdfd2c0d1022cd",
+  "dbefffcaa1e941f4",
+  "3cac881f8a614d45",
+  "07dd4ca63dcd61cc",
+  "7103f542755100e2",
+  "12a3cb15b02f5a35",
+  "c7ccf900540c7e0d",
+  "aab30f5864f494b5",
+  "335bddd6bf634994",
+  "c77411f16944e5fa",
+  "f80f5a5d2d0c533a"
  ]
 }
