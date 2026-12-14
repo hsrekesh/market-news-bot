@@ -11,5 +11,515 @@
    "weights": {}
   }
  ],
- "last_heartbeat": "2026-12-13"
+ "last_heartbeat": "2026-12-13",
+ "regime": {
+  "mode": "uptrend",
+  "since": "2026-12-14",
+  "candidate": null,
+  "count": 0,
+  "history": [],
+  "last": {
+   "nifty": 25921.8,
+   "ma50": 24188.07,
+   "ma200": 24008.15,
+   "above50": true,
+   "above200": true,
+   "ma50_rising": true,
+   "swing5": 0.55,
+   "vix": 14.85,
+   "vix_5d_chg": -1.39,
+   "breadth": 88
+  }
+ },
+ "watchlist": [
+  "AXISBANK.NS",
+  "ADANIENT.NS",
+  "BAJAJ-AUTO.NS",
+  "NTPC.NS",
+  "INFY.NS",
+  "APOLLOHOSP.NS",
+  "ICICIBANK.NS",
+  "M&M.NS",
+  "EICHERMOT.NS",
+  "BAJFINANCE.NS",
+  "HDFCLIFE.NS",
+  "HDFCBANK.NS",
+  "LT.NS",
+  "ITC.NS",
+  "TECHM.NS"
+ ],
+ "last_morning": "2026-12-14",
+ "fund_cache": {
+  "AXISBANK.NS": {
+   "ts": 1797218195.446176,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 12.0,
+      "from": "/financials[0]/stockFinancialMap/CAS[16]/period Length "
+     },
+     "pb": {
+      "value": 2.79,
+      "from": "/financials[0]/stockFinancialMap/BAL[19]/Deferred Income Tax "
+     }
+    },
+    "companyName": "AXIS Bank Ltd",
+    "industry": "Regional Banks",
+    "percentChange": "2.82",
+    "yearHigh": "1470.20",
+    "yearLow": "1150.50",
+    "news": [
+     {
+      "title": "PB Fintech leads slump in insurance stocks on IRDAI's fee cap plan",
+      "link": "/market/stock-market-news/pb-fintech-leads-slump-in-insurance-stocks-on-irdais-fee-cap-plan-11790228201934.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Fewer jobs in the market? Some of India's top companies are hiring less",
+      "link": "/news/fewer-jobs-in-the-market-some-of-indias-top-companies-are-hiring-less-11785647201413.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 7.86,
+    "promoter_pct_change": -0.29
+   }
+  },
+  "ADANIENT.NS": {
+   "ts": 1797218200.5207043,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 2.05,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 2.05,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 7.55,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 9.65,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 1.2,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 20.51,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -36.2,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.05,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.03,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Adani Enterprises",
+    "industry": "Coal",
+    "percentChange": "-1.18",
+    "yearHigh": "3245.00",
+    "yearLow": "1753.45",
+    "news": [
+     {
+      "title": "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here",
+      "link": "/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best Gautam Adani stock to buy: Adani Green Energy, Adani Power to Adani Ports — which is better? Experts' views, target",
+      "link": "/market/stock-market-news/best-gautam-adani-stock-to-buy-adani-green-energy-adani-power-to-adani-ports-which-is-better-experts-views-target-11796112289063.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Latest Accor deal takes up to 4,200 rooms in 17 hotels under Adani hospitality belt",
+      "link": "/companies/news/adani-realty-accor-jaypee-hotels-management-deal-11796096009102.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "QIPs, preferential issues gain pace as valuations improve, promoters step up",
+      "link": "/market/qips-preferential-issues-gain-pace-as-valuations-improve-promoters-step-up-11795589941262.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "BSE, Eternal, Titan, SBI among 18 Nifty 50 stocks that rallied 10–43% in 2026; what's driving gains?",
+      "link": "/market/stock-market-news/bse-eternal-titan-sbi-among-18-nifty-50-stocks-that-rallied-10-43-in-2026-whats-driving-gains-11795607425766.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Tata Steel, Lenskart, Adani Enterprises, PhysicsWallah, Hindalco, ABB, and 9 others in focus",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-tata-steel-lenskart-adani-enterprises-physicswallah-hindalco-abb-and-9-others-in-focus-11795571323811.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Jensen Huang is NVIDIA CEO again! What does it mean for Indian IT and tech shares? Experts explain, pick 5 stocks to buy",
+      "link": "/market/stock-market-news/jensen-huang-is-nvidia-ceo-again-what-does-it-mean-for-indian-it-and-tech-shares-experts-explain-pick-5-stocks-to-buy-11795448522093.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Adani Airports chases fast-growing non-aero revenues with latest $300-mn fund raise",
+      "link": "/companies/news/india-adani-airports-raises-300-million-to-boost-non-aero-revenues-11795444352750.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 71.97,
+    "promoter_pct_change": -2.7
+   }
+  },
+  "BAJAJ-AUTO.NS": {
+   "ts": 1797218205.2457945,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 21.7,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 21.7,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 36.89,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 16.82,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.72,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 17.84,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 57.21,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.47,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.76,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Bajaj Auto",
+    "industry": "Recreational Products",
+    "percentChange": "1.68",
+    "yearHigh": "12470.00",
+    "yearLow": "8624.90",
+    "news": [
+     {
+      "title": "Eternal becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto; shares hit 52-week high  | Buy, sell or hold?",
+      "link": "/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "New Bajaj Pulsar NS125 could get TFT display, USD forks and rear disc brake: What to expect",
+      "link": "/auto-news/new-bajaj-pulsar-ns125-could-get-tft-display-usd-forks-and-rear-disc-brake-what-to-expect-11796799952935.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Can Gen-next at TVS, Bajaj and JK Tyre drive the family legacy forward?",
+      "link": "/auto-news/can-gen-next-at-tvs-bajaj-and-jk-tyre-drive-the-family-legacy-forward-11796723208094.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
+      "link": "/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Bajaj Dominar 400 gets TFT display and USB Type-C port in India; check new price",
+      "link": "/auto-news/bajaj-dominar-400-gets-tft-display-and-usb-type-c-port-in-india-check-new-price-11796275112184.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Nervous November for auto sales. Soft demand for PVs, two-wheelers is a worry",
+      "link": "/market/mark-to-market/november-auto-sales-soft-demand-pvs-two-wheelers-worry-11796267869711.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "BSE, Eternal, Titan, SBI among 18 Nifty 50 stocks that rallied 10–43% in 2026; what's driving gains?",
+      "link": "/market/stock-market-news/bse-eternal-titan-sbi-among-18-nifty-50-stocks-that-rallied-10-43-in-2026-whats-driving-gains-11795607425766.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best adventure touring bikes under  <span class='webrupee'>₹</span>5 lakh: Himalayan 450, KTM 390 Adventure and more",
+      "link": "/auto-news/best-adventure-touring-bikes-under-rs-5-lakh-himalayan-450-ktm-390-adventure-and-more-11795514800721.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 55.95,
+    "promoter_pct_change": 0.96
+   }
+  },
+  "NTPC.NS": {
+   "ts": 1797218210.0745943,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 12.0,
+      "from": "/financials[0]/stockFinancialMap/CAS[16]/period Length "
+     },
+     "pb": {
+      "value": 0.0,
+      "from": "/financials[0]/stockFinancialMap/BAL[39]/period Length "
+     },
+     "roe": {
+      "value": 14.66,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 16.02,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 1.31,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 10.93,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 25.19,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 2.95,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 0.82,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "NTPC",
+    "industry": "Electric Utilities",
+    "percentChange": "0.32",
+    "yearHigh": "414.40",
+    "yearLow": "292.20",
+    "news": [
+     {
+      "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
+      "link": "/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Who is Gurdeep Singh? NTPC’s longest-serving CMD’s tenure ends on 31 January 2027; who may succeed him?",
+      "link": "/companies/people/who-is-gurdeep-singh-ntpc-s-longest-serving-cmd-s-tenure-ends-on-january-31-2027-who-may-succeed-him-11796879910329.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Power Grid, Coal India, SAIL, Mphasis, Zydus Lifesciences, HFCL and 5 others in focus",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-power-grid-coal-india-sail-mphasis-zydus-lifesciences-hfcl-and-5-others-in-focus-11796868192179.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "NTPC ties up with South Africa's Eskom Holdings for energy cooperation",
+      "link": "/companies/news/ntpc-ties-up-with-south-africas-eskom-holdings-for-energy-cooperation-11796228803921.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
+      "link": "/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
+      "link": "/market/stock-market-news/msci-rejig-alert-adani-green-coforge-groww-ntpc-lic-among-stocks-to-see-action-on-monday-november-30-check-list-11795928001522.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Of 30 Sensex stocks, 22 closed in the red - These 8 shares defied stock market crash | Full list of 22 red and 8 green",
+      "link": "/market/stock-market-news/of-30-sensex-stocks-22-closed-in-the-red-these-8-shares-defied-stock-market-crash-full-list-of-22-red-and-8-green-11795496983398.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 51.1,
+    "promoter_pct_change": 0.0
+   }
+  },
+  "INFY.NS": {
+   "ts": 1797218215.0087333,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 7.66,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 7.66,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 30.38,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 16.5,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.09,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 12.2,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 11.57,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 4.15,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.98,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Infosys",
+    "industry": "Software & Programming",
+    "percentChange": "-1.63",
+    "yearHigh": "1727.85",
+    "yearLow": "980.30",
+    "news": [
+     {
+      "title": "‘Kumbh-like frenzy’ in markets, but earnings growth could keep returns afloat: Raamdeo Agrawal",
+      "link": "/market/stock-market-news/kumbhlike-frenzy-in-markets-but-earnings-growth-could-keep-returns-afloat-raamdeo-agrawal-11796812437179.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+      "link": "/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Three stocks that meet some of Benjamin Graham’s value investing criteria",
+      "link": "/market/stock-market-news/three-stocks-that-meet-some-of-benjamin-graham-s-value-investing-criteria-11796651453153.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+      "link": "/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
+      "link": "/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mint TOTM: India IT stocks get a quantum boost amid AI scare",
+      "link": "/newsletters/top-of-the-morning/mint-totm-india-it-stocks-get-a-quantum-boost-amid-ai-scare-11796657282718.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India's IT services firms sniff Y2K redux amid cybersecurity worries",
+      "link": "/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "James Bond's second battle: Business leaders face a new battle too when they have to fill the shoes of a legend",
+      "link": "/opinion/online-views/business-leaders-face-a-second-battle-like-robert-pattinson-as-james-bond-replace-a-legend-11796378917750.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 13.9,
+    "promoter_pct_change": -0.62
+   }
+  }
+ },
+ "indianapi_usage": {
+  "month": "2026-12",
+  "used": 5,
+  "today": "2026-12-14",
+  "today_used": 5
+ },
+ "plans": [],
+ "card_log": [
+  {
+   "sym": "AXISBANK.NS",
+   "name": "Axis Bank",
+   "date": "2026-12-11",
+   "close": 1467.5,
+   "overall": 85,
+   "tech": 85,
+   "sent": null,
+   "fund": null,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ADANIENT.NS",
+   "name": "Adani Enterprises",
+   "date": "2026-12-11",
+   "close": 2475.39990234375,
+   "overall": 13,
+   "tech": 0,
+   "sent": null,
+   "fund": 33,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BAJAJ-AUTO.NS",
+   "name": "Bajaj Auto",
+   "date": "2026-12-11",
+   "close": 10450.0,
+   "overall": 75,
+   "tech": 59,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "NTPC.NS",
+   "name": "NTPC",
+   "date": "2026-12-11",
+   "close": 318.20001220703125,
+   "overall": 46,
+   "tech": 44,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INFY.NS",
+   "name": "Infosys",
+   "date": "2026-12-11",
+   "close": 1204.0,
+   "overall": 86,
+   "tech": 77,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  }
+ ]
 }
