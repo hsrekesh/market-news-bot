@@ -289,27 +289,19 @@
    "ts": "2026-12-14T19:01:16.952628+00:00",
    "verdict": "negative",
    "why": "Markets care because a stronger US dollar can cause money to flow out of emerging markets like India and make imported goods costlier."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3R1WTNmbV9wNFgzeUJ0clNva01ObDlrZl9PS0pqcVRCUnoybUZyd1NFZ3d1SENSNFRYZDQtZGlGS0plemVUdVp2dUhRb0M3N2pjOVJDbTZDTFFwd1dFM05NdlFuSTZ2N1lUOU5LMmxWOTIzR1dvbU1WQ29lTzRiSnBFUHlrbzZfSVQ5VGppblVIb1pTMGNkTlRXckdQZkpJQUdsUkpnRE85RWZuUXdWMnlBQ09NSFBJRy1VS2psYzNzZW43Zkc1NjNHbjRUZFk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Oil prices bounced back after oil tankers hit mines in the Strait of Hormuz.",
+   "ts": "2026-12-14T19:15:44.610446+00:00",
+   "verdict": "negative",
+   "why": "Markets care because the Strait of Hormuz is a vital chokepoint for global oil shipments, and any threat to supply pushes up energy costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7f4e4590523074e0",
-   "impact": 4,
-   "line": "The Reserve Bank of India has proposed unified rules for how banks and lenders must disclose interest rates on loans.",
-   "norm": "rbi issues draft amendment directions for disclosure of interest rates on loans by regulated entities",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
-   "topic": "loan interest disclosure",
-   "ts": "2026-12-08T10:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -8048,7 +8040,8 @@
    "sentiment": -2,
    "sources": [
     "ET EnergyWorld",
-    "ET Auto"
+    "ET Auto",
+    "Outlook India"
    ],
    "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET EnergyWorld",
    "topic": "Crude oil supply",
@@ -9766,7 +9759,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Breakingthenews.net"
+    "Breakingthenews.net",
+    "AzerNews"
    ],
    "title": "OPEC keeps world growth projections unchanged - Breakingthenews.net",
    "topic": "Crude oil supply",
@@ -10395,6 +10389,32 @@
    "ts": "2026-12-14T15:22:32+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "64bf7b9529bf442e",
+   "impact": 6,
+   "line": "Oil prices bounced back after oil tankers hit mines in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3R1WTNmbV9wNFgzeUJ0clNva01ObDlrZl9PS0pqcVRCUnoybUZyd1NFZ3d1SENSNFRYZDQtZGlGS0plemVUdVp2dUhRb0M3N2pjOVJDbTZDTFFwd1dFM05NdlFuSTZ2N1lUOU5LMmxWOTIzR1dvbU1WQ29lTzRiSnBFUHlrbzZfSVQ5VGppblVIb1pTMGNkTlRXckdQZkpJQUdsUkpnRE85RWZuUXdWMnlBQ09NSFBJRy1VS2psYzNzZW43Zkc1NjNHbjRUZFk?oc=5",
+   "norm": "natural gas wti oil brent oil forecasts oil rebounds as tankers hit mines in hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally benefit upstream energy companies but raise input costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rebounds As Tankers Hit Mines In Hormuz - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T19:02:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10568,16 +10588,6 @@
   }
  ],
  "seen": [
-  "ab34aa8b0d9e7f39",
-  "ae9d0aa65e8e215c",
-  "ddce06630768ca8d",
-  "715932c3e2110430",
-  "c5a07210a7ed11ca",
-  "7f73428eda48f752",
-  "f414a7c0e349c035",
-  "5639b0b4a699184a",
-  "9e5f5d80794beaa3",
-  "af24f83b353fad78",
   "25ab912405c2f114",
   "931bda1c64e52915",
   "5840196058595cb6",
@@ -14567,6 +14577,16 @@
   "196ad25b2f91e5a4",
   "b11e63942a76cf46",
   "e79003310f5269f3",
-  "f23a99109c2cf926"
+  "f23a99109c2cf926",
+  "79615e8fbd97154b",
+  "9ba7569041ed4b5e",
+  "4adc832d00324e1d",
+  "ea2a1acf542d5467",
+  "ed564dee7741029f",
+  "64bf7b9529bf442e",
+  "9a9001f892552112",
+  "2a23c05e551f16d9",
+  "9339dc1786757368",
+  "f4d9c7c04c323151"
  ]
 }
