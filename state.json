@@ -8344,6 +8344,78 @@
    "ts": "2026-12-14T05:31:47+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6583db1d95720689",
+   "impact": 3,
+   "line": "Indian stock markets saw a minor dip in early trade due to worries about rising prices and crude oil costs.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQzVjUll1NEI4RHhEY2N4NHJCU0ktSGpfanA0MHhER0ZEMWFIbmxCeTRfUWJTMjNZMTlEczVLQS0tc0hpcGlWOFJqaDFQQXB0SndHdlN1ZmdnV2NVVUo3SFB2UkprQ1AwNHNKNU0zM3I4VTQ1bDdlMHZ0VEJNNmZJZnZ4YnZuUkhNbmhnRXlQNEtidlR2YmVhbTgta2kwRktGdFVfbUhyRHdOX2hORFV0OWd5OWVMdTlqTmlDRk9XZzJSTTJ2THUzOENtYkc3S0pDNU5DdzBUa3N0SUFfYlVTanZlSEtRT1NpVHFSNWFkNjQ2T2fSAfMBQVVfeXFMTkM1Y1JZdTRCOER4RGNjeDRyQlNJLUhqX2pwNDB4REdGRDFhSG5sQnk0X1FiUzIzWTE5RHM1S0EtLXNIaXBpVjhSamgxUEFwdEp3R3ZTdWZnZ1djVVVKN0hQdlJKa0NQMDRzSjVNMzNyOFU0NWw3ZTB2dFRCTTZmSWZ2eGJ2blJITW5oZ0V5UDRLYnZUdmJlYW04LWtpMEZLRnRVX21IckR3Tl9oTkRVdDlneTllTHU5ak5pQ0ZPV2cyUk0ydkx1MzhDbWJHN0tKQzVOQ3cwVGtzdElBX2JVU2p2ZUhLUU9TaVRxUjVhZDY0Nk9n?oc=5",
+   "norm": "sensex slips 27 points nifty defends 25 900 in early trade inflation jitters and crude oil prices keep",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil price jitters affect energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "Sensex Slips 27 Points & Nifty Defends 25,900 In Early Trade, Inflation Jitters And Crude Oil Prices Keep - Free Press Journal",
+   "topic": "Stock Market Opening",
+   "ts": "2026-12-14T04:23:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7269bd75c827d4b0",
+   "impact": 3,
+   "line": "Nigeria produced 1.7 million barrels of oil per day, meeting its group quota for the seventh month.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUEhzVUFvWi1Xd0luY0p5TVJ4a21Qem1KajVTaFUxVTB6bUhRckNNVFdxZGNvMC1rQi12N2RPZEJYcEdQWVo5TU55NEZPMUlQdHNSQUFGMXBQSThEV0tGYUhUNldXd2hCcS1KZHljU2JzNm1Gd2JR?oc=5",
+   "norm": "nigeria records 1 7mbpd oil output meets opec quota for 7th month",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady global oil supply prevents extreme price spikes, affecting oil companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "economicconfidential.com"
+   ],
+   "title": "Nigeria Records 1.7mbpd Oil Output, Meets OPEC Quota for 7th Month - economicconfidential.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T05:32:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fe72a3095aba70bd",
+   "impact": 4,
+   "line": "Financial firm UBS expects the US Federal Reserve to raise interest rates twice in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0ZVcXhOWjd3ekxibWl0MlpvVEU5dkt6YjVNTjZQSlB5bER4US1OQ0UtRjZranZSMXhTY1ppZmdMdG04T3kwQ2J2UXlvT1FFNkFPZ0V4X3VXa1JIMWNoMXpROE4wOXp3cjQyTXRmSXZxelYxaHlYanNQTlRnM09yOFFVVi1URzBmbHp0Qi0tR2RCUGkteEgtT2tUN3plQlY0UE9mSTV6WFhIbFlsbjdLTVVvT2ZhT0NON200Mk5rZ0VVUEFJNUxSLUJlTUdPSTRhSWtIWHJTa2TSAd4BQVVfeXFMTkdYcUdKU2NQekFBZkVONm1FekR4OWNjQlFkOU9GOHFscWlSTjBZT2N0TzFSQUdGX0RaTGlaSFJ2Tm1rbjRpLUM1M0JTS2FTZEVhbEF5R3NtZDA5Ry1BSVhGY0NrY1NFUDdOT1hDWGVLYlljOXZHYUJURWJrd2hXR0NwM3N3TlIyWmZ0RGplMWtCWExFT2hnT2J6cmxFeXR6S293UGZlcDhhZ253SVJlX211eEtPX2dpMzVESDRPbTlxNHMzdzZmZEYwNHhnQU8zOTJ2SW56Q0I2RC0yV2NB?oc=5",
+   "norm": "ubs sees two fed rate hikes in 2027 revises outlook",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "UBS sees two Fed rate hikes in 2027, revises outlook - The Economic Times",
+   "topic": "Fed rate hikes",
+   "ts": "2026-12-14T05:20:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -8351,7 +8423,7 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T05:31:01.586916+00:00",
- "last_risk_check": "2026-12-14T05:01:20.788883+00:00",
+ "last_risk_check": "2026-12-14T06:15:43.296725+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
@@ -8458,33 +8530,13 @@
   {
    "score": 40,
    "ts": "2026-12-14T05:01:20.788883+00:00"
+  },
+  {
+   "score": 43,
+   "ts": "2026-12-14T06:15:43.296725+00:00"
   }
  ],
  "seen": [
-  "abec625cdccbd3cc",
-  "3f03313ed5355373",
-  "85768df40be1e518",
-  "44f95834f803ff59",
-  "ca322eb9aa6b853c",
-  "e7dc60d7d858e1fd",
-  "6b1abca5a09adb9f",
-  "3be641bbbde8e3a3",
-  "f6875569119a8429",
-  "df549454bafcba82",
-  "f04aabf754e674a0",
-  "3775d59a1cb8dfc4",
-  "26740c953d166e85",
-  "73f11859f04094e4",
-  "a37a1975025e50a8",
-  "4d2ff6795fc35d79",
-  "60eabfd12ea2a00e",
-  "ad53cc52daa22129",
-  "e3f62bbcd4a085d5",
-  "a3a84b7aec4861b5",
-  "c928cdde484855d8",
-  "257ccd9846f51398",
-  "4b8e15c1b5c5e924",
-  "05e1bdb3721a8798",
   "5ec5673edd5f6e3e",
   "64f4a3a0f5247b67",
   "c3ee9db10504e4cc",
@@ -12460,6 +12512,30 @@
   "d59af58b7d5043ab",
   "4241e4ae21988450",
   "29c350a3a944b1ae",
-  "a071ad77bc7be250"
+  "a071ad77bc7be250",
+  "ceac5af994779143",
+  "7bdf18e715232bb9",
+  "fbe050f498c68f9c",
+  "b0f58ca3c6fc043c",
+  "cf300ccf061db8dd",
+  "7af9bd989f998505",
+  "8cf8ad8351639669",
+  "4c40b8bb758bba8e",
+  "51aa178fb36f409c",
+  "d7dc9f6bf2d0f4f0",
+  "953ca8f56d6f8034",
+  "0d4dd9687d529443",
+  "b9d520bb3970f005",
+  "906fa44b14d67ce9",
+  "eb263daa7127d5a8",
+  "67befacf0b94de2a",
+  "d3684545e0b794d1",
+  "452133b10dab92ad",
+  "4316fd5254285947",
+  "6583db1d95720689",
+  "fb21e662ce0efd84",
+  "7269bd75c827d4b0",
+  "bcfa95c53f0929a9",
+  "fe72a3095aba70bd"
  ]
 }
