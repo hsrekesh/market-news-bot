@@ -99,63 +99,19 @@
    "ts": "2026-12-14T09:45:46.366321+00:00",
    "verdict": "positive",
    "why": "Markets care because trade deals can open new markets for businesses and change import costs for raw materials. However, the exact impact depends on the final terms of the agreement."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzBaWmN5bkU0Umhxc0toWFdfdlZrT3F1SUwwaGtldmsxUVRpR3pDb19zNXpXY3M4dzV4b09MVEwxSlg3LUk1NG81WFgzQnZzTThmcVNOaXh2Yy1RejRJQmVLOENVUFIwZW81dUMxU2VfbklGLU95eEpBQWpFU0w2M3AydjJkVzQ4WS1wSU1iY3pfVjdlNWVCTldLM2I1TWZLWXBJc2Nycnc0RFdGS2laadIBtgFBVV95cUxONmRuOFBZTWNiVXF1V2x1RUxmLUpiZkp1emhOaFl0WnhOZURfOUVwakk1ZE5OeFNuY0dWN3ctZzZjQ2FqN2FvOVJrUUQtMm1MLWUyLUNjclRRdG1IbWxVRldWVW5rVzJXdExyd2ZIX0QxY0ZKbnJQNHpLMjRrZEMxc1dfUTRKaDc5emNBNzZHalhYaWhFY3dEQTFxUjI0MEZEU0ZaRnU4QmJPTVFIQXlDTjRidkNTZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Crude oil prices went up because of worries about Saudi supplies and tensions in West Asia.",
+   "ts": "2026-12-14T10:01:15.277573+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation [general rise in prices of things you buy] and put pressure on the country's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "57758ef7e742717d",
-   "impact": 5,
-   "line": "The Reserve Bank of India reduced the daily minimum cash reserve requirement for banks to 90%.",
-   "norm": "rbi relaxes daily minimum crr maintenance to 90 for scheduled banks amid evolving liquidity conditions",
-   "official": false,
-   "sentiment": 2,
-   "sources": [
-    "TaxCorp AI"
-   ],
-   "title": "RBI Relaxes Daily Minimum CRR Maintenance to 90% for Scheduled Banks Amid Evolving Liquidity Conditions - TaxCorp AI",
-   "topic": "RBI liquidity rules",
-   "ts": "2026-11-28T14:29:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "77b2f11c0de6e26d",
-   "impact": 6,
-   "line": "Financial firm Nomura expects a large interest rate hike by the Reserve Bank of India.",
-   "norm": "nomura sees 60 chance of 50 bps rbi rate hike",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "BW Businessworld"
-   ],
-   "title": "Nomura Sees 60% Chance of 50-Bps RBI Rate Hike - BW Businessworld",
-   "topic": "RBI interest rate",
-   "ts": "2026-11-28T10:30:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "c2308dd964002882",
-   "impact": 5,
-   "line": "Growing US government debt might force American central bankers to rethink their money rules in 2026.",
-   "norm": "us rising debt may force fed to reconsider monetary policy in 2026",
-   "official": false,
-   "sentiment": -1,
-   "sources": [
-    "Crypto Briefing"
-   ],
-   "title": "US rising debt may force Fed to reconsider monetary policy in 2026 - Crypto Briefing",
-   "topic": "US rising debt",
-   "ts": "2026-11-28T14:37:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9388,6 +9344,84 @@
    "ts": "2026-12-14T08:25:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "936c4fcbf6e92ca5",
+   "impact": 5,
+   "line": "Crude oil prices went up because of worries about Saudi supplies and tensions in West Asia.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzBaWmN5bkU0Umhxc0toWFdfdlZrT3F1SUwwaGtldmsxUVRpR3pDb19zNXpXY3M4dzV4b09MVEwxSlg3LUk1NG81WFgzQnZzTThmcVNOaXh2Yy1RejRJQmVLOENVUFIwZW81dUMxU2VfbklGLU95eEpBQWpFU0w2M3AydjJkVzQ4WS1wSU1iY3pfVjdlNWVCTldLM2I1TWZLWXBJc2Nycnc0RFdGS2laadIBtgFBVV95cUxONmRuOFBZTWNiVXF1V2x1RUxmLUpiZkp1emhOaFl0WnhOZURfOUVwakk1ZE5OeFNuY0dWN3ctZzZjQ2FqN2FvOVJrUUQtMm1MLWUyLUNjclRRdG1IbWxVRldWVW5rVzJXdExyd2ZIX0QxY0ZKbnJQNHpLMjRrZEMxc1dfUTRKaDc5emNBNzZHalhYaWhFY3dEQTFxUjI0MEZEU0ZaRnU4QmJPTVFIQXlDTjRidkNTZw?oc=5",
+   "norm": "crude oil rebounds on saudi supply risks west asia tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Crude Oil Rebounds on Saudi Supply Risks, West Asia Tensions - Rediff MoneyWiz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T09:41:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "565c4f5a3cae5936",
+   "impact": 4,
+   "line": "Research firm BCA Research expects Brent crude oil prices to stay at or above an eighty dollar floor despite recent selling.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ3Q2dzFCZktqb2cxY3YwSnlIVXVDRVVkbDc0ang2OWhlank2SmszNWVqbG93M3RKbUZLdFZCX2JRVTExVE80WWZKSkM3TlpKTmxXN04tSDBDS0dJLVhfRnRNSUVRT0VxbG1Ha1haRnFRbHNvNE9DeEo1Q01md0ZYMGxPY09BMms0QVJN?oc=5",
+   "norm": "bca research sees 80 floor for brent despite oil selloff",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price floors affect oil companies and refiners differently depending on demand.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "BCA Research sees $80 floor for Brent despite oil selloff - PrimeXBT",
+   "topic": "Crude oil price floor",
+   "ts": "2026-12-14T09:02:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3d859abcdab0c992",
+   "impact": 3,
+   "line": "Nigeria has maintained its oil production target set by OPEC for seven months in a row.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzdVdEpRQ1pTWWJwa2NrTUt6RFhXclpIU3RlYXhYU2VNNzFvUnBHTDhkc0o2ZDlSYnMtX3dhX0YyRzF1RGRpaE9SYlpQTlB1akxRVDlWMG9RcHE2d0hiaGpCUkYxZWpGcXdmZmluX0Q0M3gyRVNYa25rUlVHdmdtZ3J6QkZwZ3VBZUcyd1VyYnJsYWVHRU5SV1RXZXhJcXRpYXIxLWk5cE1KODB0?oc=5",
+   "norm": "nigeria sustains opec production quota target for seventh consecutive month",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Consistent oil production supports steady global supply and predictable energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Post Nigeria"
+   ],
+   "title": "Nigeria Sustains OPEC Production Quota Target for Seventh Consecutive Month - Business Post Nigeria",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T09:35:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9398,11 +9432,12 @@
  "last_risk_check": "2026-12-14T09:31:04.669902+00:00",
  "retries": {
   "1d4fb4ccd613357e": 1,
+  "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5a0a7d5e52837d28": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "936c4fcbf6e92ca5": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -9524,22 +9559,6 @@
   }
  ],
  "seen": [
-  "5858c4494d58c2b4",
-  "1202cd7eee7e080b",
-  "7dfbbe79ae03071d",
-  "7f3673cab1ca764c",
-  "b9b44527c8c1bf38",
-  "0cdc8f345131600b",
-  "eada3dd765de68ef",
-  "3ac740ba4359388e",
-  "0f1f2bd82c260e67",
-  "44f2484fdbcc0dd9",
-  "4fc90b1a987b174a",
-  "a7093da2c291d94f",
-  "8b0530a6e86aff05",
-  "77959918d28fcf86",
-  "931ba1401d31ae67",
-  "d73ea3631bd65553",
   "ea503657d34302a3",
   "24c50ad8b6c663a6",
   "f7da43e7669d3018",
@@ -13523,6 +13542,22 @@
   "1d3c5338ab392423",
   "06982cfd40c1af0f",
   "0a4c4c409c3975c0",
-  "dd6b738d69f2f586"
+  "dd6b738d69f2f586",
+  "b4d093e8ba86a9d9",
+  "3834be55269aeef5",
+  "849cbd80509f7afb",
+  "adc30a64fd9d7ae7",
+  "c6159bc9085e63d3",
+  "d38611db668b1edb",
+  "51c86ed7430b535b",
+  "e83364085edc6aa4",
+  "10d9c17dc0560330",
+  "407402f6b8c409a7",
+  "1eb0151d58b3712c",
+  "7649f6800349bbaf",
+  "936c4fcbf6e92ca5",
+  "565c4f5a3cae5936",
+  "3a578aa4f071430d",
+  "3d859abcdab0c992"
  ]
 }
