@@ -149,46 +149,29 @@
    "ts": "2026-12-14T17:45:44.675638+00:00",
    "verdict": "mixed",
    "why": "Crude oil prices matter because they influence fuel costs, inflation, and the cost of doing business across the economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDZfWWtOVlJ1N3M2dU5jUUQwTlAyOEQzelVodlZjeDJfREdKMEZ6dC1uS045S0haN2kxOVVxQl9KZTREdG5iT2ZXZ2ZHMzU0S1lldTloTVF5VDJLMkc0Z0JTNVhwcHZpTFRCWkdQY1kxd0RORTA0S25LcGgycDQ1b2dSVHZnQzFnX05BVWVBV2dWN0ZXTFpEbjVKRDRFSnBUUW9tNVBzUEkxcV9zejBVb2xEN1JJa2dnSVVTZzlHd1FPSzV6Wi11ZDBNbjIxLTA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices rose with forecasts pointing to higher targets due to Hormuz mines.",
+   "ts": "2026-12-14T18:01:17.615339+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import bills for India, putting pressure on the economy and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWhlaTJJVHpUOWtSVkg3TFl6azBsLWlfRVZ6dUlvd2lCXzB3WmtWWDFNSVRYbXpjYXExdW9tbXZXa1ZoaGh6SVFrcTd6UVdVbTRZekNqRE9XWDBUT2FiY0FmRFFzUGdlMlgwR1F0VzV6VXNjZm9zT2pBcThvaVlUYWxBWQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (RFD-TV)",
+   "title": "A US Federal Reserve rate hike tightens rural credit availability.",
+   "ts": "2026-12-14T18:01:17.615339+00:00",
+   "verdict": "negative",
+   "why": "Global interest rate changes affect how expensive it is to borrow money across the world."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9c0fb1304a9450a5",
-   "impact": 6,
-   "line": "Upcoming US Federal Reserve decisions, foreign investments, and crude oil prices will guide the Indian stock market this week.",
-   "norm": "dalal street outlook fed s rate decision fii flows and crude oil prices to shape stock market this week",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
-   "topic": "stock market outlook",
-   "ts": "2026-12-06T09:43:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "36b3468ddd18c9b4",
-   "impact": 5,
-   "line": "Upcoming US Federal Reserve meeting and crude oil prices are key factors for the Indian stock market this week.",
-   "norm": "dalal street week ahead us fomc meet crude oil prices among 10 key factors to watch moneycontrol com",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "LinkedIn",
-    "Moneycontrol.com"
-   ],
-   "title": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch- Moneycontrol.com - LinkedIn",
-   "topic": "Dalal Street outlook",
-   "ts": "2026-12-06T09:48:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10105,10 +10088,67 @@
    "ts": "2026-12-14T17:27:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "eb632ebdc1fc3a86",
+   "impact": 6,
+   "line": "Oil prices rose with forecasts pointing to higher targets due to Hormuz mines.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDZfWWtOVlJ1N3M2dU5jUUQwTlAyOEQzelVodlZjeDJfREdKMEZ6dC1uS045S0haN2kxOVVxQl9KZTREdG5iT2ZXZ2ZHMzU0S1lldTloTVF5VDJLMkc0Z0JTNVhwcHZpTFRCWkdQY1kxd0RORTA0S25LcGgycDQ1b2dSVHZnQzFnX05BVWVBV2dWN0ZXTFpEbjVKRDRFSnBUUW9tNVBzUEkxcV9zejBVb2xEN1JJa2dnSVVTZzlHd1FPSzV6Wi11ZDBNbjIxLTA?oc=5",
+   "norm": "oil price forecast wti 78 33 1 5 81 90 brent 86 00 1 5 90 20 upside targets on hormuz mines",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T17:51:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0ad988482463cf89",
+   "impact": 5,
+   "line": "A US Federal Reserve rate hike tightens rural credit availability.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWhlaTJJVHpUOWtSVkg3TFl6azBsLWlfRVZ6dUlvd2lCXzB3WmtWWDFNSVRYbXpjYXExdW9tbXZXa1ZoaGh6SVFrcTd6UVdVbTRZekNqRE9XWDBUT2FiY0FmRFFzUGdlMlgwR1F0VzV6VXNjZm9zT2pBcThvaVlUYWxBWQ?oc=5",
+   "norm": "federal reserve rate hike tightens rural credit outlook rfd tv",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates tighten credit availability and raise borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "RFD-TV"
+   ],
+   "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
+   "topic": "Federal Reserve rate",
+   "ts": "2026-12-14T17:08:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -10126,7 +10166,8 @@
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "c3d46d70f47dae94": 1,
-  "ee73408efaa7668b": 1
+  "ee73408efaa7668b": 1,
+  "fdbad5238664db97": 1
  },
  "risk_history": [
   {
@@ -10279,10 +10320,6 @@
   }
  ],
  "seen": [
-  "aab80377a33e15a8",
-  "7271eb77694906b6",
-  "f54ae0b05a349c44",
-  "e472c25ea87b130a",
   "919c618041c29629",
   "fd0529177f9542de",
   "d2a89c112b238cc8",
@@ -14278,6 +14315,10 @@
   "d1eb1618f366ca5c",
   "0dc6ea92f55d6f95",
   "b97822b55a5fc783",
-  "214ee6cfbb7d138e"
+  "214ee6cfbb7d138e",
+  "d9768826ac222205",
+  "18d616ced9f4931a",
+  "eb632ebdc1fc3a86",
+  "0ad988482463cf89"
  ]
 }
