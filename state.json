@@ -29,45 +29,19 @@
    "ts": "2026-12-14T15:45:50.402582+00:00",
    "verdict": "positive",
    "why": "Financial markets care because stricter transparency rules can change how lenders operate and interact with customers, potentially impacting lending practices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Bloomberg)",
+   "title": "Saudi Arabia reported a 12% drop in its crude oil production last month.",
+   "ts": "2026-12-14T16:15:46.676725+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in Saudi oil production directly influence global crude supplies and energy prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "1fb18dc3f5278490",
-   "impact": 4,
-   "line": "The Reserve Bank of India released its weekly statistical supplement covering bank credit, deposits, and foreign exchange reserves.",
-   "norm": "reserve bank of india bulletin weekly statistical supplement extract",
-   "official": true,
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-   "topic": "RBI weekly data",
-   "ts": "2026-12-04T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": true,
-   "category": "monetary_policy",
-   "id": "84e0c632a4daef22",
-   "impact": 9,
-   "line": "The Reserve Bank of India raised its key lending rate by 0.50% to 6.00% to control rising inflation.",
-   "norm": "rbi hikes repo rate by 50 bps to 6 inflation growth and monetary policy explained",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "Vajiram & Ravi"
-   ],
-   "title": "RBI Hikes Repo Rate by 50 bps to 6% – Inflation, Growth and Monetary Policy Explained - Vajiram & Ravi",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-05T05:55:36+00:00",
-   "unconfirmed": true,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -2301,7 +2275,8 @@
     "CNBC",
     "BusinessWorld",
     "The Star",
-    "KLSE Screener"
+    "KLSE Screener",
+    "American Journal of Transportation"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -9122,7 +9097,8 @@
    "sentiment": -3,
    "sources": [
     "The Lufkin Daily News",
-    "Reuters"
+    "Reuters",
+    "TradingView"
    ],
    "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - The Lufkin Daily News",
    "topic": "RBI rate hike",
@@ -9840,6 +9816,52 @@
    "ts": "2026-12-14T14:48:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a867d0e6611c1b31",
+   "impact": 4,
+   "line": "A news report discusses the broader benefits of a trade deal between India and Canada.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWnhPdkFZeVl2aXhqZDE4bW1OaFI3TUFpbUZaR0hwdGVmeUYxUmJyRFh4TENWNlFRSDNDZGtYcWlsMXpkTjh2YVE4RlMtVWRCOEdtUGllUHd0NEZCVEhLVlNDUVRMckFWVmVIWkg3T1FyMktVZkxJR0hmZm52c05mYk5IUTJOc214OC1iSURHaVhJQV9rdjgtS1dYLWpHaDhmNno1MkVLVEcwS3BXc0l4RjVfTl81WXhFLVlhQktRQXUzSngxUzMzVXlZSXFiM3d2THZ5RnpuMjV0eGtlSE01VzNkRDB6c2hIbEw0TW40cmRuQdIB9wFBVV95cUxQVVYzRXFvdDF1eU14MWh4TlI5UzRHbmRiOHJTTWFmWFM3Q0RMajdPSnkySndiY3FBcWZab09fRjNPUjFTS01kd1NmU3ppajNGX2ZEVXFjckRjOF9pZHFPT0dBZ25paUVnc2dFc3VVWUZyRXg2YW9HcDhQSTRyalhKckdDWFpORFhhSDJMdTNhMmxlaXgyaE5FbVlpZ3NOSkpLcW9WSkxwY2NGa2drUEx3dTViaVZQRktnRmJibms4SHFGb3FxTFFvUUM5SzdydVFnNmFzLUZrUm5wNEhjbDBydjM1dXNUX3F2NExRalRvaFFzeUNWcGp3?oc=5",
+   "norm": "beyond tariff cuts what india really gets from the canada trade deal divya decodes",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Beyond Tariff Cuts: What India Really Gets From The Canada Trade Deal | Divya Decodes - The Times of India",
+   "topic": "India Canada Trade",
+   "ts": "2026-12-14T14:51:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "210996eee9aa9215",
+   "impact": 5,
+   "line": "Saudi Arabia reported a 12% drop in its crude oil production last month.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
+   "norm": "saudis tell opec that crude production retreated 12 last month",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower production can support higher oil prices, affecting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Bloomberg"
+   ],
+   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:09:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9852,7 +9874,6 @@
  "retries": {
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "210996eee9aa9215": 1,
   "2723ff97c3f1faba": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -9861,10 +9882,8 @@
   "7b95e84b955e6c80": 1,
   "8770d6c3026de17f": 1,
   "96b3253f690a1aee": 1,
-  "a867d0e6611c1b31": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "deca86a0cd56a9f7": 3,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10010,26 +10029,6 @@
   }
  ],
  "seen": [
-  "cf4fead205fb829c",
-  "2840809204d2d774",
-  "b5fc8387a71af5a3",
-  "2f415731a2996d42",
-  "520c913c92dab9e7",
-  "7062e438937d588b",
-  "bd7f7389f2fd3c6b",
-  "22d30bcb3df8c2bd",
-  "f3c2a0d2ef414960",
-  "8d35595b2efd0c23",
-  "1bbb3ade195701f3",
-  "ac5b54776022e883",
-  "dc3fb3d873745eb6",
-  "74ec5c27c2d76200",
-  "2dff6625e1b004f1",
-  "c42a9b8031d17df8",
-  "fbb2643702a719e5",
-  "868af619760a7816",
-  "81e7648970d0d2fc",
-  "ba1ed3fe33a7a566",
   "a19b8ba15d93bf96",
   "f5b78a5f9188ad4d",
   "448842d4c3dcfa96",
@@ -14009,6 +14008,26 @@
   "c3f18388db89c569",
   "e9b7c5693cb9f3de",
   "bfe49206764ac89a",
-  "2ff4e36595bfe203"
+  "2ff4e36595bfe203",
+  "82c7661ef864daf8",
+  "b8755cc68682cf04",
+  "29702ba074eef03b",
+  "25e44cf893e18b38",
+  "72a837387ccfefe7",
+  "bc678f5a0773c81f",
+  "f168fa0b4453a191",
+  "375d866b78f97e17",
+  "453633b0a1068d47",
+  "dcfce65172117a3f",
+  "9b4b36f49a8fd10c",
+  "4258e4092ca7bd36",
+  "db8a6b23fa0d8581",
+  "cc66b469ff2f425c",
+  "8609def00519cbfe",
+  "deca86a0cd56a9f7",
+  "a867d0e6611c1b31",
+  "6cbf892f702357d0",
+  "10c8ac706578ccc0",
+  "210996eee9aa9215"
  ]
 }
