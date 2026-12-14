@@ -59,6 +59,26 @@
    "ts": "2026-12-14T07:01:17.729878+00:00",
    "verdict": "mixed",
    "why": "Markets track vehicle bookings closely because they indicate consumer demand and spending health. A drop in loan-backed purchases can slow down growth for automobile companies."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLXd3V1FYNHIzYnFVV2w2VFUwdjlVNTYzZkRoZGtTRDZJVnY3dGhyUUZlNkJMZ3RWaWlzMGFQV0YwYW5oRTk3bTFpcllVeE0yX3JSNkQtVnJQN1lzdWZMT0p3ZmROc1ZrRUM2TzB1clNVNWQ1QWpPZHp3dUx2RDZiWVdhdVYyYlpmRVpCVHVVSHZEeC1XeVNVTkpZQXViRW5FamxGM1k5WDc4V1l6Mmw1NzZHbHJZbGVCd2FWWkYzQ2xEQUZ6eXdOVkdpMEQ3WHA2RXc5RjdkdkpUaFM0NjVweVRzbDBJc0JnOG1DcVJZdGpfeGM?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Dalal Street Investment Journal)",
+   "title": "Banks have increased their fixed deposit interest rates by up to 1.25 percent following a repo rate hike by the RBI.",
+   "ts": "2026-12-14T07:15:48.715105+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher deposit rates alter bank funding costs and influence how much interest everyday borrowers and savers receive."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzh6NDF4Ykkxc2gzbkxVczdUbWRzWEZiNm5hTHBxZG9pbTdKaC1FXy01UVBXUUNOb0FZb1RUNEQ2b3U3MXotU2NFMnhtMmp2RFduSllTU3ViTkFidGk2NVBtUVFDRE01aHItalp4WkRTSUNCbGtlbG5JaFVadE5aNDJrMzZsaWZQNjA1MHlnV3EwMnlY?oc=5",
+   "sec": "Auto, Energy",
+   "src": "UNCONFIRMED - single source (Inshorts)",
+   "title": "The Sensex jumped 765 points as global Brent crude prices fell 6%.",
+   "ts": "2026-12-14T07:15:48.715105+00:00",
+   "verdict": "positive",
+   "why": "A sharp fall in crude oil prices lowers India's import expenses and reduces overall inflation pressure. This makes Indian businesses more profitable and lifts the broad stock market."
   }
  ],
  "events": [
@@ -8635,14 +8655,116 @@
    "ts": "2026-12-14T01:58:58+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b0d8b71007d0a0af",
+   "impact": 6,
+   "line": "Banks have increased their fixed deposit interest rates by up to 1.25 percent following a repo rate hike by the RBI.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLXd3V1FYNHIzYnFVV2w2VFUwdjlVNTYzZkRoZGtTRDZJVnY3dGhyUUZlNkJMZ3RWaWlzMGFQV0YwYW5oRTk3bTFpcllVeE0yX3JSNkQtVnJQN1lzdWZMT0p3ZmROc1ZrRUM2TzB1clNVNWQ1QWpPZHp3dUx2RDZiWVdhdVYyYlpmRVpCVHVVSHZEeC1XeVNVTkpZQXViRW5FamxGM1k5WDc4V1l6Mmw1NzZHbHJZbGVCd2FWWkYzQ2xEQUZ6eXdOVkdpMEQ3WHA2RXc5RjdkdkpUaFM0NjVweVRzbDBJc0JnOG1DcVJZdGpfeGM?oc=5",
+   "norm": "fixed deposit interest rate hike banks hike deposit rates by up to 125 basis points after rbi repo rate increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Banks are offering higher interest rates on fixed deposits following the central bank rate hike.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Fixed deposit interest rate hike: Banks Hike Deposit Rates by Up to 125 Basis Points After RBI Repo Rate Increase - Dalal Street Investment Journal",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-14T07:14:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "118edaae72ddfa68",
+   "impact": 7,
+   "line": "The Sensex jumped 765 points as global Brent crude prices fell 6%.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzh6NDF4Ykkxc2gzbkxVczdUbWRzWEZiNm5hTHBxZG9pbTdKaC1FXy01UVBXUUNOb0FZb1RUNEQ2b3U3MXotU2NFMnhtMmp2RFduSllTU3ViTkFidGk2NVBtUVFDRE01aHItalp4WkRTSUNCbGtlbG5JaFVadE5aNDJrMzZsaWZQNjA1MHlnV3EwMnlY?oc=5",
+   "norm": "sensex gains 765 points as brent crude falls 6",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs encourage vehicle usage and purchases.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices reduce profit margins for oil producers but cut costs for oil users.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Inshorts"
+   ],
+   "title": "Sensex gains 765 points as Brent crude falls 6% - Inshorts",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-14T05:32:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ced171cc6acb12a7",
+   "impact": 4,
+   "line": "The Indian stock market saw early gains disappear as fear gauges rose.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2hodkY5UmRlNVE0aWNwUlZxUzlvaUlzaW5vb0t4VXRMdWdHYjNkZ0hSZi00RHprTS1QMXRfcE1mUmtQU1FlMEg0YjQweV9kX0JtVmhFQVpMU2NJSm0zMENkU0dZdjgwTHBQcXA4UktCUkt1VzlXSlVOSDhGZzZsYmNodklYcGpLTkxQNDVBM2F6NVRDcTZST09UVi1wMWVveDVMUzBvZzA1cWhncWJ5T3UtN0otR1kzQl9Z?oc=5",
+   "norm": "india vix rises as sensex nifty lose opening gains",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "India VIX Rises as Sensex, Nifty Lose Opening Gains - HDFC Sky",
+   "topic": "Stock market volatility",
+   "ts": "2026-12-14T05:39:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "993ea9cc02a87594",
+   "impact": 4,
+   "line": "Indian stock markets opened slightly lower as investors waited for important inflation numbers.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDFmZ0dLdFUxYzBYVTNkbzNyYmRMamZVWFBYdEJCVDF5WFhKRHl1dXdBbTFEbm1lX25YcmpMM0MtVXFGUktDbmd3aEsxNDNJbWxSSjF5cG5Fejctd3Y5aWh2MzdXM2owRXRSRk5LbHdZODFlSzRIU1lOZDRyVmRtMllUR0x3M1EwN2xBZm15MEZqMjNRZzloMzBaRzZXS1hscVI1ZE9lWDBBWThoQlZTcy1hQ0s1RDFWV1lZM0x3ZWRjRFXSAcMBQVVfeXFMT1gxZmdHS3RVMWMwWFUzZG8zcmJkTGpmVVhQWHRCQlQxeVhYSkR5dXV3QW0xRG5tZV9uWHJqTDNDLVVxRlJLQ25nd2hLMTQzSW1sUkoxeXBuRXo3LXd2OWlodjM3VzNqMEV0UkZOS2x3WTgxZUs0SFNZTmQ0clZkbTJZVEdMdzNRMDdsQWZteTBGajIzUWc5aDMwWkc2V0tYbHFSNWRPZVgwQVk4aEJWU3MtYUNLNUQxVldZWTNMd2VkY0RV?oc=5",
+   "norm": "sensex nifty edge lower in early trade ahead of inflation data",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Deccan Chronicle"
+   ],
+   "title": "Sensex, Nifty Edge Lower in Early Trade Ahead of Inflation Data - Deccan Chronicle",
+   "topic": "inflation data release",
+   "ts": "2026-12-14T04:53:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T05:31:01.586916+00:00",
- "last_risk_check": "2026-12-14T06:15:43.296725+00:00",
+ "last_risk_check": "2026-12-14T07:15:48.715105+00:00",
  "retries": {
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
@@ -8753,28 +8875,13 @@
   {
    "score": 43,
    "ts": "2026-12-14T06:15:43.296725+00:00"
+  },
+  {
+   "score": 43,
+   "ts": "2026-12-14T07:15:48.715105+00:00"
   }
  ],
  "seen": [
-  "0c0ada0502287331",
-  "ef3ee6e2c5fb9762",
-  "5969b6e60520d6e2",
-  "23d668b89bf7ab4e",
-  "76df6e5970de1d1c",
-  "03fd4417c0541bff",
-  "d916f3b5f83ac1a8",
-  "ecbb4c854df509aa",
-  "84f327908b0efe71",
-  "27279dc625dde837",
-  "e1351a4022a67be0",
-  "efc990e8bb454afc",
-  "62ca52c4d9ef3eb5",
-  "bf0f9ee43b72d067",
-  "c587545acaf4b524",
-  "869323d0f4ceebbb",
-  "03a02ae2678d43bd",
-  "554feff38d4d2299",
-  "5a13e2b6df9d8005",
   "92a9a294e934dd32",
   "226fa0f3a571c4dc",
   "965ec74fbb76b9c2",
@@ -12755,6 +12862,25 @@
   "bde5fff08b865c14",
   "d91ed49de6b842c0",
   "a2d384aeeae6320d",
-  "8116cdbc78e3c68a"
+  "8116cdbc78e3c68a",
+  "4eef9bcfe59130d6",
+  "c1b973cb75f0e30e",
+  "53556afd3c9602c9",
+  "37a3ecd8de7917c6",
+  "c9b0058fc628f495",
+  "1219bfa8a4c2e63d",
+  "a25459234eb621a8",
+  "332ad8838d8319c0",
+  "a0e4c8836bc0a59b",
+  "74dd0bf9d543c9a6",
+  "d594017d4e16b61b",
+  "f69cb5b7b0f5367a",
+  "b83f2e47d0ee6793",
+  "321009f83e6eba94",
+  "b0d8b71007d0a0af",
+  "118edaae72ddfa68",
+  "ced171cc6acb12a7",
+  "1a14c24624beb07a",
+  "993ea9cc02a87594"
  ]
 }
