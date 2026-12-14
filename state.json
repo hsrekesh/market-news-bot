@@ -244,60 +244,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "6ee585357cb71d6a",
-   "impact": 6,
-   "line": "Global oil prices fell after Saudi Arabia reduced its selling prices ahead of a major US interest rate decision.",
-   "norm": "wti and brent oil prices head down as saudi arabia cuts prices before fed rate decision",
-   "official": false,
-   "sentiment": 2,
-   "sources": [
-    "FXLeaders"
-   ],
-   "title": "WTI and Brent Oil Prices Head Down as Saudi Arabia Cuts Prices Before Fed Rate Decision - FXLeaders",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-06T23:47:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fedda29e431ba618",
-   "impact": 3,
-   "line": "Crude oil prices stayed mostly flat because worries about wars balanced out an increase in oil supply.",
-   "norm": "crude oil prices showed little movement as conflict risks offset supply recovery",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Crude oil prices showed little movement as conflict risks offset supply recovery. - Vietnam.vn",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-07T01:24:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7cc7d24a16054690",
-   "impact": 5,
-   "line": "A global risk index rose in the third quarter of 2026 due to energy troubles, taxes on trade, and strict money rules.",
-   "norm": "global risk index edges up in q3 2026 amid energy shock tariffs and tighter monetary policy",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "Asia Pacific Security Magazine"
-   ],
-   "title": "Global risk index edges up in Q3 2026 amid energy shock, tariffs and tighter monetary policy - Asia Pacific Security Magazine",
-   "topic": "global risk index",
-   "ts": "2026-12-06T22:58:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "9d4bec5688e2d4cf",
    "impact": 4,
@@ -10283,10 +10229,87 @@
    "ts": "2026-12-14T17:51:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7e0bc79f7418caea",
+   "impact": 3,
+   "line": "Iraq has halted crude oil flows to Turkey through the Kirkuk-Ceyhan pipeline due to a leak.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTC1pdnYzUFJhNzN3QjVKVGtXOFdUR3lmMGFSNDlDVlFaXzQ5UW1iTnFBRjZBbkZ0bDhlTWMyR3hWVXFQeWdDdHlzdFB2Y1dnTTNlS0FNMXRiU3NXMncwRUk5NUF2UGk5dG9BUU9kYUJMSFM3amhRNUxsNVl1TjJRU3BJQmE0cGtzbzRyaWlKZ2JHckZhQTY5MWRXVXNlTlpuV3JHVXB3cFZWYWZKMDg3d0NXNFdlUm5QOXZqNmtLRURVbjdlOXZxVm90UWxxZmJXRTYzaEVrUkxpV0RST0pDQkdtYXNRNXc?oc=5",
+   "norm": "iraq halts crude oil flow through the kirkuk ceyhan pipeline to turkey after a leakage according to two oil officials cited by reuters",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude prices can help upstream oil producers but hurt fuel refining and marketing margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "Iraq halts crude oil flow through the Kirkuk-Ceyhan pipeline to Turkey after a leakage, according to two oil officials cited by Reuters - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T18:37:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f87a17924dcb6fa6",
+   "impact": 3,
+   "line": "Global crude oil prices steadied while certain fuel profit margins hit a six-month low.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHE5bEN0UnM0ekJvRmpzR0JNVHlRclQ1X1VwTi1ZTUJFc0QxT3NBNU5ITGY1Tk1wMFQ3QUZPOTVpRjlZM2pDV01iWDc5QlBfWkxvMWNoRjJYVW5VVWdrZFVWUkxSNDdOckU3WVU0aHNyUFNJRVo1QUpkdF9LSG1tY19BYklvbm9iYzMyTE1McGs0TGdmT2ktY3lDeEJ3YXppMlkzUA?oc=5",
+   "norm": "west of suez brent steadies lsgo cracks hit fresh 6 mth low",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady Brent and lower diesel cracks directly impact refiners and oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent steadies, LSGO cracks hit fresh 6-mth low - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T17:53:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c74b003b38511277",
+   "impact": 4,
+   "line": "President Trump criticized the US central bank, saying it is not doing a proper job and slows down economic growth.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXZVYlIyN0Qta2w4eEdxUThOWDZIXzJfcVBQWjlJd0czTkx6YmNXN0hTUC1idVJQazk5dHIwWHN3TzNRTFhDUF9pOG5kUkxma0QtVnJiLVFsa3FOOXN0TFhTOTc5TUN1MHVlYnpGUVYzQXhxVm1qV05sUFVhYmdvYlpVZVg3ai0yNDBQZ1RodTNZNjN3M1FFajlmZ3NkTFB4Y3l5eXZTbkFMYlJJRC1DRWlPYkp1OHNQZXJ1TVpB?oc=5",
+   "norm": "president trump federal reserve is not doing the proper job they stifle growth",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "CNBC"
+   ],
+   "title": "President Trump: Federal Reserve is not doing the proper job; they stifle growth - CNBC",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-14T16:25:50+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -10456,18 +10479,6 @@
   }
  ],
  "seen": [
-  "ccbe2387d050ab4d",
-  "5d81ec2ad9b678e6",
-  "7b1fdb4a84b0f1d9",
-  "ef3474743bf4bf1b",
-  "ef5b7ae4fb6bee6a",
-  "bc5e3161b912c416",
-  "c3bd19189efbeca1",
-  "703c34d7316c7bb4",
-  "dec7668dc6691a5a",
-  "038918b4e14d7380",
-  "4cc9c301e49a41f0",
-  "4054b123da81c60d",
   "8a1c1fdee525321f",
   "1e4ca4b21993f380",
   "7c3e71477c7ae47f",
@@ -14455,6 +14466,18 @@
   "bc3067f059df7d0f",
   "b3065f7aae0e9217",
   "c77bd2312dcaf736",
-  "961a95f1683ee509"
+  "961a95f1683ee509",
+  "b3d46b0c4ec7297c",
+  "d1a833051616cf8a",
+  "6215ed24b6f92ad5",
+  "c6538a7c36f8826c",
+  "9296e44733f1faec",
+  "9f09b86753cfddca",
+  "7e0bc79f7418caea",
+  "f87a17924dcb6fa6",
+  "fc609fc17cba3f7a",
+  "c74b003b38511277",
+  "cbccffe86a0bab2b",
+  "f017625874b1b219"
  ]
 }
