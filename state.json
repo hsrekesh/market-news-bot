@@ -39,6 +39,16 @@
    "ts": "2026-12-14T08:45:47.341856+00:00",
    "verdict": "positive",
    "why": "Markets care because lower taxes on trade can help certain companies grow their business across borders."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXFHUHFaUmV1WE8tbERKai1iNmpsNWZsRFhCV3ZyRDU5MUlCdV8wUGpVQlBWaGZ0WkZMUkxtbU1hSlY2U3Vwd1dwanZjbnp5UnE0aXRzdlNoWHVTMVZZVlZiQjUwWFBlQzJPZXYtVlp2ZkNiT0xOdEJKYmdfS2VfTTcwenpjdjJQUGtvWFdkN1JJTUlNWEdJVGFRck5QamloX3fSAacBQVVfeXFMTUlvNUdkMHkwaG1MeVd2ckI2ZnJzaTBsREZaSXRIVmxjZzVVSFV2SEUza00waTk0VUxMR3ZSVmY5U2Rsc0N4VWRMUXJuZFduMm9tMFEwaFNfcldJb2h2NW5xcmZNblFUaTM4b3ZYc1J6TzRGN09SZGozLVlsb3g1NFZiNWZSNXNLT2xfSnRaY2dsdXdrMXVuVU9hcG1jZkNJcDVERlN6elU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Demócrata)",
+   "title": "Global crude oil prices rose back above eighty-three dollars per barrel after hitting a low point not seen since August sixth.",
+   "ts": "2026-12-14T09:01:22.210731+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets track oil prices closely because fuel costs drive inflation and affect company expenses."
   }
  ],
  "events": [
@@ -9179,6 +9189,32 @@
    "ts": "2026-12-14T06:31:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5f392ea660d0c47e",
+   "impact": 5,
+   "line": "Global crude oil prices rose back above eighty-three dollars per barrel after hitting a low point not seen since August sixth.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXFHUHFaUmV1WE8tbERKai1iNmpsNWZsRFhCV3ZyRDU5MUlCdV8wUGpVQlBWaGZ0WkZMUkxtbU1hSlY2U3Vwd1dwanZjbnp5UnE0aXRzdlNoWHVTMVZZVlZiQjUwWFBlQzJPZXYtVlp2ZkNiT0xOdEJKYmdfS2VfTTcwenpjdjJQUGtvWFdkN1JJTUlNWEdJVGFRck5QamloX3fSAacBQVVfeXFMTUlvNUdkMHkwaG1MeVd2ckI2ZnJzaTBsREZaSXRIVmxjZzVVSFV2SEUza00waTk0VUxMR3ZSVmY5U2Rsc0N4VWRMUXJuZFduMm9tMFEwaFNfcldJb2h2NW5xcmZNblFUaTM4b3ZYc1J6TzRGN09SZGozLVlsb3g1NFZiNWZSNXNLT2xfSnRaY2dsdXdrMXVuVU9hcG1jZkNJcDVERlN6elU?oc=5",
+   "norm": "brent again rises above 83 after marking its low since august 6",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices affect energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Demócrata"
+   ],
+   "title": "Brent again rises above $83 after marking its low since August 6 - Demócrata",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-14T08:08:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9308,21 +9344,6 @@
   }
  ],
  "seen": [
-  "33fd86ddf05bd223",
-  "989c4d40bcbf4af9",
-  "0ba7cb237f1c10f3",
-  "5a99587bade21d0a",
-  "3820f89fa9656670",
-  "6317233cb79717ca",
-  "6167fd10dbdaa95a",
-  "8510f7d273e95813",
-  "172b903e6fb4f0f3",
-  "0d6f43cf1de590b1",
-  "1add8d02f069c888",
-  "b3c15185c4b2114b",
-  "68b4414d56571b19",
-  "27de2ae10300389b",
-  "d51ba741c4b30dea",
   "4d71727b49694fcc",
   "504e540deafc8874",
   "e34ad951362efc1f",
@@ -13307,6 +13328,21 @@
   "c2ab82cf9e34b3d8",
   "3432b3fff6a7d49f",
   "cafc7de3dcdf420d",
-  "0a3ac576c860c7ee"
+  "0a3ac576c860c7ee",
+  "e6f765f5e8ddd561",
+  "0377f463c7e3e085",
+  "ba81e4f1cbca8a2f",
+  "9ddecb597c86689c",
+  "5cc4d62699ebe6c5",
+  "2e383f10a8d44124",
+  "a4ce53c2bc50ced0",
+  "0c8d30af32f6b4d3",
+  "7b0fb6b1e09a0f5f",
+  "1181d2e38ec66b8a",
+  "903e65f12821ebc1",
+  "5f392ea660d0c47e",
+  "208374284f3bf4ca",
+  "fa8ba970feca4589",
+  "98832b0eac9ea40c"
  ]
 }
