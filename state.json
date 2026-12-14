@@ -335,24 +335,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "c151e5b351540982",
-   "impact": 4,
-   "line": "The government raised twenty-three thousand crore rupees by selling short-term debt instruments known as treasury bills.",
-   "norm": "91 day 182 day and 364 day t bill auction result cut off",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-   "topic": "Government Treasury Bills",
-   "ts": "2026-12-09T07:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "55e7893817a4d49b",
    "impact": 3,
    "line": "The Reserve Bank of India released data on money market operations and bank liquidity for December 9, 2026.",
@@ -10508,6 +10490,32 @@
    "ts": "2026-12-14T20:57:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4c4eca1d54a8b715",
+   "impact": 4,
+   "line": "Donald Trump stated that the United States is seeking to supply crude oil to China.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1dQUGN1bHktOVVLZGZOSjl2MVFUR0JsdDR0cUlxUXpMTTNLd3B0TS1vNE50UHpteHZCRlpvYVliZS1najlOTzNZZzZRbmNYSHFkOGZROEo4RlBkV2RIZkJZNUtIWjI3Q1cxWGtFUGJjeEFDR1l2OUhMdHN0VzVldEJmUQ?oc=5",
+   "norm": "trump us seeks to supply crude oil to china",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Potential shifts in global crude oil trade routes could affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Table.Briefings"
+   ],
+   "title": "Trump: US seeks to supply crude oil to China - Table.Briefings",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T21:15:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10680,20 +10688,6 @@
   }
  ],
  "seen": [
-  "5dc5bb3a75d2c3c4",
-  "b36a16c7347b8312",
-  "a96795b998747a90",
-  "1b7e3241820a3640",
-  "fb4c92469ae723f5",
-  "3edf42f54840626b",
-  "d3f566ae6a0c4784",
-  "9a8f75aa47ff07d5",
-  "b8950e980556bcec",
-  "5fa6a9657ce19107",
-  "4771a0dcdf520ff6",
-  "79e97a6c75fd017f",
-  "99bb3b07c4a9c62d",
-  "ca914bfdd3b1390f",
   "aeaa44c1805d4896",
   "579adbb802edf5dd",
   "b937cce442fc48cb",
@@ -14679,6 +14673,20 @@
   "766d832ea99227c9",
   "e4877fbda7feb6bc",
   "e66e53ffcd116bef",
-  "147fd0c34606ffc7"
+  "147fd0c34606ffc7",
+  "c6bee4d7afd89a64",
+  "d5c3ff9511f1adf7",
+  "c26964f55dc2b03a",
+  "c92d83e3dc98ba0e",
+  "dbd83c8f497983a5",
+  "85424260ba9629d7",
+  "7ef725e8b625b87a",
+  "17d99d50bb3ebcfa",
+  "8013abb884ae755a",
+  "dd578b420d3ad20f",
+  "96ec6a2f1bcbf4fb",
+  "41dc77ad7fbd0bdc",
+  "494666522751c31b",
+  "4c4eca1d54a8b715"
  ]
 }
