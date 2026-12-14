@@ -325,42 +325,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "d4f570ea58d392b1",
-   "impact": 5,
-   "line": "Markets expect an American interest rate hike because price rises are staying high.",
-   "norm": "fed interest rate hike anticipated with inflation remaining stubbornly persistent charleston gazette mail",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "Charleston Gazette-Mail"
-   ],
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Charleston Gazette-Mail",
-   "topic": "US interest rates",
-   "ts": "2026-12-08T19:57:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a1e0b54d1a1bc1c6",
-   "impact": 5,
-   "line": "The US central bank is expected to raise interest rates again.",
-   "norm": "the federal reserve is poised to hike interest rates for the second time this year",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "NBC News"
-   ],
-   "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-   "topic": "US interest rates",
-   "ts": "2026-12-09T00:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "4563de7051e71aeb",
    "impact": 6,
    "line": "The US central bank is expected to raise interest rates.",
@@ -10473,6 +10437,52 @@
    "ts": "2026-12-14T17:51:51+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bbf6f4c5bb67c3b3",
+   "impact": 4,
+   "line": "Iraq has denied reports that it plans to leave OPEC and is instead asking for a higher oil production quota.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHN0MnhYMHBrSlkwTmUtTVNTaWdHejM3RU50MzBGQ2RHQkVOemphdlJJUF9UcEpBb1lCbW5BdG1wSlpITHB5bHdDYUNGaDdCSnNpaXVrbTRfYUFMVjVQUFdpeVFHT3N0TW9Ia3ROSmw0eElLUFN5WjJISUpZMkxYV2UxamhQNS0tTmI0THVpdnVOc2l2TERtREJMNFM?oc=5",
+   "norm": "iraq rejects opec withdrawal reports seeks higher production quota",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Iraq's push for a higher production quota directly involves crude oil supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Muslim Network TV"
+   ],
+   "title": "Iraq rejects OPEC withdrawal reports, seeks higher production quota - Muslim Network TV",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T20:10:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "b20c0ebc859c2261",
+   "impact": 3,
+   "line": "Trump announced an additional Christmas ceasefire between Russia and Ukraine.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1FsS2ZYdHhSa25PaE4xbHNMY2lHek83RUdVQXd3V0psdmMta0U2UmN3SVBmbjNXd3RraEp4aTI4Q01ORkRBQWVaa0wxWVEyMkQ2UEh2dGs2QW5UaHF3a3ZjeUt5YloxYW1oRG9VLTNFWUtJcHhmWVNWZDRFZ2UwVGhLYURHb0ZEeDRmNjFRMzFFY3RvamZ3Y2FkYm1vVDBBZGhpVzlCVQ?oc=5",
+   "norm": "trump announces additional christmas ceasefire between russia and ukraine",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "DD India"
+   ],
+   "title": "Trump announces additional Christmas ceasefire between Russia and Ukraine - DD India",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2026-12-14T17:39:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10490,9 +10500,7 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
-  "b20c0ebc859c2261": 1,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
  },
@@ -10647,18 +10655,6 @@
   }
  ],
  "seen": [
-  "2bf8f204d96f3939",
-  "35c2f9167220ce11",
-  "6b7830ac44806416",
-  "b3d0df45fbc6d614",
-  "ab325a2f00884e95",
-  "a98b4e5f0db60b4b",
-  "2ec74fb9ac056a0c",
-  "b9d643b479c6c534",
-  "0114ab097e91eaaa",
-  "ad6ef6160fb0d7db",
-  "d35ecc8464a1778c",
-  "1dc1879c9e01a057",
   "e7546dc8d05186bc",
   "8338501d602a32b6",
   "1c651f5a03d86a80",
@@ -14646,6 +14642,18 @@
   "200639387d439272",
   "1752949a90a565b9",
   "fcf449c2bf372580",
-  "a07d611a119654fa"
+  "a07d611a119654fa",
+  "96b3253f690a1aee",
+  "07a5a3c0d56bd9cf",
+  "c6afb480ded3b926",
+  "16cbdc9eaa862130",
+  "9f64ee96c999a5f9",
+  "a763bfd1e6bd4a6b",
+  "98acde374ac78f8b",
+  "ded3c56108ed5ffc",
+  "bba728ed3fee1ff2",
+  "19cfb8a7bb56e46e",
+  "bbf6f4c5bb67c3b3",
+  "b20c0ebc859c2261"
  ]
 }
