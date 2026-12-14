@@ -129,6 +129,16 @@
    "ts": "2026-12-14T07:45:44.524268+00:00",
    "verdict": "negative",
    "why": "Global markets watch US inflation views because they influence global borrowing costs and foreign investment flows into India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFItUUoxZkRzT3pDcXdHcy1vUUNPY1RMNWZhX0dJc3FNZVJsOTVBMkF6clhuTGNoeHNRaHdpZFJFMjBqM3B3dGh4Q3E3OW5UenpKRW1QWW5kb2ZyNVNSMmpORWhZa3p2d19IblFlYjNubVJhLU9neWpJX0t6THZKNmJaTjdCSi1JYUdsbDFJNFlXSWtQU21B?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "Financial market traders in India believe the central bank has finished raising interest rates.",
+   "ts": "2026-12-14T08:01:19.639964+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a pause in interest rate hikes removes the pressure of rising borrowing costs for businesses and financial institutions."
   }
  ],
  "events": [
@@ -6982,7 +6992,8 @@
    "sentiment": 1,
    "sources": [
     "EnviroNews Nigeria",
-    "Peoples Gazette Nigeria"
+    "Peoples Gazette Nigeria",
+    "PM News Nigeria"
    ],
    "title": "Nigeria’s oil output hits 1.716m barrels daily, sustains OPEC quota compliance - EnviroNews Nigeria",
    "topic": "Crude oil supply",
@@ -8947,6 +8958,89 @@
    "ts": "2026-12-14T06:17:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "480881af5147f320",
+   "impact": 4,
+   "line": "Brent crude oil stands at $85.71 as the US denies Iran mine claims.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXQ2UVdBM19jaDlWUWpiSmE4b2RseWhEUmMxdEdsV3BmdmNJM21RWlJBZjU0RDBUUzVlSnA1ZHJzOGdudmFTT3UzQVZra3N3aDZZd0pTMTR0eXhxSk9tWDhtWUltWkoyY0s4Qkoxb0d6MXVCckRpd3NhandET19HU0dpMFpvU1dDR3lmOUtyQlV3TE42dUJwZGtBMDZkRWhHVG5GcHVn?oc=5",
+   "norm": "oil price today brent 85 71 as us denies iran mine claims",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Oil Price Today: Brent $85.71 as US Denies Iran Mine Claims - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T06:51:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "529b561c9e07612c",
+   "impact": 5,
+   "line": "Financial market traders in India believe the central bank has finished raising interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVFItUUoxZkRzT3pDcXdHcy1vUUNPY1RMNWZhX0dJc3FNZVJsOTVBMkF6clhuTGNoeHNRaHdpZFJFMjBqM3B3dGh4Q3E3OW5UenpKRW1QWW5kb2ZyNVNSMmpORWhZa3p2d19IblFlYjNubVJhLU9neWpJX0t6THZKNmJaTjdCSi1JYUdsbDFJNFlXSWtQU21B?oc=5",
+   "norm": "india rate swaps indicate traders expect rbi s rate hikes are over",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "An end to rate hikes brings relief to credit growth and stabilizes borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable interest rates help keep home loans steady, supporting property buying.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "India rate swaps indicate traders expect RBI's rate hikes are over - FlipItMoney",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-14T07:57:10+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "7f187ec66cf92468",
+   "impact": 3,
+   "line": "Palm oil prices lost their early gains because high stock levels cancelled out support from crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XdnBDUGtuZS1raEpRTTJCdHF0azFNN0pjeGV0cTFQaUJMTVU3X1VTWXptdXliVndSb09naGprSnYyYWxFUlJJRjVPM181M0ZZ0gFWQVVfeXFMT2NBcXpheTJ2VUVSeGpHRWdkT3MyVmM5WmZ0cUVFYzJvX3Q0NWZfY2R4SExLT2lqZ3VFNnZ1ZFBvY21oTmpfVk8wRzRzTXZQZnhSTWUzMnc?oc=5",
+   "norm": "palm gives up early gains as high stockpiles counter crude oil support",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Palm oil is a key raw material for consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Recorder"
+   ],
+   "title": "Palm gives up early gains as high stockpiles counter crude oil support - Business Recorder",
+   "topic": "Palm oil prices",
+   "ts": "2026-12-14T05:37:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9073,29 +9167,6 @@
   }
  ],
  "seen": [
-  "26cf375475b1ff21",
-  "75f8c15e42c4a888",
-  "cc240a4b12f027dc",
-  "9a2ea117cf0fa860",
-  "634e8cc64f9d2304",
-  "6f31a43bdfd855e0",
-  "ed1133a85ad2f6d4",
-  "4e97198e49183825",
-  "5e887a28342f78d2",
-  "c8bcf31f0582ecc5",
-  "12400f82ec1069d5",
-  "27861d7c01844a40",
-  "263c59fc5f2d1843",
-  "bd6a3b60fbcbdcd9",
-  "01024a8c6c784405",
-  "fa2e1851cd8ebedc",
-  "566f7a41e2f5cbb8",
-  "06f202e10396c6a8",
-  "682d3048191a08a2",
-  "33a4c97836c49151",
-  "898972084251494a",
-  "04e519ba114c4c66",
-  "4054af5e27afa19b",
   "25d18bd988f76e31",
   "c81fe58412c5881f",
   "b0af12c2d45dc409",
@@ -13072,6 +13143,29 @@
   "ecab63d1252db03f",
   "490e839faf78a53c",
   "c9591714755c3f5f",
-  "7baf1fbd0507d2f3"
+  "7baf1fbd0507d2f3",
+  "90a58ee9aa6d7862",
+  "cfe2ed0a655e5612",
+  "e011401338bcc3f8",
+  "e84e018a26812c1a",
+  "b588c86c06b0ec6a",
+  "f67e159fd586b6d2",
+  "90438529f15946ec",
+  "f639d9e040275fa6",
+  "17dbb8e0762fd8fc",
+  "39adf1c0493652b3",
+  "d96fa22093fccf85",
+  "e6db8dcdac8ce932",
+  "89aac19e550119cb",
+  "ada91cea24d11bd2",
+  "cf532370f840b3a1",
+  "ff23049922672dcd",
+  "50901345ee9e2457",
+  "a4b3c3d8cea153e3",
+  "480881af5147f320",
+  "0c1ea370a73f2124",
+  "529b561c9e07612c",
+  "7f187ec66cf92468",
+  "1436111f2d68e758"
  ]
 }
