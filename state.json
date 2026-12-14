@@ -3735,7 +3735,8 @@
     "Yahoo Finance",
     "marketscreener.com",
     "CNBC",
-    "BusinessWorld"
+    "BusinessWorld",
+    "The Star"
    ],
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - www.marketscreener.com",
    "topic": "India Canada trade",
@@ -6602,7 +6603,8 @@
    "sources": [
     "Bangladesh Sangbad Sangstha (BSS)",
     "Vanguard News",
-    "Ahram Online"
+    "Ahram Online",
+    "Business Recorder"
    ],
    "title": "Iraq says not planning to quit OPEC - Bangladesh Sangbad Sangstha (BSS)",
    "topic": "Crude oil supply",
@@ -7089,6 +7091,32 @@
    "ts": "2026-12-13T23:29:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "88c39489d7771d7e",
+   "impact": 4,
+   "line": "Nigeria's daily oil production has reached 1.716 million barrels while maintaining its assigned quotas.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVhCeUxsVmtLNFNzUHFxR3RZNFZjVC1IYnIwX3p4VnE4OHlSODZCNnUxZjRONy12MHdvMzk1X2dDMHJSc015WkZxOXhhWnQ0akYtZlRYWXVhNGxSNFRuRVRRWF83Q24tdmdWQ3gxSHZrUjA1UlRDcllaVkhpYnZKeFE0VGQtaTJNTVptUnV0Wk01VzNiSUU1NWo5eFItZWMtV3o1REgwUXpURVlFS2tTMg?oc=5",
+   "norm": "nigeria s oil output hits 1 716m barrels daily sustains opec quota compliance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady global oil production and compliance support stable energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "EnviroNews Nigeria"
+   ],
+   "title": "Nigeria’s oil output hits 1.716m barrels daily, sustains OPEC quota compliance - EnviroNews Nigeria",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-13T23:34:56+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -7096,10 +7124,9 @@
  "initialized": true,
  "last_brief": "2026-12-13",
  "last_digest": "2026-12-13T15:01:22.126080+00:00",
- "last_risk_check": "2026-12-13T17:31:01.326086+00:00",
+ "last_risk_check": "2026-12-14T00:30:57.519318+00:00",
  "retries": {
   "599e3532d388e311": 1,
-  "5a01a1669c99df07": 1,
   "63121390eab5080e": 1,
   "8770d6c3026de17f": 1
  },
@@ -7179,26 +7206,13 @@
   {
    "score": 37,
    "ts": "2026-12-13T17:31:01.326086+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-14T00:30:57.519318+00:00"
   }
  ],
  "seen": [
-  "2fffdbfd6713ee8d",
-  "9b636a5d173fd898",
-  "20fc68ec57ec8ecc",
-  "e7de2ff455d545ea",
-  "c72be77da6e22ef0",
-  "f79c1e103e18da29",
-  "d7d83b650b17478d",
-  "619a72cff12f9dfb",
-  "22e0a94e675dcdb8",
-  "f4132714b45a9206",
-  "10110f5c463b2970",
-  "14b004a82c50822b",
-  "70046800d3f9dabc",
-  "cafd19a7900d2280",
-  "1d64263ac5b0a6a5",
-  "4c0407ea504a180a",
-  "e96fd9cbccad941a",
   "169d286002134f1a",
   "dc3f6134fb7cd91c",
   "fcdc4ad900d33101",
@@ -11181,6 +11195,23 @@
   "03ef9bb9e1246458",
   "4c61601794afd137",
   "29a8ba1fb5f8795c",
-  "6d6cc4afb454fc86"
+  "6d6cc4afb454fc86",
+  "2c647dab60df6736",
+  "cf8ae40fcf38c473",
+  "17383868ae9c8e3d",
+  "4aa4dce20b3baee6",
+  "720da7a77a04d9b3",
+  "9e44c9a0f42409a5",
+  "b1f3a7e9a494c366",
+  "20956d498fe874fc",
+  "709c076ca0610d99",
+  "9f5b08604fdac9db",
+  "38466df76642834e",
+  "88c39489d7771d7e",
+  "ecc35c42f63e34c7",
+  "20887cca2dab30d3",
+  "afaa4660fb3e55ac",
+  "31cbcde54b1d8df3",
+  "5a01a1669c99df07"
  ]
 }
