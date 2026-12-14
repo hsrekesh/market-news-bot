@@ -89,64 +89,29 @@
    "ts": "2026-12-14T17:01:17.099921+00:00",
    "verdict": "mixed",
    "why": "Global crude oil supply changes affect international oil prices, which directly impact India's import costs and domestic fuel economics."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WTW5Jc1dhbHI0b2VKWktqejNpNFNuVW9tSjU0R1J5RXlRQVJMMHhSSVZVNkM2OVFoei1lemdjaGdsdFRSVGUwYkFfOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The New Region)",
+   "title": "Iraq has reached its maximum oil export capacity while talks continue with OPEC to increase its quota.",
+   "ts": "2026-12-14T17:15:45.552771+00:00",
+   "verdict": "mixed",
+   "why": "Global crude oil supply levels directly dictate international oil prices, which impact India's import bills and domestic inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3UwdV8ydTliNHRQMnBTTk5RWTlnWnFhb05EU2c1bkR2d1k4Y2dTcFl4MXNRLUdEY0V4YjZNbGtnLWhhdUZSejRNdElOR0tJek95OEgwcmU5RVk5S1M0em14Q2pHZEFFWVY0ZlA4a0RFaU1IcWZIRUNlVVB1MGphSEZOS1diTlp2ckJxNEwzZ2ZCV3VwVFZINmJwTGs4dVpodGIzQkRjN2I4cF9fcFd1dTZ0LUNyak5jWHBoUk1n?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Upturn)",
+   "title": "Trump opened the G20 Summit by focusing on trade, war, peace, and criticizing the Federal Reserve.",
+   "ts": "2026-12-14T17:15:45.552771+00:00",
+   "verdict": "mixed",
+   "why": "Markets pay attention when global leaders discuss major trade and geopolitical issues or criticize central banks, as it can cause shifts in investor mood."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "bbed3c895731dc5d",
-   "impact": 5,
-   "line": "Reports suggest a US interest rate hike in December is looking very likely.",
-   "norm": "federal reserve a december rate hike looks almost certain here s how i m investing through it",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "Nasdaq",
-    "Yahoo Finance"
-   ],
-   "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It. - Nasdaq",
-   "topic": "US interest rates",
-   "ts": "2026-12-05T17:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "2e19f639b949b62f",
-   "impact": 6,
-   "line": "Finance Minister Sitharaman explains government steps to control price rises after an interest rate increase by the Reserve Bank of India.",
-   "norm": "inflation has to be addressed fm sitharaman outlines centre s steps after rbi rate hike",
-   "official": false,
-   "sentiment": -1,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "‘Inflation has to be addressed’: FM Sitharaman outlines Centre’s steps after RBI rate hike - Telegraph India",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-05T18:27:40+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "bb84683845e38c90",
-   "impact": 5,
-   "line": "Upcoming stock market movements depend on US interest rate decisions, Budget hopes, and crude oil prices.",
-   "norm": "markets next week will sensex nifty extend gains fed policy budget expectations and crude oil hold the key",
-   "official": false,
-   "sentiment": 0,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "Markets Next Week: Will Sensex, Nifty extend gains? Fed policy, Budget expectations and crude oil hold the key - Business Today",
-   "topic": "Market weekly outlook",
-   "ts": "2026-12-06T02:11:37+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9470,7 +9435,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "95.1 The Bull"
+    "95.1 The Bull",
+    "KCHA News"
    ],
    "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts - 95.1 The Bull",
    "topic": "US interest rates",
@@ -9969,6 +9935,78 @@
    "ts": "2026-12-14T16:31:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "71966bc182fbbecb",
+   "impact": 5,
+   "line": "Iraq has reached its maximum oil export capacity while talks continue with OPEC to increase its quota.",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WTW5Jc1dhbHI0b2VKWktqejNpNFNuVW9tSjU0R1J5RXlRQVJMMHhSSVZVNkM2OVFoei1lemdjaGdsdFRSVGUwYkFfOA?oc=5",
+   "norm": "iraq reaches maximum oil export capacity amid ongoing opec talks to increase quota minister",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Iraq reaching maximum export capacity and ongoing OPEC quota talks directly impact global oil dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The New Region"
+   ],
+   "title": "Iraq reaches ‘maximum’ oil export capacity amid ongoing OPEC talks to increase quota: Minister - The New Region",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T16:43:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f4c540993c393186",
+   "impact": 5,
+   "line": "Trump opened the G20 Summit by focusing on trade, war, peace, and criticizing the Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3UwdV8ydTliNHRQMnBTTk5RWTlnWnFhb05EU2c1bkR2d1k4Y2dTcFl4MXNRLUdEY0V4YjZNbGtnLWhhdUZSejRNdElOR0tJek95OEgwcmU5RVk5S1M0em14Q2pHZEFFWVY0ZlA4a0RFaU1IcWZIRUNlVVB1MGphSEZOS1diTlp2ckJxNEwzZ2ZCV3VwVFZINmJwTGs4dVpodGIzQkRjN2I4cF9fcFd1dTZ0LUNyak5jWHBoUk1n?oc=5",
+   "norm": "trump opens g20 summit puts trade war and peace on agenda criticises federal reserve",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Business Upturn"
+   ],
+   "title": "Trump opens G20 Summit, puts trade, war and peace on agenda; criticises Federal Reserve - Business Upturn",
+   "topic": "G20 Summit agenda",
+   "ts": "2026-12-14T16:28:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a3bb00965aa67d79",
+   "impact": 3,
+   "line": "OPEC has left its global economic growth forecasts unchanged.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWi1RdU1QZTVYck5QZFNVTC1mclF5TlZnSEdWOHZzSXNqWkg1cmlrSDZJQ05fZVphMG8xclRvRXFROVBKbUdMMFMwVUFlNjFXZTBkOTF6bm5WSmhnQkFNWmFDaF9TOVFJNWxSSGdEUE4wbFNxT09oSnpXTXhPam9iVmlEbUFVTFV0ak5Rc2d4eEhsS3c0?oc=5",
+   "norm": "opec keeps world growth projections unchanged",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "OPEC keeping growth projections steady has a neutral effect on energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Breakingthenews.net"
+   ],
+   "title": "OPEC keeps world growth projections unchanged - Breakingthenews.net",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T13:08:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9984,7 +10022,6 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
-  "71966bc182fbbecb": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "96b3253f690a1aee": 1,
@@ -10139,31 +10176,6 @@
   }
  ],
  "seen": [
-  "a2f913205853ef04",
-  "0407ff13744f2502",
-  "272e60cfcd21d5c0",
-  "00a9bc557f61425c",
-  "9a20426f32bf5ad1",
-  "7232a104596ab894",
-  "db1909639c351938",
-  "e74e2bc2ea85a371",
-  "a18bfc0594dc76ff",
-  "245abacf3922c241",
-  "078cec11bb964813",
-  "e9f02a992c3c7271",
-  "26966fc225b9e560",
-  "d26bff6279f59eb1",
-  "1940e1bc2cbcf38c",
-  "09e397cf60152454",
-  "b76c921913af6a37",
-  "891fc275dd194ce2",
-  "c4f0b819ce07be81",
-  "7d87abdb55686f49",
-  "02393572fd673169",
-  "09f97624fd5f38eb",
-  "373c11f1becca968",
-  "f7325ed68734aa03",
-  "98822da62ced58a7",
   "7a177af413373a96",
   "ac782ea576f66f69",
   "622bc358ac190ca1",
@@ -14138,6 +14150,31 @@
   "6936e78595ce4058",
   "3da4fb737928a8ac",
   "6141bff80129d348",
-  "55fc59911557fe6f"
+  "55fc59911557fe6f",
+  "185f7ce6807e166a",
+  "8e7cbfe770be839e",
+  "5417a84599ac90f9",
+  "bcd7797d4d8cb5f1",
+  "5b639edf8cc60f35",
+  "6b02fa354b94799d",
+  "bf87e67808098359",
+  "24b5920dfd689d49",
+  "99b4864a75baa19c",
+  "d99446d2f36b5ffd",
+  "d788b9fdaef82bff",
+  "c56ed60029c9e187",
+  "44b7353f3fb343d5",
+  "f50b71ab15363af9",
+  "a792e9db06397634",
+  "f553728d78e048bf",
+  "cf73e02f8cb82f2d",
+  "6ff4fb9361eaabee",
+  "098c1a79ab211114",
+  "56dc1c68037fecc8",
+  "71966bc182fbbecb",
+  "f4c540993c393186",
+  "9437fac5aa652019",
+  "a3bb00965aa67d79",
+  "3e015234c5bcc4f1"
  ]
 }
