@@ -309,63 +309,19 @@
    "ts": "2026-12-14T19:31:01.044374+00:00",
    "verdict": "mixed",
    "why": "Global markets and the Indian economy watch US interest rates because they influence how foreign money moves across the world and affect currency exchange rates."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGhVMk8wYjZVMWtvYV8xYmpOTjJEUDlyQm91MEpPS25pcnp2WFh2YmMtdG9NUjZFVnJReWlmbk5YSmVQUURXdVF2WmdkTXFGV1hVcDBzb2hVYmZWaGRvNGRabmlWYTgxSFhYOGlrM21LOGFxVzJ2YkNySGJhZTY2ZzdtYktOLVZXWDBrRHpzT1dFVGFqckZTN3ZPanR3SXhtSTRCV0xGdEZrSXp4QjRQNndaeTB1T0ZiNFM4REpoMHNVX3VlWVIyLTJMZk5JaC1HYnNMaW930gHbAUFVX3lxTFAyUEx3QVZWSHhOdUREdldHZmRnalhITVdrUVBjeHNSWEJpU1hzQ2N5ZGhFYnY3dXFST01MVmdWX094OEtfU29xSTR5MHJ5dUFFQXZlaG9kZ0RrbEhLM012S1JOT3ViTmtTTVBQY3VLWFlGc0drNEVLY0RwclBacFQ4cWZ3ZnphQm4tQVBkYzg4V1JaX1B6dnhBdXhzLVVjcTNqVmNBQ0hQdkNqU29sWl9yTnVNMHJCcmdlal80bEVPTkZGaXBuU2ZUb3k4cHdBQW1xSnJiQWlEcGR5Zw?oc=5",
+   "sec": "Banks, Infra",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "State Bank of India has approved a loan for telecom company Vodafone Idea.",
+   "ts": "2026-12-14T19:45:45.284178+00:00",
+   "verdict": "positive",
+   "why": "Markets care because it involves major public sector banks lending to a prominent, debt-laden telecom player whose financial health affects the broader market stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9609c945bb26fbe8",
-   "impact": 3,
-   "line": "State governments raised nearly 29,567 crore rupees by selling bonds through a Reserve Bank of India auction.",
-   "norm": "result of yield price based auction of state government securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "topic": "State Government Borrowing",
-   "ts": "2026-12-08T09:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "44ef2ba232cc32f9",
-   "impact": 3,
-   "line": "The Reserve Bank of India conducted an auction for state government securities on December 8, 2026.",
-   "norm": "state government securities",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "State Government Securities - Full Auction Result",
-   "topic": "State Government Borrowings",
-   "ts": "2026-12-08T11:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "99c848259ac777c9",
-   "impact": 5,
-   "line": "Reports suggest a high chance of a US central bank interest rate hike.",
-   "norm": "federal reserve interest rate hike 95 likely 2027 unclear",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "The Cryptonomist"
-   ],
-   "title": "Federal Reserve Interest Rate Hike 95% Likely, 2027 Unclear - The Cryptonomist",
-   "topic": "US interest rates",
-   "ts": "2026-12-08T20:57:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10433,6 +10389,89 @@
    "ts": "2026-12-14T19:23:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c6bf82a511dfb9a2",
+   "impact": 4,
+   "line": "Global crude oil prices rose slightly with WTI settling at $77.52 and Brent oil at $85.02 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZktLdE03emJIME9ZRFNXSk5MNnNsR1lUTU9mRjRwbzg0NUZZdThidkhURGVyQUdNRHNvVUxlTERJLUZwaFdMYlJJaUtHRDJMX2F0YnVqZWJVTjJxU0NHVWZ4c3AwLUVrR0FZYkJZM2NfMVBOcVdxWldfd2xsdVdmRGRVWXhRNnVnZ1RGYlpvTDJQNU13ZE5LN25GMXdsanBXelppZzBad3dqRHE3YVBWU3ExbFpjUmZFbmx3am5pZ0JPS2VEQWo3aG1GdWh5NmdobWhaV0owb2FoRi1fMS1EOA?oc=5",
+   "norm": "january wti crude oil contract closes up 0 32 or 0 4 settles at 77 52 per barrel february brent oil was last seen up 0 25 or 0 3 to 85 02",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher global crude oil prices affect energy companies and refining costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "January WTI Crude Oil Contract Closes Up $0.32, or 0.4%; Settles at $77.52 per Barrel. February Brent Oil Was Last Seen Up $0.25, or 0.3%, to $85.02. - marketscreener.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-14T19:39:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "857687ac04ec3d81",
+   "impact": 4,
+   "line": "India plans to offer tariff preference to Canada on yellow peas imports when purchases resume.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVRXX3hzbm1HNUdtZ3JzVXBlVXNLRUtnU2Exd21yQm5HUGQxbnZGT1JVc2tLeHAwUVE4ZzI2c2lMcGVqNndNZXpXXy1SWGI3WFZSMm5VOG1OcWExc2ctbGpMZXpuaHgzeXcyX21mM0VYSk13VS1QLTlMdm15UWluTGJ1WjFrd1pIOWNnZlA1bUFxVTVRZ0RSazZqWkdMODluRDZlcDRrMHBGejZ1U0RoQkpOS3JZY3VaWDZscEZHRE84VWUwdjd1bTl4X2UwUWFCc1JjX0RCdnlDYTZz0gHjAUFVX3lxTE9WTjlFQ3NnYThHOTJ2Rmk0dzFNWVpZamNpaDNoT3JfNk5JU3VYRW1TYUhKX2tHNUFrenUxQ0U0RHRJeEJRNHVuQTVLd0YyczRaeUs0cHhrWjdPbGRNU1FmWWFVenpmN20wM1lMRVl4OFFGdHFlTHdIRWpGelFZaWdkcXBMSFVZVjVvSXZUNHo5T3k3TEVhaGplTGd6d0d2dFZHSDQwRWd2cjRvWlhWNUVwZlJXcDlLa093eldSMjZDY25fYm5Wb3JhSVl1Y2pVeTVRX1IwWEpMYTVUSW5OMXFWdUNz?oc=5",
+   "norm": "india to give canada tariff preference on yellow peas when it decides to import",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Affects raw material costs for food and pulse processors.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "India to give Canada tariff preference on yellow peas when it decides to import - BusinessLine",
+   "topic": "Canada yellow peas tariff",
+   "ts": "2026-12-14T15:58:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "702d767487290559",
+   "impact": 5,
+   "line": "State Bank of India has approved a loan for telecom company Vodafone Idea.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcGhVMk8wYjZVMWtvYV8xYmpOTjJEUDlyQm91MEpPS25pcnp2WFh2YmMtdG9NUjZFVnJReWlmbk5YSmVQUURXdVF2WmdkTXFGV1hVcDBzb2hVYmZWaGRvNGRabmlWYTgxSFhYOGlrM21LOGFxVzJ2YkNySGJhZTY2ZzdtYktOLVZXWDBrRHpzT1dFVGFqckZTN3ZPanR3SXhtSTRCV0xGdEZrSXp4QjRQNndaeTB1T0ZiNFM4REpoMHNVX3VlWVIyLTJMZk5JaC1HYnNMaW930gHbAUFVX3lxTFAyUEx3QVZWSHhOdUREdldHZmRnalhITVdrUVBjeHNSWEJpU1hzQ2N5ZGhFYnY3dXFST01MVmdWX094OEtfU29xSTR5MHJ5dUFFQXZlaG9kZ0RrbEhLM012S1JOT3ViTmtTTVBQY3VLWFlGc0drNEVLY0RwclBacFQ4cWZ3ZnphQm4tQVBkYzg4V1JaX1B6dnhBdXhzLVVjcTNqVmNBQ0hQdkNqU29sWl9yTnVNMHJCcmdlal80bEVPTkZGaXBuU2ZUb3k4cHdBQW1xSnJiQWlEcGR5Zw?oc=5",
+   "norm": "state bank of india sanctions vodafone idea loan other psbs may follow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lending exposure to a heavily indebted telecom company involves both interest income and credit risk.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Securing loans helps maintain and build out telecom infrastructure.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "State Bank of India sanctions Vodafone Idea loan, other PSBs may follow - Business Standard",
+   "topic": "Vodafone Idea loan",
+   "ts": "2026-12-14T17:51:51+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10450,7 +10489,6 @@
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "8cf0f20885fa839c": 1,
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10607,22 +10645,6 @@
   }
  ],
  "seen": [
-  "33a1632a3940836a",
-  "3d6cdd2151eb8c4e",
-  "48c9b1835cf71634",
-  "36a589b659b52fcc",
-  "0bd6aee20e801edb",
-  "1e697a6a98a48b4f",
-  "1e0e91074ee9740c",
-  "7aca12c11baa4117",
-  "4b04b90e4c8660be",
-  "ea9f8ce01cffd44c",
-  "533b5271c89e0fe6",
-  "896aa4e7f8e1d6c5",
-  "f1df1bc09903b1bc",
-  "e2f53baf26255498",
-  "87ed17ad95f34ad0",
-  "321a34b3fd18fcd6",
   "c0924e7e2087cf65",
   "521018d34d1e87f7",
   "528db0919b2e657a",
@@ -14606,6 +14628,22 @@
   "05de7dd2642db23b",
   "0774cfb647e91cde",
   "1fcad348aae77b41",
-  "cd83ce558fd4bebe"
+  "cd83ce558fd4bebe",
+  "943e6524592d1416",
+  "2086f065176c4830",
+  "e0e1eb09ba97688e",
+  "8cf0f20885fa839c",
+  "f823a7e4eacec7f2",
+  "209219f83c9a9ef1",
+  "31b48517dca08530",
+  "cd5be39088e8c8f2",
+  "d9687dc449c205be",
+  "88605f8a44eac62f",
+  "c6bf82a511dfb9a2",
+  "8cc6a7fc53d3bfb2",
+  "16a9a746e96a0bac",
+  "54aacdb916b81383",
+  "857687ac04ec3d81",
+  "702d767487290559"
  ]
 }
