@@ -39,81 +39,29 @@
    "ts": "2026-12-14T16:15:46.676725+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in Saudi oil production directly influence global crude supplies and energy prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamZDTm5ZYnFJbm5MWThBaHdKYnR2RHhLNDRiSUlZZEdreWNId2IyUkh3VUdmU04tNzEtbTdmUy0wdHFIUENiVlcxU2gtU2ctdUpJVTNnbDdfWlhDZUVWN0pPZk5semI5VEczTzNXWi1UeGlDdmpiMDFtS2FpXzgyOUl0ZzhadDFJSFk3dVFyaGlUcFN2X041aw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Financial firm ING reports that a large surplus in oil will likely push down Brent prices in 2027.",
+   "ts": "2026-12-14T16:31:03.694200+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and help control inflation for net-importer countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnBBZjlfS3hkY0xxSHNEWTQxQUJIWGFFWklOVlBHaTVoSzByMXZ6TThlX0E0bk1wMVlBX3hRQ2E0TkRUcmhHa25yTTBkc19fajlsVU1VenRES3BuQ1ZGc3pkR25keXNENFphZndqQUxHenRYWm1naWdTODhXNlZJOTVzSEt1YWdyRnVQcE1welIwbENJZmlHcmY1V1Fva2o3Rmd3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PrimeXBT)",
+   "title": "Saudi Arabia's crude oil production dropped to 9.30 million barrels per day in November.",
+   "ts": "2026-12-14T16:31:03.694200+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in oil output by major producers can alter global oil prices, influencing inflation and import costs for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "b64414076b256816",
-   "impact": 5,
-   "line": "The Reserve Bank of India raised the special loan interest rate for primary dealers to 6.00 percent.",
-   "norm": "rbi revises standing liquidity facility rate for primary dealers to 6 00 following repo rate hike",
-   "official": false,
-   "sentiment": -2,
-   "sources": [
-    "TaxCorp AI"
-   ],
-   "title": "RBI revises Standing Liquidity Facility rate for Primary Dealers to 6.00% following repo rate hike - TaxCorp AI",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-05T14:52:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "2063cad415c4afab",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key lending rate by 0.50 percent, the highest hike in four years.",
-   "norm": "what rbi s 50 bps interest rate hike the highest in four years signifies",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "India Today"
-   ],
-   "title": "What RBI’s 50 bps interest rate hike, the highest in four years, signifies - India Today",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-05T14:56:20+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "39f1d4ee2a7415d0",
-   "impact": 6,
-   "line": "The Clothing Manufacturers Association of India is worried about the Reserve Bank of India raising interest rates by 0.50%.",
-   "norm": "cmai expresses concern over rbi s 50 bps repo rate hike flags rising borrowing costs and demand pressures for garment manufacturers",
-   "official": false,
-   "sentiment": -3,
-   "sources": [
-    "Apparel Views"
-   ],
-   "title": "CMAI expresses concern over RBI’s 50 bps repo rate hike; flags rising borrowing costs and demand pressures for garment manufacturers - Apparel Views",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-05T11:42:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "23fc0bb418bf0844",
-   "impact": 5,
-   "line": "The Reserve Bank of India has updated the penalty interest rates for banks that fail to maintain required cash and asset reserves.",
-   "norm": "rbi revises penal interest rates on crr and slr shortfalls following bank rate increase to 6 25",
-   "official": false,
-   "sentiment": -1,
-   "sources": [
-    "TaxCorp AI"
-   ],
-   "title": "RBI Revises Penal Interest Rates on CRR and SLR Shortfalls Following Bank Rate Increase to 6.25% - TaxCorp AI",
-   "topic": "RBI penal interest rates",
-   "ts": "2026-12-05T14:52:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -4692,7 +4640,8 @@
    "sentiment": 0,
    "sources": [
     "Nigerian NewsDirect",
-    "The Sun Nigeria"
+    "The Sun Nigeria",
+    "TVC News"
    ],
    "title": "Nigeria meets OPEC quota for seventh consecutive month - Nigerian NewsDirect",
    "topic": "Crude oil supply",
@@ -9862,6 +9811,104 @@
    "ts": "2026-12-14T14:09:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "1b33f578fb699e49",
+   "impact": 3,
+   "line": "Canadian paper tariffs will decrease under a trade deal with India.",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HZnFPQ0otZmdhY3ZqZFB1X2IySEpIMWZJd3UycWhVcWdFMnNyUnNQOEo2WDdULWZzZVp0QzJuZUpMRnpDeDBPUThjd2ZqeENRWk8wMVFvRjFHU2ZnVTVnNA?oc=5",
+   "norm": "canadian paper tariffs to fall under trade deal with india",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Papnews"
+   ],
+   "title": "Canadian paper tariffs to fall under trade deal with India - Papnews",
+   "topic": "India Canada trade",
+   "ts": "2026-12-14T16:18:20+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2723ff97c3f1faba",
+   "impact": 4,
+   "line": "OPEC crude oil production increased by 447,000 barrels per day in November.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXQ3elJkdmRMSF9TZkZ3ZDBobTFtRmk0dDhfam5xU0NCM0x5WkxSZXlNbWdCMzBDSW9tdXIzUUVmemFCcUM5ZDhnYUxoZWFNMmIzQnZ6NmJ3V1Bhb2pKbUJNdk5Yd2RPaFFVbldQRlZkemZpLUN6TXJ1QXNCdkttcDhSbWxHWXJXR0hUZlA4QU95OUNFZWRzdHlidXTSAaQBQVVfeXFMUDNpTzNLVWFmVjR1alN3b29UV2ZxdkhieDhwTld6VFpOc2I0MTlCQnVPdTM5YVM1Wm1nUEtBOS1FdlkyalNJNDBraWt0QmFEbnU5V1JHdmZxdGxTbzhwMk40Zm42dUNqcmZ3MklrLWJ1VUxfN2pwZHVNSlU4Nkk4TmVYcTJTNlpYVnplWGxuLUxtN2VaS1E2d2hCNnpjRS1YZWFRQlg?oc=5",
+   "norm": "opec crude production rises by 447 000 bpd in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher production by OPEC shifts global crude supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Anadolu Ajansı"
+   ],
+   "title": "OPEC crude production rises by 447,000 bpd in November - Anadolu Ajansı",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:01:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7b95e84b955e6c80",
+   "impact": 5,
+   "line": "Financial firm ING reports that a large surplus in oil will likely push down Brent prices in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamZDTm5ZYnFJbm5MWThBaHdKYnR2RHhLNDRiSUlZZEdreWNId2IyUkh3VUdmU04tNzEtbTdmUy0wdHFIUENiVlcxU2gtU2ctdUpJVTNnbDdfWlhDZUVWN0pPZk5semI5VEczTzNXWi1UeGlDdmpiMDFtS2FpXzgyOUl0ZzhadDFJSFk3dVFyaGlUcFN2X041aw?oc=5",
+   "norm": "brent large surplus to weigh on prices in 2027 ing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Brent: Large surplus to weigh on prices in 2027 - ING - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T14:14:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bd686e62f4af7ba0",
+   "impact": 5,
+   "line": "Saudi Arabia's crude oil production dropped to 9.30 million barrels per day in November.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnBBZjlfS3hkY0xxSHNEWTQxQUJIWGFFWklOVlBHaTVoSzByMXZ6TThlX0E0bk1wMVlBX3hRQ2E0TkRUcmhHa25yTTBkc19fajlsVU1VenRES3BuQ1ZGc3pkR25keXNENFphZndqQUxHenRYWm1naWdTODhXNlZJOTVzSEt1YWdyRnVQcE1welIwbENJZmlHcmY1V1Fva2o3Rmd3?oc=5",
+   "norm": "saudi crude output falls to 9 30 million bpd in november opec report shows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower supply from major producers can impact global energy pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Saudi crude output falls to 9.30 million bpd in November, OPEC report shows - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T15:02:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -9869,17 +9916,15 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
- "last_risk_check": "2026-12-14T15:15:50.046448+00:00",
+ "last_risk_check": "2026-12-14T16:31:03.694200+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2723ff97c3f1faba": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "63121390eab5080e": 1,
   "71f2ea525b22bebe": 1,
-  "7b95e84b955e6c80": 1,
   "8770d6c3026de17f": 1,
   "96b3253f690a1aee": 1,
   "ac649e20e7f13197": 2,
@@ -10026,25 +10071,13 @@
   {
    "score": 46,
    "ts": "2026-12-14T15:15:50.046448+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-14T16:31:03.694200+00:00"
   }
  ],
  "seen": [
-  "a19b8ba15d93bf96",
-  "f5b78a5f9188ad4d",
-  "448842d4c3dcfa96",
-  "4af2547d9de308fd",
-  "a5ad0593981a5637",
-  "e969407caf7e7ad8",
-  "0f41a86dc16b8c79",
-  "ad5aeeec06f4c42f",
-  "1b968934010035af",
-  "f831efcca6cbd4f1",
-  "42cfdcfa8cbf2338",
-  "7a15e31f52f347cd",
-  "f19ac61c391973b0",
-  "43214f0bb0e46d34",
-  "3efd387d2abafe6c",
-  "34b6c0119a1519ae",
   "c5e5e16d91638b97",
   "53cc8892f2652cd3",
   "ada3d395cfe5a230",
@@ -14028,6 +14061,22 @@
   "a867d0e6611c1b31",
   "6cbf892f702357d0",
   "10c8ac706578ccc0",
-  "210996eee9aa9215"
+  "210996eee9aa9215",
+  "e0c3a32740e1536c",
+  "529ed29e0fdc921d",
+  "9acbfc1c5a57a1b4",
+  "9a106990f73c3a7e",
+  "14550e164e910ad2",
+  "29666b05c2a84c38",
+  "608e7ba117bafdf3",
+  "e0a1b45243124ae3",
+  "935ede75cf3d7c51",
+  "e4703de6c4c2c8b8",
+  "d764d5b58bf4c355",
+  "1b33f578fb699e49",
+  "2723ff97c3f1faba",
+  "7b95e84b955e6c80",
+  "bd686e62f4af7ba0",
+  "64e11bfc91c5ffbe"
  ]
 }
