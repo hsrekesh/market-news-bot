@@ -384,25 +384,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "cad6ae9ecfff4824",
-   "impact": 4,
-   "line": "The Reserve Bank of India will inject fifty thousand crore rupees into the banking system on December 14, 2026.",
-   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-   "norm": "rbi to conduct 14 day variable rate repo vrr auction under laf on december 14 2026",
-   "official": true,
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
-   "topic": "RBI liquidity management",
-   "ts": "2026-12-11T13:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "11263cd44115148e",
    "impact": 3,
@@ -10619,6 +10600,32 @@
    "ts": "2026-12-14T18:02:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f35dcdf07032d4e9",
+   "impact": 4,
+   "line": "Crude oil prices bounced up by up to 1 percent due to renewed supply risks.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTi02RGdzRW9iR1R2YmsySEFJMjBXVEl5NHNuX0VmQmdDVXV6dlNDcWVTU0lLcGYtNVNIQTV3eUtXRlB1MDRTZ1NBc3lVUnduYmlyZnRvSi1DdGZuX2ROTkQ1OEtwOWNpLTQ0V0ZHYWNvNHVRc3hVNG5tYzRNaTl5aUVURG1WdklDTFUzZDJrQi1KYTVsQ1JIdDk0bGk5NkcyWTI0XzhHbFdHbVpHdVY1d3QxRDZRd9IBuwFBVV95cUxOdlRTSWh3cEMwZTBqekNLdy1Id2lHX1NCbEJBWkRGZUZzbWJsY0ZvdENLRGRSTVIzSUhjUkhJMUc2czExN29GLTJ0T2FReXVsS19TU1NvdDRlUU9pVUw5ckdlb3VOZDlrNEhhdXFwVjB5cEQ2MkNqOGE2S1pvWTJrOVQzZFVvZUN0T1I0UDVsQmpITGNXMnpoRkVsWEhUa3pwUk5IbENveVFqX2xaOU0yc0YybEt2VzVnU0RJ?oc=5",
+   "norm": "crude oil bounces back up to 1 on renewed supply risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally align with the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Hans India"
+   ],
+   "title": "Crude oil bounces back up to 1% on renewed supply risks - The Hans India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T22:39:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10792,23 +10799,6 @@
   }
  ],
  "seen": [
-  "cb7de3de97c86edd",
-  "337b35e3655bf9e0",
-  "b33d7871b365dbac",
-  "de5b39c296ca9277",
-  "d6d837b33a0a1bc1",
-  "732219c93c13c43d",
-  "9455d335ef77aebf",
-  "2efaf5841c0fd687",
-  "e6a442fe4a5dbc71",
-  "c5a691d422fd0f8a",
-  "aa740378dac9aad6",
-  "2c892701d82621ae",
-  "cf18789bfd89674b",
-  "3908a97d7cf15e69",
-  "d97e74e99597a8a9",
-  "9d018431c6c7abf5",
-  "545227f1df0dfea4",
   "2eac61cb9ccb63d4",
   "17674d51c0da6c5b",
   "412a637f517708c6",
@@ -14791,6 +14781,23 @@
   "d4ee8f45a6b14d48",
   "3efa811f0de4206b",
   "e833b74a4d1b6cb3",
-  "99ddfc833e109f77"
+  "99ddfc833e109f77",
+  "374c3b994985dc81",
+  "ba796cc9195bac64",
+  "526d2a5bfefb1b72",
+  "cec40bef6c641bb0",
+  "fd256d74e814b95c",
+  "c4ec9c273e9255e2",
+  "d1646ba3e9befbbc",
+  "5a7adee7d9227c1b",
+  "a161e8c6a95eca51",
+  "b34b2ca7575d4e84",
+  "efa0fe2184fe3cfd",
+  "d9c2d9f4d3882d39",
+  "757bf9707c3f5da1",
+  "993ea2e81125d7e6",
+  "6868010edd452082",
+  "517e2dff74c1a9a7",
+  "f35dcdf07032d4e9"
  ]
 }
