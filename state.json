@@ -149,6 +149,16 @@
    "ts": "2026-12-14T04:01:11.904547+00:00",
    "verdict": "positive",
    "why": "Markets care because foreign investments and a stronger currency can boost share prices and overall market confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXFGYktJdUtmNGRjczQyV0QyUGpuTjVkM0FraGF4T29EMEdodVQ2QUVnX0N2bFRKcVNiaDAzM0FNQzdOS1ExUGdEOXRYams3bWdTMjUtNmh4ZFlHQmszTEJPWmdYcnpjT2s0UmIyMHNySVVqRmxyTzZ1S3JUYjljb1JLREpYT2Y0UzJmR296cjFxVUlqRjdYVmUwU3AxNk5BR0tVanZCOUNHem44UGlBQkdlTW9HUkMteloyVTlUSnE3WXNhTzBnSURnU0VpYUhpdWpISl9qV1JiWWY1WmFjS1JLOFU4UdIB7AFBVV95cUxOQmFPcTlfeFY2WXpzbDFjc2hxZ2sySnYtOXd4WHphcUp5cVoyOVNWWnpVOWhNNjJkNldzOHAxUmZZLTBQeG55QXRWT3ZaSVRJbnEtUGN6Q1p6MWIwblcxallvdXZlTVlqSVM5dFdYU2pxbnVZU092S1NzTEwzajJMbTY4OExzQW1TMnZMMEkxWlhnQ3NyZTRpQUVyU1ozVmQ1NGFpTUJjQmRlaXMwVlJ3c3VEaDNIM1gwSzV1ejZwS2NucWZUdFVNWXJnMnJLVU5janNsczc5Qk4xZzVJNVl4VjNKdnU5Q0NpdEFfUw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "Crude oil prices went up because of reports of an attack on Saudi energy facilities.",
+   "ts": "2026-12-14T04:31:01.608247+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India, which can push up inflation and hurt economic growth."
   }
  ],
  "events": [
@@ -7745,7 +7755,8 @@
     "Reuters",
     "marketscreener.com",
     "TradingView",
-    "Business Recorder"
+    "Business Recorder",
+    "Investify"
    ],
    "title": "Indian shares set for positive start; focus on crude oil prices, inflation data - Reuters",
    "topic": "Indian market opening",
@@ -7991,6 +8002,89 @@
    "ts": "2026-12-14T04:03:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e7a6a2e79ea30ada",
+   "impact": 5,
+   "line": "Crude oil prices went up because of reports of an attack on Saudi energy facilities.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXFGYktJdUtmNGRjczQyV0QyUGpuTjVkM0FraGF4T29EMEdodVQ2QUVnX0N2bFRKcVNiaDAzM0FNQzdOS1ExUGdEOXRYams3bWdTMjUtNmh4ZFlHQmszTEJPWmdYcnpjT2s0UmIyMHNySVVqRmxyTzZ1S3JUYjljb1JLREpYT2Y0UzJmR296cjFxVUlqRjdYVmUwU3AxNk5BR0tVanZCOUNHem44UGlBQkdlTW9HUkMteloyVTlUSnE3WXNhTzBnSURnU0VpYUhpdWpISl9qV1JiWWY1WmFjS1JLOFU4UdIB7AFBVV95cUxOQmFPcTlfeFY2WXpzbDFjc2hxZ2sySnYtOXd4WHphcUp5cVoyOVNWWnpVOWhNNjJkNldzOHAxUmZZLTBQeG55QXRWT3ZaSVRJbnEtUGN6Q1p6MWIwblcxallvdXZlTVlqSVM5dFdYU2pxbnVZU092S1NzTEwzajJMbTY4OExzQW1TMnZMMEkxWlhnQ3NyZTRpQUVyU1ozVmQ1NGFpTUJjQmRlaXMwVlJ3c3VEaDNIM1gwSzV1ejZwS2NucWZUdFVNWXJnMnJLVU5janNsczc5Qk4xZzVJNVl4VjNKdnU5Q0NpdEFfUw?oc=5",
+   "norm": "crude oil prices rise amid saudi energy attack reports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally lift the values and trading prices associated with energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Crude oil prices rise amid Saudi energy attack reports - BusinessLine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T04:14:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "19ec74154e8f8df7",
+   "impact": 4,
+   "line": "Indian stock markets are expected to open positively today, led by early market indicators.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa2ZKS3BZaVVhQVBJRnFUdGJnVmhzamNaTFJlbExISDZ0WkRGM2hRdkxxTndCbzAxRVJJTnM2UEFVdU9VTVc3VEloak9OWm11MzVybTBwZl82bmtBN3F6akxySFNfczdQdFplTC1Ub045THZwMW43X25STXZMdjlDRERqcVJ6SXRfcU9pemJCNnNQRTI1T0QyNVMwc2xFZ285bktYMjVtOTE2elVJdE9Bbzhfc05qZ3VMYThzcFlia3RJYTlyald1N2R4R0tqWXhhTFh0SkVqOG5uX1dfT2JRajFzOEd4Z1RvV3p0Q3FvRnR6TWs?oc=5",
+   "norm": "pre market 14 december 2026 gift nifty points to a positive start as investors assess crude oil and global ai concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global AI concerns are being assessed by investors.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are being monitored by market participants.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Pre-Market 14 December 2026: GIFT Nifty Points to a Positive Start As Investors Assess Crude Oil and Global AI Concerns - Kotak Neo",
+   "topic": "Pre-Market Outlook",
+   "ts": "2026-12-14T02:38:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cad4832b9ee73684",
+   "impact": 3,
+   "line": "Crude oil prices are trying to recover slightly after being sold off heavily.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkt4NGtWdXpQb0lKSGhyaWJfaldLZXhQNGJrd0JQYzJJMDNUS25Ib2Y4ZzBPUjlLb0duNWRHaHhuT3hzSDhVYnhCeTJWRXB4MGRlQ3JkV203NWRwTHk0c1RxMlpnNHN3OERtZ2JRSVZDa0VXNURaQjlEcWFtSzJSNlpHYk15c1dZcjJNcDJOcHY0VGJ2TXYycWlsVGNIQTlfOUw5M3RCcjRDTTUyUXBRdG5vLVRtM2h4Wk85Q1FSVloxV05odnB5N2l0VEt3WVJsU3BmU2NaZ2VKN1E?oc=5",
+   "norm": "crude oil attempts to ease oversold conditions analysis 14 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price adjustments affect energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Attempts to Ease Oversold Conditions – Analysis –14-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T02:50:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -8104,27 +8198,6 @@
   }
  ],
  "seen": [
-  "b4cb59ca3017949f",
-  "870387df34eea5dc",
-  "3da5fae543d6d85d",
-  "07b98af4f5f5b53d",
-  "42eec064bd5c2cfb",
-  "77262bd8eae25836",
-  "15599f927d4088ba",
-  "3a923a59b60a75ec",
-  "1e9ba96baa04daae",
-  "1be50c4bf155b539",
-  "9afaf45d1b5c0885",
-  "d5ca219ba4a41cdf",
-  "9d7bab2bf93cd40c",
-  "01fd564cd8e205f6",
-  "5ffedd01903f2c59",
-  "69b29ba9ff21b04e",
-  "7bc35936229c6b20",
-  "e6441facd5e61a5a",
-  "10e26e2d6967404d",
-  "58e1bb0ea31d8305",
-  "b7c15968db32242b",
   "68cd12744c9d0035",
   "a8608c3b9f296dea",
   "e1b9432c513b498b",
@@ -12103,6 +12176,27 @@
   "08fee9ad9d99fc94",
   "a6427ab21a088be0",
   "c0c8ec4d5b269b5a",
-  "b111cbbf721863bb"
+  "b111cbbf721863bb",
+  "b1379d70dbd0c399",
+  "a908df42dc852b93",
+  "c79a0ea71a92e26f",
+  "da3b570e63057a1f",
+  "a08c86b63b0ca728",
+  "c60913b7435be788",
+  "1a9804d74145bea0",
+  "35c0034e53a8a7df",
+  "1d2f28b873c713b1",
+  "3db083ddad1e5a02",
+  "a1bf0b5066f6d770",
+  "83ff2d6cca46085c",
+  "253bed9de2fd8981",
+  "4bcfcf4d1cfd2b51",
+  "8bb202edd44aa025",
+  "1d1e48b19166baf6",
+  "e7a6a2e79ea30ada",
+  "54b19f834600ae4d",
+  "19ec74154e8f8df7",
+  "cad4832b9ee73684",
+  "edeaf35b27c65c44"
  ]
 }
