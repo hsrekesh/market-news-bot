@@ -199,6 +199,16 @@
    "ts": "2026-12-14T05:01:20.788883+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil prices because they directly influence inflation, transport costs, and import bills for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India lent 47,797 crore rupees to banks for 14 days at a 6.02 percent average rate.",
+   "ts": "2026-12-14T05:15:44.162485+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets track these auctions to understand how easily money is flowing through the banking system. It shows whether banks are facing any temporary cash shortages."
   }
  ],
  "events": [
@@ -7926,7 +7936,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "TradingView"
    ],
    "title": "Indian shares open higher as investors assess crude oil prices, await inflation data - marketscreener.com",
    "topic": "Indian market opening",
@@ -8144,7 +8155,8 @@
    ],
    "sentiment": 3,
    "sources": [
-    "News18"
+    "News18",
+    "APAC Media"
    ],
    "title": "Rupee Jumps 30 Paise To 92.21 Against US Dollar In Early Trade As Crude Oil Prices Fall - News18",
    "topic": "Rupee value",
@@ -8196,7 +8208,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "NST Online"
+    "NST Online",
+    "KLSE Screener"
    ],
    "title": "Brent crude to average US$85 a barrel in 2027 despite supply surplus - NST Online",
    "topic": "Crude oil price",
@@ -8299,6 +8312,32 @@
    "title": "Brent rebounds from four-month low as traders assess Saudi supply risk - Goa Chronicle",
    "topic": "Crude oil supply",
    "ts": "2026-12-14T04:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "a5bbfb8e84761c3c",
+   "impact": 5,
+   "line": "The Reserve Bank of India lent 47,797 crore rupees to banks for 14 days at a 6.02 percent average rate.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
+   "norm": "result of the 14 day variable rate repo vrr auction held on december 14 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks secured short-term funds to manage their liquidity requirements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026",
+   "topic": "RBI liquidity auction",
+   "ts": "2026-12-14T05:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -8418,31 +8457,6 @@
   }
  ],
  "seen": [
-  "6c88a06b4a47f7cd",
-  "30a3c5050c2a00af",
-  "52fc8484ce38db68",
-  "7a25cdd73ee295e2",
-  "a2fd83450dd65d2f",
-  "9097fc4c6b8a26c9",
-  "6d51b27552326f87",
-  "37967955a794b562",
-  "bf6a4a7486a91ad6",
-  "77a5eb6e081c0a0b",
-  "4cb2bd4fde5284a2",
-  "93e197876be96320",
-  "596b2b3a5f91bf20",
-  "bba0501736105181",
-  "12f4d254f858a4f0",
-  "0595bd6de4cef7b6",
-  "7e98c867423b8b9e",
-  "54ca2333eebf8239",
-  "b2667a7b5f08389d",
-  "6a8ac4e3b09be489",
-  "fa45f061f28d7fd9",
-  "96ec0c0b9ef0fe05",
-  "a0a144adb6e77d28",
-  "007380bb86e3f12f",
-  "a9dd33783e3544d9",
   "0e9ebc75a8b74bb6",
   "9a634b103b5fbd70",
   "6991af0e1c045baa",
@@ -12417,6 +12431,31 @@
   "14ad87e1e078633a",
   "f1d44428a6165a25",
   "3eabc01bfa411bf2",
-  "1e3804a86f5960c5"
+  "1e3804a86f5960c5",
+  "076222ebfd9b06e9",
+  "61611a4a33df66f4",
+  "a68e520211327ce1",
+  "bd31eebdf0155b74",
+  "a9d49ab11883c022",
+  "10176b242a7bfef4",
+  "127457f6eb3c1d1b",
+  "cdc23e312ab39d1c",
+  "e94be43b54cf947c",
+  "b528fd75ffad6b3f",
+  "e80b9fa937b80463",
+  "e86610182f7e9980",
+  "f178d474b1defaa9",
+  "914ab1187dfd9c0d",
+  "dc988f1472c2a16b",
+  "f65302937a8b9eae",
+  "81ec19b39d1402bb",
+  "342d36e024dca999",
+  "490dfec6a40bd757",
+  "051f4e8d4332f89f",
+  "a5bbfb8e84761c3c",
+  "4ee2aa401a1b458a",
+  "549153f54b55d114",
+  "b3fd8fb1e9458698",
+  "32141cb91286f0c6"
  ]
 }
