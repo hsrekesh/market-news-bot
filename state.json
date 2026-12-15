@@ -419,61 +419,29 @@
    "ts": "2026-12-15T00:01:17.188447+00:00",
    "verdict": "positive",
    "why": "Markets care because lower taxes on exports can boost business revenue and international trade between India and the US."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZ3XzRrdDZqbUtidVg2dXBJdDhSb2lnSVpfQlNvMEwtU3puZW9OSWxlNV90b1B2anlad3FPOHRNemRJdzNuT1ExT3ZBNTZrVWxjS1EwRHlCMExPUGxDNEY3Um9fTnhqUUVMSlNOZzJmTWZBMGxaMzVMRGV4QTZGQTdiVU9sajBZQ0tSMjZyRDhaUVBBbEliTzMwYnNLZ3NTaWpwRFQya3HSAa8BQVVfeXFMTU81NXRLLU9XWGNWRXhabVZqbzUzbk5aaFBKdTlrUmZTV1FEdkJDbEVPSTh2dFhXSXRqZklScnhndHlwY2V6TEpKUFp2ZjRjWFl6U0ZabXVxZ2J0dXBoSy1LTjdOMGhQV3p6ZmNSOHBiNW1ZbnBhaHlGaEV5eW1lSl8wdklMZG9Nb3pPeGVHUUhWaUJvSUJFZDRMTnVBYUs1SE1kTlBwQWk4NHpzaFFFOA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "India and the US have discussed an interim trade deal involving tariffs and large purchases.",
+   "ts": "2026-12-15T00:15:46.049837+00:00",
+   "verdict": "positive",
+   "why": "Trade agreements between major economies can influence cross-border business and market confidence."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRVEc5cnB4VlNUX0FBSzVKUTlkTmxfSG5uUDFLTjA5aE51ZkR3M2k4SkhHdkgwYjRrRUtrZHpYbFdNTVNVcGhDNzJ2czhfc09ZaDBn?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (شبكة تواصل الإخبارية)",
+   "title": "India and the US signed a trade deal at the G20 Summit capping tariffs at 17%.",
+   "ts": "2026-12-15T00:15:46.049837+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower taxes on exports boost business earnings for Indian companies selling goods to the US."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bfe7a0f5d01ad1b3",
-   "impact": 3,
-   "line": "Global crude oil prices showed a mixed trend in international markets.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYW4xOHB2YXdDWUx3OWQzVzAxelJPSHNjeTZGVEpISEJkeEVjWjZET2JwNDhYaXBCNkEyNnhtRURXTnp0eUZKM0Z5OTZCVk5UR0FrTkFXSlFsZXN3STJRcU16WWotQXp3ektsZHB4TDZKS3BEdnl2UUVqeFNiTkdqM3BWZEVPNnBIOTV0WDRqTTlDOHVqYS0zLWJn?oc=5",
-   "norm": "global crude oil prices witness mixed trend in international markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices showed a mixed trend.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "Global crude oil prices witness mixed trend in international markets - News On AIR",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T14:03:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6769f2fd8451cc73",
-   "impact": 5,
-   "line": "Rating agency Fitch expects global Brent oil prices to average $80 per barrel in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nc083bjBrd1ZJWmlpVk43bWZQMHk0NUs3a3ROdjdCWEFYY2FiLUNLX1NHbm1HSFp3cEcyWFFDLXhFMFVMTk01TkhFSG9RVEthRFN4VWt0UDBOZDQ?oc=5",
-   "norm": "fitch expects brent oil prices to average 80 per barrel in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price forecasts impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "AzerNews"
-   ],
-   "title": "Fitch expects Brent oil prices to average $80 per barrel in 2027 - AzerNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T15:01:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -8091,7 +8059,8 @@
    "sentiment": 2,
    "sources": [
     "FXStreet",
-    "Barchart.com"
+    "Barchart.com",
+    "The Globe and Mail"
    ],
    "title": "Crude Oil extends its bearish decline with room toward $70 [Video] - FXStreet",
    "topic": "Crude oil supply",
@@ -10663,6 +10632,46 @@
    "ts": "2026-12-14T23:45:42+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "8f87411d9d5299a4",
+   "impact": 6,
+   "line": "India and the US have discussed an interim trade deal involving tariffs and large purchases.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZ3XzRrdDZqbUtidVg2dXBJdDhSb2lnSVpfQlNvMEwtU3puZW9OSWxlNV90b1B2anlad3FPOHRNemRJdzNuT1ExT3ZBNTZrVWxjS1EwRHlCMExPUGxDNEY3Um9fTnhqUUVMSlNOZzJmTWZBMGxaMzVMRGV4QTZGQTdiVU9sajBZQ0tSMjZyRDhaUVBBbEliTzMwYnNLZ3NTaWpwRFQya3HSAa8BQVVfeXFMTU81NXRLLU9XWGNWRXhabVZqbzUzbk5aaFBKdTlrUmZTV1FEdkJDbEVPSTh2dFhXSXRqZklScnhndHlwY2V6TEpKUFp2ZjRjWFl6U0ZabXVxZ2J0dXBoSy1LTjdOMGhQV3p6ZmNSOHBiNW1ZbnBhaHlGaEV5eW1lSl8wdklMZG9Nb3pPeGVHUUhWaUJvSUJFZDRMTnVBYUs1SE1kTlBwQWk4NHpzaFFFOA?oc=5",
+   "norm": "india us interim trade deal explained tariffs safeguards and 500 billion purchases",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "India-US interim trade deal explained: Tariffs, safeguards and $500-billion purchases - BusinessLine",
+   "topic": "India US trade",
+   "ts": "2026-12-14T23:44:53+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "b4ead363603efb25",
+   "impact": 7,
+   "line": "India and the US signed a trade deal at the G20 Summit capping tariffs at 17%.",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRVEc5cnB4VlNUX0FBSzVKUTlkTmxfSG5uUDFLTjA5aE51ZkR3M2k4SkhHdkgwYjRrRUtrZHpYbFdNTVNVcGhDNzJ2czhfc09ZaDBn?oc=5",
+   "norm": "india us trade deal signed at g20 summit trump agrees to 17 tariff cap what india gets",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "شبكة تواصل الإخبارية"
+   ],
+   "title": "India-US trade deal signed at G20 Summit: Trump agrees to 17% tariff cap, what India gets - شبكة تواصل الإخبارية",
+   "topic": "India US trade deal",
+   "ts": "2026-12-14T23:23:41+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10836,16 +10845,6 @@
   }
  ],
  "seen": [
-  "67e64a7eccdd49c8",
-  "2dbb07e81fd2016a",
-  "a65862958f2f916e",
-  "4f83e305c03b677e",
-  "323ce1b39839a842",
-  "ee0b2357a39d2fb0",
-  "3c5acb47849fdb76",
-  "bfff49f62321bb12",
-  "a6d6a7a6c1edef32",
-  "764b36f68b227a65",
   "3396809cff07555e",
   "7e8a171b71e7466f",
   "dacb6172870ab102",
@@ -14835,6 +14834,16 @@
   "575084b6e9119440",
   "7642ca0a1ae66ffa",
   "82bb7577abeffa0a",
-  "a08cbd5536263fc7"
+  "a08cbd5536263fc7",
+  "db8cbf1a5fe83087",
+  "fdafa1f08165fe3b",
+  "bbf4eb170322fdb3",
+  "f77e40cb28e52db5",
+  "e0c7e1787928d303",
+  "9f6546f08704686c",
+  "9a7688217f3233ec",
+  "8f87411d9d5299a4",
+  "b4ead363603efb25",
+  "bb7fef3adf82cf22"
  ]
 }
