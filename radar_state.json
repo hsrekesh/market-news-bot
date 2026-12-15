@@ -19,36 +19,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25921.8,
-   "ma50": 24188.07,
-   "ma200": 24008.15,
+   "nifty": 25931.5,
+   "ma50": 24252.38,
+   "ma200": 24008.71,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.55,
-   "vix": 14.85,
-   "vix_5d_chg": -1.39,
+   "swing5": 0.39,
+   "vix": 14.97,
+   "vix_5d_chg": 0.07,
    "breadth": 88
   }
  },
  "watchlist": [
-  "AXISBANK.NS",
+  "HEROMOTOCO.NS",
+  "SUNPHARMA.NS",
   "ADANIENT.NS",
+  "DRREDDY.NS",
+  "HINDALCO.NS",
   "BAJAJ-AUTO.NS",
-  "NTPC.NS",
-  "INFY.NS",
+  "CIPLA.NS",
   "APOLLOHOSP.NS",
-  "ICICIBANK.NS",
-  "M&M.NS",
-  "EICHERMOT.NS",
-  "BAJFINANCE.NS",
   "HDFCLIFE.NS",
-  "HDFCBANK.NS",
-  "LT.NS",
-  "ITC.NS",
-  "TECHM.NS"
+  "BAJAJFINSV.NS",
+  "AXISBANK.NS",
+  "ICICIBANK.NS",
+  "INFY.NS",
+  "TRENT.NS",
+  "ASIANPAINT.NS"
  ],
- "last_morning": "2026-12-14",
+ "last_morning": "2026-12-15",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -451,13 +451,351 @@
     "promoter_pct_latest": 13.9,
     "promoter_pct_change": -0.62
    }
+  },
+  "HEROMOTOCO.NS": {
+   "ts": 1797304612.652663,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 7.52,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 7.52,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 27.02,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 12.18,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.06,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 8.9,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 13.61,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 3.36,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.91,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Hero Motocorp",
+    "industry": "Recreational Products",
+    "percentChange": "-4.37",
+    "yearHigh": "6049.95",
+    "yearLow": "4671.55",
+    "news": [
+     {
+      "title": "Nervous November for auto sales. Soft demand for PVs, two-wheelers is a worry",
+      "link": "/market/mark-to-market/november-auto-sales-soft-demand-pvs-two-wheelers-worry-11796267869711.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Hero Xpulse 450 vs Royal Enfield Himalayan 450: Engine, features, suspension and price compared",
+      "link": "/auto-news/hero-xpulse-450-vs-royal-enfield-himalayan-450-engine-features-suspension-and-price-compared-11794810060098.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Two-wheeler makers take the fast lane to Latin America",
+      "link": "/companies/indias-two-wheeler-giants-shift-gears-to-capture-latin-america-bajaj-here-ktm-tvs-11794281224121.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Dividend dhamaka: 4 high yield stocks from brokerages' Diwali stock picks for Samvat 2083- Annual return, target price",
+      "link": "/market/stock-market-news/dividend-dhamaka-4-high-yield-stocks-from-brokerages-diwali-stock-picks-for-samvat-2083-annual-return-target-price-11794058869190.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Muhurat Trading 2026: Equirus Prive's 16 Diwali picks include HDFC Bank, M&amp;M, ESFB Voltas; upside seen up to 54%",
+      "link": "/market/stock-market-news/muhurat-trading-2026-equirus-prives-16-diwali-picks-include-hdfc-bank-m-m-esfb-voltas-upside-seen-up-to-54-11793974438126.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Hero Xpulse 450 unveiled with 421cc liquid-cooled engine, 225mm suspension travel: What we know about its India launch",
+      "link": "/auto-news/hero-xpulse-450-unveiled-with-421cc-liquid-cooled-engine-225mm-suspension-travel-what-we-know-about-its-india-launch-11793762479361.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Harley-Davidson Sprint 440 unveiled at EICMA 2026 with 27 hp engine, 671 mm seat height: India launch details",
+      "link": "/auto-news/harleydavidson-sprint-440-unveiled-at-eicma-2026-with-27-hp-engine-671-mm-seat-height-india-launch-details-11793696787511.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "TVS vs Bajaj Auto vs Ather vs Ola: Who is winning India's electric two-wheeler race? What latest October data reveals",
+      "link": "/companies/news/tvs-vs-bajaj-auto-vs-ather-vs-ola-who-is-winning-indias-electric-two-wheeler-race-what-latest-october-data-reveals-11793631529421.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 34.72,
+    "promoter_pct_change": -0.01
+   }
+  },
+  "SUNPHARMA.NS": {
+   "ts": 1797304617.6959443,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 19.35,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 19.35,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 12.66,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 19.12,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.04,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 11.78,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 2.29,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.83,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 2.82,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Sun Pharmaceutical Industries",
+    "industry": "Biotechnology & Drugs",
+    "percentChange": "3.06",
+    "yearHigh": "2047.55",
+    "yearLow": "1583.60",
+    "news": [
+     {
+      "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
+      "link": "/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Of 30 Sensex stocks, 22 closed in the red - These 8 shares defied stock market crash | Full list of 22 red and 8 green",
+      "link": "/market/stock-market-news/of-30-sensex-stocks-22-closed-in-the-red-these-8-shares-defied-stock-market-crash-full-list-of-22-red-and-8-green-11795496983398.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Why Indian drugmakers are losing pricing power in the US",
+      "link": "/news/indian-pharmaceutical-companies-us-generics-market-drug-exports-pricing-pressure-generic-revlimid-lenalidomide-11794858396268.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Muhurat Trading 2026: Tata Steel, Sun Pharma, BSE among top gainers as Nifty 50, Sensex swing between gains and losses",
+      "link": "/market/stock-market-news/muhurat-trading-2026-tata-steel-sun-pharma-bse-among-top-gainers-as-nifty-50-sensex-swing-between-gains-and-losses-11794128799050.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: SBI, NSE, ITC, Sun Pharma, IDBI Bank shares in focus on Tuesday, 3 Nov | Full list",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-sbi-nse-itc-sun-pharma-idbi-bank-shares-in-focus-on-tuesday-3-nov-full-list-11793668822019.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Sun Pharma shares gain despite Q2 profit slips 36% YoY | Should you buy, sell or hold? What brokerage says, target price",
+      "link": "/market/stock-market-news/sun-pharma-shares-gain-despite-q2-profit-slips-36-yoy-should-you-buy-sell-or-hold-what-brokerage-says-target-price-11793533331740.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Ophthalmic products recalled: Why drug regulators ordered Sun Pharma to halt eye-drop production at Assam plant?",
+      "link": "/companies/news/ophthalmic-products-recalled-why-drug-regulators-ordered-sun-pharma-to-halt-eye-drop-production-at-assam-plant-11793441384482.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy: Sumeet Bagadia's top 3 stock recommendations — Sun Pharma, IndiGo, Infosys | Target price, stop-loss",
+      "link": "/market/stock-market-news/stocks-to-buy-sumeet-bagadias-top-3-stock-recommendations-sun-pharma-indigo-infosys-target-price-stoploss-11793428189400.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 52.68,
+    "promoter_pct_change": -1.8
+   }
+  },
+  "DRREDDY.NS": {
+   "ts": 1797304662.7602692,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 5.49,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 5.49,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 7.48,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 12.34,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.19,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 12.09,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -51.48,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.58,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.8,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Dr Reddy's Laboratories",
+    "industry": "Biotechnology & Drugs",
+    "percentChange": "-0.43",
+    "yearHigh": "1451.85",
+    "yearLow": "1080.05",
+    "news": [
+     {
+      "title": "Stock market today: Gift Nifty hints a positive start; eight day trading stocks to buy on Monday, 27 July",
+      "link": "/market/stock-market-news/stock-market-today-gift-nifty-hints-a-positive-start-eight-day-trading-stocks-to-buy-on-monday-27-july-11785118516094.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stock market today:Gift Nifty hints muted start;US tech stocks sell-off, Kospi rebounds to oil prices - 8 stocks to buy",
+      "link": "/market/stock-market-news/stock-market-today-gift-nifty-hints-muted-start-us-tech-stocks-sell-off-kospi-rebounds-to-oil-prices-8-stocks-to-buy-11782264922093.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 26.63,
+    "promoter_pct_change": -0.01
+   }
+  },
+  "HINDALCO.NS": {
+   "ts": 1797304667.7915735,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 10.17,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 10.17,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 13.03,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 4.87,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.74,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 15.81,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 7.98,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.55,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.21,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Hindalco Industries",
+    "industry": "Metal Mining",
+    "percentChange": "1.79",
+    "yearHigh": "1179.35",
+    "yearLow": "831.05",
+    "news": [
+     {
+      "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
+      "link": "/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Tata Steel, Lenskart, Adani Enterprises, PhysicsWallah, Hindalco, ABB, and 9 others in focus",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-tata-steel-lenskart-adani-enterprises-physicswallah-hindalco-abb-and-9-others-in-focus-11795571323811.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Who is killing Nifty 50 rally? SBI, RIL, HDFC Bank, Axis Bank, Hindalco, JSW among stocks dragging index into red",
+      "link": "/market/stock-market-news/who-is-killing-the-nifty-50-rally-sbi-ril-hdfc-axis-bank-hindalco-tata-steel-jsw-steel-among-key-stocks-giving-r-11795422323375.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "From music to movies: Who is Ananya Birla? Meet the billionaire heiress backing ‘Dhurandhar’ Ranveer Singh’s next film",
+      "link": "/companies/people/from-music-to-movies-who-is-ananya-birla-meet-the-billionaire-heiress-backing-dhurandhar-ranveer-singh-s-next-film-11795164452349.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Metal stocks to buy! APL Apollo Tubes, Hindalco: Axis Sec lists 2 conviction picks post Q2 results 2026; check targets",
+      "link": "/market/metal-stocks-to-buy-apl-apollo-tubes-hindalco-axis-sec-lists-2-conviction-picks-post-q2-results-2026-check-targets-11794986876146.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Tata Motors PV, Eicher Motors, Hindalco shares in focus on Monday, 16 November | Full list",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-tata-motors-pv-eicher-motors-hindalco-shares-in-focus-on-monday-16-november-full-list-11794793810051.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Hindalco shares jump 22% in a year: Should you buy or sell after Q2 results 2026? What brokerages say, price targets",
+      "link": "/market/stock-market-news/hindalco-shares-jump-22-in-a-year-should-you-buy-or-sell-after-q2-results-2026-what-brokerages-say-price-targets-11794025738874.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Hindalco beats Q2 estimates as strong metal prices offset rising input costs",
+      "link": "/companies/company-results/hindalco-beats-q2-estimates-as-strong-metal-prices-offset-rising-input-costs-11793962947194.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 34.66,
+    "promoter_pct_change": 0.02
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 5,
-  "today": "2026-12-14",
-  "today_used": 5
+  "used": 9,
+  "today": "2026-12-15",
+  "today_used": 4
  },
  "plans": [],
  "card_log": [
@@ -471,7 +809,9 @@
    "sent": null,
    "fund": null,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.31,
+   "nr1": 0.04
   },
   {
    "sym": "ADANIENT.NS",
@@ -495,7 +835,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 1.75,
+   "nr1": 0.04
   },
   {
    "sym": "NTPC.NS",
@@ -507,7 +849,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.25,
+   "nr1": 0.04
   },
   {
    "sym": "INFY.NS",
@@ -518,6 +862,68 @@
    "tech": 77,
    "sent": null,
    "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend",
+   "r1": -1.23,
+   "nr1": 0.04
+  },
+  {
+   "sym": "HEROMOTOCO.NS",
+   "name": "Hero MotoCorp",
+   "date": "2026-12-14",
+   "close": 5257.5,
+   "overall": 62,
+   "tech": 37,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SUNPHARMA.NS",
+   "name": "Sun Pharma",
+   "date": "2026-12-14",
+   "close": 1991.0,
+   "overall": 89,
+   "tech": 93,
+   "sent": null,
+   "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ADANIENT.NS",
+   "name": "Adani Enterprises",
+   "date": "2026-12-11",
+   "close": 2475.39990234375,
+   "overall": 23,
+   "tech": 0,
+   "sent": 52.0,
+   "fund": 33,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "DRREDDY.NS",
+   "name": "Dr Reddy's",
+   "date": "2026-12-11",
+   "close": 1367.800048828125,
+   "overall": 58,
+   "tech": 52,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "HINDALCO.NS",
+   "name": "Hindalco",
+   "date": "2026-12-14",
+   "close": 924.7000122070312,
+   "overall": 62,
+   "tech": 59,
+   "sent": null,
+   "fund": 67,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
