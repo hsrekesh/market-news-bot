@@ -574,32 +574,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "1f899950455f0977",
-   "impact": 4,
-   "line": "US Envoy Sergio Gor noted that India has successfully diversified its oil sources regarding Russian oil sanctions.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTZUd3F0cVlpbXllS0ROdEZyc3l4S1lRRFV1RXlLb1ViX2x2VWdmMWxiTHd6SGxBUjJKSXVIS2R1aTZxNGliOGYtV3pSazY4aVp5bUFCOHBzNER3bXNzRDFyLTc3eTJrRGZLblNNT3ZHZ09hZ2lXM21SYnB6cU1sYXU0d3E0dDN2QkRtTDd6UFQ5b0I1Q0M0Q2pKeEJpSXlFVkoxSk11UjZQZ3pmbnJTLUlFQQ?oc=5",
-   "norm": "video us envoy sergio gor on russian oil sanctions india has diversified its sources",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical remarks on oil sanctions directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NDTV"
-   ],
-   "title": "Video | US Envoy Sergio Gor On Russian Oil Sanctions: 'India Has Diversified Its Sources' - NDTV",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T17:49:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "42bdd36b214f33ce",
    "impact": 3,
@@ -10751,6 +10725,26 @@
    "ts": "2026-12-15T01:22:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "403f08b5a49998de",
+   "impact": 3,
+   "line": "Gold prices remained steady as people bet on interest rate hikes and waited for the US inflation report.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUm53c0RUeXZPSlRicjR3U19EMzVQaDNEWGxaVzBXY2ZWZlVkUEVtbk5KYkFXQzNHWlVvd3F5OURTM3JoLW84dGx3X0RaUjcwRHFWcEVQV1FhRDZmcHhzaWx4RXBVdDZiVFZET0YwTHhDb3c4ZmF1SG11blZGNmdIVkZ4QmVlclF5bW9HVkRsRjZ4WUl3OER6akJGQk42SFo1ZG9fRUVpX1A5UkxmNTBmV0hJWkdFODljS1JZT3lZZlpfU3EyY0E?oc=5",
+   "norm": "gold muted as rate hike bets weigh us inflation report in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Business Times"
+   ],
+   "title": "Gold muted as rate hike bets weigh; US inflation report in focus - The Business Times",
+   "topic": "Gold price trends",
+   "ts": "2026-12-15T02:01:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10769,6 +10763,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8ddd59f75bceaf2e": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10936,19 +10931,6 @@
   }
  ],
  "seen": [
-  "bba7b1a3df562f06",
-  "a60787de05fd9584",
-  "a39c7c37d1253241",
-  "d100714ae6cdec4c",
-  "96617d82d9136dc4",
-  "9c3d1229a2cff979",
-  "c02ca653c3410df3",
-  "5b01153d07fb580d",
-  "ec9d0d4ecb624f70",
-  "a6da5fba59edb14a",
-  "6c411d2f2defea5f",
-  "67c0ca3df594fe01",
-  "7e5566203113b92f",
   "2a641145468af723",
   "84ed6db2641615ea",
   "a0b56d56754acef6",
@@ -14935,6 +14917,19 @@
   "40630f8e4b6f8958",
   "914883423d307277",
   "9f095223929b9074",
-  "a87c10908551d8f9"
+  "a87c10908551d8f9",
+  "6e6bb59e746910d2",
+  "1f5d54a5e3f3e3ef",
+  "bd9f6cd0cfd67d75",
+  "5d2967aff26c558b",
+  "92d47b552656b000",
+  "ee4c22288d528029",
+  "afa7c179911e195c",
+  "0fceba5483376f70",
+  "01df74ae423003c3",
+  "c0e79ebbf6f9b859",
+  "ce377371ad0acdb3",
+  "dd15cbb30bdab5b9",
+  "403f08b5a49998de"
  ]
 }
