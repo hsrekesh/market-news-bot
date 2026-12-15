@@ -479,40 +479,19 @@
    "ts": "2026-12-15T00:45:45.738598+00:00",
    "verdict": "positive",
    "why": "Markets care because trade deals create export certainty and boost business confidence between major economies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNY2RDWmlNdU9DOTFCejNZRlpVT19lYS1HMXFQRmt4QTBuclB2RGR5YVZLZUx0NDQ3aDJzek8ySkl2OGM3MXFaRll0UnJpdS1pQi04dDFqVTlJYzQ1YTFsWndyVzk3T1lpdkxRWWRCaXIyVUV5LXIxSHB3RU9BdXpNYldpOGpaZFUyamE0S2tUbGdoMlgwaDNRdm1QdFBjZkdpcHZ0aVU3dl9FNUVqeUsyVkNsM2xJTnprZ1lfZWNBbmVjSVdZMFEtMmFHMjdaMFU0a3dzbjlqZWRIa1dpM0dvWTdlbXZXV3doQmNNczFmTC1LdDJEMDNmSDZtcXBaV096REx6VkgwOGRaOWtWa2I3SWhR0gGaAkFVX3lxTE02TFJIb3hyZHJUWGZ3N1plR1RnZ25vU19fWERVQ0ZFeXBSb2g1SW9DQmlzandoVmFVNTctdFc1UEFPek1ndjBySWJHbXUyeEEwNmRxWlhYWlFqYTRzZHZidlFqVTBPSHJsQm9BaWNrbDNrWkhMNHdOYkZFRWNGQ3NXTnNUTkhHUlFXN29oSFJrdTg5eHc3OUZJc0FGYkNqSXRVY2xOUVJnNUJTYlF5cFdfLVhPZVg2am8yUU1WZTlOMmZOZDM3dmE1Y2xNa0kzamstaHpfdU9GUDBMSF9FRGgyOURrZXVSTGhJN3dUU2NiNEdyUnRsLVh5a0hmaV9XRDZ1OWY2SlFQR0RxelBUT05HUzRFNkFJVjJTUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent crude oil prices stayed near $84 per barrel.",
+   "ts": "2026-12-15T01:01:18.706924+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices affect import costs and inflation pressures for India, which impacts the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e299a7ad4c9e66fb",
-   "impact": 5,
-   "line": "SBI Research expects no more interest rate hikes by the Reserve Bank of India this financial year.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzRkcWhLbVpHdHlUbm95aVFfX05fS3pnd0VJemFMVFRaZ191MXRnVGZjN1MySnJ3ZE9hRlAtenhVb2pLUkdIblpTTVN3NlRHZUtINVhCN3k3bTMyX09oQ05uS3d0UWszSnlOOVdJZnRKZFVrb3VfemtBWDh5a3ZrTDJIMUM2VktYUl80UTBjMVVCakJibG1yX2xJOU1TSHBET0dVZ2w4Ym9NWmxENVgxSWNneGpGOXJvUWFZ0gHDAUFVX3lxTE5oXzg4VnN5YUdydkU0ckZrMGJ3dTdLdnNMeDY3LXhKa1VkTWRiOVlnUE1kUG9pSkk2UVdnZE05M0ZQLU00NmRnOEhkcVk3Mk5teEE4T1VDTnRNWXR5TUU1cGdLeWVYOThVeXFJNWs2bklsQ3RXVER2WllrOURUMkd1cWNSaHVoVFdjRS1HRk9yZk8tWk1KZFlSekhTc05xUi1MenNTakI0bjFTNWx4Z0NRT0JvRUNibVVBV0pRSmUya1NsVQ?oc=5",
-   "norm": "no more rbi rate hikes this financial year here s what sbi research expects",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "A pause in rate hikes stabilizes borrowing costs and credit demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable interest rates help keep home buyer demand steady.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "No More RBI Rate Hikes This Financial Year? Here’s What SBI Research Expects - NDTV Profit",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-12T14:21:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10700,15 +10679,36 @@
    "ts": "2026-12-15T00:33:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ea509e8d9f1dc7ed",
+   "impact": 5,
+   "line": "Brent crude oil prices stayed near $84 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNY2RDWmlNdU9DOTFCejNZRlpVT19lYS1HMXFQRmt4QTBuclB2RGR5YVZLZUx0NDQ3aDJzek8ySkl2OGM3MXFaRll0UnJpdS1pQi04dDFqVTlJYzQ1YTFsWndyVzk3T1lpdkxRWWRCaXIyVUV5LXIxSHB3RU9BdXpNYldpOGpaZFUyamE0S2tUbGdoMlgwaDNRdm1QdFBjZkdpcHZ0aVU3dl9FNUVqeUsyVkNsM2xJTnprZ1lfZWNBbmVjSVdZMFEtMmFHMjdaMFU0a3dzbjlqZWRIa1dpM0dvWTdlbXZXV3doQmNNczFmTC1LdDJEMDNmSDZtcXBaV096REx6VkgwOGRaOWtWa2I3SWhR0gGaAkFVX3lxTE02TFJIb3hyZHJUWGZ3N1plR1RnZ25vU19fWERVQ0ZFeXBSb2g1SW9DQmlzandoVmFVNTctdFc1UEFPek1ndjBySWJHbXUyeEEwNmRxWlhYWlFqYTRzZHZidlFqVTBPSHJsQm9BaWNrbDNrWkhMNHdOYkZFRWNGQ3NXTnNUTkhHUlFXN29oSFJrdTg5eHc3OUZJc0FGYkNqSXRVY2xOUVJnNUJTYlF5cFdfLVhPZVg2am8yUU1WZTlOMmZOZDM3dmE1Y2xNa0kzamstaHpfdU9GUDBMSF9FRGgyOURrZXVSTGhJN3dUU2NiNEdyUnRsLVh5a0hmaV9XRDZ1OWY2SlFQR0RxelBUT05HUzRFNkFJVjJTUQ?oc=5",
+   "norm": "oil prices today brent crude near 84 as supply surplus outlook offsets middle east risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are balanced between supply surplus outlook and Middle East risks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Crude Near $84 As Supply Surplus Outlook Offsets Middle East Risks - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T00:48:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "SEBI": {
-   "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
@@ -10725,6 +10725,7 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "c106bf35abe79074": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10882,13 +10883,6 @@
   }
  ],
  "seen": [
-  "2144ae05a96e4ca1",
-  "eba96f32e27fc5ae",
-  "964893237e5bbf90",
-  "942b7dad0badb4f2",
-  "53a96703f6982e94",
-  "01938a215eb1c6d4",
-  "ffd9bb273fa8ee25",
   "ee87aab4a5ddbe7a",
   "45a2591c6412c9ad",
   "56626c34e138b6e8",
@@ -14881,6 +14875,13 @@
   "c32b43aa7d254e3c",
   "86014b39f3273334",
   "49518fe4b61efc54",
-  "3352f8c6b214348b"
+  "3352f8c6b214348b",
+  "27f71722dbb8e35b",
+  "cb0ce7cc7be65520",
+  "c16b5ff4defbe3f9",
+  "19d4e2e2b13dadd6",
+  "f99e2c31bc810382",
+  "31d2ca179c69b0d3",
+  "ea509e8d9f1dc7ed"
  ]
 }
