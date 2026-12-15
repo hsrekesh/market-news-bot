@@ -89,81 +89,29 @@
    "ts": "2026-12-15T20:01:14.944505+00:00",
    "verdict": "negative",
    "why": "Financial markets care because higher US interest rates can draw global money away from emerging economies like India back into the US. This can weaken the Indian rupee and make borrowing costlier globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmlycEJjM3lWU0l1TFdaWFJ4SS15Vkhyb0w1Z0ZpckZMbnlyeGpfa2RvenVYMHRXa1Z6TGNUNG1SQy1xcm5hT0RocUtfWExBTVBZdk1FSUFVTHRUbi1zUGFWQWloMzAxc2Z1LXNtZ0JYLUkzZW55cE43Yk9uTHRwWk5zVG5USGJjMGI1NUtpSWZIdVRrX2tTTi1vSExmY195clpjWkVydkpBZDAzUTNOVg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices dropped because people worry there is too much oil available.",
+   "ts": "2026-12-15T20:45:42.562484+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil, so lower global oil prices can help reduce import costs and control inflation. This matters greatly for the country's economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamR3VVJCN0l3eGIwM1QzUTBWcjNWOXk1R1VZaWpWOXVQZkpJR3owbERUNkI5NlR6ODFVdXBMTzVpTHdBOGFnVEJTUVh6ekI4ZXcxYWZHaGhKOEJyZEdOY0dnSUR2bFBTTFV3Z0xYa1pWb0ZmWTBIb01xSXRWZWxRZC1oUU1lbkN2MDI0V2JIaXlXMHR2YW5j?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Egypt Oil & Gas)",
+   "title": "OPEC+ decided to delay its production quotas until export disruptions ease.",
+   "ts": "2026-12-15T20:45:42.562484+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in oil supply policies can influence global crude oil prices, which directly affect India's import costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "151a55e049c501dd",
-   "impact": 6,
-   "line": "The US is planning tariffs of up to 25% on goods from India and Brazil.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJlX2h6X204Zk5VRUtQXzZVMjc4MjRycVhSUUlubVliUkVnUU9RRURRNkFGdVlaSUZqZkczeVBSaVF1TWg1YzlwM0tsUlVna2JVaFZJZU14RS1jbVM4OEtCX2ZZaUo0bjV6SWNFSWtqaWhtODJRbkRwb2RLWXB2djQ0T3BaNzFweU5INFZtdw?oc=5",
-   "norm": "india and brazil see us tariff rates up to 25 in plans",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "Multibagg AI"
-   ],
-   "title": "India and Brazil See US Tariff Rates Up to 25% in Plans - Multibagg AI",
-   "topic": "US Tariff Plans",
-   "ts": "2026-12-13T21:56:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0da0efcc0d75fee7",
-   "impact": 5,
-   "line": "A potential global shortage of oil tankers raises questions about future crude oil production.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVV9ydURjVXFpSTZ5QnN0VXhiSjdsZXkzV25LcFpmdUxCUF9KS1J2dkM4UE5WM25mT1p1Z25RbVprenhJa2JDcGpRRV8xMWZ4MTRjdUFNSUxvX0tzZWItUzl5Tk5IbUVNNGdOR2JRZ3lNbU1tZXZYZjkyajB2TElzblRKUE5fT3F4T0p3VHlZVmFRck9PRDR4bDE4d084ZzF2cHFHM0tVQUZ5blhPR09uemtKbDFGbHNXOVFfWk5temxlTkMtd2c?oc=5",
-   "norm": "will a global tanker shortage eventually constrain crude oil production",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Transport constraints could impact oil production and shipping costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Will a global tanker shortage eventually constrain crude oil production? - Investing.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T21:50:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8ff3fa6b2e0982ee",
-   "impact": 4,
-   "line": "Iraq has announced it will remain a member of OPEC despite a deadlock in oil quota discussions.",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5OGpEaERrRzIzZGpzRk5JRWc3akVWTFM3Mkp3bWhqZjhBR3BZbzBNd0RhcEVtUGw5UjJEcHRkMEtlM21JMjR2aUlmZ0l0NE03WFFPdUpfcmJmWGxJNVNvX0J2elk?oc=5",
-   "norm": "despite deadlock in oil quota talks iraq says we won t leave opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Ongoing quota talks and OPEC stability directly impact oil companies and energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "아시아경제"
-   ],
-   "title": "Despite Deadlock in Oil Quota Talks, Iraq Says \"We Won't Leave OPEC\" - 아시아경제",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T21:43:31+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10211,6 +10159,84 @@
    "ts": "2026-12-15T19:21:57+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b5c0987b6e3b3207",
+   "impact": 5,
+   "line": "Crude oil prices dropped because people worry there is too much oil available.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmlycEJjM3lWU0l1TFdaWFJ4SS15Vkhyb0w1Z0ZpckZMbnlyeGpfa2RvenVYMHRXa1Z6TGNUNG1SQy1xcm5hT0RocUtfWExBTVBZdk1FSUFVTHRUbi1zUGFWQWloMzAxc2Z1LXNtZ0JYLUkzZW55cE43Yk9uTHRwWk5zVG5USGJjMGI1NUtpSWZIdVRrX2tTTi1vSExmY195clpjWkVydkpBZDAzUTNOVg?oc=5",
+   "norm": "crude oil slumps as excess inventory concerns overshadow supply disruption worries",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T19:34:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2beafe10938a3d79",
+   "impact": 5,
+   "line": "OPEC+ decided to delay its production quotas until export disruptions ease.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamR3VVJCN0l3eGIwM1QzUTBWcjNWOXk1R1VZaWpWOXVQZkpJR3owbERUNkI5NlR6ODFVdXBMTzVpTHdBOGFnVEJTUVh6ekI4ZXcxYWZHaGhKOEJyZEdOY0dnSUR2bFBTTFV3Z0xYa1pWb0ZmWTBIb01xSXRWZWxRZC1oUU1lbkN2MDI0V2JIaXlXMHR2YW5j?oc=5",
+   "norm": "opec to delay production quotas until export disruptions ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Delays in production quotas and export disruptions directly impact oil producers and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Egypt Oil & Gas"
+   ],
+   "title": "OPEC+ to Delay Production Quotas Until Export Disruptions Ease - Egypt Oil & Gas",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T15:01:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fdba57e69634c452",
+   "impact": 3,
+   "line": "Analysts expect U.S. crude oil stockpiles to continue increasing.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT19CdzI1RHgwN0lremJHTDBCU0c5LXcxNDVLc1hQQng4V0ZTRTd1bFFsc2M5VGE5VnNiaU5xOEdHbmVsbm01NTZzMFVOMzdrT0oyeFR2UjBNaG5ZWlM3WWFtZDFmOHRDbG5PbUE4OEFuRDZUaXZJRm9XTzlDXzZ5Y1I0YjlTS0Y5QW1wYl9QZ203Q0g4Z1pYd0VteHRIWFNhRDRpU2FEOU1wdw?oc=5",
+   "norm": "analysts see u s crude oil stockpiles extending build",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in U.S. crude oil stockpiles can influence global energy prices and oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Analysts See U.S. Crude Oil Stockpiles Extending Build - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T18:23:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10224,7 +10250,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2beafe10938a3d79": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10234,8 +10259,9 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
-  "b5c0987b6e3b3207": 3,
   "bb02b4488d4a83f2": 1,
+  "c68f6f9a0e4a5d35": 1,
+  "d49d1a5eb075e8f2": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10463,12 +10489,6 @@
   }
  ],
  "seen": [
-  "d93fab1af69b1a0d",
-  "df4d60bad7e46e6b",
-  "96283dc6e2cf113a",
-  "c1f62ba699c6492c",
-  "bb3b9d22524f6b6a",
-  "1875c07e5b2f6033",
   "40304aeeaff6880e",
   "da5823c3807f9230",
   "61025b3bd6c25b61",
@@ -14462,6 +14482,12 @@
   "3d47c3cae81003c5",
   "4db25da77269080a",
   "a55544f064ed1a5e",
-  "c7603889c79ad477"
+  "c7603889c79ad477",
+  "695554463748596c",
+  "f321abf7e8d503c6",
+  "b5c0987b6e3b3207",
+  "3dbc253c92ea1e8c",
+  "2beafe10938a3d79",
+  "fdba57e69634c452"
  ]
 }
