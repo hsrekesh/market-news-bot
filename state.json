@@ -45,58 +45,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "f7c10e801223f69b",
-   "impact": 3,
-   "line": "Nigeria reached a crude oil production level of 1.52 million barrels per day in November.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2gzYUZHcnp5dkQwQ1Z1TnZMbWJXTW9UNFFleFJ2ZlowZG1DYjE2dzhuXzg0RmlVN0JCNTR5QjFRZ2JxdzFlSkF5SjRHV1lNcGZWd1JsYU8tRmlVSFYwVEFlU0ktaVE0TTZLMnhMT2hNa3g0T0kzWllEa1ZMbUhiaUo2NzhIWUtEd3BPQlBmUEtfMUZtMUt6cnU4QktGR1F3YlNoU1M2YlphUXZIMTZFcGlkZFJyWndET0JuUVEtRFpLMHdXYUE?oc=5",
-   "norm": "nigeria s crude oil production hits 1 52mbpd in november meets opec quota for seventh month",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Consistent global oil supplies help stabilize energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nairametrics"
-   ],
-   "title": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month - Nairametrics",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T18:49:08+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "5b342361207cc496",
-   "impact": 6,
-   "line": "India and Canada have agreed to a trade deal where 98% of goods will have zero tax.",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSERSanFkVzRSR2FkV1QwdUFPbUxtZVpDU0c0SDJOeWJiQlIwbXhvSGwzaVZOc2dSODdScEtLRDNzUXh0RnVxNERGaXlOdVNSS19RMlNpZ1cxSTlWazZvV1h2VjlNWHY0dGthSl9RRzczdWhGRFc3Mkw2Q2lNREdpcjVUX0t5NzJtdnZSbDF0T1BmZ2FjaVBFOW5uWDZCb0tfd3J6dkx6NS16bWpvZDI1cm9zYV9IeEMwSEpYWVBzVElOTHBYY240bmg3MEZUTFlNT0kxZGtLbDh6Z0Y3ZzJ0MXZ4OG13UkRNWFRfSGJXNkl2R1VyLTkwMEVBRdIBgAJBVV95cUxNX1dLaTFVNkMtZUExc2VTZS1PQkpadVlfb192eVZYZDdXbUt1NzViMHF5Y1NpMW9lZ2VxaG5mejdEYXZ4OXpGR3BNX2JlVlhHOXZHa3pYOXhybDlwSURtdnJnUUlnZmVNYjNIeEJEbnB6dlpsRUpNWkpDMVNORjN4V2dDSV9pdE9OVzE1UVVJQ1BlWWF0cmVORWM2a0lrUnZZNU1sc1Z6R0RBR0Q5UmVnWFN6ZmEyTUE1X0ctRUw4Y2xsbUhvM1BhY3VfUTlkWW9Bb2p6aHVScnZSZ2NXTWRSQ0NBbS1jZV8yR2NMdk81WFAtRzMtSTZPVHRYbjdsMWZy?oc=5",
-   "norm": "india canada cepa trade deal 98 tariff lines set for zero duty boost for indian exports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower trade barriers can increase cargo movement and boost export volumes.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "India-Canada CEPA Trade Deal: 98% Tariff Lines Set for Zero Duty, Boost for Indian Exports - The Times of India",
-   "topic": "India Canada Trade",
-   "ts": "2026-12-13T18:57:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "4f65120f5c9d1279",
    "impact": 3,
    "line": "Iraq announced it will remain part of OPEC and push for higher oil production.",
@@ -7647,7 +7595,8 @@
    "sources": [
     "Reuters",
     "TradingView",
-    "صحيفة مال"
+    "صحيفة مال",
+    "Hydrocarbon Processing"
    ],
    "title": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters",
    "topic": "Crude oil supply",
@@ -10155,6 +10104,68 @@
    "ts": "2026-12-15T16:14:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f78e735e135a22bf",
+   "impact": 4,
+   "line": "Crude oil prices dropped by more than 2 percent while Oracle shares jumped on strong quarterly results.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjg2UHFRU18tdVBUeFM1bl96cnB5ZjBqNXFoNE50bWljRWNtaHVzOExTRnh2U0RWNVA0Z2NGLUJBRjZJbTdyQ2JmTDg4aEdjenZkTldpLURZWEYzd2Z4YmxpVkZQdVZJTVU3OXVYY2ExaWQ4TkFUcTBBVzJfU0h1d2xzQzJLa2lxemVRMnRkRXRMY1FLUE9yWmdnTFpMU2k5UDNfSnA5c2ZWVkdLZnlRMThwbDFROWZDb0tORXc5SFRhbzVVWUpuZDhJQQ?oc=5",
+   "norm": "crude oil down over 2 oracle shares jump following strong q2 results",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude prices can reduce revenues for upstream oil producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Falling fuel costs can support vehicle demand and lower transport costs.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Strong earnings from global tech peer Oracle provide positive sentiment.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Down Over 2%; Oracle Shares Jump Following Strong Q2 Results - Benzinga",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-15T17:05:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a3d7d1098e8fe261",
+   "impact": 3,
+   "line": "The United States is expected to increase its share of global crude oil production in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVdVWXBJaFpNY0t1TnR1Qk53aDVVQzlrNVAyc3J4MFl5Tk1yLVlKZVZTSFhPTGdwNHVfZF9YaEt1Y19PWnVrN2pOSUVKR0toX21RTkJwS0dweUhpLVYxa1M1akxHUEREaGV3ZWNGLUJYdHhaYWtkQXpKa2tiaGtrcGZ5cnU4SklXc291YmF5TmJOc082aHh0eHBNR3dhbmNOZUNyeFBZdWRNZE9uQWU2Y3YyVQ?oc=5",
+   "norm": "usa to take bigger slice of crude oil output pie in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in global crude oil production share affect energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rigzone"
+   ],
+   "title": "USA to Take Bigger Slice of Crude Oil Output Pie in 2026 - Rigzone",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T15:29:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10179,12 +10190,11 @@
   "71f2ea525b22bebe": 1,
   "82248b52787012bc": 1,
   "8770d6c3026de17f": 1,
-  "a3d7d1098e8fe261": 3,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "cb87508f805b5d0e": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f78e735e135a22bf": 1,
   "f8e8e4ab41fcc2c5": 1
  },
  "risk_history": [
@@ -10406,26 +10416,6 @@
   }
  ],
  "seen": [
-  "ebb4ff253892e008",
-  "d73f0846a53b9f82",
-  "55605e2adf708722",
-  "0cd05c57108c067f",
-  "e0420f82f4249354",
-  "b02706148cbbb33c",
-  "1d7f7ef7d3735c75",
-  "d4bcfd1a465358fc",
-  "5bced2f574a1cc63",
-  "e91d2f662278aff9",
-  "cfca76d691685ed3",
-  "2d0a426d1ec291c4",
-  "096edc22a19b1bf5",
-  "5dd6e2d4a0dcff60",
-  "f7e60c93c11f4c08",
-  "c4db35c903d9c1d8",
-  "1c7c2c0674e1d44d",
-  "8e8b4e4d1b1c93b8",
-  "e898990f6db825d2",
-  "bfc6e4f5f90fd3a9",
   "57afe0eab5651bfb",
   "e796c376386a2aeb",
   "fd5489fa358b1ec9",
@@ -14405,6 +14395,26 @@
   "41c6d09569a75d99",
   "1f8a638fc993ad7c",
   "49ba2de24c2a9075",
-  "e9413a668834ed2f"
+  "e9413a668834ed2f",
+  "e0c1169e88e80017",
+  "c1c9a6e518f40377",
+  "769a44cd50bcaf07",
+  "54cead9c358796de",
+  "1db63d58bc6d18d1",
+  "eed1a995a11915f7",
+  "4f4931e3baea8c0b",
+  "73d28245a72260f8",
+  "4910cbec5bf35a10",
+  "cdb8a282a100fa03",
+  "4769e517cf15f30b",
+  "468ec025a4ab8c89",
+  "229dc26859867e9c",
+  "fcfbcc8059e0bfd0",
+  "558e7692db6d76f3",
+  "b51102bcb1c6644e",
+  "a31aedec803f4c9f",
+  "f78e735e135a22bf",
+  "a3d7d1098e8fe261",
+  "b851dd30940d7175"
  ]
 }
