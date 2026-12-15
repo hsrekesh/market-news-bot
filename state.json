@@ -129,61 +129,29 @@
    "ts": "2026-12-15T10:15:46.344785+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in crude oil and metal prices directly impact inflation, company costs, and import bills in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1dwTWVhcWxkTWVQcEI0d1N4TFVXM1NXVF9salBOSVQ1dWJjTnAzY0owWUtvYndvM2paOFk5dGtEbTZoZzc2WjhSWmZ2eVpFa2k5Ql9LV2pfcy1TWDZiMlJ4RzYwc2lmY3J5RWFsMW92U1N5TWlrNmpxU2hJTFNhdkxSUHBFTTFUaEE1Wm1uaVdwcEVSeVlhZzF1bmlZdW5saXoxWHJwQ0xiZXVoQkw4YjVOSnNMUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Brent crude oil prices fell to $85 as war risks faded and supply returned.",
+   "ts": "2026-12-15T10:45:43.542448+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce costs for countries that import energy, which helps control inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ19NWmdrOUhHNlJSUTJHb0lYdXdSTW5leFF2b1pEX0xiTE9hcWFQUE9WUnl1bDV5UUhiUTZEQWRoZDhMbm8zMTZuNGFWbzRNcGY3VEl0RVl0MGxTcEhmS01qY1RQZ3lKT0YzTjRsOEZNQXNrOFJpTW9jakdseVRRRHZRV0VqczRidFRWNDJqVElmRmVoNWdjcWQ0UFNiaW0yaVJtcWFwZWtJcUR3WTlOUGVkcjBnc05xeE5YUENyX05raUVmRzhYd0NsVUhiVzFIUWV1a1k4ZEd0RkU?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (www.tmgm.com)",
+   "title": "Financial firm TD Securities expects the US Federal Reserve to raise interest rates two more times.",
+   "ts": "2026-12-15T10:45:43.542448+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America pull money away from developing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6a125c458fde8852",
-   "impact": 4,
-   "line": "Iraq exported over 3.8 million barrels of crude oil per day in November 2026.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzFXUmxZVGY1dkx3dzM4OEZmSXpSV1JaUU9nRmRTNkFqekRmZ3ZFY1JwTmtQS1JYREU2UTVLY291bjVHWmJTUVRlWExDak5sRUdVMmhWNWxKcFdjNG51X1VLaldubEVmdk1RWkMwV2dvbFRzR1YtSjF1Zl93ajhsd2JUQ1lZakpWbVdyS2xxMElndEJNX1BweFg2TGN3ZU84Qi1PTDZB?oc=5",
-   "norm": "iraq s crude oil exports record above 3 8m bpd in november 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude export volumes from major producers directly impact global energy supply dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "IraqiNews"
-   ],
-   "title": "Iraq’s crude oil exports record above 3.8M bpd in November 2026 - IraqiNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T12:44:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1e205dd7c57ecb7e",
-   "impact": 5,
-   "line": "Upcoming inflation figures, crude oil prices, and foreign investor money flows will guide the stock market this week.",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNHRfSzF0dXpaX1loOFpUbDNiTkZTNFJ1R0VTOWNhOVAtQS16QzdXWXdvTEx1RGxRT0dDR3k4N0M5dHVPVlppMWN4SkNPeW9WRlF0UlpJU0M0NGhLc1VFSWpLbEVqcDdJVlhHb1dhZDRfR2NBc2lCRUVlczE5ZkxyYWtBaUFzbU1IeDF2cDBlWFkyZHFfQm5fb2hPQWw1T3pQcThVU1ZvSFFlVlNKdm1FVEVKY0VtWERmeXhlWnU2ZVR3cV9tVC1wQ2hYdTE3Yk1NX1pQNmU1Qkx0SXVsbldhcDUwNUpNdFdWM1YyMURXRjRtMEp5eC0weDVjTTFtMFhRLXfSAYcCQVVfeXFMUFA1VnEteUMyTGtKZHBnQnZWcVZkenFwZW5MdFVlbXE3QS1kOFlySktzTlNYQ21IWE1KQWVsVVdkVlBaX2hhSzNkMGxWOXZsamtGY3lpUE9XMVR3WFVSODNURkhNVTdXYld3aFJ2VHpNMldlY0JXQ1JIY1dKWkpkcEUxLWhDeFhQUHNVUE9RSVlDWDNhdUExc3BDTHJKdzQ3WEkwNVR6eFZTQTl5bFNXZlMzQlgyR0pWekV5RDFPcVVZd09jaW0wU0NITTF6V25qa19qa3Q1QXdhN2FqWTg0S1FaM3pGekk2UnNTMGdSTFlPQXVFQXVwY2VuWGdlRkh2WkU5WFJVSTA?oc=5",
-   "norm": "stock market outlook inflation data crude oil and fii flows to guide markets this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and overall market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week - The Times of India",
-   "topic": "market weekly outlook",
-   "ts": "2026-12-13T12:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10249,6 +10217,58 @@
    "ts": "2026-12-15T09:59:48+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f323750b31797a35",
+   "impact": 5,
+   "line": "Brent crude oil prices fell to $85 as war risks faded and supply returned.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1dwTWVhcWxkTWVQcEI0d1N4TFVXM1NXVF9salBOSVQ1dWJjTnAzY0owWUtvYndvM2paOFk5dGtEbTZoZzc2WjhSWmZ2eVpFa2k5Ql9LV2pfcy1TWDZiMlJ4RzYwc2lmY3J5RWFsMW92U1N5TWlrNmpxU2hJTFNhdkxSUHBFTTFUaEE1Wm1uaVdwcEVSeVlhZzF1bmlZdW5saXoxWHJwQ0xiZXVoQkw4YjVOSnNMUQ?oc=5",
+   "norm": "brent crude oil falls to 85 as war risk fades and supply returns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Brent Crude Oil Falls to $85 as War Risk Fades and Supply Returns - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T10:36:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f0a729fb63fe5eb7",
+   "impact": 5,
+   "line": "Financial firm TD Securities expects the US Federal Reserve to raise interest rates two more times.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ19NWmdrOUhHNlJSUTJHb0lYdXdSTW5leFF2b1pEX0xiTE9hcWFQUE9WUnl1bDV5UUhiUTZEQWRoZDhMbm8zMTZuNGFWbzRNcGY3VEl0RVl0MGxTcEhmS01qY1RQZ3lKT0YzTjRsOEZNQXNrOFJpTW9jakdseVRRRHZRV0VqczRidFRWNDJqVElmRmVoNWdjcWQ0UFNiaW0yaVJtcWFwZWtJcUR3WTlOUGVkcjBnc05xeE5YUENyX05raUVmRzhYd0NsVUhiVzFIUWV1a1k4ZEd0RkU?oc=5",
+   "norm": "two more federal reserve rate hikes expected despite equity sell off td securities",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "www.tmgm.com"
+   ],
+   "title": "Two more Federal Reserve rate hikes expected despite equity sell-off - TD Securities - www.tmgm.com",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-15T09:43:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10257,16 +10277,14 @@
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T08:45:46.606651+00:00",
  "last_risk_check": "2026-12-15T09:45:44.151490+00:00",
- "last_wrap": "2026-12-14",
+ "last_wrap": "2026-12-15",
  "retries": {
-  "02c817688fd414d7": 2,
   "07b5ca3a8f211dd4": 1,
   "10896d0e6800c125": 1,
+  "14a1383da3f8976d": 1,
   "15b75c1f243605d6": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "278ff9c7a0171af8": 1,
-  "2d843b2362a3e9b8": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10279,9 +10297,8 @@
   "ac649e20e7f13197": 2,
   "b35fbf172eb5437d": 1,
   "bb02b4488d4a83f2": 1,
-  "e9813e7197f8757a": 1,
+  "e9813e7197f8757a": 2,
   "ee73408efaa7668b": 1,
-  "f0a729fb63fe5eb7": 3,
   "f7d01204b38460b7": 1
  },
  "risk_history": [
@@ -10472,39 +10489,13 @@
   {
    "score": 44,
    "ts": "2026-12-15T09:45:44.151490+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-15T10:45:43.542448+00:00"
   }
  ],
  "seen": [
-  "c5c3edec1d95ae68",
-  "81e8cda1503fd9db",
-  "d45df79a1912061c",
-  "57bc712f9d68d7c8",
-  "9e10159c87bc740e",
-  "6c1322d193a17c21",
-  "81966413019efb31",
-  "89e27f45e4f36193",
-  "743663b406793ca2",
-  "808ba0fecc5f66ca",
-  "33bf5f743801e1a0",
-  "02a3f29ae3129a73",
-  "8549301dfd6ee1c5",
-  "d60e9944e50a1834",
-  "d1e9931ef9c10274",
-  "f4851b797b7958ff",
-  "b2b067f5f0dacf2b",
-  "08b47f38e1984d98",
-  "9092853801060cb5",
-  "ee5fdf0f59908601",
-  "89385a54eb82fd5d",
-  "430b827a754cb9a4",
-  "fc31cbe13da394f7",
-  "8971cc5aa04fe437",
-  "ccf734cc1003334b",
-  "0de31e9a4e81a133",
-  "c112338f53916391",
-  "41c084362adc4b96",
-  "6d0b3adc3fbaa070",
-  "7965d82832687c33",
   "3a170c18f7cbd717",
   "a68665f37a862f33",
   "0d52f9e6e8eb32ef",
@@ -14474,6 +14465,36 @@
   "e3ea317f3838ee98",
   "e75e9e8cc2592f0b",
   "4bde713a6c39df4f",
-  "4142388886b3b9dd"
+  "4142388886b3b9dd",
+  "811a297d254bcb4f",
+  "12fd6da6f77bfa42",
+  "7609618c6b674b00",
+  "1801efd919c6f060",
+  "bd7c2b64aad6980c",
+  "278ff9c7a0171af8",
+  "b7a8e55887ca8cf7",
+  "2047bcac63370c13",
+  "d008e7314a7242b3",
+  "a675b8cb35be80d6",
+  "b8ce3e8dbc58492f",
+  "a8a8af87755ed4d3",
+  "a9e7a72a35f69605",
+  "77c30fd1d9e05324",
+  "5c54d1ee7f7faeeb",
+  "56cb1ab3f39c07cd",
+  "e97444f315d12213",
+  "1876da5f6b6a0481",
+  "21f355718f49b979",
+  "a3f61e96604ca80b",
+  "8991b9a274308aec",
+  "9316ed7c25ea5c65",
+  "b782fbc0ca6156b7",
+  "81973d4036b53e3c",
+  "e22d95da011c2528",
+  "fabd6a8654bed1d1",
+  "2d843b2362a3e9b8",
+  "f323750b31797a35",
+  "f0a729fb63fe5eb7",
+  "02c817688fd414d7"
  ]
 }
