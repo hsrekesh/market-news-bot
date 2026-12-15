@@ -10226,7 +10226,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T12:01:17.822001+00:00",
@@ -10237,6 +10242,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
+  "471d865ddafbcc12": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10248,7 +10254,6 @@
   "bb02b4488d4a83f2": 1,
   "cc9a10c5f5af2f61": 1,
   "d5a74427ca9602e0": 2,
-  "dc122bfc66d97604": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10459,24 +10464,6 @@
   }
  ],
  "seen": [
-  "91fbccbcaa116e70",
-  "3bbc9064d4663fe7",
-  "76b292f6708221c6",
-  "f3f78b724da58db5",
-  "f4aacdb2daa854a4",
-  "0f346a769a096e6f",
-  "09bcb526e1ffbd9e",
-  "0d2041a2be2b4fda",
-  "75ae5af2ec880cee",
-  "057ac7a13c025b8e",
-  "eb30056115ad9c75",
-  "143eea913865a58c",
-  "c33554f60e312c8f",
-  "43aaf07c80ed8267",
-  "07b03596fd8b8ca2",
-  "277ca4c13e1bb98d",
-  "6723d647835123e7",
-  "3a2334e94e6a3212",
   "dfaf04b36e7f8ac2",
   "ce429b10184272b8",
   "2f25ae9e8fbd7f10",
@@ -14458,6 +14445,24 @@
   "e26810408b28d2f6",
   "0cc76c29ac9d49b3",
   "75e575883a9a948f",
-  "32521f588f6f0a54"
+  "32521f588f6f0a54",
+  "8249204fb115f7f2",
+  "bd685399c7b63b15",
+  "f0d87dddb4b19548",
+  "bd4b616778ed1c33",
+  "f524a1ff92c9167e",
+  "426a796929a5944b",
+  "13ffa9333a0dd835",
+  "12babd4c9e66b48d",
+  "baf6db212116e4b4",
+  "e211e6f5136b2eef",
+  "ac837e22be37fab9",
+  "3a15fe460d325ef7",
+  "10cf2536b50a2157",
+  "b8b02c5ac1ab8222",
+  "10139482bc536cbc",
+  "348f49e4e628be30",
+  "4f7db0815aaeb04c",
+  "dc122bfc66d97604"
  ]
 }
