@@ -114,32 +114,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "corporate",
-   "id": "034f2b6dc92fa9d7",
-   "impact": 3,
-   "line": "India released nearly one million liters of Scotch whisky following a tariff disagreement with the United Kingdom.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sZl9vVVBlWG51bkFOckxGblNGNDFWZ2hqTktWWGppMU9BSm13bENoaldoeEg4dkM0dVNVRlk1ZFN3MHYyeTVQeDkyY0tGNzltQTRLeDg2RW1ZVDFoVHVaMFN5R1ppMTM4Y1FaZmF6ZGstTndhdlE?oc=5",
-   "norm": "india releases nearly 1 million liters of scotch whisky after tariff standoff with uk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Resolution of tariff issues allows blocked imported beverages to enter the market.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "India Releases Nearly 1 Million Liters of Scotch Whisky After Tariff Standoff With UK - BigGo Finance",
-   "topic": "UK India tariffs",
-   "ts": "2026-12-13T21:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "c2485391666915e0",
    "impact": 8,
@@ -10237,6 +10211,32 @@
    "ts": "2026-12-15T18:23:17+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "cc6c12ac8a86191b",
+   "impact": 4,
+   "line": "The artificial intelligence boom is contributing to inflation in the United States, which could affect interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Vb0lSYThsVmd1S0M3OXEzQmxBWTFQVDdhME1uSXB1RUl5WWtrU0laRkFqcGpPMkx2MkNZUmkyLVlXMUY3LVItWFBlQUJKQ1c4YUJmQUhZTVhwa0lHUTdlbFVicUs5Zw?oc=5",
+   "norm": "fed rate hikes ai boom adds to us inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "AI boom drives technology growth, but higher inflation and interest rates can pressure tech valuations.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "CEO Magazyn"
+   ],
+   "title": "Fed rate hikes: AI boom adds to US inflation - CEO Magazyn",
+   "topic": "US inflation AI",
+   "ts": "2026-12-15T20:38:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10259,9 +10259,9 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
+  "b79eba4cf886a04d": 1,
   "bb02b4488d4a83f2": 1,
   "c68f6f9a0e4a5d35": 1,
-  "cc6c12ac8a86191b": 1,
   "d49d1a5eb075e8f2": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
@@ -10490,12 +10490,6 @@
   }
  ],
  "seen": [
-  "a2661ad1425846f8",
-  "4c8b57695d384567",
-  "958bb1e024e44b5b",
-  "e0d54289e77f246b",
-  "47c79ada4bf0e351",
-  "d5aa14f16398bb0d",
   "54f02c43b19d0b50",
   "bf4b408efcc61781",
   "ca49e09038c6f75c",
@@ -14489,6 +14483,12 @@
   "b6664a81275422d1",
   "97455fc57ec9e6a4",
   "4c52cd8fff6fa544",
-  "4cb10fb6e0919289"
+  "4cb10fb6e0919289",
+  "288c31c70a32de0d",
+  "b3c336617c34b777",
+  "e8ecbebc6403c576",
+  "3585344a881a0aee",
+  "afaf20df218c10a8",
+  "cc6c12ac8a86191b"
  ]
 }
