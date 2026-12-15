@@ -169,35 +169,19 @@
    "ts": "2026-12-15T22:31:00.224779+00:00",
    "verdict": "mixed",
    "why": "Markets care because potential US interest rate hikes and recession fears can change the flow of global money into different countries, including India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XbWhFeEpvdVUzakZVRjhUTllqdGhKa240UVBpTDNMRlpoU2RIdE5xMVltQVVvQ2VleGhnMGhyeXNpLW1QdUNwXzltZmZ6bklXTnRNMmRsXzhOMDJZaF9pQmc1eHA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (아시아경제)",
+   "title": "Financial markets are discussing whether an approaching yield curve inversion signals an economic slowdown or is happening too early.",
+   "ts": "2026-12-15T22:45:44.918144+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch bond signals to gauge the health of the global economy and future directions for interest rates."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9b6af37d815287f9",
-   "impact": 5,
-   "line": "Brent crude oil prices dropped by 6 percent because political tensions eased in some regions.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYXE0WEgyN29wa2gzMlE1d2ZiLXgxWmJCb3c1Q3lCYzNNOU4xakczNERWMlBEaHgtdWpPYXlzNmFFWFVrZzZrdzZ1LWtsVElTVkNLdjZOeHpBVXVTYzFtZ2xKMldHNjhkMFhGcWNjUWRKaTVabE1KMTJHLVBLamo3MHctVWpDRE4xQ29Bak80blJ6Y0dnTzZqeHRoelZ4RWNUU3ZNRjlid2JCaWpWaWNkVnc2ME1WbUdsVTJ1N0x6amhRdU5janRLMW1CYkNpTURlbFRFUHFnNXJ4ZTh6VlhtNUJQdW5TSzdGS2tPWm8xWXNUaUxI?oc=5",
-   "norm": "brent crude plunges 6 as easing geopolitical tensions offer relief for australian inflation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil-producing and exploring companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Proactive financial news"
-   ],
-   "title": "Brent crude plunges 6% as easing geopolitical tensions offer relief for Australian inflation - Proactive financial news",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T23:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9887,7 +9871,8 @@
     "Newsquawk",
     "Raleigh News & Observer",
     "Kitco",
-    "San Luis Obispo Tribune"
+    "San Luis Obispo Tribune",
+    "Investing.com"
    ],
    "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Reuters",
    "topic": "US monetary policy",
@@ -10288,10 +10273,35 @@
    "ts": "2026-12-15T18:20:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c3f73e9e63f056b4",
+   "impact": 5,
+   "line": "Financial markets are discussing whether an approaching yield curve inversion signals an economic slowdown or is happening too early.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XbWhFeEpvdVUzakZVRjhUTllqdGhKa240UVBpTDNMRlpoU2RIdE5xMVltQVVvQ2VleGhnMGhyeXNpLW1QdUNwXzltZmZ6bklXTnRNMmRsXzhOMDJZaF9pQmc1eHA?oc=5",
+   "norm": "yield curve inversion nears recession fears vs too soon",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "아시아경제"
+   ],
+   "title": "Yield Curve Inversion Nears... \"Recession Fears vs. Too Soon\" - 아시아경제",
+   "topic": "Yield Curve Inversion",
+   "ts": "2026-12-15T21:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "BSE Notices": {
+   "error": "HTTP 404",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
@@ -10299,6 +10309,7 @@
  "last_wrap": "2026-12-15",
  "retries": {
   "07b5ca3a8f211dd4": 1,
+  "16c6f88b884a7e66": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10539,12 +10550,6 @@
   }
  ],
  "seen": [
-  "0ef8758c45dca283",
-  "cb5045792b30bdea",
-  "1b7ab8ced69763dc",
-  "25c65ae36f108cf1",
-  "bfdd1a705cd93709",
-  "78dbc21ee0e4204f",
   "ff3896b4d2e70bc7",
   "15a0b8a125ed8c4a",
   "fe93a150af9cbe5e",
@@ -14538,6 +14543,12 @@
   "a271aa5875ac0e15",
   "21ffda1ee16756fb",
   "8402cf92e6680e42",
-  "9cef8d28ba9f5ed5"
+  "9cef8d28ba9f5ed5",
+  "e7c60464f3bb2b9b",
+  "a14249dccd5affa4",
+  "4fe3d4d8eed6865a",
+  "40e83906598f56ee",
+  "0d41cf5781df5122",
+  "c3f73e9e63f056b4"
  ]
 }
