@@ -29,61 +29,19 @@
    "ts": "2026-12-15T12:15:46.515075+00:00",
    "verdict": "mixed",
    "why": "Interest rates dictate the cost of loans, which directly influences property sales and builder revenues."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWJrQUtQdzJfNXdyc1lmNHV6UVZNSlZuXzlCYVM5R3hUemVfVlRYN1VFMkpXYVltbzVOZFEwdl9xdkNQVC1DNk5MMUJYS1lLclU3V3k2MGFzcTZTRE52UUtoVW5QYzBJQ21GVGRmVGh4YVFaYW9fRk11UmY1X3Jtb3BUaEV5dV9IT2xPN19tT2EtQzZKOGhUUFcxQkszZ1hqX2JTNnhFU1ROUjVzUV9HUHFkRWs?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Trump's talk of an offensive against Iran raises questions about crude oil prices after a weekly drop.",
+   "ts": "2026-12-15T12:31:06.576494+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil prices directly affect inflation and import costs, especially for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0814f19efa4b9c9a",
-   "impact": 5,
-   "line": "Major central banks are getting ready to tighten their money rules before the end of 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBWMWMzd3ZOQ0o2S1VZaWJLSUV6NjhxUURRTTFwOUJyTDk4YmhxUkVjeThTQlN2TUJKYk9tRmlWdw?oc=5",
-   "norm": "major central banks prepare to tighten monetary policy before end 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global policy tightening can influence domestic borrowing and lending rates.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "jawlah.co"
-   ],
-   "title": "Major central banks prepare to tighten monetary policy before end-2026 - jawlah.co",
-   "topic": "Global monetary policy",
-   "ts": "2026-12-13T15:50:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c3a37129f2dcc07d",
-   "impact": 5,
-   "line": "Global crude oil prices have fallen due to technical market patterns.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXRNUFN2UnI3Y2l6T09EeDVtbXBoUlRqbUwwdk9sNjAxazJiS01XLVBoTktoYzZTOUNmb0tiRlIyOTlpR0hZV25VLW9vc1Z0N0JSdUNJRGpoMllXQWt4ZDNzeURZX3VwYjFvREdmekZ2Ul9vRXFHQlp3aC1kM3YwUVNNZ3kyOU5FT1FkdEJHRVp5Tnc2SXRUcS1lcnZHdFg3WjZmVHdrZURTUE9xc1VCcnZpUUxzVUx2TkRyenRHYVVQNXZmYlJjTF81Q1NfUQ?oc=5",
-   "norm": "crude oil slides as a rare chart pattern signals a possible drop below 50",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Benzinga"
-   ],
-   "title": "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-13T17:15:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9960,7 +9918,8 @@
    "sectors": [],
    "sentiment": 3,
    "sources": [
-    "NBC News"
+    "NBC News",
+    "AP News"
    ],
    "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - NBC News",
    "topic": "India US trade deal",
@@ -10148,6 +10107,58 @@
    "ts": "2026-12-15T08:40:44+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d966413a67c40e86",
+   "impact": 4,
+   "line": "The US Federal Reserve raised interest rates in December, which negatively affects a popular Vanguard fund.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXo3bXBDSmlpdUxFd1JfZHZ2cHppZUpyRHNoelFreDNiT0owT1lINUhaSzdMNUFTZ1Z6T0hrcUVZVGpFeXd2QmtFRmoxdDZNOU15SkhpRkZ4cF8wa3F3Nld1ZHJXR0hMOEx3NVh4WVFDWlY3bktOSEcydUlZNlhOd0dZOWtNUXNFcHJtWjQzQ296RU1ieXZxTGx2UWthSmxZd2l2RGpCeXJjRU9HVDJDdEtWSGFmUWVFNVZqdnYtYw?oc=5",
+   "norm": "the federal reserve s december interest rate hike is bad news for this popular vanguard etf",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten financial conditions and affect capital flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Motley Fool"
+   ],
+   "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+   "topic": "US interest rates",
+   "ts": "2026-12-15T12:12:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "292b807a481b739c",
+   "impact": 5,
+   "line": "Trump's talk of an offensive against Iran raises questions about crude oil prices after a weekly drop.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWJrQUtQdzJfNXdyc1lmNHV6UVZNSlZuXzlCYVM5R3hUemVfVlRYN1VFMkpXYVltbzVOZFEwdl9xdkNQVC1DNk5MMUJYS1lLclU3V3k2MGFzcTZTRE52UUtoVW5QYzBJQ21GVGRmVGh4YVFaYW9fRk11UmY1X3Jtb3BUaEV5dV9IT2xPN19tT2EtQzZKOGhUUFcxQkszZ1hqX2JTNnhFU1ROUjVzUV9HUHFkRWs?oc=5",
+   "norm": "could trump s talk of an offensive against iran lift crude oil after a 7 weekly drop",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price fluctuations impact energy companies and downstream costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Could Trump's Talk of an Offensive Against Iran Lift Crude Oil After a 7% Weekly Drop? - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T11:31:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10171,6 +10182,8 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "d5a74427ca9602e0": 1,
+  "da9dbbdedd1432fa": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10376,32 +10389,6 @@
   }
  ],
  "seen": [
-  "24d2911f60cc87d8",
-  "da984db455a4af63",
-  "f1a894ad0a83f5a9",
-  "2bdfcd8326282983",
-  "0ac39aad39043fec",
-  "4611a922040c3f61",
-  "d7922e675b6833a6",
-  "48fc12a6c3bd5c9f",
-  "b409bb8112a7cbbf",
-  "a225dcfccd0fef88",
-  "36045373b997de1a",
-  "e2b6965fbd466e17",
-  "529b09ab0f91f9cb",
-  "32a167a3921ff37f",
-  "5e9f62664d36ec6e",
-  "97e4e8420ba7a6c7",
-  "3c5d6921210249ec",
-  "b7970da7242cc848",
-  "e7c6a6584ee2b946",
-  "d3dccbba77a8d39f",
-  "a66860298684d2e3",
-  "55fdb92ad2e1e0ed",
-  "c115bf7f759bf4cf",
-  "553a73927cc71ab0",
-  "b96fde18a42428f0",
-  "8870b95fff4f5ad3",
   "70a5ecd0cb472647",
   "85ee7b37a33ce044",
   "fd8f490e1a7c69ef",
@@ -14375,6 +14362,32 @@
   "e1e235363e870e1c",
   "077238eda47554f6",
   "7db6a78796ffb31d",
-  "594a2325a13a3a47"
+  "594a2325a13a3a47",
+  "3a19f9834c87be74",
+  "7cb6d69f10e5a1cf",
+  "294e925c0fd03f07",
+  "3cce0584572b0588",
+  "e8d68b14e6313e6c",
+  "59d5d9ac72cf382c",
+  "d43d1052a30c8ad2",
+  "04f9de0562cb165c",
+  "89b6e3a465bc7fdd",
+  "143bdefd33d9935d",
+  "6b3106f162a6293e",
+  "46e85411f292e121",
+  "7a5e4270ce3ae3cb",
+  "aa6bcfc0fad8d6b2",
+  "5cba1c3ba85d41ee",
+  "0423bfff6832bb7b",
+  "33a0dc4e653faaa8",
+  "d8a35cd915cf54ea",
+  "a2f2cec8f41873bc",
+  "589f921046bf3a6b",
+  "3e6d90be5872a139",
+  "2444229c74f7f22f",
+  "d966413a67c40e86",
+  "428aaaadddd29b9b",
+  "292b807a481b739c",
+  "665d6ccaadd32953"
  ]
 }
