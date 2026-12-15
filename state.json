@@ -1,136 +1,37 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "fabdef007a884721",
-   "impact": 5,
-   "line": "The US central bank hints at keeping interest rates higher for a longer period.",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BTklCWEdMTUhYWm94d3lORUFEdUgyenRmaS1UTmZqN2JwUEs4VllOekozWkFpTndoRDd4MzhaM3VTcDZNakpOREoyMFNVeHJiR2FiSW5FbzJCMEJxQVAtc2VIWlpJU2UyT1E1U3BYQnpsSmpYTEZSemxUZ20?oc=5",
-   "norm": "federal reserve signals higher for longer rates as neutral rate hits 11 year high raising risks for ai and crypto markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US interest rates can reduce tech spending and pressure valuations.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Hokanews"
-   ],
-   "title": "Federal Reserve Signals Higher-for-Longer Rates as Neutral Rate Hits 11-Year High, Raising Risks for AI and Crypto Markets - Hokanews",
-   "topic": "US interest rates",
-   "ts": "2026-12-12T18:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "10ee95c29e8de016",
-   "impact": 5,
-   "line": "Libya's oil production has declined, leading to a drop in total supplies from OPEC.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS21kNmtWUDdCWkdjV01uS2wwMkFoMnJQc2ZWZW5DbjNZcnI0cThIc0l4RGl1WVZFTjZUNEpURVFoMS1VUXlpSTZNc1FicGdmbmlDdWVoLWlsb0FBOXJIR2FsZ05WeHdNX0MzLVduVUk1bjVGa3RIbnVDX3E5N3BobUlkNXFLbm55Z0F0QkhfREcwMF80WlJrQQ?oc=5",
-   "norm": "decline in libyan oil production contributes to a drop in opec supplies",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower global oil supply can push up crude prices and affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Libya Observer"
-   ],
-   "title": "Decline in Libyan oil production contributes to a drop in OPEC supplies - The Libya Observer",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T18:43:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "40010e3a6c7bc8c6",
    "impact": 6,
-   "line": "The US Federal Reserve has raised interest rates to fight rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFB2Zlk2aWNLM0NleUNleC10T1VWQjhoOEs5SFctUXhoNGpQOVpZb3ZBLWNRU2dpR2l6ZVNZMUlqVVlDaHJhbW5ROVJ2dkpiRW9HVFBBdWVxbm90bFltWFVYV2M3dTdDUlNlV1dCTmpXWkRxVWRQVHhvVkJnc3B3UHBsajR6ZFQ4S2JxX2hmb1lISlk?oc=5",
-   "norm": "federal reserve raises interest rates ratcheting up inflation fight",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "KVNU News Talk"
-   ],
-   "title": "Federal Reserve raises interest rates, ratcheting up inflation fight - KVNU News Talk",
-   "topic": "US interest rates",
-   "ts": "2026-12-12T16:53:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZjVENWtlb05JYk9sSDEyODBiNF9qc05heUdpeEFTUm1URXo2bU9GQnpwMmF2YnhxX210Vm5vZ1VzZUczUGhRWDlLRk5DeGFwQ3Q2YXdvWER2MHdYZG5qUUlVYmNoV29kVVJBQzdkMFFUSXVNTUpWWGxNRVBmX3hQYTRfdlg5MExHVUdOcmJGN2UxWTVzRmJNbTgzUlpsRXV5M2pEd2g5UlNnajNFTGRTMlpXeVRvcThoLS1qNnpRSmVWWFFoWFZUOVk5dWVEd3RwVFNlX212MDczbGdKTEwwY2RXNTBvTVhGVGpmOEJPR2xVTHPSAfgBQVVfeXFMTzZ6elFicGx5VVc1UFZlamNZd3NnV0NUM1A0RGpraDYwcDF2cnVZYTgtNjZnMklSU3JONDFXX2M5QVBadEpNcUVRN0kxb2dXWkVabnEyVTJXdUdueFlkaE95aWlhamVhRUZ2cER4T3JUTlNzRVpRWnFSWTkwUFZaY05kbmpYWlU3MWdyYmdMQ3FLREJEd3VSc3llMWVUVjA5NWw1LVVuQzU1UXZYdk04WDhXSVRIWmdPQ2pLRnVja2tPMjdRVmlxS092bzRScHBnaG1SMFBaUHp5bXMwM3ZVUUNPQzNUcldqUnZBX1Q1RXBrblYzUjdkam0?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "Experts discuss how a 17 percent tariff on Indian exports in an India-US trade deal could impact the stock market.",
+   "ts": "2026-12-15T02:45:48.354916+00:00",
+   "verdict": "positive",
+   "why": "Changes in export tariffs can change profits for Indian companies that sell products to the US, which directly moves the stock market."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "39be0450e6b4c902",
    "impact": 5,
-   "line": "Global crude oil prices fell because of rising supplies and lower tension in the world.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJYUlRkNE9CYlNuTzJUQ1cyMUN6em01QmppR1c5UkxKcjZGeDVpb3lOYVZYYjZ1Q0xocGZIbHhGXzlRWXBpRDVjQTlKWjI4ODU0MGg4MW1vM0lScTZabEZuWDAwTGNxQ243d3NMMC1ZMnQ4UGZkZXU2OUxfUzBjYXZBbkdRNVVGakp2eDJFdVZyN3FWdkozelVJTF9DZ0dHdE0tOFhab0Y2OW02ZVJaUC1NMEtnOVJiX21PT2xmcmg?oc=5",
-   "norm": "brent crude slides as inventories rise and geopolitical risk premium eases",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices reduce revenues for exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "www.equiti.com"
-   ],
-   "title": "Brent crude slides as inventories rise and geopolitical risk premium eases - www.equiti.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T19:19:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjJSdFVhUEkyeVR6YkkwZzE3TUJ6YlliT1Z3dHUyZXk2Y0YzRjg2NHdVNTdPc0kzTGlJZnRsUE5ZYWNlb3NzMzdnZkhCYlZVWTZDQVJ3d3JhekhZam5jbE1Pc0VSd0pzeFdwWEpwTjhjMTBpYXZqdEJWMHprZEpsQW5YVUZ6aktROVBEZThLMUFWUWNzVVBVUDNxdlpoMHRVSDNEWllXc3ZOc25wZXkzXw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Analysts expect Brent crude oil prices to drop into the range of $82.42 to $83.18.",
+   "ts": "2026-12-15T02:45:48.354916+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower global crude prices help reduce import costs and can ease domestic inflation pressures."
   },
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "e004dd313a1d5635",
    "impact": 5,
-   "line": "Borrowing costs rise as the US Federal Reserve increases interest rates, deepening a selloff in artificial intelligence debt.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BMDhTbS1xUG82ajg1VWZvc0pyMG9DMVJMRHhkZE5hQVhrOUw2d0dOM2EtQV9zSllZc1g5Ym9CNEtSSUlJX0c1dFowR2FIRHg0WE02YTN1YTRDT1MycFducQ?oc=5",
-   "norm": "ai debt selloff deepens after federal reserve rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tech and AI sentiment can weigh on technology-related stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "bsinews.id"
-   ],
-   "title": "AI Debt Selloff Deepens After Federal Reserve Rate Hike - bsinews.id",
-   "topic": "AI debt selloff",
-   "ts": "2026-12-12T19:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZi1CRmJBdWMyc2QzQkpKODAwcDBEUzNsUFE2Y3N1dDBpM2c4eHVheXRtT3hsaXVGU2ZOOUJsbGdCcUpydVBQQld5bHJyblhMbE82MGxWRXdfM0ZtSDl1WXRVWXVUQldHWlRqZXRZcGU2dXhOYmE0ZXZzRDZPTFZjaTZDbE1ramxWbWtnY25oRHFOeWt0ZkphMXRjdVZwYVZSSVRGZHptWV9zVGdsYVhZdWlseTdXTFBtYlh1U3hzMjRwaVl0X3B0U1lwQzJUNkNkTkJ5eVF0elM1OGt2eEhORGZ30gHnAUFVX3lxTFB1MDZaNTdMSDR3WWY0bUREVHRCY2UtQ2EyZXlNYVV0ejd3OU5yVW51TzBPTldISGtmOGRldkUzVndMcXJ4X0lwbjdQbWUzdER3cUFmU0xpNEZXbkV4RXNTTGVKd2RobWRVUFNiaEVZT1hnazJKMWg0YXJLMWgzeHZ2WGhUWHIyTlNOWUNBWWR4dkpvTXZCRU5JQ3A2RzVIa3pRcUZNOVRnT2NRR1VOTWUtRWhYTkFWbHpSb1ZSakhoVTd6ek5pNXVYeDFQeGE4eXQ3Vjg1RXRtclhSTTZjazR0SWc3UkZXZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Global oil prices dropped as traders weighed excess supply against political tensions.",
+   "ts": "2026-12-15T02:45:48.354916+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil prices because crude is a major global commodity that influences manufacturing and transport costs. Changes in oil prices can impact inflation and currency values."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "global_macro",
@@ -10174,19 +10075,138 @@
    "ts": "2026-12-15T02:15:58+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "feb6c8248d49153b",
+   "impact": 6,
+   "line": "Experts discuss how a 17 percent tariff on Indian exports in an India-US trade deal could impact the stock market.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZjVENWtlb05JYk9sSDEyODBiNF9qc05heUdpeEFTUm1URXo2bU9GQnpwMmF2YnhxX210Vm5vZ1VzZUczUGhRWDlLRk5DeGFwQ3Q2YXdvWER2MHdYZG5qUUlVYmNoV29kVVJBQzdkMFFUSXVNTUpWWGxNRVBmX3hQYTRfdlg5MExHVUdOcmJGN2UxWTVzRmJNbTgzUlpsRXV5M2pEd2g5UlNnajNFTGRTMlpXeVRvcThoLS1qNnpRSmVWWFFoWFZUOVk5dWVEd3RwVFNlX212MDczbGdKTEwwY2RXNTBvTVhGVGpmOEJPR2xVTHPSAfgBQVVfeXFMTzZ6elFicGx5VVc1UFZlamNZd3NnV0NUM1A0RGpraDYwcDF2cnVZYTgtNjZnMklSU3JONDFXX2M5QVBadEpNcUVRN0kxb2dXWkVabnEyVTJXdUdueFlkaE95aWlhamVhRUZ2cER4T3JUTlNzRVpRWnFSWTkwUFZaY05kbmpYWlU3MWdyYmdMQ3FLREJEd3VSc3llMWVUVjA5NWw1LVVuQzU1UXZYdk04WDhXSVRIWmdPQ2pLRnVja2tPMjdRVmlxS092bzRScHBnaG1SMFBaUHp5bXMwM3ZVUUNPQzNUcldqUnZBX1Q1RXBrblYzUjdkam0?oc=5",
+   "norm": "india us trade deal 17 tariff on indian exports big boost for sensex nifty experts decode",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "India-US trade deal: 17% tariff on Indian exports — Big boost for Sensex, Nifty? Experts decode - Livemint",
+   "topic": "India US trade",
+   "ts": "2026-12-15T02:35:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "07ba3a5ec2561182",
+   "impact": 4,
+   "line": "Indian share markets are expected to open higher today following positive global signals and foreign investor buying.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdzhDNkJXNktSamphOTdvMzdCazdzOU9FT0xJSjBhTlY2TGlyd19GWWJraFhMcVJNVzZwTTM1bWdXNk9LTUVLVEFQQndxZExsd25vY1RFbnNVTTU3aU82SzV5XzlwNk5QLW9CUVNzdUdkQWZGdERUR1p6NFJqMVV2MnllQTluc216N2I2M05MdFJOVXE1S1liZ3dqTHdBX3FKQ3VILVFiOG5KTHlmX25jal9HRDFib2UwcWFzdjcxVXFfbzJGNFhrTm90WVBrN3NlTE5LVEZsODVMZm5rWm1RUWZvZFRiQlZzd3Y5RktsM2dtY0ZZclJTTGxqSWZVc3g0?oc=5",
+   "norm": "trade setup for today gift nifty points to gap up amid mixed global cues and fii buying as of december 15 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "General market optimism and foreign investor buying tend to support banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "scanx.trade"
+   ],
+   "title": "Trade Setup for Today: GIFT Nifty Points to Gap-Up Amid Mixed Global Cues and FII Buying as of December 15, 2026 - scanx.trade",
+   "topic": "Daily market setup",
+   "ts": "2026-12-15T02:35:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8ddd59f75bceaf2e",
+   "impact": 5,
+   "line": "Analysts expect Brent crude oil prices to drop into the range of $82.42 to $83.18.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjJSdFVhUEkyeVR6YkkwZzE3TUJ6YlliT1Z3dHUyZXk2Y0YzRjg2NHdVNTdPc0kzTGlJZnRsUE5ZYWNlb3NzMzdnZkhCYlZVWTZDQVJ3d3JhekhZam5jbE1Pc0VSd0pzeFdwWEpwTjhjMTBpYXZqdEJWMHprZEpsQW5YVUZ6aktROVBEZThLMUFWUWNzVVBVUDNxdlpoMHRVSDNEWllXc3ZOc25wZXkzXw?oc=5",
+   "norm": "brent oil may fall into 82 42 83 18 range",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Brent oil may fall into $82.42-$83.18 range - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T01:53:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9d39918f5a92f057",
+   "impact": 5,
+   "line": "Global oil prices dropped as traders weighed excess supply against political tensions.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZi1CRmJBdWMyc2QzQkpKODAwcDBEUzNsUFE2Y3N1dDBpM2c4eHVheXRtT3hsaXVGU2ZOOUJsbGdCcUpydVBQQld5bHJyblhMbE82MGxWRXdfM0ZtSDl1WXRVWXVUQldHWlRqZXRZcGU2dXhOYmE0ZXZzRDZPTFZjaTZDbE1ramxWbWtnY25oRHFOeWt0ZkphMXRjdVZwYVZSSVRGZHptWV9zVGdsYVhZdWlseTdXTFBtYlh1U3hzMjRwaVl0X3B0U1lwQzJUNkNkTkJ5eVF0elM1OGt2eEhORGZ30gHnAUFVX3lxTFB1MDZaNTdMSDR3WWY0bUREVHRCY2UtQ2EyZXlNYVV0ejd3OU5yVW51TzBPTldISGtmOGRldkUzVndMcXJ4X0lwbjdQbWUzdER3cUFmU0xpNEZXbkV4RXNTTGVKd2RobWRVUFNiaEVZT1hnazJKMWg0YXJLMWgzeHZ2WGhUWHIyTlNOWUNBWWR4dkpvTXZCRU5JQ3A2RzVIa3pRcUZNOVRnT2NRR1VOTWUtRWhYTkFWbHpSb1ZSakhoVTd6ek5pNXVYeDFQeGE4eXQ3Vjg1RXRtclhSTTZjazR0SWc3UkZXZw?oc=5",
+   "norm": "oil prices fall as traders weigh supply surplus against geopolitical risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices generally affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil prices fall as traders weigh supply surplus against geopolitical risks - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T02:18:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a47a9079e1b3135d",
+   "impact": 3,
+   "line": "Australian shares dropped as crude oil prices fell to a four-month low.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnZUYjgwWlhzbTkzVmh3endZTlA1T2ZqekY2dnJFdWh1enFNZi11QXBSWWV0MU1YU0lVOVdQU1pHaFotZDFkOWNGUXQ5RlNpS1BqVHV1cVkyY1BkZUdld2hkWm0tMEdZZ2lwMlNTd3U0bUJzckRKclhXcjViU3lreGhhMmx6RmRfM1lINnln?oc=5",
+   "norm": "aussie shares slip as crude oil hits a four month low aap",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Michael West Media"
+   ],
+   "title": "Aussie shares slip as crude oil hits a four-month low – AAP - Michael West Media",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-15T02:30:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T02:30:59.432497+00:00",
- "last_risk_check": "2026-12-15T01:31:03.283296+00:00",
+ "last_risk_check": "2026-12-15T02:45:48.354916+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
@@ -10197,7 +10217,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "8ddd59f75bceaf2e": 2,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10362,32 +10381,13 @@
   {
    "score": 50,
    "ts": "2026-12-15T02:01:15.619278+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-15T02:45:48.354916+00:00"
   }
  ],
  "seen": [
-  "4845d89f81210180",
-  "ba490e35172524f0",
-  "b3362af51a7713c4",
-  "aa94cd0158470210",
-  "61f71c3f098e51ba",
-  "9e12be847e4a1df1",
-  "c1006d1b8e2b95bf",
-  "2782116d3f3f124b",
-  "0f21f73b0458d30e",
-  "4e589476cbfce219",
-  "197602c2e5fa11a2",
-  "5850cd7943944ada",
-  "ed9bff0a4487c042",
-  "2256dc560104a270",
-  "f4aaf57a4b1719b2",
-  "afa34366d108e8a8",
-  "a012b9404f5eca92",
-  "1010192309c19522",
-  "9f7fc0474dbb56ad",
-  "dd515ffd303afd77",
-  "8cfd5f9b507ed50a",
-  "32a674b7b4d90371",
-  "e4cb616b8edf84af",
   "a7265e8bbea5998f",
   "cd53f412bb2213d7",
   "cb92f353b5659382",
@@ -14364,6 +14364,29 @@
   "98404a5a36945416",
   "e66e2c84244d88c4",
   "8c3c3e4eb47274be",
-  "5a6a61e27ac047c3"
+  "5a6a61e27ac047c3",
+  "586ebe1233fb9c17",
+  "9157c18930549698",
+  "bab73f840e50ff40",
+  "766bd10993795abc",
+  "d6a049ad5853911c",
+  "c5b207fd9d82a2ef",
+  "b9cd1446e2dc8b4c",
+  "be3cfe63b130c499",
+  "ce2772548c0578b4",
+  "847474c243cdf668",
+  "c930f612dba5e56d",
+  "ae7e2e78a3f3c5ba",
+  "7a506ea3bf10ecf9",
+  "bc50c6dbca6f2a03",
+  "299813df2cf3dd5e",
+  "c3e8984116fa0323",
+  "5ea8711c911e86cd",
+  "58ec21f6c44a309a",
+  "feb6c8248d49153b",
+  "07ba3a5ec2561182",
+  "8ddd59f75bceaf2e",
+  "9d39918f5a92f057",
+  "a47a9079e1b3135d"
  ]
 }
