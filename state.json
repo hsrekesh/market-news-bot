@@ -1,59 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZWDBmMmdVMm5DMmE5UGQ5S01Gbm5KbWZxMll3aFoybWVNNVllRGdvakRlZ2h3cGVLQ1ZnRHk4SVlDNXpDRzJmTEdpX3dJcVBsaFRBbjNsLW5NZXAwY2dVSl9VNEtfcjhRaGlyQXdZTmh1SXJ0OEdaQ2FBbw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "Gold prices in India have dropped below the one lakh rupee mark.",
+   "ts": "2026-12-15T06:01:15.397674+00:00",
+   "verdict": "mixed",
+   "why": "Gold is a major asset class and a preferred safe investment for many households in India. Changes in its price reflect shifts in global financial conditions and investor sentiment."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4336fe248fc40309",
-   "impact": 5,
-   "line": "Iran is facing a severe winter energy shortage due to ongoing war and sanctions.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzAtZkhzbWd1Z0F5RVRBZkVXUGdzZEFPZXQ4T1ZLejJ3MkRacDJKaWJVSDhkYXVaOEpPUHlmVGZsdUFQRTRkWjl4clNhSktxM2pyZlYweFRFM3Fkd01iN0RPQ1J1aHkydGg5MXlNbjZqMEhfWU9wblJsZGoyWE82UjB6clRFYXVYUXZuMExNREwwckpsbml1OFBlOUFYajJvaEVTZVJ5aUdnWTQ0aXlMZ3ZBQWxKeVhN0gHGAUFVX3lxTE1ZbmJJcXBQaW4tMTA2ZUJEYVFtOFVFclpqcl8xZlc3RFh6blhoajE0V0RLZzBUTzFMdTR6MUNKUXdpUTlWUjEyalYtaG1CZXR0VFAtckc4QUhBb284UXp0V0tTd0ZrMzZRb2xkS2lzdmc1YXgycTF0QWs0aE5LazgxX0FVRnRmRTc4TGlzWUNtT19lOUlpUlVpU2ZXYWhFejdKbjA0Z2hsc0ZKTV8wLTNIQkkyeEEzdktJc0tTX2JMVGRpRnNaQQ?oc=5",
-   "norm": "iran faces deepening winter energy crisis amid us sanctions and war",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global energy supply tensions can cause volatility in energy sector stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "National Herald"
-   ],
-   "title": "Iran faces deepening winter energy crisis amid US sanctions and war - National Herald",
-   "topic": "Iran energy crisis",
-   "ts": "2026-12-13T03:55:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "900af683f0ce3fe9",
-   "impact": 5,
-   "line": "India and Canada are working on a trade deal that could make items like potash and crude oil cheaper.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONUJ0bzRVSWVBM292UGgxUFNCUkFDSFdVdjdwd2dNQkJTZ3hpR1dNczJ3d0gxOS1UdmN3Q293c3FETTE5a0loMXphbUVGOXIweTlxbjRucE52ZVN2alZ6YzVLWjVYcl84Y0ZkYkZpTm1wSG02RUFBV0lBZnY0bjlPWVc0ZUxhSkNDdm5Fc1hVZ1NDbThBZ1phOVJFWTR4c0p0WkVtUDE4eXBTZC1JRXJ6NmR4eWw2TVZCV1ZyX1FhcXFWRTNxaE0xYTZYUTRROHJhVDExRW5KV05ON0pxSlYtUkNrTUw2ZEtSVGfSAfABQVVfeXFMUFh5UldCOU95MnRNZkdwTnlhWTl4YkM3R21jYlhqdWQxc0U5RUtsazF3aDBrSm9xLVdtUDJrSHZSQ1ZZLTFKOF9tZnVQX2RSS2lMTmJlSkNqNF94d2lhQnF2bTd3YWdQeVowX2hPRkN1RHI1LTJOUWRpM3ZYZVhaaGQ5dEJpMTdlX3RNbnVMVzdKYnI3Q0JMQ040ZnllMU42ZDdsVUtCcTVBQ3NOZ2xUZlJKZTFsRzR2eGY3NWxyYjhhdWxLam9sVmZNYzNETzduREJKZzVzRjVsc25Rdm1WYktuUHZwb2tmQU5yOXBsSUpY?oc=5",
-   "norm": "india canada trade deal potash crude oil maple syrup and more to get cheaper what remains excluded",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil imports becoming cheaper can benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Daily Jagran",
-    "News24Online"
-   ],
-   "title": "India-Canada Trade Deal: Potash, Crude Oil, Maple Syrup And More To Get Cheaper; What Remains Excluded? - The Daily Jagran",
-   "topic": "India-Canada Trade",
-   "ts": "2026-12-13T03:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10171,6 +10129,52 @@
    "ts": "2026-12-15T05:18:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e0104a84674f708d",
+   "impact": 3,
+   "line": "Global oil prices showed mixed movements as an organization of major oil producers predicted higher future demand.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0cxdmt1WUJFWXhRdDhIWjVzMTc5UW9HdFBnbTRpS2Rjc0t4bjVqQ1dHWGJZc0ZwZW4tSGVkb2tTWTBlOHJzVFRTbGJCeEtFeFlITmFUenJBNG5vejZBSDB0X2hRWlUxUnpzT1VVc2g4NHRsVUY1Nmw1LWJWN2JPMG9UVkkycndfWl9lTTR4RWE5NnZkbzVjaTRFV0M4OEU3MWJN?oc=5",
+   "norm": "oil prices edge mixed as opec forecasts higher demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Mixed oil prices affect energy companies differently.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Oil prices edge mixed as OPEC forecasts higher demand - NewsBytes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T04:49:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "00dd23bb56ca5eb6",
+   "impact": 5,
+   "line": "Gold prices in India have dropped below the one lakh rupee mark.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZWDBmMmdVMm5DMmE5UGQ5S01Gbm5KbWZxMll3aFoybWVNNVllRGdvakRlZ2h3cGVLQ1ZnRHk4SVlDNXpDRzJmTEdpX3dJcVBsaFRBbjNsLW5NZXAwY2dVSl9VNEtfcjhRaGlyQXdZTmh1SXJ0OEdaQ2FBbw?oc=5",
+   "norm": "gold prices fall below 1 lakh will us fed interest rate decision trigger a further decline",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Gold Prices Fall Below ₹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai",
+   "topic": "Gold price movement",
+   "ts": "2026-12-15T01:29:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10190,6 +10194,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8a777405f49d386a": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10369,26 +10374,6 @@
   }
  ],
  "seen": [
-  "84a324fd42bc6643",
-  "c718b1d6e991424c",
-  "56a86fa4129b65d6",
-  "66b06628006686fc",
-  "df6bae2280c2a216",
-  "580d6d068410d89f",
-  "32a66b86cae61d17",
-  "cd16f380726e2285",
-  "679d90202f6569f0",
-  "a92f0dd415ff29d0",
-  "96b460b4e2cbe8cf",
-  "a0b51f3c18e87ba2",
-  "eb2f2c7535a49366",
-  "0602867bf4490dcc",
-  "da999a5df428f4fa",
-  "acbbbff40d8ecbb8",
-  "0559f5682fbc453e",
-  "62a3ca51e20fa756",
-  "cdc54b5bc7df2c25",
-  "57c440ee67a708b0",
   "aeadde478d1544f4",
   "a186c5e526059aee",
   "147449ce9ed4a230",
@@ -14368,6 +14353,26 @@
   "89cba28592c76fbf",
   "f5a8de9782de10fa",
   "26572faf2eb30c26",
-  "7838623eff94e0cf"
+  "7838623eff94e0cf",
+  "64d83ddc3bfe13a7",
+  "7dc150e5badeab53",
+  "fab3559457b17169",
+  "62d44708d6a3ce53",
+  "f8139b00c8481246",
+  "5b9f97fa9901b190",
+  "1e264d7f71a7faed",
+  "8d43dd5417f4d383",
+  "7467c0d3268be33c",
+  "279436749b817f5f",
+  "12c2ca200665bc2e",
+  "78e99bcffb6c4922",
+  "908a4eb0f675f621",
+  "053b1199916c5722",
+  "463eb403a951c07a",
+  "39f54b445371448b",
+  "b4367130600b7caf",
+  "cada57c3aad5c3df",
+  "e0104a84674f708d",
+  "00dd23bb56ca5eb6"
  ]
 }
