@@ -69,107 +69,29 @@
    "ts": "2026-12-15T09:15:45.633120+00:00",
    "verdict": "mixed",
    "why": "Markets care because big swings show investors are nervous about rising costs reducing business gains."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1RBZFNkSDlEcTdTLXpvWGtjcDBWV19iUW1uQThXZDNNMVZvN1B5aHQ5M0F3ZHQxaUtrUUlRcnRBVFhoTmUyTnpzZ1lLV0lfYWl1c29KVk9neXNUMGdtSHBoWGlobkk2a2hJdy1wcFV5dEh1WDN6TE1vVTQtcHZYOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Yahoo)",
+   "title": "Trump is seeking a deal to resume US crude oil exports to China.",
+   "ts": "2026-12-15T09:31:00.025309+00:00",
+   "verdict": "mixed",
+   "why": "Energy markets care because a shift in US oil exports to China can alter global crude availability and pricing dynamics. Global oil price movements directly influence India's import bills and domestic fuel costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3BCaW5FN3g1Q1VlMXdXZDlrdjJqdGVVMVlMYjJUVUVXZlZiLXMtS084cWQzSkV3T3hsdGtxamgyUkFRMFNpTVNWUVRxOHdWdUR2a3Brb3ZXdE1wRlpMY1dHNzB3cjlWb29Da0Exc2ZWUzF5d3NvZ1ZTRlNjNk1PQ2Z0aFQ5bVhkdExHZVdPUXljS01iOXI4X1BIRFVoLU9LandnS0FEOGVQa3FjdnJUR3hCVDVNSmRNSU9qbXdYOFNWTTJSN0lDWHpfV3ZieEh3Q3BDaA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Deccan Herald)",
+   "title": "India and the US have announced a substantial conclusion to an interim trade deal.",
+   "ts": "2026-12-15T09:31:00.025309+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade barriers and tariffs can improve export prospects for companies trading between India and the US."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "56b2932b731bfd72",
-   "impact": 5,
-   "line": "Foreign bank Barclays raised its 2027 crude oil price forecast to $88 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNGJSSV9HYkVNbUhKcHg3VWpjRk9zTjRyNS03cFBybVROd0g2RjV2QlFja1hfUWFZRjBibnZVSmxkVkJzVzl1OHFhd2VnaTgteHJWdTkzMGVXQkVjSWtvSjBlTDR3OFF4RS1XM1d6YXowX3VXbXZidEhhSFpsZVpWTS0xdTNaczBEOTdKcHVhanlaQVY5aDVQMi1nM2pVemdfeEJKTkpveU4?oc=5",
-   "norm": "outlook raised barclays raises 2027 brent crude outlook to 88 bbl on tight supply outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil price forecasts benefit energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "OUTLOOK RAISED: Barclays Raises 2027 Brent Crude Outlook to $88/bbl on Tight Supply Outlook - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T09:13:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7781ae971e9f675c",
-   "impact": 5,
-   "line": "Foreign investors put ₹16,743 crore into Indian stocks in December.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUNpZE1sdnUxSUlNRkhaR0x3MTBZNWYtLVA1R3ZOTVdUaFJPWXRSVjZSWk13SmpUbjFvendUMElST041MU8zVFNNQVcybHFwTlhiZ0RwUV9EQ0tUSWpDMGdNU0llY3Y2bnhMSW5Ta194S1dGZVd4ZnN0QmdoSGFMeXVtUDdlcUxTa0ctMUVKWk9YQTFWbnNtUmJPMmxTOHM?oc=5",
-   "norm": "fpis infuse 16 743 crore into indian equities in december so far",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign capital inflows generally support broad market sentiment including large companies.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "FPIs infuse ₹16,743 crore into Indian equities in December so far - News On AIR",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-13T11:33:09+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "164b7afaac8f6127",
-   "impact": 3,
-   "line": "OPEC oil supply fell by 70,000 barrels a day in November according to a Reuters survey.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnRPS0ZlMXVnZWE1aHhPcHZfSkd5V0FmMFBhUG1zQ0pxYWtoRmY0WkRHejRpN0drcU8yeEhTTEtlTHFUNThHb3lES2RnSWNMX2JzMmxMNHV4QVdIeWxrZEpDa3Nrcm51ZG4teEwwbF9IMlJUOTUtNEE0Z2Rva0dkOFF2eWlzanhaOXBvSA?oc=5",
-   "norm": "opec oil supply falls 70 000 barrels a day in november reuters survey shows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower oil supply can support higher energy and oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Wisevoter"
-   ],
-   "title": "OPEC Oil Supply Falls 70,000 Barrels a Day in November, Reuters Survey Shows - Wisevoter",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T11:23:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "afa86a79eaf000ac",
-   "impact": 5,
-   "line": "Canada has agreed to offer duty-free access to a vast majority of Indian exports under a trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3E5R0l4OTk2Z2dCdFpOdFBETzhseGpLclNyU2dtUmlPLXZSdG40NjFmR25sdjNheFJOTDZod0ZYMWNHRnJ3bHkwcVhDRXBGbk5UMG1URW9mbmtlVnZXRzU3QlIweTgzeUQyN0dsYVdLX290SWt5OHpJVVBOSkpoNklnem03U2NiMWo1R3NKLWJqWWstaXhHX2VmQXVwYjZXbGFBcFRpd1lyUks1MWNIQjJtWEZ6LWtJT21feXZHTUt3dzl5bXlUampfbHRiZw?oc=5",
-   "norm": "canada to offer duty free access to 97 7 of indian export tariff lines under trade deal",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "First India"
-   ],
-   "title": "Canada to Offer Duty-Free Access to 97.7% of Indian Export Tariff Lines Under Trade Deal - First India",
-   "topic": "India Canada Trade",
-   "ts": "2026-12-13T11:44:46+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9637,7 +9559,8 @@
    "sentiment": -2,
    "sources": [
     "FXStreet",
-    "www.tmgm.com"
+    "www.tmgm.com",
+    "Mitrade"
    ],
    "title": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank - FXStreet",
    "topic": "RBI interest rate",
@@ -10192,6 +10115,104 @@
    "ts": "2026-12-15T05:35:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fc12648d37019d11",
+   "impact": 4,
+   "line": "Brent crude oil prices are consolidating below resistance due to seller pressure.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFl0clJUcUtBRXhWaUh3bGFjNWxqZ1Vvb04wWkhUaXRkdEpDVFdHTDRvck5SWjJUQ2JqNUFXYkFFSjZBNy1PQy14bThFYTBqS1hfb3pINm5aMC1PTHdhOWROX3p1SHBqblRPNFdhT09VVXZZaThEMjZiY2haMXcyN0JFWWpUaE1ibG01M19pR0VGQQ?oc=5",
+   "norm": "brent crude oil price consolidates as seller pressure keeps contract below resistance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price consolidation affects oil-related companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude oil price consolidates as seller pressure keeps contract below resistance - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T09:19:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "812ebc95d72f76c4",
+   "impact": 3,
+   "line": "Rex Shares and Citi have launched new investment products linked to crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRsOGhCUVZUSFVaVGthb3Y4OV8zM3luMnlTNnNCdjJBdGo5cnFHVkZld3V3RTFhdVFLbnJZX0phUk5GN2E3SjUzcXQxSjQxWXltV3YwWVRLNEg4NFFVa21qdUVnQ0J2T1ZXTEhvOUhYeU93TkxjcG5lU0RpWkFFenh1eThHSUZvcHpwSUlqdV81d3VZaFI1bkZuR1ZRMkNpX19GZnp3?oc=5",
+   "norm": "rex shares citi launch leveraged crude oil etns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New investment products target crude oil, which affects global energy sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Structured Retail Products"
+   ],
+   "title": "Rex Shares, Citi launch leveraged crude oil ETNs - Structured Retail Products",
+   "topic": "Crude oil products",
+   "ts": "2026-12-15T08:01:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "10e99ec564de760f",
+   "impact": 5,
+   "line": "Trump is seeking a deal to resume US crude oil exports to China.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1RBZFNkSDlEcTdTLXpvWGtjcDBWV19iUW1uQThXZDNNMVZvN1B5aHQ5M0F3ZHQxaUtrUUlRcnRBVFhoTmUyTnpzZ1lLV0lfYWl1c29KVk9neXNUMGdtSHBoWGlobkk2a2hJdy1wcFV5dEh1WDN6TE1vVTQtcHZYOA?oc=5",
+   "norm": "trump seeks deal to resume us crude oil exports to china",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in US oil exports to China can alter global crude supply flows and energy pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Yahoo"
+   ],
+   "title": "Trump Seeks Deal to Resume US Crude Oil Exports to China - Yahoo",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T09:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c1a02c17fcc8076e",
+   "impact": 6,
+   "line": "India and the US have announced a substantial conclusion to an interim trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3BCaW5FN3g1Q1VlMXdXZDlrdjJqdGVVMVlMYjJUVUVXZlZiLXMtS084cWQzSkV3T3hsdGtxamgyUkFRMFNpTVNWUVRxOHdWdUR2a3Brb3ZXdE1wRlpMY1dHNzB3cjlWb29Da0Exc2ZWUzF5d3NvZ1ZTRlNjNk1PQ2Z0aFQ5bVhkdExHZVdPUXljS01iOXI4X1BIRFVoLU9LandnS0FEOGVQa3FjdnJUR3hCVDVNSmRNSU9qbXdYOFNWTTJSN0lDWHpfV3ZieEh3Q3BDaA?oc=5",
+   "norm": "india us announce substantial conclusion of interim trade deal paves way for lower 17 tariff",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "Deccan Herald"
+   ],
+   "title": "India, US announce ‘substantial conclusion’ of interim trade deal; paves way for lower 17% tariff - Deccan Herald",
+   "topic": "India US trade deal",
+   "ts": "2026-12-15T09:17:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10212,6 +10233,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "a9f4f5da762ae028": 1,
   "ac649e20e7f13197": 2,
   "b35fbf172eb5437d": 1,
   "bb02b4488d4a83f2": 1,
@@ -10404,28 +10426,6 @@
   }
  ],
  "seen": [
-  "187d439524641921",
-  "6c0f033b218ba060",
-  "3ba8a3db125ff11f",
-  "3f034736f7f52a5e",
-  "48afbdc79d82de41",
-  "930f25e13ae47844",
-  "812fe82b0d0ec625",
-  "0aad8d0d6309509c",
-  "3044791f9305a9cc",
-  "9b3b335091179b1b",
-  "887bf51679a94286",
-  "286b71fb3613d666",
-  "6f7d4802056518ed",
-  "661b34398576010a",
-  "3cdd1b8e0e1f1173",
-  "c9571448e5301450",
-  "2bfbad0ad17d36bc",
-  "b48f71143c738c30",
-  "a1d940cad48ce2d8",
-  "fa330f793d1c67d3",
-  "a0a8033b72928154",
-  "cc874404c9e82220",
   "b19f7f1a4bf46c75",
   "11e6af7edba36b7e",
   "301f8ff02346cea6",
@@ -14403,6 +14403,28 @@
   "417c54d231ba0936",
   "bc649d7571de4395",
   "21d9b189699e0274",
-  "e74bf1c4945b464a"
+  "e74bf1c4945b464a",
+  "e8bd3c452e41c3e3",
+  "972e6a63f60e4883",
+  "299a9d4b85e488e1",
+  "1a8325d2ae702756",
+  "926f12ae5a4a2930",
+  "d717edafdaeef256",
+  "b56e3e18af0e1085",
+  "60ae32beb6325dc2",
+  "99f58b5bd1198e06",
+  "36f5ee99c349a3ad",
+  "70bace9796bc3668",
+  "fb7b088f9f4f53c7",
+  "f2c45c8d0ccefc92",
+  "f332ae973939f861",
+  "60c15645de624cac",
+  "61c89843faa982de",
+  "b66fe9e8d7e92568",
+  "fc12648d37019d11",
+  "812ebc95d72f76c4",
+  "10e99ec564de760f",
+  "c1a02c17fcc8076e",
+  "bbb7caef0bc4c52b"
  ]
 }
