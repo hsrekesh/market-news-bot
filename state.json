@@ -19,38 +19,19 @@
    "ts": "2026-12-15T15:45:44.165984+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence global energy costs, inflation rates, and the import bills of countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ212MDB3V2pWVlBTdnowc0w3R09PMW5mMnloVnE4UExKM1RKUHZkV1M3REIzbjdsc2lGMFppS0k0VU95amhIOVNDTU1BVUdrWXFyUHB0TVJMOUFPejNZR0V0NFduQnNlV0VBeg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Polymerupdate)",
+   "title": "Saudi Arabia's crude oil output dropped over 10 percent in November due to escalating Houthi attacks.",
+   "ts": "2026-12-15T16:15:47.026778+00:00",
+   "verdict": "negative",
+   "why": "Markets care because lower oil production from a major supplier can tighten global oil supplies and push up energy prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a68e3aacfa15432a",
-   "impact": 3,
-   "line": "Iraq has announced that it has no plans to leave the Organization of the Petroleum Exporting Countries.",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LNHlxREljZE1CZlZodGFsWk9IRml1TGpBbEFMUnlsVXE2UzVzS2VKNXFRTjJWV3JWVWVGM01MZmhjTjN5ZUF2VG1MYk05aDExSWZIbkdXbw?oc=5",
-   "norm": "iraq says not planning to quit opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Iraq staying in OPEC keeps oil supply policies steady, impacting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Bangladesh Sangbad Sangstha (BSS)",
-    "Vanguard News",
-    "Ahram Online",
-    "Business Recorder"
-   ],
-   "title": "Iraq says not planning to quit OPEC - Bangladesh Sangbad Sangstha (BSS)",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T18:20:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10138,6 +10119,32 @@
    "ts": "2026-12-15T14:38:10+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6c68b4700735a134",
+   "impact": 6,
+   "line": "Saudi Arabia's crude oil output dropped over 10 percent in November due to escalating Houthi attacks.",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ212MDB3V2pWVlBTdnowc0w3R09PMW5mMnloVnE4UExKM1RKUHZkV1M3REIzbjdsc2lGMFppS0k0VU95amhIOVNDTU1BVUdrWXFyUHB0TVJMOUFPejNZR0V0NFduQnNlV0VBeg?oc=5",
+   "norm": "petrochemical news saudi arabia s crude oil output falls over 10 in november amid escalating houthi attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower global output can raise oil prices, impacting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Polymerupdate"
+   ],
+   "title": "Petrochemical News - Saudi Arabia’s crude oil output falls over 10% in November amid escalating Houthi attacks - Polymerupdate",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T12:25:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10151,19 +10158,18 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2181fd7ade764230": 1,
-  "2beafe10938a3d79": 2,
+  "2181fd7ade764230": 2,
+  "2beafe10938a3d79": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "5456fa37779c2f6d": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6c68b4700735a134": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "a3d7d1098e8fe261": 1,
+  "a3d7d1098e8fe261": 2,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "d5a74427ca9602e0": 2,
@@ -10385,19 +10391,6 @@
   }
  ],
  "seen": [
-  "c8755c8b17f716fe",
-  "9edae7db35c530ff",
-  "1f5ac977e7e696fe",
-  "477f260be0b53a2b",
-  "e4a4a4b2426278df",
-  "e652dc528cd2820a",
-  "822ce0edfd3436b0",
-  "367bd6a7442198ed",
-  "c1b8d29be46602cf",
-  "739a7c8bbeb0c60a",
-  "016f468be5bff495",
-  "53b60aceb58c7d22",
-  "f81754b791482402",
   "102a34f35c31e865",
   "b193c3106d26d00a",
   "4429f1745eca4c92",
@@ -14384,6 +14377,19 @@
   "6ea1322693d952be",
   "267f3cf66eea0604",
   "853864a23cd41604",
-  "68578f81776916f0"
+  "68578f81776916f0",
+  "d99c5420b0e57a97",
+  "948d39dd2c4b9eac",
+  "97af351f9f6b9643",
+  "d5055debc03cfd51",
+  "c0db30405873d026",
+  "efde73419cd0f7bd",
+  "e586629c4cccf71a",
+  "c775ea8ca9bf37cf",
+  "48d733f3779cbb97",
+  "a3f6b8572db910d8",
+  "6c68b4700735a134",
+  "50a2b717ff39e328",
+  "b387cd45b5d97597"
  ]
 }
