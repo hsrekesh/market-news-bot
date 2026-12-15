@@ -199,61 +199,29 @@
    "ts": "2026-12-15T23:15:47.766431+00:00",
    "verdict": "positive",
    "why": "Markets care because lowering trade barriers can significantly boost export revenues for Indian businesses and strengthen economic ties with Europe."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmVPYnBEY0NIRjIyYVhBY1d2UEVqeXJjYno1YWstUVlSV196R25HTlR2Z3ZUSFVuYU1lSDdhQmdBWUF6a19fWnR0aEpfQXhBdVdScUZPb1owLXAyQVBzX0hwdGFVZHFtSHc3NUtZOUh4bFMzVGhFNXdBSExmS2EyUHdJbTNqeC05Y1FSdXZKOUpncGN3U21fNW1CdWZoMXh3dHl4UFU0aFhkS2sxWUZDRWQxN0pzbkF2X012N1VuSlFRejM1ZEE5WVMzamlZSUNQaXE4X2xpRmtCWmtXdXo3bmpYS0tmVW9WcGxFTmZXQURRTjduVWpCa2FBMi1hdlU0dEE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CME Group)",
+   "title": "Crude oil prices fell to August lows even though Saudi Arabia reduced its supply.",
+   "ts": "2026-12-15T23:45:45.163704+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import bills, inflation, and currency stability for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMU9icGJGc2JnV3ZIbFlGTW9yNG0tQmtYdUdCT1pveFY1Y251bWlIMlNDd09iM3kxYUdBc0U2RE1QUVVBS1NDQ3h3VDYzQXR0RkNBMWo1Tm5YUVhVRmZDMUlVS19XQXlWQ0I3VllLaGVqUG5KZ1FzMHdybWFfbkk3bHdQeS0za2FmeW5VZjlfLW9aOC15TDhZV05WenY3V0YtN2hmOVFB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Quantum Commodity Intelligence)",
+   "title": "Global crude oil prices hit a four-month low.",
+   "ts": "2026-12-15T23:45:45.163704+00:00",
+   "verdict": "positive",
+   "why": "Crude oil is a major import for India, and changes in its price affect the country's import bill and overall economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "165a3d22bdf15970",
-   "impact": 5,
-   "line": "Brent crude trades near $85 as oil supply from the Persian Gulf bounces back.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQmRDTEdIOWFRQnVyVlg1c19kZlhfYXlLUWdRYUNNRzdiT0FBWFhRU0IwTUFDRlZydEM5a2ZoV3ZDVGxkQTdVaG9yWjNBUE1VS09yVUdyaXcyc1lJN1pTQXJQY1BvcHVNUnR6SGpnOHZ3VmFyX29JNExDY1JUQmVpOXg5VzVHN2ZlSzhzZndGandzMmZkZEJoU3NIWENkRVRoLVR0aVlfa0JURVAya1gwbzR5WFpydG5RZjlXTE9vbWdXaTVvS0tyQTAtVk45M3UzY0RDRFU0YTdkcEE0MDEzNWJwcGlhUjTSAewBQVVfeXFMTTFDaENUY3JkZ3B1TE1nU2FCMHpPbk9jMW9Qd0JEU21MTUlNRXQzVGYyWnUycXdPWXdiNEJ1bGhiMjFMVzMyVFpZeDh4ZHlwRkJNZmtEQnh4WGI0ZkhybEJDa3p4NDB3RWhGODlzWVZtNnBWMEdqWk5aSkN6UjBSU0YwdndPN0JUUkY0MlVydHpzOHgwMElobUxXZ3dzc0hvaFFwYVJ5SFJyT05QTkhSbUNsdUhCRVNrb0pZbnNwaTZBeWIzUGtkdlRPOWJ2MjNqemxwNkw5S0FCbUFOYVNpd3o0VXEzeThxV21XcGU?oc=5",
-   "norm": "brent trades near 85 as oil supply from persian gulf reaches pre war levels despite hostilities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil trading near $85 with normal supply affects energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent trades near $85 as oil supply from Persian Gulf reaches pre-war levels despite hostilities - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T01:01:51+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e45048f8e4d27d8a",
-   "impact": 5,
-   "line": "Crude oil prices may rise to a range between $87.19 and $87.88.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTRFNjN3MWRydTVxR2lMT21lZThzRTloWkRPT2tnYjBiQnNUajNEYktwZmJ0S1BseUZDelRvNHlmblBRaE1SMTQySnUwN3lHYVlqRkpMbG5NUUtVS2VzOUN2b0ZiWEZiRUp2alVzQkotMVRrblg1M3diTUNTRnpkdEJSaHJXcmJiTW9GQ3QxNFRHcmw3b0R0NzE0WExlTXowdkN4Vkcwd0Nqakh4MXFxZDVWQQ?oc=5",
-   "norm": "brent oil may bounce into 87 19 87 88 range",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Brent oil may bounce into $87.19-$87.88 range - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T01:19:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -7841,7 +7809,8 @@
    ],
    "sentiment": 3,
    "sources": [
-    "Business Standard"
+    "Business Standard",
+    "The Economic Times"
    ],
    "title": "India-US trade deal retains tariff-free access for generic drug exports - Business Standard",
    "topic": "India US trade",
@@ -10318,6 +10287,58 @@
    "ts": "2026-12-15T18:22:30+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9bd8cf034c4c9274",
+   "impact": 5,
+   "line": "Crude oil prices fell to August lows even though Saudi Arabia reduced its supply.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmVPYnBEY0NIRjIyYVhBY1d2UEVqeXJjYno1YWstUVlSV196R25HTlR2Z3ZUSFVuYU1lSDdhQmdBWUF6a19fWnR0aEpfQXhBdVdScUZPb1owLXAyQVBzX0hwdGFVZHFtSHc3NUtZOUh4bFMzVGhFNXdBSExmS2EyUHdJbTNqeC05Y1FSdXZKOUpncGN3U21fNW1CdWZoMXh3dHl4UFU0aFhkS2sxWUZDRWQxN0pzbkF2X012N1VuSlFRejM1ZEE5WVMzamlZSUNQaXE4X2xpRmtCWmtXdXo3bmpYS0tmVW9WcGxFTmZXQURRTjduVWpCa2FBMi1hdlU0dEE?oc=5",
+   "norm": "wti crude oil futures hit august lows despite saudi cuts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CME Group"
+   ],
+   "title": "WTI Crude Oil futures hit August lows despite Saudi cuts. - CME Group",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T23:43:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bb04786ccfd8bd1a",
+   "impact": 5,
+   "line": "Global crude oil prices hit a four-month low.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMU9icGJGc2JnV3ZIbFlGTW9yNG0tQmtYdUdCT1pveFY1Y251bWlIMlNDd09iM3kxYUdBc0U2RE1QUVVBS1NDQ3h3VDYzQXR0RkNBMWo1Tm5YUVhVRmZDMUlVS19XQXlWQ0I3VllLaGVqUG5KZ1FzMHdybWFfbkk3bHdQeS0za2FmeW5VZjlfLW9aOC15TDhZV05WenY3V0YtN2hmOVFB?oc=5",
+   "norm": "west of suez brent hits fresh 4 mth lows lsgo cracks rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude prices generally impact energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent hits fresh 4-mth lows, LSGO cracks rebound - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T18:17:15+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10569,21 +10590,6 @@
   }
  ],
  "seen": [
-  "47dd42b81aa8169f",
-  "b743bd8cff2b0a97",
-  "4837745a368612ee",
-  "08e40ac8ec90ab98",
-  "082b2d7bc0212b4a",
-  "5f55ffeccfb7f14b",
-  "23d399631cb2792b",
-  "b65803d882a32591",
-  "22b9321655e85caf",
-  "eab1f0f3f401939e",
-  "da5f5f6895786dfb",
-  "a9fdaeab53c68b75",
-  "1bb7ae0be05138bf",
-  "a997a35e3c31c740",
-  "f329c7c807b744db",
   "c39de29f58fd5717",
   "de072c701311bc88",
   "f0a584a65ce6c7d3",
@@ -14568,6 +14574,21 @@
   "a163152405fde356",
   "36a9bcbeafbe3eaf",
   "c68f6f9a0e4a5d35",
-  "e97502bccea1a002"
+  "e97502bccea1a002",
+  "b894499312d9a06a",
+  "464e26db59c2b056",
+  "c3eacb7a4ba10e5f",
+  "670bae0c9ba3c804",
+  "c1542665820fcf8d",
+  "cc108c59ebb2ce45",
+  "4429958db3cccb90",
+  "2f3cfd01b0afe344",
+  "b52a2f3887fb38df",
+  "9bd8cf034c4c9274",
+  "4206517cfd7b6ba8",
+  "bb04786ccfd8bd1a",
+  "6b688cdde8cbc50a",
+  "090acc21841f7f33",
+  "c34b0e4fad672701"
  ]
 }
