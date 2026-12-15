@@ -49,60 +49,19 @@
    "ts": "2026-12-15T06:15:51.049801+00:00",
    "verdict": "mixed",
    "why": "Markets care about trade rules because changes in import taxes can alter business costs and profits for companies that trade internationally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS3BKUXNBNHpQdGRMVld5MWZHN3RNeFVtRS1QWFlJV19oUy02cE9VekQzVDVDRmhjU2c3OTNzUm41bkR3bzhhOEhQejlEU2lNVk45Ul9zOW5IYkJlYkJyalo5T253RzNBbnVkTmhsblFQM0RhUFg2b0dsSUhMdGdPbUpESS1PZEhRM09xZVgyTnAyQmpNS1Q1WFlWczB5ZUN6Rl9IUDdhUm1WY05TdGZWb04xVGljeGZRTmhyUkdaelg2a3FNUFktdUt5d3N6X3I2WGtocTRLd2FYZGJJN2dJOWxjVWlEOWJqeE9F?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "A timeline of key events outlines the progress of the India-US trade deal from reciprocal tariffs to an interim pact.",
+   "ts": "2026-12-15T06:31:00.479963+00:00",
+   "verdict": "mixed",
+   "why": "Trade agreements can influence business revenues and export growth between the two nations."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "553b10a0bac1df07",
-   "impact": 6,
-   "line": "The US central bank raised interest rates again and hinted at more increases.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHJ3bE5jZXlPT0lpYUpmOUR6VzJOX21OWG1taXpsVENoYjRNMU8wRjdsOXlEZm1HNG9MaVNMakdJYWQ2b3pfSmZQeFhON2lzN1VNWGJDVHFqQlhvVjdERl9EbW5ocW5HMW8tQ0ZSakFWOVRxeV84cmxsOTFhX2J1QkN1QzhxMHNkWmRucVhWR3Y1bDAxMUhhbjloSUMzTmU3aDlsazVPbk9VMGc5SVZrSld3?oc=5",
-   "norm": "us federal reserve raises rates again and signals more increases",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten local liquidity and drive up borrowing costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Global macroeconomic tightening influences spending behavior in overseas markets.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "US Federal Reserve raises rates again and signals more increases - NewsBytes",
-   "topic": "US interest rates",
-   "ts": "2026-12-13T05:31:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "b9a38307d566dfa1",
-   "impact": 5,
-   "line": "India and the US are discussing a trade pact involving tariff advantages and market access.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1QzMjVmc2RFdnFVMkZ4SWxMZzNvYXJicUg1cVZDdGJLSlRKb1ZBRGRiem9YMmlTSnpZLVBOcTNMeU80TzRtRi1nZTdhSFRIZG8yUUxWRHptcmNVRDl4d0FRMTBaZ1VNUThIOFA5R2p5ZzhlVEZsWG82UUxweTlsWldvUU4yRVM2VHlSazM2T09EV3Rud2hucHBBMmVDdm1oU0hpTWc2cS1hT0kzMGdQWEdzZVIweW1kRWhIeVQ1dVhXS1FzOTJUNENZeGNGd9IB0wFBVV95cUxOZDZBRnJBeUF6OUo1RE9hTHVwOVI5cV9talVzdDFOTjgwbUVoUU04dUhPd2VmenVfMUI0WU5EVGNfNnBRR19ZZDJNRUptemFmS3RpTG11YUZ0TUdaN3g4d2taZ19YNDRyd2ZTNDVuYUE1ZlBfd0l2dEVTZk54Ync3MXN3RGwwVGNlWnhBRENaYnpkaFh5Tm03OEdJOFNQa1p1WjNEeFlsTzFqMVM2X1htVXd3d3hlY20zaGIxakI2RjgzMkMyT3NGbExRb3NFX3dXcVNj?oc=5",
-   "norm": "india us trade pact why tariff advantages and market access matter for new delhi",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "India-US trade pact: Why tariff advantages and market access matter for New Delhi - CNBC TV18",
-   "topic": "India US trade pact",
-   "ts": "2026-12-13T05:48:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10191,11 +10150,58 @@
    "sectors": [],
    "sentiment": 1,
    "sources": [
-    "The New Indian Express"
+    "The New Indian Express",
+    "Deccan Herald"
    ],
    "title": "India-US trade deal allows either side to rebalance tariffs if concessions are changed - The New Indian Express",
    "topic": "India US trade",
    "ts": "2026-12-15T04:36:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d73b56429be56424",
+   "impact": 3,
+   "line": "Indonesian crude oil price dropped sharply to $95.11 per barrel in November.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHFyS2oxYW43MWhoSHJ0cHpyZkZqd3lObVJURl9VVjd6c2s0bTFYclREcnAzQU16UjdibHQxS1dpdnYyWGJBWlh5ZXZhOHpuanpzRzRMUHlJc1BnVVdoZ0tyZkNkb0FtYi1GbWloRGdJcjdYQ1ZENC05U1RxRklUcEo0b0tHekdHLW1PZkotRFRYTkhTdElRTTc2VHh4VVpSZlVzbmh0VnRPT2M?oc=5",
+   "norm": "indonesia s november crude oil price falls 18 9 to 95 11 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Petromindo"
+   ],
+   "title": "Indonesia's November crude oil price falls 18.9% to $95.11 per barrel - Petromindo",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-15T06:00:41+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0709ea7c351cafb1",
+   "impact": 5,
+   "line": "A timeline of key events outlines the progress of the India-US trade deal from reciprocal tariffs to an interim pact.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS3BKUXNBNHpQdGRMVld5MWZHN3RNeFVtRS1QWFlJV19oUy02cE9VekQzVDVDRmhjU2c3OTNzUm41bkR3bzhhOEhQejlEU2lNVk45Ul9zOW5IYkJlYkJyalo5T253RzNBbnVkTmhsblFQM0RhUFg2b0dsSUhMdGdPbUpESS1PZEhRM09xZVgyTnAyQmpNS1Q1WFlWczB5ZUN6Rl9IUDdhUm1WY05TdGZWb04xVGljeGZRTmhyUkdaelg2a3FNUFktdUt5d3N6X3I2WGtocTRLd2FYZGJJN2dJOWxjVWlEOWJqeE9F?oc=5",
+   "norm": "india us trade deal from reciprocal tariffs to interim pact a chronology of key events",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "India-US trade deal: From reciprocal tariffs to interim pact, a chronology of key events - Upstox",
+   "topic": "India US trade",
+   "ts": "2026-12-15T05:39:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -10210,6 +10216,7 @@
  "retries": {
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "204f49b2eac66344": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10400,24 +10407,6 @@
   }
  ],
  "seen": [
-  "30664ed0115e8b5c",
-  "86a71bb16181d5b0",
-  "871cb80ff9ea8f21",
-  "ae0158526b438331",
-  "d283bf0088675ccd",
-  "f044c2be02064a20",
-  "486513859d949a22",
-  "3cb95f2299b6b77a",
-  "2cbb2ae363b309f3",
-  "5db44cf68f9f7119",
-  "98d5fb4847a1ac48",
-  "c49e369a9a133fdf",
-  "8a08dbd60905309d",
-  "c20d56df0f2d54b6",
-  "99a8814dbfdf0512",
-  "12f49301b4001014",
-  "5ed19d26a33a92fe",
-  "375eba4e1aec4303",
   "32fd01fd4f6058f7",
   "87ec3b19235462da",
   "d75d11dd16b3ce9e",
@@ -14399,6 +14388,24 @@
   "b489128fd88ffefd",
   "6ebe5f3aa37ae2c9",
   "d89bd5dc5846e452",
-  "7987b1b2440823c6"
+  "7987b1b2440823c6",
+  "fefa348e026b053b",
+  "544e5644ce9585db",
+  "8899727a5cfb576c",
+  "c3d9109dca124c19",
+  "d363325f73efdfda",
+  "d3bd0e1b9eacdf4a",
+  "b199afbb6aa04914",
+  "74e8b520e00b4b34",
+  "98bff53ed9f6542b",
+  "1faccd75c1bc9d76",
+  "775c6ce993bdc1e2",
+  "28d09132fae8ca2d",
+  "b80d327efd3a1218",
+  "2ec72d9f435ba019",
+  "93fc20225ab0c224",
+  "d73b56429be56424",
+  "0709ea7c351cafb1",
+  "59a8f4b37e0bc5c9"
  ]
 }
