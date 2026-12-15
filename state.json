@@ -79,35 +79,19 @@
    "ts": "2026-12-15T19:31:06.661114+00:00",
    "verdict": "negative",
    "why": "Global markets track US interest rate signals closely because higher US rates can draw money away from developing nations like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OdHlVNXF3NlJmRDk3UmVzckF6cmFzQnRIS0hhdEV0MnowMEJEamZMYWx5VFFuM09JR19XS0pKOWFJYTZZcWg2aGxrb3g3bzY2d2d5akNtcEhSRUtOZC1v?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (Polymerupdate)",
+   "title": "The US central bank has increased interest rates.",
+   "ts": "2026-12-15T20:01:14.944505+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher US interest rates can draw global money away from emerging economies like India back into the US. This can weaken the Indian rupee and make borrowing costlier globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "6bb378ad945946ea",
-   "impact": 5,
-   "line": "India has received duty relief through tariff quotas for steel exports or imports.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2Fld09GSHFzRXU1TDFneGJYNlZMQVoxXzJsdWEwbXh4eDdOX2VLOUVsb0RLZGRaQzFuakhVMFY3R0ppUlBIVFJIU25qNF9ramlDSXQ0MVhiX0pTZFFxX3g5WTJsV2hjRWhhcEgwNVRKTlkySWc0Wml4OVFmaDNybk1ZVWNpemZzRXNKa180dVhsbC1MX3BpeG1pVzJ0RS1JWDd2WVU1MmEwVHlyd3BzSXJvNUYtcWxxcWtDeDBYQ3ZJLXZISHM0bnlBbHNXbTcxdmfSAdcBQVVfeXFMTmUtYWlxNXc0ZlJoMzBzdDlyb1RnQkE5WVlSRXVqUXl6ZEJHMkZyRXVXX3NCODhWaE9CTElkOWctcm01MGU4R0htQndQMzYtUVFFck5TbHpqSWJ6NTRaRHk0TVVIOUdUNy0tYUdOWUNfbmk0clVWTUFvS0U5STZDaTBqMHpxaUF1ZUZldXFWV0t3SHphM05yVlF5RjJMbmdsSzRpcFJlUkhTaTlVd0x0akJ5VjVOamlTQXh5RDRaWG4xSFk3anZMV0hJelNkWUU1QXNMSGZRZlk?oc=5",
-   "norm": "india gets duty relief via tariff quotas for steel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Duty relief on steel generally supports the sector.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "India gets duty relief via tariff quotas for steel - The Times of India",
-   "topic": "Steel tariff quotas",
-   "ts": "2026-12-13T21:38:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10206,6 +10190,37 @@
    "ts": "2026-12-15T18:48:40+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "02eafa8493e934be",
+   "impact": 6,
+   "line": "The US central bank has increased interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OdHlVNXF3NlJmRDk3UmVzckF6cmFzQnRIS0hhdEV0MnowMEJEamZMYWx5VFFuM09JR19XS0pKOWFJYTZZcWg2aGxrb3g3bzY2d2d5akNtcEhSRUtOZC1v?oc=5",
+   "norm": "the us federal reserve raises interest rates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten liquidity and lead to foreign funds leaving Indian markets.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "US rate hikes reflect economic shifts that can impact foreign client spending.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Polymerupdate"
+   ],
+   "title": "The US Federal Reserve raises interest rates - Polymerupdate",
+   "topic": "US interest rates",
+   "ts": "2026-12-15T17:34:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10216,7 +10231,6 @@
  "last_risk_check": "2026-12-15T18:01:18.184761+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
-  "02eafa8493e934be": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10229,7 +10243,9 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "956d0b4dd48ecc61": 1,
   "ac649e20e7f13197": 2,
+  "b5c0987b6e3b3207": 1,
   "bb02b4488d4a83f2": 1,
   "cb87508f805b5d0e": 3,
   "d5a74427ca9602e0": 2,
@@ -10459,16 +10475,6 @@
   }
  ],
  "seen": [
-  "50e0b195c95bdfc7",
-  "1280fc59d727b7be",
-  "c287c0681826611b",
-  "44ea6c56219c9ff9",
-  "a0efd067640f5a08",
-  "fee940f391bac537",
-  "5815fe9a01df81e3",
-  "836bc960f1a92e10",
-  "2a7e261be7f5cb85",
-  "c6734228afd63b5f",
   "080a4430de7673c0",
   "4d983f89c4c84cfe",
   "3c686a5439d8da56",
@@ -14458,6 +14464,16 @@
   "a61f22bb05dba575",
   "151285b916225c22",
   "ce037b060198e52c",
-  "3740d6f8a41c54b1"
+  "3740d6f8a41c54b1",
+  "f514a97bdf885eb7",
+  "9a7ace409ff5c507",
+  "f3f69241b3e473cf",
+  "2eb52c1d4610d1b3",
+  "b66e4b7be05cc4f7",
+  "98e5345d4a3c1d54",
+  "12f23d01d1d9c376",
+  "309ab7f469179014",
+  "96ec0c0b9ef0fe05",
+  "02eafa8493e934be"
  ]
 }
