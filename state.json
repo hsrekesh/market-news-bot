@@ -179,29 +179,19 @@
    "ts": "2026-12-15T22:45:44.918144+00:00",
    "verdict": "mixed",
    "why": "Markets watch bond signals to gauge the health of the global economy and future directions for interest rates."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Moomoo)",
+   "title": "A US central bank official warned that interest rates might go up next year.",
+   "ts": "2026-12-15T23:01:21.543184+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America pull money away from emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "9e757daa8395aa23",
-   "impact": 6,
-   "line": "India and Canada have finished talking about a new trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc09GMjhuLTJoMk9QX2RYZHNwRGlGNmpOVXd6LWRrV2t6aE9Jd2hoRVdjM3A3UXlQZDJtcFFHRllPM2RDYS1QOS1yNkNPakhqal9hSXVHXzF2YUhWQlhJa3p5S1ZYbThWS2Q0cTYwUEEtY0pMbGRZMnQ3bVVieXZzSGpkOWtOeEo3Q3hvakt4aS1TVlRZQmpLRzN5LVYwTjdUa2hmRWJZdHhpLUpBYW9vUGJic1daZWYyb2VqLWdaRndJd2gwQXBJaXBmWF9Lc2VTd2Nn0gHYAUFVX3lxTE50cEVjTUdTVVM5UFJlUG5mYTdzM0MyOXRRaE45Vi14ZTQxQng0ck9fRVY3dk5CRjMxaUYxVmppNEtUdmE3czh3WC1UM3lQZmY0bGJxWEVGWG5Ncmt6ejN6VkFQc3B4YUdQanBnZU0zUEw5NmFpczlpMmkwN1h0VGEyc1c3Vm94RDRoTGIybld1VDJGbDBxakRhSFh2WHV0dUg0X3I1WURUTWlsaEtkcXE2WTdYX1JNYlhIUWk5WW1tY0RrZzQtdEtSU2xKS1dTVmJ6ZjFCTmFXeQ?oc=5",
-   "norm": "maple milestone india canada conclude trade deal talks tariff to reduce on 95 goods says carney",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Maple Milestone: India, Canada conclude trade deal talks; tariff to reduce on 95% goods, says Carney - Telegraph India",
-   "topic": "India Canada trade deal",
-   "ts": "2026-12-14T00:58:54+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10293,12 +10283,42 @@
    "ts": "2026-12-15T21:50:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4f825dd2a2b555bb",
+   "impact": 5,
+   "line": "A US central bank official warned that interest rates might go up next year.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
+   "norm": "federal reserve vice chair williams stated that further interest rate hikes may be necessary next year while jpmorgan lowered its s p 500 target to 7 700 points",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US interest rates can slow down foreign spending and pressure tech stocks.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moomoo"
+   ],
+   "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. - Moomoo",
+   "topic": "US interest rates",
+   "ts": "2026-12-15T22:35:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
-  "BSE Notices": {
-   "error": "HTTP 404",
+  "RBI Notifications": {
+   "error": "HTTP 403",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 403",
    "fails": 1
   }
  },
@@ -10309,7 +10329,7 @@
  "last_wrap": "2026-12-15",
  "retries": {
   "07b5ca3a8f211dd4": 1,
-  "16c6f88b884a7e66": 1,
+  "16c6f88b884a7e66": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10550,14 +10570,6 @@
   }
  ],
  "seen": [
-  "ff3896b4d2e70bc7",
-  "15a0b8a125ed8c4a",
-  "fe93a150af9cbe5e",
-  "cfe2b75d5c326695",
-  "b290d0811e9f3a27",
-  "4fbe09926d466bee",
-  "aea07becca6945b6",
-  "344bf7c82e030efd",
   "4a42af6231dace4d",
   "a634bc63b99b8584",
   "6957bbe9b6f89747",
@@ -14549,6 +14561,14 @@
   "4fe3d4d8eed6865a",
   "40e83906598f56ee",
   "0d41cf5781df5122",
-  "c3f73e9e63f056b4"
+  "c3f73e9e63f056b4",
+  "e8e1c1f91ce907be",
+  "53ece06209bab47d",
+  "c4b8c8b07e025baa",
+  "163ca7167878cbdd",
+  "2cb51b4b4404d249",
+  "4e93972af4f5da2b",
+  "a5d0f18db576d779",
+  "4f825dd2a2b555bb"
  ]
 }
