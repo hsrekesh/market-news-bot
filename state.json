@@ -39,66 +39,29 @@
    "ts": "2026-12-15T12:31:06.576494+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in crude oil prices directly affect inflation and import costs, especially for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGhkQi1EbEx6cDFlU080LTU1eWFaNG9sdXlUREhPVng2bHpuQjFlSjlfVTR6ZjlpOUlpenRJN1oweS1sOVRrQzlnR01ETmMzSUpxYUhBa0tCZE94azNLR0swRi1rbzBDZElRTXBnbHNUMXZOTk1qejRVQ1ZQV01kZnBzblE1aFZuZWdlUGJ0THNkelJTR0g5WUltSDAzUjU2eXFpbHkxWlBpWVhpS1NqNHFnb3Z3SDV0ZllucmZqb190cmJ4M0lmLQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (المتداول العربي)",
+   "title": "Global oil prices dropped by over one percent despite continuing dangers in the Middle East.",
+   "ts": "2026-12-15T12:45:44.672322+00:00",
+   "verdict": "positive",
+   "why": "India imports a large share of its energy, so lower global oil prices help reduce the import bill. This can relieve pressure on inflation and the country's trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHp5bWZCVUI1TUd1b0JnSWJFbFhUaHIySkNpb2Q4UkRsRHNDQVRIc2dBLThLQXZKdXV4alBGTUhHdm56dTRsOU5sWl9aeDNkME5OcjZUc1N4cnJBMTZINGt4bkQ3QlFGS0VFOWdnMjJqQjFQYkM2eGlRMEFtdGU4azRMb0NTVjhwZUNnZ3BoSHJHR2hCQThqSjFKaTQybHBuck1fUA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Brent crude oil closed at USD 84.78 following Houthi strikes on Saudi sites.",
+   "ts": "2026-12-15T12:45:44.672322+00:00",
+   "verdict": "negative",
+   "why": "Global oil prices directly influence fuel import costs for countries like India. When crude prices rise, it often leads to costlier fuel and higher inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "300d2c2f99ef7e27",
-   "impact": 5,
-   "line": "US central bank officials hint at further interest rate increases because price rises continue.",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5",
-   "norm": "fed officials signal more rate hikes as inflation persists",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten liquidity and increase borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Limapagi",
-    "cwibc.co.id",
-    "bsinews.id",
-    "BeritaJejaring.co.id",
-    "Demokratis.co.id"
-   ],
-   "title": "Fed Officials Signal More Rate Hikes as Inflation Persists - Limapagi",
-   "topic": "US interest rates",
-   "ts": "2026-12-13T17:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a2ec982296d18604",
-   "impact": 3,
-   "line": "Iraq has confirmed it will stay in OPEC while asking for a higher oil production quota.",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcjZuS1YzN1JiVkxWWGhDVzdjNFJRZGNnT3F6Y1RNZHd4VFBIb09oSWZab1A3cVlwdzUxTG5RWVc4RzBoY1RROFJGdU5LdUxJ?oc=5",
-   "norm": "iraq rules out leaving opec seeks higher oil quota",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude supply can influence global oil prices, affecting refiners and fuel producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Basnews",
-    "Kurdistan24"
-   ],
-   "title": "Iraq Rules Out Leaving OPEC, Seeks Higher Oil Quota - Basnews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T15:03:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -8412,7 +8375,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "شبكة تواصل الإخبارية"
+    "شبكة تواصل الإخبارية",
+    "ASHARQ AL-AWSAT English"
    ],
    "title": "OPEC Maintains Forecast for Global Oil Demand Growth in 2027 Unchanged - شبكة تواصل الإخبارية",
    "topic": "Crude oil supply",
@@ -10159,6 +10123,58 @@
    "ts": "2026-12-15T11:31:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "14f342008f464328",
+   "impact": 5,
+   "line": "Global oil prices dropped by over one percent despite continuing dangers in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGhkQi1EbEx6cDFlU080LTU1eWFaNG9sdXlUREhPVng2bHpuQjFlSjlfVTR6ZjlpOUlpenRJN1oweS1sOVRrQzlnR01ETmMzSUpxYUhBa0tCZE94azNLR0swRi1rbzBDZElRTXBnbHNUMXZOTk1qejRVQ1ZQV01kZnBzblE1aFZuZWdlUGJ0THNkelJTR0g5WUltSDAzUjU2eXFpbHkxWlBpWVhpS1NqNHFnb3Z3SDV0ZllucmZqb190cmJ4M0lmLQ?oc=5",
+   "norm": "oil prices fell by more than 1 despite ongoing threats in the middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "المتداول العربي"
+   ],
+   "title": "Oil prices fell by more than 1% despite ongoing threats in the Middle East - المتداول العربي",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T11:12:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "da9dbbdedd1432fa",
+   "impact": 5,
+   "line": "Brent crude oil closed at USD 84.78 following Houthi strikes on Saudi sites.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHp5bWZCVUI1TUd1b0JnSWJFbFhUaHIySkNpb2Q4UkRsRHNDQVRIc2dBLThLQXZKdXV4alBGTUhHdm56dTRsOU5sWl9aeDNkME5OcjZUc1N4cnJBMTZINGt4bkQ3QlFGS0VFOWdnMjJqQjFQYkM2eGlRMEFtdGU4azRMb0NTVjhwZUNnZ3BoSHJHR2hCQThqSjFKaTQybHBuck1fUA?oc=5",
+   "norm": "did houthi strikes on saudi sites lift crude as brent ended at usd 84 78",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift the valuation of oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Did Houthi Strikes on Saudi Sites Lift Crude as Brent Ended at USD 84.78? - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T11:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10182,8 +10198,8 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "d5a74427ca9602e0": 1,
-  "da9dbbdedd1432fa": 1,
+  "bd904009f82a5b16": 1,
+  "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10389,33 +10405,6 @@
   }
  ],
  "seen": [
-  "70a5ecd0cb472647",
-  "85ee7b37a33ce044",
-  "fd8f490e1a7c69ef",
-  "0b7dc152b0b822d8",
-  "cc76abb0a73a7292",
-  "04ad80e16c7141c1",
-  "cf7cecb6de66266c",
-  "d2c102db2142e390",
-  "128cdd27f853afc8",
-  "ac7f38f7446aa4d9",
-  "ed56e813f8cbc2dc",
-  "5dd8ef5f6c4f61df",
-  "c1ecb1bf41d4c8d3",
-  "5095e68085b3ae76",
-  "653723b5b9dc2982",
-  "03782a2169532e3b",
-  "87760b466d8a5009",
-  "84ba477a8cf2e386",
-  "388f49b5d8a8eaf5",
-  "a26c618afa65c0a9",
-  "52f1f794c39228c9",
-  "03fae634fbbb3ea5",
-  "fc8fa82ddf125ef4",
-  "f10bb83217f2b8d6",
-  "c5c66069e4c26ddf",
-  "17f159d4390264d6",
-  "3cd848c6b3bcf822",
   "e4af6a9744a1721c",
   "9a54ccf10e768baf",
   "e0acc8e12c1964ac",
@@ -14388,6 +14377,33 @@
   "d966413a67c40e86",
   "428aaaadddd29b9b",
   "292b807a481b739c",
-  "665d6ccaadd32953"
+  "665d6ccaadd32953",
+  "b13e658c19efb164",
+  "42454688aa198915",
+  "911e4273d9ba95fc",
+  "12dd90bc7993a008",
+  "d63ed72559373dee",
+  "045d68ede409fffb",
+  "ba2461e0d3d6d2e9",
+  "2f0b8fbda817fee0",
+  "d945419a63c0620d",
+  "fea1f74ecabe8552",
+  "9aada521dea187f4",
+  "b277c598482d1d86",
+  "477affc3865a7265",
+  "771d1d5ca33a832a",
+  "bf5b9a6f569dfda0",
+  "eb74219f79cb6f29",
+  "e8a5e99bcf2e74aa",
+  "c77e09c20a4415d2",
+  "c82059caf7ff0a32",
+  "eab866391fe7379a",
+  "5273da50b3eada74",
+  "63ab8b61f2e7059f",
+  "36885bd2d2159fc1",
+  "a268334229ded88f",
+  "c80df102870a65ab",
+  "14f342008f464328",
+  "da9dbbdedd1432fa"
  ]
 }
