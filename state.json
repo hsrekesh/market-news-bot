@@ -1,92 +1,47 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDloRFNYZl9LUG9kbWY5dGk2ZXVDM0tXNVB1ZG9YNmY0eDJGUEVQUm44M1NkalJDbUlDT25jcl9DdlhJOXNlTkEtbENKYUNSdEhEU25ONjY2OE1nOHNDU3k2MkEwVXp4dlZDRkpsR2Q4c1hCX19LU1RKckNCQlM3YWVsRTdvXzdvaGxISg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (grafa.com)",
+   "title": "Global oil prices stay steady around $85 per barrel as the market worries about a potential oil surplus in 2027.",
+   "ts": "2026-12-15T09:01:29.135687+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices dictate import costs, inflation trends, and company profits for energy firms."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JRbkRyb0d1eFZ0SGNIN2h4S3g0NUlsY0xpQ3ZjWktiRDVtVlhtNnp5aE9hMUZQek9QMFZEdDFsSUNaYWpvQzluOExVa2I3ei1kN3dLbFVRaThwWmRESHFqZWVOeFdEZ19WS1VlcGFaRVQ2S1Bob1NXNVVrUm5wQldGaWQ5NUlvcDNHU0Q5SGlEbVJDeVB0eWRfT1dRMnBNeVNwOUx5eVhxM0RJYU14bjVScHpMOThrVEhhd1RSSQ?oc=5",
+   "sec": "Auto, Pharma",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Indian stock markets rose after an India-US trade deal boosted investor confidence.",
+   "ts": "2026-12-15T09:01:29.135687+00:00",
+   "verdict": "positive",
+   "why": "Investors care because lower trade barriers increase profits for Indian companies selling goods to the United States."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00YnFXSGVfSE1hcUNhcExoRXN2bTJoX1p0Z2JGYUs1X3ZmUzVjTFEzX1B5MmxYZjZZRm5zdjUzOHExOHlmcVBDWHk5ZjdEM1dvSmkwOTZxQ1hTaUJWRnk2N2xNSzNTYnM0RmMtNk1Wa3ZoeGVPQnVrZFdhZTNFV1k?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Telangana Today)",
+   "title": "A trade deal with the United States helped push Indian stock market indexes higher in early trading.",
+   "ts": "2026-12-15T09:01:29.135687+00:00",
+   "verdict": "positive",
+   "why": "Markets care because international trade agreements can boost business prospects and investor sentiment, leading to higher stock prices."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRGNCSEdlZHFGLXBCQ2FlNEp4S3gxUHNkYTd5OGNsdW9JcVg4cU94eU1SMEdzUHQ5QnVqTkg0dVBzUXh0emNmMEVGSFJOeGtHNGRvYWtqLU00dndvNFNoNkFVVi1SYmVJdC1NYTQ4d2JwUE01WDNZQlByT0FFcl9rMWZQWnZzekJkdWxKNER3dFdnbVdHWGhoTEZrYTlEd3lFNjctU2phRVlTb2tQVWVSbkZyYUVxYnZUajFGbXFjUXpIOTRqTFBoNUZQMlVPWlMxaHNTSWdrakxVSkxFaEVsSlZ3WThyejdCQVRzemoxMERxMTJsa09tT3ktVW1hTkdxdWdiUjg2aUU0V3BDSDdkeURqTVpRd2vSAZwCQVVfeXFMUDN2Ujhob0F3Z2Y0Zm9vc0dBZXBzakFSdkZEcVVCbmM2al96SU9xUFAtVHp3WV9IWkoyenJuMkJvU3hPSjNkdjl3MnJWSVFzTF9XUElpRlNkM3I2X2c5NG1LcHQzcFg3WFF5MlNuSjQ0cjRRSXFmYVpzNGx2aVVzTk55ZlBMVm1DcF92cGp1Z0t6cUZ1dWdqM0JwUTZPekhnUllxZjR5TFJVZTh1SzB5REtOLTQtd2RER09HRWpNOTV2QXpaUFd6OTlGNUl1TlB1WUVtYS03VDl4dDhLOEM5cHoyaDV2RXpDeUhaNWhDbzZNMGZNYU5DdXRnYmp3dGp6V3BjNVc5ekZzS0pmVmRMcHo3MUg0Q0JFOVpnVDg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Indian stock markets recovered from morning lows as investors reacted to a historic India-US trade agreement.",
+   "ts": "2026-12-15T09:01:29.135687+00:00",
+   "verdict": "positive",
+   "why": "A major trade deal with the US impacts export opportunities, job creation, and foreign investments, which are vital for the health of Indian stock markets."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d12e57962414a8b7",
-   "impact": 5,
-   "line": "India and Canada finished free trade agreement talks in nine months.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkhGeTZaNmVGT1hhNXlRNWlkdXluaU5VdnExQkMxS1h6SUZqWUlkZlVIMW5uTG05TFlHQVJaT1pibk1BUktQYWI2NWRuNGxHMWxoOTBELTVDZE53NXJpNVFLOWR5aVB1emxPNXhxcE5uajh4Vm1vaWdlWldDM3JjajFaWEVfMkVidzRrM2hpZ2dxUEhidVVVU3I3dnJQX2hB?oc=5",
-   "norm": "india and canada have wrapped up fta talks in 9 months the fastest with a g7 country canada will cut tariffs on 97 77 of tariff lines india on 84 with dairy excluded signing is possible in 2027 abhimanyu sharma explains indiacanadafta fta indi",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "LinkedIn"
-   ],
-   "title": "India and Canada have wrapped up FTA talks in 9 months, the fastest with a G7 country. Canada will cut tariffs on 97.77% of tariff lines, India on 84%, with dairy excluded. Signing is possible in 2027. Abhimanyu Sharma explains #IndiaCanadaFTA #FTA #Indi - LinkedIn",
-   "topic": "India Canada FTA",
-   "ts": "2026-12-13T09:48:31+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "c13920dec4e1906a",
-   "impact": 5,
-   "line": "Upcoming inflation data and foreign investor activity are the key factors to watch on Dalal Street this week.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ09WcElHV1BSZWpzUFZObG9OaXdicDA0Vnk3bGpXTTNScXdLNnNqNHhtR21ZbkljZHJzTWtfUDloam5GSWdDQW9Sc1YwOHM2RzItTXhhcmYyOFdISHJQaTd6Z2ROelJkMms3OU1tOE5RVkFwLURzZlNpZDVEUUoyRndzaHY5SHBRWlVwZF9ldjR4b0dNb1ppb24tQW56WkZEVzczVXpsbThIRFNXV3pJWDVkeG5GZWR6ZHF6cHRVaERIVTE4STljV2tlWk1aaVJxVEVDVGdET01ncjFlZ1ZZak5Dc9IB6AFBVV95cUxPVHFFWlJkd195OFdBQ3pwNkJMM3kxOWE0aDlVRFdBZzh1ZlFXMWFJRUthREVEZThrODl0NGF3MkVPV3gtZmdneTYzdUF2bDJmbVhaZWpmQ21CclNVVm9kWEVpRkZxcjl3S2l6QWVZLUJDelc3b3hyZ1NORVlkWkxYTHdPT3FOUFBYbzQ0czdNQjF3QzRzUlVDcENtelI3Z1JUb2EyVEpHMkN3bC1XS1Jrc19TclJzZ05US2lRNU9EaGFiSWk2dFlFRjVIQ3FBWVVodk8zeHUzRWxDaC15OFFmbDRNbXk1OWt3?oc=5",
-   "norm": "dalal street week ahead inflation data fii activity among other key factors to watch",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Affected by overall market sentiment and inflation expectations.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch - Moneycontrol.com",
-   "topic": "Dalal Street outlook",
-   "ts": "2026-12-13T09:58:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "73efa871d7b18e32",
-   "impact": 5,
-   "line": "Indian stock markets showed strength despite global pressures and a US interest rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0lWY19hb1Q5WUJEcVI0QXNTMEp2VEhQeUt6MDNjV3YtUFNXUVNtN2ZFUlpyS3V3TFEzdXRzbHdNYW1VeG9VMV9Hdjl4RXQwMFlsT210dWVGUkN3dE1seGFPMUdvUGlJYXFqQTNzZnZCc1hwRlpIdEpqaGtHUFE2TkR3Y0dZU214N2FUdkl6Y1duTVlLNVZiamVWVjZCcEFYT3lUN0t6M25qdjg5b3c?oc=5",
-   "norm": "indian markets show resilience amid global pressure and us rate hike",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "India News Network"
-   ],
-   "title": "Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network",
-   "topic": "Global market resilience",
-   "ts": "2026-12-13T10:01:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "84e6a87d3fcf2eb2",
-   "impact": 5,
-   "line": "Canada and India have agreed to cut most taxes on goods traded between the two countries.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmw4bnJ4ck5JcHVkcjVHZnI2VTNnNkpRS1FpQm9HZVRNMlR5TFZwWHNfaEVuRUg4SWZxNHVXNlNDYXRKTmZCYi1POVpiajJiQmlack1Za19NV2JJTXZ6SFlUUGI3UmZsT3dudlY0OXA3WWYtZlI0NnprX0w4dldFbmFBbVFlRzZSWl9tcTNhT0lQUmFzMkhneS1TeHZHcGlCZHo4?oc=5",
-   "norm": "canada and india agree to cut most bilateral tariffs in trade deal",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "India News Network"
-   ],
-   "title": "Canada and India agree to cut most bilateral tariffs in trade deal - India News Network",
-   "topic": "India Canada trade",
-   "ts": "2026-12-13T10:01:28+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10132,6 +10087,109 @@
    "ts": "2026-12-15T08:02:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "da4b4ae72a3fe0e8",
+   "impact": 5,
+   "line": "Global oil prices stay steady around $85 per barrel as the market worries about a potential oil surplus in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDloRFNYZl9LUG9kbWY5dGk2ZXVDM0tXNVB1ZG9YNmY0eDJGUEVQUm44M1NkalJDbUlDT25jcl9DdlhJOXNlTkEtbENKYUNSdEhEU25ONjY2OE1nOHNDU3k2MkEwVXp4dlZDRkpsR2Q4c1hCX19LU1RKckNCQlM3YWVsRTdvXzdvaGxISg?oc=5",
+   "norm": "oil prices hold near 85 amid 2027 surplus concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady oil prices near $85 affect profit margins for oil companies differently depending on production costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "grafa.com"
+   ],
+   "title": "Oil prices hold near $85 amid 2027 surplus concerns - grafa.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-15T08:54:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "538501a41b345022",
+   "impact": 7,
+   "line": "Indian stock markets rose after an India-US trade deal boosted investor confidence.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JRbkRyb0d1eFZ0SGNIN2h4S3g0NUlsY0xpQ3ZjWktiRDVtVlhtNnp5aE9hMUZQek9QMFZEdDFsSUNaYWpvQzluOExVa2I3ei1kN3dLbFVRaThwWmRESHFqZWVOeFdEZ19WS1VlcGFaRVQ2S1Bob1NXNVVrUm5wQldGaWQ5NUlvcDNHU0Q5SGlEbVJDeVB0eWRfT1dRMnBNeVNwOUx5eVhxM0RJYU14bjVScHpMOThrVEhhd1RSSQ?oc=5",
+   "norm": "sensex nifty rise as india us trade deal lifts investor sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Tariff relief for car part makers",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Retained tariff-free access for generic medicines",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment - TradingView",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-15T04:21:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3ef5cb0e7923e1b4",
+   "impact": 7,
+   "line": "A trade deal with the United States helped push Indian stock market indexes higher in early trading.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00YnFXSGVfSE1hcUNhcExoRXN2bTJoX1p0Z2JGYUs1X3ZmUzVjTFEzX1B5MmxYZjZZRm5zdjUzOHExOHlmcVBDWHk5ZjdEM1dvSmkwOTZxQ1hTaUJWRnk2N2xNSzNTYnM0RmMtNk1Wa3ZoeGVPQnVrZFdhZTNFV1k?oc=5",
+   "norm": "us trade deal lifts sensex nifty in early trade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Trade deals with the US can benefit technology and export-oriented businesses.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Telangana Today"
+   ],
+   "title": "US trade deal lifts Sensex, Nifty in early trade - Telangana Today",
+   "topic": "US trade deal",
+   "ts": "2026-12-15T04:47:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9bdc705db2e12396",
+   "impact": 7,
+   "line": "Indian stock markets recovered from morning lows as investors reacted to a historic India-US trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRGNCSEdlZHFGLXBCQ2FlNEp4S3gxUHNkYTd5OGNsdW9JcVg4cU94eU1SMEdzUHQ5QnVqTkg0dVBzUXh0emNmMEVGSFJOeGtHNGRvYWtqLU00dndvNFNoNkFVVi1SYmVJdC1NYTQ4d2JwUE01WDNZQlByT0FFcl9rMWZQWnZzekJkdWxKNER3dFdnbVdHWGhoTEZrYTlEd3lFNjctU2phRVlTb2tQVWVSbkZyYUVxYnZUajFGbXFjUXpIOTRqTFBoNUZQMlVPWlMxaHNTSWdrakxVSkxFaEVsSlZ3WThyejdCQVRzemoxMERxMTJsa09tT3ktVW1hTkdxdWdiUjg2aUU0V3BDSDdkeURqTVpRd2vSAZwCQVVfeXFMUDN2Ujhob0F3Z2Y0Zm9vc0dBZXBzakFSdkZEcVVCbmM2al96SU9xUFAtVHp3WV9IWkoyenJuMkJvU3hPSjNkdjl3MnJWSVFzTF9XUElpRlNkM3I2X2c5NG1LcHQzcFg3WFF5MlNuSjQ0cjRRSXFmYVpzNGx2aVVzTk55ZlBMVm1DcF92cGp1Z0t6cUZ1dWdqM0JwUTZPekhnUllxZjR5TFJVZTh1SzB5REtOLTQtd2RER09HRWpNOTV2QXpaUFd6OTlGNUl1TlB1WUVtYS03VDl4dDhLOEM5cHoyaDV2RXpDeUhaNWhDbzZNMGZNYU5DdXRnYmp3dGp6V3BjNVc5ekZzS0pmVmRMcHo3MUg0Q0JFOVpnVDg?oc=5",
+   "norm": "sensex recovers 250 pts from day s low nifty above 25 900 india us trade deal among key factors behind",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Sensex recovers 250 pts from day’s low, Nifty above 25,900: India-US trade deal among key factors behind... - Moneycontrol.com",
+   "topic": "India US trade deal",
+   "ts": "2026-12-15T06:06:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10153,6 +10211,7 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "bc649d7571de4395": 1,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10342,27 +10401,6 @@
   }
  ],
  "seen": [
-  "01b3be6508e519c3",
-  "e73654204ded388c",
-  "3fca6f547dfae494",
-  "1d6798d4e27d577b",
-  "ca35ddbc7fe4e74e",
-  "e8c6d965371f780f",
-  "55061ac1d4f05066",
-  "e299a7ad4c9e66fb",
-  "e2167798badf9914",
-  "b463454e18de5c96",
-  "6616f87be425c7be",
-  "3ab3e43fc2f36990",
-  "79d5a349e0c69ef9",
-  "c26f66a450de6acb",
-  "2215452ed6a2f706",
-  "4fb13c68ebbc4d0f",
-  "6c5e47d006672318",
-  "10e68bcf4b031260",
-  "b4b520e7022ad612",
-  "cf8b210ce5a6bc5c",
-  "f3edb0298ae61d5e",
   "a13937497999b8c6",
   "dd9f9e61bacf84cb",
   "9514989bb9afe2d5",
@@ -14341,6 +14379,27 @@
   "6ed9682b339d1303",
   "668a7cfc15cecb7b",
   "fa8109e77dd25019",
-  "24f257d8547df28f"
+  "24f257d8547df28f",
+  "38f2f066f173bc7a",
+  "95b546aa15d7e2e5",
+  "ace957310b2d15f0",
+  "1ba5d7b6ba8dcb32",
+  "782bad478249c2e9",
+  "73eb452d193637b4",
+  "89d251c5348d2ebe",
+  "6c4549846519b6c3",
+  "8f4e13d7dc138afd",
+  "05a77100a6fb2bbe",
+  "cd78bd88ef31a788",
+  "fcc6e632fcb3718a",
+  "3dc9759a0a91f4e9",
+  "3521cf9dd1497a10",
+  "216ba52b96f71cd6",
+  "6cdb2fa41a1705f5",
+  "0e0c197cc2d0dac8",
+  "da4b4ae72a3fe0e8",
+  "538501a41b345022",
+  "3ef5cb0e7923e1b4",
+  "9bdc705db2e12396"
  ]
 }
