@@ -29,57 +29,29 @@
    "ts": "2026-12-15T02:45:48.354916+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil prices because crude is a major global commodity that influences manufacturing and transport costs. Changes in oil prices can impact inflation and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Artificial intelligence shares faced pressure, oil prices dropped, and US bond yields declined.",
+   "ts": "2026-12-15T03:01:21.459101+00:00",
+   "verdict": "mixed",
+   "why": "Global market shifts, especially in US yields and oil prices, often dictate foreign investor flows and energy import costs for India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Fears of US interest rate hikes pushed up the US dollar while stock and crypto markets fell.",
+   "ts": "2026-12-15T03:01:21.459101+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in US interest rates affect global money flows and currency values worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1e60fb81f844ea67",
-   "impact": 5,
-   "line": "Artificial intelligence debt bonds faced pressure following an interest rate hike by the Federal Reserve.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TR2JzdlF5a05iYWo1N0ZKMzQ0bXctUlVlTFBuV3UyckpuSk5jNjFmTTMtT0MzbFg3RVJqSTVmX3lTMEVmemhmdl9XWFVHcDliQzBTMEc5OTFOQlBodzZfQQ?oc=5",
-   "norm": "ai debt bonds face pressure after federal reserve rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global funding pressures on AI and tech bonds can impact technology sentiment.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Peradaban.id"
-   ],
-   "title": "AI Debt Bonds Face Pressure After Federal Reserve Rate Hike - Peradaban.id",
-   "topic": "AI debt bonds",
-   "ts": "2026-12-12T19:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7fe294af62e1d970",
-   "impact": 4,
-   "line": "Donald Trump criticized the Federal Reserve, stating it is hurting the financial market.",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTTdIVkNWaU90RFZtSlNsSlR0UmpIaGdGNlhFUDZpU0Q4NVFfVWRXT0dKYkctRnlpTEM2MkRZWWtaTnhmZF9ScW9DRDE4aTdBTTJTNFln?oc=5",
-   "norm": "trump says federal reserve is absolutely killing the market",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Fox News",
-    "Social News XYZ",
-    "The Hawk"
-   ],
-   "title": "Trump says Federal Reserve is 'absolutely killing the market' - Fox News",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-12T19:38:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9847,7 +9819,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "TradingView"
+    "TradingView",
+    "Seeking Alpha"
    ],
    "title": "Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining - TradingView",
    "topic": "Crude oil supply",
@@ -10199,6 +10172,63 @@
    "ts": "2026-12-15T02:30:28+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2a9232da08e7e0f8",
+   "impact": 5,
+   "line": "Artificial intelligence shares faced pressure, oil prices dropped, and US bond yields declined.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5",
+   "norm": "ai stocks under pressure oil prices slide us treasury yields fall across the curve as seven wall street banks bet on flattening",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil prices are sliding globally.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "AI stocks are under pressure.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "AI Stocks Under Pressure, Oil Prices Slide; US Treasury Yields Fall Across the Curve as Seven Wall Street Banks Bet on Flattening - BigGo Finance",
+   "topic": "Global markets and oil",
+   "ts": "2026-12-15T02:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "55c3f466e628ae5f",
+   "impact": 5,
+   "line": "Fears of US interest rate hikes pushed up the US dollar while stock and crypto markets fell.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+   "norm": "fed rate hike fears lift dollar as s p 500 and bitcoin slide",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global currency and market shifts impact multinational IT earnings.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+   "topic": "US interest rates",
+   "ts": "2026-12-14T23:56:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10388,23 +10418,6 @@
   }
  ],
  "seen": [
-  "a7265e8bbea5998f",
-  "cd53f412bb2213d7",
-  "cb92f353b5659382",
-  "a330fc0641f460af",
-  "8920a1ab406c279a",
-  "e5c41f2c6e9fb7df",
-  "e0855f5892116fe7",
-  "d8e5df71494ed5fb",
-  "dc65c17ee760082e",
-  "df09141535fb49ae",
-  "669e72d489bc8c4c",
-  "f6b31599aad99a42",
-  "6fb5ab72427cb067",
-  "ea51de1f5fd755cb",
-  "b8ae809ef3b4117b",
-  "10d687bbf4d36c42",
-  "4e97f792d92dae2a",
   "4f571f7015bf7162",
   "b355ad31e89be5e5",
   "050176d4a2d0d518",
@@ -14387,6 +14400,23 @@
   "07ba3a5ec2561182",
   "8ddd59f75bceaf2e",
   "9d39918f5a92f057",
-  "a47a9079e1b3135d"
+  "a47a9079e1b3135d",
+  "af44759183bc6497",
+  "6b0dfc77bbd4d5ae",
+  "389cb4323c49e8ce",
+  "d81bb1b26deaf1eb",
+  "de9b357153268aca",
+  "fd3c11f8e91aa076",
+  "d3c7f6af3c27e3a2",
+  "9129ca106001b795",
+  "fb1650f8b09536a0",
+  "2397202f340da64e",
+  "2be6c52486659b60",
+  "f6af77d8b91f77fc",
+  "b0620cd14d102eff",
+  "2a9232da08e7e0f8",
+  "d62281d5c9be42dc",
+  "55c3f466e628ae5f",
+  "e2d93ba6bcf9642f"
  ]
 }
