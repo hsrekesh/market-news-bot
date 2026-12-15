@@ -189,30 +189,19 @@
    "ts": "2026-12-15T23:01:21.543184+00:00",
    "verdict": "negative",
    "why": "Global investors watch US interest rates closely because higher rates in America pull money away from emerging markets like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DW.com)",
+   "title": "India and the European Union are set to sign a major free trade agreement.",
+   "ts": "2026-12-15T23:15:47.766431+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lowering trade barriers can significantly boost export revenues for Indian businesses and strengthen economic ties with Europe."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "11387445875af8c8",
-   "impact": 5,
-   "line": "Gift Nifty, an India-Canada trade deal, and oil prices are key factors driving the Indian stock market.",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0bURPQ05ESE1SRm5Ib2h6Vm1fVUN5cGJueU1YYk8wUm1qLWlxc0RwOEdpYURzQkpDVWVYSnNqNEpZdkFLcnNpS1lKX0JFTkpJRmZn?oc=5",
-   "norm": "stock market today gift nifty india canada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "شبكة تواصل الإخبارية",
-    "NDTV Profit"
-   ],
-   "title": "Stock Market Today: Gift Nifty, India-Canada Trade Deal To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 14 - شبكة تواصل الإخبارية",
-   "topic": "Market driving factors",
-   "ts": "2026-12-14T01:39:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10309,19 +10298,30 @@
    "ts": "2026-12-15T22:35:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "16c6f88b884a7e66",
+   "impact": 7,
+   "line": "India and the European Union are set to sign a major free trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5",
+   "norm": "india and eu to sign landmark free trade deal on december 16 cutting tariffs on 99 of indian exports",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "DW.com"
+   ],
+   "title": "India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports - DW.com",
+   "topic": "India EU Trade Deal",
+   "ts": "2026-12-15T18:22:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 403",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 403",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
@@ -10329,7 +10329,6 @@
  "last_wrap": "2026-12-15",
  "retries": {
   "07b5ca3a8f211dd4": 1,
-  "16c6f88b884a7e66": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10344,6 +10343,7 @@
   "bb02b4488d4a83f2": 1,
   "c68f6f9a0e4a5d35": 1,
   "d5a74427ca9602e0": 2,
+  "e97502bccea1a002": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10570,9 +10570,6 @@
   }
  ],
  "seen": [
-  "4a42af6231dace4d",
-  "a634bc63b99b8584",
-  "6957bbe9b6f89747",
   "182d6bc597f9bc0e",
   "af7d169c7826d4a0",
   "a7ab3d0a6262be4e",
@@ -14569,6 +14566,9 @@
   "2cb51b4b4404d249",
   "4e93972af4f5da2b",
   "a5d0f18db576d779",
-  "4f825dd2a2b555bb"
+  "4f825dd2a2b555bb",
+  "7b41860ba26b4567",
+  "c51a8475dd69854a",
+  "16c6f88b884a7e66"
  ]
 }
