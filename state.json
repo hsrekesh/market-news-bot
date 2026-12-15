@@ -10209,22 +10209,14 @@
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
  "last_risk_check": "2026-12-15T18:01:18.184761+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
+  "02eafa8493e934be": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10467,10 +10459,6 @@
   }
  ],
  "seen": [
-  "9d1aedd38d43e82f",
-  "f552dcf9879310f5",
-  "b0ef6b3be37f3ec8",
-  "49c858f354a70e7a",
   "50e0b195c95bdfc7",
   "1280fc59d727b7be",
   "c287c0681826611b",
@@ -14466,6 +14454,10 @@
   "efb7204da20704c5",
   "91dc127e0e6f8e12",
   "d33da28a5fd635fe",
-  "9e3fbc278f601459"
+  "9e3fbc278f601459",
+  "a61f22bb05dba575",
+  "151285b916225c22",
+  "ce037b060198e52c",
+  "3740d6f8a41c54b1"
  ]
 }
