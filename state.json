@@ -224,46 +224,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "b30506a11190a4ae",
-   "impact": 4,
-   "line": "Indian stock markets are expected to trade in a narrow range next week due to foreign selling.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVklSTlBKX3B6TnczT1hudVRId2hHenN3dXpkVVVpX0M1ZDUzT3RjMktLVjZUa3lkYTRmTXBwb1VtUFFvWlNXV3d5amFJTmhPczhPYlB3YjUzYlJSZ09JZmgxenJnYWpScDk4cXdmSUZkV3RqaFlaSFNQZndpVjA2SGxvYXJZMWpHRGVfVHRqQ3NIckREUWRZSW1GQzA1TDdxOENpSm5VZXJqU2ptUEE1QjUyeDUyNUJNSlB4VEZIRXhxWW8zRXRCSXdoZW9nWUI5ak1hSGpvTFZETTV0M0E?oc=5",
-   "norm": "indian stock market outlook next week 14 18 dec 2026 sensex nifty likely to trade rangebound amid fii sell",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Goodreturns"
-   ],
-   "title": "Indian Stock Market Outlook Next Week, 14-18 Dec 2026: Sensex, Nifty Likely To Trade Rangebound Amid FII Sell - Goodreturns",
-   "topic": "market outlook rangebound",
-   "ts": "2026-12-13T14:45:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "307abb9e52e3db00",
-   "impact": 5,
-   "line": "Canada and India have reached a trade deal to eliminate almost all taxes on imported goods.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
-   "norm": "canada and india reach trade deal to eliminate almost all tariffs",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Washington Post"
-   ],
-   "title": "Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post",
-   "topic": "India Canada trade",
-   "ts": "2026-12-13T15:02:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "bfa76c01e4be6c70",
    "impact": 5,
@@ -10346,6 +10306,63 @@
    "ts": "2026-12-15T09:21:45+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a193ef78648dc62b",
+   "impact": 4,
+   "line": "The Reserve Bank of India announced the full auction results for state government securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
+   "norm": "state government securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks are major buyers of government securities, affecting their investment portfolios.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "State-owned banks hold substantial government debt.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "State Government Securities - Full Auction Result",
+   "topic": "State Government Securities",
+   "ts": "2026-12-15T11:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "19155b70f3181122",
+   "impact": 4,
+   "line": "Crude oil prices may not fall much despite a surplus due to global tensions and supply issues.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUGJTdTMzeDBTemd5LW9yMTJQMmFhc3prWVJ0SXE3aUs1RWhwWHNHZkdnS0xoazNROWxvamNBY2N2dWdueG9KVk5fandzd0pCcnlJaVowX0tjWWw0c19ibXZpTnhwVUN1T193MUdQVXh3R0lVMHVLYy1qRU9hX3llWnUzRy1NT0poN3ZGSW9mdkZJUnRXc2FtRGJBZGh2MFh4eXdiUEdQMlA4ekliRS1jZ3VWTmtNMVJWYTM1UHB3RzRwaGN5VkJZZXZWY2ltT1JoWmdET0s4ekJyYndmTnhiQkhoMTltekd6RVdfY9IB8wFBVV95cUxQYzBfRzc0TU14UzJjbE1WbDRHdDlXR3d0V1NpX3RlUXNhMGwzNXVMX3hxTnpTaWlMN2FlN2Q0OUUxbjZvMWFGaUlWcTY1VTgwUzc2Z1VGU0dJTkxDbGtVT09vRkNlZUR1bzZ5d2lYQlJiaVhjMzA2YlU4MFU2eEpSZFdzSmQxbzlOYktvYzdKUHVpOC04NFZuaWE5M1FKWW1DWGhpUU95VUY5Vm5rWERreFJsX2Y0NUtpWGt1RmNvWldxTGNFcUYxY2JRVW1pRnQ5N09yVUVhemVOVUNzOEstSTh4RC1yb2hPYklKdExzZXZJQmc?oc=5",
+   "norm": "crude oil outlook geopolitical risks supply disruptions to limit price decline despite surplus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil surplus and supply disruptions create mixed pricing pressures for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "Crude oil outlook: Geopolitical risks, supply disruptions to limit price decline despite surplus - The Financial Express",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T11:16:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10360,11 +10377,13 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "28fe8eaf691b0292": 1,
+  "401b55d60b3c2ab8": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "69bf5f957d70fde1": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10571,23 +10590,6 @@
   }
  ],
  "seen": [
-  "e1516774bdd1dd07",
-  "b6713ac3c86adc1d",
-  "e56ad48db27a492b",
-  "13d79beb2892290e",
-  "4217f1f5f789520c",
-  "5eb62866b1e96a54",
-  "39ecac70200d9dae",
-  "fea4d177d7b7e7f2",
-  "4661182a245fd6bb",
-  "07de5b7d6ad92bc1",
-  "aaedd0f52d5ed73a",
-  "40010e3a6c7bc8c6",
-  "39be0450e6b4c902",
-  "d03be1529cecf80c",
-  "08c0df5125e734c5",
-  "2780ce245ea9d088",
-  "cdb3f67656238a15",
   "e18b764004705146",
   "f7de348421b58158",
   "11e63beb1a3c1f02",
@@ -14570,6 +14572,23 @@
   "14a1383da3f8976d",
   "32ff8bcf54f968a8",
   "10896d0e6800c125",
-  "33f29975fde9e7cb"
+  "33f29975fde9e7cb",
+  "9eaf448125808408",
+  "ef9cbafd0866abf8",
+  "33265557f0abf8b8",
+  "70ae5801d8df10d6",
+  "5de39068106c5b18",
+  "dfeaca2627f388a2",
+  "7a297e07cca38506",
+  "ede3ae4a5b4c2842",
+  "a585c8f91f37e2ce",
+  "1ac4277627c503f0",
+  "7e09334b98ef9374",
+  "178233423b0bfd88",
+  "b0b5d98c8f04f37b",
+  "c0055edc7a5b3808",
+  "ce64583cf54335e2",
+  "a193ef78648dc62b",
+  "19155b70f3181122"
  ]
 }
