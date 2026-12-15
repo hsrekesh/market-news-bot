@@ -39,71 +39,29 @@
    "ts": "2026-12-15T17:01:17.416834+00:00",
    "verdict": "positive",
    "why": "Markets care because lower oil prices reduce import bills for net-importing countries like India, which helps control inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVhqMnNRLW1LNXNDVFMySGQxNk5mc3JaRlY2Zm0yVTJhVjRYQVpkaDEtbHpjc0tpYlVRT2pWS1NfSm1TeGtsY2k1NHhheU1uS19saEFkcHRaT2drcTNWM3JiaDlIbVZwN2RwRnR2OEdqQkNWdUJKeG9YYjlHZ3BleDJWU2JDUlRHVUJrd2pEcHdqbWNBeTc1VWF6RjVuNjEwZFN1X19mcGJSQk5vVlpmSlFfbng?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices are expected to rise due to output cuts by Saudi Arabia.",
+   "ts": "2026-12-15T18:01:18.184761+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase energy costs, which can fuel inflation and hurt company profits. For India, expensive oil puts pressure on the national economy and the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZThoVHVUOEZfYWFrWVg2ZVdILWRjNjUtOVI3cEh1QkplTWxFWUhFNEFpZ0FSNDVnbE5hSkRmb1NzYkc1bVk3LUFBcDhyT0c4TFllcVFnemlWc1VoU3ZLLVNLcFdwT1dwSXJiYzQ5UnVzdmVRUk1aTDctemxVWUpQZDBOdFhFYXNYeWItaFd1SzJfQ19Md3dDNTF4YzhkUXNCaC1HWXNZNFU4R2V5MlRMLS1lT3JNS2N4NEU3YmNoWElCYktrQjBYRzdZLUFtZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Anadolu Ajansı)",
+   "title": "US gasoline prices dropped to their lowest point since early March as crude oil prices fell sharply.",
+   "ts": "2026-12-15T18:01:18.184761+00:00",
+   "verdict": "positive",
+   "why": "Global energy markets watch crude oil trends closely because cheaper oil reduces production and transport costs worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4f65120f5c9d1279",
-   "impact": 3,
-   "line": "Iraq announced it will remain part of OPEC and push for higher oil production.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUE5Rb194cWFCbjd3dGhBR0dWa1RxV1hVYVlYaUJ2amhUZzg4bi1iNmc0a1VCTS1WUnRqeEhSTU14NTZlRmpNd19xcnRpR1V0UnVTenFlc3k3akM3Y0hnQUlhc194UzlRSy1vcnFVaW83eTRRMGdVZ2swOF9wOThyQW0wWC0zVmRrZ0cwTUNDQmFQX2U0aUdPRVIwSQ?oc=5",
-   "norm": "iraq says it will stay in opec seek more output",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in oil production and supply directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Iraq says it will stay in OPEC, seek more output - NewsBytes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T19:03:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "73f2a331da0b6289",
-   "impact": 3,
-   "line": "Iraq is holding talks with OPEC to increase its crude oil production.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2hlLWQ5SGZhSjc1Y3FrMUMwSFY2aHhuTXdzdjQtbklMRFlXdWF6U2Q4aWVpc0dFMGZkNTIwNVFuM0VleXVpLVI2bHZoQlQydV9EUUNWNGU3d2Nld0QwZUpDVUZHck9XRUtoQmlZdXZ4SHlueFQ2R2Rxa083OHkxRlJQR1Awa1ZfZW9PY2JldGZHQQ?oc=5",
-   "norm": "iraq continues discussions with opec to raise oil output",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher production can soften crude prices, impacting oil refiners and producers differently.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper fuel can encourage more vehicle usage and car sales.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower transport and packaging costs help protect company profits.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "IraqiNews"
-   ],
-   "title": "Iraq continues discussions with OPEC to raise oil output - IraqiNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T19:15:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10167,14 +10125,71 @@
    "ts": "2026-12-15T15:29:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f258cc88818aaf8f",
+   "impact": 6,
+   "line": "Oil prices are expected to rise due to output cuts by Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVhqMnNRLW1LNXNDVFMySGQxNk5mc3JaRlY2Zm0yVTJhVjRYQVpkaDEtbHpjc0tpYlVRT2pWS1NfSm1TeGtsY2k1NHhheU1uS19saEFkcHRaT2drcTNWM3JiaDlIbVZwN2RwRnR2OEdqQkNWdUJKeG9YYjlHZ3BleDJWU2JDUlRHVUJrd2pEcHdqbWNBeTc1VWF6RjVuNjEwZFN1X19mcGJSQk5vVlpmSlFfbng?oc=5",
+   "norm": "oil price forecast wti 77 22 81 60 and brent 84 17 89 upside targets on saudi output cuts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally benefit oil producers and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($77.22) $81.60 and Brent ($84.17) $89 Upside Targets on Saudi Output Cuts - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T17:44:52+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cf053d5d6986dd14",
+   "impact": 5,
+   "line": "US gasoline prices dropped to their lowest point since early March as crude oil prices fell sharply.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZThoVHVUOEZfYWFrWVg2ZVdILWRjNjUtOVI3cEh1QkplTWxFWUhFNEFpZ0FSNDVnbE5hSkRmb1NzYkc1bVk3LUFBcDhyT0c4TFllcVFnemlWc1VoU3ZLLVNLcFdwT1dwSXJiYzQ5UnVzdmVRUk1aTDctemxVWUpQZDBOdFhFYXNYeWItaFd1SzJfQ19Md3dDNTF4YzhkUXNCaC1HWXNZNFU4R2V5MlRMLS1lT3JNS2N4NEU3YmNoWElCYktrQjBYRzdZLUFtZw?oc=5",
+   "norm": "us gasoline prices fall to lowest since early march as crude oil slides 25 from late october",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Anadolu Ajansı"
+   ],
+   "title": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October - Anadolu Ajansı",
+   "topic": "Crude oil slide",
+   "ts": "2026-12-15T17:36:51+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
- "last_risk_check": "2026-12-15T16:45:51.539972+00:00",
+ "last_risk_check": "2026-12-15T18:01:18.184761+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "07b5ca3a8f211dd4": 1,
@@ -10183,7 +10198,6 @@
   "2beafe10938a3d79": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
-  "5456fa37779c2f6d": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -10193,8 +10207,7 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "cb87508f805b5d0e": 1,
-  "cf053d5d6986dd14": 1,
+  "cb87508f805b5d0e": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10415,22 +10428,13 @@
   {
    "score": 43,
    "ts": "2026-12-15T16:45:51.539972+00:00"
+  },
+  {
+   "score": 43,
+   "ts": "2026-12-15T18:01:18.184761+00:00"
   }
  ],
  "seen": [
-  "5a87dae7ebfad279",
-  "3ed7b52a9b78d373",
-  "d915d38bba7c4c38",
-  "fee1c2701b3282df",
-  "61cd05e4c23ead82",
-  "9f494d78ff0d469b",
-  "b8c820ff734382b0",
-  "f29f49878721249f",
-  "bbdf04badeeede38",
-  "a3440497ff1267d8",
-  "295722f7e25f6b33",
-  "4d03f72e746d3980",
-  "bc2a06710d83f906",
   "704468af91c19fbb",
   "5cd227da2dfff954",
   "459acb15e46d1f6f",
@@ -14417,6 +14421,19 @@
   "44bdf0bd976e709f",
   "fc155b8897764379",
   "8d054cf3ec4dfdd5",
-  "243b227e5182f67f"
+  "243b227e5182f67f",
+  "83fc6a2e08ae8567",
+  "1fcfb6349143faff",
+  "f3f6fbc3b1a0d6af",
+  "5456fa37779c2f6d",
+  "4804f29d01b91a6a",
+  "a8d096440a901977",
+  "2840c717e7ca34f4",
+  "cfd3252bee035e3c",
+  "f0aa604e83d6d543",
+  "eedc664bd1751aa7",
+  "5ed95713e20a63df",
+  "f258cc88818aaf8f",
+  "cf053d5d6986dd14"
  ]
 }
