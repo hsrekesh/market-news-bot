@@ -275,63 +275,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "52ad9dd1cb0c949c",
-   "impact": 5,
-   "line": "The price of international crude oil dropped below $85 because people hope tensions in the Middle East will ease.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1TLWNLcmFFbl9oTHkzVXNOZ3Q4cGdNY2QtSkRxem9hWTZuSDQ5T0tmRnVHbGlpeExMNHBxbU11akttLU5VODBsZ1UyMWZSYkxydlZoeVFFSWllRnpBQVBhX18tYkNMQnZKWmczQ2cyc09iM2V6VnBUelFNRFJpTWNIUzdGOGZGZUlmMlR2QzVxSDVvRHBHSnBsR2tXMldwdFVnSnN3WWtLT2M3?oc=5",
-   "norm": "brent crude slides below 85 on hopes of middle east de escalation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Dosya Haber"
-   ],
-   "title": "Brent crude slides below $85 on hopes of Middle East de-escalation - Dosya Haber",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-12T23:50:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c2cdf1c8cebc26b8",
-   "impact": 6,
-   "line": "Brent crude oil prices dropped by 7 percent to $84 per barrel as risks in the Middle East eased.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXAyN2pjN2hMOFZkZGc2LWtoVl9wTGtoVjdDNmIySzluRzg3MGEyaktkTnJabG9CejA5c0gxRGU4c3ZrYjdrM2lWQ3FSanNJZ0VRa3g3ZEdjSGFLdTFnT0FXaEppaF9uSE90a01CMjZsN2x5QnhDZ3YtNkxHTXpmamVzdWE5X3lTUDA5MG9kcnhoYjlkR0MtR3NB?oc=5",
-   "norm": "brent crude drops 7 to 84 as middle east risks ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration and producing companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower oil prices can reduce raw material costs and improve sentiment for transport-related sectors.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dosya Haber"
-   ],
-   "title": "Brent Crude Drops 7% to $84 as Middle East Risks Ease - Dosya Haber",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T23:43:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "a763a16ebec589db",
    "impact": 5,
    "line": "Petrol and diesel prices may drop soon because crude oil has become 5 percent cheaper.",
@@ -10433,6 +10376,58 @@
    "ts": "2026-12-15T04:00:32+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c2c7433eb5f0b31e",
+   "impact": 3,
+   "line": "The Reserve Bank of India released the statement of position for scheduled banks as of November 30, 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
+   "norm": "scheduled banks statement of position in india as on november 30 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Regular periodic data release on banking sector positions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
+   "topic": "Bank Position Statement",
+   "ts": "2026-12-15T04:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fc2de62eec420759",
+   "impact": 3,
+   "line": "Brent crude oil prices edged lower despite an optimistic demand outlook from OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmdYcGJNVEN6SlhPSTV4OEdMM3ZsMUhERUFDUTNsbENoVjM0a01uR2o2WF9vNTdJM3MtcS1pTkEtWEMyNE5hQTc5QnFoYUsyXzVXZDVCaTgzemVuWU5mR3lQNGZnRF9wR3RWbGE3bHVFd1lPRVhoQVdrSlFrS29CX3RwdGk3VGxtT3JvcnVrdnh5eE5hcHh1NlNicS1BbElIakpTQm16WGxGalUwYnRaMTFBeDF4enRwZDE2WnF5NnNMV05LODdFbXo3a0dGWDdwVEpNeUdiQ3R0ekxwTFRKMFVJTTRSOXM?oc=5",
+   "norm": "crude oil price today brent edges lower despite opec s higher demand outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Crude oil price today: Brent edges lower despite OPEC’s higher demand outlook - BusinessLine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T04:33:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10450,6 +10445,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "68e2194e17184bb2": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10628,36 +10624,6 @@
   }
  ],
  "seen": [
-  "0480ad8ece5aa168",
-  "9e7e1b9d32c2a65e",
-  "cb252157da65801f",
-  "c644c3e36758c02b",
-  "4cb2992d1b04e238",
-  "587692f59f9f12a3",
-  "daa534cb05799c0b",
-  "d40c143ccb420baf",
-  "99b6d277ed9318ec",
-  "db932b37407be28f",
-  "c2c7bfaa00f8c7c5",
-  "9454161579a83482",
-  "3e9f4f75b6370800",
-  "31d7fa17bd3ddd98",
-  "cfd26e4fee3c6482",
-  "ace44a19c410ae75",
-  "f0b81fe3fb43e2b3",
-  "fb1fc6c61995ad3d",
-  "53aee63cd5cccc91",
-  "8cb435627e905809",
-  "bce9cc6c89f21de8",
-  "1d84a517e321b8f0",
-  "ffe1b07fef918a02",
-  "95f8e42612f8401f",
-  "3c4e655d8ccda66b",
-  "2b7175477b160ec0",
-  "8c00390addf74b1e",
-  "ce1cc03a24c051be",
-  "e024387f6d1817b8",
-  "d5ade10ed7f7657a",
   "57cacd1336927165",
   "544b16dc56514511",
   "9aea4b3ecd5fe7f5",
@@ -14627,6 +14593,36 @@
   "9a3703368f0def07",
   "423e7a3ba70600f9",
   "1c5f383ff327e74a",
-  "8b1f26bcb1f413cd"
+  "8b1f26bcb1f413cd",
+  "d69a503aded31c1f",
+  "7a59d69f726144fb",
+  "485908017c6bf4cd",
+  "fd0a72c93430faed",
+  "b0f3bd4b80b96f1b",
+  "ce7f7f64ac303990",
+  "70c0fe6b5477f705",
+  "4a1648712db11b89",
+  "fadca091f20adc89",
+  "21ee91430a8fc976",
+  "8e886d390200c81d",
+  "39cd325a67b13c24",
+  "4f901c7df6c0c603",
+  "aa80982997d894bc",
+  "1df310c3645f8fec",
+  "7767cf5f741fff78",
+  "a71cf87df1faff35",
+  "577c83986e23f525",
+  "d39d353d237d256c",
+  "d3e068dfa626c79d",
+  "a21ed4f6581f8cc2",
+  "a2e9858ab002e851",
+  "63ccbc1ac99423da",
+  "fa1180d7eda57a10",
+  "b873593abdc9f15c",
+  "c9d339db5c8bb61e",
+  "4f9e89acb87ad431",
+  "9597e24b21df3ceb",
+  "c2c7433eb5f0b31e",
+  "fc2de62eec420759"
  ]
 }
