@@ -65,32 +65,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "cd3723436b556326",
-   "impact": 6,
-   "line": "Global oil prices dropped by over 7 percent following hopes of a de-escalation in the Iran war.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXZ4SFIzZl9yRUswakZWVVEwYndDRllmeWVuZm81Nnp4V29YYlE3MmxZT2l4WVhLUnB6OEZieVJxZEtTS2pDWV9aR01TOHd2MWV0VmU3U2Y3dENoMEtfZTAzNkwwQy1OLU5ycTdjMm0yeEk5MHRQUGdvYTRQOTJmMQ?oc=5",
-   "norm": "oil prices fall more than 7 on hopes of iran war de escalation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration and producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "WE News English"
-   ],
-   "title": "Oil Prices Fall More Than 7% On Hopes Of Iran War De-escalation - WE News English",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T06:03:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "d17e082c5ad48767",
    "impact": 5,
    "line": "India's imports of crude oil from Russia dropped significantly in value.",
@@ -10204,6 +10178,32 @@
    "ts": "2026-12-15T05:39:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a520f11f7bbece05",
+   "impact": 3,
+   "line": "OPEC keeps its prediction for worldwide oil demand growth in 2027 the same.",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3M0hUckEtMEFwREFtekRsbFJnVTVEYzFVN2g4aWt0WndZYk16Wk05SExvcUwya0JNLVVuMW56TkRmaVBmXzdMcGo2NzBIdUZ5LXJR?oc=5",
+   "norm": "opec maintains forecast for global oil demand growth in 2027 unchanged",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Unchanged demand forecasts keep oil companies steady without sudden price shocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "شبكة تواصل الإخبارية"
+   ],
+   "title": "OPEC Maintains Forecast for Global Oil Demand Growth in 2027 Unchanged - شبكة تواصل الإخبارية",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T06:34:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10224,6 +10224,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "a0ba4d423205afe2": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10407,27 +10408,6 @@
   }
  ],
  "seen": [
-  "32fd01fd4f6058f7",
-  "87ec3b19235462da",
-  "d75d11dd16b3ce9e",
-  "4125233ad7179f78",
-  "89a87bf773256ca2",
-  "0d1a765f40f75173",
-  "f3f72d7cf66dd9f8",
-  "5154d6ad362694fa",
-  "8bda71c799f6097d",
-  "84e5941ca1a477f2",
-  "752f53677272bd44",
-  "0bc4004bdd8371f0",
-  "e0d6151449a5f56c",
-  "c6aa2597c483ef68",
-  "0d01a0917ea4fc1c",
-  "15a5e84e344fd10b",
-  "0ed544f5216b8ea4",
-  "894080475e3f96fe",
-  "4901e5ea3a3bb030",
-  "aa9ec619596bb737",
-  "8807f85ba1207f9b",
   "759a6fe5145ecf18",
   "59ea97292d945509",
   "da5540d0f72ab29c",
@@ -14406,6 +14386,27 @@
   "93fc20225ab0c224",
   "d73b56429be56424",
   "0709ea7c351cafb1",
-  "59a8f4b37e0bc5c9"
+  "59a8f4b37e0bc5c9",
+  "5cdaf1cc89d6c1cd",
+  "63f43fa99c1d8e8a",
+  "f79b151de203a067",
+  "9060040d0026c4d8",
+  "6cf813a413c92c11",
+  "1487b28d918dc622",
+  "8235a5c47c4fb62b",
+  "9c4c45d4f3906e9d",
+  "afa1dd5463af802f",
+  "9e70b0a2ef0f1b2c",
+  "26a97a7713f5cb9f",
+  "4474e55c88edbdea",
+  "821456f4edd418bd",
+  "a01d48c396672e45",
+  "7a6808c6de0f659c",
+  "ed9b84721035bab0",
+  "863d862ad8880aba",
+  "c47a1cfe8daff45a",
+  "b89dae54fa008cd3",
+  "32248d3ebb365736",
+  "a520f11f7bbece05"
  ]
 }
