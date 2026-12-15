@@ -269,101 +269,29 @@
    "ts": "2026-12-15T04:45:42.622498+00:00",
    "verdict": "negative",
    "why": "Markets care about oil because it influences energy costs, import bills, and inflation, which in turn impact the broader economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSGlCcmpKLURCSzFlb0txcm5GRDdMblZyLWdlZ1c4OHBySEFjMlBXNlE4WDRobmx4dUpYWWQ1S09RZGQwQk5wZ2FLMHMyejdlNl9UUDEzczZyakVPblc4a0dwWjdPU096QTZIT1pQazRGSlZMWHNiazl0NlczRlRJTFkybmpHbHpyUnNsV2xPQ3dZdXBiZnpPNEI0ejhoaUxTdmJSRVI0NFN2czTSAbMBQVVfeXFMT1RKMmphUVJTNzZ4YlB6UUktVlg0T2otM0ZWd2ctNHZoY01JdlRfRU1OTmFiQlRWLW1FVGZRWjEyQnZxSTNoTE1ZWVZoVFNVekp3ZXpIOTdjYjhvSXMtOVFuZXoteS1SUVlYMWZsOXZyMUpNQUZVTEZyMktKandGNkRNa2k1M3FySjlGSWNVX2lZUE5QZHVYWFFHQmk3bGFRazRiS18teWhBbVBubmRJX2NuRWM?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (NDTV)",
+   "title": "India's retail inflation has crossed 6%, raising expectations that the Reserve Bank of India may raise interest rates.",
+   "ts": "2026-12-15T05:30:59.419928+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher inflation and potential interest rate hikes can increase loan costs for companies and slow down economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTNjbVBRbmFZNER4Yy1IUFItYndnSV9mTmtPWTk0M1EzT1pNWHN6LWlab0tFZFVhemZIdDhPR2xaX1JoZm5tVUZpTE15RXhYSEQ4ZTQ2dGhJYlRrWEdlZlNKRFFmN01sN1FydWZfbHVhWHNVV0JFMnFsREZtRXA0VDd6WFQ4MVVFRjdXR0RKREJBSWVMU0FfU01aOWRuYnBNZDBYQjF0UlBKZGR0RjlINXY2NnI4dlJj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Post Nigeria)",
+   "title": "Global crude oil prices remained near four-month lows despite Middle East tensions and Saudi production cuts.",
+   "ts": "2026-12-15T05:30:59.419928+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices affect import costs and inflation in countries like India, which buys most of its oil from abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "60eb9cfc87b4ce1f",
-   "impact": 5,
-   "line": "Experts say that while an India-US trade deal is close, Trump tariffs have widened the trust deficit.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjhEUWFGcUJmNUZIeXVibGtsemo0RTNfekhUWE9GZHpCbXc5QkF5a1d5NThuV2tWaEpua1JCT2NROE1KclY5Z2UyQVlKdUo3Z2t6c1JFV2JlRTlldmZCVmdXRXEyalBJcnA0bU02Q20weHE5VGhvM3BzU1BZd0VSM1VaNHV3dDZxdmp1Y25mWWl1RUF5RURkSEZ0RWNoWlBoNjZyemQtRDkwWXY4eko1UHY3bW5HZ0JNZmVrTkpMMTZyQ1JaaUHSAcsBQVVfeXFMTkZsa08zbmtnY1N5ekFxZGxWcVBVRHZ1Q3RMMHNFbTRxN0VDT3N3dE5zTmlzMDlSVVhMVG5FVVhlNnhyR0V3RUEtckh0bW1lMU10cy1id0pFUS02ZFpKbG5CeXBubjBualpSQkF3NlFtVmQtY1hwd2stSW1IbDB5eWpDcDRRcGduZVMzel82QnJFWERuUlplNEdQSkJTeVJLR1NvSFE3WWpIV21jTFAtWWxONEpWVW1VZkRKYnRQOENkZDUxeWRBSlRZLUE?oc=5",
-   "norm": "trade deal close but trump tariffs have widened india us trust deficit experts",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "India Today"
-   ],
-   "title": "Trade deal close, but Trump tariffs have widened India-US trust deficit: Experts - India Today",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-13T03:20:08+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "600894467dc7b718",
-   "impact": 5,
-   "line": "Major global central banks might tighten money policies in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODl3bUc2QkdrT0Q4Zzg2TnJPcmZpWUNfWlQ2Q3c4bGtKWXU4T2U2eFNjdG9WRmxPSHVvU0NWeVgwT2laWkU2WFYwZEVzY3JhRGoyTE4xWEpUZmp5NU9abVdjYTl0Tnd1ZGhuZ1d1eWgyeXczbU1QSkkxUEdPaWRndUZGdFhpZE1iNkkwcmctVk93Tnh6N1BHUjhZenJWSDQ?oc=5",
-   "norm": "major central banks face the prospect of tightening monetary policy in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global rate trends can influence domestic borrowing costs and foreign fund flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Major central banks face the prospect of tightening monetary policy in 2027. - Vietnam.vn",
-   "topic": "Global Central Banks",
-   "ts": "2026-12-13T02:53:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e066e416d1b67fba",
-   "impact": 5,
-   "line": "Crude oil prices, expectations for Budget 2027, and new share sales will drive the Indian stock market next week.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHJVX3lSbl9pZGtDNzh6VVhfQlo2amVwSFRWanItX2RyWWxDNFdjVGtkR1JydDVtZFVQeDhadG4taE9xamlaQkJzbk5EMS05WDRKNEsyYlN6bU85MWViZk53dTRycW84WnhZZ1V2NUpCSUFNYkJuWnE2X1gtM1ZGUTNHazF2QXJENmR0M1BOMlVOS2xLZWpZTG94UQ?oc=5",
-   "norm": "stock market next week crude oil budget 2027 expectations and ipo rush to shape sensex nifty movement",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Stock Market Next Week: Crude Oil, Budget 2027 Expectations and IPO Rush to Shape Sensex-Nifty Movement - theopenpress.in",
-   "topic": "market movement factors",
-   "ts": "2026-12-13T03:28:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7817d429695cb552",
-   "impact": 5,
-   "line": "India is set to receive assured investment under a new trade deal with Canada.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVhmOE9iWG9iRmp5ZjZsWXJqRi00VERYWEdJVXhxRElyV1VzekF2YlJqZFBnaWd0QmdDQXZoSk95M1BPX0pkQlM5Ylk0R18zSzBGZTh6TzdGN011OFN4OFdOUWppNWVyalBHOHZjdDJlRzRBRmo1N3g1UnBJQVA2VEcwTVNrMmFma0l5eE5ZZzlpMy1YUXM5eVUwWnMtVHF6OG9HMng4VDhwcVE4eEZicTJnbnlpeEN4dkxJalh1S25KN2FtcFRzUVlYOWJlTEstT1oxeGJ4SUJpUkx20gHiAUFVX3lxTFBmWUlvZTlZelVUN1ROUU1LWjh0cUMyNHVrcEc3TTAwc3hETUNmNUE5Sk9sZWwwNTZlWW9pZHN0b3IybDVuZ1NMVGU4SHcxUHB4NDBBbVZLb2w1TlJtZWlvWkVtUUo5a2g3RE5yR1ZYVjJrd2FEZFd0QVE2eW9qVXV4MUJmN2I5cjNDTk56SGM3Zlo1Vm0wRjFVSlUzX203ZEpXSXlPV3Vqbm8xY21jTmsyaUtXTklGaXNzNWxQc25WeHhIREszOG51QkJNYkh1WVpHNkZlTmk3Z2w2Q0x5ZWRKVlE?oc=5",
-   "norm": "india to get assured investment under canada trade deal remedies to include removal of tariff cuts",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "India to get assured investment under Canada trade deal, remedies to include removal of tariff cuts - CNBC TV18",
-   "topic": "India Canada trade",
-   "ts": "2026-12-13T03:15:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10424,6 +10352,115 @@
    "ts": "2026-12-15T04:45:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a9402dfd483d50b7",
+   "impact": 4,
+   "line": "OPEC data shows the price of Iranian heavy oil stayed above $81 per barrel in November.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE03d1dHSjFkWXZhV2RtMG4yY0MxVTBxb0ozMFVDSHJpbzVTbzUxR2s2c1JlQ281THZjNWlVclNNQlRCajhGcHhsWGJld2RIeDY5aURpZFlMTjVmdXpFQVQ0d1F3YTlCVG1vU1BkMk10ZlNqNXF5ZTk3U3cxUFlqdnZreWJraWVuWDlld2NCeGxMVW55QXlsV28wazg1LTk0alplVWxfd1BVZnFya0UwRGhvLVdGVHp1a1dpM2s5WQ?oc=5",
+   "norm": "iranian heavy oil price at over 81 in november opec data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher oil prices affect refining margins and fuel retail costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "IranOilGas"
+   ],
+   "title": "Iranian heavy oil price at over $81 in November: OPEC data - IranOilGas",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T05:16:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "7f851361c114958f",
+   "impact": 7,
+   "line": "India's retail inflation has crossed 6%, raising expectations that the Reserve Bank of India may raise interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSGlCcmpKLURCSzFlb0txcm5GRDdMblZyLWdlZ1c4OHBySEFjMlBXNlE4WDRobmx4dUpYWWQ1S09RZGQwQk5wZ2FLMHMyejdlNl9UUDEzczZyakVPblc4a0dwWjdPU096QTZIT1pQazRGSlZMWHNiazl0NlczRlRJTFkybmpHbHpyUnNsV2xPQ3dZdXBiZnpPNEI0ejhoaUxTdmJSRVI0NFN2czTSAbMBQVVfeXFMT1RKMmphUVJTNzZ4YlB6UUktVlg0T2otM0ZWd2ctNHZoY01JdlRfRU1OTmFiQlRWLW1FVGZRWjEyQnZxSTNoTE1ZWVZoVFNVekp3ZXpIOTdjYjhvSXMtOVFuZXoteS1SUVlYMWZsOXZyMUpNQUZVTEZyMktKandGNkRNa2k1M3FySjlGSWNVX2lZUE5QZHVYWFFHQmk3bGFRazRiS18teWhBbVBubmRJX2NuRWM?oc=5",
+   "norm": "india s inflation breaches 6 will rbi raise interest rates again",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates can affect loan demand and deposit costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, slowing down property sales.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "NDTV"
+   ],
+   "title": "India's Inflation Breaches 6%. Will RBI Raise Interest Rates Again? - NDTV",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-15T05:07:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9e5a889805be8b54",
+   "impact": 3,
+   "line": "OPEC published a report in December 2026 highlighting global oil market trends for November 2026.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYXFiT0k3VDV4dTFQeFlVOXdYcmV0amFKOUtxVG5jVk1WdG5GZEhVWEhWd180Wjlhcy1zeTVDN1RPT1VjYnZBeHluNHJnV3NRUXJRY2hFRzhuRzJQT2V6SVIzZkc3Vnc1dHZQQ1M4TzdqUXZHOE12ZG92Q1BIMEdnUThVMm5ySGUyS0FzdU1KUmM0WGZkeG5OV0JUa0p6M0lRNThmZUZleEttQkxNbDlJa3RLSmlwcjhQb2pLNkR0RVpGay1BUmgxT2RkTjU1clk?oc=5",
+   "norm": "global oil market highlights in november 2026 as reported by opec report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil reports influence sentiment for energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "IranOilGas"
+   ],
+   "title": "Global oil market highlights in November 2026 as reported by OPEC (Report) - IranOilGas",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T05:26:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f0900d4e383ab215",
+   "impact": 5,
+   "line": "Global crude oil prices remained near four-month lows despite Middle East tensions and Saudi production cuts.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTNjbVBRbmFZNER4Yy1IUFItYndnSV9mTmtPWTk0M1EzT1pNWHN6LWlab0tFZFVhemZIdDhPR2xaX1JoZm5tVUZpTE15RXhYSEQ4ZTQ2dGhJYlRrWEdlZlNKRFFmN01sN1FydWZfbHVhWHNVV0JFMnFsREZtRXA0VDd6WFQ4MVVFRjdXR0RKREJBSWVMU0FfU01aOWRuYnBNZDBYQjF0UlBKZGR0RjlINXY2NnI4dlJj?oc=5",
+   "norm": "crude oil market defies middle east tensions saudi cuts to stay near four month lows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Post Nigeria"
+   ],
+   "title": "Crude Oil Market Defies Middle East Tensions, Saudi Cuts to Stay Near Four-Month Lows - Business Post Nigeria",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T05:28:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10444,7 +10481,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "9e08694fcc9a4a78": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10624,42 +10660,6 @@
   }
  ],
  "seen": [
-  "7abacedeaf1f09a1",
-  "559a3e9a06d4141b",
-  "7635a1a277b5d6e8",
-  "dd4d06edce29e7d6",
-  "8bb3f65e05d6b479",
-  "ff95fd859e5ed33e",
-  "dffff4f812f55530",
-  "dea5f0b71b5295c2",
-  "2bfddb6074cc74ed",
-  "b0ccdf3346919872",
-  "eb9740ce37909907",
-  "c29f0d05701c3567",
-  "aa520b4b8ecf3280",
-  "2f16bda3e4abb178",
-  "0d716799e7d9c6cd",
-  "59c7e7e2f63c64db",
-  "bf34e53016f5eb34",
-  "220557027932b175",
-  "8e80d37a749dbae1",
-  "481da44da6582729",
-  "a62fc0cad9ba1dd3",
-  "21425f8dd6b370b7",
-  "87294070fa2503fe",
-  "9359a048878959a4",
-  "fb88b90de06d457b",
-  "0f0984ec287c6b7b",
-  "0fd6db0bc50702b7",
-  "455e6a3ee3b5c4b9",
-  "0539ef16d45e7df0",
-  "44917a4f62949f99",
-  "a0111b4febc2be76",
-  "358401456069b028",
-  "a43ca0b25e6fc54e",
-  "3ea41e46a660ae5f",
-  "956fc50f61d009ca",
-  "b2e93dc25116ab7c",
   "6faa2d24ede5668e",
   "88f2c35ce2b9c5e0",
   "d2abc6c544fe806c",
@@ -14623,6 +14623,42 @@
   "1c29eac6ae9f6a46",
   "3b9d8ece33be3568",
   "68e2194e17184bb2",
-  "e990efff541a2438"
+  "e990efff541a2438",
+  "7913551ac4f96296",
+  "f399d573a04d2d06",
+  "496dc78e666e4ee4",
+  "4e03ebec167c194b",
+  "edc313be337de468",
+  "7dd7165ea9127679",
+  "3f927ac8601359fd",
+  "48ca0c8160c8a924",
+  "546b15b169960b96",
+  "9eb87e1fcde193d7",
+  "87eff313e80bcb1e",
+  "5fb59cfc6696a772",
+  "b2ddc43f8fd62c91",
+  "9c0a5dd938648562",
+  "73f3fe22b3a1dd1b",
+  "04465823a8f9043d",
+  "27feb998081bd34a",
+  "ec9e0f4439451b04",
+  "3cb72c7596dfa531",
+  "a88eee57d6033450",
+  "52dabbd9778779de",
+  "861ea12b8fd8a673",
+  "6d1b3943777b1617",
+  "42ffce03ca3a98cf",
+  "84f74cfe0599999a",
+  "d73a19ac6f96ad7f",
+  "ceb9071af4d4f873",
+  "917b09b46c4716c0",
+  "e7ed0aade667512c",
+  "2557638e7966b4b8",
+  "a9402dfd483d50b7",
+  "7f851361c114958f",
+  "9e5a889805be8b54",
+  "4249d81e03f2c785",
+  "f0900d4e383ab215",
+  "9e08694fcc9a4a78"
  ]
 }
