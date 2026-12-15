@@ -1,116 +1,37 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0RESUVXeWtHRXlrQXhEQ2w0U0lmSEVPZF93bWdKOGZ1ZW90NkNDU0JhUlRrX2o1MkpkRkI4UDhWS0UyamdLc25pZXcyUHZrYnpNMUw4c0VQMnZrRS1ZSDFTUmhfdXJDS0cwLUFRNWNRLU9qa2F5SFhrRVJzYTR3aERKbHk0RGRIUG5B?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (IDNFinancials)",
+   "title": "OPEC reports that Saudi Arabia's oil production dropped by more than 10 percent.",
+   "ts": "2026-12-15T12:15:46.515075+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because Saudi Arabia is a major global oil producer, and supply drops can push up crude oil prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1RSUHUyZ3AzZ01sbVhxNk12MEo5Z1Y2ZVJSMmR5OGl2amxBN1RvU3pSY19nOVdieUxjNnlBTjRScnVUNDJhMmdaVmM0Ulo5U1RfX2xtNGxxWW9MeTlSRGJOV0pOMlFZS1pROHRMS19MZ1I2VUwzNVlqVnlYS3BJcnE5NndrTG1wNEE4bXRNUUxyTUVTd2FLZ2V0V0phNlpORGUtaGlUUFk0Tmk0MzdPb0Vna3hPZmc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LinkedIn)",
+   "title": "Three Indian jewellery stocks surged up to 16 percent following a tariff relief from an India-US trade deal.",
+   "ts": "2026-12-15T12:15:46.515075+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade taxes boost company profits and make exports more competitive globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmJMUzNFQ3J6LTNFSGN6VURfbmpuQ0UtSjJlV3lmaFlrZnpvT1VvdktUZGRfY3pZQzFQVDlia0JDNlFGazBOUWFyUmtfU1FhLXg1dUJvRmNuX1A4ZG5SNWwtWjlMUzA4a1IxeDhGZFEwUmJjTWJScmRrZjNfcXlDNg?oc=5",
+   "sec": "Realty, Banks",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "India's residential housing market faces a test due to a 6 percent repo rate.",
+   "ts": "2026-12-15T12:15:46.515075+00:00",
+   "verdict": "mixed",
+   "why": "Interest rates dictate the cost of loans, which directly influences property sales and builder revenues."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "36a724d5cdae3558",
-   "impact": 3,
-   "line": "Iraq has stated it will not leave OPEC and is asking for a higher oil output limit.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1k4eUdvTDVHNzBzUW9kR0t6SG1QVENfQWNTbk04WEwwcFNQNFNpcE9uV19NZWJEemk2MnpzcWJWQ2FrR0tPRFN3WXd6TkEzbW5vMkl4NVBleWw3TTBnWXcxc09UaXdQVEt3R2ZvYTVSSzBoVU5sV1UzcnlxLV9vbmc1c0lqUXI4Qzc0NFh3?oc=5",
-   "norm": "iraq rules out opec exit seeks higher production quota",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher supply could pressure crude prices, affecting oil producers and refiners differently",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable fuel prices support vehicle usage and buyer sentiment",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Egypt Oil & Gas",
-    "Arab News"
-   ],
-   "title": "Iraq Rules Out OPEC Exit, Seeks Higher Production Quota - Egypt Oil & Gas",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T16:17:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8e0010961620767e",
-   "impact": 5,
-   "line": "Iraq is in talks with OPEC to increase its oil production and export limits.",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNR2hYQzFFcWtjSFFyal90R3FBZ3ROd01Bb2JSS3owZ0ZwdVFwejV0Y1N5dDR0Wl9xNXppUXFLOW5KOUdYS0JJbFNpTQ?oc=5",
-   "norm": "iraq in talks with opec to increase oil production export quotas minister",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher export quotas affect global crude supply and oil company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The New Region"
-   ],
-   "title": "Iraq in talks with OPEC to increase oil production, export quotas: Minister - The New Region",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T16:38:34+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6709a03a51fc3edf",
-   "impact": 3,
-   "line": "Nigeria's oil production increased by 1.72 percent, helping it meet its OPEC production target.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1RTOXdzbnltVEJrSmwweXBMZUg3U0VmNXp2UkhsQXd4YktHUWdHQWRRSkNiUEZ2XzlTbld4cEZyWkF4djJDM2ZJbEFnUWhpMnRVREhvWDlNMlczM1QyWERxOTFkb05VX19ZeThFMnYwcHZCb0VGeTFxUEZWWDBOZQ?oc=5",
-   "norm": "again nigeria meets opec quota as oil production rises 1 72",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global crude supplies affect oil marketing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "https://thefact.ng/"
-   ],
-   "title": "Again, Nigeria Meets OPEC Quota As Oil Production Rises 1.72% - https://thefact.ng/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T16:46:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8d93e10517b4f56a",
-   "impact": 5,
-   "line": "Inflation, crude oil prices, and the India-Canada trade deal will influence the Indian stock market next week.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjN2RmVwaTBhLVRkTzVWYVdsNVVlZERxanMtTHRWNXFWOE1pVmQyeVBLTEktb0pac0lJblZBQmFnbEwyNVBvdUM5V2ctUU95U3NRU1RjLWc2VDMzYXZlTVNUTFc5RlRJUGdPRFNhR3BQNzU5MVY2UEowcnZEd2c3emtkN3pjNWRaSl9qcElYU0NaUzRQeEhr?oc=5",
-   "norm": "stock market next week inflation crude oil and india canada trade deal to shape sensex and nifty",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Stock Market Next Week: Inflation, Crude Oil and India-Canada Trade Deal to Shape Sensex and Nifty - theopenpress.in",
-   "topic": "Market shaping factors",
-   "ts": "2026-12-13T16:57:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10124,6 +10045,109 @@
    "ts": "2026-12-15T11:53:58+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "89084d966c29adfe",
+   "impact": 5,
+   "line": "OPEC reports that Saudi Arabia's oil production dropped by more than 10 percent.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0RESUVXeWtHRXlrQXhEQ2w0U0lmSEVPZF93bWdKOGZ1ZW90NkNDU0JhUlRrX2o1MkpkRkI4UDhWS0UyamdLc25pZXcyUHZrYnpNMUw4c0VQMnZrRS1ZSDFTUmhfdXJDS0cwLUFRNWNRLU9qa2F5SFhrRVJzYTR3aERKbHk0RGRIUG5B?oc=5",
+   "norm": "opec reports saudi oil output fell over 10",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower Saudi output affects global oil supply and pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "IDNFinancials"
+   ],
+   "title": "OPEC reports Saudi oil output fell over 10% - IDNFinancials",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T12:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "ae929f60c3fc31c3",
+   "impact": 5,
+   "line": "Three Indian jewellery stocks surged up to 16 percent following a tariff relief from an India-US trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1RSUHUyZ3AzZ01sbVhxNk12MEo5Z1Y2ZVJSMmR5OGl2amxBN1RvU3pSY19nOVdieUxjNnlBTjRScnVUNDJhMmdaVmM0Ulo5U1RfX2xtNGxxWW9MeTlSRGJOV0pOMlFZS1pROHRMS19MZ1I2VUwzNVlqVnlYS3BJcnE5NndrTG1wNEE4bXRNUUxyTUVTd2FLZ2V0V0phNlpORGUtaGlUUFk0Tmk0MzdPb0Vna3hPZmc?oc=5",
+   "norm": "india us trade deal these three jewellery stocks surge up to 16 on tariff relief cnbc tv18",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "LinkedIn"
+   ],
+   "title": "India-US trade deal: These three jewellery stocks surge up to 16% on tariff relief - CNBC TV18 - LinkedIn",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-15T10:52:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "077238eda47554f6",
+   "impact": 5,
+   "line": "India's residential housing market faces a test due to a 6 percent repo rate.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmJMUzNFQ3J6LTNFSGN6VURfbmpuQ0UtSjJlV3lmaFlrZnpvT1VvdktUZGRfY3pZQzFQVDlia0JDNlFGazBOUWFyUmtfU1FhLXg1dUJvRmNuX1A4ZG5SNWwtWjlMUzA4a1IxeDhGZFEwUmJjTWJScmRrZjNfcXlDNg?oc=5",
+   "norm": "india s residential housing market faces 6 repo rate test",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Housing market activity is tied to borrowing costs.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Interest rate changes impact home loan growth and margins.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "India's Residential Housing Market Faces 6% Repo Rate Test - Multibagg AI",
+   "topic": "housing market repo rate",
+   "ts": "2026-12-15T11:04:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "594a2325a13a3a47",
+   "impact": 3,
+   "line": "Two central bank board members suggested keeping interest rates steady due to economic uncertainty.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wQm1fUmUtb1QwOFV1UGRVRW5PZXZBeEdOZXFXRHhBSlF3R21wRm5lOEgwZ2dReHJDU2lFOGZPM1c2bEtiTWZYVG5nb0p5UWtGWWc1QXgyRHJ5WWJPZkR3VnB1ZXV2NUVxeTR5dkRGc2FFWGJmUEMtcUd3?oc=5",
+   "norm": "two monetary policy board members uncertainty and weak domestic demand call for holding rates even hike supporters urge adjusting the pace",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate outlook changes affect bank lending rates and deposit costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "아시아경제"
+   ],
+   "title": "Two Monetary Policy Board Members: \"Uncertainty and Weak Domestic Demand Call for Holding Rates\"... Even Hike Supporters Urge \"Adjusting the Pace\" - 아시아경제",
+   "topic": "Central bank rates",
+   "ts": "2026-12-15T08:40:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10131,7 +10155,7 @@
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T12:01:17.822001+00:00",
- "last_risk_check": "2026-12-15T11:01:18.831570+00:00",
+ "last_risk_check": "2026-12-15T12:15:46.515075+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "07b5ca3a8f211dd4": 1,
@@ -10345,32 +10369,13 @@
   {
    "score": 45,
    "ts": "2026-12-15T11:01:18.831570+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-15T12:15:46.515075+00:00"
   }
  ],
  "seen": [
-  "e6b705f1cb482396",
-  "f0fae2448c1c0edd",
-  "e727aaaf1cd8b0ed",
-  "203bea194db9ca73",
-  "a351835de46da0a0",
-  "0d129d00d6b32d73",
-  "418afd6c19394a9c",
-  "c1b4c1e924091706",
-  "91458d93171d6e1e",
-  "3e1d86fd4cf7b084",
-  "83685cf3fc442573",
-  "04e4d5c1f01c3c83",
-  "3a8c63e9a2e5f27e",
-  "1ee705b4037bf6ef",
-  "91e8679d9e70b48b",
-  "2f306c0e247bbd2f",
-  "127eceab96778a16",
-  "3e89311e414e6df1",
-  "4bdd66b69e38e3a7",
-  "183f3aef57ebc850",
-  "69cb858ac102459c",
-  "a67020e05f97657f",
-  "dae790661919984d",
   "24d2911f60cc87d8",
   "da984db455a4af63",
   "f1a894ad0a83f5a9",
@@ -14347,6 +14352,29 @@
   "401b55d60b3c2ab8",
   "6aca336a5f495e8f",
   "c398797e464feacc",
-  "80799843d49e6750"
+  "80799843d49e6750",
+  "a13c2760d14939f3",
+  "8d8c9d5c50cdc102",
+  "347b2c9d1fb53e71",
+  "9b4197f4c2269ade",
+  "e0c40f356aed5f63",
+  "139dd15144442cfc",
+  "a5e6881a5e7759fd",
+  "e8f5432ad001382b",
+  "49b63efb462fca8f",
+  "83601637eda463ff",
+  "1926229e30c44a6c",
+  "4bc41d39e38d362d",
+  "b82cb2099582de31",
+  "5164121a7d9e84af",
+  "b7691fe1654496ea",
+  "66d3ab0d66b2333b",
+  "58083af44a839462",
+  "89084d966c29adfe",
+  "ae929f60c3fc31c3",
+  "e1e235363e870e1c",
+  "077238eda47554f6",
+  "7db6a78796ffb31d",
+  "594a2325a13a3a47"
  ]
 }
