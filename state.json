@@ -109,71 +109,29 @@
    "ts": "2026-12-15T20:45:42.562484+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in oil supply policies can influence global crude oil prices, which directly affect India's import costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Hill)",
+   "title": "The New York Federal Reserve president predicted more interest rate increases in the year 2027.",
+   "ts": "2026-12-15T21:45:42.656412+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising US interest rates can pull foreign money out of India and impact global financial conditions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (International Business Times)",
+   "title": "A top US central bank official hinted that interest rates might go up further next year because price rises are hard to stop.",
+   "ts": "2026-12-15T21:45:42.656412+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher US rates can draw money away from Indian markets, affecting stock prices and the rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c2485391666915e0",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key lending rate by 50 basis points.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdMb1VqRXhaelNDckI2Ukhadno4QnM0Z1FFaXNMZ01IdVBXSXo0SnFjU3lIallIMVliOVZDWDlzZ1c2ck5RVkhWWVctT1RubVE2QmY4TS1ab0xISWFmanZNaUMyUF92WVRwN29ib0NScVZIdXhRMWVKUjQtYkpVNGtmekxXeEhIaUU2dmFVOWVnX0RGeWY1OHVwRG9nbk5QcDlLTWlSS0FSSUcxZ1dCTlpOX2p2SHhSUG84?oc=5",
-   "norm": "hawkish and confident decoding the rbi s 50 basis points rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates change borrowing and lending dynamics for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans more expensive, which can slow down property sales.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Deccan Herald"
-   ],
-   "title": "Hawkish and confident: Decoding the RBI's 50-basis points rate hike - Deccan Herald",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-13T22:36:59+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e5ee446c1a615cb9",
-   "impact": 5,
-   "line": "Global crude oil prices fell further due to record supply from Iraq and hopes of peace in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUVlvUHFsMmRYNzlHQ1ZIT3VqUERLVUpobElueVRxSkNuZWVGYUVsU01idTByV0JfZE9ZUW1GeG1CclFobXBXQVdHdFZoWkFfSHdvNmFSUmtPWEEyNTYxbkVDYXRuQkFjRDVHOGFQZkZndHI0YUMybmE1bHBIYk1acHdrUGZFWkJVWUpuY21WVDJGbXVFX3Judm1Ocm5SbXN0czNNdk1LanVnWmNQY1g3d0tnVzByS19oay1lT3lxNGVHN2RqUWRMbloyUGpIbkx6ZXIzNEhaRExQMG1mU21F?oc=5",
-   "norm": "brent and wti crude oil price extend decline on iraq s record supply and middle east de escalation hopes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can benefit vehicle demand and transport economics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FXLeaders"
-   ],
-   "title": "Brent and WTI Crude Oil Price Extend Decline on Iraq's Record Supply and Middle East De-escalation Hopes - FXLeaders",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T23:11:33+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10049,7 +10007,8 @@
     "Reuters",
     "investingLive",
     "Newsquawk",
-    "Raleigh News & Observer"
+    "Raleigh News & Observer",
+    "Kitco"
    ],
    "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Reuters",
    "topic": "US monetary policy",
@@ -10237,6 +10196,63 @@
    "ts": "2026-12-15T20:38:33+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2e189a9ea030855a",
+   "impact": 5,
+   "line": "The New York Federal Reserve president predicted more interest rate increases in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
+   "norm": "new york federal reserve president forecasts more rate hikes in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten liquidity and increase borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Hill"
+   ],
+   "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+   "topic": "US interest rates",
+   "ts": "2026-12-15T21:02:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b79eba4cf886a04d",
+   "impact": 5,
+   "line": "A top US central bank official hinted that interest rates might go up further next year because price rises are hard to stop.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
+   "norm": "new york fed s john williams signals more rate hikes may be needed next year as inflation remains stubborn",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rate fears can tighten liquidity and increase borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "US economic policy shifts can impact client spending budgets.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "International Business Times"
+   ],
+   "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn - International Business Times",
+   "topic": "US interest rates",
+   "ts": "2026-12-15T20:22:56+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10250,7 +10266,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2e189a9ea030855a": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10260,7 +10275,6 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
-  "b79eba4cf886a04d": 1,
   "bb02b4488d4a83f2": 1,
   "c68f6f9a0e4a5d35": 1,
   "d49d1a5eb075e8f2": 1,
@@ -10491,22 +10505,6 @@
   }
  ],
  "seen": [
-  "0a29f6b3015eb651",
-  "482a2fca4baf6bf9",
-  "3a10649c99408ec2",
-  "a4ae9a4915976913",
-  "39e352855052885a",
-  "671b3df6d3f94666",
-  "792f9f05af9eb6af",
-  "db8d4d479f20e89f",
-  "aea922f17aa49f7a",
-  "95d6c960ed81a7d6",
-  "bdb7bf973bb70d68",
-  "0bdfe3b86a217e3e",
-  "a5eef391c8441ce5",
-  "87ca208124b5e9ac",
-  "ee0ec53989d07662",
-  "00b66b24a85a6567",
   "0e71bd12f2345fb3",
   "df1e29945733308d",
   "a0dd78c327976771",
@@ -14490,6 +14488,22 @@
   "f97f7f6ad04a751b",
   "93d93927492f99fe",
   "59c0c97d401913bd",
-  "a5357aff86ba5fe5"
+  "a5357aff86ba5fe5",
+  "a1989acb5b369e29",
+  "5722ef4c38e067a3",
+  "2adce0ac0e3a33a1",
+  "28ae8e11e611e39f",
+  "c8e377b269e6b441",
+  "59413a58985fb53f",
+  "d61c4a2b46a8e446",
+  "8a05b99ae99bcbc7",
+  "8609d992b801903c",
+  "92e7b031752b17a4",
+  "2e189a9ea030855a",
+  "b79eba4cf886a04d",
+  "4e9c03ba9646581e",
+  "449b7d42853d21e8",
+  "54c0cafec05902ab",
+  "c4b8081bff24205a"
  ]
 }
