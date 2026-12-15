@@ -489,123 +489,29 @@
    "ts": "2026-12-15T01:01:18.706924+00:00",
    "verdict": "mixed",
    "why": "Oil prices affect import costs and inflation pressures for India, which impacts the broader economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnQ4X2IxODFzRHRyUTk5YzZYcXhtV25EaHBuUV9YaGpxMjFrWlZrRldSTnNITUNrTVpRTl9Xa0lGTUlWYkFFVVBTNWpZeVlreENoak1La3N1OUQ4dkc3Y3FjcGFkWXNKcnB4T3lnUmFrOGQxcFBkOVlPMFVNeWxkeUlEQ3dPVUVKQS1KNURsTndWdDFBRnFtTFJVd1l5a2xqU2pocHNvNjl2V01GU3FhSg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ANI News)",
+   "title": "India has secured a trade deal with tariff gains on 30 billion dollars worth of exports.",
+   "ts": "2026-12-15T01:15:42.793186+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower tariffs can increase profits and sales for companies that sell goods outside India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPa2VTbFVJZEFLMTlyMXM4eHJybUlmTHE0WU90dk96Y1pMX1hyZWdNYjE2UFlCbGNvUklWNHVGS1kwaGNXYjRFbjR2U005NWFzOFZ6eVNmR0M5U25JVDJuQ3RnaTJrd2toZ3FmX3lkbDFIV1FuMmV1LW9kRl8wZlJ1cDBlUXNiVXI3Q1NmRzd0WUJ5R1BObUhvQXY4ZGdHekp4U3B6LUdaN2pkM1gyUG1kbGZ5ZnUzNHoyNVpLV1hSWXpibTlNUWRTQ0laakZud1RyV0tNenhSVXhwbjFNdUZKckcybk5NMjVaaFA5Q0pfems3M29VVWhBREs3LU83dzDSAYQCQVVfeXFMUFItSVc0SFJwQ3pMemhVLV9LTGg0YlFjalBsa0F3SWtjOUo2OWJGYlY1NGtUWmR2SG9BcTZCbzJJUFVUbVJZS2JPaGxycnZQRElUQXBta2V3VDZRTUo4UTY5TGg4ZTQxcjlMSDRqeWUxd2E1VFBCR2ZLcW5YSXlsZ2hGNXJfR2xzb3lhREVHYklQWURXVDBVaXlzMTN1ckJNOERQNkJ2bGxWYU1XaFN5ZHlkaXJGSWUyYkE2UjNKUXRDSXBjYldwLWdXd3pGeTlDaGdhYWY1NmlBcWoxTkpReFEwSGQ1R2tYZVA0OEI3b3NodUdDTHNqNlFnaFlISnlrMDBacVI?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "India and the United States have signed a trade deal at the G20 summit.",
+   "ts": "2026-12-15T01:15:42.793186+00:00",
+   "verdict": "positive",
+   "why": "Trade agreements between India and the United States can influence export businesses and international economic ties."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e2167798badf9914",
-   "impact": 5,
-   "line": "YES Bank has increased its forecast for the Reserve Bank of India's terminal repo rate to 6.5 percent.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOG1qczZqTldONDVzeEpHV0trM2VWdW5ibnhPd3djQUx4bnVyWlEzRmV3elBGaXZwT254RTdONWRWTWpTRGlPT1Z1TzBPUmw5YVZWQ21GaU5pd1hWVXQ2LWxBSTN1RlBJSlNXaGRESWJkUG1JNmF4WHJaYVRIZndwUGo4UFVUTWZ1eE4yV1hiTVhjNEtWVS04RDM0RktQT1E?oc=5",
-   "norm": "yes bank raises rbi terminal repo rate forecast to 6 5",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rate forecasts affect borrowing costs and lending margins.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates can make home loans costly and slow down property buying.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Inshorts"
-   ],
-   "title": "YES Bank raises RBI terminal repo rate forecast to 6.5% - Inshorts",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-12T14:40:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b463454e18de5c96",
-   "impact": 7,
-   "line": "Global crude oil prices dropped sharply following a US vote concerning the Iran war.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRVNJbzlLSTQ2SXZnbjkyY3ljb3BQZ3NMTXZyeVNhRXdOLVhELXNQVTRDd0tRU0pCWnptTG5VbTNUbERCWVFlVWpTeUJvemZ2TTl1WV9YbFBGaGJJM0E4bld3V3Y3elRPektHc3lQN2NkQU1tRnNGYkp3a0ppWHA0QlBKWkJNUWFPVzU2bU5HU3c5dmd1eUx0U1BrQXJFV1p3R1RXNjNDdmJaTWZUVWdyZ2hxcWswYWJSYkxqSjhuWmtOTkpXN3I4V2J5ODk5VEl5UldvTFhLUQ?oc=5",
-   "norm": "brent plunges to 85 wti to 77 after us vote on iran war",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can support transport and vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Brent Plunges to $85, WTI to $77 After US Vote on Iran War - HDFC Sky",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T14:50:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6616f87be425c7be",
-   "impact": 5,
-   "line": "Global oil prices show Brent holding above $90 and WTI trading near $82 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTk1PcktoUnZuaFZ4SzVzVUFYcy1RWTQwTzlxVU5oeHdQNWdmWklwbFRKTF9vMWhMTDV5RVBrTjRfS29CaE9sOU1xOW1xVzM2TnVkeXFZbFZFX2FITWIzR2FIYWtCay1SS0MwaWdUTmJRNmg3YXBXU0hjYm1EcWJtOA?oc=5",
-   "norm": "oil market stalls why brent holds above 90 while wti trades near 82 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices impact refining and oil marketing companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Oil market stalls: Why Brent holds above $90 while WTI trades near $82 a barrel - UkrMedia News",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-12T12:27:01+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3ab3e43fc2f36990",
-   "impact": 5,
-   "line": "Global oil prices dropped by six percent to reach their lowest prices since August.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuRWg0NWZzcE5ERUV5UXVGbTRTdVZvYUhhVjVRaEhiVURYNTQ1eDhydVlOTWxKZVpfLThTN1lzekZzd3ozRUs3b1JTQUxWRDhMYlUxcUVBb2Rzdw?oc=5",
-   "norm": "oil prices plunge 6 to lowest levels since august",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producing and exploring companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Sharjah24"
-   ],
-   "title": "Oil prices plunge 6% to lowest levels since August - Sharjah24",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-12T13:10:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10705,6 +10611,92 @@
    "ts": "2026-12-15T00:48:27+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "bccab570ae17e432",
+   "impact": 4,
+   "line": "Trump and To Lam signed a major US-Vietnam trade deal with tariff cuts.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLXNZLVFxU2lJVTFxejkxYUpkaGtNY19aMXN4QWJxeWNIejV1a1BfeEEtNGctVGg3SDhOSnZxQl9DTjRONURid1hhaW1sRmZUQ2RjV0dKSzIzUXY3TGJNVDBYb0MtU3JYRFY1ZHFJbHhONzVMLXlDNlBKRDhHTlhlN2JoNzN5UDA4YkJGYVdYWVpTLVJNM3Z3WV91RXJ6T3dKNGd0Q1lnMTlRM3hEb1lzZWNoTjNXZDMtcS1LSlVmZHhTOEZlOHdBSUtKYzluTVFuQjBMVVhGWkpXaTM2Szg2bXBn?oc=5",
+   "norm": "trump and to lam sign gold standard us vietnam trade deal vowing tariff cuts and major purchases",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "Trump and To Lam sign \"gold standard\" US-Vietnam trade deal, vowing tariff cuts and major purchases - ANI News",
+   "topic": "US Vietnam trade deal",
+   "ts": "2026-12-15T00:52:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "36752e44c8a94137",
+   "impact": 6,
+   "line": "India has secured a trade deal with tariff gains on 30 billion dollars worth of exports.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnQ4X2IxODFzRHRyUTk5YzZYcXhtV25EaHBuUV9YaGpxMjFrWlZrRldSTnNITUNrTVpRTl9Xa0lGTUlWYkFFVVBTNWpZeVlreENoak1La3N1OUQ4dkc3Y3FjcGFkWXNKcnB4T3lnUmFrOGQxcFBkOVlPMFVNeWxkeUlEQ3dPVUVKQS1KNURsTndWdDFBRnFtTFJVd1l5a2xqU2pocHNvNjl2V01GU3FhSg?oc=5",
+   "norm": "trade deal done india secures tariff gains on 30 bn exports",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "Trade Deal done, India secures tariff gains on $30 bn exports - ANI News",
+   "topic": "India trade deal",
+   "ts": "2026-12-15T01:07:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "57782ec2b889ebd2",
+   "impact": 5,
+   "line": "India and the United States have signed a trade deal at the G20 summit.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPa2VTbFVJZEFLMTlyMXM4eHJybUlmTHE0WU90dk96Y1pMX1hyZWdNYjE2UFlCbGNvUklWNHVGS1kwaGNXYjRFbjR2U005NWFzOFZ6eVNmR0M5U25JVDJuQ3RnaTJrd2toZ3FmX3lkbDFIV1FuMmV1LW9kRl8wZlJ1cDBlUXNiVXI3Q1NmRzd0WUJ5R1BObUhvQXY4ZGdHekp4U3B6LUdaN2pkM1gyUG1kbGZ5ZnUzNHoyNVpLV1hSWXpibTlNUWRTQ0laakZud1RyV0tNenhSVXhwbjFNdUZKckcybk5NMjVaaFA5Q0pfems3M29VVWhBREs3LU83dzDSAYQCQVVfeXFMUFItSVc0SFJwQ3pMemhVLV9LTGg0YlFjalBsa0F3SWtjOUo2OWJGYlY1NGtUWmR2SG9BcTZCbzJJUFVUbVJZS2JPaGxycnZQRElUQXBta2V3VDZRTUo4UTY5TGg4ZTQxcjlMSDRqeWUxd2E1VFBCR2ZLcW5YSXlsZ2hGNXJfR2xzb3lhREVHYklQWURXVDBVaXlzMTN1ckJNOERQNkJ2bGxWYU1XaFN5ZHlkaXJGSWUyYkE2UjNKUXRDSXBjYldwLWdXd3pGeTlDaGdhYWY1NmlBcWoxTkpReFEwSGQ1R2tYZVA0OEI3b3NodUdDTHNqNlFnaFlISnlrMDBacVI?oc=5",
+   "norm": "india us sign trade deal on the sidelines of g20 weeks after washington offered discounted tariff rate what we know",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "India-US sign trade deal on the sidelines of G20, weeks after Washington offered discounted tariff rate | What we know - Livemint",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-15T00:42:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "64e16f2dc91b8562",
+   "impact": 4,
+   "line": "Brent crude oil prices held steady at US$84.78 on December 14 due to expectations of an oversupply in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpc2EySGt6Q1hkRWxCMmx3NU8xeHNNMXBvQnRya2hQczFxTXhxMlZMVzIyT0g3aW1XMkFRYkJMUlBTSjNwenliUTlqQnoyYmJQdnlHQVQwNDhtVHdwMkU4?oc=5",
+   "norm": "brent holds at us 84 78 on dec 14 on 2027 surplus outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude prices holding steady affect energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T00:31:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10725,7 +10717,7 @@
   "8770d6c3026de17f": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "c106bf35abe79074": 1,
+  "c106bf35abe79074": 2,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10883,21 +10875,6 @@
   }
  ],
  "seen": [
-  "ee87aab4a5ddbe7a",
-  "45a2591c6412c9ad",
-  "56626c34e138b6e8",
-  "72d8e5a6df05f672",
-  "906673b02d60de4c",
-  "7955e5d47ddb4d10",
-  "ff999b27e1f626bf",
-  "390df98e54465f19",
-  "f9f58d0257639523",
-  "9dfd8504c63842e3",
-  "69f67cab0c6c17e9",
-  "e5d425c4cf0f7c86",
-  "389be4775af951d5",
-  "262f9a5484addecc",
-  "0d51c05509090c6b",
   "ee56bd04441e86ea",
   "a448d2a94ae3f7db",
   "72f5c1a86cd91bba",
@@ -14882,6 +14859,21 @@
   "19d4e2e2b13dadd6",
   "f99e2c31bc810382",
   "31d2ca179c69b0d3",
-  "ea509e8d9f1dc7ed"
+  "ea509e8d9f1dc7ed",
+  "f0d6cae1c57f1866",
+  "abfa1a425f337ea0",
+  "fad5690757bbde41",
+  "e117d249274a193f",
+  "ad58e316e05cdd21",
+  "4143e89de0234d86",
+  "397cb43f3f384230",
+  "70dc4d2832db9fd3",
+  "462f320ca4a21223",
+  "93a0b3636de08bae",
+  "bccab570ae17e432",
+  "36752e44c8a94137",
+  "57782ec2b889ebd2",
+  "59ff866a8277ebe3",
+  "64e16f2dc91b8562"
  ]
 }
