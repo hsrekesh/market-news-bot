@@ -274,37 +274,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "a763a16ebec589db",
-   "impact": 5,
-   "line": "Petrol and diesel prices may drop soon because crude oil has become 5 percent cheaper.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2NrdGpUMk9xVWFQQzRKLVVNbkItU2JIa09ZSGZKUkVhNU5kVy1uQThDSVp5djJUbmVfaVIyOERQd0VQOU41akVfVjRFRHNHa1FZVk1RZF91YzRyWTd2bUtrMHIxTmltaHBxbU5JZThmQ2xxc0IwdThTY29FaHhWUVJoUHJBZkVTRlBqZVpSYzZCMzlrYUhMenNnWk1FS0ZRSFg1SDFveUpraGc?oc=5",
-   "norm": "likely fall in petrol and diesel prices soon as crude oil gets 5 percent cheaper",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce input and product values for energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper fuel can encourage vehicle usage and sales.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "www.utkalpost.com"
-   ],
-   "title": "Likely fall in Petrol and Diesel prices soon as crude oil gets 5 percent cheaper! - www.utkalpost.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-13T03:08:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "geopolitics",
    "id": "60eb9cfc87b4ce1f",
    "impact": 5,
@@ -10428,6 +10397,33 @@
    "ts": "2026-12-15T04:33:49+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "68e2194e17184bb2",
+   "impact": 4,
+   "line": "China's crude oil storage saw a sharp increase in November, though it might slow down later.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGpGVHBhbXh1TnZqQ2xyV2owckxfNUZyQk1XZm9WOUJfNktjd2l3QmpJd3d5LU1MZWJ0SFU4ZXo5enN4Vlh6cHpzQXJkRnhIblVmVUpDaUpvWl9IVGpnTmdwbmswRF9pSTFKSy16YWVXRE5mdS1GcnppZ1dOeFB6am9vWjRvd3FpcGxOaWVlVkY0X3hqNVFVNlZvYXJXSl9OeHVJWjR1TGFsNHJ2ZGt1aFVMdmQtZFZJZ3c?oc=5",
+   "norm": "commentary china s crude oil storage surged in november but may ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in Chinese crude storage impact global oil pricing trends and energy company margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Reuters",
+    "TradingView"
+   ],
+   "title": "COMMENTARY: China's crude oil storage surged in November, but may ease - Reuters",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T04:45:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10435,7 +10431,7 @@
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T02:30:59.432497+00:00",
- "last_risk_check": "2026-12-15T04:01:19.822811+00:00",
+ "last_risk_check": "2026-12-15T05:15:43.328022+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
@@ -10445,10 +10441,10 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "68e2194e17184bb2": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "9e08694fcc9a4a78": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "ee73408efaa7668b": 1
@@ -10621,39 +10617,13 @@
   {
    "score": 45,
    "ts": "2026-12-15T04:01:19.822811+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-15T05:15:43.328022+00:00"
   }
  ],
  "seen": [
-  "57cacd1336927165",
-  "544b16dc56514511",
-  "9aea4b3ecd5fe7f5",
-  "ad2a57b1b9c9f4b6",
-  "6161ca182bc9cf5e",
-  "23d426a800b2082d",
-  "5072ad8568f471bc",
-  "29cde1f0b68a382d",
-  "229d24676dbca4b4",
-  "15cf755bac97bcd4",
-  "bf4042ed523e1e07",
-  "4664c69d4bc109bd",
-  "98ea310e8da05cb4",
-  "751daa6018863be9",
-  "13eda4187126003d",
-  "06ab67496761910a",
-  "9ed3f18b88bac829",
-  "fd5da769df3e6635",
-  "7b148eea08030d23",
-  "177c75b62fb3a7a0",
-  "bd9960520a82c500",
-  "e73736612344b9c4",
-  "bd77b9fb5dabcbe9",
-  "2b14ef572a1d07fe",
-  "e3b8003192e297c2",
-  "a1ee9a5732148b4d",
-  "6c2126ae4b532741",
-  "a39ecb7148e68c59",
-  "78432871644a9ade",
-  "26fc1c7a3b13bfc3",
   "7abacedeaf1f09a1",
   "559a3e9a06d4141b",
   "7635a1a277b5d6e8",
@@ -14623,6 +14593,36 @@
   "4f9e89acb87ad431",
   "9597e24b21df3ceb",
   "c2c7433eb5f0b31e",
-  "fc2de62eec420759"
+  "fc2de62eec420759",
+  "fb82aafdd349918b",
+  "3df8cceaa421b189",
+  "c2c7bfaa00f8c7c5",
+  "3e9f4f75b6370800",
+  "95590db9bbf6385e",
+  "99f86b322465d861",
+  "ee7b3e46a7d9b803",
+  "531fb714dc60ade8",
+  "57c416babc63c8cd",
+  "c234e2db6fb3ac7b",
+  "feb58eaf047f2227",
+  "231d9625bc22873f",
+  "872e55ee19d12681",
+  "638351529a87a8df",
+  "6ee062824f3b5ffa",
+  "6b8b129047a8621d",
+  "a86e9b9821ff36ca",
+  "4dec85678317424d",
+  "c3079cd2876222da",
+  "d4f1831882591fb2",
+  "c4af3ac71a811bd5",
+  "3d0d3333857a8a62",
+  "ca4d44b3dde9db5d",
+  "5d4c6750569b1982",
+  "d7a58942b77decd1",
+  "64fcef1e27cbc334",
+  "1c29eac6ae9f6a46",
+  "3b9d8ece33be3568",
+  "68e2194e17184bb2",
+  "e990efff541a2438"
  ]
 }
