@@ -509,87 +509,29 @@
    "ts": "2026-12-15T01:15:42.793186+00:00",
    "verdict": "positive",
    "why": "Trade agreements between India and the United States can influence export businesses and international economic ties."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGZpeG5oTF8xYTZ3ZEpYNjJlTFlhLWlnMFhsRXE3WVFSa0JhVmd2eFlmNGdSR0ptM3UyYnVMelI4NGpnWmZTaFJXYmQ5YzR1WFJSR2t1SjNzM3ZzWERJVUhySnR5N25EbXJCbGRtQm9hdDVPQnpyRjVNc0gzd3JwZHNoeXhXZklEWXNnMG5DdUpFcjV3XzVvNDdhTUQzdUhEWUZlTFAzR1pCaDBkd3NoQzY1M3VBMEnSAbwBQVVfeXFMT1hWQzFNZGwtTzNreU1uTDRYS1NPVGd4UU1MNFlteHM3bC1jTHZQbHVQY3hUa1Vod0xpOC1RNGJsaEc2b2M5b2Ntaklod1NCWFBZZlNUZWdTTktxcDVmVHNRWXRYUldKUGt0SHZuMUh1N0FXQ09feGdfdjJDUmctVTl1WHJNRUtTS2l5Vy1Kbm0wU3A1ZjR4SzJNa3N1dlJ4MExfNF9vRXJDWjBfYjdVVnYtaGU5Zjh2SkhnLVU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Global crude oil prices remained steady near a four-month low with Brent crude trading close to $85 per barrel.",
+   "ts": "2026-12-15T01:31:03.283296+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs for oil-importing nations like India, supporting economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVgyd3gzSkVobVlPT1pfTXRLWEFzOW5nbDk3dlVMdXJPWEgxdGg4ZEZrWWE1ZE16S2FPWTRhUlp4eWZpdlJVUUptRlN0QjVlb3U3Z2FFNmEtbF9TSHVtRVI3Ym50aXhTOGVOemZ1cHI0MVZsMkhONDJJdmk5Ymt0OEJoUXZmNXpYbUpYeDRBdk1TQWstYWVuWnVjYmNHUldiMDBwTUlKYmZsS2VJZ0ZCYmlFQ3FQaHRmZ1FrTQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices rose because of worries about tensions between the United States and Iran.",
+   "ts": "2026-12-15T01:31:03.283296+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices can push up inflation and hurt company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "48afbdc79d82de41",
-   "impact": 3,
-   "line": "Indian stock indices Sensex and Nifty ended slightly higher as investors waited for the US Federal Reserve's policy decision.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjFoeDhsQjlqSU1vV3E4bFlSalhoVWJvLThWRnF3c2NBZ1doTXpETGhvc0FRQnZ0S0YwMlVyMkdHcFpKSVhodnNDOHc5OW5TWi1tS2l1SEFzcE4zSXAtRkxtNjAxZDNBS1Q1SThpSXJjd183dWwtTkJYNXU1VDJvVXctN3hPTnNlSFRlbXZBSUR1WXN6MmVkUzVzY0tCN1RTLXRTSEN1aUxvZlVqWkNnWlFrN3JVeDlv?oc=5",
-   "norm": "sensex nifty end marginally higher as investors await fed policy decision",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "BW Businessworld"
-   ],
-   "title": "Sensex, Nifty End Marginally Higher As Investors Await Fed Policy Decision - BW Businessworld",
-   "topic": "Fed Policy Decision",
-   "ts": "2026-12-12T14:24:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "930f25e13ae47844",
-   "impact": 5,
-   "line": "Global crude oil prices dropped below 85 dollars per barrel, reaching their lowest level since August.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVlydndMODQ2UTRnN2VFMzFnSnVqUWNOZXdMWUd2ZEJrVUZWOGE0VlM3bVB4Y29VNE4zOVdUQWxGZnpnQ1lvX0J2dmhHTFpkMng0RnpZb3FqWXhLaEpaTVZDc0V2LWtjY2g5eWxaVFJhWGs4bE9GbmNNNmN3YlV2OEpxRm5TaDV4bFZ2Ylc3aHU?oc=5",
-   "norm": "brent crude falls below 85 hits august low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and producing companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper oil lowers overall economic costs and can boost sentiment for vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Inshorts"
-   ],
-   "title": "Brent crude falls below $85, hits August low - Inshorts",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-12T12:52:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "3044791f9305a9cc",
-   "impact": 7,
-   "line": "The US central bank's tough stance on interest rates has raised global risks, with SBI predicting the rupee could fall to 90-92.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmdpNVBUQ2ZJNTdQbUR3cmdtX0ZiYnFNTGtWNXJpZVc2RmJjRnRqajNBTzc2OFhRVUZ6QlpNbWU5UERJWGNua0I2dzd4TFZmVjNfZFJkNUU5QU05OERnX2VhRnVYYlZ0cVE3NEk3dlVLbXJfa1QzUE42UUo0amo0TWpuVGxYNmQ2VnpxRnhHX1h6OWtKVXdwM1FOa1FwUkp4amd1NE96dWVSR1YwN2JHNWU1UUdtTWtwQWlvUjhCclRTOHNXQWVkOdIByAFBVV95cUxNMmdpNVBUQ2ZJNTdQbUR3cmdtX0ZiYnFNTGtWNXJpZVc2RmJjRnRqajNBTzc2OFhRVUZ6QlpNbWU5UERJWGNua0I2dzd4TFZmVjNfZFJkNUU5QU05OERnX2VhRnVYYlZ0cVE3NEk3dlVLbXJfa1QzUE42UUo0amo0TWpuVGxYNmQ2VnpxRnhHX1h6OWtKVXdwM1FOa1FwUkp4amd1NE96dWVSR1YwN2JHNWU1UUdtTWtwQWlvUjhCclRTOHNXQWVkOQ?oc=5",
-   "norm": "us feds hawkish stance raises global risks sbi sees rupee at 90 92 rbi rate pause through fy27",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "An expected RBI rate pause through FY27 influences lending and deposit rates.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Daily Excelsior",
-    "Moneycontrol.com"
-   ],
-   "title": "US Feds hawkish stance raises global risks; SBI sees rupee at 90-92, RBI rate pause through FY27 - Daily Excelsior",
-   "topic": "Rupee and interest rates",
-   "ts": "2026-12-12T12:06:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10697,6 +10639,84 @@
    "ts": "2026-12-15T00:31:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "47a7d2920b32f230",
+   "impact": 5,
+   "line": "Global crude oil prices remained steady near a four-month low with Brent crude trading close to $85 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGZpeG5oTF8xYTZ3ZEpYNjJlTFlhLWlnMFhsRXE3WVFSa0JhVmd2eFlmNGdSR0ptM3UyYnVMelI4NGpnWmZTaFJXYmQ5YzR1WFJSR2t1SjNzM3ZzWERJVUhySnR5N25EbXJCbGRtQm9hdDVPQnpyRjVNc0gzd3JwZHNoeXhXZklEWXNnMG5DdUpFcjV3XzVvNDdhTUQzdUhEWUZlTFAzR1pCaDBkd3NoQzY1M3VBMEnSAbwBQVVfeXFMT1hWQzFNZGwtTzNreU1uTDRYS1NPVGd4UU1MNFlteHM3bC1jTHZQbHVQY3hUa1Vod0xpOC1RNGJsaEc2b2M5b2Ntaklod1NCWFBZZlNUZWdTTktxcDVmVHNRWXRYUldKUGt0SHZuMUh1N0FXQ09feGdfdjJDUmctVTl1WHJNRUtTS2l5Vy1Kbm0wU3A1ZjR4SzJNa3N1dlJ4MExfNF9vRXJDWjBfYjdVVnYtaGU5Zjh2SkhnLVU?oc=5",
+   "norm": "oil remains steady at four month low mark brent near 85",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady lower crude prices affect oil companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Oil remains steady at four-month low mark; Brent near $85 - CNBC TV18",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-15T00:55:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c106bf35abe79074",
+   "impact": 4,
+   "line": "Analysts are skeptical about a potential deal for the U.S. to ship crude oil to China for refining.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQmNmdWg3alcxa0VsVzJaTlVORGJkZHA0Z1R5RnZSNFZhZHN4YTVNTnVtS19HUV83MzdzWHd5MThuQjc2dUttd1lWa2NKVEZlNTEyckx5NXE5UXdqUU9xak5DalY3YldoSEZTNkI3MTNHV0xnS0lpaWQyYnpsRFEyLXlvZzh2SmxDUXJpeTdWNkNlZmRsWGdyZUZXdU8xVy1iSVdyNUxETlhuSkRaeVBHOVpJZ05ES3g1Z1dhTHNIcTVBcmh2UE14enNaX3AyTXRYU0VpdXc3UDJJeG5GeVE?oc=5",
+   "norm": "analysts skeptical as trump seeks deal to ship u s crude oil to china for refining",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Potential changes in global oil shipments and refining can create uncertainty for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T00:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8d1557240c2f15ff",
+   "impact": 5,
+   "line": "Crude oil prices rose because of worries about tensions between the United States and Iran.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVgyd3gzSkVobVlPT1pfTXRLWEFzOW5nbDk3dlVMdXJPWEgxdGg4ZEZrWWE1ZE16S2FPWTRhUlp4eWZpdlJVUUptRlN0QjVlb3U3Z2FFNmEtbF9TSHVtRVI3Ym50aXhTOGVOemZ1cHI0MVZsMkhONDJJdmk5Ymt0OEJoUXZmNXpYbUpYeDRBdk1TQWstYWVuWnVjYmNHUldiMDBwTUlKYmZsS2VJZ0ZCYmlFQ3FQaHRmZ1FrTQ?oc=5",
+   "norm": "crude oil advances as geopolitical risk premium returns amid possible u s iran re escalation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Advances As Geopolitical Risk Premium Returns Amid Possible U.S.-Iran Re-escalation - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-14T19:37:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10704,7 +10724,7 @@
  "initialized": true,
  "last_brief": "2026-12-14",
  "last_digest": "2026-12-14T15:01:18.633043+00:00",
- "last_risk_check": "2026-12-15T00:31:03.001129+00:00",
+ "last_risk_check": "2026-12-15T01:31:03.283296+00:00",
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
@@ -10715,9 +10735,9 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "914883423d307277": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
-  "c106bf35abe79074": 2,
   "ee73408efaa7668b": 1
  },
  "risk_history": [
@@ -10872,25 +10892,13 @@
   {
    "score": 48,
    "ts": "2026-12-15T00:31:03.001129+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-15T01:31:03.283296+00:00"
   }
  ],
  "seen": [
-  "ee56bd04441e86ea",
-  "a448d2a94ae3f7db",
-  "72f5c1a86cd91bba",
-  "a43714f0e9caa818",
-  "c856b1def78ada4a",
-  "72f303c7bbbed9e3",
-  "34b74df8d171b35e",
-  "f267d8d53993249c",
-  "7fd4c76ddd03ac56",
-  "8e020dc73b38d20b",
-  "f0bacc89e3b3b342",
-  "c464b2ca16a5b99d",
-  "2906c5b0fbcb0313",
-  "1b507f1e7a356cdb",
-  "baf2b9fec9e6d1b7",
-  "289dab612c63890c",
   "9294640e1d724b21",
   "21350c11857a0e78",
   "8f6fe12d240adde2",
@@ -14874,6 +14882,22 @@
   "36752e44c8a94137",
   "57782ec2b889ebd2",
   "59ff866a8277ebe3",
-  "64e16f2dc91b8562"
+  "64e16f2dc91b8562",
+  "751b5d365337ba68",
+  "2f964e7c248dd8ac",
+  "ac705a5a0e7cccc0",
+  "5aec9e2e914ac7f4",
+  "674f7c22ab85e80c",
+  "97f5a5cbdb5b0ead",
+  "eaaaf18d5079da56",
+  "0acd7946acab784d",
+  "860d7d580c4e7828",
+  "c6a3bdcdba06feca",
+  "b2b832f47ed3663f",
+  "d35d82ea2d9a2257",
+  "bdad3b1367b90cba",
+  "47a7d2920b32f230",
+  "c106bf35abe79074",
+  "8d1557240c2f15ff"
  ]
 }
