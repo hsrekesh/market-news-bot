@@ -239,60 +239,19 @@
    "ts": "2026-12-15T04:15:42.513137+00:00",
    "verdict": "positive",
    "why": "Markets care because a trade deal with a major global economy removes trade friction and boosts business prospects for exporting companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXRUQ2NiUVlpbkRXcTdCUWhtQlBDMVdLRmVHQWVPOFhwN2s3cmhLSndjS2d3cDN0dGhTMEdxS2NLb3J0UmJEd056clVuM2VoT0x0MmduNnM1NC13am1SLTZmSXJreXdpOVJjeWYtVnQyUS1UTXFkdV9MSUxqOUEyNnNEX1FGcVVtOUJKLW1oV2doRzZ4UjdMYXZIOEgwQ3IzV1dlYXRNVUhFQUNLdlZNZFFzeWpEWkpHcXJual9aZ01sektkVUp5WHk1VUhwZnM?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices rose because of worries about Houthi attacks on Saudi Arabia.",
+   "ts": "2026-12-15T04:31:00.074435+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, and rising crude prices can increase inflation and put pressure on the country's trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "3e26611756d14557",
-   "impact": 4,
-   "line": "Canada has sealed a trade deal with India after reaching out to China and facing tariff threats from Trump.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDB1cnhwZVlGM21GeVhKWGY0RmZmeUY5SGpRQkoyNTdicUV4NzNDVjhCUk0xZGpMV3ZlZzl2eE9HZ015YzBhVllCOHR1aDU2QlRrVmc2QnBpSWV6V2dGMUFlNGw5RkRqMmRfYV9iS09OXzZ1d3A5Zkg3TzZQY2ZnYnh1aUdQLVlTeHk3RGNmLUUwNENQcUEzb0tkSk9fZThqVlpTNE84OXJ6b2g0SUdkVXdmMDYwR0R5eElaSmwzMkJEMlFpeGNGazhVWVlCaHM1ZlI2WWZKYlRVT0FTTXRRdENOQXVqMEplQlNoVQ?oc=5",
-   "norm": "canada seals india trade deal after china outreach as trump tariff threat looms",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "South China Morning Post"
-   ],
-   "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",
-   "topic": "Canada India trade deal",
-   "ts": "2026-12-13T01:53:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "42c65c4af62d5cfa",
-   "impact": 5,
-   "line": "Brent and WTI crude oil prices experienced their biggest one-day drop since November 4.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50S1dCZkI5c2VSUTlWZUxvNlRoaEoyR3pZQXNxb3BsamF6WkUzRDdHU2RKZ0Nwc1E5emRMZU54Q19SY0dGbHRiSFBadWUyZnR2SXhLNEhRcEwyZw?oc=5",
-   "norm": "brent wti crude head for biggest one day drop since nov 4",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can support vehicle demand and lower operating expenses.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "Brent, WTI Crude Head for Biggest One-Day Drop Since Nov. 4 - www.tokenpost.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-13T01:41:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10390,6 +10349,63 @@
    "ts": "2026-12-15T03:46:30+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "459df8678bf55993",
+   "impact": 5,
+   "line": "Crude oil prices rose because of worries about Houthi attacks on Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXRUQ2NiUVlpbkRXcTdCUWhtQlBDMVdLRmVHQWVPOFhwN2s3cmhLSndjS2d3cDN0dGhTMEdxS2NLb3J0UmJEd056clVuM2VoT0x0MmduNnM1NC13am1SLTZmSXJreXdpOVJjeWYtVnQyUS1UTXFkdV9MSUxqOUEyNnNEX1FGcVVtOUJKLW1oV2doRzZ4UjdMYXZIOEgwQ3IzV1dlYXRNVUhFQUNLdlZNZFFzeWpEWkpHcXJual9aZ01sektkVUp5WHk1VUhwZnM?oc=5",
+   "norm": "crude oil prices rise amid concerns over further houthi attacks on saudi arabia by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil exploration and energy companies react to rising crude oil prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can impact vehicle demand and operational expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Prices Rise Amid Concerns Over Further Houthi Attacks On Saudi Arabia By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T04:16:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "027f04c2cecd1727",
+   "impact": 3,
+   "line": "A list of stock trading recommendations and a sharp fall in gold prices were reported.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUZfeXFXbzFNc3N5cFBIbld4c1gtYkZoMW1WRW5rR1BJV0t2LWtXWDBIUmJzeE5lcm5yaG1DOHlfMWgtaHgwRUV2UnZiam1LbW04bWtWb2lmdmJPTlo3RFowX3hOTk10LVNxZTlDSkpmSGdqTmZ6b2VuTzZaTGZHR21qeTJtQTRPU2tPdk1LbmpNa3JES3dYSklMNUIybWszQWZLSHFzbGJyaGZJMFp0cUpwQ2psZFZwemxLUlZhM3puYUZRQk1Cd25lOHhoaWRyTzMwMTEzbV9HVnU1aG1TRlJR?oc=5",
+   "norm": "stock of the day buy bharat forge futures sl 1890 tgt 1930 1950 1975 buy samvardhan motherson futures sl 165 tgt 169 171 174 buy srf futures sl 2605 tgt 2660 2685 2710 buy welspun living cash sl 282 tgt 287 290 293 buy gokaldas cash sl 908 tgt 940 950 965 buy hdfc bank futures sl 865 tgt 883 890 898 fiis favourite stock buy bajaj finance futures sl 1090 tgt 1114 1125 1135 another fiis favourite stock sell muthoot fin futures sl 2505 tgt 2450 2425 2400 sharp fall in gold prices stockoftheday bharatforge motherson srf welspunliving",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "HDFC Bank and Bajaj Finance are highlighted as favorite stocks for investment.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Facebook"
+   ],
+   "title": "STOCK OF THE DAY Buy Bharat Forge Futures: SL 1890 Tgt 1930, 1950, 1975 Buy Samvardhan Motherson Futures: SL 165 Tgt 169, 171, 174 Buy SRF Futures: SL 2605 Tgt 2660, 2685, 2710 Buy Welspun Living (Cash): SL 282 Tgt 287, 290, 293 Buy Gokaldas (Cash): SL 908 Tgt 940, 950, 965 Buy HDFC Bank Futures: SL 865 Tgt 883, 890, 898 FIIs favourite stock Buy Bajaj Finance Futures: SL 1090 Tgt 1114, 1125, 1135 Another FIIs favourite stock Sell Muthoot Fin Futures: SL 2505 Tgt 2450, 2425, 2400 Sharp fall in gold prices #StockOfTheDay #BharatForge #Motherson #SRF #WelspunLiving - Facebook",
+   "topic": "Stock Market Trading Tips",
+   "ts": "2026-12-15T04:12:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10401,6 +10417,7 @@
  "last_wrap": "2026-12-14",
  "retries": {
   "19f5f102ecbaf4ab": 1,
+  "1c5f383ff327e74a": 1,
   "1d4fb4ccd613357e": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10584,57 +10601,6 @@
   }
  ],
  "seen": [
-  "162d2da383f713b5",
-  "4d01323d7349e5ca",
-  "081348b50c859464",
-  "5cfaec407e3355af",
-  "ae80f38ccd905289",
-  "712875b3bbfc53d8",
-  "88213f1484fe91b8",
-  "a31109ed77fad0ae",
-  "22dca36a8ac18c65",
-  "a9707ac531029db2",
-  "d7154e2302cf4dc8",
-  "d4aed45c91f7697b",
-  "c33f70da7f8e9f85",
-  "8d155edabb1bc492",
-  "ed62682cefe6461a",
-  "2b8cdfeed7d5ab3b",
-  "6207224893506f48",
-  "283fc6dc7c8ca384",
-  "6e7b63f2e893e855",
-  "f2ce19e91f59308a",
-  "8ff65acb285432a5",
-  "2c35e56e80dcca2d",
-  "a55bc09dc880ad02",
-  "b8c14d227a962f34",
-  "0e02e992231797be",
-  "7473284085a3d19e",
-  "8b3f104b3e0695ff",
-  "f0f21c130d0c1c0b",
-  "530a3af06b2a52a3",
-  "209d0f868d37f0a1",
-  "902f69fb7a463f96",
-  "71d957344213bda0",
-  "f560619fedc160b5",
-  "e7f086a35300aac6",
-  "c786a7dc8febd3b5",
-  "ba554f000337c66e",
-  "21d147b20279e3e9",
-  "05b3db204de024e1",
-  "2b0ca68433d6aeb3",
-  "ae990d5124fdcd2a",
-  "bc7f17d4336cd10e",
-  "49ceaa6b39762d18",
-  "210c3887f38c4bd7",
-  "b6b9a8676418eca7",
-  "57caf4158cdd4f2b",
-  "985d321c5c4c1502",
-  "f106474906626b3d",
-  "3fb7cc26eb702b57",
-  "cd1db8dbeae031c6",
-  "636a58e695b1fc6b",
-  "8381f48b7ad1086a",
   "1b54a02c74488a8d",
   "a4970d9d3ef07616",
   "fdeb0393f4ca41e2",
@@ -14583,6 +14549,57 @@
   "ce2a3ed31423d8ea",
   "84fb98e47d73b800",
   "477bcbd2862649ee",
-  "a46020752eb5b8e5"
+  "a46020752eb5b8e5",
+  "59146191596d4aee",
+  "4897fa98dedcaa5e",
+  "83b16a56d1117c36",
+  "90912a7c1322896c",
+  "20288452bf305cfa",
+  "6d8618051f8315e6",
+  "a7cbc707dda09f4b",
+  "d3147072cf106dcb",
+  "e11a52c55919f125",
+  "12b744883f61e364",
+  "242f99f2bb5b692e",
+  "60ba00c3d017e33b",
+  "5ce07bf9a219d05a",
+  "1c17dde041780f2d",
+  "f5dc3a9e8a44f871",
+  "0b0c764e961f2410",
+  "139071db53c102bd",
+  "b510b27d6e1dc988",
+  "9cb219d3c0b5d640",
+  "a0ceec46621ceef2",
+  "2ba34bc2aa0dc4dd",
+  "49473d571aec9a0b",
+  "24c83a24cb46c3e1",
+  "ad19686d0c582be4",
+  "6cffcd089f8c2d5b",
+  "18b901f96a8a2e92",
+  "02d272a5da6db0a9",
+  "f9213f78a3ef1265",
+  "ccd8910922b6764a",
+  "037e39e295831860",
+  "9a86b1549a76fd4c",
+  "db7fbf1a965448ca",
+  "19f488497e085d2d",
+  "314874a6c0c47aca",
+  "c289025741f206c5",
+  "66927af8af30f075",
+  "4155a7ed7570d674",
+  "daa6d4aae05621e3",
+  "6d5df10173d9cd4d",
+  "9effb5ea7f2e0030",
+  "22473b4f8a0507f2",
+  "b288ac17b2e8ca7d",
+  "a7416c48dbe9cb44",
+  "32e98c562e4c6408",
+  "98fdc78a77753a76",
+  "99e073aac4c9280c",
+  "78dc7063142c6113",
+  "ea0055d5fe0785f6",
+  "2b534d823786cc17",
+  "459df8678bf55993",
+  "027f04c2cecd1727"
  ]
 }
