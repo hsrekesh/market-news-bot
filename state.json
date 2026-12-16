@@ -69,87 +69,19 @@
    "ts": "2026-12-16T04:45:44.086489+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices reduce import costs for energy-dependent countries like India, easing pressure on inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "Indian stock markets fell as rising oil prices worried investors.",
+   "ts": "2026-12-16T05:15:41.580138+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for the country and businesses, which can lower company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3eabc01bfa411bf2",
-   "impact": 4,
-   "line": "An India-Canada trade deal is planned to reduce tariffs for clothing and car part exporters.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVdiWkI3TzE4bW8xNkpDV3JBSFdhMl8tZEpwU0N5MzFJWlBDME03N3k5UVI5Q3oxLXZyWjRXcXEtdGhVNzQycDRsbG9JUl84LWtQLUFmeXg3ZDFpRkxBR1l1ZHI5SVZ5azl2dnBGdDNFQUhUUnlldlBNREhWaThSYmpraTF6X19hQkZsUlZMcUdUSnc0MHFCaExydnZQRUR0NGNjS0JPZ2tNWHliTV9XcURTQld5eHlWY1E?oc=5",
-   "norm": "india canada trade deal puts apparel and auto parts exporters in line for tariff cuts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Tariff cuts on auto parts could boost export business for car part makers.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Maritime Gateway"
-   ],
-   "title": "India–Canada trade deal puts apparel and auto parts exporters in line for tariff cuts - Maritime Gateway",
-   "topic": "India Canada trade",
-   "ts": "2026-12-14T00:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1e3804a86f5960c5",
-   "impact": 4,
-   "line": "Brent crude oil prices recovered from a four-month low due to concerns over supply risks from Saudi Arabia.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGYwWXJ5TTAtR2VmM3V2ZUlpM3JPQll0RkFuYTVPeGxLUXg3Vm5kd2s2NVJYYW42U0hObzFfdkFVRUhhN0hTMHp0a2F1SXNZRDJZMHNmODd5Q05QTTFnYnVGX0dKem4wdWwwVGZIZnNXeHZNZHFkTVU5SUJtYzl6VXp0OXVXQWtBTkhYeVZKdmlCOHVkMzZkODBLT0Y?oc=5",
-   "norm": "brent rebounds from four month low as traders assess saudi supply risk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price rebounds directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "Brent rebounds from four-month low as traders assess Saudi supply risk - Goa Chronicle",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T04:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a5bbfb8e84761c3c",
-   "impact": 5,
-   "line": "The Reserve Bank of India lent 47,797 crore rupees to banks for 14 days at a 6.02 percent average rate.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64191",
-   "norm": "result of the 14 day variable rate repo vrr auction held on december 14 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks secured short-term funds to manage their liquidity requirements.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 14, 2026",
-   "topic": "RBI liquidity auction",
-   "ts": "2026-12-14T05:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9878,7 +9810,8 @@
     "Reuters",
     "TradingView",
     "Investify",
-    "Business Recorder"
+    "Business Recorder",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Indian shares likely to open subdued; lower crude oil prices to support - Reuters",
    "topic": "Indian market opening",
@@ -10116,7 +10049,8 @@
    ],
    "sentiment": 3,
    "sources": [
-    "FlipItMoney"
+    "FlipItMoney",
+    "TradingView"
    ],
    "title": "Rupee rises to 91.96 vs dollar on FPI inflows, US trade deal optimism - FlipItMoney",
    "topic": "Rupee exchange rate",
@@ -10180,6 +10114,84 @@
    "ts": "2026-12-16T00:35:09+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2205cce68f992faf",
+   "impact": 4,
+   "line": "The Reserve Bank of India lent Rs 1,83,708 crore to banks through a 14-day auction.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+   "norm": "result of the 14 day variable rate repo vrr auction held on december 16 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks borrowed short-term funds from the central bank to manage liquidity needs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
+   "topic": "RBI liquidity auction",
+   "ts": "2026-12-16T05:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ead652f51bc39931",
+   "impact": 3,
+   "line": "Brent crude oil prices recorded cautious gains.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1piTHNQenlhSGtGN1l4UmVvOWw1NTN4NW0xX0ZEM2xJQS1XOGFNTU0wRC11cjhmQ1FHekx5WU1XYS0xSEFNTFN4VktKRjg3WTdDNFIzT2U4MzhxamFDSzJYUlBmajVEaXNDb2N4OW90S2R6aWRJUzMzd1BTY2dTWUE5MTZlRUUyeXpnTlFFRERuS0FIRTN5TWg5czNFTFVrQlVvT1AwN3ZZSFY4eVFvcWFOdTQtTEp4aS1IbWd5QW9wT1FQOWNSektKUEUxYUlXT3RNV0dXeU9LRWhtemZ4cQ?oc=5",
+   "norm": "brent crude oil price records cautious gains analysis 16 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Cautious gains in Brent crude oil prices affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Brent Crude Oil Price Records Cautious Gains – Analysis –16-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T03:16:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "379e89f036d2474d",
+   "impact": 5,
+   "line": "Indian stock markets fell as rising oil prices worried investors.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5",
+   "norm": "sensex nifty extend losses as rising oil prices weigh on investor sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising oil prices weigh on overall market sentiment and company costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment - INDIA New England News",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-16T03:30:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10194,7 +10206,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2205cce68f992faf": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10460,20 +10471,6 @@
   }
  ],
  "seen": [
-  "83e192e4fdccb21a",
-  "c3a37129f2dcc07d",
-  "494f5c6b767cc99b",
-  "c76ccbd9e29f4268",
-  "1f8e72f72c2fb7f6",
-  "90ab363641bf679e",
-  "fb0076686f061087",
-  "54e67fd5e40892af",
-  "7c08ccbf62d91aca",
-  "300d2c2f99ef7e27",
-  "85acf2a112bb9aeb",
-  "a25f9759ea8808d4",
-  "a2ec982296d18604",
-  "a8a821150b8a2a47",
   "44a236d401c4f2af",
   "59f31f916d49246d",
   "a3ec18d1d434d8ac",
@@ -14459,6 +14456,20 @@
   "c91f5bc7281724d0",
   "e074efcf80faf989",
   "fb96930c60d11d26",
-  "90e520f98e345bc1"
+  "90e520f98e345bc1",
+  "a3ff4f9ec6c4c98f",
+  "3c42a17382cfd60e",
+  "111c7bf942228b09",
+  "97166c92e033258f",
+  "c5f582da28534240",
+  "78d6731926095015",
+  "5e0bcc0b9706f4cb",
+  "a3d3c9bd10d9f811",
+  "01fb12728ba46299",
+  "2205cce68f992faf",
+  "ead652f51bc39931",
+  "d7b318681cde13ad",
+  "379e89f036d2474d",
+  "c786d72bf84a4d62"
  ]
 }
