@@ -69,35 +69,19 @@
    "ts": "2026-12-16T10:15:44.014582+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence import costs, inflation, and corporate margins in India. Lower oil prices generally help the broader economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUmRrQlNMa3hJTHF5UUJFV2hFSWsyaVBCWGljTWM4WGtka01vdTJqM21kazNGTzh5TmkyYXRLM3I0WGdfRFk4eFc5TGRUQUdNRnpvM09hSnNJT005U055RTNKdUdpVnBXNzNjbEd4WnZNSVlIdWdKOFFYdUZ1NVNCczVZSl9kc0c2MXZYSVZVVDliN0hTMllkRnVNMFpId0JlTkFwYnU4SnZJVUxVNmFNREdCZDd4S25ORExnVTIwTzZmQTd5Q3ZJbWRpME5EQW9mUzZYSWQ5MjZySENkUFczcmNabi1ZQTNYZVdfRWdBWEV4aHhqWFZuYXQwVzdXcUc3NnFrUkdtdw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Major banks have increased fixed deposit interest rates following a key interest rate hike by the Reserve Bank of India.",
+   "ts": "2026-12-16T10:31:01.144300+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and banks care because higher interest rates alter how people save and borrow money, directly affecting bank margins and liquidity."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cee4fb716113e486",
-   "impact": 5,
-   "line": "Brent oil supply surplus is weighing on prices.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVlmSDB5RFpWdFR4dnpUaXJlUTQ2a1VRb1RwckpxanUydGp1Rmw5aDN4M04yRG5mY3o1Zk9wSnI1SjJJZjF4RUJsdGVwTjk0QmNJMEFnU3J3RTd4dllISkRTb1M1RFROWUptOEFUZ3RVYXN4alRFN3VhcVl3U1Jnb3FNLWdSZlNNajRaejVmd0p5Vl9SM0R4Mnh0SDByeXM0Q3lpQWtFdlF0M01sNkRyMFVwNDRlZThfWXZ1ZklBVTcxLWI3UXVabnloUUgtREljLTMzUEREb01OQ0k?oc=5",
-   "norm": "brent supply surplus weighs on prices forecast as of 14 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Supply surplus puts downward pressure on oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "LiteFinance"
-   ],
-   "title": "Brent Supply Surplus Weighs on Prices. Forecast as of 14.12.2026 - LiteFinance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T10:22:23+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9866,7 +9850,8 @@
     "TradingView",
     "Business Standard",
     "Traders Union",
-    "tennews.in"
+    "tennews.in",
+    "CNBC TV18"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -10236,6 +10221,32 @@
    "ts": "2026-12-16T09:36:42+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "6a67721401d1e1c3",
+   "impact": 6,
+   "line": "Major banks have increased fixed deposit interest rates following a key interest rate hike by the Reserve Bank of India.",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUmRrQlNMa3hJTHF5UUJFV2hFSWsyaVBCWGljTWM4WGtka01vdTJqM21kazNGTzh5TmkyYXRLM3I0WGdfRFk4eFc5TGRUQUdNRnpvM09hSnNJT005U055RTNKdUdpVnBXNzNjbEd4WnZNSVlIdWdKOFFYdUZ1NVNCczVZSl9kc0c2MXZYSVZVVDliN0hTMllkRnVNMFpId0JlTkFwYnU4SnZJVUxVNmFNREdCZDd4S25ORExnVTIwTzZmQTd5Q3ZJbWRpME5EQW9mUzZYSWQ5MjZySENkUFczcmNabi1ZQTNYZVdfRWdBWEV4aHhqWFZuYXQwVzdXcUc3NnFrUkdtdw?oc=5",
+   "norm": "fd rates rise after rbi repo rate hike sbi hdfc bank au sfb bob revise rates should you lock in",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher deposit rates mean higher costs to raise funds, but also higher yields on lending.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "FD rates rise after RBI repo rate hike: SBI, HDFC Bank, AU SFB, BoB revise rates; should you lock in? - Business Today",
+   "topic": "FD rates rise",
+   "ts": "2026-12-16T09:34:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10256,7 +10267,6 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6a67721401d1e1c3": 1,
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -10267,8 +10277,10 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 1,
+  "c6c5bf560e784286": 1,
   "d5a74427ca9602e0": 2,
   "d944fd0e3cc346c0": 1,
+  "dc3a6501e2eda4dd": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10535,25 +10547,6 @@
   }
  ],
  "seen": [
-  "80bb5fc6e01eb8af",
-  "3075e40b3dc2c78d",
-  "a76502c2afb708d3",
-  "65c753d1d38d9d27",
-  "8a755731e0ea6d54",
-  "3dc9750ccca723d5",
-  "6a1d689edfa2f3eb",
-  "d73017bb90096f8b",
-  "e70c173b91621fe0",
-  "53a9c315f6845b95",
-  "a7fd39d0b5680209",
-  "ff95bd40472af0d2",
-  "02d21325b6e98c00",
-  "d4f132d670785d6a",
-  "abcaa208aaa53c44",
-  "ec9fceb0e1b67801",
-  "4261ded72aef5382",
-  "1aa5caa0c3db31e8",
-  "7b293bcc4ef45c50",
   "4cbd819d3d8d2871",
   "5a020c88e5cabbf8",
   "335f0d25571a3958",
@@ -14534,6 +14527,25 @@
   "2c27695e2d392b72",
   "79442afd862e785c",
   "92090bfd74f0dac2",
-  "ee2a4735bf1227b3"
+  "ee2a4735bf1227b3",
+  "603c9e43b15d277c",
+  "049993df6202133d",
+  "794a967db4761045",
+  "0ce74aa7dcdeb74d",
+  "57458e356d9f85ad",
+  "ee97f7d335730294",
+  "b6e920a6f889f0f9",
+  "179de44bdfebfe4b",
+  "babcc8f468637cfd",
+  "55f3fd57242fc250",
+  "5ce520ea0403b165",
+  "615fecef7d794b68",
+  "b1bb623ea9993d5d",
+  "dce180eaf95c535e",
+  "ded994e595f51162",
+  "8a670890a4fa730c",
+  "6a67721401d1e1c3",
+  "05de3c9535877df6",
+  "2f5a909b04f5a97a"
  ]
 }
