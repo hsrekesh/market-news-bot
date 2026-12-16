@@ -99,29 +99,19 @@
    "ts": "2026-12-16T13:15:43.453300+00:00",
    "verdict": "negative",
    "why": "Oil prices influence inflation and import costs, which are critical for the Indian economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmFtV1NOZzgxNHh4SW9iUnlYVllRY19na3dkSDV0YTBLcG5YcUNuSkRWNm5hcnVWeVBDMWI2V2VaSHQ2WjZTY1lpXzFWQS02eGd0Y2hUc1NxSDR2NElMcDlLVXBnMVFneUhubkdpX2xZWV96WGdkZVItaHFvemhQVHUzYUp2QWpNUHowVURwMFVtU2VNQklMVnM2X2lGbWZfQngw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "India's crude oil imports fell by 16% to 19.65 million tons.",
+   "ts": "2026-12-16T13:31:06.366289+00:00",
+   "verdict": "mixed",
+   "why": "Changes in oil import volumes can affect the national trade balance and energy sector costs. Markets monitor these figures to gauge domestic energy demand and import expenses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "c5b2e716b25dfedf",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty 50 traded in the negative zone during midday on December 14, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeFNvdFVZcmZUeFlvQzBBS1R0WndES2ZoS1VwOHpuVzlVZ010Wl9UWVVzeExkVVNabUU2TW9UaWdOWTRxSlRUUk9HbXZIMzZDdWF0MFJmSFRhdUk3R0VNaXV4NjQ5dTlJOXAyNHF3VUY0ZEpjNG5wSkJvS2M5QUxJSUtwMzFFR2kwR2xCQVRpakMxN1V2NUxaRFd4ZUVzRUtWRElZTjNLaTV5OXZCM3dTVGdFWTAxSWk4SlNXTV83TnJKYTE3YlFLX2RkUTNxUlBnRG4xVjJ2WWdCR2NpYUlvUkNBNk85d2NvU0E?oc=5",
-   "norm": "market midday 14 december 2026 sensex and nifty 50 trade in red as profit booking and fii selling hit sentiment",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Market Midday, 14 December 2026: Sensex and Nifty 50 Trade in Red as Profit Booking and FII Selling Hit Sentiment - Kotak Neo",
-   "topic": "Stock market midday",
-   "ts": "2026-12-14T07:13:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10264,6 +10254,32 @@
    "ts": "2026-12-16T12:50:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "56ecc0287ee5c245",
+   "impact": 5,
+   "line": "India's crude oil imports fell by 16% to 19.65 million tons.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmFtV1NOZzgxNHh4SW9iUnlYVllRY19na3dkSDV0YTBLcG5YcUNuSkRWNm5hcnVWeVBDMWI2V2VaSHQ2WjZTY1lpXzFWQS02eGd0Y2hUc1NxSDR2NElMcDlLVXBnMVFneUhubkdpX2xZWV96WGdkZVItaHFvemhQVHUzYUp2QWpNUHowVURwMFVtU2VNQklMVnM2X2lGbWZfQngw?oc=5",
+   "norm": "india s crude oil imports drop 16 to 19 65 million tons",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Import volumes dropped by 16% to 19.65 million tons.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "India's crude oil imports drop 16% to 19.65 million tons - NewsBytes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T10:45:08+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10281,6 +10297,7 @@
   "3f94281019595bc0": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
+  "52008bfb406ddfec": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -10289,7 +10306,9 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a6a1d9f3cdd04983": 1,
   "ac649e20e7f13197": 2,
+  "b5cd34ce1705d982": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10576,26 +10595,6 @@
   }
  ],
  "seen": [
-  "bcfa95c53f0929a9",
-  "fe72a3095aba70bd",
-  "16adc94dcfcc9a4f",
-  "174cc8dba6c10af4",
-  "a55e055412c18991",
-  "d7585f2166a8803a",
-  "e06ea69818423e6c",
-  "6173fa6254891d4b",
-  "b60dd9e1b1b394b1",
-  "08557aa231fd4077",
-  "8991e9106c8e34a9",
-  "17198547b37fd4d9",
-  "dd1f09bbc4f7d71c",
-  "cd4d9d1c5b4be57f",
-  "e9d25698ab19c565",
-  "2a57a7207f652306",
-  "d7f79b7964a8340e",
-  "e6379af19d02544c",
-  "690ccb88c9299d4d",
-  "6da9e3e7690d025a",
   "5ec5673edd5f6e3e",
   "1906627be8f348e9",
   "190170acefb8556c",
@@ -14575,6 +14574,26 @@
   "f006e96b5355968c",
   "0f8b60fcfe5085d4",
   "514aebebb7039790",
-  "b83546bc9de73fbd"
+  "b83546bc9de73fbd",
+  "d31b74e6ca231c91",
+  "4a7c86f8e4a0d103",
+  "386256d8f2cafc4f",
+  "b1903feb56384485",
+  "4dcffdaf936f22d5",
+  "efd0ab2ea59a1398",
+  "36691067a3c48986",
+  "d823cb94e9c3f9f2",
+  "b6d9094cefeed51e",
+  "4dc500c94dd675f9",
+  "fd06eb1c68128e51",
+  "428e7f45557a524d",
+  "3d45873aa35703cf",
+  "f8213bc14adc40b9",
+  "19ee75ffa69d58bf",
+  "1ead4ecd21ff4118",
+  "fa995a1f69b0cd26",
+  "62f167b529a3c577",
+  "56ecc0287ee5c245",
+  "432b74d2809662a3"
  ]
 }
