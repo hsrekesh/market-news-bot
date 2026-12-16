@@ -99,35 +99,19 @@
    "ts": "2026-12-16T18:15:46.986513+00:00",
    "verdict": "mixed",
    "why": "Markets care about crude oil inventory reports because they give clues about global energy supply and demand, which directly influence oil prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTM1TkQ1aVlhaENtakpjSjFPMi1jU01IU2ZlbmktdnJ3Zk1PMEVqMTI0ZFpkR3k5YjlQV21yZm1TcEg3bGhuNWRPNUpUWXJKMGh1SkZGaHVxSnJOdlc3b3NGWXRQZkh3QjhjN1lQX0pZYVl6WDNpNm1wZV9fWlVFampGX2xhTWhvY3ZjbTI2eEY1RmVCdTZwcFp1ZllETGRXaGY2d2FPalhKZlpfTDlkRXhPOXg0eGpxVTZwR1I4aWJEUVd0Z3Rr?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Crude oil prices bounced above $78 a barrel following a surprise drop in stored supplies.",
+   "ts": "2026-12-16T18:31:09.198578+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices dictate import bills and energy costs for net-importer countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b8291f7849d921d8",
-   "impact": 3,
-   "line": "An article discussed a seasonal buying pattern for crude oil based on past trends.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVFhRFNSbUo5eWsyY0JjVFdLX1YzZ2xOQU9lWHBlTDB2R2JWbnVoUmVycWJIMlBsTUlUUEd5dWhoeThWaHdOOXRILWFRVlB3a01hYVlYdFM4bTNiQkxwUHVvalVVRW9iVmx3NTF0NHhINXdlN1l3bzF1aDJRTkRIemZrbDd0dm1OR0lMLVljX3UydWhaNmZ6SThFaFdIZFlFR3BhT1E0eVFhY0I4aW9Yam5zanljWG12bVVLMw?oc=5",
-   "norm": "crude oil s 87 seasonal buy pattern what s behind its remarkable consistency",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price trends directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Barchart.com"
-   ],
-   "title": "Crude Oil's 87% Seasonal Buy Pattern: What's Behind Its Remarkable Consistency? - Barchart.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:00:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10287,6 +10271,32 @@
    "ts": "2026-12-16T13:51:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c42390d6439a7b13",
+   "impact": 5,
+   "line": "Crude oil prices bounced above $78 a barrel following a surprise drop in stored supplies.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTM1TkQ1aVlhaENtakpjSjFPMi1jU01IU2ZlbmktdnJ3Zk1PMEVqMTI0ZFpkR3k5YjlQV21yZm1TcEg3bGhuNWRPNUpUWXJKMGh1SkZGaHVxSnJOdlc3b3NGWXRQZkh3QjhjN1lQX0pZYVl6WDNpNm1wZV9fWlVFampGX2xhTWhvY3ZjbTI2eEY1RmVCdTZwcFp1ZllETGRXaGY2d2FPalhKZlpfTDlkRXhPOXg0eGpxVTZwR1I4aWJEUVd0Z3Rr?oc=5",
+   "norm": "crude oil bounces above 78 after surprise inventory draw can buyers clear the 100 hour ma",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices affect energy companies and overall fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA? - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T17:15:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10306,6 +10316,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "67ccf02b6f69fd9e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10616,20 +10627,6 @@
   }
  ],
  "seen": [
-  "10d9c17dc0560330",
-  "407402f6b8c409a7",
-  "1eb0151d58b3712c",
-  "7649f6800349bbaf",
-  "936c4fcbf6e92ca5",
-  "565c4f5a3cae5936",
-  "3a578aa4f071430d",
-  "3d859abcdab0c992",
-  "dbbf097e1513df96",
-  "c72db21ace14a9dc",
-  "da2e08f799510a05",
-  "4554773b937f41cf",
-  "eedd64f3de7523b3",
-  "ef20deee9d52c978",
   "55a2dbb0f394b15e",
   "f59f68ca4d9b1ca8",
   "b930eee7ff9da9df",
@@ -14615,6 +14612,20 @@
   "49fb4dc0494d8235",
   "4f15be1c97cbee83",
   "7eb8eea9a2456594",
-  "51b5a2dd9acb3ca0"
+  "51b5a2dd9acb3ca0",
+  "2c6f4817362dc51d",
+  "c1cd435e0b0bc166",
+  "81771ef99622fd3a",
+  "b4a6ea9ce0a630cd",
+  "c9178ecfd15dde3e",
+  "8e71ce7713707f0e",
+  "28d9106db6b07129",
+  "7f2f098c0f764dd1",
+  "0eb4037469639054",
+  "5136621e9f746d00",
+  "7e9567686ef3a87f",
+  "7022219eb0b67682",
+  "32c61f94b5d7f09d",
+  "c42390d6439a7b13"
  ]
 }
