@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "c7265a95494cb2d3",
-   "impact": 4,
-   "line": "Market participants support removing certain foreign investor disclosure rules.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGJiSlBsMVVGekxiNFJCeUZuWnBpWm1YX1UxZmpOb0luNDRTclpsZWNwb29vMTF0cDNEQUx6dFJtSGJsaml3UlJOYjJ0VHB0d2gxM1E3OW1JME83Y2d0WjB4SjFfb1lmeXY2NzZVenBPRkpxeVFwT1JzeUZEN2EtRnFZenlJUllEQUNwYjRsV2EwOFdKSldMLTFpNjVxRHI2RWFhcG1wM2Y4MDha0gGyAUFVX3lxTE9TYTZOUDNGMENQWC1NQ2FDMk1DYS02OVVaWnVrMUxOaHdackJZbjdxbTl5b3FjeXp0bkw4anpqWUw4M05LSWp6bTF0bHRreHFHZThrdWxPQ19WVXNUSUtlS1dXSUhHM2VSanFCNkh1ZmlFenNyNXZaYjdoNFJyMy03S3Y4M0YxSG1MTVIzdlZuR2FMaV9iWDI5YTF5d3ZsMzdUaFNXMDA2NWJYNDctZk45cnc?oc=5",
-   "norm": "sebi fpi disclosure norms stakeholders support scrapping",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Simpler rules can increase foreign fund activity through financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Sebi FPI Disclosure Norms: Stakeholders Support Scrapping - Rediff MoneyWiz",
-   "topic": "FPI Disclosure Norms",
-   "ts": "2026-12-14T12:05:29+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "6a37f99d32007b01",
    "impact": 4,
@@ -10167,6 +10141,37 @@
    "ts": "2026-12-16T13:35:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "9e3f7426457f22f7",
+   "impact": 4,
+   "line": "A US central bank official stated that energy prices and artificial intelligence growth will guide future interest rate decisions.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2NITFZ4cV9ILV93SjZ5TUN2aGJITlhjTHhYV2pRTXlnMTB2V2VVdkRUOVV3WWduSC1XUmtiTGpoNEQwMEhscUZ3dWVvMWxNaVk3TW9XQVpfSGhyeE1lLWd5NHVISzFfaFRSVktUNUVIeGludG0xclo4TnBpUEZOMGhKejNuWUdfRWdxN0dmUzZFTlJac2tCOGJ0Y2w0MFV2Z1ZxY1B5cXZRSFVoWHhSV0hrQUt6bVdHUnc?oc=5",
+   "norm": "fed s bowman will focus on energy prices ai buildout in informing monetary policy tlt",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Energy prices are highlighted as a key factor for future policy.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "AI buildout is a central focus for future economic tracking.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "title": "Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy (TLT) - Seeking Alpha",
+   "topic": "US interest rates",
+   "ts": "2026-12-16T14:28:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10183,7 +10188,7 @@
   "1d4fb4ccd613357e": 1,
   "3f94281019595bc0": 3,
   "45215f08a918506a": 1,
-  "51b5a2dd9acb3ca0": 1,
+  "51b5a2dd9acb3ca0": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10198,8 +10203,9 @@
   "b5cd34ce1705d982": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
+  "bd1df90201f7e80d": 1,
   "bf75acd4b05020e4": 2,
-  "c8dc51359d3cc323": 1,
+  "c8dc51359d3cc323": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10487,18 +10493,6 @@
   }
  ],
  "seen": [
-  "68d0a8a94097fc07",
-  "7851018353e1a5bc",
-  "c16efcfb71ece058",
-  "39d909c90f53c06b",
-  "27a0ff4324529f80",
-  "a50a06f58703edee",
-  "e37aa545917ab8c1",
-  "8b2c086551676ef7",
-  "fd817cadca952044",
-  "1782073222e4a4c1",
-  "5a6b608b50908b93",
-  "503978d764f3cf4c",
   "da6494b15611e3c1",
   "4846a2fb2f588595",
   "ee7492dfb8e9bd35",
@@ -14486,6 +14480,18 @@
   "7fd1a652b4c58203",
   "d81120c51df7fe54",
   "1070edf3ac541609",
-  "0f539fd9a6c7cff1"
+  "0f539fd9a6c7cff1",
+  "b49b20863e4f9d3a",
+  "4f6cb02960afa82e",
+  "8524701b702cc38d",
+  "d016a5b11c98be93",
+  "bce554dd98fe129e",
+  "c3e1365843cadbdd",
+  "e25f51be8f4a31c8",
+  "aca9877722fd590f",
+  "8cbfbada5d57b0bc",
+  "37ecf29e20fef762",
+  "9e3f7426457f22f7",
+  "af031d639901b79e"
  ]
 }
