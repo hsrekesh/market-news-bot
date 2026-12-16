@@ -99,55 +99,19 @@
    "ts": "2026-12-16T11:01:18.181241+00:00",
    "verdict": "mixed",
    "why": "Markets track energy sources closely because changes in import origins can alter fuel costs and foreign exchange spending for the country."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Bloomberg.com)",
+   "title": "Good business activity and trade deals give the Reserve Bank of India room to fight high inflation.",
+   "ts": "2026-12-16T11:15:44.561405+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because the central bank's handling of inflation directly influences interest rates and overall economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "fe4245bc71c2afed",
-   "impact": 5,
-   "line": "A free trade agreement between India and Canada could lower taxes on textiles and automobiles.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0pKcFNQN25MRUNNMjZ5aGxQaWt0VEJPS0xrU3RuNFhfbzJOcEktTW5xckwwOWc2Ri1DdUo2RHJ3dFJXRFU5RTVOOGs0aWtCUHFwT0EtRTRyeG1SZXlSUzFkRGhJSXYyNFVTYTdScVFlbWhpdjdMQ3QzdjFrRWhPOUNIcWQ2eTFjeUpCVExtSlFmVGRyazRjVUd6Z0hYYXpfMk5rajl2LVZjVHV6UkhRbFhaRzE?oc=5",
-   "norm": "india canada fta textiles automobiles among biggest beneficiaries of tariff cuts says gtri",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Automobiles are expected to be among the biggest beneficiaries of tariff cuts.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "SME Futures"
-   ],
-   "title": "India-Canada FTA: Textiles, automobiles among biggest beneficiaries of tariff cuts, says GTRI - SME Futures",
-   "topic": "India-Canada FTA",
-   "ts": "2026-12-14T08:35:07+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "69147b639c66eb11",
-   "impact": 3,
-   "line": "A news article reviews the changes and major decisions regarding the rupee during the RBI Governor's two-year tenure.",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxON3YxanprZFAzWm56UGh1eEVWaGxDWlU4TTYtSGxEdTZxTEtnYXZQTVhlNmsydjNKSjQ1NFU4OG5oV1E2QnNraWZqVEQ5NXFOQmN1Q29PM2VhSmJ2eG01NW5SdjRLbWxENmdYczBEZDFSMVVYc21ndkNCaXkyS0V0cW1zZGlMM0J4VFdtYWdwb2NRQjBCNlVtcjRCWG1TdkxxSzRnZE04dnE2UDdGQmRpMERwRzZPcWEwVEpjZHFwbHA2ODQtNi1SeTFEa1FuOVR0R3AwUjR0WFNkbkFHdXFHcF9pRTl6cklubHNsVkhxQ1BUS1BwVkFLb29sWUJrRXZCbGtVWE9SblpZdUpWWlp4dTJ0aEw2X0JkRm9rT3dnQ3J1QQ?oc=5",
-   "norm": "what changes regarding the rupee in the two years of the rbi governor s tenure learn about the major decisions",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "What changes regarding the rupee in the two years of the RBI Governor's tenure? Learn about the major decisions. - Dailyhunt",
-   "topic": "RBI Governor tenure",
-   "ts": "2026-12-14T05:57:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9839,7 +9803,9 @@
    "sentiment": 1,
    "sources": [
     "Investing.com India",
-    "Investing.com Canada"
+    "Investing.com Canada",
+    "Sarkaritel.com",
+    "Madhyamam"
    ],
    "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com India",
    "topic": "Crude Oil Imports",
@@ -10265,6 +10231,58 @@
    "ts": "2026-12-16T10:08:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "67352a8e3278c31f",
+   "impact": 5,
+   "line": "Good business activity and trade deals give the Reserve Bank of India room to fight high inflation.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5",
+   "norm": "india s pmi trade deals give rbi room to tackle high inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate and inflation policies directly affect borrowing and lending.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation - Bloomberg.com",
+   "topic": "RBI inflation policy",
+   "ts": "2026-12-16T10:12:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d944fd0e3cc346c0",
+   "impact": 3,
+   "line": "Brent crude oil prices hit a four-month low, extending losses for energy companies like Woodside Energy.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcndrYlZFXy00VnZMdDJzckpWUEVuQy1yTEJxWG1EX2lWbGxJdHNaTEpObU4tR3ltYzFPLXpuSlpOYVVTWjJLYkdJcTRHS0pEeTNxSjBFN2dBWkRzR1huTFJmdzhTaVRzdHZES3VNT3ZSdFI1YWpUODB0bXdpbG5kZnp0Q3VoR3VyMDFQemNpeHkxTUprV2tKLTVvZnE0Z0hRVkdENUpHYWY2RlVINTk2YkhoSHBDNE5pOWFkWm1GMFZ4a3BJWEZ6bmp1dw?oc=5",
+   "norm": "woodside energy asx wds how is a four month low in brent crude extending the energy losing streak",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Kalkine"
+   ],
+   "title": "Woodside Energy (ASX:WDS): How Is a Four-Month Low in Brent Crude Extending the Energy Losing Streak? - Kalkine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T09:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10277,6 +10295,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "090fab3f7bea5e52": 1,
   "091132cf5304e512": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10285,11 +10304,10 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "67352a8e3278c31f": 1,
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "74d87a0cb0c65c1a": 1,
+  "74d87a0cb0c65c1a": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10298,7 +10316,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 1,
   "d5a74427ca9602e0": 2,
-  "d944fd0e3cc346c0": 2,
   "edf1f489fc2c0c4c": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10574,27 +10591,6 @@
   }
  ],
  "seen": [
-  "769be4ede530f385",
-  "74a3bd2ee099d17c",
-  "2a2e68a0cb3dcc61",
-  "41aa67d6b613a9da",
-  "332caaef26226961",
-  "82b8ce64fad38ce6",
-  "08fee9ad9d99fc94",
-  "a6427ab21a088be0",
-  "c0c8ec4d5b269b5a",
-  "b111cbbf721863bb",
-  "b1379d70dbd0c399",
-  "a908df42dc852b93",
-  "c79a0ea71a92e26f",
-  "da3b570e63057a1f",
-  "a08c86b63b0ca728",
-  "c60913b7435be788",
-  "1a9804d74145bea0",
-  "35c0034e53a8a7df",
-  "1d2f28b873c713b1",
-  "3db083ddad1e5a02",
-  "a1bf0b5066f6d770",
   "83ff2d6cca46085c",
   "253bed9de2fd8981",
   "4bcfcf4d1cfd2b51",
@@ -14573,6 +14569,27 @@
   "a4d44db2a4cc0e3d",
   "7394e6d95125f48d",
   "70ef8a6bca4f2e4c",
-  "9a4eb5e56888a298"
+  "9a4eb5e56888a298",
+  "523ba59394acf93d",
+  "812def8039168bef",
+  "79216ab0142af1c1",
+  "e7ac1c266cf8df42",
+  "204654d2fc8aae4b",
+  "7e93fb6a7d802d86",
+  "68f9850d50d6957e",
+  "a145a155828eb18b",
+  "ecacfc366a73a187",
+  "b09818dc97080604",
+  "f53d5b2b35004fcf",
+  "3cc3b75d85e86fe4",
+  "2103cfd2cd452222",
+  "9ffda1cc4ca7b54d",
+  "e1eddd4de1d3d817",
+  "d577170f5e52d9cc",
+  "3179031483d3f6c0",
+  "c395cf83f90798e5",
+  "b80920d24eaa7c2e",
+  "67352a8e3278c31f",
+  "d944fd0e3cc346c0"
  ]
 }
