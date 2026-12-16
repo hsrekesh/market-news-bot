@@ -114,32 +114,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "435d2460ba864463",
-   "impact": 5,
-   "line": "Global oil prices rose as worries about supply from the Middle East outweighed expectations of an oil surplus.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdllwUzA3MUZ3c1V4UjdyalFhd1dsdWdlZ1IwZE5OYURwY01ZWHFObzBhcmFSZWFPNlJ6WHlQQmZTZzNxVVk2RUo5akRQMXFmY1BBWkxYWndrYk9TSWJFOERwaXR2WG8yTTN4N0hEWEVBTDJQRFNHN1A5Wjk3NnhDMkhBblg?oc=5",
-   "norm": "brent and wti advance as middle east supply risks offset expectations of a global oil surplus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global crude prices directly affect the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "title": "Brent and WTI Advance as Middle East Supply Risks Offset Expectations of a Global Oil Surplus - Yahoo Finance UK",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T09:59:37+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "geopolitics",
    "id": "7a3f24e00fddf1e5",
    "impact": 5,
@@ -8678,7 +8652,8 @@
    ],
    "sentiment": -1,
    "sources": [
-    "Rediff MoneyWiz"
+    "Rediff MoneyWiz",
+    "ET Auto"
    ],
    "title": "Crude Oil Futures Rise Marginally Tracking Global Trends - Rediff MoneyWiz",
    "topic": "Crude oil supply",
@@ -9341,7 +9316,8 @@
     "Traders Union",
     "tennews.in",
     "CNBC TV18",
-    "Mena FN"
+    "Mena FN",
+    "ET EnergyWorld"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -9373,7 +9349,8 @@
     "Madhyamam",
     "The Tribune",
     "ANI News",
-    "Investing.com South Africa"
+    "Investing.com South Africa",
+    "Investing.com Nigeria"
    ],
    "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com India",
    "topic": "Crude Oil Imports",
@@ -10280,6 +10257,32 @@
    "ts": "2026-12-16T10:45:08+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "52008bfb406ddfec",
+   "impact": 4,
+   "line": "Global oil prices bounced back from four-month lows due to an unexpected drop in US crude supplies.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPODhOYmNFbVlRRXFyV2JjeFh2WkhzRXY3YS1FQS1TQ2lHaGRmWVFVdWxQRzJlSnBySE1hWkNzZDEtOUs5cEdHMDJOQWNfV2NabkdUSThSRG5MaHBVTnoyYWI2cDFsRFhIV0x1VzczLWpzekhwVHpZd21ZZTl3U2ZvVUpDOVBhbHI4RVBuekRJdlc1Wjh6cmlMeWQxN3BNcF90ZDFtOTlBTGJkbEp0aWMwX2NSRGVqRV9GdDZ6ZUlNLXJiS3F6UURQVjlWZ1ZfUTgycmpJ?oc=5",
+   "norm": "oil prices rebound from four month lows as unexpected u s crude inventory draw offsets oversupply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices improve sentiment for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Rebound From Four-Month Lows as Unexpected U.S. Crude Inventory Draw Offsets Oversupply Concerns - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T11:33:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10292,12 +10295,12 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "0f539fd9a6c7cff1": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3f94281019595bc0": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
-  "52008bfb406ddfec": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -10595,28 +10598,6 @@
   }
  ],
  "seen": [
-  "5ec5673edd5f6e3e",
-  "1906627be8f348e9",
-  "190170acefb8556c",
-  "bce7a9d54c791c8c",
-  "de0103119a4d12d6",
-  "db1b99cb9064b9d9",
-  "63cb3f6e708b1a9a",
-  "c7649cb552835560",
-  "86d3118bef9004c2",
-  "9952161ee51bcd8f",
-  "32ea99f2ac92c86f",
-  "e94871dc9538775d",
-  "52419db691434c80",
-  "1048fe4d0fe95c75",
-  "18df28400739dbe7",
-  "7ed3458a722d1247",
-  "eee7333a75867c84",
-  "4004e0742bdf6f76",
-  "b0eadcf168edd6bb",
-  "bfb3f4f71c329f3d",
-  "f0927d7804aa723a",
-  "13b712ee8afbec1b",
   "d7a406440d646162",
   "e30c36299ebbac47",
   "f85c5ea6841cee00",
@@ -14594,6 +14575,28 @@
   "fa995a1f69b0cd26",
   "62f167b529a3c577",
   "56ecc0287ee5c245",
-  "432b74d2809662a3"
+  "432b74d2809662a3",
+  "504050e964c6c1be",
+  "ea10b7040489d0f6",
+  "99e98cb75797458b",
+  "33a5fecc74c5f4ae",
+  "61dd6f70a0cc53bd",
+  "174cc8dba6c10af4",
+  "349c8767546a3a0b",
+  "24fe6e32fbaa2364",
+  "afc715205be7357d",
+  "9b545f95df35508b",
+  "bf6c92df6a044002",
+  "dc6b582e24ad4f17",
+  "403aae977c86ef00",
+  "2572083d626c1469",
+  "e9e0ac0d39bb9610",
+  "4b0cb45037bea6f4",
+  "f8320b341b829e07",
+  "8e9aa67b24225544",
+  "ee09cc63b49740b9",
+  "124022b0b5e1146c",
+  "adb0c5e941bb5e6f",
+  "52008bfb406ddfec"
  ]
 }
