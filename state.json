@@ -19,111 +19,39 @@
    "ts": "2026-12-16T06:15:45.297144+00:00",
    "verdict": "positive",
    "why": "India imports most of its crude oil, so lower global oil prices help reduce import costs and can ease inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEpqSFh0eDlDSm1ucVplSVpCaXc4REIwbWVkOVJzUUowVnRJdEt4cHNmWHd1bTJoZVh5eWl0aEVLNGhIMy1objhLZk9qbDlObFAwMUhNVUV0NlQ3Y2FzUl95c0NpbV9OMGRxcXZDVlVIR1hHZnA2ajJOZVp3LUlUVmY0YXhFQUtrRHJhX1Q1d1dDamUwV1BUaDlBSmdVSVBkanVKZndJVy10cUd4VTFfRTFucnlvdDFMVEhxMXd5T2w4VV9zdkFSUlgxeVZCUk50ZS04?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Global oil prices stayed below certain key levels following inventory data.",
+   "ts": "2026-12-16T06:31:04.261518+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil is a major import for India, and its price shifts influence domestic inflation, transport costs, and the national trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vLWhISkZtcmQwalY1c3VTZWZZMjcydWU0S1A1SEZUM3BGdkcxNDBST1kxUU94U2NZQTNpUkNiMzVXSlNJWVhPbERVQ20xWFR5T1lmc0J6NGVid0pDdnFVeWpYQ3d5U09RTlZCS0xDbkMyNDFzd2c?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Goldman Sachs expects an early US interest rate hike in January following comments from Williams.",
+   "ts": "2026-12-16T06:31:04.261518+00:00",
+   "verdict": "mixed",
+   "why": "Global markets watch US interest rate expectations closely because they influence where international investors put their money."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU81SW9XWXllSldDb0RHNzY5WWtHbFVaUnBEX205N3BNUDlqN3JNNjBSdWZGeWNUbVkxbFQ0Q1dDZHdPbFBQVThyMjE1YmtEdW1vMktCZ013X1pxV3psY2liZnA2Y3pqNi0weFN5cmRhc0dmazJtdWRLalN2RGRvTGVIem9nWm1SYll2OVpsTGlaUXpJUnFwM2ctdXkzdWs1TFRLTHRkSElRM3ZrWlZwMTRmaV9vb3lwc0lJazZ1ZmQwa0RW?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NDTV)",
+   "title": "US President Trump stated that American industrial goods will receive tariff relief under an upcoming trade pact with India.",
+   "ts": "2026-12-16T06:31:04.261518+00:00",
+   "verdict": "positive",
+   "why": "Trade pacts and tariff adjustments can change export and import costs for businesses operating across borders. Investors track these agreements to see which industries might benefit from lower trade barriers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7269bd75c827d4b0",
-   "impact": 3,
-   "line": "Nigeria produced 1.7 million barrels of oil per day, meeting its group quota for the seventh month.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUEhzVUFvWi1Xd0luY0p5TVJ4a21Qem1KajVTaFUxVTB6bUhRckNNVFdxZGNvMC1rQi12N2RPZEJYcEdQWVo5TU55NEZPMUlQdHNSQUFGMXBQSThEV0tGYUhUNldXd2hCcS1KZHljU2JzNm1Gd2JR?oc=5",
-   "norm": "nigeria records 1 7mbpd oil output meets opec quota for 7th month",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady global oil supply prevents extreme price spikes, affecting oil companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "economicconfidential.com"
-   ],
-   "title": "Nigeria Records 1.7mbpd Oil Output, Meets OPEC Quota for 7th Month - economicconfidential.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T05:32:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "fe72a3095aba70bd",
-   "impact": 4,
-   "line": "Financial firm UBS expects the US Federal Reserve to raise interest rates twice in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0ZVcXhOWjd3ekxibWl0MlpvVEU5dkt6YjVNTjZQSlB5bER4US1OQ0UtRjZranZSMXhTY1ppZmdMdG04T3kwQ2J2UXlvT1FFNkFPZ0V4X3VXa1JIMWNoMXpROE4wOXp3cjQyTXRmSXZxelYxaHlYanNQTlRnM09yOFFVVi1URzBmbHp0Qi0tR2RCUGkteEgtT2tUN3plQlY0UE9mSTV6WFhIbFlsbjdLTVVvT2ZhT0NON200Mk5rZ0VVUEFJNUxSLUJlTUdPSTRhSWtIWHJTa2TSAd4BQVVfeXFMTkdYcUdKU2NQekFBZkVONm1FekR4OWNjQlFkOU9GOHFscWlSTjBZT2N0TzFSQUdGX0RaTGlaSFJ2Tm1rbjRpLUM1M0JTS2FTZEVhbEF5R3NtZDA5Ry1BSVhGY0NrY1NFUDdOT1hDWGVLYlljOXZHYUJURWJrd2hXR0NwM3N3TlIyWmZ0RGplMWtCWExFT2hnT2J6cmxFeXR6S293UGZlcDhhZ253SVJlX211eEtPX2dpMzVESDRPbTlxNHMzdzZmZEYwNHhnQU8zOTJ2SW56Q0I2RC0yV2NB?oc=5",
-   "norm": "ubs sees two fed rate hikes in 2027 revises outlook",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "UBS sees two Fed rate hikes in 2027, revises outlook - The Economic Times",
-   "topic": "Fed rate hikes",
-   "ts": "2026-12-14T05:20:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "e6379af19d02544c",
-   "impact": 5,
-   "line": "Trading in India's foreign exchange derivatives decreased following steps taken by the Reserve Bank of India to support the rupee.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQktWZnNLcHU2SDk5dER2X1dYVFpsbF9RUmFnVklJemRJR0F6Mm5ETjh0V3hJYmRhdmQ3cFN3eG1kcmlOUzdDVUZESFRuQ1ZCSHlnYkYzNmE5NF84TTgxNzNHeS1XRHpEWVB6dzlWcDhfeFJfdzlZbXlCU1VDREJIcXJGb3BNaUVDZVZReFF6NnhGb3RaRDhHdVNDX3B3QWpHSzhJYjlGb0dDQ05IamdNUENNYnFSRjNLTXNfNVFpWENzMkp4NHFaa29xT3JaSmtRa0E?oc=5",
-   "norm": "india fx derivatives volumes shrink after rbi s rupee support move",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks handle currency trading and derivatives for clients.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "ETCFO.com",
-    "bfsi.economictimes.indiatimes.com",
-    "Howl.Link",
-    "Reuters"
-   ],
-   "title": "India FX derivatives volumes shrink after RBI's rupee-support move - TradingView",
-   "topic": "RBI rupee support",
-   "ts": "2026-12-14T05:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "6da9e3e7690d025a",
-   "impact": 4,
-   "line": "Banks are increasing the interest rates offered on fixed deposits.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNkxsQkJieFIyNFZrRUFzX0VyMjEyend6VkFmSlZURGZsWElHVEUzZk9ZNUE1aEh0WmgxUUkxVGJDdEJXeU5MVXpRMWdZRzJnQjU2SWZneWNnaWFRbzlPN0FnNVV2VW9KYXVoOGRTaWNzYTN3bDlDZ25qS1RSYWpjQXpTcUNpY2pTWDMwRVRDaW5XQUlpQm1BWHNaeE5nQzJacGlZWEluZUYtbC1VQmtMMU9NQ3dKX2trLXRkY2ttNWdkclRwZ1BSdHNlYUg2YmJaRUYtQUpVVVdXUmQ5MEhsZVAtb2hHNmozbTNLM1RCQVc4akZpVG5VSmdnRGJlR1hvN3E5atIBigJBVV95cUxOckE4WGZnYUNBT2ZiM216VU96VjdQcjBsaXlQbV9sOVVleDdqaG1LUWhQdzJjQktYVHJXRHFreFE5OWtNQjg0dzU5Z1FXNXhOYWxrVkQzUzNRUC1KM0hmUkNONm5jOU1CSHY3UHBCbXBpaDd6THR5VnF2VDlMaW5SOFlNemQyS21nZ1VYSzRyUjZZRjRtM0hiZFZKM0xmclR3cDBJYm93ejRyaFlqLVJuQkpLSngzaUpEVDRJWmI5VDF0SDViTEt3YzFYOFJMVTQ5QWU4NzVlX0ctbzF0WXc1S3hLbHJ1RmpydDdndG9mLTZpV0F5V2tNLWxsUkJ1N3dKemJHaU53bGtndw?oc=5",
-   "norm": "banks are raising interest rates on fixed deposits is this the right time to start an fd",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher deposit rates attract more funds but can increase costs for banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Banks are raising interest rates on fixed deposits; is this the right time to start an FD? - The Times of India",
-   "topic": "bank fixed deposits",
-   "ts": "2026-12-14T04:21:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10125,6 +10053,104 @@
    "ts": "2026-12-16T04:54:28+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "876557b5c7f51fb7",
+   "impact": 5,
+   "line": "Global oil prices stayed below certain key levels following inventory data.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEpqSFh0eDlDSm1ucVplSVpCaXc4REIwbWVkOVJzUUowVnRJdEt4cHNmWHd1bTJoZVh5eWl0aEVLNGhIMy1objhLZk9qbDlObFAwMUhNVUV0NlQ3Y2FzUl95c0NpbV9OMGRxcXZDVlVIR1hHZnA2ajJOZVp3LUlUVmY0YXhFQUtrRHJhX1Q1d1dDamUwV1BUaDlBSmdVSVBkanVKZndJVy10cUd4VTFfRTFucnlvdDFMVEhxMXd5T2w4VV9zdkFSUlgxeVZCUk50ZS04?oc=5",
+   "norm": "natural gas and oil forecast wti stays below 78 29 after api draw as brent tests 82 65",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: WTI Stays Below $78.29 After API Draw as Brent Tests $82.65 - FXEmpire",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-16T06:26:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b88a0a53a9487b18",
+   "impact": 3,
+   "line": "Crude oil is showing signs that may help it stabilize.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXJEck9uVkNaVEQ4T3ZVRl9BdFNRalVybDBUSDRXendJZTA4MmppNFY2ZXJPYkVrX0x3SVdGSVRHT1lrY19RZFozV0FoTUVGckRQU0dlNGxVbHZCWkdYS0ttbGgwT0l2NUlkbVRBUFVxbmU3NG5KNV9pQ0k5dExIdURwX1JFa1NpekpHbHJEalg2SWdDR2xRU0ZuVkRlOGZTX2g3R3FJMmFETVZVeWM0RS0tVmw4YnBkV3kwVktqV0M4UkJWREUwYkFwUW9OYWZYSnZ4SGZ3TGxOSjdCQXc?oc=5",
+   "norm": "crude oil shows signs that may help it stabilize analysis 16 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price stability affects energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Shows Signs That May Help It Stabilize – Analysis –16-12-2026 - Economies.com",
+   "topic": "Crude oil stability",
+   "ts": "2026-12-16T02:47:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ab569d24ff361af9",
+   "impact": 5,
+   "line": "Goldman Sachs expects an early US interest rate hike in January following comments from Williams.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vLWhISkZtcmQwalY1c3VTZWZZMjcydWU0S1A1SEZUM3BGdkcxNDBST1kxUU94U2NZQTNpUkNiMzVXSlNJWVhPbERVQ20xWFR5T1lmc0J6NGVid0pDdnFVeWpYQ3d5U09RTlZCS0xDbkMyNDFzd2c?oc=5",
+   "norm": "williams hawkish remarks take effect as goldman sachs bets early on a january fed rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can cause foreign capital outflows, putting pressure on domestic financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Williams' Hawkish Remarks Take Effect as Goldman Sachs Bets Early on a January Fed Rate Hike - BigGo Finance",
+   "topic": "US Fed rate hike",
+   "ts": "2026-12-16T05:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7bc9da42cc4439ed",
+   "impact": 5,
+   "line": "US President Trump stated that American industrial goods will receive tariff relief under an upcoming trade pact with India.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU81SW9XWXllSldDb0RHNzY5WWtHbFVaUnBEX205N3BNUDlqN3JNNjBSdWZGeWNUbVkxbFQ0Q1dDZHdPbFBQVThyMjE1YmtEdW1vMktCZ013X1pxV3psY2liZnA2Y3pqNi0weFN5cmRhc0dmazJtdWRLalN2RGRvTGVIem9nWm1SYll2OVpsTGlaUXpJUnFwM2ctdXkzdWs1TFRLTHRkSElRM3ZrWlZwMTRmaV9vb3lwc0lJazZ1ZmQwa0RW?oc=5",
+   "norm": "video india us trade deal us industrial goods will get tariff relief under india trade pact trump",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "NDTV"
+   ],
+   "title": "Video | India US Trade Deal | 'US Industrial Goods Will Get Tariff Relief Under India Trade Pact': Trump - NDTV",
+   "topic": "India US trade",
+   "ts": "2026-12-16T01:59:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10149,7 +10175,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "ab569d24ff361af9": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10409,32 +10434,6 @@
   }
  ],
  "seen": [
-  "8c9c76e25636fd6b",
-  "f137d3de47711238",
-  "eb1ca8b8b8cec946",
-  "a83a300074807b2a",
-  "96b280080ca9891a",
-  "82029dca9248759d",
-  "d742964a87927a22",
-  "f2f9fb8f5b9a7582",
-  "99f34b40ef73bfc0",
-  "f6d741ff9a77fd6b",
-  "15c94cf690f50325",
-  "4a6573aa6e5704c1",
-  "5437578b61e19712",
-  "a0ba00c52ef32ddb",
-  "b3ffecbf05a742a8",
-  "d24747f14da45702",
-  "2befdc39f9872b65",
-  "2471d767dac7547e",
-  "5b3537e604c59c7d",
-  "e71b9d260e6e6e2f",
-  "37796cedbda00418",
-  "159740aa107b0b0e",
-  "c3b474cd9925ee29",
-  "96e542f687e2c55d",
-  "9b5eddfc7088fcfb",
-  "b4de68f38187b447",
   "fb37bc16968e3bb3",
   "da6fceffdb403ad2",
   "f53229775b81e70d",
@@ -14408,6 +14407,32 @@
   "fef827fc668986d8",
   "be0ded5af5268c7a",
   "c3c8c54bdc1e4d8e",
-  "3a57daed38b60ef4"
+  "3a57daed38b60ef4",
+  "c8e59e714d53509a",
+  "5af222f1e3951922",
+  "398273626dabfd30",
+  "181d3d714d1c29e2",
+  "96b37edee431722d",
+  "a1bf5bfa4db29cbb",
+  "69bb2c69f3152016",
+  "cedb27112c674bef",
+  "1c3d82736bc0b439",
+  "ac21f8fe144ed888",
+  "8367744ee5894d0b",
+  "7781ae971e9f675c",
+  "fcaaca4681ebfdb6",
+  "a0c12fc341811c44",
+  "07541507a8ec1320",
+  "0b531ba538fc9f28",
+  "f8038e7978edc101",
+  "6aa1be97db94f73e",
+  "262ca77a76c2fe7d",
+  "ae453a577a832df1",
+  "876557b5c7f51fb7",
+  "b88a0a53a9487b18",
+  "ab569d24ff361af9",
+  "d674e8a8eb16c9dd",
+  "a7bea40db42884b9",
+  "7bc9da42cc4439ed"
  ]
 }
