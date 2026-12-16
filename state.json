@@ -239,35 +239,19 @@
    "ts": "2026-12-16T00:15:44.911727+00:00",
    "verdict": "mixed",
    "why": "Global markets watch US interest rate decisions because they influence how foreign money moves in and out of countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU0plalBreVZxTk1aSHpUVUxublRPUFNWSUlpblFabHBjODY1TXdocmxmYVlCbTVzekwwbUJJa2xJOW80YWxGRGEtamlDUEJCTnRZbjBCNXdoS1dUcFZybW5GOFpBZkZPRG5aNjFXWERhYklJa042WlFQZ09TZEtMSUI4TldaUTVJeHpMSEwtUVFiZkU1QURhcWdsLXZQbzNsdEo1Z2EzNnZ3T2lhcHNKM09TcGYwZ0JjNUM2amdrcl8yMmc2QTlhTGVnVFBKc1N0cno0b1dQeEVLNHFvYlZUTU1mdW0?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Crude oil prices dropped to four-month lows due to global oversupply worries.",
+   "ts": "2026-12-16T00:31:00.021048+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower crude prices reduce import costs and help control inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ce584b36d357de58",
-   "impact": 5,
-   "line": "Global oil prices bounced back from a four-month low to trade near $85 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zNTR4QWFOZU4zTTJUYUZackhQaUM3ZEI4UmdoZDhqUThVUHFwUVp6MjJ5eXA0RGRtTVVJWEJPWkx3bDFKX21qX21id1B2TWVPcnJXX3ZfTjF6MmNnU05mVnBUM1ZJaUIxaGMtQndBQmxVNkE1VGc?oc=5",
-   "norm": "oil rebounds from 4 month low as houthi strikes offset oversupply fears brent trades near 85",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher oil prices affect refining margins and fuel retail costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Oil Rebounds From 4-Month Low as Houthi Strikes Offset Oversupply Fears; Brent Trades Near $85 - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10353,6 +10337,37 @@
    "ts": "2026-12-15T19:45:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0933b6c66b07b1d6",
+   "impact": 5,
+   "line": "Crude oil prices dropped to four-month lows due to global oversupply worries.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU0plalBreVZxTk1aSHpUVUxublRPUFNWSUlpblFabHBjODY1TXdocmxmYVlCbTVzekwwbUJJa2xJOW80YWxGRGEtamlDUEJCTnRZbjBCNXdoS1dUcFZybW5GOFpBZkZPRG5aNjFXWERhYklJa042WlFQZ09TZEtMSUI4TldaUTVJeHpMSEwtUVFiZkU1QURhcWdsLXZQbzNsdEo1Z2EzNnZ3T2lhcHNKM09TcGYwZ0JjNUM2amdrcl8yMmc2QTlhTGVnVFBKc1N0cno0b1dQeEVLNHFvYlZUTU1mdW0?oc=5",
+   "norm": "crude oil slides to four month lows as global oversupply concerns outweigh hormuz risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can boost vehicle demand and lower operating expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T00:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10360,9 +10375,10 @@
  "initialized": true,
  "last_brief": "2026-12-15",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
- "last_risk_check": "2026-12-15T18:01:18.184761+00:00",
+ "last_risk_check": "2026-12-16T00:31:00.021048+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
+  "0562a60b589ce42b": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10600,20 +10616,13 @@
   {
    "score": 43,
    "ts": "2026-12-15T18:01:18.184761+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-16T00:31:00.021048+00:00"
   }
  ],
  "seen": [
-  "f6d21ca0995781f6",
-  "7914af7f27454724",
-  "ad22c0967f11eb7f",
-  "39ed98c48fa28af1",
-  "73369dc25e3270db",
-  "f1e972046be22a9c",
-  "a27842b8b852030f",
-  "42acdbbe040df48e",
-  "2c54f0c6533e7ad4",
-  "d12e57962414a8b7",
-  "c43318f364fc38a2",
   "d54fab94ba7ddc6c",
   "64573ef8a5a63d4c",
   "a7b283081e4ed994",
@@ -14602,6 +14611,17 @@
   "8d4ad8ac7d02e592",
   "460f574205c8d374",
   "f251b51fc453e0e5",
-  "fbb4b563b2ff8071"
+  "fbb4b563b2ff8071",
+  "3b8360682718fc54",
+  "51b8f5bdada15140",
+  "6076081ec2c4cf13",
+  "0e29953106dfb601",
+  "e5a55f42f2ee24a8",
+  "06b897e149bc2fd0",
+  "132ff0cebe7ade31",
+  "87bcc82a5f7a24cf",
+  "5b929ba8aacdf79a",
+  "e70576ce57537485",
+  "0933b6c66b07b1d6"
  ]
 }
