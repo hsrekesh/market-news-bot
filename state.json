@@ -9,106 +9,39 @@
    "ts": "2026-12-16T16:17:11.570755+00:00",
    "verdict": "mixed",
    "why": "Markets care because India's oil import bill directly impacts the country's trade balance and the strength of the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkU5Ykxta3pObnhlRzIwTkp6VjV5Qi1uRGJSTmRnVF8yWEIxbDBLNkxRQ0pHRTRHR3JCRUNMYmc3MDZQY1RHOVIxWWdYd0didGZDSTVQRkV2cmpCUWpYQnhnWk9KTTJrYUliZ1VrSGR4OVAwZzE2NDk0NGU4OXVOV2pLS0VHOFZDUWhsMmI3Q21GR0h3R3dxMkZsRVZCeWFCVlg3Skk3N1BDUzRCNTZEQ3ZXZDVlYV9EZXN4ZkVBZ1RFeDNWeTVEMGo3UlN2emliRVNLeWRiMDY?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Crude oil prices bounced up from four-month lows because of worsening tanker attacks in the Middle East.",
+   "ts": "2026-12-16T16:45:49.404179+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices can increase inflation and hurt company profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Baltimore Sun)",
+   "title": "A US central bank official suggested more interest rate hikes are needed to fight inflation linked to artificial intelligence.",
+   "ts": "2026-12-16T16:45:49.404179+00:00",
+   "verdict": "negative",
+   "why": "Higher US interest rates can lead to global capital outflows from India, impacting our currency and stock markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jUTNndFQ1cHNUelNCSk01US03dmw0WTY0elVlNF81WTFqeW9GNDA5SzlDVnRCdzVaSl9B?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Howl.Link)",
+   "title": "Reports suggest India's current account deficit may reach 1.7% as risks of Reserve Bank of India rate hikes increase.",
+   "ts": "2026-12-16T16:45:49.404179+00:00",
+   "verdict": "negative",
+   "why": "Financial markets track trade deficits and central bank interest rates closely because they affect the cost of money and currency strength."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "68b965814bc9bfbb",
-   "impact": 5,
-   "line": "Stock markets ended flat as retail inflation rose above 6 percent in November.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWREQkpPZW1acXJHS2Q1RHhwd3o5d201bUNsZDRra1NqNEdQR2E3SHNMSWg4T3dlam9Cd2hpS2NQOVBsWklwU3VFbDlCM0tXQkpGZVlaNW5ieUVCZ0NzQTk3UjlvVnNTTmVCYWYtRlZHRUFqcGFkX0V5bEZ3UEZzbVhhUWRlaUo5bzBvbl91SFI4QkRUZDktSmtZbXVfWC1QRGlaUkR6MGVHNmZ1U2tfOW5ONzRhcU9sYWtDU3hZYmJiQmZ6VHBDV0p1VdIB0gFBVV95cUxNd1FzRG1oVGYxQjNUXzNqdF9TWHJ1M0NPX0JsbWhwbmZDdkhYblBUMm5oakVNMjdPdjhHM3dwS0VWRnVxa1pweE1GRmNxellMam1CeDRnZVptdVlydHo5WF9mZlpzN092U3g1SllUR0Z5czNkUE5adGlWUFpUYV9CTlRoQ1htZUp5Z016LTg2emFKWXhhUXdNcUJORnFfUGNnLU5lRVdGWWxkWmFnVk0yZDk2UHhwOGJXcmJ3X2hJdWREMWlOVmIydzgxUUFMbFpkNFE?oc=5",
-   "norm": "sensex nifty end flat as retail inflation rises over 6 in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher inflation increases raw material costs and hits consumer spending.",
-     "sector": "FMCG"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Persistent inflation lowers hopes of immediate loan interest rate cuts.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Sensex, Nifty end flat as retail inflation rises over 6% in November - BusinessLine",
-   "topic": "November retail inflation",
-   "ts": "2026-12-14T11:14:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7b9324170f312081",
-   "impact": 6,
-   "line": "India's inflation remained above the acceptable limit, supporting a sharp interest rate hike by the central bank.",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZlZqemJlX3pzdFB5b3diZGpUal83emRWbDdBakEyTTR1ekpLT3QweGh0MjJNenllbTQzR2Q2OTM3UzB4bTNUMUUyZFpJeGJfcHJvS204Z0EwZlhDOUNaRXdmWEdlZ195SEk0ZGx3RlJhbUd3R1dwdU9WdDZWTFd1eGQzQm44X2ZoTDY5NzF2dGpSSEVFVExxcXQya2M5N2t3QXBRRU9zRVp3b2VhT2JoNDVJQkZVSkhYam5zOXBYRS1fU0hKbXdENFplLUhKOWczaHZ2eTF5YkZUd19mRWlTSVFKZXBDZFBWWko1c2VrcFdnQTdKNmtjQkc3OHA5cmI3bGNB?oc=5",
-   "norm": "india s inflation stays above tolerance band backing rbi s steep rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans costlier, which can hurt house purchases.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle financing can slow down car and two-wheeler sales.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Banks earn higher margins on loans, but overall borrowing demand may decline.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Lufkin Daily News",
-    "Reuters",
-    "TradingView",
-    "StreetInsider",
-    "KELO-AM"
-   ],
-   "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - The Lufkin Daily News",
-   "topic": "RBI rate hike",
-   "ts": "2026-12-14T12:10:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4138ab4b49117019",
-   "impact": 5,
-   "line": "Global oil prices rose after new attacks in the Middle East worried traders about oil supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb085VVVYcnNRVWtESFh4Wk94QW8xUjNmb1BLZldIQ2ZGSDMtOUhGb1pqMDF6aWhMVmVwcFZUOTBKQmlHb0hpM2JCdGpJYVlFQXdNWVJoeFc5VnZEZGhGMktEZzh4Qm0teG5KR0NMMDlQZ2RqLTdxaHhacGxPZDJyaVR2Y2Q0UU9HQkczbTREandGMzJ4MjRadWJRSWxyQ2wyVVEwSHFTZ0tSMFM1VFVLQ0RBellsODBzUFpsVXRWUXAxM1lMT3NraHNB?oc=5",
-   "norm": "oil prices rebound from four month lows as renewed middle east attacks raise global supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Rebound From Four-Month Lows as Renewed Middle East Attacks Raise Global Supply Concerns - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T11:29:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10189,6 +10122,89 @@
    "ts": "2026-12-16T15:30:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "398201a0f0a76a0d",
+   "impact": 5,
+   "line": "Crude oil prices bounced up from four-month lows because of worsening tanker attacks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkU5Ykxta3pObnhlRzIwTkp6VjV5Qi1uRGJSTmRnVF8yWEIxbDBLNkxRQ0pHRTRHR3JCRUNMYmc3MDZQY1RHOVIxWWdYd0didGZDSTVQRkV2cmpCUWpYQnhnWk9KTTJrYUliZ1VrSGR4OVAwZzE2NDk0NGU4OXVOV2pLS0VHOFZDUWhsMmI3Q21GR0h3R3dxMkZsRVZCeWFCVlg3Skk3N1BDUzRCNTZEQ3ZXZDVlYV9EZXN4ZkVBZ1RFeDNWeTVEMGo3UlN2emliRVNLeWRiMDY?oc=5",
+   "norm": "crude oil bounces off four month lows on escalating middle east tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can slow down vehicle demand and raise operating expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:30:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "611c33fc1e3de64c",
+   "impact": 5,
+   "line": "A US central bank official suggested more interest rate hikes are needed to fight inflation linked to artificial intelligence.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
+   "norm": "new york fed president signals more rate hikes needed to fight ai inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Mention of AI inflation and US policy changes can have varied impacts on technology firms.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Baltimore Sun"
+   ],
+   "title": "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
+   "topic": "US interest rate",
+   "ts": "2026-12-16T16:11:48+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7a524261927501ea",
+   "impact": 5,
+   "line": "Reports suggest India's current account deficit may reach 1.7% as risks of Reserve Bank of India rate hikes increase.",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jUTNndFQ1cHNUelNCSk01US03dmw0WTY0elVlNF81WTFqeW9GNDA5SzlDVnRCdzVaSl9B?oc=5",
+   "norm": "india s cad may hit 1 7 as rbi rate hike risks rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Potential rate hikes by the RBI can increase borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Howl.Link"
+   ],
+   "title": "India’s CAD May Hit 1.7% as RBI Rate Hike Risks Rise - Howl.Link",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T14:25:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10203,7 +10219,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "398201a0f0a76a0d": 1,
+  "320bde97e6d3ece6": 1,
   "45215f08a918506a": 1,
   "51b5a2dd9acb3ca0": 2,
   "51fe4f27c648e85e": 1,
@@ -10517,17 +10533,6 @@
   }
  ],
  "seen": [
-  "6866a97991ed8f97",
-  "91d76a2031eab78b",
-  "a927180f7f0d37c7",
-  "27033f99a472b22f",
-  "702d1e6382fc5290",
-  "b681aea9a4ec86c1",
-  "59bd13947f24065a",
-  "e9640dd4807c043c",
-  "bd160a55bf9d61ed",
-  "1eecb26710fb7d0c",
-  "3f6c4a3be6c82709",
   "c2ab82cf9e34b3d8",
   "3432b3fff6a7d49f",
   "cafc7de3dcdf420d",
@@ -14516,6 +14521,17 @@
   "680beefe098b07b3",
   "20b2fbf732a65132",
   "b02f3ce70802b15f",
-  "afe5160c41f3dda2"
+  "afe5160c41f3dda2",
+  "48b7cd00cc36d119",
+  "5b421ca854a87d81",
+  "b0a84b82eab31ff9",
+  "ec0fc1935ee589c8",
+  "141d35e6db6677fd",
+  "7fd0942065128d52",
+  "2b618b8d4fc282ce",
+  "b64ee78ac5a0c493",
+  "398201a0f0a76a0d",
+  "611c33fc1e3de64c",
+  "7a524261927501ea"
  ]
 }
