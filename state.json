@@ -79,42 +79,19 @@
    "ts": "2026-12-16T10:31:01.144300+00:00",
    "verdict": "mixed",
    "why": "Financial markets and banks care because higher interest rates alter how people save and borrow money, directly affecting bank margins and liquidity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMmFFczB0TDJIbk5Gdlp1WV8xamdwY1hiT081RS10T2dUNTVnRWRtckVEclQ5UmlxbF9hcFFuQ21Ea1BBRGd2VC0wU1l1M1QzN0tmVFM3WENOcW1sVnJBYnQ3YXFWZUhrT2ZsNEs1QnVXN20zX2N1ZXFhTWxsWGE5SzR2ZzktQ0JLVlJJTExPMDFOTmxMalp2eE9mazRyVWZwWGV3bE5iak9vZU5vZEV3Sm9RLUVhVGhTcmkyT3ZjNFNkY0F1UGw1WTdiY2VGSFkxOU5lTDJQcUdTbmVVT2fSAeQBQVVfeXFMTkduWFFzd0JFOXdvRkxOUkQxSVVROENtRWhpbjdWV3drR3FMSGxidGdXR2dkLUhmOHplVExpTEc3VUg3cmEtNk9sY2hJaFh2U3h5VE9PUU5IWjd1TGxFWENGejVFcE1zZEQ3aFNzWlBVcnNSc1d0VlhaQ3NCQkxZVUZnTk1RWWthTzVPd0dzZkd6YUtyYmxtM2xuR21OTHB4SVpjcnBYeEZrbENISTJQN2ZtQlVXSDNQUkkzRXRwMnNlYjBIbDB6THYwZXJNSnhWb3NSaWxnMXBYUVN5MjdzZDZzcEsy?oc=5",
+   "sec": "IT, Energy",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "The Indian rupee fell to 92.09 against the US dollar.",
+   "ts": "2026-12-16T10:45:49.462877+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imported goods and energy more expensive for India, which can impact inflation and company costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "da5a4fffad68c80e",
-   "impact": 5,
-   "line": "Crude oil prices bounced back because of supply risks in Saudi Arabia.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU8zdmJkekdPVTJ0emlSclVIT1ctLWlZY3BZSnNWYmxqTkZ2TmZJb2pFQ0hQQ3A1cnFheFlTdE8tNGVFUEhoamRaWlo1NnNCelhsLWpSNkpVRlZDNmFxa0x6S1hlY21PNW1MSXEzT1pyNEhQcW1tOURYUUdkZ3IwNHg3Rjk4RTlYdVA5SHRIZWpWSnVNYUtJQkFPNENGbnJuS1VKanRIUGVZN1U0OXZvSXNnZm1JWjBwOEYtUUl2TXBHZ0h3d1FENjVwazU2RkNidThESWRtNm5qdTVZSGJJT2ozOTJkNkFsb3Jn0gHrAUFVX3lxTE1hTzN2YmR6R09VMnR6aVJyVUhPVy0taVljcFlKc1ZibGpORnZOZklvakVDSFBDcDVycWF4WVN0Ty00ZUVQSGhqZFpaWjU2c0J6WGwtalI2SlVGVkM2YXFrTHpLWGVjbU81bUxJcTNPWnI0SFBxbW05RFhRR2RncjA0eDdGOThFOVh1UDlIdEhlalZKdU1hS0lCQU80Q0Zucm5LVUpqdEhQZVk3VTQ5dm9Jc2dmbUlaMHA4Ri1RSXZNcEdnSHd3UUQ2NXBrNTZGQ2J1OERJZG02bmp1NVlIYklPajM5MmQ2QWxvcmc?oc=5",
-   "norm": "crude oil rebounds as saudi supply risks offset hopes of west asia de escalation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues and asset values for energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel can dampen vehicle demand and squeeze margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "ET EnergyWorld",
-    "ET Auto",
-    "Outlook India"
-   ],
-   "title": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET EnergyWorld",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T09:46:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10247,15 +10224,51 @@
    "ts": "2026-12-16T09:34:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "c6c5bf560e784286",
+   "impact": 5,
+   "line": "The Indian rupee fell to 92.09 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMmFFczB0TDJIbk5Gdlp1WV8xamdwY1hiT081RS10T2dUNTVnRWRtckVEclQ5UmlxbF9hcFFuQ21Ea1BBRGd2VC0wU1l1M1QzN0tmVFM3WENOcW1sVnJBYnQ3YXFWZUhrT2ZsNEs1QnVXN20zX2N1ZXFhTWxsWGE5SzR2ZzktQ0JLVlJJTExPMDFOTmxMalp2eE9mazRyVWZwWGV3bE5iak9vZU5vZEV3Sm9RLUVhVGhTcmkyT3ZjNFNkY0F1UGw1WTdiY2VGSFkxOU5lTDJQcUdTbmVVT2fSAeQBQVVfeXFMTkduWFFzd0JFOXdvRkxOUkQxSVVROENtRWhpbjdWV3drR3FMSGxidGdXR2dkLUhmOHplVExpTEc3VUg3cmEtNk9sY2hJaFh2U3h5VE9PUU5IWjd1TGxFWENGejVFcE1zZEQ3aFNzWlBVcnNSc1d0VlhaQ3NCQkxZVUZnTk1RWWthTzVPd0dzZkd6YUtyYmxtM2xuR21OTHB4SVpjcnBYeEZrbENISTJQN2ZtQlVXSDNQUkkzRXRwMnNlYjBIbDB6THYwZXJNSnhWb3NSaWxnMXBYUVN5MjdzZDZzcEsy?oc=5",
+   "norm": "rupee trips to 92 09 against us dollar as fed rate hike bets lift greenback",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "IT companies earn in US dollars, so a weaker rupee increases their earnings in rupee terms.",
+     "sector": "IT"
+    },
+    {
+     "direction": "down",
+     "reason": "Energy companies face higher costs for importing oil and raw materials when the rupee weakens.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Rupee trips to 92.09 against US dollar as Fed rate hike bets lift greenback - BusinessLine",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-16T10:20:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T08:45:43.478633+00:00",
- "last_risk_check": "2026-12-16T09:31:07.600086+00:00",
- "last_wrap": "2026-12-15",
+ "last_risk_check": "2026-12-16T10:45:49.462877+00:00",
+ "last_wrap": "2026-12-16",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
@@ -10267,8 +10280,10 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "67352a8e3278c31f": 1,
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
+  "70ef8a6bca4f2e4c": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
@@ -10277,10 +10292,8 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 1,
-  "c6c5bf560e784286": 1,
   "d5a74427ca9602e0": 2,
-  "d944fd0e3cc346c0": 1,
-  "dc3a6501e2eda4dd": 1,
+  "d944fd0e3cc346c0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10544,37 +10557,17 @@
   {
    "score": 54,
    "ts": "2026-12-16T09:31:07.600086+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-16T10:45:49.462877+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-16T10:45:49.462877+00:00"
   }
  ],
  "seen": [
-  "4cbd819d3d8d2871",
-  "5a020c88e5cabbf8",
-  "335f0d25571a3958",
-  "262e993b49104bab",
-  "7395cdff7ea71ed2",
-  "c6c0849c298e9971",
-  "2aeb1be6d5815b8c",
-  "2eb39260b8d14e1e",
-  "49e4504d8f9fc80f",
-  "3d61807eaa9f3165",
-  "9f7ad17c4858fe43",
-  "18babeb8dcfdc333",
-  "3d0d25ceef8c6e2b",
-  "a89d2b3367d9baa5",
-  "eeb2f0c3d9b77d3d",
-  "b34fa4639f914980",
-  "6e56b4e29a54ff7b",
-  "ec8fe8d5dec3a4ec",
-  "d9be84aef6521c4a",
-  "c86f8d0c1faa3cbc",
-  "cfe71d5cc7b5dc02",
-  "a35309d466aa9f49",
-  "3b7d52d11fb90d89",
-  "edc5b11b9ed108b0",
-  "ddee774f9233f3c5",
-  "6e002269a8ec9a62",
-  "ed1fefd7e26f84d3",
-  "932425d937c2c8e8",
   "f248fa6e384db0e8",
   "91632b0a82026741",
   "9f1849df360c2788",
@@ -14546,6 +14539,34 @@
   "8a670890a4fa730c",
   "6a67721401d1e1c3",
   "05de3c9535877df6",
-  "2f5a909b04f5a97a"
+  "2f5a909b04f5a97a",
+  "71dcb1181f8e9313",
+  "61d81585b9e50969",
+  "e594437d8be4c64b",
+  "94a21d481285b0ad",
+  "375944b8d850db91",
+  "d5a7684cb9e647d5",
+  "998f0b27bf60628a",
+  "8047ad5c59f03ae8",
+  "d1d94c97adb98c84",
+  "910a4702021d421b",
+  "af25bab4fc4c9324",
+  "32f58ce897ba6aad",
+  "a84956e943a6deea",
+  "7a23c4489161a3de",
+  "cb8bf62c4afffb52",
+  "6f2b40b8408b9bdc",
+  "31a4db9a18195fa6",
+  "f1a1995b0120e1be",
+  "fd5cf1eb59b5d03c",
+  "5c48ab10b1fec7d4",
+  "86eff27a42332572",
+  "a24909b93c09422d",
+  "7f6ab5e2d04c5545",
+  "8fcd4f17eba15827",
+  "3ad6661464f9a083",
+  "dc3a6501e2eda4dd",
+  "c6c5bf560e784286",
+  "ed4655d2cfde3d40"
  ]
 }
