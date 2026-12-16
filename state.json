@@ -9,149 +9,39 @@
    "ts": "2026-12-16T03:45:40.798476+00:00",
    "verdict": "mixed",
    "why": "Markets care because the repo rate dictates borrowing costs for businesses and banks, directly influencing market liquidity and corporate profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2xDMVQ5NTEyTmlsSXdEQS1naUZJLXlpMFVaWEVWUHV2ZFZGVHM4azR0Y3RQSjNURktlR3pJSHFGelhFZlBHdnJWQjZVNjI2M2F0dXdJX1VCeWttZVQ3VTNGWjMyUlF4MDZPWkFHRWNKUW5SdXQ1bEkxdS1wQ3N4REVoS1p4cmJ1cWwtcmo5VTllaXRkWnVta0xqNHJIajlVVGlvVlVPWGdtOXp6QjF0QQ?oc=5",
+   "sec": "Banks, FMCG",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "The RBI Governor stated that the central bank is keeping a very close watch on inflation.",
+   "ts": "2026-12-16T04:01:15.753280+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets track the central bank's stance on inflation closely to guess where interest rates are heading next."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOG43LTJZVktIWi1FWDlQVjV0Tk54OEJwcE1NeWNvaENhRmdfMnpWdWVIandSTlhZRzd1Z3VCSGJpOG91UlB4cVhDYk9OMWg1XzZ5MVg0NWhBaWluemFrUzRROEMxQlJyajBiN2p1dHRXUVo4XzdIbEdoSkhCbnpNTUZLblhaai1YLU51SV9QcExXOWVpb1BGcEVfWUNrcWVoXzhXOGFR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Action Forex)",
+   "title": "Brent oil prices have fallen below a key support level of $85.30.",
+   "ts": "2026-12-16T04:01:15.753280+00:00",
+   "verdict": "positive",
+   "why": "Oil price movements matter because India imports most of its crude oil, affecting national import bills."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWDJNMXJhRjF0bWViMFFlODVwN0E2d1pfalN1ZkFMZ2pzODYwYlhPVHVBbEQ2T3NrNl9OcktlRksxM1A4dEFYWkgwblRpdW5vaG9WMy10QzR1aFRrY0JlOXAybmp6alF3U2VnRnlaUm5NQk1RbFNxNEZ4LUoxQkt1R19sWWp2Ykc4aEF5Mk5MeUR0M01UNnlDMHNWcnQ5SUtmT3Nqc3lqaDF1ZmNRaUxHOXlXOUZUSGF0U0JwZ3M1emJyeHlsSFNURkxadEZKaThkcWhIRWlMaEFsNl9Dc3JsMG83Qlk5ZU9HN1M2TnRVWlNEVmQxTkVrc3BxclRYWkt1V3c?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Nomura expects long-term export advantages for India under an interim trade deal with the US despite a 17% tariff.",
+   "ts": "2026-12-16T04:01:15.753280+00:00",
+   "verdict": "positive",
+   "why": "Markets care because trade deals affect the earnings of Indian companies selling products to the United States."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4520c3965f42a8ee",
-   "impact": 3,
-   "line": "Nigeria has met its oil output quota for the seventh month in a row.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSHR1WVNMZW8tR1RaNGdDaWhlZGtRWXhkcEtmUDdnNWwzbG93ODJTNzVtQktkNnh1eUFwOVJucFlfeVZlOFJ3NGIzdFFTaEJ2YW1GSWxldzJsYjhsNzRqX0JuVzBjUDVMRXNtVWUyMldpd3liSm52S3A0X1BzQWJ2dWRER0duNXkxMXRrVGl2WVlkVXdrUVktVkFkM0cteG0wM1Z0V1lFR3RuWEcwMUY1X3J5VQ?oc=5",
-   "norm": "nigeria meets opec quota for 7th straight month output rises to 1 71m bpd",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Steady global oil production helps stabilize the energy sector and fuel supply.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "THISDAYLIVE"
-   ],
-   "title": "Nigeria Meets OPEC Quota for 7th Straight Month, Output Rises to 1.71m Bpd - THISDAYLIVE",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:49:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "332caaef26226961",
-   "impact": 3,
-   "line": "Indian stock market indices remained flat while specific companies saw notable share price movements.",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MTZQdkxtODYzSmdCRXR4MzNrY3lpRTF4NmZZVTRxUzFzMXJRY292MzZUOHh0cFpuRnh2eWU1cEQ1S1lmd2xKblRsWVVzeWRqdXNr?oc=5",
-   "norm": "stock market today sensex nifty 50 flat india vix leaps 2 endurance tech zooms 9 natco pharma 6 hero motocorp falls 6",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Hero MotoCorp shares fell 6%",
-     "sector": "Auto"
-    },
-    {
-     "direction": "up",
-     "reason": "Natco Pharma shares rose 6%",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "شبكة تواصل الإخبارية"
-   ],
-   "title": "Stock Market Today: Sensex, Nifty 50 Flat; India VIX Leaps 2%; Endurance Tech Zooms 9%, Natco Pharma 6%, Hero MotoCorp Falls 6% - شبكة تواصل الإخبارية",
-   "topic": "Indian stock market",
-   "ts": "2026-12-14T04:03:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e7a6a2e79ea30ada",
-   "impact": 5,
-   "line": "Crude oil prices went up because of reports of an attack on Saudi energy facilities.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNXFGYktJdUtmNGRjczQyV0QyUGpuTjVkM0FraGF4T29EMEdodVQ2QUVnX0N2bFRKcVNiaDAzM0FNQzdOS1ExUGdEOXRYams3bWdTMjUtNmh4ZFlHQmszTEJPWmdYcnpjT2s0UmIyMHNySVVqRmxyTzZ1S3JUYjljb1JLREpYT2Y0UzJmR296cjFxVUlqRjdYVmUwU3AxNk5BR0tVanZCOUNHem44UGlBQkdlTW9HUkMteloyVTlUSnE3WXNhTzBnSURnU0VpYUhpdWpISl9qV1JiWWY1WmFjS1JLOFU4UdIB7AFBVV95cUxOQmFPcTlfeFY2WXpzbDFjc2hxZ2sySnYtOXd4WHphcUp5cVoyOVNWWnpVOWhNNjJkNldzOHAxUmZZLTBQeG55QXRWT3ZaSVRJbnEtUGN6Q1p6MWIwblcxallvdXZlTVlqSVM5dFdYU2pxbnVZU092S1NzTEwzajJMbTY4OExzQW1TMnZMMEkxWlhnQ3NyZTRpQUVyU1ozVmQ1NGFpTUJjQmRlaXMwVlJ3c3VEaDNIM1gwSzV1ejZwS2NucWZUdFVNWXJnMnJLVU5janNsczc5Qk4xZzVJNVl4VjNKdnU5Q0NpdEFfUw?oc=5",
-   "norm": "crude oil prices rise amid saudi energy attack reports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices generally lift the values and trading prices associated with energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil prices rise amid Saudi energy attack reports - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T04:14:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "19ec74154e8f8df7",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open positively today, led by early market indicators.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa2ZKS3BZaVVhQVBJRnFUdGJnVmhzamNaTFJlbExISDZ0WkRGM2hRdkxxTndCbzAxRVJJTnM2UEFVdU9VTVc3VEloak9OWm11MzVybTBwZl82bmtBN3F6akxySFNfczdQdFplTC1Ub045THZwMW43X25STXZMdjlDRERqcVJ6SXRfcU9pemJCNnNQRTI1T0QyNVMwc2xFZ285bktYMjVtOTE2elVJdE9Bbzhfc05qZ3VMYThzcFlia3RJYTlyald1N2R4R0tqWXhhTFh0SkVqOG5uX1dfT2JRajFzOEd4Z1RvV3p0Q3FvRnR6TWs?oc=5",
-   "norm": "pre market 14 december 2026 gift nifty points to a positive start as investors assess crude oil and global ai concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global AI concerns are being assessed by investors.",
-     "sector": "IT"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are being monitored by market participants.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Pre-Market 14 December 2026: GIFT Nifty Points to a Positive Start As Investors Assess Crude Oil and Global AI Concerns - Kotak Neo",
-   "topic": "Pre-Market Outlook",
-   "ts": "2026-12-14T02:38:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cad4832b9ee73684",
-   "impact": 3,
-   "line": "Crude oil prices are trying to recover slightly after being sold off heavily.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkt4NGtWdXpQb0lKSGhyaWJfaldLZXhQNGJrd0JQYzJJMDNUS25Ib2Y4ZzBPUjlLb0duNWRHaHhuT3hzSDhVYnhCeTJWRXB4MGRlQ3JkV203NWRwTHk0c1RxMlpnNHN3OERtZ2JRSVZDa0VXNURaQjlEcWFtSzJSNlpHYk15c1dZcjJNcDJOcHY0VGJ2TXYycWlsVGNIQTlfOUw5M3RCcjRDTTUyUXBRdG5vLVRtM2h4Wk85Q1FSVloxV05odnB5N2l0VEt3WVJsU3BmU2NaZ2VKN1E?oc=5",
-   "norm": "crude oil attempts to ease oversold conditions analysis 14 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price adjustments affect energy companies and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Attempts to Ease Oversold Conditions – Analysis –14-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:50:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10121,14 +10011,148 @@
    "ts": "2026-12-16T00:58:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e8d62351c2a5cb67",
+   "impact": 5,
+   "line": "The RBI Governor stated that the central bank is keeping a very close watch on inflation.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2xDMVQ5NTEyTmlsSXdEQS1naUZJLXlpMFVaWEVWUHV2ZFZGVHM4azR0Y3RQSjNURktlR3pJSHFGelhFZlBHdnJWQjZVNjI2M2F0dXdJX1VCeWttZVQ3VTNGWjMyUlF4MDZPWkFHRWNKUW5SdXQ1bEkxdS1wQ3N4REVoS1p4cmJ1cWwtcmo5VTllaXRkWnVta0xqNHJIajlVVGlvVlVPWGdtOXp6QjF0QQ?oc=5",
+   "norm": "our focus is to keep arjuna s eye on inflation rbi governor",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Inflation focus influences whether loan and deposit interest rates go up or down.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Inflation directly impacts the cost of raw materials and daily consumer goods.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Our Focus Is To Keep 'Arjuna's Eye' On Inflation: RBI Governor - NDTV Profit",
+   "topic": "RBI inflation focus",
+   "ts": "2026-12-15T22:46:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f8e2638a7aa0f302",
+   "impact": 4,
+   "line": "Reports suggest India's current account deficit may ease to 1.7 percent of GDP in fiscal year 27 due to falling oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYmt0alBQaVZOTzVkOEhJSm1qNTBzM1BoRFBudUxhMU9sZmUxYkJEVjdvc2JBQzIxNDZjUURpVzN4NmhIOS0zdjljRExta25MUjRCNGhVSnJwUDltcjI5MjJRZF9sbTVUc2NfeHFmaklOZ2FjaHlhaklZVGNvSmpLcHpfMHdIRTUzcTI1TENtWHlHOTlKNU1GM215dzZSVmhZLXQ0eGdrcXBWbVV5dVNDZ0hnVndJUWhVemYxTzVuUWlqUzFvY3lMMk9MOTctTzMyNFJ6ckdKdmZqMFNr?oc=5",
+   "norm": "india s current account deficit seen at 1 7 of gdp in fy27 may ease as oil prices fall reports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Falling oil prices generally ease input cost pressures.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "India's current account deficit seen at 1.7% of GDP in FY27, may ease as oil prices fall: Reports - ANI News",
+   "topic": "Current account deficit",
+   "ts": "2026-12-16T02:52:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "594e719d6f751899",
+   "impact": 4,
+   "line": "Global oil prices rose slightly after an unexpected drop in US oil supplies.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlk0WEJFLVlvVFo5X3NkR2IxRG9RS1VEWlBWNG5TVXRSSklKOEhmaVM4TXpseWk2QW50UVItazZlU1U1Y2lDODlIakNyNVd1V24wTGplMV9Qb3FPS0RNS1Y0bDEtOUplZTZ6MXhyenlSOHQxXy1sVl92eTZ0OEFIOVl2LUpjTEFiV214bGp1NE16TTQxaEVzQ2txOTlvRzlSTVYyclcyd29Hemo1eWphdkN6YTRrMlZkS09mRjdHalJYLWpwdGNKZXhnczFFT3ktQlJhedIB2gFBVV95cUxNMHlLZENLX0QtdW10SDJlV1dzbnlQZUd2Z3dQajJ6cmtuSjNyd3FHcEF6aHRxdjhuZVY1R2tkdWVhNkxmLXNvQTN0VWtQWTgzcmlmd1d6UFN2SURiN3pCUkVGVHlLVzdfLXlaOTlQLWNYbFhGa1Yxa0pMTk1KZnNveDFXV1lLaUhtUlVjXzU3X2J6TVBBU3NyUFFSam12VHc1NDFZVW9NTXhVSVNRZ3dYZ1hBclM2ckdVV3hMMEVzTmhxY25UbDBMQUM5OVpRSFNkWXZBVzZ2WXU3UQ?oc=5",
+   "norm": "oil prices edge higher after unexpected decline in us stockpiles",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Global oil prices edged slightly higher due to lower US stockpiles.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil prices edge higher after unexpected decline in US stockpiles - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T02:43:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "35731eb4963c1711",
+   "impact": 5,
+   "line": "Brent oil prices have fallen below a key support level of $85.30.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOG43LTJZVktIWi1FWDlQVjV0Tk54OEJwcE1NeWNvaENhRmdfMnpWdWVIandSTlhZRzd1Z3VCSGJpOG91UlB4cVhDYk9OMWg1XzZ5MVg0NWhBaWluemFrUzRROEMxQlJyajBiN2p1dHRXUVo4XzdIbEdoSkhCbnpNTUZLblhaai1YLU51SV9QcExXOWVpb1BGcEVfWUNrcWVoXzhXOGFR?oc=5",
+   "norm": "brent oil drops below 85 30 support",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices affect the revenues of oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Action Forex"
+   ],
+   "title": "Brent Oil Drops Below $85.30 Support - Action Forex",
+   "topic": "Crude oil price",
+   "ts": "2026-12-16T02:48:51+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6074df6ae2b35599",
+   "impact": 5,
+   "line": "Nomura expects long-term export advantages for India under an interim trade deal with the US despite a 17% tariff.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWDJNMXJhRjF0bWViMFFlODVwN0E2d1pfalN1ZkFMZ2pzODYwYlhPVHVBbEQ2T3NrNl9OcktlRksxM1A4dEFYWkgwblRpdW5vaG9WMy10QzR1aFRrY0JlOXAybmp6alF3U2VnRnlaUm5NQk1RbFNxNEZ4LUoxQkt1R19sWWp2Ykc4aEF5Mk5MeUR0M01UNnlDMHNWcnQ5SUtmT3Nqc3lqaDF1ZmNRaUxHOXlXOUZUSGF0U0JwZ3M1emJyeHlsSFNURkxadEZKaThkcWhIRWlMaEFsNl9Dc3JsMG83Qlk5ZU9HN1M2TnRVWlNEVmQxTkVrc3BxclRYWkt1V3c?oc=5",
+   "norm": "india us interim trade deal nomura sees long term export advantage despite 17 tariff picks four stocks to buy",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "India-US interim trade deal: Nomura sees long-term export advantage despite 17% tariff, picks four stocks to buy - TradingView",
+   "topic": "India US trade",
+   "ts": "2026-12-16T03:33:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T02:30:58.371345+00:00",
- "last_risk_check": "2026-12-16T02:45:45.841951+00:00",
+ "last_risk_check": "2026-12-16T04:01:15.753280+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10147,6 +10171,7 @@
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
+  "bec8188509b9e9ca": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10387,33 +10412,13 @@
   {
    "score": 47,
    "ts": "2026-12-16T02:45:45.841951+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-16T04:01:15.753280+00:00"
   }
  ],
  "seen": [
-  "e5b17544e7226f08",
-  "d738dae78e98c242",
-  "a59142fd80557441",
-  "0f5b3a6d32352670",
-  "799bb5ad699e8fbf",
-  "5f68d322ce6ff976",
-  "ee1b8817d4f7192b",
-  "ed4ace73eb57cde1",
-  "35e9a061d99589b8",
-  "e73dbe587c8984cc",
-  "b167635f0feb4a07",
-  "e1c23ae2cdf072e9",
-  "dd885566e34eda29",
-  "b62f7dba8e554048",
-  "45110478ef97485a",
-  "379679c68a07e007",
-  "5d9ec1057902b8f8",
-  "7ca8581b533655dd",
-  "fb3f939a8611e8d7",
-  "8f18973a78175c98",
-  "1496e067ba36b106",
-  "9619edf490ece30f",
-  "b30506a11190a4ae",
-  "1cd3598632b7c35a",
   "5fd2c5dc9996ce58",
   "7597230095223cd1",
   "b280b161a2bc8d20",
@@ -14389,6 +14394,30 @@
   "4eb9438d06a07b4a",
   "6849c945c72ed16d",
   "2440ce44a9552204",
-  "9bce3b2097c9214f"
+  "9bce3b2097c9214f",
+  "e5a01d5b215f046c",
+  "0b57f4f505e5f8eb",
+  "b7a34a233e06a49f",
+  "993c76c1b7cc47c3",
+  "2890f18a445218ba",
+  "58e207cba537e0e2",
+  "af21de903c1daeee",
+  "1682c64f79a3da6c",
+  "808b94663b36d67b",
+  "5d070a1413c3071e",
+  "a051ef50bbdff5a0",
+  "f754c0aeba237110",
+  "fc6762eb0810faa7",
+  "c6709b7593aa9c88",
+  "518722233c86180b",
+  "aee1f02d31dd72e7",
+  "3c2f2b5fbadf906d",
+  "1c000e41c179e2a3",
+  "48e0f6edb13aaa33",
+  "e8d62351c2a5cb67",
+  "f8e2638a7aa0f302",
+  "594e719d6f751899",
+  "35731eb4963c1711",
+  "6074df6ae2b35599"
  ]
 }
