@@ -219,113 +219,29 @@
    "ts": "2026-12-15T23:45:45.163704+00:00",
    "verdict": "positive",
    "why": "Crude oil is a major import for India, and changes in its price affect the country's import bill and overall economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEJfSzJDZmhJWlc0V2J6ZGhpYWFXVGNwbmY3RkI4SEJ1Sk5iQVo5dGt1ZUlBUDFTamR4WVB1SFNld2VTbU92cnFCY2g2Q3lLR09DdHFSTFVSeTNjcmFFcE9tSUpBUGhOUDJqSXN0NGlYVGt2ZzhpOXVTMjJySjBjSWxPMjhUX3JaRDVja0hrb3Npempud01ZakR1M1Y2N3NHMnlfVzJuUzgyYzBES2FGdEZ0TlJsOERkaTk4?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (Business & Financial Times)",
+   "title": "Expert Edward Nana Yaw Koranteng warns that gold prices could drop further due to US central bank interest rate hikes.",
+   "ts": "2026-12-16T00:15:44.911727+00:00",
+   "verdict": "negative",
+   "why": "Markets care because gold is a major global asset and a popular safe investment during uncertain times."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Motley Fool)",
+   "title": "The Federal Reserve is hiking interest rates, raising questions about selling stocks in December.",
+   "ts": "2026-12-16T00:15:44.911727+00:00",
+   "verdict": "mixed",
+   "why": "Global markets watch US interest rate decisions because they influence how foreign money moves in and out of countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "992cc144532054d1",
-   "impact": 5,
-   "line": "Crude oil prices fell slightly to near $85 per barrel due to worries about too much supply.",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zU3NUWmd0aXZ6UjdXdGNtMGJ5VDY4YWVKV0hBTFFoQzhVdkdmU1ljWDRpQzZYVG9EWDJTWUs0aXZjS29BM2U3NzZYSWlMdGlhTk13Zw?oc=5",
-   "norm": "oil slips on oversupply fears despite hormuz tensions brent near 85",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices affect oil companies' revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "bloomingbit"
-   ],
-   "title": "Oil Slips on Oversupply Fears Despite Hormuz Tensions; Brent Near $85 - bloomingbit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T01:31:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9fe5c2c6474e5344",
-   "impact": 5,
-   "line": "Brent crude oil is trading near $85 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk9ucm9XbS1NV2dQd040aHJVQnZoSHpfY09XQzZZcnh3a3BqbHMyZEZKTHJ3a2tZZHlSRGlvRkI0QWlaSW95YU9xT01HaTBzS0hkWE9kenc2YUxvdU85Zzl5NEp3andJY2NCTmNTbDVzUHJTa3ItNmRTUFF3N25peTA1S0NFTi1EbFBrYkkzeDZnMnVFczBEQUlaa1I0a21Gd0VKU1JOU3RscG9SYnpQQlBzdC16TXVLQ3pGZmc5Ums5VHV6V0otMXJqbXRsQ1htNDZJaF93S3k1aE8wSWZlV0tKQkIzd1BLUzVxbS1TSGVUMnNrcnZPX9IB_gFBVV95cUxQZkdXajNkV0ZPRk52OENSWUlDVU5XYktOaXR6TUU3eUZoMjVaWjUzU1F3RTdnM2xiUlFQblVraVRsRGoxQWROcnpiMHc2aVZSenZLR2FxNUlkTGxZVVlsYzBpMG1ldE9wWWhZTmJpQVpPb3pzLTBjYVphbFJ5VHYzMGNsT21ibXFSNWowY0Joa1BzNFZ5b05jSnlhTmFhU3Y3cEYwNTVDMGUzQk5FaWxLSXZtM2hlSWFNY3Nrb0pRY0dKcTlYZlZFMHdhZW1JLWMxVlFHUnU0cGFQSjl4cDI0UGJBVkhaVjNhODJ6S21WVXpZcGJINGM4allzM2J4Zw?oc=5",
-   "norm": "crude oil price today brent trades near 85 per barrel what s the outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Crude oil price today: Brent trades near $85 per barrel; what's the outlook - The Times of India",
-   "topic": "Crude oil price",
-   "ts": "2026-12-14T01:44:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9fe69566c0890d21",
-   "impact": 5,
-   "line": "Brent crude oil prices rose above $85 per barrel in Asian trading.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYnJPREtEX09HVlIxaXdVdnVTOFYtLXQwUjBlVk9TOTg4QlhkcnVSOEd3c3pzZExHTTVJa0NuV2M5NGczQVowNHlRX25vSzhyMzVXRER6d3FNWElBa2ZYZDJ4UzZRM2ZhUUU5Z0tDOHBhclR2a2c?oc=5",
-   "norm": "middle east war fears ease as brent crude rebounds above 85 in asian trading",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Middle East War Fears Ease as Brent Crude Rebounds Above $85 in Asian Trading - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "03db9341a23ef033",
-   "impact": 3,
-   "line": "Iraq's oil minister stated that the country has no plans to leave OPEC.",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGcnRfYXN5N0tzNUlSWk5zaVJCMVM2VmxqM3dVVnBuTzVhemlycGd1bTJXOXNaTGNIeFhhRjFCMlJoSGhJNTNHRWFQbmV1Vk1HTTZHbUZNQUt0b0Y2dmVkb3RuQ0tmeHJh?oc=5",
-   "norm": "iraq has no plans to leave opec oil minister says en bd pratidin com",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Iraq's continued membership keeps OPEC production policies stable without major disruptions.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "en.bd-pratidin.com"
-   ],
-   "title": "Iraq has no plans to leave OPEC, oil minister says - en.bd-pratidin.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:05:44+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10339,6 +10255,104 @@
    "ts": "2026-12-15T18:17:15+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3de388664be37516",
+   "impact": 5,
+   "line": "Expert Edward Nana Yaw Koranteng warns that gold prices could drop further due to US central bank interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUEJfSzJDZmhJWlc0V2J6ZGhpYWFXVGNwbmY3RkI4SEJ1Sk5iQVo5dGt1ZUlBUDFTamR4WVB1SFNld2VTbU92cnFCY2g2Q3lLR09DdHFSTFVSeTNjcmFFcE9tSUpBUGhOUDJqSXN0NGlYVGt2ZzhpOXVTMjJySjBjSWxPMjhUX3JaRDVja0hrb3Npempud01ZakR1M1Y2N3NHMnlfVzJuUzgyYzBES2FGdEZ0TlJsOERkaTk4?oc=5",
+   "norm": "gold price can fall further on the back of us fed rate hikes edward nana yaw koranteng warns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global gold prices are facing downward pressure from interest rate hikes.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business & Financial Times"
+   ],
+   "title": "Gold price can fall further on the back of US Fed rate hikes - Edward Nana Yaw Koranteng warns - Business & Financial Times",
+   "topic": "Gold price trends",
+   "ts": "2026-12-15T23:59:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "83ce05b724f3e8ce",
+   "impact": 3,
+   "line": "Everyday investors sold crude oil inverse financial products worth ₩45.3 billion as forecasts pointed to $50 oil.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1S2ctS2VoQUlVY0JCVXplcXFwV1d0cTNPR1k2TzVhSFdRWlAxT2p6VXhwOWl2Q0RrTmxvZE9pcjRvYmlWZUJncmtLLW5uVVVaOWlTT0p0SFpRMjdiTzBBMGhNc3NIbW9DY0RuSVVWandHVFZUNFE?oc=5",
+   "norm": "retail investors sell net 45 3 billion of crude oil inverse etns as forecasts point to 50 oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices generally reduce revenues for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Retail Investors Sell Net ₩45.3 Billion of Crude Oil Inverse ETNs as Forecasts Point to $50 Oil - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-15T23:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "460f574205c8d374",
+   "impact": 3,
+   "line": "Gold prices remained steady as traders watched lower oil prices and stubborn US inflation.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+   "norm": "gold steadies as traders weigh lower oil and sticky us inflation",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Bloomberg"
+   ],
+   "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
+   "topic": "Gold and inflation",
+   "ts": "2026-12-15T23:44:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f251b51fc453e0e5",
+   "impact": 5,
+   "line": "The Federal Reserve is hiking interest rates, raising questions about selling stocks in December.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
+   "norm": "should you sell your stocks in december now that the federal reserve is hiking rates history says there s a clear answer",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate trends can influence borrowing costs and foreign fund flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Motley Fool"
+   ],
+   "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - The Motley Fool",
+   "topic": "Federal Reserve rates",
+   "ts": "2026-12-15T19:45:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10359,9 +10373,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "83ce05b724f3e8ce": 1,
   "8770d6c3026de17f": 1,
-  "8d4ad8ac7d02e592": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
   "d5a74427ca9602e0": 2,
@@ -10591,16 +10603,6 @@
   }
  ],
  "seen": [
-  "5699810a1098f673",
-  "4627dc1f5c3472b4",
-  "1ca93ec5b81e6f74",
-  "7f06f1aaa0217d5b",
-  "bc538a28dd7fde24",
-  "eca5bc023770890e",
-  "1e0dd829473b04ad",
-  "dd437746c08c8e63",
-  "87bfa2893e6579fa",
-  "f508cbbc98bce832",
   "f6d21ca0995781f6",
   "7914af7f27454724",
   "ad22c0967f11eb7f",
@@ -14590,6 +14592,16 @@
   "dcd278975963b87f",
   "a29950d9df87fa4d",
   "e22fe59f438b0e3c",
-  "f034bcdb68d367bd"
+  "f034bcdb68d367bd",
+  "bbae54af9350f312",
+  "8ef5395616838bfa",
+  "8a8b767fef0c35ed",
+  "044662e3e228c7c0",
+  "3de388664be37516",
+  "83ce05b724f3e8ce",
+  "8d4ad8ac7d02e592",
+  "460f574205c8d374",
+  "f251b51fc453e0e5",
+  "fbb4b563b2ff8071"
  ]
 }
