@@ -169,101 +169,39 @@
    "ts": "2026-12-16T08:01:22.765280+00:00",
    "verdict": "positive",
    "why": "Lower crude oil prices reduce import costs for India, which helps ease inflation pressures and supports the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Z04taDZWRUlfQVBLLVg0ZDU5VWlFS2EySzRZUTZ1ZzMtdzVYM0ZFOXQxRzRIcTYxY1NmNjlDSGJFX2lHVDMzWTV2elhqM1pWUkswWjBtSjdHTE44NW1PdEViR0VzUDg5N0xVMmxuMFZueDBGcWc?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (UkrMedia News)",
+   "title": "Brent crude oil prices dropped to a four-month low of $83.17.",
+   "ts": "2026-12-16T08:15:43.497501+00:00",
+   "verdict": "positive",
+   "why": "Lower oil prices help reduce inflation and ease trade bill pressures for import-dependent countries. Markets typically welcome this because it protects corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMEdsYklCYlFfYkM1OGZ4c2pZR1VaaFEyTFpaRDBjcFAzRVF5ZVlEczh5T2VsTGtKLUI4eWxtbEpETm5ITHRMZXBVTEVPNk1YUFA3bllpQTA2MzF2SzY0OThqWkVQam85RGo0VVNRMnZaeVpsY1JUNk0wdnozRjVKMzlsdUh0QmZSclE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Goa Chronicle)",
+   "title": "Crude oil prices went up to $83.58 after American storage levels fell unexpectedly.",
+   "ts": "2026-12-16T08:15:43.497501+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries that buy oil from abroad, affecting overall economic health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOEt0c240VDFOM0ozRFZrMTRMWkVXQWozb0pxZDF5aFNmVVpNTjQzTDE2bUgyRG10NlZDMDBsQjVTWF9wRHFONDN5dTVpRjRNZEtHNVNhT2lIdkpraERlNjVacTQ3MHBXU3lncDZYMDRRSWczSkJKZTNHOVAtVnFsRi11cWIwTUpVc1FITElqQi1qNnFTM0FuYlRZTFRjX3hGOFFZODFDdkFreUU4Qzh4MFc3UmZHRGZKUFFGSWxkazF0bnQxVlVNc3Q1RFluUzA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Deshabhimani)",
+   "title": "US President Trump claims India has agreed to cut or remove taxes on industrial goods from America.",
+   "ts": "2026-12-16T08:15:43.497501+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets watch trade agreements closely because changes in import taxes can impact manufacturing costs and company profits. Any shift in trade rules between major economies affects investor sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "344a4fa5dcaf05d2",
-   "impact": 6,
-   "line": "An expert predicts the Nifty stock market index could reach 30,000 by 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0pTMXFUUEJKd0hFWXJJUTBHZVJycVpJdGpILTZxMXNSQm1SQk1TS0xMdTJzRGxsLXJJVXlGd2Q1NmhteTJqa29nODdaM1NSWU1FWmNqOWlBaGNBTDRNWlRlZDUtbHh2SlEtUWgxQnZ4SHlVZDRESWZzdDBtTHJLTU8weTFLaXNOYV82Q3JrNzN2SkxVVU01ZGRIUG5SbGtEUlE?oc=5",
-   "norm": "geojit s vijayakumar sees nifty at 30 000 by 2027 on oil and earnings boost",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower oil expectations help energy dynamics",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "Geojit’s Vijayakumar sees Nifty at 30,000 by 2027 on oil and earnings boost - FlipItMoney",
-   "topic": "Market Index Outlook",
-   "ts": "2026-12-14T07:57:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "997bdcb176b65c23",
-   "impact": 3,
-   "line": "The RBI has proposed a 50 lakh rupee threshold for classifying borrowers as wilful defaulters.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRkU2QlBxNWhOeHc5M3d2V04tVHpFdTZTTjRTMmxQUkVmVnV0UXZod0RlZ3F0X3RPME05SjhfVWdDTms5OC03UGQwNW5JOThFbk80SC16cVloalJZVU15VWNRM25nWXdkcXpQdnI5TjFrYnM0X0xleVd6NldKWXZwbW4tRGkyZnlxWVhfSURITWEyMENlQmk1MkR6RUxpWVF1dXJaVmhyQllqaGdjWTN0Q0RCcmxrOUhfZkptQjI0TDNRZ1NwblhwQnNlT3NuMVZfQzM1d1pGQnBONWYtaHdXaHRuTjTSAeoBQVVfeXFMT3haS0hUMDc3VXpuT0g0NTUzVGRiUk55T2VBRGpKZmFSVHAtWWQ4NEUzVmtkaDJ6S1BEYTMxc3dURXdVTnlaUFpha2ZkbFZ2cFg1a05uQ0VBekF2Slo5aGgxT05KYy16NkczYWJ4MW82T0stVDBnVnRueUV1VWZzNnp6S1JMSmJVdGF3NWpqZC16RW5TNjVEYm5kemdhUlVROURLMUk1cy1TV3RlbXZqUkFsNENlc0I2WDFHREMwQS05NF8yMGJ6MUVxUkRJRmxKLXJCbjJDeDF3S2xjOVhHN016aDE0MTZ0RE9R?oc=5",
-   "norm": "rbi proposes rs 50 lakh wilful default limit what changes for borrowers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Clarifies regulatory limits for identifying wilful default cases",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "RBI proposes Rs 50 lakh wilful default limit: What changes for borrowers - Business Standard",
-   "topic": "Wilful Default Rules",
-   "ts": "2026-12-14T08:11:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "6866a97991ed8f97",
-   "impact": 3,
-   "line": "Indian stock markets remained nearly flat as investors waited for upcoming inflation figures.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2o5X1BpYWdvOGZDTGI3TE5jUmp0d0xCYWtOdTFfbjB5Qk9Jd0NPYUxjOEI3UF9rMGZFdEZ6ZDlObUdYQng0YWoyaWZNaUhQWmVWX1BWNkJVRmhfSl9xaGFBOVFQM1NGZC1ZUlZGV2owX1VVWlZOYW5PSkJ0dmhfUTctc1pDdWhBZEFnTER1Qm5yNlNNN2htTWhSR1EwUlNyYjI3Um5pa0xMUl9DQkdKTlczU0dWVnIzNmZSZUhZSktBZWo3Zk80bGFuejbSAdoBQVVfeXFMT2RPMlA1ZVZFZTBWVzM1YzZkUTh6TlhvSUt4a0M4RGhtRzdZUFl3bVF2cXdraUpLRGp2TVd2UC1SNnprMy1HUnlnX2tINm1IcGJYVUlQdEF5d0xGRXltdDUzZDF6LVBJRnljUS14d1RwOHYzRjgwaDl5aWRDelZ4Rm1WbG9kMzBpbjZTckNIc3IxQklEMkp5WUdZa254RC00T1ZEM3h5cFN1N0paS1RvblM2X3R2UUdoLVhmWnNGSzUxcWZzenVhUUlYSjlqcXhJUnN6TUFYM3dzUVE?oc=5",
-   "norm": "sensex nifty trade nearly flat after positive opening investors await inflation data",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex, Nifty trade nearly flat after positive opening; investors await inflation data - PSU Watch",
-   "topic": "Stock market inflation wait",
-   "ts": "2026-12-14T04:22:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "91d76a2031eab78b",
-   "impact": 3,
-   "line": "Indian stock markets opened slightly higher while the rupee strengthened against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUliWkw3c1FRZGdaMlJSTllHSGhxdjJsQW9oSDFsNGR0ckJpclN1dXozUTdxYmtLSGdBa3hMWHIzbFdIVGZEcVV1cW5ENnV0S3JfNDMxRTM5OGRzZWtBX29iU0lnWFUzQVd4RDJJYTZndUVyVTFUMzlvUVlJeGd1YW44ai02QTdJd053a01ESTlZLW02NHUzUDYtcVNPRTdVM01BcG5jandTZGEyMU1wYjZ0NA?oc=5",
-   "norm": "news nifty sensex open slightly higher rupee gains 21 paise to 92 22",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Kalkine India"
-   ],
-   "title": "News | Nifty, Sensex Open Slightly Higher; Rupee Gains 21 Paise to 92.22/$ - Kalkine India",
-   "topic": "market opening currency",
-   "ts": "2026-12-14T04:31:29+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10297,6 +10235,114 @@
    "ts": "2026-12-16T07:48:49+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1fac5c6320029403",
+   "impact": 5,
+   "line": "Brent crude oil prices dropped to a four-month low of $83.17.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Z04taDZWRUlfQVBLLVg0ZDU5VWlFS2EySzRZUTZ1ZzMtdzVYM0ZFOXQxRzRIcTYxY1NmNjlDSGJFX2lHVDMzWTV2elhqM1pWUkswWjBtSjdHTE44NW1PdEViR0VzUDg5N0xVMmxuMFZueDBGcWc?oc=5",
+   "norm": "oil prices drop to four month low as brent falls to 83 17",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower oil prices can reduce income for oil producers but help fuel refiners.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper fuel makes vehicle ownership more affordable.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Falling crude helps lower transport and raw material packaging costs.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "UkrMedia News"
+   ],
+   "title": "Oil prices drop to four-month low as Brent falls to $83.17 - UkrMedia News",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-16T05:28:58+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "be79d47f4cdeb4f9",
+   "impact": 3,
+   "line": "Brent crude oil prices rose by 0.9 percent after hitting a four-month low.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSW9qdlprQmpuT01NR3ZNXy1QS0IzWDctTGxxbXZqVl8xMWdmY1hJQkJaMXRmbFlOclgyYTZsaUl6OVVOR1RYMHgyNnMtVmZTczBtNW5sQWN4Ymw4ZFpXWkIwX2NOc19DNWxOU0ZXUmM3VFFzODBYcGxZejBSbkowYUlTLTF5MWRGcHRjQzIyOS1jVER1TlNhSldjUFFDNTBHVl81aThieUI5b3BtNzNUUFd1MC0tX244elpDNXBkcExaUHJEbVBHTlhHMA?oc=5",
+   "norm": "brent crude rises 0 9 after four month low",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices went up by 0.9 percent.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Brent Crude Rises 0.9% After Four-Month Low - HDFC Sky",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T04:14:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8d724dacf69b04df",
+   "impact": 5,
+   "line": "Crude oil prices went up to $83.58 after American storage levels fell unexpectedly.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMEdsYklCYlFfYkM1OGZ4c2pZR1VaaFEyTFpaRDBjcFAzRVF5ZVlEczh5T2VsTGtKLUI4eWxtbEpETm5ITHRMZXBVTEVPNk1YUFA3bllpQTA2MzF2SzY0OThqWkVQam85RGo0VVNRMnZaeVpsY1JUNk0wdnozRjVKMzlsdUh0QmZSclE?oc=5",
+   "norm": "brent rebounds to 83 58 after surprise us inventory draw",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Brent rebounds to $83.58 after surprise US inventory draw - Goa Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T04:29:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "16ce6edc6bfba5f0",
+   "impact": 5,
+   "line": "US President Trump claims India has agreed to cut or remove taxes on industrial goods from America.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOEt0c240VDFOM0ozRFZrMTRMWkVXQWozb0pxZDF5aFNmVVpNTjQzTDE2bUgyRG10NlZDMDBsQjVTWF9wRHFONDN5dTVpRjRNZEtHNVNhT2lIdkpraERlNjVacTQ3MHBXU3lncDZYMDRRSWczSkJKZTNHOVAtVnFsRi11cWIwTUpVc1FITElqQi1qNnFTM0FuYlRZTFRjX3hGOFFZODFDdkFreUU4Qzh4MFc3UmZHRGZKUFFGSWxkazF0bnQxVlVNc3Q1RFluUzA?oc=5",
+   "norm": "india agrees to cut or scrap tariffs on us industrial goods claims trump",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Deshabhimani"
+   ],
+   "title": "India Agrees to Cut or Scrap Tariffs on US Industrial Goods, Claims Trump - Deshabhimani",
+   "topic": "US India Tariffs",
+   "ts": "2026-12-16T03:30:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10583,35 +10629,6 @@
   }
  ],
  "seen": [
-  "c57aa3e88334dc0c",
-  "9225181d3768e654",
-  "58837d3fb4c3456c",
-  "079a8146082e3cbf",
-  "119ffc61c1bdae21",
-  "b378c5e06f085b17",
-  "1ec6d5cd9c3da4b1",
-  "0f56b37858c19ab9",
-  "de32c828ca1b9e34",
-  "27d68c6640854889",
-  "0dbde3a5d33e6671",
-  "5469543dcb8112c1",
-  "03cae6c1fb50d2a3",
-  "ef2c60e8d5b28fb5",
-  "fec6013d3b8bcf9e",
-  "170e1b1594d7cd4c",
-  "20a3a10a13a6203c",
-  "2e3c2df4629cde61",
-  "9b6af37d815287f9",
-  "9e757daa8395aa23",
-  "9671fe6c448b571b",
-  "a2dbcd580a4bdb84",
-  "4a3bb60ad6150c4c",
-  "c6be64c311628cf2",
-  "674b9631f62973cc",
-  "81759c89a9114f00",
-  "78cc6fb403fb6516",
-  "240c59ef1f1f1cac",
-  "04507e1a42d46617",
   "c6cd2c913e103461",
   "0698a3e82a2cd584",
   "673fdeb0c80f2980",
@@ -14582,6 +14599,35 @@
   "2392184cc0cc4891",
   "2481f0b86e0e638b",
   "a283fd4d18fd036a",
-  "9547453c291b740e"
+  "9547453c291b740e",
+  "735f5638f66d9732",
+  "82d76a9d2cf7b570",
+  "d3038bda783e5858",
+  "15c7ded5786f5fab",
+  "ce5aa55508a27a86",
+  "a46af9181e05b20e",
+  "fc079ea39aeb21e9",
+  "95675be2b5167bc0",
+  "30a1648f422b3bbf",
+  "2c9f23bb71838d5c",
+  "385947abbb083063",
+  "1fb8207487ce13dc",
+  "be9f06969026a603",
+  "6cac3c5ac7bdaef1",
+  "f8ab8a904263732a",
+  "4612e679b611869a",
+  "430e6f22baef2098",
+  "8f355c86b2b9a7f9",
+  "94dea3921b971742",
+  "c1d26348e5eb8676",
+  "190d3402ac021a5b",
+  "0e1e64eb5d7f8322",
+  "7de6f9c5971aa2bb",
+  "1fac5c6320029403",
+  "be79d47f4cdeb4f9",
+  "8d724dacf69b04df",
+  "7a272a5588578990",
+  "16ce6edc6bfba5f0",
+  "b00bbb6a124118b0"
  ]
 }
