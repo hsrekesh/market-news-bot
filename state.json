@@ -409,35 +409,19 @@
    "ts": "2026-12-16T01:45:44.619558+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in import taxes affect how easily companies can trade between the US and India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1ozQ3RVWEE5TzZaTy1RUm8wMW1lOF9HbnJUU1ZlcmFfV0VWY0JnMkFCUHBiSkNoaC1EcjUyQ2huRHBDRTZySWFBdzlwTnZBNUIzdXRHZ0xnYW9HemhfcDZSQ0doM3c1bFpWT2lPT2JiUWNsRTJKUk9yb2xFM1dxTDVPNmU1QQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Island.lk)",
+   "title": "A drop in international crude oil prices pushed the stock market into positive territory.",
+   "ts": "2026-12-16T02:01:13.216603+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil prices because energy is a major cost for businesses and the wider economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "abcaa208aaa53c44",
-   "impact": 3,
-   "line": "The stock market is expected to open on a positive note today.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbV92a2N4YXh1Zlh5am5xRzVWVjBhemdmMXJIazVpQ25vY0ZXTG9sVWJlNzRqYXRQSldDV2JOWTc4eHktcHhTZmtNX096WGRVYXFXV3AzcXdwc0pTRVFfVmZjYmdwLThIQmp6YmZxNUlSOUE2THZTZ29YWDdaMzJqQkd0bWVBa05zVW1EOEpkZWotckh1YWZjbTh1S21VanJUeUpCRWU0eHZKTUtDRWpsSnpiYWRpMWZ5OVcyOGlGZWVFVmo1Wl95NVoyN0hWQ1dFZjh6VzlkRmtwaFNnRk05emNIbDBSOWYxbjZr?oc=5",
-   "norm": "pre market update gift nifty signals positive start for indian markets crude oil g20 summit in focus today",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are in focus today.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Pre-Market Update: GIFT Nifty Signals Positive Start for Indian Markets: Crude Oil, G20 Summit in Focus Today - Dalal Street Investment Journal",
-   "topic": "Pre-Market Update",
-   "ts": "2026-12-14T02:11:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10264,7 +10248,8 @@
    "sentiment": -2,
    "sources": [
     "The Motley Fool",
-    "Yahoo Finance"
+    "Yahoo Finance",
+    "Nasdaq"
    ],
    "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
    "topic": "US interest rates",
@@ -10513,12 +10498,38 @@
    "ts": "2026-12-16T01:24:21+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7ec65c3a81eae5dd",
+   "impact": 5,
+   "line": "A drop in international crude oil prices pushed the stock market into positive territory.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1ozQ3RVWEE5TzZaTy1RUm8wMW1lOF9HbnJUU1ZlcmFfV0VWY0JnMkFCUHBiSkNoaC1EcjUyQ2huRHBDRTZySWFBdzlwTnZBNUIzdXRHZ0xnYW9HemhfcDZSQ0doM3c1bFpWT2lPT2JiUWNsRTJKUk9yb2xFM1dxTDVPNmU1QQ?oc=5",
+   "norm": "drop in brent crude moves stock market to positive territory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Island.lk"
+   ],
+   "title": "Drop in Brent crude moves stock market to positive territory - Island.lk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T00:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-15",
+ "last_brief": "2026-12-16",
  "last_digest": "2026-12-15T15:01:19.007131+00:00",
  "last_risk_check": "2026-12-16T01:31:06.518657+00:00",
  "last_wrap": "2026-12-15",
@@ -10769,18 +10780,13 @@
   {
    "score": 45,
    "ts": "2026-12-16T01:31:06.518657+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-16T02:01:13.216603+00:00"
   }
  ],
  "seen": [
-  "cdd40a6899f22fd0",
-  "48b48279ac8d6c26",
-  "fc8403f958aed368",
-  "3954856215fd393f",
-  "b32a5c32a3dfb20c",
-  "3125180705fbc21e",
-  "1cecdbbf31d457f3",
-  "757f3de08450c327",
-  "9ca9a28fe8c9c6a5",
   "ba00b9b5b807e532",
   "a4036c0b222954ad",
   "359e74e4760616b3",
@@ -14771,6 +14777,15 @@
   "fd42ec623bdff94f",
   "1137de1b9a1c3a78",
   "088ffbe8b31a779a",
-  "9710a8eb6e2b62a8"
+  "9710a8eb6e2b62a8",
+  "9c228195f0bc8aae",
+  "62cb8b4d04819068",
+  "151b8fdffa6e0b30",
+  "2e9cb54f042f1524",
+  "093b3cfca0ec1b36",
+  "7b6f531fdf0bb160",
+  "81c3da1ea8749d1f",
+  "022f51df790b84c0",
+  "7ec65c3a81eae5dd"
  ]
 }
