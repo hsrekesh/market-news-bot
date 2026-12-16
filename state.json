@@ -39,88 +39,29 @@
    "ts": "2026-12-16T12:15:49.708565+00:00",
    "verdict": "mixed",
    "why": "Markets track oil imports because they impact the nation's import bill and foreign exchange reserves. Lower physical volumes can reflect shifts in domestic refinery processing or demand."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF9lbVU2MGpQSHg4ME9BS1VmX3RCR1FrS3VPNTdMS2NURW82a2JBUzY3VWY1bDVyMGNHMGpZdGl5OVVUZDVKSi1UeERvN1FSX1ROT0lITmZDS1FlVU81LUk2VDAzV1JZcTlrM0pqMTRrN0xBQmU0N3ZwV1JQdlZBOGNKdHYyRkRlM1lnTGFEa2tXQQ?oc=5",
+   "sec": "FMCG",
+   "src": "UNCONFIRMED - single source (SME Futures)",
+   "title": "India has protected 26 agricultural product categories from tariff cuts in a trade deal with the US.",
+   "ts": "2026-12-16T12:31:03.928374+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch trade deals closely because protecting certain sectors can affect international relations and domestic prices, though the lack of details here limits immediate market impact."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbThCRWx4VFN0NkZtTmhueWhlQmtFYmpxLVpTYUl3cFZWZ0psSl9PUHZWakNrWFRZT0FKMVk3eTBnNEZmQ2hWYWtIU2wwbjhzcVRVU1FrZ0xnMTNvVFBjcEhGNndhSGtIaDJUeUVvcmNkNElSS1puc2NlNVQxenN6OWkwUVRGYUQwZGtmLVpadjlDLUgwTGV0TlVDQWZPSVd5UENSVEJiSGxoeWFFWndtVENpNm1HZnhDNkRRYk9vay1wNENDdUF1Mi1Ndw?oc=5",
+   "sec": "FMCG",
+   "src": "UNCONFIRMED - single source (Moneylife)",
+   "title": "Indian stock market indices Sensex and Nifty closed lower due to worries about drought and inflation.",
+   "ts": "2026-12-16T12:31:03.928374+00:00",
+   "verdict": "negative",
+   "why": "Markets worry when growth threats like drought and inflation appear together because they can hurt corporate earnings and consumer demand."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "186d3aab95c08e86",
-   "impact": 5,
-   "line": "Crude oil prices bounced back due to supply worries near Hormuz and ahead of a key OPEC report.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFRoWjkxRW52SjZqVVN6TjcyYVRmSks5TXIzSklNSzdoLUlKWHdjdFk1aEpNVXA4TlZaaHl1LVRTTlE5eFRGVFJFcHdoMm9aaEl3Tjc5VHZ6RkxWZElKXzJ4cEY5Nk16SWs4OGpSTXpsVXNtYmdnMjdSLVd4TzFHZU1SOU02XzRVVE5aUFJDcE5VQVlXaThEWFdYaG9mNkkxaC1jSFRTMl9OeUVrTkROeUFVeFNQUmwwS2J4WC1ZNUZxTDJQRmJHUkh4Qkc?oc=5",
-   "norm": "oil rebounds on hormuz supply fears ahead of opec report as markets eye fed s musalem speech and bill auctions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies while raising input concerns.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "TipRanks"
-   ],
-   "title": "Oil Rebounds on Hormuz Supply Fears Ahead of OPEC Report as Markets Eye Fed’s Musalem Speech and Bill Auctions - TipRanks",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T11:20:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3f4474e55671eebe",
-   "impact": 5,
-   "line": "Non-banking finance companies raised their fixed deposit rates after the central bank increased its key lending rate.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFV5ckNtUGdjSk1PRzZYdnVmcWpsdXJaMjRiNnN1UHRYLXAwYm5zcXhpdjgxblNlbnY5VzRyT3M5eUR0TUFjMTNrbkpCbUp5Ym5TbFRMb2FGbUlLZm5KQWR0RjdVdEpBbnREanNwUUtfRS1Xd3hWc2Rac3dtbHh3YWo5cDUzRXNOV09xZEJ2ZHgxS1RVUXpNS3pHOFJlY0dSd0FWbkMtSkpkVE1VR2c4RS1uNFNyWlF5bVU0MlN0dV9LVVFmcUNnWEZSZ2tUMjg2b2RmY194bm9IVmJSdjFuQTA0bDhCZEdLWmpQRFdRWEVnenNsVFJ0c0xn0gH_AUFVX3lxTFBIbWNLdVN0b0xTVTBjWENJaXYtZUtQWjFUMjA4cndqdU03aDkxZWo0bGpxN0hKY05KWFFhY3BFWXQ1aWxlZDM3MV9tSVlkeXl1NHk0MFZ2R3FlTTRYcGhTSlJqX3BqNEs1aHB6a2NBMFlNSDFRQ1pZOVNMRlB4OEx0c0gyOEJUdWZna1RGS2xoNFpxZ1h0N2xUd2xvbVQtb25qeUgzOHkzdFBUYVpzSEdfazFUbGM0QnZLTXh3bEkyU1h1Y0kzbkFiRjhaWXNRUDFybER6aFpfOTVrRmZvSGRNX3VZYUFxcnhjek16UDQzUm1JSjB6WnR1QWI0NXlNRQ?oc=5",
-   "norm": "nbfcs hike fd rates after rbi repo rate increase bajaj finance shriram finance offer up to 8 95 check latest offers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher interest rate environment benefits lenders and deposit gatherers.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers - Livemint",
-   "topic": "NBFC Fixed Deposit rates",
-   "ts": "2026-12-14T11:20:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "caccd235a5a27d6a",
-   "impact": 3,
-   "line": "The price of Oman crude oil fell by USD 0.33.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fMDJXMXlVWXZqN19EYUpnSng5ek5SUG9zaHc4RlVKYUx1cUszNXBhNWFpS1VDM1VnMzYyYXdKeTVyYmF2QkFscFF4dmk0UmRMR3JNR0JMc1FtNDVtbjhuUTdOMHl2OTRRWmk5Tm8wdGN3akE4cFduUVgxU1pkZw?oc=5",
-   "norm": "oman crude oil price drops usd 0 33 fana news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Fana News -",
-    "وكالة الأنباء العمانية (العمانية)"
-   ],
-   "title": "Oman Crude Oil Price Drops USD 0.33 - Fana News -",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T11:32:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9546,7 +9487,8 @@
     "Investing.com Canada",
     "Sarkaritel.com",
     "Madhyamam",
-    "The Tribune"
+    "The Tribune",
+    "ANI News"
    ],
    "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com India",
    "topic": "Crude Oil Imports",
@@ -10200,6 +10142,78 @@
    "ts": "2026-12-16T12:12:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "fd6795c357102517",
+   "impact": 4,
+   "line": "Gold prices fell as traders prepared for more US interest rate increases.",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51M3FrTzJaYmxOLXNUcHRhMEtZS0VJLVFUOWRMTXd6bzJORWZacWxRaFZENExEWWRRdC1sWC1tZDN6VURVMTlsQUNJbFZwN0Rjb1pYNUNrYTEwNWZ2VVE?oc=5",
+   "norm": "gold slips as traders brace for further u s rate hikes",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "وكالة الأنباء العمانية (العمانية)"
+   ],
+   "title": "Gold Slips as Traders Brace for Further U.S. Rate Hikes - وكالة الأنباء العمانية (العمانية)",
+   "topic": "US interest rates",
+   "ts": "2026-12-16T12:24:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "a300e5b52048ca0f",
+   "impact": 5,
+   "line": "India has protected 26 agricultural product categories from tariff cuts in a trade deal with the US.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF9lbVU2MGpQSHg4ME9BS1VmX3RCR1FrS3VPNTdMS2NURW82a2JBUzY3VWY1bDVyMGNHMGpZdGl5OVVUZDVKSi1UeERvN1FSX1ROT0lITmZDS1FlVU81LUk2VDAzV1JZcTlrM0pqMTRrN0xBQmU0N3ZwV1JQdlZBOGNKdHYyRkRlM1lnTGFEa2tXQQ?oc=5",
+   "norm": "india us trade deal why india has protected 26 agricultural product categories from tariff cuts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Protection of agricultural products can impact raw material costs and local farming sectors.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "SME Futures"
+   ],
+   "title": "India-US trade deal: Why India has protected 26 agricultural product categories from tariff cuts - SME Futures",
+   "topic": "India US trade",
+   "ts": "2026-12-16T11:36:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "9c200bd28b70a172",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty closed lower due to worries about drought and inflation.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbThCRWx4VFN0NkZtTmhueWhlQmtFYmpxLVpTYUl3cFZWZ0psSl9PUHZWakNrWFRZT0FKMVk3eTBnNEZmQ2hWYWtIU2wwbjhzcVRVU1FrZ0xnMTNvVFBjcEhGNndhSGtIaDJUeUVvcmNkNElSS1puc2NlNVQxenN6OWkwUVRGYUQwZGtmLVpadjlDLUgwTGV0TlVDQWZPSVd5UENSVEJiSGxoeWFFWndtVENpNm1HZnhDNkRRYk9vay1wNENDdUF1Mi1Ndw?oc=5",
+   "norm": "sensex nifty end lower as drought and inflation worries spread wednesday closing report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Drought and inflation fears threaten rural demand and profit margins.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Moneylife"
+   ],
+   "title": "Sensex, Nifty End Lower as Drought and Inflation Worries Spread – Wednesday Closing Report - Moneylife",
+   "topic": "Market drought inflation",
+   "ts": "2026-12-16T12:28:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10222,16 +10236,15 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "7863e1cc27dc16c6": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a300e5b52048ca0f": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 1,
   "d5a74427ca9602e0": 2,
-  "edf1f489fc2c0c4c": 1,
   "ee73408efaa7668b": 1,
   "f006e96b5355968c": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10511,30 +10524,6 @@
   }
  ],
  "seen": [
-  "f4fe73dbd5e9f939",
-  "2189892236b9fccf",
-  "2321c65469428264",
-  "a26b9e10b7121cde",
-  "397817dcadec445c",
-  "b11f5d9bc5084fd8",
-  "6ad0172165cb29bc",
-  "850a7381beab916c",
-  "29073f9c0ae26d34",
-  "5ab9511b37090c12",
-  "dd7ed264ce183044",
-  "a149cccbca0adf2c",
-  "6a647500fb371c66",
-  "ce4d4d575fa22775",
-  "031e6b1ee33542a7",
-  "6c77e1f3f7900eea",
-  "86923a5345ef070b",
-  "f1c69b10ec4b53a0",
-  "48d1139f539b466d",
-  "81e237c70dfcafb1",
-  "20706abf65bdb2e2",
-  "03e7e4871afb3d71",
-  "ed3c335a207e1de7",
-  "271930d4090f7691",
   "ca1f8c449121ee7c",
   "4de35936f3d043ad",
   "6bc3c479e254f1ee",
@@ -14510,6 +14499,30 @@
   "585c4429f254d856",
   "090fab3f7bea5e52",
   "8f5f42617b0023da",
-  "db0e87915afd2f2c"
+  "db0e87915afd2f2c",
+  "b99712764d32b3ea",
+  "6a727bbe3fe4e260",
+  "64a5fc6823d1e5e5",
+  "666f50cd370cac49",
+  "4ea3b7c64ac558e2",
+  "2361ef717c7d3f4f",
+  "d3b9827ef2eacbcc",
+  "4a772eb1633e05ed",
+  "2b3404b2c0357b8e",
+  "2b78bd4a6048b330",
+  "3bf710492aa4639f",
+  "b4eed3a47e4d2a56",
+  "5b053af03b8a4329",
+  "d7cb7351df622787",
+  "4ba82c8e05aa177d",
+  "a9a00276ba123760",
+  "0b6ea9082a67940b",
+  "3149464b32d4b50a",
+  "5913ecad9284e570",
+  "0da185536b8f9110",
+  "edf1f489fc2c0c4c",
+  "fd6795c357102517",
+  "a300e5b52048ca0f",
+  "9c200bd28b70a172"
  ]
 }
