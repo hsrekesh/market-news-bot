@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9de7c013fe924e68",
    "impact": 5,
-   "line": "Brent crude oil prices are consolidating near the $85.1 support level due to ongoing selling pressure.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzlCbjhkTlJoT3g2WHdxcHMzd0ROM2RIQVZkRzZCUDJiM25GUEdIcFlRamhzejZleXZBeHFJc2gzVE0zbVN3aE0zSjhGNlE4bENvaWRHTFFMM2lUUTJyV19ISkF0SEFKb2dNRHpFRWVnMVdlalZxM2FLUEc5aWhmMnBteEo1X2NqcXBhUDZoVncySUh3?oc=5",
-   "norm": "brent crude technical analysis consolidation near 85 1 support as seller pressure persists",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude technical analysis: Consolidation near $85.1 support as seller pressure persists - Traders Union",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-14T09:20:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PRUxFTGJoRGVlNkNpWWFsa2ZuTVJJZzJlVDVEbHVZOVdZOHJsTndKVVVRV2E0N0ZWZWw2Yi1UeDNkWVNzNTVkLWhjZ3NDbzc3X1FFV3B0X1kyN3NkX0F4ZHhiWnJMdktyb05qYl9EREFPbUtvQ3VqbXZn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Alice Blue)",
+   "title": "Iraq has overtaken Saudi Arabia as India's top crude oil supplier while Russian oil imports fell by 15 percent.",
+   "ts": "2026-12-16T09:01:23.870961+00:00",
+   "verdict": "mixed",
+   "why": "Energy costs directly influence India's import bills, trade deficit, and inflation, making shifts in supplier countries important for the wider economy."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10121,7 +10106,8 @@
    "sentiment": 0,
    "sources": [
     "Reuters",
-    "marketscreener.com"
+    "marketscreener.com",
+    "TradingView"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -10155,6 +10141,32 @@
    "ts": "2026-12-16T08:37:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "00246a84f472523f",
+   "impact": 5,
+   "line": "Iraq has overtaken Saudi Arabia as India's top crude oil supplier while Russian oil imports fell by 15 percent.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PRUxFTGJoRGVlNkNpWWFsa2ZuTVJJZzJlVDVEbHVZOVdZOHJsTndKVVVRV2E0N0ZWZWw2Yi1UeDNkWVNzNTVkLWhjZ3NDbzc3X1FFV3B0X1kyN3NkX0F4ZHhiWnJMdktyb05qYl9EREFPbUtvQ3VqbXZn?oc=5",
+   "norm": "india s crude oil imports iraq overtakes saudi arabia as russian oil imports fall 15",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifting crude oil suppliers and changing import volumes impact refining operations and procurement costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Alice Blue"
+   ],
+   "title": "India’s Crude Oil Imports: Iraq Overtakes Saudi Arabia as Russian Oil Imports Fall 15% - Alice Blue",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T07:25:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10167,6 +10179,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "116af4b3aa44d19a": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10446,23 +10459,6 @@
   }
  ],
  "seen": [
-  "f121f4478d93b156",
-  "6321c11704813de9",
-  "81b45a98e63518f2",
-  "ec01fcc787905bf9",
-  "2931741d4cf63498",
-  "574c0b7ea58e8053",
-  "9250a7ffe8ef997a",
-  "798a2f9b4c79bb00",
-  "fd0b9dcf10fe2ead",
-  "b69ce8183cb552d1",
-  "6ab70f9f4e5e3364",
-  "9cd2528a0b0b7848",
-  "8e3fb53cd372d33e",
-  "086b1d33f656676a",
-  "9fe5c2c6474e5344",
-  "9fe69566c0890d21",
-  "03db9341a23ef033",
   "365f9f7694790643",
   "c67720136308e4be",
   "74a586efb68d1861",
@@ -14445,6 +14441,23 @@
   "13d650864b0e0773",
   "bdd82bcd0efd30fe",
   "413d97bc362c705e",
-  "2e16aa5a1d99c1d9"
+  "2e16aa5a1d99c1d9",
+  "ae5def92f60f06da",
+  "0b803970ef8ac0ac",
+  "676562e00e70997d",
+  "1a2412bd1eaadff9",
+  "48dff8c8e7775064",
+  "500e1d9f9ac17da8",
+  "f99896fc4b2ba595",
+  "8a467b2823b6768b",
+  "5d8ace2135543f7c",
+  "8c9745ddd0ed25c3",
+  "e7be7d041276e7a5",
+  "56c2c6a2a7f31e87",
+  "f6d1186266428166",
+  "00246a84f472523f",
+  "18974d84272b83b3",
+  "fe6b9f202ad45b15",
+  "8503f43c70909034"
  ]
 }
