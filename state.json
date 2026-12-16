@@ -219,75 +219,19 @@
    "ts": "2026-12-16T20:31:02.562940+00:00",
    "verdict": "mixed",
    "why": "Markets watch US oil inventory levels closely because unexpected drops can push global crude oil prices higher."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0lqbTZjTzJJOHRsa2gyX3l4UmxTLVAzRXB0RGVPNlJYbnZFMWU4NUp3bHJ4SFdGWEdqVFhmZnF4eGx3dTNMbnVyT3J2UVJvamxOMHoxaUJCRW1RWGlNRW5qX0x1bzk3OG1wdU0tcGFkRElRWnBCQk9vaVVfWkpmWEl2c09qZko5aFA1M29XVXlMb1BnakdPNjB1R3NoWHc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DW.com)",
+   "title": "The European Union and India have signed a historic trade agreement.",
+   "ts": "2026-12-16T22:16:10.040138+00:00",
+   "verdict": "positive",
+   "why": "Markets care because international trade deals can open up new business opportunities and boost economic growth for both regions. Greater trade cooperation can influence currency values and corporate earnings."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a867d0e6611c1b31",
-   "impact": 4,
-   "line": "A news report discusses the broader benefits of a trade deal between India and Canada.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWnhPdkFZeVl2aXhqZDE4bW1OaFI3TUFpbUZaR0hwdGVmeUYxUmJyRFh4TENWNlFRSDNDZGtYcWlsMXpkTjh2YVE4RlMtVWRCOEdtUGllUHd0NEZCVEhLVlNDUVRMckFWVmVIWkg3T1FyMktVZkxJR0hmZm52c05mYk5IUTJOc214OC1iSURHaVhJQV9rdjgtS1dYLWpHaDhmNno1MkVLVEcwS3BXc0l4RjVfTl81WXhFLVlhQktRQXUzSngxUzMzVXlZSXFiM3d2THZ5RnpuMjV0eGtlSE01VzNkRDB6c2hIbEw0TW40cmRuQdIB9wFBVV95cUxQVVYzRXFvdDF1eU14MWh4TlI5UzRHbmRiOHJTTWFmWFM3Q0RMajdPSnkySndiY3FBcWZab09fRjNPUjFTS01kd1NmU3ppajNGX2ZEVXFjckRjOF9pZHFPT0dBZ25paUVnc2dFc3VVWUZyRXg2YW9HcDhQSTRyalhKckdDWFpORFhhSDJMdTNhMmxlaXgyaE5FbVlpZ3NOSkpLcW9WSkxwY2NGa2drUEx3dTViaVZQRktnRmJibms4SHFGb3FxTFFvUUM5SzdydVFnNmFzLUZrUm5wNEhjbDBydjM1dXNUX3F2NExRalRvaFFzeUNWcGp3?oc=5",
-   "norm": "beyond tariff cuts what india really gets from the canada trade deal divya decodes",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Beyond Tariff Cuts: What India Really Gets From The Canada Trade Deal | Divya Decodes - The Times of India",
-   "topic": "India Canada Trade",
-   "ts": "2026-12-14T14:51:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "210996eee9aa9215",
-   "impact": 5,
-   "line": "Saudi Arabia reported a 12% drop in its crude oil production last month.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
-   "norm": "saudis tell opec that crude production retreated 12 last month",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower production can support higher oil prices, affecting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Bloomberg"
-   ],
-   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T14:09:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1b33f578fb699e49",
-   "impact": 3,
-   "line": "Canadian paper tariffs will decrease under a trade deal with India.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HZnFPQ0otZmdhY3ZqZFB1X2IySEpIMWZJd3UycWhVcWdFMnNyUnNQOEo2WDdULWZzZVp0QzJuZUpMRnpDeDBPUThjd2ZqeENRWk8wMVFvRjFHU2ZnVTVnNA?oc=5",
-   "norm": "canadian paper tariffs to fall under trade deal with india",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "Papnews"
-   ],
-   "title": "Canadian paper tariffs to fall under trade deal with India - Papnews",
-   "topic": "India Canada trade",
-   "ts": "2026-12-14T16:18:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10412,6 +10356,78 @@
    "ts": "2026-12-16T20:36:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "5d0a956587e5722e",
+   "impact": 7,
+   "line": "The European Union and India have signed a historic trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0lqbTZjTzJJOHRsa2gyX3l4UmxTLVAzRXB0RGVPNlJYbnZFMWU4NUp3bHJ4SFdGWEdqVFhmZnF4eGx3dTNMbnVyT3J2UVJvamxOMHoxaUJCRW1RWGlNRW5qX0x1bzk3OG1wdU0tcGFkRElRWnBCQk9vaVVfWkpmWEl2c09qZko5aFA1M29XVXlMb1BnakdPNjB1R3NoWHc?oc=5",
+   "norm": "the day with brent goff eu and india sign historic trade deal",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "DW.com"
+   ],
+   "title": "The Day with Brent Goff: EU and India sign historic trade deal - DW.com",
+   "topic": "EU India trade deal",
+   "ts": "2026-12-16T19:41:15+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7ba0629e6ff6cd9a",
+   "impact": 3,
+   "line": "Chicago soybean prices closed mixed as a jump in crude oil prices pushed up soyoil futures.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakFvMlRzMzJPS0paTHZPUUUwYnJNU0ZuelNEcERZSW5LdTczVGFvWVZmMmJrM2oxM0F1c0pBeFJJNUtsU2k5RnBqMmFFdWdtd01VSjlfZGxjSGxid0FOMzh2TWc3SkNWYW5feDI1OVBKSV9BWV9XeEhNNkdOcF85QkxmOUtOSUFqOTVGdW1BWDZSaEM4RzU3bE5FelFxekpNX0NlTXkyMG42NFVDcTNIdGNkWkRfNXRtM0k3Q1FYVmFET29RTk9aZ2pFblBuT2Vm?oc=5",
+   "norm": "cbot soybeans close mixed surge in crude oil lifts soyoil futures",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global soyoil futures can impact edible oil costs for consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "CBOT soybeans close mixed; surge in crude oil lifts soyoil futures - TradingView",
+   "topic": "Soybean and Crude Prices",
+   "ts": "2026-12-16T20:44:08+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "137faf32136d35e6",
+   "impact": 3,
+   "line": "Oil prices have risen slightly but still sit at record low levels.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vaGFLVXpCQ1U2UE1SR0ZvakpaZG1SZGs0N2RwdHc0VmxNeHBWdDRKN3lLODBxT0xoaUJLQ2FyUkpaSkYyQnpqNVJBVXlFVVl4YTVPQVl4NUpYd2Jqd05oNUNzaGZ3dXJJdUxnck13MmVHVldZV1p1eDlBcw?oc=5",
+   "norm": "oil prices rise but remain at record lows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are rising slightly but remain at record lows.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Inspenet"
+   ],
+   "title": "Oil prices rise, but remain at record lows - Inspenet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T16:42:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10429,12 +10445,10 @@
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5d0a956587e5722e": 3,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7ba0629e6ff6cd9a": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10741,15 +10755,6 @@
   }
  ],
  "seen": [
-  "d8aa2e6d5285d648",
-  "f93a4b64c6200795",
-  "18139be274b40cb7",
-  "a671ef11e4131cf4",
-  "e1e6d2bf7cc479f1",
-  "7f712cb0ec8c0fd6",
-  "49196c744eabc70c",
-  "5b8965489a1ba936",
-  "60105dc7d75dc787",
   "d81a3191989e5e51",
   "0fe659acc31d1c59",
   "c7db781d3b112e89",
@@ -14740,6 +14745,15 @@
   "ecf77ca36dbad11f",
   "944390ed2a969c8a",
   "7edd3d9c5291d593",
-  "714771f5159e1535"
+  "714771f5159e1535",
+  "1cefa921c0f47a2f",
+  "d66695a5f80c1f9a",
+  "addfcf253b78088f",
+  "8686ec976dc3d574",
+  "5d0a956587e5722e",
+  "7ba0629e6ff6cd9a",
+  "137faf32136d35e6",
+  "fdcccf7c2f1b21cf",
+  "d3f5d1b979a79351"
  ]
 }
