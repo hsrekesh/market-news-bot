@@ -49,97 +49,19 @@
    "ts": "2026-12-16T09:45:42.478272+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import bills for India, impacting inflation and the overall economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTk9pdm02TEFCNThPQlVySy1Bek4wSkYwMG8wYVAxT0dsOUpkZWhyVkg0MXRUM0VwVFNIYUc0cFRmSDlzRWMwWXE2UEJObXFXMTA2V3pYOHB2WXRULUZ0b1kzYW1sTXBSRHFUeWVNOEkyOUwtaEtOTDk3eW9zVXpBYkRndUdPR1pfU1pkYnlfQkpVdTNleVVLeTRXVnZwYll0MHRoanptNF9vMDBvemgzSm85QXROd0JYblo2NG5OeGZ2X2hFRG4xTEhnYnoxWTBGQVJtLXVDRjdtM3fSAeABQVVfeXFMT1dYcDdXVzAzcEd4Rl85WmlhQkxuRGhzcExLWEtXdmltZVpGZUxUV1M0czhMYVRXSWNJVUU4T25zV0hST1NVSW8xNi1XNDNUUmpEdk9zbmFucXVIcjVsMmJLT3lWcUZvWkR0SzB0ektDRUJJZGtEWU43ODBqdnVvckh3Q1NJUllocGNHZ1ozaXVxRE5wVThwR19vTUJQMjMtQmpsX1FGcFJKTjdmNmpQR2Y5eFhEYXg0U1EyUXRqN0lOR1pKbkhQbG9FU1UzTmxnd2hOZFFRaHdPYnlTUGJ3MGs?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "A news report discusses the details behind the 17 percent headline tariff in the India-US trade deal.",
+   "ts": "2026-12-16T10:01:17.295804+00:00",
+   "verdict": "mixed",
+   "why": "Trade deals can impact businesses that trade internationally, but the text is too thin to provide specific market direction."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "80e57c990eff98d2",
-   "impact": 5,
-   "line": "Crude oil prices falling below $90 affects various Indian stocks and sectors.",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTJIMGtpQWJueHNtSnhGUWVtcTloX2VhX2ctXzYyVGtzZFBGMkliQU5PV2dITnphREY2blA4VjczZDlvdVNWdUdwVTI4dEhENVRlN1hRSkwwTksyVnpCU2FnLUtVM2FHQnkyYklRbkx3NHhhTk0wbmdrNl9CRDJFa0c3NC0tWnBlMGR4M3NNNGhGa19WbnVZb3M1QUo3ei1BVS02VjZHZ2ZDSHczQ0VKS2FvUTZnTmJmS3JVblpWUHFSNG12Z2JQbzM0Wnh5ZDVMWGZGU25BMDJtS0wzTGg2a0MyZ3h2OU9HZms5U2dSSnoxaEs0UUNaZzFiaVN1dWk1bF9nSFFB0gGLAkFVX3lxTE91RlFnbnlYZ29tenp6M2hyZFhpMUwwNURRUWtoQk1xOW90VzY4YURDVWtLbXZ6SGNFVTQwOXpkYlZxcFhEeS1lZGhpR05pWlRIUnI4OWhBdUNkUHNzRHRoM0VnUW9UdktVbTRaUWNvSjQ4Uzhyd2xwVHZialF2UlNWaWFONWJJUTZxc09SWGQ5a0tHaEpOWEYxZ281WjR0SkQxU2ZVLVJlVGRIU3dvMTFYNzlmUnhrMkFlak1FdTZ2M3A0aTdXNmowX2J6cEhyN2tVZXU5QzRrRV9zMzhSX21WNFNwa1IzRnhPZXpJc0RmRUtzYTBOSGVadEktOG04TlJGWXFzc3RVVVQ3UQ?oc=5",
-   "norm": "bpcl hpcl ongc to asian paints crude oil price below 90 impact on indian stocks sectors outlook what lies ahead",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Explorers face lower realizations while refiners and paint makers benefit from lower input costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead - Livemint",
-   "topic": "Crude oil price",
-   "ts": "2026-12-14T09:57:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3b000dc76554072e",
-   "impact": 7,
-   "line": "The stock market absorbed the impact of the Reserve Bank of India's interest rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZzZJZEI0YmJEbURKRlI1b3JvdWpPemFISWlTRktHNmFoNWNYMGtraDdwOGJidnpPbXNrd1UtYzhLWHlwSzRFMDZWckNtZ19HcF9udTZmb3p6ZklPTW8tc0lWMWNzS2FsTjBZRmFVNzRDVXFFdFA5NncwUXBMQWJTOVB2aUNRWHlFbUVHWnMwNkUzclpVdjFMUjgxSzJHUEVGaVRBWDEtdjBiOXVJQ2dUNE5LclVyRndMZmNuTndSWElFTldBZzBKQmhJYmNJZm9xVi1rc0NtMXhNUFIxd3VKTWRmLVVQNDg1Y0dZSHNFcGJQOGPSAfgBQVVfeXFMUF9jMHVydUdNOUpWMk1RN0lDOFEyamlxYTZ2c29uenNwR0JMZnl6d3BNQmpqTmxhQXJmOTRKVkh4bkd1dmozUmJWRWdETlFQLWdHcFNDMU5rSEFWbFpOQmFrN1ZpQ2RhNGpDQmZYNFRtTkZ6QkNhaW9sNm1EcWZuZHNNbm53TU5FdnJ6a1c4U2cxRDJzeVdabXpieVlzNHZNUW5fOS1oN2ozOHY2bFZWcFJRdENfN0Z0eFR2Ulh0S2hfMEhKSVozdmNvdGRfMm9aRzU1T3ZVanQ2bWdjSkhxNEVUdlI4cE9jMDVZM3dBbkdzT3RJTXRLZzU?oc=5",
-   "norm": "nifty absorbs after rbi s 50 bps rate hike can domestic buying and bank nifty strength drive the next leg",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Bank Nifty strength is noted as a potential driver for the market and deposit rates have increased.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Car bookings saw cancellations due to rate hikes, though cash buyers benefited.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "ET Now"
-   ],
-   "title": "Nifty absorbs after RBI's 50 bps rate hike: Can domestic buying and Bank Nifty strength drive the next leg? - ET Now",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-14T08:01:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "339bb60df71c31ff",
-   "impact": 5,
-   "line": "Global oil prices fell slightly after a report showed extra oil supply will continue until 2027.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0JOZUg1bWRrcG5vbkVVYzFiZWRZVzB6b2NLdnJFaXl0ZWNjTHY4Wm1IVG8zR0t1U3VobVoydGgzcmhidU1uQXJVeEc1QjhnZmR0Wl9IZ3dtd2tvUHU1dDBHbUM4N1lVOVhFSU00b0poZTViZkxrSGJWeTFmTGJXUjNzZzBLVGRaVUF6cUwyaTFIanVCTHBWNkF4Tnc3UQ?oc=5",
-   "norm": "brent edges lower as iea sees oil surplus extending into 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices and expected surpluses generally reduce revenue for upstream oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper oil can lower input and operating costs, benefiting transportation and vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Brent edges lower as IEA sees oil surplus extending into 2027 - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T10:20:54+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10226,6 +10148,78 @@
    "ts": "2026-12-16T09:12:34+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "576420b4e2712496",
+   "impact": 3,
+   "line": "Traders are watching if WTI crude oil prices can stay above the 74.64 dollar support level.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9MemZTZEhxNy03ZklPZ0FJcGRZZjFUUjR6SXYySHVxVTZWeFFXa1hwNUstbkV4Tkdxc2M5amgza284b0dEZ21fUE9BR2toajQ5NHZyWEVsVW1LZEdHU19BWGNRVV8yekhWVzhvRy1ITG9UVmdiX2VjclkzanBaT0prbzV6QmhFVkhFNTBOaTI?oc=5",
+   "norm": "will wti crude oil hold above 74 64 support amid range bound trading conditions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices fluctuate near technical support levels.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Will wTI crude oil hold above $74.64 support amid range-bound trading conditions? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T09:29:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0c7dc6d7f2c90989",
+   "impact": 3,
+   "line": "A forecasted oil surplus for 2027 raises questions about how oil-linked liquefied natural gas sales will be affected.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORWxJa0NiMEtUZG01QWdKN0pLOF81ejVpVkZ0U2xmemh4S011bkN4UUtTWWRGSXdxS3psQVVSOG5NYUpTRnZsMGFDV0lWcVM4dExZc2Y3a3lWdmxVUUxhWlhsdFRLRUhOSl9ONmJfYjlBQlBHU1laZzNxeFU1ckdsZGp4eXdxeklNb0ZKZ1NrUDJrdEduZ3B2VGVsLTBWVTFIaVhwT2tidmQ2OGFGOHh2YTM0NUpYR3hYRF9vdWk3OVVzN09oMHltUmdEOHRLaVBEZGtVS0pZcFdLRi1VX2NZ?oc=5",
+   "norm": "brent crude and woodside energy asx wds how does a forecast 2027 oil surplus feed into oil linked lng sales",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Forecasted oil surplus and its impact on oil-linked gas sales affects energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Kalkine"
+   ],
+   "title": "Brent Crude and Woodside Energy (ASX:WDS): How Does a Forecast 2027 Oil Surplus Feed Into Oil-Linked LNG Sales? - Kalkine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T07:19:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2ef6868f3e945ee7",
+   "impact": 5,
+   "line": "A news report discusses the details behind the 17 percent headline tariff in the India-US trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTk9pdm02TEFCNThPQlVySy1Bek4wSkYwMG8wYVAxT0dsOUpkZWhyVkg0MXRUM0VwVFNIYUc0cFRmSDlzRWMwWXE2UEJObXFXMTA2V3pYOHB2WXRULUZ0b1kzYW1sTXBSRHFUeWVNOEkyOUwtaEtOTDk3eW9zVXpBYkRndUdPR1pfU1pkYnlfQkpVdTNleVVLeTRXVnZwYll0MHRoanptNF9vMDBvemgzSm85QXROd0JYblo2NG5OeGZ2X2hFRG4xTEhnYnoxWTBGQVJtLXVDRjdtM3fSAeABQVVfeXFMT1dYcDdXVzAzcEd4Rl85WmlhQkxuRGhzcExLWEtXdmltZVpGZUxUV1M0czhMYVRXSWNJVUU4T25zV0hST1NVSW8xNi1XNDNUUmpEdk9zbmFucXVIcjVsMmJLT3lWcUZvWkR0SzB0ektDRUJJZGtEWU43ODBqdnVvckh3Q1NJUllocGNHZ1ozaXVxRE5wVThwR19vTUJQMjMtQmpsX1FGcFJKTjdmNmpQR2Y5eFhEYXg0U1EyUXRqN0lOR1pKbkhQbG9FU1UzTmxnd2hOZFFRaHdPYnlTUGJ3MGs?oc=5",
+   "norm": "india us trade deal why the 17 headline tariff does not tell the full story",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "India-US trade deal: Why the 17% headline tariff does not tell the full story - Business Today",
+   "topic": "India-US trade deal",
+   "ts": "2026-12-16T08:21:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10239,7 +10233,6 @@
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "091132cf5304e512": 1,
-  "0c7dc6d7f2c90989": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10250,8 +10243,9 @@
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "79442afd862e785c": 1,
+  "79442afd862e785c": 2,
   "8770d6c3026de17f": 1,
+  "92090bfd74f0dac2": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10524,25 +10518,6 @@
   }
  ],
  "seen": [
-  "776cf6bcea26a1c9",
-  "3f0ef54c2a574e1e",
-  "54b9d1f1a227eb65",
-  "5398ab5ab4e287f2",
-  "ce1c9d490086bfa6",
-  "03a8df44b4667625",
-  "1ca4db98ade3a12a",
-  "ab025830cac40fb7",
-  "105dcd94a872fd5d",
-  "3884d7293bdc536b",
-  "ef4707f8a5b33aa2",
-  "5e9fddfdd4a19015",
-  "a4a7ba6a68e6d197",
-  "eb1ce36429299e1b",
-  "52f69b004efa1065",
-  "a15390aa5fb9ea40",
-  "ef2e353cc6506d59",
-  "4be3fec757f92434",
-  "c58d31185402ec4e",
   "e4053b438e1dc4e5",
   "bbfe6925a913a8c8",
   "fbd27759392ac895",
@@ -14523,6 +14498,25 @@
   "eded9346a2eb99ee",
   "15428487eb0c2e06",
   "241db18a6ae5dd0c",
-  "23dc52909626b285"
+  "23dc52909626b285",
+  "34a6ca97e21be9d0",
+  "647d7f398b6aed48",
+  "d3462c8f3d51e4aa",
+  "073d8e2fba30e854",
+  "674a4a1756d44916",
+  "9c983f546154e99e",
+  "a4970f056876a95e",
+  "0e74795d14d683d4",
+  "62db39704798af05",
+  "6604d24b6aff4c34",
+  "61e2854eb0a2c777",
+  "d483f0a1582c6d01",
+  "3d8bb83f73649988",
+  "ede51efe7c5ec89e",
+  "5cbebf14c6f1df12",
+  "576420b4e2712496",
+  "0c7dc6d7f2c90989",
+  "2ef6868f3e945ee7",
+  "9ea9823a10520e72"
  ]
 }
