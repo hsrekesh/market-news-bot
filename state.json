@@ -59,35 +59,19 @@
    "ts": "2026-12-16T10:01:17.295804+00:00",
    "verdict": "mixed",
    "why": "Trade deals can impact businesses that trade internationally, but the text is too thin to provide specific market direction."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0Z0b19tUHZMR2lLSzE1cTJvUzRQbUdDcUZUVzJfd1JTeC1UR05neTZXWkhXT1RuZ0cwdTk4T0R2OGtQTDhDWjN0SmdjS2JyVHVFb1JrcnEwSkI0R2pZN2x6RUNpQ3dpamZwV3RXLVNCRnM5dHViTGM2N2NsM1lYLU10X3p1dHVJUThtRkEyWDRkWktEalY2dkpCNnlhTVZaQWVHREdxSQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (CryptoRank)",
+   "title": "A new forecast suggests that Brent oil prices could average below eighty dollars by the end of 2027.",
+   "ts": "2026-12-16T10:15:44.014582+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import costs, inflation, and corporate margins in India. Lower oil prices generally help the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a0160c860af80316",
-   "impact": 5,
-   "line": "Brent crude oil prices bounced back after dropping to their lowest settlement level since the summer.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXZuTkVRUVZZMkdyam95UjRRQVZ6MFN0ODJBWVlvYkR1cThUaENIT0p2aEFkZXY2dTQ5aWJVNER3TlcxdEZhaXFkUjZBdXV2aUd3Wmd6NmpIaGU5dDBRQnNHNXdnV25yYzZYbzluNFVTb2RzSFl2UlRGVXVpUDZibHVRMzJIQXZUZWFGell5NmswRHVyX05fRQ?oc=5",
-   "norm": "brent rebounds after hitting its lowest settlement since the summer",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price movements directly affect energy sector companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "energynews.pro"
-   ],
-   "title": "Brent rebounds after hitting its lowest settlement since the summer - energynews.pro",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T07:19:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9881,7 +9865,8 @@
     "marketscreener.com",
     "TradingView",
     "Business Standard",
-    "Traders Union"
+    "Traders Union",
+    "tennews.in"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -10220,6 +10205,37 @@
    "ts": "2026-12-16T08:21:01+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "79442afd862e785c",
+   "impact": 5,
+   "line": "A new forecast suggests that Brent oil prices could average below eighty dollars by the end of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0Z0b19tUHZMR2lLSzE1cTJvUzRQbUdDcUZUVzJfd1JTeC1UR05neTZXWkhXT1RuZ0cwdTk4T0R2OGtQTDhDWjN0SmdjS2JyVHVFb1JrcnEwSkI0R2pZN2x6RUNpQ3dpamZwV3RXLVNCRnM5dHViTGM2N2NsM1lYLU10X3p1dHVJUThtRkEyWDRkWktEalY2dkpCNnlhTVZaQWVHREdxSQ?oc=5",
+   "norm": "oil price forecast brent could average below 80 by the end of 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil price forecasts generally mean lower revenues for oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel and input costs can benefit vehicle manufacturers and transport costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "CryptoRank"
+   ],
+   "title": "Oil Price Forecast: Brent Could Average Below $80 by the End of 2027 - CryptoRank",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T09:36:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10240,18 +10256,19 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "6a67721401d1e1c3": 1,
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "79442afd862e785c": 2,
   "8770d6c3026de17f": 1,
-  "92090bfd74f0dac2": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
+  "bf75acd4b05020e4": 1,
   "d5a74427ca9602e0": 2,
+  "d944fd0e3cc346c0": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10518,20 +10535,6 @@
   }
  ],
  "seen": [
-  "e4053b438e1dc4e5",
-  "bbfe6925a913a8c8",
-  "fbd27759392ac895",
-  "12ba88e8a592d236",
-  "77d20563c4f4c7f5",
-  "432de929ace6fab2",
-  "ddeedf8dd332e7dd",
-  "5de0feafb5e655d0",
-  "9be82721f361a794",
-  "48c4fa16a8eecd84",
-  "ab86d7591df25cfc",
-  "17c2542f08a35a96",
-  "eff370f9911e9bd3",
-  "f1d7d6cdfc007b4b",
   "80bb5fc6e01eb8af",
   "3075e40b3dc2c78d",
   "a76502c2afb708d3",
@@ -14517,6 +14520,20 @@
   "576420b4e2712496",
   "0c7dc6d7f2c90989",
   "2ef6868f3e945ee7",
-  "9ea9823a10520e72"
+  "9ea9823a10520e72",
+  "754ca15c24a67aed",
+  "2ae8db3be4a975a5",
+  "025e926103154c6a",
+  "35d9f8027db1c696",
+  "26893f44b1b7ba93",
+  "6a138628c702fc96",
+  "873652e676a38e5d",
+  "01af8efc536a8743",
+  "0d9ecf39ffffea6c",
+  "6601519f43e77813",
+  "2c27695e2d392b72",
+  "79442afd862e785c",
+  "92090bfd74f0dac2",
+  "ee2a4735bf1227b3"
  ]
 }
