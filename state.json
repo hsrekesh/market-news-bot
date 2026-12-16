@@ -29,61 +29,19 @@
    "ts": "2026-12-16T09:15:44.179119+00:00",
    "verdict": "positive",
    "why": "Markets care because massive foreign money inflows increase share prices and show global confidence in the Indian economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHkwTHkwNzgyakN3eEk2MTlEUGw4ZUc0YTBFcnNrU0huMHoxb2tuVlN0RWZNczhrM1hHZm8yY2VONGx3allGeUlyVHhKUDJHUWR2TzVJdGltbzNvQURkX3JoeUJpNzJOby1MR2w3cWczMkxYeWNPajlLVi03R2xrLUVwZEdzMzczcTV2WFgzVURBZlpTa2J0a3NPdzhKQUFVQ3MxaXlCQnNpdkpGM2hBZlc3WFFyT0p4Q2FaWVMtaUxHWklzMVVR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (صوت الإمارات)",
+   "title": "Crude oil import prices in Japan hit a 47-year high.",
+   "ts": "2026-12-16T09:31:07.600086+00:00",
+   "verdict": "negative",
+   "why": "Global crude oil price surges raise import costs for countries like India, which can affect inflation and economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "565c4f5a3cae5936",
-   "impact": 4,
-   "line": "Research firm BCA Research expects Brent crude oil prices to stay at or above an eighty dollar floor despite recent selling.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ3Q2dzFCZktqb2cxY3YwSnlIVXVDRVVkbDc0ang2OWhlank2SmszNWVqbG93M3RKbUZLdFZCX2JRVTExVE80WWZKSkM3TlpKTmxXN04tSDBDS0dJLVhfRnRNSUVRT0VxbG1Ha1haRnFRbHNvNE9DeEo1Q01md0ZYMGxPY09BMms0QVJN?oc=5",
-   "norm": "bca research sees 80 floor for brent despite oil selloff",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price floors affect oil companies and refiners differently depending on demand.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "BCA Research sees $80 floor for Brent despite oil selloff - PrimeXBT",
-   "topic": "Crude oil price floor",
-   "ts": "2026-12-14T09:02:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3d859abcdab0c992",
-   "impact": 3,
-   "line": "Nigeria has maintained its oil production target set by OPEC for seven months in a row.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzdVdEpRQ1pTWWJwa2NrTUt6RFhXclpIU3RlYXhYU2VNNzFvUnBHTDhkc0o2ZDlSYnMtX3dhX0YyRzF1RGRpaE9SYlpQTlB1akxRVDlWMG9RcHE2d0hiaGpCUkYxZWpGcXdmZmluX0Q0M3gyRVNYa25rUlVHdmdtZ3J6QkZwZ3VBZUcyd1VyYnJsYWVHRU5SV1RXZXhJcXRpYXIxLWk5cE1KODB0?oc=5",
-   "norm": "nigeria sustains opec production quota target for seventh consecutive month",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Consistent oil production supports steady global supply and predictable energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Business Post Nigeria"
-   ],
-   "title": "Nigeria Sustains OPEC Production Quota Target for Seventh Consecutive Month - Business Post Nigeria",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T09:35:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10016,7 +9974,8 @@
     "Reuters",
     "marketscreener.com",
     "TradingView",
-    "Business Standard"
+    "Business Standard",
+    "Traders Union"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -10194,20 +10153,93 @@
    "ts": "2026-12-16T04:05:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fdd0cfc1d4a93454",
+   "impact": 4,
+   "line": "UBI warns that high food prices could prompt the Reserve Bank of India to hike interest rates again.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlRqWjdGaGxVREM2NTNpR3BTSHdZYkdoWGZxYTQ3Y3dwdU5laEVYWVFnaDd6WGpZTXMzYzBCNkNzdWQtQmQwRVdrQ1otWnZFSUJ5eVdZNzRKSU1POFYtZnBsV3FoSGo2Y09rckt4XzZiRS15OW85WVdoMVdhZzNkcmNhNHpTRll3R2FOTS0tOHNjTVdH?oc=5",
+   "norm": "food prices may stay high ubi sees another rbi rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates discourage property buyers",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier vehicle financing can slow down sales",
+     "sector": "Auto"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates can support lending margins but may curb credit growth",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "India Business Trade"
+   ],
+   "title": "Food Prices May Stay High; UBI Sees Another RBI Rate Hike - India Business Trade",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T07:03:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "221c06bf4042344a",
+   "impact": 5,
+   "line": "Crude oil import prices in Japan hit a 47-year high.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHkwTHkwNzgyakN3eEk2MTlEUGw4ZUc0YTBFcnNrU0huMHoxb2tuVlN0RWZNczhrM1hHZm8yY2VONGx3allGeUlyVHhKUDJHUWR2TzVJdGltbzNvQURkX3JoeUJpNzJOby1MR2w3cWczMkxYeWNPajlLVi03R2xrLUVwZEdzMzczcTV2WFgzVURBZlpTa2J0a3NPdzhKQUFVQ3MxaXlCQnNpdkpGM2hBZlc3WFFyT0p4Q2FaWVMtaUxHWklzMVVR?oc=5",
+   "norm": "crude oil import prices in japan jump to their highest level in 47 years",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices affect energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "صوت الإمارات"
+   ],
+   "title": "Crude oil import prices in Japan jump to their highest level in 47 years - صوت الإمارات",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T08:07:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  },
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T08:45:43.478633+00:00",
- "last_risk_check": "2026-12-16T08:31:01.678531+00:00",
+ "last_risk_check": "2026-12-16T09:31:07.600086+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "0c7dc6d7f2c90989": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "23dc52909626b285": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10482,26 +10514,13 @@
   {
    "score": 54,
    "ts": "2026-12-16T08:31:01.678531+00:00"
+  },
+  {
+   "score": 54,
+   "ts": "2026-12-16T09:31:07.600086+00:00"
   }
  ],
  "seen": [
-  "8b50f2fe2af64d1b",
-  "193faf7a7b86d18e",
-  "c5cc61a1851511a6",
-  "37c089cb45800103",
-  "89f066723ac80b9d",
-  "52859d5e78482bfc",
-  "ade02dad21e3f6a2",
-  "ac696703b4efc86b",
-  "cf10d54ed588be4a",
-  "b551549b155f6bf7",
-  "771f29a8c015c417",
-  "bf21297b5f8d6564",
-  "cb9c5a39e94466a0",
-  "10b91487b1fbd76b",
-  "f7082de35e73bf3c",
-  "9e98d159b4ee5abc",
-  "9f6dd49cb54bf3e8",
   "66c3b4dc836f6951",
   "1443d5fc56e76392",
   "0c947d8069b09272",
@@ -14484,6 +14503,23 @@
   "5acf32ba5d38e8fa",
   "116af4b3aa44d19a",
   "6e4754adb35b286b",
-  "5daee01159aa523c"
+  "5daee01159aa523c",
+  "c44301b02e5a9d49",
+  "2d9f0dd3f666f519",
+  "a1a90bcc31165b73",
+  "e2a02912d12e0b8d",
+  "030fc8eed86b27bf",
+  "021eaf282a5e83a8",
+  "4535307ec462867e",
+  "fc471cdc265fbf2d",
+  "1483772816ab4922",
+  "569ad85ac6244b41",
+  "d9a016fbaba3b2b1",
+  "0b388459c561be20",
+  "e3870b04d12d1294",
+  "fdd0cfc1d4a93454",
+  "f7b843069241be42",
+  "221c06bf4042344a",
+  "1dd2a837f01ef227"
  ]
 }
