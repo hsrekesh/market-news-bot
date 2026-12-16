@@ -59,63 +59,19 @@
    "ts": "2026-12-16T12:31:03.928374+00:00",
    "verdict": "negative",
    "why": "Markets worry when growth threats like drought and inflation appear together because they can hurt corporate earnings and consumer demand."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzYwQnN3bkFtbDE5a2FEUWZTblQ4MjNySVhSNUVhaWNTd0VjZGM3ZlBjNDUydExmZzZfcG16elVZV0lZNU5FbzlRbDNmZ0VPd3ppWk9JM1Fob2JjdndNeEw5UzBveVJiMTdJS1VScC1NNzZBV1dROURRN1BFSHVPQ0Q4V2tWTkpUaTBaNXFLQ1RlS3g4MURhM3FJbGE5M1FmWGdMWDI3RVZENFY1MGZlbzB5UkczVTNkNWRjSQ?oc=5",
+   "sec": "FMCG",
+   "src": "UNCONFIRMED - single source (BigMint)",
+   "title": "India has reduced the benchmark import values for crude palm oil and soybean oil while increasing them for Palmolein.",
+   "ts": "2026-12-16T12:45:50.846008+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in import taxes affect the profit margins of edible oil refiners and food companies. It also influences retail prices of essential cooking oils, which feeds into broader food inflation numbers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "131d04c3db6f4628",
-   "impact": 5,
-   "line": "Crude oil prices rose by 1.4 percent to approach $86 a barrel due to attacks by Houthi rebels.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTYzRl9QdVU4bDdNeDVLR1ZrNVFBdUd5UENXb3h3R29ydklCdkk0NWNCVW5LREN1dnh2Y2k5M3c4YnJITlJSQWJEdlRsNTM5RWJseVBQX3AtZnFMaGlDLVR1LUNwVGxOQ3Y3YlFqZlBfUWoyRU9zZjh4bWg0YkpiWnFLTXR0X2FjODF5dXRQX3NvWEJMTWJCdw?oc=5",
-   "norm": "oil rebounds 1 4 from four month lows as brent nears 86 on houthi attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "MLQ.ai"
-   ],
-   "title": "Oil rebounds 1.4% from four-month lows as Brent nears $86 on Houthi attacks - MLQ.ai",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T11:37:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "975c34164449f672",
-   "impact": 5,
-   "line": "Crude oil prices are falling further down and may drop toward $70.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlduY0g3bGFJLXM4bkJ0TW4xQ3JxSUhZbmhBRTZNSTA3aDRLSGxWa3QyVEQzVGVEVjNETEJ5eGZZclItUmI2WUpqQjFibnJ4WXpLdnFRSWY0YWxlNG91WjllUVBUQlFYR1g1VE9MTDVNYmZ4RjJGYWljWHkweUkwSV9adnBqeDVNQ0pid1o1TWZhNzBnYXIwV3FhdlNVM3JCZDNQbmJ5TkVrWnRpWFY4?oc=5",
-   "norm": "crude oil extends its bearish decline with room toward 70 video",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FXStreet",
-    "Barchart.com",
-    "The Globe and Mail"
-   ],
-   "title": "Crude Oil extends its bearish decline with room toward $70 [Video] - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T11:03:28+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10214,10 +10170,72 @@
    "ts": "2026-12-16T12:28:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7863e1cc27dc16c6",
+   "impact": 4,
+   "line": "Falling crude oil prices are putting pressure on the global vegetable oil market.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ25TbDdTZ2p1MjVSNkIzejZnd21ObUNyZ09HMGxVSWV0bWRGNXU0eF8tVzBQUWRlc29lODlUd0dNT2hSMFZ6ZTlieGRDMGVIVXlIbnlsWld2SS1OMUx4bTQycTBIMU1GVHJNQXEwc1B5emFsMWNDWk1TY0Foa0gxR2t1dl9hWUc0YzZUWDU3eGFTNnRTSGttTGdvbUhTV1Y1U3FiRXpiYzV4Vzlhbl9mZDlNUQ?oc=5",
+   "norm": "falling crude oil prices increase pressure on the global vegetable oil market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in vegetable oil prices affect production costs for food and consumer goods companies.",
+     "sector": "FMCG"
+    },
+    {
+     "direction": "down",
+     "reason": "Crude oil prices are falling.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "УкрАгроКонсалт"
+   ],
+   "title": "Falling crude oil prices increase pressure on the global vegetable oil market - УкрАгроКонсалт",
+   "topic": "Crude Oil Prices",
+   "ts": "2026-12-16T11:17:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "f21ccf595f6f233c",
+   "impact": 5,
+   "line": "India has reduced the benchmark import values for crude palm oil and soybean oil while increasing them for Palmolein.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzYwQnN3bkFtbDE5a2FEUWZTblQ4MjNySVhSNUVhaWNTd0VjZGM3ZlBjNDUydExmZzZfcG16elVZV0lZNU5FbzlRbDNmZ0VPd3ppWk9JM1Fob2JjdndNeEw5UzBveVJiMTdJS1VScC1NNzZBV1dROURRN1BFSHVPQ0Q4V2tWTkpUaTBaNXFLQ1RlS3g4MURhM3FJbGE5M1FmWGdMWDI3RVZENFY1MGZlbzB5UkczVTNkNWRjSQ?oc=5",
+   "norm": "india cuts crude palm oil soybean oil tariff values raises palmolein rates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in import tax values alter raw material costs for food and consumer goods companies that use edible oils.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BigMint"
+   ],
+   "title": "India cuts crude palm oil, soybean oil tariff values; raises Palmolein rates - BigMint",
+   "topic": "Edible oil tariffs",
+   "ts": "2026-12-16T12:30:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T11:45:46.143665+00:00",
@@ -10228,7 +10246,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "3f94281019595bc0": 2,
+  "3f94281019595bc0": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10236,14 +10254,13 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7863e1cc27dc16c6": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
-  "bf75acd4b05020e4": 1,
+  "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f006e96b5355968c": 1,
@@ -10524,24 +10541,6 @@
   }
  ],
  "seen": [
-  "ca1f8c449121ee7c",
-  "4de35936f3d043ad",
-  "6bc3c479e254f1ee",
-  "918b29ffc272caf0",
-  "39535dd174e159e8",
-  "18735db71af3bc14",
-  "2c8818cf9e5e5d64",
-  "20e5740793d1fd94",
-  "cb442c507680f529",
-  "2b22ee7c3d0183c7",
-  "f04913d1b439752c",
-  "3b2c28b4200d74a6",
-  "ddf0c19b18463f4f",
-  "e5d200a8b2131e31",
-  "cb330e7af5faad42",
-  "56e6ab33b7efae66",
-  "5ab763813dccae82",
-  "d9e569b899ad9115",
   "c00b8b154f093103",
   "971408a87a72e020",
   "32092465d853cac8",
@@ -14523,6 +14522,24 @@
   "edf1f489fc2c0c4c",
   "fd6795c357102517",
   "a300e5b52048ca0f",
-  "9c200bd28b70a172"
+  "9c200bd28b70a172",
+  "5b568c8e73d825e5",
+  "c47ca3ddef8fc96e",
+  "3ed49d982401e62b",
+  "bd7b615d6fccb08b",
+  "bea5b34e0b202616",
+  "82d0b5331b1d4570",
+  "272d4a0cf71b8e6c",
+  "60c8f71769172718",
+  "e5a83db8b25e84fb",
+  "45a1934d5e2020f1",
+  "ccc10d3ad45fdbfd",
+  "5815a0ea43b1733d",
+  "803adacaeeb17a2d",
+  "88149462c8b03868",
+  "7863e1cc27dc16c6",
+  "c5005a9493182301",
+  "f21ccf595f6f233c",
+  "a3f07d78fab8223a"
  ]
 }
