@@ -1,84 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm1IYmRieVJaaDNPbGtpY3FDZFB6WXFJWUprOUFQcjJMNEpLM05TSEFHcnhadm9obC1qdGwtal9oZEZBVjJleGF5Zm1lS0FibzhWSDctV3ppcTZwU19oYmJQbjRLc3haTjMwYlV1SHdlWVV4LUFydnZKWmotRWpZcDV6dXBGQnFtMEd3OXZxTG5RWGRaeUxrS3p4M0RfeG9xblY1ZHUybW1KeFhQdnlTRHA1VTFRd2UzUUJ3MFlPZjhLZlUwWFppR2F6TWRGNFFvMlYxUWF2NzNHa2hQQXg4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "The Indian rupee strengthened to 91.93 against the US dollar.",
+   "ts": "2026-12-16T06:15:45.297144+00:00",
+   "verdict": "positive",
+   "why": "Currency values affect import costs, inflation, and how foreign investors view the domestic market."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVN1cUZrb0pCVnI4bTcyVGlDaWxmbWFfUjZSTDhEamtpeEFQNVgwLWhKM2ZON3hSU2xmSmNPRFZjVDE0UlY3QTdKS25XQ3VkWC1qZnBGNThXX0p2TXdncmltQTN2dGY4bmxYeng2bVN6ZzdiRmhXaDhuWkxaSTdnUXlxV2R5MThiWmFPTEZwSW83RWVJa2RMQ05PbnBNQ2NFa1hScE5kQjBJYVJvVlJiSmswVmFJUlJLNnNGNDlsWmtnYXZmdjVwRENyVzNBU1Y1?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Global crude oil prices fell because of worries about too much supply in the world.",
+   "ts": "2026-12-16T06:15:45.297144+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil, so lower global oil prices help reduce import costs and can ease inflation pressures."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d59af58b7d5043ab",
-   "impact": 3,
-   "line": "Brent crude oil prices rose after reaching a target set by a market analysis.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGZLQzdFQXhMbHV1R0FRSHJyejI3eEVwcmdxZEQ4OUYzUm4xSlJXNG41X0FVd3BBTTBOVzRWOVI0SmFUQ2VFVlpaa01rd0E2X0lwNkt3SDF5enFyUTEwbllWLVMxNmRhLTFkZ0FUYW0ydl91cTB3ZTE2enktMkhELUkycFF2eURDTmdJcVJIa2lpNXlONFBpUTRGcUhWVjNhRjRIVGh6eHVwYVR5cVRoVlJSOXZRbnZPWHQzU1hYWTg4Tjg4SGxFeDZQQmZQbkhYMERtMnNwcmdVSTQ1eHhqZk11RUZLWTdPVmtaMQ?oc=5",
-   "norm": "brent crude oil rises after reaching our price target analysis 14 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude oil prices rose.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Rises After Reaching Our Price Target – Analysis –14-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T03:24:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "29c350a3a944b1ae",
-   "impact": 4,
-   "line": "Iraq has decided to remain in OPEC and wants to increase its oil production despite regional conflicts.",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UcTZoOEFoZkhVYWhDZkp0SHdzcU1iTFlyN1VCckZRLXNxcnZLSXg5dzVhTm4tU3hnYWhN?oc=5",
-   "norm": "iraq stays in opec and seeks higher output despite the regional war energynews pro",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Iraq's push for higher oil production affects global crude supply dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Howl.Link"
-   ],
-   "title": "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T05:31:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "6583db1d95720689",
-   "impact": 3,
-   "line": "Indian stock markets saw a minor dip in early trade due to worries about rising prices and crude oil costs.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQzVjUll1NEI4RHhEY2N4NHJCU0ktSGpfanA0MHhER0ZEMWFIbmxCeTRfUWJTMjNZMTlEczVLQS0tc0hpcGlWOFJqaDFQQXB0SndHdlN1ZmdnV2NVVUo3SFB2UkprQ1AwNHNKNU0zM3I4VTQ1bDdlMHZ0VEJNNmZJZnZ4YnZuUkhNbmhnRXlQNEtidlR2YmVhbTgta2kwRktGdFVfbUhyRHdOX2hORFV0OWd5OWVMdTlqTmlDRk9XZzJSTTJ2THUzOENtYkc3S0pDNU5DdzBUa3N0SUFfYlVTanZlSEtRT1NpVHFSNWFkNjQ2T2fSAfMBQVVfeXFMTkM1Y1JZdTRCOER4RGNjeDRyQlNJLUhqX2pwNDB4REdGRDFhSG5sQnk0X1FiUzIzWTE5RHM1S0EtLXNIaXBpVjhSamgxUEFwdEp3R3ZTdWZnZ1djVVVKN0hQdlJKa0NQMDRzSjVNMzNyOFU0NWw3ZTB2dFRCTTZmSWZ2eGJ2blJITW5oZ0V5UDRLYnZUdmJlYW04LWtpMEZLRnRVX21IckR3Tl9oTkRVdDlneTllTHU5ak5pQ0ZPV2cyUk0ydkx1MzhDbWJHN0tKQzVOQ3cwVGtzdElBX2JVU2p2ZUhLUU9TaVRxUjVhZDY0Nk9n?oc=5",
-   "norm": "sensex slips 27 points nifty defends 25 900 in early trade inflation jitters and crude oil prices keep",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil price jitters affect energy sector sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Sensex Slips 27 Points & Nifty Defends 25,900 In Early Trade, Inflation Jitters And Crude Oil Prices Keep - Free Press Journal",
-   "topic": "Stock Market Opening",
-   "ts": "2026-12-14T04:23:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10104,6 +10047,84 @@
    "ts": "2026-12-16T02:45:42+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "fef827fc668986d8",
+   "impact": 5,
+   "line": "The Indian rupee strengthened to 91.93 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm1IYmRieVJaaDNPbGtpY3FDZFB6WXFJWUprOUFQcjJMNEpLM05TSEFHcnhadm9obC1qdGwtal9oZEZBVjJleGF5Zm1lS0FibzhWSDctV3ppcTZwU19oYmJQbjRLc3haTjMwYlV1SHdlWVV4LUFydnZKWmotRWpZcDV6dXBGQnFtMEd3OXZxTG5RWGRaeUxrS3p4M0RfeG9xblY1ZHUybW1KeFhQdnlTRHA1VTFRd2UzUUJ3MFlPZjhLZlUwWFppR2F6TWRGNFFvMlYxUWF2NzNHa2hQQXg4?oc=5",
+   "norm": "rupee strengthens to 91 93 against us dollar as falling oil prices and foreign inflows support gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling oil prices generally impact energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Rupee Strengthens to 91.93 Against US Dollar as Falling Oil Prices and Foreign Inflows Support Gains - Kotak Neo",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-16T05:14:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c3c8c54bdc1e4d8e",
+   "impact": 5,
+   "line": "Global crude oil prices fell because of worries about too much supply in the world.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVN1cUZrb0pCVnI4bTcyVGlDaWxmbWFfUjZSTDhEamtpeEFQNVgwLWhKM2ZON3hSU2xmSmNPRFZjVDE0UlY3QTdKS25XQ3VkWC1qZnBGNThXX0p2TXdncmltQTN2dGY4bmxYeng2bVN6ZzdiRmhXaDhuWkxaSTdnUXlxV2R5MThiWmFPTEZwSW83RWVJa2RMQ05PbnBNQ2NFa1hScE5kQjBJYVJvVlJiSmswVmFJUlJLNnNGNDlsWmtnYXZmdjVwRENyVzNBU1Y1?oc=5",
+   "norm": "crude oil falls as global supply surplus concerns outweigh saudi production cuts by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact the revenues of oil-producing and exploring companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T04:47:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3a57daed38b60ef4",
+   "impact": 4,
+   "line": "Goldman Sachs changed its prediction for a US central bank interest rate increase to January.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
+   "norm": "goldman sachs shifts fed rate hike forecast to january after williams remarks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate shifts can impact sentiment for technology stocks with international exposure.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
+   "topic": "US interest rates",
+   "ts": "2026-12-16T04:54:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10111,7 +10132,7 @@
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T05:45:41.377533+00:00",
- "last_risk_check": "2026-12-16T05:01:19.069874+00:00",
+ "last_risk_check": "2026-12-16T06:15:45.297144+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10128,14 +10149,14 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "ab569d24ff361af9": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bec8188509b9e9ca": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f8e8e4ab41fcc2c5": 1,
-  "fef827fc668986d8": 1
+  "f8e8e4ab41fcc2c5": 1
  },
  "risk_history": [
   {
@@ -10381,33 +10402,13 @@
   {
    "score": 51,
    "ts": "2026-12-16T05:01:19.069874+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-16T06:15:45.297144+00:00"
   }
  ],
  "seen": [
-  "950da6fe9f16fd08",
-  "c07198f4f380e1ec",
-  "1d277ca8223ae47b",
-  "b4fed9d0d90a736a",
-  "f5731a1245d81c87",
-  "b0aba431b1a7db39",
-  "102b0df147ab4dac",
-  "b195f449b6c9e805",
-  "bcc96056ca05e178",
-  "3bd9e79de5e4c5c2",
-  "edb87c93185b1532",
-  "7438457f1587fd53",
-  "65c7a54f3d03ded7",
-  "6e616b41a1284dfb",
-  "fe7e4c3023a502b6",
-  "26e47747d885dd40",
-  "5f3c2de6d7b12d84",
-  "0ff0996d24edc2a4",
-  "8573ba365aa38200",
-  "89db3981350e64fb",
-  "70e41de7cb492f42",
-  "f7b18371d413ebd6",
-  "ec9836f088a71fb9",
-  "e05de993cfe1bf10",
   "8c9c76e25636fd6b",
   "f137d3de47711238",
   "eb1ca8b8b8cec946",
@@ -14383,6 +14384,30 @@
   "1acff00f4ba4ca54",
   "1a7af2e026067c47",
   "071ac33ab951702b",
-  "20bd45e946b13af9"
+  "20bd45e946b13af9",
+  "dfb4fd10dd7ade03",
+  "5a5d781a30d55846",
+  "a87c9dbc674e8838",
+  "2a9f5ccee7d0a953",
+  "6ecea2c2bdb2e267",
+  "4da53c4ea3736b05",
+  "a05bb2783c9c58c2",
+  "ad7de2826b5e3ce5",
+  "4dd04549bac7cdde",
+  "578c3ab1260617e8",
+  "b044dfc4df5b5ecf",
+  "fd16e68f3aa5c822",
+  "47aabc88f3776248",
+  "756d59946444f185",
+  "ff9ebb93c5599667",
+  "e3b5b5b9c1dad429",
+  "e68f7176808c4004",
+  "4f7e18d594e4f8c2",
+  "811d63808666bb92",
+  "af4266c46bb8a4c5",
+  "fef827fc668986d8",
+  "be0ded5af5268c7a",
+  "c3c8c54bdc1e4d8e",
+  "3a57daed38b60ef4"
  ]
 }
