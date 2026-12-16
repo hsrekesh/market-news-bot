@@ -149,35 +149,19 @@
    "ts": "2026-12-16T19:45:42.024288+00:00",
    "verdict": "mixed",
    "why": "Markets watch oil inventories closely because unexpected drops can push global oil prices higher."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNi1LeVNFUGMzSGQyaGNmellSa2wwX0YzZXNOZnNWRWdSQVprcVNodDlhaVhJOGpKSHRFMU50RlVLbjVPMDhLS0NLRWhBZ2ZBeW9IWlo1TlNyd2cxanhnaGJsajRkeURpNkRGRGJXajN3d2dVam1DTTVMSWdSbEJybmRDRXZOcmxCbDhWVzJ5eVFYOTN3VHMxM0EwMkhENFZKRGZxd21hNkNOV1lOREE3ampVVzlXMzFMNjJKeWQzaFRXWTk5c1Fab2ZCS3TSAdoBQVVfeXFMUElSWWtxamxNZ21JN3ZHWS1GLW1VcUx1TFczbW1VSHdVTU94TjhFd0FLakFxNHc0UkozWGNIYUowTWxMSUZqVlZoV3hwVFFpWWM2T0V5UHZJajdxcVhHY1E3WXJhTFFucF93a19nV0YtV0RJbGVjWl9ETVc3Z2NvVlZxX0xsNVlENlJxVEhRZTFhR19ZOXlMaFlsb2hKbERRX3lUQmhNOVBQNE1TVUk0WUZsa01uakNyTDVuREhBc1l2VXMydHFGU0VvX3p5LVZpWW14WjJqNE0yNWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Baird Maritime)",
+   "title": "India's crude oil imports fell in November after refiners finished processing earlier shipments.",
+   "ts": "2026-12-16T20:01:13.360189+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch oil import volumes because they affect the country's import bill and foreign exchange reserves."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7323fb9e4687580f",
-   "impact": 5,
-   "line": "WTI crude oil is testing the eighty dollar price mark.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXZqUHhLY2w3azJYc285bXQteUJHTkw3MGNMZFV4OE5SSXJISU04c0FwekJfVFhGS1hMZGY4NnBIeW5KYW15bU9BdDE4Wml5bmhocktLYnNnOFRCY1VleHpySC1zY0t6b1ljbXlibzhjVUtLcnVaRFpxdFFnRmh2SXBTUmU3SGhqNlF0RmQ1TzFQaTZWWDFRb0ZFTnJBQ28?oc=5",
-   "norm": "wti crude oil faces 80 retest raises short risk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "WTI Crude Oil Faces $80 Retest Raises Short Risk - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:56:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10340,6 +10324,32 @@
    "ts": "2026-12-16T15:38:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d97b5f37f93e2620",
+   "impact": 5,
+   "line": "India's crude oil imports fell in November after refiners finished processing earlier shipments.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNi1LeVNFUGMzSGQyaGNmellSa2wwX0YzZXNOZnNWRWdSQVprcVNodDlhaVhJOGpKSHRFMU50RlVLbjVPMDhLS0NLRWhBZ2ZBeW9IWlo1TlNyd2cxanhnaGJsajRkeURpNkRGRGJXajN3d2dVam1DTTVMSWdSbEJybmRDRXZOcmxCbDhWVzJ5eVFYOTN3VHMxM0EwMkhENFZKRGZxd21hNkNOV1lOREE3ampVVzlXMzFMNjJKeWQzaFRXWTk5c1Fab2ZCS3TSAdoBQVVfeXFMUElSWWtxamxNZ21JN3ZHWS1GLW1VcUx1TFczbW1VSHdVTU94TjhFd0FLakFxNHc0UkozWGNIYUowTWxMSUZqVlZoV3hwVFFpWWM2T0V5UHZJajdxcVhHY1E3WXJhTFFucF93a19nV0YtV0RJbGVjWl9ETVc3Z2NvVlZxX0xsNVlENlJxVEhRZTFhR19ZOXlMaFlsb2hKbERRX3lUQmhNOVBQNE1TVUk0WUZsa01uakNyTDVuREhBc1l2VXMydHFGU0VvX3p5LVZpWW14WjJqNE0yNWc?oc=5",
+   "norm": "crude oil imports into india fall in november as refiners digest front loaded cargoes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Refiners are digesting earlier cargoes, affecting import volumes.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Baird Maritime"
+   ],
+   "title": "Crude oil imports into India fall in November as refiners digest front-loaded cargoes - Baird Maritime",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T17:05:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10354,7 +10364,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2cab9e886d5af345": 1,
+  "2cab9e886d5af345": 2,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10668,13 +10678,6 @@
   }
  ],
  "seen": [
-  "6c40db805d309b8a",
-  "4de12d4ada9038d4",
-  "d70b65772a28b0b1",
-  "61c617a0cd932e46",
-  "103edc32fb95db63",
-  "52aa4f686ca10cdc",
-  "a8f6bab8d55c4469",
   "3e3a327c37ea69b5",
   "a66566e02fe7f8cc",
   "4d522bbf886dab6b",
@@ -14667,6 +14670,13 @@
   "42d8f5d7acb16d33",
   "67ccf02b6f69fd9e",
   "f19e54112a33f3e6",
-  "05af81b04b4f833d"
+  "05af81b04b4f833d",
+  "ac27d67455bfbe06",
+  "739160c45902dfc2",
+  "2318147101690103",
+  "7352e79797042f67",
+  "0774f1741476023f",
+  "4b047cf941d452e9",
+  "d97b5f37f93e2620"
  ]
 }
