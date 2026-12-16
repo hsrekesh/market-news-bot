@@ -159,61 +159,29 @@
    "ts": "2026-12-16T20:01:13.360189+00:00",
    "verdict": "mixed",
    "why": "Markets watch oil import volumes because they affect the country's import bill and foreign exchange reserves."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckN5TG8wWWU4ajk0V2liT1FUcHpGRVFoaU41ZThsQ0Q0elpqQVhNb2tJV2ZGTmlhVHpodVhtcm00cGpOZXJQSmx1bWlMRFNXa0pvRjF0NUJpY0NMc09sWVFybzNnczdXOFAtdW1KTFBQZHFUc2NYbWFvYm1BZ0h0NkFtUkx3Smdhd2pINUtpRFo?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices rose sharply due to rising tensions between the U.S. and Iran.",
+   "ts": "2026-12-16T20:15:42.109714+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase production costs and stoke inflation, which can hurt economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3gxRlJIZUxDM09HWGJRRHhsQ2VxSkNxTnB3VFk0TjliZGdUa2cwN1R4cWFwZXVRNGV2N1BrYl8xZWFGTnhtdXB2V050cThITFRhQlE5bnl1Sy0xUnF0UlpQMnlfV3dTc2VkejFOc1JDLWJGS2JRVG1VZ2plZ19ZUFJqOTFNam5lcXBXdkE2c3RIUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Caspian Post)",
+   "title": "OPEC disagrees with the IEA's prediction of a major oil oversupply for the year 2027.",
+   "ts": "2026-12-16T20:15:42.109714+00:00",
+   "verdict": "mixed",
+   "why": "Energy markets closely watch predictions about future oil supplies because they influence global crude prices, which directly impact India's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7e788cfc927330e6",
-   "impact": 4,
-   "line": "Saudi Arabia reduced its crude oil production in November.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHVxcnI3dy1rdTJsWVZVekc0b241LVNYWWhVMERTMGNGbWRVSW1iYUdiSjlHSjUzMUM5MVNWY1JtNkVYck9yWjJQaE5tMmxkTkd0Y0FiVkc0YjF4cmRSVW5HUHVxSXRkS2NYT1dJSWNJN2RTcUxva1liN0dxRnhoZzJJNkVwYVdzUDUwakxYMFl1X011QlMxWVktN3VJdHdENTNJX1dWa2l3Vm1rTXFfcktpd0IzZWc?oc=5",
-   "norm": "opec saudi arabia monthly crude oil production down in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower production impacts global crude oil supply dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "OPEC: Saudi Arabia Monthly Crude Oil Production Down in November - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T14:20:17+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3c4a2530e5963d98",
-   "impact": 5,
-   "line": "OPEC reduced its global oil demand growth prediction for the year 2026.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEVOQ2YtbFBNY0dkejllMTRhbWg2MnlTSVJxWVZrdzhSc3M5QmZRdkRmVHVQQkYzUzNmTzVGTzFXRWlETDFnN0VpbTJteW1jZFNIUXlxNzRRZWtEbll2NVVja2hweG9iMHJBMVloQjdsc2VVVmswbFE3OTlpRUdSUXFzaUJXNzdmZjlZcXN6VHpDaVJYVHRWUG82T1d4T3ZIVWhCMm5xWEtBSHQ1R0p0QTR6cWJOUQ?oc=5",
-   "norm": "opec lowers its forecast for global oil demand growth in 2026 to 105 6m barrels per day",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower demand growth forecasts can pressure crude oil prices and energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Report.az"
-   ],
-   "title": "OPEC lowers its forecast for global oil demand growth in 2026 to 105.6M barrels per day - Report.az",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-14T13:54:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10350,6 +10318,58 @@
    "ts": "2026-12-16T17:05:35+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d2dbc090a653aadf",
+   "impact": 6,
+   "line": "Crude oil prices rose sharply due to rising tensions between the U.S. and Iran.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckN5TG8wWWU4ajk0V2liT1FUcHpGRVFoaU41ZThsQ0Q0elpqQVhNb2tJV2ZGTmlhVHpodVhtcm00cGpOZXJQSmx1bWlMRFNXa0pvRjF0NUJpY0NMc09sWVFybzNnczdXOFAtdW1KTFBQZHFUc2NYbWFvYm1BZ0h0NkFtUkx3Smdhd2pINUtpRFo?oc=5",
+   "norm": "crude oil soars as concerns of u s iran re escalation increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Soars As Concerns Of U.S.-Iran Re-escalation Increase - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T19:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a344951c984ed6c4",
+   "impact": 5,
+   "line": "OPEC disagrees with the IEA's prediction of a major oil oversupply for the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3gxRlJIZUxDM09HWGJRRHhsQ2VxSkNxTnB3VFk0TjliZGdUa2cwN1R4cWFwZXVRNGV2N1BrYl8xZWFGTnhtdXB2V050cThITFRhQlE5bnl1Sy0xUnF0UlpQMnlfV3dTc2VkejFOc1JDLWJGS2JRVG1VZ2plZ19ZUFJqOTFNam5lcXBXdkE2c3RIUQ?oc=5",
+   "norm": "opec pushes back against iea s oil glut forecast for 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Disagreements over future oil supply forecasts create uncertainty for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Caspian Post"
+   ],
+   "title": "OPEC Pushes Back Against IEA's Oil Glut Forecast for 2027 - Caspian Post",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T20:01:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10372,6 +10392,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "72d002762a7093ca": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10678,16 +10699,6 @@
   }
  ],
  "seen": [
-  "3e3a327c37ea69b5",
-  "a66566e02fe7f8cc",
-  "4d522bbf886dab6b",
-  "e283ee5a7281fb85",
-  "7c09fc741d5aab4b",
-  "d7fb91e89d78a307",
-  "fec0ae60a6733856",
-  "1f76cd247f99bd60",
-  "c3394c2eb6dc198e",
-  "c01996eb5a804c13",
   "a1a4c6ccc8e2eaf0",
   "cff8e1509bf38b5b",
   "ce621d3f3969c08b",
@@ -14677,6 +14688,16 @@
   "7352e79797042f67",
   "0774f1741476023f",
   "4b047cf941d452e9",
-  "d97b5f37f93e2620"
+  "d97b5f37f93e2620",
+  "df48dc038be9721a",
+  "e3a5f7ebde6ae5e9",
+  "63ff5cfaa5f515c3",
+  "928138b06484e433",
+  "04759e1df7a42457",
+  "360917e90ffa06c2",
+  "0d90f04114883661",
+  "1ad24b257146bb4a",
+  "d2dbc090a653aadf",
+  "a344951c984ed6c4"
  ]
 }
