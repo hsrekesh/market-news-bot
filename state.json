@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "6a37f99d32007b01",
-   "impact": 4,
-   "line": "China's central bank and finance ministry have promised more support for their economy.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbk9nY2tRdGdNczF4RHFiQnBvWDM0d3BRajRTV3NCRHdSc0p3T0h1aWVMVEYwdEJ5Y1BSalJwbzI5azFSdjBvcTVoZ3JjSHlTZE1mZkg4MFhtVk9rT0hUN0RoTHpqdFhtZnpnSG5vX0d4TWVLa0d6bXZmUmpGYWFLU3k2UXpIdw?oc=5",
-   "norm": "ubs pboc reiterates moderately loose monetary policy ministry of finance says support to be stepped up",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "China is a major consumer of metals, and extra economic support can boost demand.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "AAstocks"
-   ],
-   "title": "UBS: PBOC Reiterates Moderately Loose Monetary Policy; Ministry of Finance Says Support to Be Stepped Up - AAstocks",
-   "topic": "China economic stimulus",
-   "ts": "2026-12-14T08:38:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "f5639f7acb21b738",
    "impact": 3,
@@ -10172,6 +10146,32 @@
    "ts": "2026-12-16T14:28:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c8dc51359d3cc323",
+   "impact": 3,
+   "line": "Yahoo Finance published an update discussing the drivers of crude oil prices and what investors should watch next.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5",
+   "norm": "crude oil prices today what s driving wti and what investors should watch next",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - Yahoo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T14:20:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10200,12 +10200,12 @@
   "9ff197509c232072": 1,
   "a6a1d9f3cdd04983": 1,
   "ac649e20e7f13197": 2,
+  "afe5160c41f3dda2": 1,
   "b5cd34ce1705d982": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bd1df90201f7e80d": 1,
   "bf75acd4b05020e4": 2,
-  "c8dc51359d3cc323": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10493,13 +10493,6 @@
   }
  ],
  "seen": [
-  "da6494b15611e3c1",
-  "4846a2fb2f588595",
-  "ee7492dfb8e9bd35",
-  "672e146dc8f6b11e",
-  "e74a7e5ce72463f9",
-  "cce0ac7f8b5ef0a4",
-  "0773bec807f511ff",
   "fb1758026cffc549",
   "de1ab7ed73285c48",
   "8f19824b2095373d",
@@ -14492,6 +14485,13 @@
   "8cbfbada5d57b0bc",
   "37ecf29e20fef762",
   "9e3f7426457f22f7",
-  "af031d639901b79e"
+  "af031d639901b79e",
+  "2a0dbce5e4c98a21",
+  "1c6c1cb990132361",
+  "d8ef83384bc1d5e3",
+  "43d85d706c4216d5",
+  "301bf5096484e975",
+  "db80a63016dc983f",
+  "c8dc51359d3cc323"
  ]
 }
