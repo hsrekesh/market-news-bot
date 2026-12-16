@@ -299,66 +299,29 @@
    "ts": "2026-12-16T23:13:26.761147+00:00",
    "verdict": "positive",
    "why": "Markets care because trade agreements can influence export businesses and international relations. Without specific details, the immediate financial impact remains uncertain."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazJJeGMwbk5WbHRmN2ZSTUtuUFMxd0VtUlNnRlcyQjQ2d0docmdNZTRUSWNHZ0tlaHZTRkZGaUxnVzlqWEFEbi1tN2pEeVpiOHVpejhYTjhqYjBiamVKVEptTTVQYmJOeHdiT0haTlRNanhKMUpTNkdOUmlNXzIyUkxB?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Counterview)",
+   "title": "The Reserve Bank of India raised interest rates, but experts debate if it helps ordinary household budgets.",
+   "ts": "2026-12-16T23:45:46.882436+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the health of ordinary households dictates overall consumer spending, which drives economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkcya0JCcFhWLTFMTWVTallXT3lrZGwzVG5wWlVYUzRJY0JlcWZyRWM2Z1NJTFhTcTJheUZWaDZlT1B6X0RlellRUHd2WDFvZ0pNMDgtWFZrMWFwMEgzOFU4QUFEcFR6MW82TUk1ZjVRcVFoa21iQjVhaTFVb2dqRG9mZkVOZF9kVFh4UDMyTVJvSEszM0hIeA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Michigan Public)",
+   "title": "Donald Trump's efforts to remove Federal Reserve official Lisa Cook raise questions about central bank independence.",
+   "ts": "2026-12-16T23:45:46.882436+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes at the US central bank can shift global money flows and interest rates. Any threat to central bank independence creates global uncertainty."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d1eb1618f366ca5c",
-   "impact": 5,
-   "line": "Global oil prices dropped close to a four-month low because there is too much oil supply.",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Y3RVOGdCX2NleFZUaWR5eGhiWDhFelhxTE9qZ0ZJaFlpTHVwVkdUMVd3bURhNjJqZVJkb1ZQNE11NHRqampMVy1kQmRqVmVTYUdHZFNKcG1sMzg5Vm9rcVRGVmI?oc=5",
-   "norm": "oil prices near 4 month low as glut concerns outweigh hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the realization values for oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper oil can ease input cost pressures and support transport economics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Transport Topics"
-   ],
-   "title": "Oil prices near 4-month low as glut concerns outweigh Hormuz - Transport Topics",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:08:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0dc6ea92f55d6f95",
-   "impact": 4,
-   "line": "A US central bank official stated that borrowing costs need to go higher.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1AtU3dYVTN2anc4X1I2cnpuTF83Q2hUVnZHaU9LdXZmSWJHd2RfbmltaGJBQUNMU19DcThDZGd3WW5wNmRnYmE2dTVialc0VGFLZjJOc0VUbnVhNVRQQVVGUzVFS0gxMEpEenZjamJLaTREdHRmRmJLUHRIOXNTZGx5VURERS1oc3hySm5ELVRrM29DbjdyY2hnVGNveWpZeUJzeXRFdlZOSDQ?oc=5",
-   "norm": "fed s musalem says interest rates need to rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten financial conditions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Newsmax"
-   ],
-   "title": "Fed's Musalem Says Interest Rates Need to Rise - Newsmax",
-   "topic": "US interest rates",
-   "ts": "2026-12-14T14:59:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10457,6 +10420,52 @@
    "ts": "2026-12-16T17:38:57+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ab88b33ba85b5d28",
+   "impact": 5,
+   "line": "The Reserve Bank of India raised interest rates, but experts debate if it helps ordinary household budgets.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazJJeGMwbk5WbHRmN2ZSTUtuUFMxd0VtUlNnRlcyQjQ2d0docmdNZTRUSWNHZ0tlaHZTRkZGaUxnVzlqWEFEbi1tN2pEeVpiOHVpejhYTjhqYjBiamVKVEptTTVQYmJOeHdiT0haTlRNanhKMUpTNkdOUmlNXzIyUkxB?oc=5",
+   "norm": "strong macro numbers scorched micro plates why the rbi s rate hike isn t enough",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rate hikes impact loan growth and borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Counterview"
+   ],
+   "title": "Strong macro numbers, scorched micro plates: Why the RBI’s rate hike isn’t enough - Counterview",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T23:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "512e845720201b27",
+   "impact": 5,
+   "line": "Donald Trump's efforts to remove Federal Reserve official Lisa Cook raise questions about central bank independence.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkcya0JCcFhWLTFMTWVTallXT3lrZGwzVG5wWlVYUzRJY0JlcWZyRWM2Z1NJTFhTcTJheUZWaDZlT1B6X0RlellRUHd2WDFvZ0pNMDgtWFZrMWFwMEgzOFU4QUFEcFR6MW82TUk1ZjVRcVFoa21iQjVhaTFVb2dqRG9mZkVOZF9kVFh4UDMyTVJvSEszM0hIeA?oc=5",
+   "norm": "what trump s efforts to fire lisa cook could mean for federal reserve independence",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Michigan Public"
+   ],
+   "title": "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence - Michigan Public",
+   "topic": "Federal Reserve independence",
+   "ts": "2026-12-16T22:02:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10481,13 +10490,11 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "ab88b33ba85b5d28": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
-  "e7f61400b772c3f5": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10786,22 +10793,6 @@
   }
  ],
  "seen": [
-  "920ea58de7acf535",
-  "aa85b53023c91b77",
-  "f76d603c36c1061b",
-  "da00be6be6ec62de",
-  "50d0f3aace931e2b",
-  "e813b2e0bc950acd",
-  "59f26cc00df713a9",
-  "a60c03aa5dd2cb90",
-  "59fb0289ae38df22",
-  "0cd8e0c6375d6bc1",
-  "d4ec3cd3c7abd122",
-  "d47bb02e89890278",
-  "50730e17c31d0693",
-  "7a846f4f25f9b24b",
-  "0fecf84d292f2e67",
-  "c5b2e716b25dfedf",
   "435d2460ba864463",
   "13ba1194e389af21",
   "7a3f24e00fddf1e5",
@@ -14785,6 +14776,22 @@
   "8009211fcae69ca3",
   "55b6b355c6d9e4fb",
   "1cc40a99f3fab493",
-  "8661cebcc6b1696d"
+  "8661cebcc6b1696d",
+  "0f32aee677a9c6e1",
+  "7b76904abcf34ead",
+  "4ed47a997f70c0cd",
+  "5a166a8de2e917a7",
+  "d9a52befa9835d05",
+  "260412440cc1bc21",
+  "3318cd561adc79b5",
+  "654950d5dbf27c2e",
+  "e19ae6594e23c4a8",
+  "fc5bf2c5cb2775c2",
+  "ab88b33ba85b5d28",
+  "902e1832b6f9391d",
+  "4af0a6f5f7174115",
+  "e7f61400b772c3f5",
+  "6a430d4c5ff4af3b",
+  "512e845720201b27"
  ]
 }
