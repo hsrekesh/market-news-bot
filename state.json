@@ -119,82 +119,39 @@
    "ts": "2026-12-16T19:31:44.643725+00:00",
    "verdict": "positive",
    "why": "Markets care because lower oil prices reduce import costs and can ease inflation pressures in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Oil prices rallied due to fresh attacks in the Middle East.",
+   "ts": "2026-12-16T19:45:42.024288+00:00",
+   "verdict": "negative",
+   "why": "Markets care because Middle East conflicts can disrupt oil supplies and push up global energy costs, affecting importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjhJdVZOV05qOWxSbVdWeEtDa01sdDNUNkQxekdNZHV2bk1ZUWxtek9ndi1Pc3VVb2dDNlR4djh6amRJckFqMGtxNVE0dmpBZ2RwZmZPSHRVQzV0RDBLa1Nqenc5X3loV1lpZ19TTTFFVnF1aXVNTzFEeGI3N1g4T2xhVlVBWEh2TEE0Q3cwWWFrVkFaTWE0TFd6enhwNUhsazVkaEFqRkZ1dzF3N3M2RGZFOWNiSHc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com)",
+   "title": "Crude oil stockpiles fell sharply, going against what experts had predicted.",
+   "ts": "2026-12-16T19:45:42.024288+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch oil inventory levels closely because unexpected drops can cause oil prices to rise, affecting inflation and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "US crude oil inventories unexpectedly fell by 2.1 million barrels.",
+   "ts": "2026-12-16T19:45:42.024288+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch oil inventories closely because unexpected drops can push global oil prices higher."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b0371f797b166270",
-   "impact": 5,
-   "line": "OPEC data shows Russia's oil production fell by 218,000 barrels per day in November.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUJvQVhZb20xLTRqNVFmb2ozTHRKRTIwWFo3cmFHS3M1UnVXT25zdUxHRkJweTlmT1AxT1FKc01mSVMxNGVYaWtJTUJoUW56REJQa00wU0pQeERzdlRhVl95Q20yWWczaGpoQXZ2RDJmcmx6SDNWTmI2cklodUxBTU9fNnpOMHlzTFNURnFfcEJTV1pSbGwwdy13UVR3YU1GRFBERXZRQXh2SXo3MXRxTENkb1RZQVFpTlMwWEcwZm5Qemd2WDZwLW1R?oc=5",
-   "norm": "russia s oil output down 218 000 bpd in november from october opec data shows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower production can push up oil prices, affecting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "Russia's oil output down 218,000 bpd in November from October, OPEC data shows - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:03:07+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "41178dc849d774d4",
-   "impact": 4,
-   "line": "Saudi Arabia's crude oil production fell in November according to an OPEC report.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW9PUGNIUW96aVRWYVlvWVpJazdlRG9uY1VJRUhGekNEYmhTTkZjUHpSNzdPSzNIelltZWcwNmtJdHRRbGU1RC1Hd1dZUWdRcjNwWEtVNEgtMUZTclFXc3JxMWNGaGJhWGpvd095cURvRTUyNXVPV0JuRDFSQ1VnbEtab0R5MmhRblZjOUVTN1Q1dERXcnFWUkxEUG9YZXBjSWM3SUt4LXk1eGlNZFFuSFcySE1mSUlM?oc=5",
-   "norm": "saudi crude oil production drops in november opec report says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower production affects global crude oil supplies and prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Saudi crude oil production drops in November, OPEC report says - Investing.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T14:05:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "21ffab34d62cb674",
-   "impact": 5,
-   "line": "The US Federal Reserve raised interest rates while farm debt increases.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTdsdTV4ZzU5eDJ3RkFTSU9TVWFWWUtGRHFua3lOVVZWVFBj?oc=5",
-   "norm": "federal reserve raises interest rates as farm debt mounts",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "95.1 The Bull",
-    "KCHA News"
-   ],
-   "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts - 95.1 The Bull",
-   "topic": "US interest rates",
-   "ts": "2026-12-14T14:00:13+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10305,6 +10262,84 @@
    "ts": "2026-12-16T18:49:16+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "42d8f5d7acb16d33",
+   "impact": 5,
+   "line": "Oil prices rallied due to fresh attacks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
+   "norm": "natural gas wti oil brent oil forecasts oil rallies amid fresh attacks in the middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T19:22:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "67ccf02b6f69fd9e",
+   "impact": 5,
+   "line": "Crude oil stockpiles fell sharply, going against what experts had predicted.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjhJdVZOV05qOWxSbVdWeEtDa01sdDNUNkQxekdNZHV2bk1ZUWxtek9ndi1Pc3VVb2dDNlR4djh6amRJckFqMGtxNVE0dmpBZ2RwZmZPSHRVQzV0RDBLa1Nqenc5X3loV1lpZ19TTTFFVnF1aXVNTzFEeGI3N1g4T2xhVlVBWEh2TEE0Q3cwWWFrVkFaTWE0TFd6enhwNUhsazVkaEFqRkZ1dzF3N3M2RGZFOWNiSHc?oc=5",
+   "norm": "crude oil inventories drop sharply defying forecasts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower inventories can drive up oil prices, impacting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Investing.com"
+   ],
+   "title": "Crude oil inventories drop sharply, defying forecasts - Investing.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:43:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f19e54112a33f3e6",
+   "impact": 5,
+   "line": "US crude oil inventories unexpectedly fell by 2.1 million barrels.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5",
+   "norm": "u s crude oil inventories unexpectedly fall by 2 1 million barrels",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude inventories can influence global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10319,13 +10354,12 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "42d8f5d7acb16d33": 1,
+  "2cab9e886d5af345": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "67ccf02b6f69fd9e": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10634,18 +10668,6 @@
   }
  ],
  "seen": [
-  "895f7375860cd0be",
-  "79e57df4b913be0f",
-  "da5a4fffad68c80e",
-  "f2a39142700c5ce2",
-  "bd920afe53698fb6",
-  "fe4245bc71c2afed",
-  "a0714583139e03d4",
-  "89e161935e11872d",
-  "3b5f637e4adae7a4",
-  "6dc2bf14e3b5e3b0",
-  "f86e15bbd65fbb2d",
-  "cc8fc4481e8d8eca",
   "6c40db805d309b8a",
   "4de12d4ada9038d4",
   "d70b65772a28b0b1",
@@ -14633,6 +14655,18 @@
   "a26b4faf2aff50a5",
   "66aa136ee3f7cf08",
   "eb51c3fe7b0071b7",
-  "81b5dace3bcaa389"
+  "81b5dace3bcaa389",
+  "d29ac9315f9da5f7",
+  "a24ef81ce9af071a",
+  "6e4c66b21b26bb47",
+  "4f99c07cfb048b5e",
+  "a3c8db26c84fb3ef",
+  "a79a0358a246f19a",
+  "2d1d9a6b4cdd755f",
+  "f7fa09b3a69274ab",
+  "42d8f5d7acb16d33",
+  "67ccf02b6f69fd9e",
+  "f19e54112a33f3e6",
+  "05af81b04b4f833d"
  ]
 }
