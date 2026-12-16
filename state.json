@@ -39,35 +39,19 @@
    "ts": "2026-12-16T09:31:07.600086+00:00",
    "verdict": "negative",
    "why": "Global crude oil price surges raise import costs for countries like India, which can affect inflation and economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVEg4dWJoTGE2WDliLVJLdU00ODRBTXNud0hLekFpUkYtMjNTTWl5enk0cV9ZTE5DQW82LXRLWjVDcXJ0ZUo2dmZlR1MxLXFDWnBsR0FFR0YyOFdBaVZPNnVTSHFkRGdMTUdqbmZpYUxBWGY1d3NpclNJVGlUMmNuMnowbWFOMDdrWkF5T1MtSTdFTFhtZlU0c1JUakdjbzFpZ0tWcURCUk4teTAwbkwyV09ZZ2VJWGY5bTlleEFQSktvbU8zNjlpWFJ3SkFvbWlERnFhN184bmtZZ21DbV9ReWdwYS04dm4zMXFVZGlVazA2VFZmS3FNVkNYVG55ZnFWRUpxcGRjbHBVYlZWaVdjMTVSX0pyS000cV9tdFBIN1ZKcXBRa05IYWxybUV0TjNUUWUxX24yY9IBvAJBVV95cUxQZC1HY0Q4X2t3a2w0QkstQW1VVlFFQThxVDJ2QmkzQzF1Tl9HYmJlU1Vhc2F6a1g0Z2kyOW9pV0l3Y0dGd2lxdjFRV21WRnhFZC0xYjNKcWYtUlNuTDVsSkZES09Sd3I3UkhPOUxsVndGTHdVb1hTQVVnOXVaX3kwMzI0NDdRbngtTi1mM3ZLR1JlRTU2U0JZemV5b0hMV2E0TG4wQ1E4QUNTSWNuYVI0a0hRSWlCd3BJY1FOYy15LW9NT1p5dVRzTF9JU1NudG5iM2ZLZkp1TFUwOWNiXzFROE5lcF9JWFFyS2tMTklGa1BrNlFhQXJldGNON1dVUW0zcEhPNC1XUWo3M2xtZmZ3Z0tPdmd4a3FNblhkREJQWGczemcybEJOS05ZLWdEeFF2eC1lNktTVzBpQ0Fr?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Crude oil prices might rise back to ninety dollars per barrel because worries about having too much oil in twenty twenty-seven are exaggerated.",
+   "ts": "2026-12-16T09:45:42.478272+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import bills for India, impacting inflation and the overall economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "5a0a7d5e52837d28",
-   "impact": 6,
-   "line": "The US central bank raised interest rates by a quarter point, causing stock markets to fall.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
-   "norm": "federal reserve hikes again by a quarter point s p 500 falls 3 19 for the week as wall street fears a repeat of the 2018 christmas crash",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "US interest rate hikes and market falls often impact tech spending budgets.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance",
-   "topic": "US interest rates",
-   "ts": "2026-12-14T09:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10080,7 +10064,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "ET Retail"
    ],
    "title": "Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI - bfsi.economictimes.indiatimes.com",
    "topic": "RBI interest rate",
@@ -10215,19 +10200,36 @@
    "ts": "2026-12-16T08:07:24+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "23dc52909626b285",
+   "impact": 5,
+   "line": "Crude oil prices might rise back to ninety dollars per barrel because worries about having too much oil in twenty twenty-seven are exaggerated.",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVEg4dWJoTGE2WDliLVJLdU00ODRBTXNud0hLekFpUkYtMjNTTWl5enk0cV9ZTE5DQW82LXRLWjVDcXJ0ZUo2dmZlR1MxLXFDWnBsR0FFR0YyOFdBaVZPNnVTSHFkRGdMTUdqbmZpYUxBWGY1d3NpclNJVGlUMmNuMnowbWFOMDdrWkF5T1MtSTdFTFhtZlU0c1JUakdjbzFpZ0tWcURCUk4teTAwbkwyV09ZZ2VJWGY5bTlleEFQSktvbU8zNjlpWFJ3SkFvbWlERnFhN184bmtZZ21DbV9ReWdwYS04dm4zMXFVZGlVazA2VFZmS3FNVkNYVG55ZnFWRUpxcGRjbHBVYlZWaVdjMTVSX0pyS000cV9tdFBIN1ZKcXBRa05IYWxybUV0TjNUUWUxX24yY9IBvAJBVV95cUxQZC1HY0Q4X2t3a2w0QkstQW1VVlFFQThxVDJ2QmkzQzF1Tl9HYmJlU1Vhc2F6a1g0Z2kyOW9pV0l3Y0dGd2lxdjFRV21WRnhFZC0xYjNKcWYtUlNuTDVsSkZES09Sd3I3UkhPOUxsVndGTHdVb1hTQVVnOXVaX3kwMzI0NDdRbngtTi1mM3ZLR1JlRTU2U0JZemV5b0hMV2E0TG4wQ1E4QUNTSWNuYVI0a0hRSWlCd3BJY1FOYy15LW9NT1p5dVRzTF9JU1NudG5iM2ZLZkp1TFUwOWNiXzFROE5lcF9JWFFyS2tMTklGa1BrNlFhQXJldGNON1dVUW0zcEhPNC1XUWo3M2xtZmZ3Z0tPdmd4a3FNblhkREJQWGczemcybEJOS05ZLWdEeFF2eC1lNktTVzBpQ0Fr?oc=5",
+   "norm": "crude oil could climb back to 90 bbl as 2027 surplus fears are overstated says x analysts ceo",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Crude oil could climb back to $90/bbl as 2027 surplus fears are overstated, says X-Analysts CEO - CNBC TV18",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T09:12:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T08:45:43.478633+00:00",
@@ -10236,10 +10238,10 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "091132cf5304e512": 1,
   "0c7dc6d7f2c90989": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "23dc52909626b285": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10248,6 +10250,7 @@
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "79442afd862e785c": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10521,25 +10524,6 @@
   }
  ],
  "seen": [
-  "66c3b4dc836f6951",
-  "1443d5fc56e76392",
-  "0c947d8069b09272",
-  "0431d40fa71b526e",
-  "4960f049faa5c324",
-  "fd2850a291412ee2",
-  "ab1475bc33b7059f",
-  "bda1b2838423d4cb",
-  "cf92ad725f76da0c",
-  "4e30b7907bc5c347",
-  "7136639219269ff7",
-  "782d6cc639737e17",
-  "725f1e81bee54550",
-  "f733260a8abc626c",
-  "87276c14980bc303",
-  "f9c47426b3d9432c",
-  "d8574391c304a0ba",
-  "7f909d77c2179352",
-  "d3465dd13bfdc1a7",
   "776cf6bcea26a1c9",
   "3f0ef54c2a574e1e",
   "54b9d1f1a227eb65",
@@ -14520,6 +14504,25 @@
   "fdd0cfc1d4a93454",
   "f7b843069241be42",
   "221c06bf4042344a",
-  "1dd2a837f01ef227"
+  "1dd2a837f01ef227",
+  "2bbe37086ee8f271",
+  "97e26c81ead052b5",
+  "03049dd57c3b0238",
+  "71ed894a2ba13998",
+  "f99f9d03f445a941",
+  "0410d0f36ff2f6c8",
+  "c4f21b517ffdeb75",
+  "cd6f4ea48453ce6a",
+  "846f2a3686b32ccd",
+  "2024e84bcd2299c3",
+  "b058bd8a15819523",
+  "2ff8421988d05ffe",
+  "f2887b19939ca9b4",
+  "5bc59e34772643f5",
+  "b4614040242e635d",
+  "eded9346a2eb99ee",
+  "15428487eb0c2e06",
+  "241db18a6ae5dd0c",
+  "23dc52909626b285"
  ]
 }
