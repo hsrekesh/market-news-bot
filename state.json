@@ -115,68 +115,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "82dfa4bf9bf4afcd",
-   "impact": 4,
-   "line": "Brent crude oil prices rose to $85.57 per barrel, while WTI crude climbed to $77.98 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjFIbWUyeDBhT2xyY2t5M3QyWmlQLXUwdmo3bWxNeERlajVYNWdTN2cxcnJTM01QV005RDJaUV9zZURRdTBVckRmTGhCb2JIcVdIUktnM0lMdWpza2lMWDlYSzhYellMNEhMbnhsa3VLZ1ZMejMtVEg3S2FaSHJrb3lCVktqdw?oc=5",
-   "norm": "oil prices today brent climbs to 85 57 wti rises to 77 98",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher selling prices benefit oil production companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel can make vehicle ownership more expensive and hurt demand.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher packaging and freight costs can hurt company profit margins.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Arbiterz"
-   ],
-   "title": "Oil Prices Today: Brent Climbs to $85.57, WTI Rises to $77.98 - Arbiterz",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-14T10:34:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "95eb330ad6673ad5",
-   "impact": 4,
-   "line": "The Reserve Bank of India has issued nine draft directions on loan interest rate disclosures starting April 2027.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYU1YNk1OakRVSU9IcGZMbV9HS0ZTbXNETVVsc1JPMU5kUkJxN0hHYzFoWjJuUnZOakJSLTJQYkx1VWhtaTJNRnowLU1kRkIzcVo5ZkRGYlBrcWx2WmJpTUd3eGg2ZmJLaUd2ZThPcDNMeWR1dWVLMkk2Vkt1Y2NweEJSREZfLUxkdDlwNllBNklsSFEzallKTkFSOHJZQQ?oc=5",
-   "norm": "rbi issues nine draft directions on loan interest rate disclosures from april 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New disclosure rules will change how banks present loan interest rates to borrowers.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "TaxGuru"
-   ],
-   "title": "RBI Issues Nine Draft Directions on Loan Interest Rate Disclosures from April 2027 - TaxGuru",
-   "topic": "RBI loan disclosures",
-   "ts": "2026-12-14T11:02:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "fc00a777149fa298",
    "impact": 5,
    "line": "Crude oil prices went up after Trump questioned hopes of peace and thought about new military action.",
@@ -9776,7 +9714,8 @@
     "Business Standard",
     "Traders Union",
     "tennews.in",
-    "CNBC TV18"
+    "CNBC TV18",
+    "Mena FN"
    ],
    "title": "India's November crude oil imports fall to lowest since August - Reuters",
    "topic": "Crude oil supply",
@@ -9805,7 +9744,8 @@
     "Investing.com India",
     "Investing.com Canada",
     "Sarkaritel.com",
-    "Madhyamam"
+    "Madhyamam",
+    "The Tribune"
    ],
    "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com India",
    "topic": "Crude Oil Imports",
@@ -10283,6 +10223,52 @@
    "ts": "2026-12-16T09:32:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "98f1f1f6c9c1b7f9",
+   "impact": 4,
+   "line": "Gold prices dropped because the US dollar strengthened and inflation remained stubborn.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+   "norm": "gold falls on firm dollar as sticky inflation keeps interest rates in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
+   "topic": "Gold price fall",
+   "ts": "2026-12-16T10:23:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "735aaa9b4bde2dc8",
+   "impact": 3,
+   "line": "Nigeria's oil production stays above its OPEC quota for seven months, credited to President Tinubu.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWNRTnFnQnpPdU5SVi1kcEdTaDBJMVdiNGh6dHR1bzdDT3NURllOdGtCdnNiM290SXJVdV9DUUc2ZTlrYXNScU9hTkttTFhGTnRBdzFMVE5tQUUxWW53cUkwQ2Vqc2hvZ2I2Mm9mUXpDR3laU1VSYkNfWXNoRDRhRktxVWlLVHpGb3hDYnVTSUN5V0N4N0xXenA2VFVGY21mckQxaENTN3VfakE?oc=5",
+   "norm": "nupeng president credits tinubu as nigeria sustains seven months above opec oil quota",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil production trends impact global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Arise News"
+   ],
+   "title": "NUPENG President Credits Tinubu As Nigeria Sustains Seven Months Above OPEC Oil Quota - Arise News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T09:04:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10299,15 +10285,14 @@
   "091132cf5304e512": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "3f94281019595bc0": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "74d87a0cb0c65c1a": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10591,30 +10576,6 @@
   }
  ],
  "seen": [
-  "83ff2d6cca46085c",
-  "253bed9de2fd8981",
-  "4bcfcf4d1cfd2b51",
-  "8bb202edd44aa025",
-  "1d1e48b19166baf6",
-  "e7a6a2e79ea30ada",
-  "54b19f834600ae4d",
-  "19ec74154e8f8df7",
-  "cad4832b9ee73684",
-  "edeaf35b27c65c44",
-  "6e52ab123ce401b3",
-  "104c618118dc8ba2",
-  "c8d7b020f166fb6b",
-  "74b6712c3ac58fe9",
-  "343b5b3ab9c1e5fc",
-  "84b9b4c36351c217",
-  "179b1881ff138489",
-  "4292d3426b3b74d0",
-  "ca650577e1d4c257",
-  "4c559de28b1f66ef",
-  "2b144801cb8591ee",
-  "61c69f23e10fe76e",
-  "1680c20c8cf870d4",
-  "6dd5650ca332f506",
   "2d01b0f92f793db3",
   "e5d5b49759c94a38",
   "2a0f13ed80cacf63",
@@ -14590,6 +14551,30 @@
   "c395cf83f90798e5",
   "b80920d24eaa7c2e",
   "67352a8e3278c31f",
-  "d944fd0e3cc346c0"
+  "d944fd0e3cc346c0",
+  "629da6caa2fde27b",
+  "2a5fc4b497c8f1aa",
+  "b4ae83db80e44666",
+  "fdfe311f2cbd5ee5",
+  "03c82ca6a84fad82",
+  "da7f8a6860a8e7d7",
+  "3e87ec1b6fbd0488",
+  "6e87d91906010e10",
+  "566aec146052c7ab",
+  "52d6f94c41e94a0f",
+  "9acd66e8fe962659",
+  "8f488e276bccac8a",
+  "04be98dd0292efa0",
+  "d967dd33c13c3a5b",
+  "12d18f9a12d6137c",
+  "d368dae217d7579a",
+  "bee11aa547c64338",
+  "623172a0f4a0e52e",
+  "27078a7092d66d3f",
+  "74d87a0cb0c65c1a",
+  "98f1f1f6c9c1b7f9",
+  "076ccda1c7152e6c",
+  "c38506a24bbd2fce",
+  "735aaa9b4bde2dc8"
  ]
 }
