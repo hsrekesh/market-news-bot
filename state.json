@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "currency",
-   "id": "ed36939486ba26b1",
-   "impact": 3,
-   "line": "The Indian rupee opened stronger against the US dollar due to lower crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUZDbWJqN1lOYmFKQUZDd2ZtNGJzX0R4dDNidGxXUkxqVkZzYzg1YXBhZnlOSlgwRzZOczJ0ZHhVaS1SalcxQ09yNjRvQ0VSYThCM0VWTE5od09BbnBXNDYyd0xsbUZiQ0tGSmpiUFo1NFRpQk5oUVVNblh3M0hIYTBJUzlTVHlWS0M2SXJWWVJBSnZyYVZ5NXZfb1N2TV9IOGhsNHZrd1E0UjJia0hNQw?oc=5",
-   "norm": "rupee opens stronger as lower crude oil offsets dollar strength",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Rupee opens stronger as lower crude oil offsets dollar strength - NewsBytes",
-   "topic": "Rupee strength",
-   "ts": "2026-12-14T03:44:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGFSNzg0VzlJdnMwYWh2TzliX3libXhnd0pFajdsbW05R3dZU3Y5V3BjRU5uV2Q0aDVOZWZNX3dDdHpvNXpGOXRTQlNnQVRScklzNU5QdjVmV2YzOWlFVWZXMXFSZWxscFJIdFY0UHhleHZreWhkRmhqNGpCeTBYTVlpZ3AxcFN5X0h6SkFqSHJzSTBhWER6N1lkQXB3cnlLRXU4TF95ZjNWdC01XzBkTm0zOGN3RmpXc1lQSkdR?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "The Reserve Bank of India kept its key lending rate unchanged and estimated a growth rate of 6.9%.",
+   "ts": "2026-12-16T03:45:40.798476+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the repo rate dictates borrowing costs for businesses and banks, directly influencing market liquidity and corporate profits."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10097,11 +10082,43 @@
    "sentiment": 1,
    "sources": [
     "Reuters",
-    "TradingView"
+    "TradingView",
+    "Investify"
    ],
    "title": "Indian shares likely to open subdued; lower crude oil prices to support - Reuters",
    "topic": "Indian market opening",
    "ts": "2026-12-16T02:29:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "9bce3b2097c9214f",
+   "impact": 7,
+   "line": "The Reserve Bank of India kept its key lending rate unchanged and estimated a growth rate of 6.9%.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGFSNzg0VzlJdnMwYWh2TzliX3libXhnd0pFajdsbW05R3dZU3Y5V3BjRU5uV2Q0aDVOZWZNX3dDdHpvNXpGOXRTQlNnQVRScklzNU5QdjVmV2YzOWlFVWZXMXFSZWxscFJIdFY0UHhleHZreWhkRmhqNGpCeTBYTVlpZ3AxcFN5X0h6SkFqSHJzSTBhWER6N1lkQXB3cnlLRXU4TF95ZjNWdC01XzBkTm0zOGN3RmpXc1lQSkdR?oc=5",
+   "norm": "rbi keeps repo rate unchanged projects india s real gdp growth for current fiscal at 6 9 akashvani news",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady rates provide relief to borrowers but keep margin pressures alive.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Unchanged interest rates help maintain home buyer demand without increasing loan costs.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current fiscal at 6.9% | Akashvani News - News On AIR",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T00:58:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -10126,7 +10143,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "9bce3b2097c9214f": 1,
+  "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10373,23 +10390,6 @@
   }
  ],
  "seen": [
-  "800f84901686ace8",
-  "ac0181b686ee4094",
-  "a5ff7196690325e4",
-  "fdbc74287afba83a",
-  "0a2889b37a27a657",
-  "075bb325e17cbc9c",
-  "eba14049c84769c8",
-  "322de46c24d7f2c3",
-  "75e8ec7973772903",
-  "8c40d711a1fb05e1",
-  "cb267a41b16d5184",
-  "0f72e3de11c261a0",
-  "fe5f277b52948f33",
-  "6af9947ccf0912bb",
-  "6f41fb52a57eb630",
-  "6f261dcb8a266dc1",
-  "0a24a1a6203f5630",
   "e5b17544e7226f08",
   "d738dae78e98c242",
   "a59142fd80557441",
@@ -14372,6 +14372,23 @@
   "87a36f75cee63a87",
   "28290b9863b28c6a",
   "ed5bfc63443aae0d",
-  "8817429b23d23552"
+  "8817429b23d23552",
+  "1c6eeabab8b22041",
+  "875e93fbc01f44b0",
+  "44571dcebe937591",
+  "87bfa2893e6579fa",
+  "4f2f87049627ec84",
+  "58699008013f2540",
+  "e8094a19634c005d",
+  "a5ad9e98c5a5fcb8",
+  "634b24776fce54d5",
+  "dda411285dd2057b",
+  "66ee614ab6ba0652",
+  "3d6ffc5025223690",
+  "02440357c31dfeb0",
+  "4eb9438d06a07b4a",
+  "6849c945c72ed16d",
+  "2440ce44a9552204",
+  "9bce3b2097c9214f"
  ]
 }
