@@ -225,32 +225,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "f80f5a5d2d0c533a",
-   "impact": 3,
-   "line": "Canada will receive tariff preferences over Russia for yellow pea imports under a trade agreement.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOEdXRlVaY0NKai1hUlhyNXVlQTU1U1JXOU5ZMi1vS0xIYWRRakE0TmNhWmN2TGR2TEh2UU01VEF3SFNKNDJYNDRoN3hYZHRjZmNNY29mdmFuVUt1MXlTeU84dmhqelptU3hfUXBQeW1yMTFETkduZjBVemVzNEg1RE1FUWlHRGVxRnlZVkh5ZXFDbEg1V3MxbXF5MWpWN2F2eENLN0RyaXc0cmJKcV94TURjVXVJQkhZUkw5Y01hNkV4bWV5QnZXUC04Rk5IcVBMWlcyZktUWXI5VDNfRlM3NGVrZEkzaTdoaFF1dVFSUQ?oc=5",
-   "norm": "canada to get tariff preference over russia on yellow pea imports under trade deal says commerce secretary",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in import duties for agricultural commodities like yellow peas can alter raw material costs for food makers.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "ANI News"
-   ],
-   "title": "Canada to get tariff preference over Russia on yellow pea imports under trade deal, says Commerce Secretary - ANI News",
-   "topic": "Yellow Pea Imports",
-   "ts": "2026-12-14T14:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "a867d0e6611c1b31",
    "impact": 4,
    "line": "A news report discusses the broader benefits of a trade deal between India and Canada.",
@@ -10407,6 +10381,37 @@
    "ts": "2026-12-16T16:00:22+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "03cd8ad5cfd0f0be",
+   "impact": 4,
+   "line": "The US dollar jumped as crude oil prices rose and US government bond yields climbed higher.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU56c25hMHJnU3hOTzFIOXZHdVNGbzh1UDBHcC1WVVlCQ2o3WFZQR0lUS1hsYlJBa3pBX2ExSlI2MU5YblFoYThmY2pSdVlRc0ZiaWVid3NPZnB5RGFFTmc2VVh6RnU3M2JOOWdTZnJ2R2Nadlh4ZFJxNmlwVHdOV2NxR3ppbmZvZWtvWjBkT1NvdS1iSGdlb3ZMOHJlNnpTZ3BlYVd3?oc=5",
+   "norm": "dollar soars on crude oil strength and higher t note yields",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rising crude oil affects energy costs and margins differently across producers and refiners.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "A stronger US dollar can support revenues for companies earning primarily in dollars.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Dollar Soars on Crude Oil Strength and Higher T-Note Yields - Barchart.com",
+   "topic": "US Dollar Surge",
+   "ts": "2026-12-16T20:36:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10428,12 +10433,11 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7ba0629e6ff6cd9a": 1,
+  "7ba0629e6ff6cd9a": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "ad6830d286b9c47e": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10736,20 +10740,6 @@
   }
  ],
  "seen": [
-  "99cc06038ba14cc7",
-  "2d56621843804630",
-  "13f3ede731c73848",
-  "61df19f1905524d8",
-  "1d62b762ba5258fb",
-  "89431d793565fd8e",
-  "5f0996d284f9ef41",
-  "86975db347e22f17",
-  "17e530c414d74d2f",
-  "76352d573fb29216",
-  "0a3a3080705ae5f7",
-  "19d2f710b05425a5",
-  "ae82ce49e26aa987",
-  "ed19792ae17a1e1e",
   "82dfa4bf9bf4afcd",
   "95eb330ad6673ad5",
   "c78a53e7b2e25132",
@@ -14735,6 +14725,20 @@
   "4983204a0223dcb5",
   "35cf200560a23443",
   "c9801086ddf42ac7",
-  "0f7f5ea5a51f480e"
+  "0f7f5ea5a51f480e",
+  "b776034d9f74e86b",
+  "2e2673aad90c74df",
+  "b58a56ade8acfd8d",
+  "eea3cecdf6b83788",
+  "d5d64ade0851e1ee",
+  "ad6830d286b9c47e",
+  "67efb375699687c9",
+  "fadcbaf17dde2d5f",
+  "05c68f10be3422aa",
+  "cb1645e46c702533",
+  "cd8f04a88ccedf84",
+  "bbbeac76ccb09bdf",
+  "7ef97c5a147d4599",
+  "03cd8ad5cfd0f0be"
  ]
 }
