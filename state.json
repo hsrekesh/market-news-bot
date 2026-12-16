@@ -1,26 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a9aaf3f1fd63684b",
-   "impact": 6,
-   "line": "Canada and India have finalized a major trade agreement involving tax cuts and better market access.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0VHaHpaeHFhNW9RdjZzbkNYY3YwN2hXdzRSdXZRU04xenIyZzduNTlvOEg0TUgySHRjc1JudmdVdDZsVGI2X2gxOF9WWkhnLUY1ZV9iYmYzSE1ud1JmdjFfV2RMRDd5U2twdmlnd0U0MHJIYlg0VDVBSHJ3T0d5aVVnTVdIMkFSZFBQN0x2LUk2anBTazk1LU5samt4eDlRY3h1YU1KbHJYUWlHVGZrUVU3VVg?oc=5",
-   "norm": "canada india finalize landmark trade deal with tariff cuts and market access",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Seeking Alpha"
-   ],
-   "title": "Canada, India finalize landmark trade deal with tariff cuts and market access - Seeking Alpha",
-   "topic": "India Canada trade deal",
-   "ts": "2026-12-14T10:27:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOEowR0w4cGRVdzVIQVhGOF9ZSW5IWDlDS3hVUkhSaW5hLWdCcmFLYkF5Z1RWbW5PZDF6R2NCNUpyUFY1VzZBdk40XzVNZmdkN3JHSHFOZXh6NlUwQzZFOEN1dGlhcXRXM2xDUGJKWWhZN29taE9VTkd1OFpFY2dCdXdoNEM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Arbiterz)",
+   "title": "Global oil prices stood at $76.47 for WTI and $83.79 for Brent.",
+   "ts": "2026-12-16T12:01:18.435094+00:00",
+   "verdict": "negative",
+   "why": "Markets care because oil prices directly influence the country's import bill, inflation rates, and corporate profit margins."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10158,28 +10149,45 @@
    "ts": "2026-12-16T11:13:34+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bb3d790b52a70266",
+   "impact": 5,
+   "line": "Global oil prices stood at $76.47 for WTI and $83.79 for Brent.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOEowR0w4cGRVdzVIQVhGOF9ZSW5IWDlDS3hVUkhSaW5hLWdCcmFLYkF5Z1RWbW5PZDF6R2NCNUpyUFY1VzZBdk40XzVNZmdkN3JHSHFOZXh6NlUwQzZFOEN1dGlhcXRXM2xDUGJKWWhZN29taE9VTkd1OFpFY2dCdXdoNEM?oc=5",
+   "norm": "oil prices today wti reaches 76 47 brent climbs to 83 79",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit upstream oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Arbiterz"
+   ],
+   "title": "Oil Prices Today: WTI Reaches $76.47, Brent Climbs to $83.79 - Arbiterz",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-16T11:57:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T11:45:46.143665+00:00",
- "last_risk_check": "2026-12-16T10:45:49.462877+00:00",
+ "last_risk_check": "2026-12-16T12:01:18.435094+00:00",
  "last_wrap": "2026-12-16",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "090fab3f7bea5e52": 1,
+  "090fab3f7bea5e52": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3f94281019595bc0": 2,
@@ -10471,29 +10479,13 @@
   {
    "score": 55,
    "ts": "2026-12-16T10:45:49.462877+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-16T12:01:18.435094+00:00"
   }
  ],
  "seen": [
-  "099bc67ab0fba5ea",
-  "d49a9785da14c4d4",
-  "ccbda769b6a84a29",
-  "56d58480015c51ee",
-  "1a7c810a6521d18e",
-  "300ad1e227d14c8b",
-  "426bbd6f8ce98b8a",
-  "b8996690db7fac21",
-  "042696812b627de3",
-  "c7535d7c38d1d19b",
-  "9b6bc3d9b46e16da",
-  "7a2056e1ae5dc84c",
-  "14ad87e1e078633a",
-  "f1d44428a6165a25",
-  "3eabc01bfa411bf2",
-  "1e3804a86f5960c5",
-  "076222ebfd9b06e9",
-  "61611a4a33df66f4",
-  "a68e520211327ce1",
-  "bd31eebdf0155b74",
   "a9d49ab11883c022",
   "10176b242a7bfef4",
   "127457f6eb3c1d1b",
@@ -14473,6 +14465,26 @@
   "091132cf5304e512",
   "894f9c87a905fe2f",
   "aa0608c16457f7ec",
-  "4677cd5091d137c2"
+  "4677cd5091d137c2",
+  "00d13df97cf84aea",
+  "21ebeda9d53537e7",
+  "35fe335c8298ee46",
+  "f68205a00af5e9af",
+  "4179ae092a825f12",
+  "f09858c77384e155",
+  "0739b25a3fb30950",
+  "6ea9f2d80042d5f4",
+  "7ce72ff420d516b5",
+  "3ac53815fdc29b82",
+  "a8cef845c3190623",
+  "589ee16776d371cf",
+  "452eb2714d3e8527",
+  "2599f4be93721014",
+  "704f720347cba33d",
+  "2290f0f21d2d4b86",
+  "4783ff27482abd7b",
+  "353d2e2a94ffc252",
+  "741c7c67fadb02a7",
+  "bb3d790b52a70266"
  ]
 }
