@@ -279,35 +279,19 @@
    "ts": "2026-12-16T00:45:40.718980+00:00",
    "verdict": "positive",
    "why": "Changes in import taxes can alter trade costs for companies that export or import goods between the US and India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhuSTZqQlNOb2NwMUpUMTRoWmVzN1hyR0ZTZlJsSG1jSUVXNWtnVy1aRVA4d1k5Um8zXzJMZnFVNmMzbkRGVXZqaENHa0IxVVo1MXZKSWRvRzNfYjdYd0lpVXVGUm9HVW1CeTM3NUk0SnJGZlhJOGhvakNZSnZiWFFQSGpJbEFadkMwQ1hYeW1Mai1sdkNGMTFmQlFGYjJHWjAzV3ZvaWQ0Mktl0gGzAUFVX3lxTE1xZE02cUswZEk0U1pKcTVQcHQzUEhzcnoyR0EtazJ3U2Z1eU1pbGZUek50ZUZ4WXNsX1JZUGp3dVZNQTFydWE0d1E5dkt0bngtQlVEbFJMVFFzbUQtMG05bHhOQTFzZWJMTkF5cWFsSFkxajhhcDJwVUJkUEpGNGM5OURSTElXRGY3Z1JpTmlibnQ2YUhyOEt3alFXYWM0SWNVOExRdXJ1Mlo1b3FxbU10bTZB?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "A repo rate hike by the central bank affects companies and borrowers across India.",
+   "ts": "2026-12-16T01:01:16.107996+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for companies, which can slow down business growth and impact earnings."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0c947d8069b09272",
-   "impact": 5,
-   "line": "Global oil prices rose back up from four-month lows because people feared new attacks by Houthi groups.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRlB0aGxnbkxYRHpvOTRXZmVubzExdDJ6TG1yc3F6N2R4S1BsRTJGOGVrOG9rTEdnS3ZsblhMMy1qRGlfbE5PaWZLQnBpWkdTTkIyRXVVZzFnMmZ2cm9Pd2J1aWhBMEtmUHc2WnphZ1REQmhrSV90Sld1YmE0eXZSMzFEMHNSM1M3cFhqTno5ZndTUDdBX29CSUYwLUVjUFJOU2hrT1ExWUNZdjJCeDgyN0R1RXlSR3l0REh3ZllrZXBmSDdsSE9zcTUzTzllR0lxamF3OFo1Y1JUM1nSAeABQVVfeXFMTUNMOHVhNmxkeTJ5UGlqUmV3LU90bnJWdlVDTWxFWENIY1hVbHNJUnlmTjZSNWxkSkQwTEpmbWVwRkNPOVlRX3JRSDJKN1YtN2dROFhGOGJDaGFzTG05aFFfdHpoRzVGV2UyYy1XQTFBS3MzZVRlS3oxTzZ1MXVsanRvQUZiUnVQSXlKLTc2QVotaEdHWkE1UC1RS0Y0dzBqRkRRa0t5dGJZUFduRExSOHRGcVEtNHNxZUNoS0JrVFFZbV8yX2V6dm5MaGRfTnplYXkwbUh1WjFQZktLMVV3Vlo?oc=5",
-   "norm": "oil prices rebound from four month lows on fear of more houthi attack",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Oil prices rebound from four-month lows on fear of more Houthi attack - Business Standard",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T02:38:36+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10388,6 +10372,37 @@
    "ts": "2026-12-15T23:31:28+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "70a73606832fd377",
+   "impact": 7,
+   "line": "A repo rate hike by the central bank affects companies and borrowers across India.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhuSTZqQlNOb2NwMUpUMTRoWmVzN1hyR0ZTZlJsSG1jSUVXNWtnVy1aRVA4d1k5Um8zXzJMZnFVNmMzbkRGVXZqaENHa0IxVVo1MXZKSWRvRzNfYjdYd0lpVXVGUm9HVW1CeTM3NUk0SnJGZlhJOGhvakNZSnZiWFFQSGpJbEFadkMwQ1hYeW1Mai1sdkNGMTFmQlFGYjJHWjAzV3ZvaWQ0Mktl0gGzAUFVX3lxTE1xZE02cUswZEk0U1pKcTVQcHQzUEhzcnoyR0EtazJ3U2Z1eU1pbGZUek50ZUZ4WXNsX1JZUGp3dVZNQTFydWE0d1E5dkt0bngtQlVEbFJMVFFzbUQtMG05bHhOQTFzZWJMTkF5cWFsSFkxajhhcDJwVUJkUEpGNGM5OURSTElXRGY3Z1JpTmlibnQ2YUhyOEt3alFXYWM0SWNVOExRdXJ1Mlo1b3FxbU10bTZB?oc=5",
+   "norm": "what the repo rate hike means for india inc",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher rates can squeeze margins initially and raise loan costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates tend to reduce property buying demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "What the repo rate hike means for India Inc - BusinessLine",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T00:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10401,6 +10416,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "347317aee0eeefc5": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10642,14 +10658,6 @@
   }
  ],
  "seen": [
-  "610438c1d7809177",
-  "00c9e9bb4181fae5",
-  "3a7155bf24bdd6eb",
-  "faa5a8681d4343c6",
-  "7f440420cebabfa2",
-  "98fe738b42dfa9fe",
-  "f6cadacd35d4c7ee",
-  "42e546995b039265",
   "3e17cb028da71311",
   "1b303bb9da62eb62",
   "84e6a87d3fcf2eb2",
@@ -14641,6 +14649,14 @@
   "4ad3927048ee5fc0",
   "c26879c9593dd986",
   "26072308445bd765",
-  "bf63817a13e4e821"
+  "bf63817a13e4e821",
+  "6a10437414623aa1",
+  "84b37c1e58888bfd",
+  "0b916ebe20435377",
+  "b0a8671ad5f3a995",
+  "50959d49a9336484",
+  "b4d807de13326cf3",
+  "1d2d75c6618f753a",
+  "70a73606832fd377"
  ]
 }
