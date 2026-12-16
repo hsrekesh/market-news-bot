@@ -115,34 +115,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "f0c525bf676614e0",
-   "impact": 4,
-   "line": "OPEC kept its growth forecast for global oil demand unchanged.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVdhZHJmMGlVSEMtQmJOa3E5MzI5YkJHUFBjNmhPdmxjM3ctandrdnNQd0lLd0JqXzVBTlRKWEtQVGhtVmtTREYxZzI0YlJid2E3UGFWUFhYOWVvQmdIV0sxdEktV0puVjlBZHpDMDdERmRMU1RfNXJndEJOaG5qTmJRcU51cnhITVRZZEsyM09NSW5YemFqcmtOMmdCZUpLbEkwcw?oc=5",
-   "norm": "opec keeps fy27 global oil demand growth forecast",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady demand forecasts keep crude oil expectations balanced.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "marketscreener.com",
-    "Argaam",
-    "https://www.engine.online/"
-   ],
-   "title": "OPEC Keeps FY27 Global Oil Demand Growth Forecast - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:22:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "2b83e2d6626136e2",
    "impact": 5,
    "line": "OPEC reduced its growth forecast for oil demand for the year 2026.",
@@ -10298,10 +10270,45 @@
    "ts": "2026-12-16T17:15:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "e520484eed4e0666",
+   "impact": 4,
+   "line": "Gold prices fell as the US dollar rose after a jump in crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEI1WUE5bkc1YTdIMGlLcWJoOUxBRmdZb25sMkJINTRfSFl2SE9fZDk0XzNPbzh0b01YdFdqczZwbzRGZDNmbER3MGZqYTg0a3NlV0JhalAtUkJrM2prdTFrNzlxRDYyRG1WdFhuRnJkSjN3bGR1UWwyYlAtQzJoYUJMLVVZV292aEJNd09LbWs4VmM?oc=5",
+   "norm": "gold slumps as usd advances following a surge in crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices surged.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq",
+   "topic": "Gold and USD prices",
+   "ts": "2026-12-16T18:41:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T14:45:48.816077+00:00",
@@ -10320,6 +10327,7 @@
   "67ccf02b6f69fd9e": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "81b5dace3bcaa389": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10628,16 +10636,6 @@
   }
  ],
  "seen": [
-  "16dfd55f14fcda0f",
-  "3093eb14d628d4eb",
-  "8f6a3e522265f7b8",
-  "9ce97d2c46a7712e",
-  "7750f25841cb5256",
-  "80e57c990eff98d2",
-  "3b000dc76554072e",
-  "339bb60df71c31ff",
-  "a0160c860af80316",
-  "4a45488ab331d1a9",
   "cee4fb716113e486",
   "5a3bb28ce77b5c8d",
   "4611e6d8fd752abc",
@@ -14627,6 +14625,16 @@
   "57516e0987df6e2f",
   "31747d16a84dcc7b",
   "3c2160a6194f4b87",
-  "021044966e816b99"
+  "021044966e816b99",
+  "0f6fde50e54577d3",
+  "128099e50d2adacc",
+  "2d6f1fe1d408274f",
+  "ffb713a59b0ccbed",
+  "33171dea4495da47",
+  "c87554c903747591",
+  "dbd54b39fb140ae4",
+  "0b0550ed1e345f73",
+  "27f1b5e64e442db1",
+  "e520484eed4e0666"
  ]
 }
