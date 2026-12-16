@@ -199,108 +199,39 @@
    "ts": "2026-12-16T08:15:43.497501+00:00",
    "verdict": "mixed",
    "why": "Financial markets watch trade agreements closely because changes in import taxes can impact manufacturing costs and company profits. Any shift in trade rules between major economies affects investor sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwdzR4Skw0SWQ3amxiOGJ3aHVpVzVfa1UzUDNtWEt2UkYwcjdYSHltMzJtWkJwdEt1MWdyYXg1VzhnZHhWMWJVU2tDc0RTOEZUakh6Ng?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (bloomingbit)",
+   "title": "US Treasury yields stayed steady as markets see a high chance of a Federal Reserve rate hike in January.",
+   "ts": "2026-12-16T08:31:01.678531+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates determine how global money flows, which directly impacts the value of the Indian Rupee and foreign investments in Indian markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQT0NSTGM0VG93dEdPQ0NKakJNbEVjZkFJTjRzOGRhOUJ4SF8xN3ducFhSMi01YXRTaXg0N054c3NYbmcxVHo1YkxaVl9Td1FLNm9oT1RabW9EMHpXSjdIWVAwV3NYSEdyVTdleHROeHhvdnZwODlSaGxJLWY4SWQzY013SkdzMnprdXp1S3U1MHY3ODRWQXdkR0xWbzFyVFdoMVppMHJaQjN2OHhWLV80RE5wS1JXanBIOFg0cmhYdk9rNXhHalFGbFF1VUdUUTUzRGRlSm1JTE1DWmExZW0ydjVsNkMzZVZjZ0RUeXBYeG5IemUxRW53bkpqS3ZwWXNOYWFSMUtXUWE4QTVrSmlJdU5zd1ZHZnhIMldYYzhycmRtSWhjM0Q2RVhybjQza2s?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Global crude oil prices fell as Brent dropped below $85 amid supply concerns.",
+   "ts": "2026-12-16T08:31:01.678531+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices directly influence fuel inflation, manufacturing costs, and the cost of imports for India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmd6RnRXMXozeXA0MG1HQkg0OU1FQy11TElOeFpwRk9vMTltd0llQW5waGR4dUF0SktoZDg0UG5qZHpQaDRreXFXWXdBNXRYNWVUeDhoOWpoeFBuZERGanYzTHo5SHh3MXVnNG9qWm9BTUtGMzBCNHVTWE5aLWhCRFJOYUFxX3U2bTRkal82NkJvVHR4d3VYUXZ5UW5RcERUOFBsSElnY2dRcEk?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (kalkine.co.uk)",
+   "title": "Expectations of US interest rate hikes are creating challenges for global risk assets.",
+   "ts": "2026-12-16T08:31:01.678531+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in US interest rates influence where global money flows, affecting stock prices and currency values in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1eecb26710fb7d0c",
-   "impact": 5,
-   "line": "Global crude oil prices have fallen.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekJTUHpPOE5xQVQtSFpuX214bUFHVjctRm9HTHFLbllsVTFPYWtLUEdZZ19POXVjdnNHaVUwNEdDeGo5RTZwQ0Z0aDEyX2MwQk5xRENCRGV2Vzd2SDZYcWN5T3FnS2VoSTdDNTBEUklkTzVxa2ktTW9PVHVNTUQ2dm1XTjQ2ZjB5RHdBUFVkNTNPTFktUGc3enhEV1FJdmVWOFNjbWN3UQ?oc=5",
-   "norm": "crude oil prices fall globally 14 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global crude oil prices have decreased.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Fall Globally, 14 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T07:46:17+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3f6c4a3be6c82709",
-   "impact": 5,
-   "line": "Global oil prices bounced back after a sharp drop, with Brent crude rising back above $85.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUFKZzZPNTVmQW5MaXJlYlJla0Z5RG5ZWjdETkluZGI1V191cjJQdHI0bjVkVW5GUUhJU0FaR1BXTVhNWUFueHZZQS1JM29xSXgtWmhKQkQzcEdsTHIxTmk3amNYRVRyQ2xuYU9kSEYyWjFWRG9FWklnU0NCZm5CZjQ4b1lpSngyWDBj?oc=5",
-   "norm": "oil prices rebound after 6 slump as brent climbs back above 85",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Rebounding oil prices support energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Oil prices rebound after 6% slump as Brent climbs back above $85 - UkrMedia News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T07:17:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c2ab82cf9e34b3d8",
-   "impact": 5,
-   "line": "Analysts are discussing whether Brent oil prices can hold a floor of 80 dollars despite recent selling.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTZWa1k3aXJhRDR4X1BEVzB3ZTY4aFVJS2xES0p5ZmYyRmNUYWwyX08tdnZ6RTEwOWVCWm1FMW1zRU8zRkpaZi1rYk5BeklJR2lJdmQ3dEZNdndSZUhOSk9MNzBibi1mUUNZYUFib2dlR05pWU0yX1E5Vnc5aWwydG5JQjI0UUxOQ01kbmtHejFmY1FQQlR2TmVfaWF6aGZjRVZLUGZXRU9qb0E?oc=5",
-   "norm": "could brent oil find an 80 floor despite the selloff by investing com",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Investing.com India",
-    "Investing.com"
-   ],
-   "title": "Could Brent oil find an $80 floor despite the selloff? By Investing.com - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T08:37:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3432b3fff6a7d49f",
-   "impact": 5,
-   "line": "India and Canada are discussing a trade deal that includes tax cuts of up to 20 percent.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDQ1cXJKNDFOTTV1bHB5UTc2TzNLLTlpSDl1NkgzdzkxUFNlMmg4akprRDNxa3Z2UkF1blFaU094dVR4TG0yS2RhOTZUWjlDY2l1WlBxczQwbkVXMy1EUVE2elhTcjhhNFE0OXZMbkFSXzhpODRQRUZmczBvLTZTc21R?oc=5",
-   "norm": "india canada trade deal tariff cuts up to 20 which stocks could gain",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "NiftyTrader"
-   ],
-   "title": "India-Canada Trade Deal: Tariff Cuts Up to 20%, Which Stocks Could Gain? - NiftyTrader",
-   "topic": "India Canada Trade",
-   "ts": "2026-12-14T06:31:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8407,7 +8338,8 @@
    "sentiment": 0,
    "sources": [
     "Bloomberg",
-    "Livemint"
+    "Livemint",
+    "The Edge Malaysia"
    ],
    "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg",
    "topic": "Gold and inflation",
@@ -10343,6 +10275,109 @@
    "ts": "2026-12-16T03:30:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f9502820629f2804",
+   "impact": 5,
+   "line": "US Treasury yields stayed steady as markets see a high chance of a Federal Reserve rate hike in January.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwdzR4Skw0SWQ3amxiOGJ3aHVpVzVfa1UzUDNtWEt2UkYwcjdYSHltMzJtWkJwdEt1MWdyYXg1VzhnZHhWMWJVU2tDc0RTOEZUakh6Ng?oc=5",
+   "norm": "us treasury yields steady as market prices 80 odds of january fed rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign investors might pull funds out, affecting market liquidity.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Global economic shifts impact US client spending.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "bloomingbit"
+   ],
+   "title": "US Treasury Yields Steady as Market Prices 80% Odds of January Fed Rate Hike - bloomingbit",
+   "topic": "US Fed rate hike",
+   "ts": "2026-12-16T08:14:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f94c0898397d7568",
+   "impact": 5,
+   "line": "Global crude oil prices fell as Brent dropped below $85 amid supply concerns.",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQT0NSTGM0VG93dEdPQ0NKakJNbEVjZkFJTjRzOGRhOUJ4SF8xN3ducFhSMi01YXRTaXg0N054c3NYbmcxVHo1YkxaVl9Td1FLNm9oT1RabW9EMHpXSjdIWVAwV3NYSEdyVTdleHROeHhvdnZwODlSaGxJLWY4SWQzY013SkdzMnprdXp1S3U1MHY3ODRWQXdkR0xWbzFyVFdoMVppMHJaQjN2OHhWLV80RE5wS1JXanBIOFg0cmhYdk9rNXhHalFGbFF1VUdUUTUzRGRlSm1JTE1DWmExZW0ydjVsNkMzZVZjZ0RUeXBYeG5IemUxRW53bkpqS3ZwWXNOYWFSMUtXUWE4QTVrSmlJdU5zd1ZHZnhIMldYYzhycmRtSWhjM0Q2RVhybjQza2s?oc=5",
+   "norm": "midweek oil wrap brent tumbles below 85 on supply concerns us strategic petroleum reserve hits 44 year low analyst price targets on top companies",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling global crude prices impact energy sector revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T05:56:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "791baa6744101c63",
+   "impact": 4,
+   "line": "US producer prices bring inflation and central bank policy back into focus.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekliRDJBQXN2bUJBSnVYQ2RNZUhVcGNweGF2ZkJSb1N1SkRPSEc4YUlDbTB2cjY5OWc5Wjc3clZQT0RRTTZqNzBjd3liTWthaWRnUDEzTzYzT3VVcm81bG9sLUtrN0U5MU1TaWJhZFB1VkFqOFY2TS14R2N5MERVVDRMOHpCY0NkVDVRZDVDeFgtbndOdDYzNk82RTVkODhxeW8zek1HdDhvU0NHUlhMM1Z5TQ?oc=5",
+   "norm": "us producer prices put inflation and federal reserve policy back in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "kalkine.co.uk"
+   ],
+   "title": "US Producer Prices Put Inflation and Federal Reserve Policy Back in Focus - kalkine.co.uk",
+   "topic": "US producer prices",
+   "ts": "2026-12-16T04:44:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3997180dc83a75a0",
+   "impact": 5,
+   "line": "Expectations of US interest rate hikes are creating challenges for global risk assets.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmd6RnRXMXozeXA0MG1HQkg0OU1FQy11TElOeFpwRk9vMTltd0llQW5waGR4dUF0SktoZDg0UG5qZHpQaDRreXFXWXdBNXRYNWVUeDhoOWpoeFBuZERGanYzTHo5SHh3MXVnNG9qWm9BTUtGMzBCNHVTWE5aLWhCRFJOYUFxX3U2bTRkal82NkJvVHR4d3VYUXZ5UW5RcERUOFBsSElnY2dRcEk?oc=5",
+   "norm": "federal reserve rate hike expectations challenge global risk assets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global capital outflows can tighten liquidity and put pressure on financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.co.uk"
+   ],
+   "title": "Federal Reserve Rate-Hike Expectations Challenge Global Risk Assets - kalkine.co.uk",
+   "topic": "US interest rates",
+   "ts": "2026-12-16T04:44:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10350,7 +10385,7 @@
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T05:45:41.377533+00:00",
- "last_risk_check": "2026-12-16T07:15:48.879331+00:00",
+ "last_risk_check": "2026-12-16T08:31:01.678531+00:00",
  "last_wrap": "2026-12-15",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10362,6 +10397,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10626,27 +10662,13 @@
   {
    "score": 53,
    "ts": "2026-12-16T07:15:48.879331+00:00"
+  },
+  {
+   "score": 54,
+   "ts": "2026-12-16T08:31:01.678531+00:00"
   }
  ],
  "seen": [
-  "c6cd2c913e103461",
-  "0698a3e82a2cd584",
-  "673fdeb0c80f2980",
-  "28cd58d9ddd600ee",
-  "44773f9d77922f28",
-  "2a60897da4591fb4",
-  "43ffbdb94aa484b1",
-  "985d25d8995db0b3",
-  "32750be58d809a0f",
-  "d6a807391dd04d77",
-  "c43d6230f5efa301",
-  "25460ecedbfa16f7",
-  "911c7a41ad2a72b0",
-  "cc5444613be7dde6",
-  "1055b08757dd3516",
-  "11387445875af8c8",
-  "b164cbffc00bf9e9",
-  "165a3d22bdf15970",
   "e45048f8e4d27d8a",
   "992cc144532054d1",
   "cee1d73b3ad8b8ab",
@@ -14628,6 +14650,24 @@
   "8d724dacf69b04df",
   "7a272a5588578990",
   "16ce6edc6bfba5f0",
-  "b00bbb6a124118b0"
+  "b00bbb6a124118b0",
+  "e2603f069a2df48b",
+  "d4ff8614276b610c",
+  "30fb165031ba2d5c",
+  "70ccb29495a18fb3",
+  "17967e56a0bfa514",
+  "a295ff37f6fc3ba5",
+  "3609f311723c0483",
+  "2a241ea82dd742e9",
+  "39b53c73d26870e9",
+  "a82ae81a1defd946",
+  "6e5212055580881f",
+  "ecb85af909436c96",
+  "2af66ad673fa6333",
+  "f9502820629f2804",
+  "f94c0898397d7568",
+  "791baa6744101c63",
+  "8bbe449756f917a9",
+  "3997180dc83a75a0"
  ]
 }
