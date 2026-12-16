@@ -49,62 +49,29 @@
    "ts": "2026-12-16T06:31:04.261518+00:00",
    "verdict": "positive",
    "why": "Trade pacts and tariff adjustments can change export and import costs for businesses operating across borders. Investors track these agreements to see which industries might benefit from lower trade barriers."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXdNUm9vZV9tWjVzUUZzT2ltWE84SjlTYlJaT0R1UzFrdC1EZXNmZlBPZ3hkTXNBcVFFeU9RZ25SNHF6OWRTYUowWFVEZzc4N2NSRmpUdW5WTEJvd2VWdXowXzNCZXFpUV9USlA1X2E1RFVyQVNIdXBwd3B2RHFsazlaU2ZhZGI5cF9uLUFWZWVxNnp4LUhzQVhhdXhDYnZnaDFoWnJlc2hXc2VJalMxa1EzMjhWRlpUeGhKYmQ5MHBCRDQ0a1d5djVnU1lrc0xsajB6b0MzRFbSAdgBQVVfeXFMUC13TVJvb2VfbVo1c1FGc09pbVhPOEo5U2JSWk9EdVMxa3QtRGVzZmZQT2d4ZE1zQXFRRXlPUWduUjRxejlkU2FKMFhVRGc3ODdjUkZqVHVuVkxCb3dlVnV6MF8zQmVxaVFfVEpQNV9hNURVckFTSHVwcHdwdkRxbGs5WlNmYWRiOXBfbi1BVmVlcTZ6eC1Ic0FYYXV4Q2J2Z2gxaFpyZXNoV3NlSWpTMWtRMzI4VkZaVHhoSmJkOTBwQkQ0NGtXeXY1Z1NZa3NMbGowem9DM0RW?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (News18)",
+   "title": "Consumer price inflation has crossed the Reserve Bank of India's upper tolerance limit of six percent.",
+   "ts": "2026-12-16T07:01:16.981323+00:00",
+   "verdict": "negative",
+   "why": "Markets care because inflation above the target limit puts pressure on the central bank to hike interest rates, which increases borrowing costs for companies and consumers."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVU1yN3lxU0pVLV84d1ZhdEhreWV5ZmExLVJTZzZHQVNidjlNMVJVdy10c3FnZ1dETWJDR1J3a2hiaUtqSE1ReFIwRGM5X1NXcW9lRTE1QmJUR29MOW1iaHZ2c3VpQ0s0ZTg2a042OTlqa2oybXYxc1ljMEpTX2lYV2xrWUFJMVZCOUFnQnpqeFZDRDhkRlJEVVU1WFVtdWRhaXpYRFU5T0NnOGs3MEsyR3dNQVpJenItaGlRVWZNZDBkSi1xNlNJeFZhZ1FYMUpXemw0TXJVYlNxQzNPVmE1OElnMEtlM1lsUEdmdzdXVEtqMGpwOWtYYXBUSUFFV2VGZVdjXzVfUHR3enlsTS13OU03dmNkdzE0Tmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "The Indian stock market indices Sensex and Nifty 50 experienced a volatile rollercoaster ride throughout 2026.",
+   "ts": "2026-12-16T07:01:16.981323+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because global conflicts and rising oil prices directly impact inflation, corporate profits, and investor confidence in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "18df28400739dbe7",
-   "impact": 5,
-   "line": "Global oil prices bounced back following reports of attacks on Saudi Arabia by Houthi groups.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUNNdXlkZlFxMXFuU0dWTERJQk9XODhKdnBhb3FFZ1RUV1NPc29CenNJNTVfcEMwLUZMOWhvUlVxdExVTTNBYjVGbmg1WlcxWU5sYjE3RERqeHU2RWtOSjZsVkhxNlVkN0pzMTFhYk1MTy1zdXhmaklNUVJzaVZFOFh0RXhfcVRvUWVKT2U0bmwyV2NIWllyWHpn?oc=5",
-   "norm": "oil prices rebound after reports of houthi attacks on saudi arabia",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices increase revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Crypto Briefing"
-   ],
-   "title": "Oil prices rebound after reports of Houthi attacks on Saudi Arabia - Crypto Briefing",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T06:06:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "7ed3458a722d1247",
-   "impact": 4,
-   "line": "The Indian rupee opened higher against the US dollar due to lower crude oil prices and foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQU9vT254a1FySkNqd0FWcjczbUJuOGhnWUxRbFJzVHJ6WFdtX0M2b1p2YlY4SVdPZS15QlBNRTBZeFBmOVdRY01wZVVRc214UFpZOHVyWkZGNkdLdVhJZmRFNmNHRlRVVFoyV2tpQlYwbFBSQXZwQ1R3U0wxVUhyVkllOHpBbW5yemg2WWNKei1jZUpfVlV5SkJ2aGxlXzVv?oc=5",
-   "norm": "rupee opens higher on softer crude fpi inflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Softer crude oil prices reduce input costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Investment Guru",
-    "Social News XYZ"
-   ],
-   "title": "Rupee opens higher on softer crude, FPI inflows - Investment Guru",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-14T06:39:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9710,7 +9677,8 @@
    "sentiment": 3,
    "sources": [
     "FlipItMoney",
-    "TradingView"
+    "TradingView",
+    "Moneycontrol.com"
    ],
    "title": "Rupee rises to 91.96 vs dollar on FPI inflows, US trade deal optimism - FlipItMoney",
    "topic": "Rupee exchange rate",
@@ -10151,39 +10119,67 @@
    "ts": "2026-12-16T01:59:19+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "1e9852b130b81e17",
+   "impact": 6,
+   "line": "Consumer price inflation has crossed the Reserve Bank of India's upper tolerance limit of six percent.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXdNUm9vZV9tWjVzUUZzT2ltWE84SjlTYlJaT0R1UzFrdC1EZXNmZlBPZ3hkTXNBcVFFeU9RZ25SNHF6OWRTYUowWFVEZzc4N2NSRmpUdW5WTEJvd2VWdXowXzNCZXFpUV9USlA1X2E1RFVyQVNIdXBwd3B2RHFsazlaU2ZhZGI5cF9uLUFWZWVxNnp4LUhzQVhhdXhDYnZnaDFoWnJlc2hXc2VJalMxa1EzMjhWRlpUeGhKYmQ5MHBCRDQ0a1d5djVnU1lrc0xsajB6b0MzRFbSAdgBQVVfeXFMUC13TVJvb2VfbVo1c1FGc09pbVhPOEo5U2JSWk9EdVMxa3QtRGVzZmZQT2d4ZE1zQXFRRXlPUWduUjRxejlkU2FKMFhVRGc3ODdjUkZqVHVuVkxCb3dlVnV6MF8zQmVxaVFfVEpQNV9hNURVckFTSHVwcHdwdkRxbGs5WlNmYWRiOXBfbi1BVmVlcTZ6eC1Ic0FYYXV4Q2J2Z2gxaFpyZXNoV3NlSWpTMWtRMzI4VkZaVHhoSmJkOTBwQkQ0NGtXeXY1Z1NZa3NMbGowem9DM0RW?oc=5",
+   "norm": "cpi inflation above rbi s 6 limit will mpc hike repo rate again or pause in february",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher inflation and potential rate hikes can raise borrowing costs and impact loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, which can reduce property purchases.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "News18"
+   ],
+   "title": "CPI Inflation Above RBI's 6% Limit: Will MPC Hike Repo Rate Again Or Pause In February? - News18",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T06:29:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "72fb53d77e2f8c4c",
+   "impact": 6,
+   "line": "The Indian stock market indices Sensex and Nifty 50 experienced a volatile rollercoaster ride throughout 2026.",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVU1yN3lxU0pVLV84d1ZhdEhreWV5ZmExLVJTZzZHQVNidjlNMVJVdy10c3FnZ1dETWJDR1J3a2hiaUtqSE1ReFIwRGM5X1NXcW9lRTE1QmJUR29MOW1iaHZ2c3VpQ0s0ZTg2a042OTlqa2oybXYxc1ljMEpTX2lYV2xrWUFJMVZCOUFnQnpqeFZDRDhkRlJEVVU1WFVtdWRhaXpYRFU5T0NnOGs3MEsyR3dNQVpJenItaGlRVWZNZDBkSi1xNlNJeFZhZ1FYMUpXemw0TXJVYlNxQzNPVmE1OElnMEtlM1lsUEdmdzdXVEtqMGpwOWtYYXBUSUFFV2VGZVdjXzVfUHR3enlsTS13OU03dmNkdzE0Tmc?oc=5",
+   "norm": "sensex nifty50 see rollercoaster ride in 2026 from middle east war to rising crude oil prices key factors that shaped stock market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rising crude oil prices directly impact energy companies and overall market costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "SENSEX, NIFTY50 see rollercoaster ride in 2026: From Middle East war to rising crude oil prices; key factors that shaped stock market - Upstox",
+   "topic": "market yearly review",
+   "ts": "2026-12-16T06:38:40+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T05:45:41.377533+00:00",
@@ -10197,6 +10193,7 @@
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5e2b1d7c0210433e": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
@@ -10207,7 +10204,6 @@
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
-  "bec8188509b9e9ca": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
@@ -10463,50 +10459,6 @@
   }
  ],
  "seen": [
-  "fb37bc16968e3bb3",
-  "da6fceffdb403ad2",
-  "f53229775b81e70d",
-  "9d60c2a5ada52e63",
-  "83fdf51ed8cba82a",
-  "ddd3992e4994aa62",
-  "df06b179c438f915",
-  "f0ec5979cf1949b1",
-  "60138021628e9207",
-  "7df9570e8d923f36",
-  "0ba1e2ae0e34026f",
-  "d2cb410bc5d917be",
-  "68d3afd92954e895",
-  "ca5934eb2425da88",
-  "633ae082daa5d75c",
-  "c2e7d55e13469a7e",
-  "9e9239b344a601c7",
-  "eb48035cdbedac31",
-  "6bb378ad945946ea",
-  "ae5b5b28bb8cf087",
-  "b7e7487b64de9baf",
-  "b2ac5fdb30c5502d",
-  "1b8928f8c58c25e0",
-  "5b7d3c3c20eb138e",
-  "7f643de806aa3b97",
-  "151a55e049c501dd",
-  "529372651973f601",
-  "207e1f55629061b1",
-  "a69607fe77d80f6e",
-  "40c55857dd8c16c8",
-  "367444360c8533b0",
-  "0da0efcc0d75fee7",
-  "8ff3fa6b2e0982ee",
-  "56245a7b9030dc82",
-  "62e10f9813c5bd9c",
-  "75e0696cd5649189",
-  "97d30cfbd3762fdb",
-  "e62ecc7635568506",
-  "2fba904fcc0d954b",
-  "3759b9b99e867f5f",
-  "cfe952912a2d9822",
-  "a745adefadb48217",
-  "7519617bbdce3d40",
-  "3f6bcebead9b0164",
   "4336872aeb73356e",
   "034f2b6dc92fa9d7",
   "16d64b65dcb14a00",
@@ -14462,6 +14414,50 @@
   "ab569d24ff361af9",
   "d674e8a8eb16c9dd",
   "a7bea40db42884b9",
-  "7bc9da42cc4439ed"
+  "7bc9da42cc4439ed",
+  "8e70016674307186",
+  "9c82013879dd1022",
+  "7d2ee5524e4df02f",
+  "a19008e58f5d0c1b",
+  "ffd43d228c97afb0",
+  "fea5dc8af8cbb4c1",
+  "3494a664f639bea2",
+  "355df1be00db5c7d",
+  "345d3e283ab69867",
+  "161101f5e5f7c08f",
+  "25cda8c1ccffd81f",
+  "8e40cfd57e2fd3cf",
+  "29766bec5d9e8d65",
+  "aab5054689d998b5",
+  "9efc57132f7280e7",
+  "ff81859cf34018d9",
+  "96921ef61185cd65",
+  "b0626bb1901b8645",
+  "ee205d2b99d01a95",
+  "1b941e1d7575c302",
+  "057922a7b2457fbf",
+  "52cb66a6a73344bb",
+  "c9110601221e6687",
+  "b1233520fc56c38b",
+  "83dbe55ace1b8a5f",
+  "eaf798c8ebb571c8",
+  "eef8d329e976c33d",
+  "c7f52433a6b11c6e",
+  "130a22458321841c",
+  "b75ba0aa8185d452",
+  "bec8188509b9e9ca",
+  "1ad47daa63e290f8",
+  "23a297a3f9f26eaa",
+  "27fd763395b2c354",
+  "67bff675d6f57774",
+  "9d0a6a49c81c3ce1",
+  "714054d07792f47a",
+  "dd6f7f8a46705ba6",
+  "b3edd94392680584",
+  "8c6fffc6b2ca439a",
+  "c550a22094523ada",
+  "1e9852b130b81e17",
+  "72fb53d77e2f8c4c",
+  "9cc2ea7ed7fd55dc"
  ]
 }
