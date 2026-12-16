@@ -89,139 +89,19 @@
    "ts": "2026-12-16T18:01:23.937664+00:00",
    "verdict": "negative",
    "why": "Bond markets care because higher yields and falling bond prices can signal tighter financial conditions and higher borrowing costs for the government and companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb0RHRGFFaHcwenlDS1dJRTdNYkN4ZzUtM1pPSnJnckdhcXg2UjFtUnE3TllhSm40V2NOMnl0aWZFZTB0MTFJUGd2YkJiZE9ubzBjRllrOFNjejg5ZVF1TGFkN1FMLXpYYmREZ21tN3NiVVR5VWJrUmVyeExOVjRGUUlUZjU4aVlsY2F6WlhEZ2tya3oxcWQ0OEYwYm04STcxR1BJQnQybGt0dC1RbU1UTHFKVFdKcEhCekpWUEtxaHZKcWtBQnVFN0ItSy1pRDdTajJ2Z1lWLVdvSXJzMllEczRlUG1qcC1mREtsYkpCWjNNVGtCRjZtWA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "US crude oil inventories dropped by 2.1 million barrels instead of rising as expected.",
+   "ts": "2026-12-16T18:15:46.986513+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about crude oil inventory reports because they give clues about global energy supply and demand, which directly influence oil prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "8ae1364553a16453",
-   "impact": 5,
-   "line": "The Indian rupee rose by 25 paise against the US dollar because crude oil prices dropped.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTEd5dHd0b3VZYUt4elE3Y1pmZFhtZUVacDZ4ejFGSHlEMUhtczk4aUtCQlI0RXdoTjFuMUUzaGVRdl9OMzdLNjFRcmFkQXhMeGVYTTRqR2tyMXlORXVZckZZZTFsakNxd241SUpSWlpEN1lTYWVIS2RIMnpEQmFmcUdJUXNCZw?oc=5",
-   "norm": "rupee surges 25 paise against us dollar as crude oil prices decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Rupee Surges 25 Paise Against US Dollar as Crude Oil Prices Decline - Hindusthan Samachar English",
-   "topic": "Rupee and crude oil",
-   "ts": "2026-12-14T13:15:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "906ad6cd03b8bbf1",
-   "impact": 5,
-   "line": "Reports discuss whether Brent oil prices could fall below $80 in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnJjMmpJVjNMYk9LV0tyenppQjlGcW9YREQ5bE4xLTZ0U1pWekh4TnJZMWxMNE1tYWQyQXY5Vy1vdVlSdUpSLU5nNnFndUFfb0NMVndnWGxtN0pPZW8xeGRIN1I5QzN3VUwwckhzVnZtdDBWRVNHdVZqaVo0RWp5Rk1OZWFrVGNXemZVc0xJTQ?oc=5",
-   "norm": "oil price forecast could brent fall below 80 in early 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude prices affect energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Coinpaper"
-   ],
-   "title": "Oil Price Forecast: Could Brent Fall Below $80 in Early 2027? - Coinpaper",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T13:20:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "45d4e35ddd3019b8",
-   "impact": 5,
-   "line": "A repo rate hike has increased fixed deposit returns, prompting senior citizens to compare them with government savings schemes.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR094U2d5b3gxemVfWXNkOFVQVWxDcm5jZ0xnZWZiVHdMTlJVRnlEczlJdXBnMl9IbHIyQXh1WE9pZEMxWUVVNEcwZW41YUZHYW9PRjhZRDNjZGVUcUtzQlB1QVpqOUU4czd0ZC1XLXdCVUplY0Y5bjdFU1o5U1hZUGdWNkVsOExfZjF2UVpkRW9vbVM2TS10WXc5SlJvcUlfUkc3c0VJbk5mcV9CS1hsMUFvQWZoal94QjJkYVgwdzhxcXZrMmNFVtIB0AFBVV95cUxPUEEzSWdhTmtZY1VqTmthMGlDZkZtWDc1T18yWkxrek05RE1jTXRLajNQMUxQSFdKQy0wZktWaFc5Skg5akVudmM2dU91MXFXZGdxRDc1dHVpbUlEMVBtc0xDR0UtaC1GYlhfbkVOYkR0a0psTV9rUWhkcVZLQi0yajJnZmpTdkZNLWYzTTVvX1loZUt4WFJFeWlzRU90NGhlYjZfcTZHQjIxR054cGhrc09QaWtkUzcwN0JuVmtFaW14djdZVkdHSmRPV0s2MW4x?oc=5",
-   "norm": "repo rate hike boosts fd returns should senior citizens choose fds over scss",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher deposit rates can attract more savings but may increase funding costs for banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Repo Rate Hike Boosts FD Returns: Should Senior Citizens Choose FDs Over SCSS? - NDTV Profit",
-   "topic": "Repo Rate Hike",
-   "ts": "2026-12-14T12:47:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e732adac1ff31c6e",
-   "impact": 5,
-   "line": "The Reserve Bank of India announced an auction of Government of India dated securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
-   "norm": "auction of government of india dated securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks invest heavily in government securities, which affects their treasury portfolios.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of Government of India Dated Securities",
-   "topic": "Government bond auction",
-   "ts": "2026-12-14T13:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3643c54db1b9bcd8",
-   "impact": 5,
-   "line": "Crude oil prices have dropped below $90 per barrel, impacting Indian stocks and sectors.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3haQ2FVQ3RST1REUE1KNC1pTDVmaTBYSFZqV0stY3c5VjJpMnVMenRKSEdzTERWNmR4YWgwQUk2cHg0ZHExWHQwV0JXMVlRa1hLQ0dlTUkyMXBzSUttV2U5VExUUEYzQ1pHeTN1U01POHVqaGZQS2I5eXl0c3FCQUtOaGY4NERUMEFMT0xNak1ObVRpdHRSdExPcDJTeGFaU3R3dWU0Qm9aNWxIRm9UMXhwLURCOEViOHMwSm5ZWmV5dWl3RVRxbzJ6RjUyM00?oc=5",
-   "norm": "crude oil price below 90 impact on indian stocks and sectors",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude prices affect energy companies differently depending on whether they produce or refine oil.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Univest"
-   ],
-   "title": "Crude Oil Price Below $90: Impact on Indian Stocks and Sectors - Univest",
-   "topic": "Crude oil price",
-   "ts": "2026-12-14T11:26:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9974,7 +9854,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Seeking Alpha"
+    "Seeking Alpha",
+    "TradingView"
    ],
    "title": "Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy (TLT) - Seeking Alpha",
    "topic": "US interest rates",
@@ -10271,6 +10152,141 @@
    "ts": "2026-12-16T12:55:19+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "320bde97e6d3ece6",
+   "impact": 3,
+   "line": "US crude oil stockpiles saw a weekly decline according to a report.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
+   "norm": "u s crude oil stockpiles post weekly decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher oil prices can benefit oil producers but squeeze margins for fuel marketing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising fuel prices can hurt demand for new vehicles as running costs go up.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "WSJ"
+   ],
+   "title": "U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ",
+   "topic": "US crude stockpiles",
+   "ts": "2026-12-16T16:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "49fb4dc0494d8235",
+   "impact": 3,
+   "line": "The head of OPEC has rejected widespread forecasts predicting a global surplus of crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5",
+   "norm": "opec chief rejects widespread forecasts for global oil surplus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Disagreements over global oil surplus forecasts can cause volatility in oil prices and energy company shares.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T16:44:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "4f15be1c97cbee83",
+   "impact": 4,
+   "line": "The US dollar strengthened due to weakness in the euro and pound, alongside strong crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0k2aUN1SDlucmt6aEFCRlhlc2FGTVJrWFlKenZ1LWtyQVFKQzkxMm4xbnlRRVZhYnVaUU81YVlJcmVZeDhnSnNYdlBWemZiWFgxZkNvZDZwelZLNmtkYkVaeFNTV0tuM1pRSGthclVnYzRTN2lXT1dvVFJGOUhGMUlIeXFtbjhYMmYwXzBUMFZUYkx1alVlRg?oc=5",
+   "norm": "dollar rallies on euro and pound weakness and crude oil strength",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil strength is mentioned in the report.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq",
+   "topic": "Dollar rallies",
+   "ts": "2026-12-16T17:09:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7eb8eea9a2456594",
+   "impact": 5,
+   "line": "US crude oil inventories dropped by 2.1 million barrels instead of rising as expected.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb0RHRGFFaHcwenlDS1dJRTdNYkN4ZzUtM1pPSnJnckdhcXg2UjFtUnE3TllhSm40V2NOMnl0aWZFZTB0MTFJUGd2YkJiZE9ubzBjRllrOFNjejg5ZVF1TGFkN1FMLXpYYmREZ21tN3NiVVR5VWJrUmVyeExOVjRGUUlUZjU4aVlsY2F6WlhEZ2tya3oxcWQ0OEYwYm04STcxR1BJQnQybGt0dC1RbU1UTHFKVFdKcEhCekpWUEtxaHZKcWtBQnVFN0ItSy1pRDdTajJ2Z1lWLVdvSXJzMllEczRlUG1qcC1mREtsYkpCWjNNVGtCRjZtWA?oc=5",
+   "norm": "us eia crude oil inventories 2 1 mln barrels in latest week from previous week vs 2 1 mln markets expected",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower US crude inventories affect global oil pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "US EIA CRUDE OIL INVENTORIES -2.1 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +2.1 MLN MARKETS EXPECTED) - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "51b5a2dd9acb3ca0",
+   "impact": 3,
+   "line": "Global oil prices bounced back slightly but continue to face resistance.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzhJOFNiaUFGYlNTbGNSTzNlN0ZrejE5a3Jlc0trUjBvTmFfb0tsVnYzQmgtM3dpUWM5Y3dLd0dTV3lsUzY3MmdjMW4xRF9TSDIyVllQelYxR0ZmUHllQnR0N0Y3TDkwQ3N2ME51WW8zU0xqYUlQTmE4Q2VyQlNfQXhBT3RRQXd6WG5BV3NkYTVRNEo2RkV6Ukg0VQ?oc=5",
+   "norm": "oil prices rebound but still face resistance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are rebounding but facing resistance.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil Prices Rebound, but Still Face Resistance - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T13:51:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10285,9 +10301,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "320bde97e6d3ece6": 1,
   "45215f08a918506a": 1,
-  "51b5a2dd9acb3ca0": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10602,17 +10616,6 @@
   }
  ],
  "seen": [
-  "06982cfd40c1af0f",
-  "0a4c4c409c3975c0",
-  "dd6b738d69f2f586",
-  "b4d093e8ba86a9d9",
-  "3834be55269aeef5",
-  "849cbd80509f7afb",
-  "adc30a64fd9d7ae7",
-  "c6159bc9085e63d3",
-  "d38611db668b1edb",
-  "51c86ed7430b535b",
-  "e83364085edc6aa4",
   "10d9c17dc0560330",
   "407402f6b8c409a7",
   "1eb0151d58b3712c",
@@ -14601,6 +14604,17 @@
   "f32ebb3c9dee4714",
   "936dc369b57d1011",
   "13973d4f5acd8bdb",
-  "bd1df90201f7e80d"
+  "bd1df90201f7e80d",
+  "869c874beb7c43aa",
+  "6964e475c96fd51c",
+  "58c3cfcf7e34b8fb",
+  "72f9aa43cb195b3f",
+  "b035b2fefcc8a979",
+  "398330c2a58e0f38",
+  "320bde97e6d3ece6",
+  "49fb4dc0494d8235",
+  "4f15be1c97cbee83",
+  "7eb8eea9a2456594",
+  "51b5a2dd9acb3ca0"
  ]
 }
