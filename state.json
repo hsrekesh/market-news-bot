@@ -3,59 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "inflation_growth",
-   "id": "b74f752af6f5a58b",
-   "impact": 4,
-   "line": "Indian stock markets opened higher as investors watched oil prices and waited for inflation data.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORktZcDd3VDIyWUkzM1Y2NWt2Z1BEMk81dmJueWFlRnRUTmxJVFV0b2dmV0I5VVJEaVQzM0ZKcENFZU5VRFJZT2M0R19Zc08wYmkzLWFpeG1zSGJkRkI1M1d1QkZzMXN5emJ2ZGtJVnptUGFhUDlLTFZTM3M0ck91LXNjVVZQUHNfa3pvWEpIUUFUZW1YUEdGVThQYlRQUFZtb1Jfbi00Vi1VdG1TNGFhSm9QRTNfMVZhQ2dfUWhvdW5wZFZjU0ZpdjVRcW52N2toYlE?oc=5",
-   "norm": "indian shares open higher as investors assess crude oil prices await inflation data",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Tracking crude oil price movements.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "marketscreener.com",
-    "TradingView"
-   ],
-   "title": "Indian shares open higher as investors assess crude oil prices, await inflation data - marketscreener.com",
-   "topic": "Indian market opening",
-   "ts": "2026-12-14T03:56:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9335456bc168835f",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty edged higher on December 14.",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNUVvaEVkdDk2dnQzMEtrWXFkbXF5UnNNUHZiM2tQLWJOYnV5Mk9yX2JQdTduZWYxSjEwdk1fd2w3dXdxT0dUOW5BNlhBX2pZTVpFOWU3SzYtWHVSYUtta0VKRmhVYzNnYWREOGZ3SnZlVC02WEdmVTNvOEhmTUp6dzFUMGwwNlN6RFZlLVB5eXI3dk1HNDJrWTltVnprT3VNSDRmQTV6OW8tSjhORXk5WXpSQ2Zkb1Z2TldYM1RuVGJBLW5iZUpCcGFxank2Q3MtT2wyU29qblg3VnFKdW1TNWJyc3pXYm1YQ2RlTmVfNHdvbUlTaUk0cjRnejEwODc5VjJFZTFUMnhQWnVaRDJPS1RYQdIBmAJBVV95cUxNQ25DdVR0enU2eDZfYlgwNmgxSlYyaUhNYXRER2k3RmJ2ZWVIU25hV0xWWjJydy1ZNmJoNm01T2p3QTNQUHFpbnZYbXJPell0MHc5bDlFYjE0OE1xZWlrdVU3MElIdjlTVS1UamVBTUFpOXdRbGFuZGpsdXlHbEtqb2FJeGZEN2ZqZUhwTFl5THJ4UDB2SzdmOE9Ud3ZaaWR4eG5QUDlJdjNLcFBGel9xajE4X25FQ00yOWFmRXRDTnUtX3hWWUV1cC1yV1VlNjF3amJ2TzJkLVVpQ1p0TjlmN3dqbFBEcUU2VkZnQUg3LUl2N3VHcHJRVkZiTnRreUx5SkZ4ZWNndVhiTDJUOVloSzFkOVlDcjZk?oc=5",
-   "norm": "stock market today december 14 sensex nifty edge higher experts see rupee gains fii inflows on falling o",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Mention of falling oil conditions and positive market movement.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Times Now"
-   ],
-   "title": "Stock Market Today (December 14): Sensex, Nifty Edge Higher; Experts See Rupee Gains, FII Inflows On Falling O - Times Now",
-   "topic": "Stock Market Movement",
-   "ts": "2026-12-14T03:47:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "ed36939486ba26b1",
    "impact": 3,
@@ -10104,6 +10051,59 @@
    "ts": "2026-12-16T01:42:53+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "87a36f75cee63a87",
+   "impact": 3,
+   "line": "The Reserve Bank of India released data on daily money market operations and bank liquidity for December 15, 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+   "norm": "money market operations as on december 15 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks manage daily cash balances and short-term borrowing needs based on these liquidity levels.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Money Market Operations as on December 15, 2026",
+   "topic": "RBI money market",
+   "ts": "2026-12-16T03:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "28290b9863b28c6a",
+   "impact": 3,
+   "line": "Indian share markets are likely to open with subdued movement, supported by lower crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3hacTNQRlIxNW8wSldrUUdOVTZPYmNOY2VuNTZrMG9SdENlQ0VNMDNDNWhQR1hLUE94WC1nUGZ3eEhRMy1TRUJDeE9YTUNBWlo0RXZGOTRXaDI2ZzZMd3E2VGU2X29pTVJYRGJ0UDVFZUVfM0w5S09oRHRnZUFwMDFleXdGNnhwZ1V2LUpJbERnX1Z1OVVXNzNsQk92aEsybDlPMjFrMXpnRWZvZjB6T1Fn?oc=5",
+   "norm": "indian shares likely to open subdued lower crude oil prices to support",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices provide some relief to energy-related sectors.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Reuters",
+    "TradingView"
+   ],
+   "title": "Indian shares likely to open subdued; lower crude oil prices to support - Reuters",
+   "topic": "Indian market opening",
+   "ts": "2026-12-16T02:29:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10118,7 +10118,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "28290b9863b28c6a": 3,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10127,6 +10126,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "9bce3b2097c9214f": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "bb02b4488d4a83f2": 1,
@@ -10373,21 +10373,6 @@
   }
  ],
  "seen": [
-  "9f1bf5d703978a1d",
-  "4c824a04b1831282",
-  "ebbb8d4fd49b08a9",
-  "d87c094daeadeb3b",
-  "1911b7f1c34ded7a",
-  "ec3f5e0b5dccdfb0",
-  "c87f9519f8e5c755",
-  "47548dadce0af2ee",
-  "eae1dedfcc592fb9",
-  "ad5ed7add9fd0699",
-  "46ff32f336ff831c",
-  "138038e15528984b",
-  "cb2cbb28af549ab8",
-  "aa57841fbc4399fb",
-  "b995ef646e104d45",
   "800f84901686ace8",
   "ac0181b686ee4094",
   "a5ff7196690325e4",
@@ -14372,6 +14357,21 @@
   "9e4500cca12cdf05",
   "f9cdc4ea586857f7",
   "9cf03457d3656a43",
-  "a2372391e3926b9c"
+  "a2372391e3926b9c",
+  "565a527dbf80559f",
+  "a8afce9626a30ae2",
+  "50497a96d878544f",
+  "e24a46f12f37be6a",
+  "63a51aed68b53e7a",
+  "4b0529514c247d92",
+  "b64246bc24c82eb9",
+  "e3b4c44a082bfa4b",
+  "1da2e315b0ae07de",
+  "f6c464062c3da642",
+  "6fac9c3900687892",
+  "87a36f75cee63a87",
+  "28290b9863b28c6a",
+  "ed5bfc63443aae0d",
+  "8817429b23d23552"
  ]
 }
