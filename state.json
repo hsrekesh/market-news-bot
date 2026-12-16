@@ -89,35 +89,19 @@
    "ts": "2026-12-16T10:45:49.462877+00:00",
    "verdict": "negative",
    "why": "Markets care because a weaker rupee makes imported goods and energy more expensive for India, which can impact inflation and company costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWElENXplTHZNcTJHbE5XaWJJMWtfRUdsSE1EYk9NYW5UaUppUThBbmQ3NDB2SkE5WGVtcUN1ZDlkb0hidDBRRE5LMi1HdFNDSFFPaDc4Sk9tQjZIQ3pjUDdoRW1OQ0I1djNIelR2WGYxajVqczVIelVkYjR3TWMxU18xNS1YZ2FnSk1LUWc1Q2hhMFhiNjNFR09pQmlGN3Z3SVJua0NadmtNa3dlOUVVT01VTm8tdnJ5eHZFRHc0QXhycTV5dHQ4MDNBY01wSk1CRHh2WjhTc2dIWEZUZzRhZG41T0s4cXVNUmlpLTMyOUFZMDFDMVZ5aG53WnNBTE9CeDlqY09R0gGLAkFVX3lxTE1CblVJZnU4aFhHX0RiZzZJNHAxdFdqOWY3TWJ1aHhzSmJmYVY0aEtYUGt5Wm9iQjlIckgxWWtmdTRWT3dHTTl3NEMySUpFMGdYckxIeHRNVDRYbGJOR0JXQzMxdjBlbWx0cUM1MU1HQTBMbHFuTHBGNnVPZlkzYkdRd2hpS1pDUW5OVTBGM09zQ1hBUER0SFZIbVZzNWJTc19iS1ZEdE14bE43UFF5cTcyWU5QSjc2NjNvVXFWMEtRQmd6bGRqMEVhU0lqZzZ3cS1lUlVzSHBqWXVPYWJ3UlN3bGlvdmNqTGZlRlJ6dW41Q0JwbU9nTjhSbEZDQzgzZUFOTk1IaVBGSXBqMA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "India's crude oil imports from Russia hit a seven-month low while the Middle East share rose.",
+   "ts": "2026-12-16T11:01:18.181241+00:00",
+   "verdict": "mixed",
+   "why": "Markets track energy sources closely because changes in import origins can alter fuel costs and foreign exchange spending for the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "f2a39142700c5ce2",
-   "impact": 3,
-   "line": "Food safety regulator FSSAI has sanctioned legal action against D-Mart after finding its Premia rice flour unsafe.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVFB0U0Z5RTM4MjhpY05iQ1pqZGhqbHhxWGdMZHl5aUhNMTN1bEJxQlVyRzRRY1ppOWpUR2syRUpNZkxzS2hWRzJyamdmVk1NZDk0S28yanBrTTgzS2gzRUpRbWxfMEduMFVoQkpudURBM1JKRE5NaXdwQ3R2Q21wX2pkemFsczBOTDNfc0Nla1V0blY1Znk4SEs0YUdlX012ZDdadGxGZHFxWHpKTUtTamhiX3NrYTdPTURNdWhfckJDaFRhZDdtVtIBzgFBVV95cUxOaDdhUFBmZEdva3ByaU9kMGtiUmRNVGdoX2d1NklaSm85X3NzOGpMMzFxUEpYZ2NEWmRNNG00NlJDdWMxdGVsNDBWNU1VazNXN2hxckg5VFV3eTJkSjQyaTN3OHJQdWtfRURWNXZVb2NqOEtrczFHYTRJakR0WmhPRkUzWE56aTB0WlNQLWNuNW5oRUs3UHRUZ2pQLWk1eXZVX0lpZHo5QWs2X25nckxCWUZxcTBpU1VOelhTNGNjYTV4ckZBeFpzeWEyQkRodw?oc=5",
-   "norm": "d mart premia rice flour unsafe fssai sanctions prosecution against firm",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Safety prosecution against a major retailer's private-label grocery product",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "India Today"
-   ],
-   "title": "D'Mart Premia rice flour unsafe; FSSAI sanctions prosecution against firm - India Today",
-   "topic": "DMart Food Safety",
-   "ts": "2026-12-14T07:58:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10255,15 +10239,36 @@
    "ts": "2026-12-16T10:20:33+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "70ef8a6bca4f2e4c",
+   "impact": 5,
+   "line": "India's crude oil imports from Russia hit a seven-month low while the Middle East share rose.",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWElENXplTHZNcTJHbE5XaWJJMWtfRUdsSE1EYk9NYW5UaUppUThBbmQ3NDB2SkE5WGVtcUN1ZDlkb0hidDBRRE5LMi1HdFNDSFFPaDc4Sk9tQjZIQ3pjUDdoRW1OQ0I1djNIelR2WGYxajVqczVIelVkYjR3TWMxU18xNS1YZ2FnSk1LUWc1Q2hhMFhiNjNFR09pQmlGN3Z3SVJua0NadmtNa3dlOUVVT01VTm8tdnJ5eHZFRHc0QXhycTV5dHQ4MDNBY01wSk1CRHh2WjhTc2dIWEZUZzRhZG41T0s4cXVNUmlpLTMyOUFZMDFDMVZ5aG53WnNBTE9CeDlqY09R0gGLAkFVX3lxTE1CblVJZnU4aFhHX0RiZzZJNHAxdFdqOWY3TWJ1aHhzSmJmYVY0aEtYUGt5Wm9iQjlIckgxWWtmdTRWT3dHTTl3NEMySUpFMGdYckxIeHRNVDRYbGJOR0JXQzMxdjBlbWx0cUM1MU1HQTBMbHFuTHBGNnVPZlkzYkdRd2hpS1pDUW5OVTBGM09zQ1hBUER0SFZIbVZzNWJTc19iS1ZEdE14bE43UFF5cTcyWU5QSjc2NjNvVXFWMEtRQmd6bGRqMEVhU0lqZzZ3cS1lUlVzSHBqWXVPYWJ3UlN3bGlvdmNqTGZlRlJ6dW41Q0JwbU9nTjhSbEZDQzgzZUFOTk1IaVBGSXBqMA?oc=5",
+   "norm": "india s crude oil imports from russia plunge to 7 month low middle east s share rises to 46",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifting import sources between Russia and the Middle East impacts oil companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "India’s crude oil imports from Russia plunge to 7-month low; Middle East's share rises to 46% - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T10:08:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T08:45:43.478633+00:00",
@@ -10283,8 +10288,8 @@
   "67352a8e3278c31f": 1,
   "6e87d91906010e10": 1,
   "6fc88b75c2f58060": 1,
-  "70ef8a6bca4f2e4c": 1,
   "71f2ea525b22bebe": 1,
+  "74d87a0cb0c65c1a": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10294,6 +10299,7 @@
   "bf75acd4b05020e4": 1,
   "d5a74427ca9602e0": 2,
   "d944fd0e3cc346c0": 2,
+  "edf1f489fc2c0c4c": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10568,29 +10574,6 @@
   }
  ],
  "seen": [
-  "f248fa6e384db0e8",
-  "91632b0a82026741",
-  "9f1849df360c2788",
-  "3ef016c8319e4afc",
-  "3beacfae7dbc1384",
-  "51918506f68f3f24",
-  "ef92c8f6f013dff7",
-  "b74f752af6f5a58b",
-  "9335456bc168835f",
-  "ed36939486ba26b1",
-  "4520c3965f42a8ee",
-  "0bad9bc772f2794c",
-  "5b037ac527ec65dd",
-  "1c862602cf67397c",
-  "341018662850f818",
-  "d7db4a99abfe6385",
-  "484781b6d3fcbdbd",
-  "1fc8de18ca44ed5b",
-  "565404a156844dd4",
-  "da5b0f269ad165c9",
-  "2d1add7ea4f9e84e",
-  "c4382d3ca4c1094d",
-  "a8933f24b094ba4f",
   "769be4ede530f385",
   "74a3bd2ee099d17c",
   "2a2e68a0cb3dcc61",
@@ -14567,6 +14550,29 @@
   "3ad6661464f9a083",
   "dc3a6501e2eda4dd",
   "c6c5bf560e784286",
-  "ed4655d2cfde3d40"
+  "ed4655d2cfde3d40",
+  "8a04617c02548404",
+  "285dd238a93f4a81",
+  "b1b53880b2d80260",
+  "264adae94852e4a5",
+  "77c47b96329bfea6",
+  "d2b11093157a29c1",
+  "51f0eea9e64a8072",
+  "44627140f28399f0",
+  "848391f41c259935",
+  "6a43823af08e6006",
+  "ed4e52993b35b1f7",
+  "5dc50524f03f0c1b",
+  "9205f6020941a485",
+  "40f85da3047264a9",
+  "fc8dea4029b0980b",
+  "e67a84290c581c7a",
+  "a3e37354527e0dd5",
+  "272cef2922763fd8",
+  "6a9f312fe99f33ae",
+  "a4d44db2a4cc0e3d",
+  "7394e6d95125f48d",
+  "70ef8a6bca4f2e4c",
+  "9a4eb5e56888a298"
  ]
 }
