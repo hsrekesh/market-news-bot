@@ -179,113 +179,49 @@
    "ts": "2026-12-16T20:15:42.109714+00:00",
    "verdict": "mixed",
    "why": "Energy markets closely watch predictions about future oil supplies because they influence global crude prices, which directly impact India's import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZSG5yQzlMODNha3h5elFHbWNPMDI0Nks4ZmtvWU85YV80TUlmcHN5OFU0cUctUFhQb2hySEZ0blVVbGhneWRRck9ZYVJDMVBDYy1rZlNEMHdSN1JCcGhTMlJrUWRBdkctTmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Crude oil prices fell despite attacks on a transit route.",
+   "ts": "2026-12-16T20:31:02.562940+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil price changes influence inflation and transportation costs across the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE8teHF5bllWalpMT2YxX0JTQnc1QnU1Z2VoRGNndkpKNy1vUF9DeTBSYUhkTzd1OWpFalNVc0ZwSFJUcTgzSE92bGNxdHNhaExTd1NyV0FKTnBZRmxxSXMzLThjbE1KOEc3aVFuWUZ0TzdneXAyUGRQYzVIYTdPRUpLOXBUenIwWnQtYlpTd09YdEE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Crude oil prices tested support levels as supply flows from the Gulf region recovered.",
+   "ts": "2026-12-16T20:31:02.562940+00:00",
+   "verdict": "positive",
+   "why": "Markets track crude oil because supply changes directly influence global energy prices and import costs for nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGIyMzZyMGdLRTlJNFNNVzVoeXlBWk95ZzBEZVZmaEtQMVgzYlRrTDdsTGRwZDZfa2NUdzdETGtDeVhUQ0U4Y0NSWWNBa1V1c0poMXlhZTFLbE91TTY0ekpsQlE0X1Fzd1BCV3RnVEpYeXRyd1BLZWtaT0Jlc2lHRzdCYmlMTC1UUFhSa1R1OVduT2V3dk41OW9GdkFBaDRCRXBmMDNR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Crude oil prices surged by three percent while Annexon shares dropped sharply.",
+   "ts": "2026-12-16T20:31:02.562940+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices matter because they can increase energy costs for countries that import oil, potentially affecting inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNiY1BKN2M2Z1BaOVpEaFd3Mi1KYlEtVWFCdURCd1VDN3Q2QWlnNHFWTFlBaUZ0eUpTYmdzeDdOdzRQY0dIZTVjbVNIQUJiTWRVenR6YVczcmdYV19vakgxM09ZSTlqcUVwRm5WT0loN3VPcHR4TTJIZUliQnJiZFB3VG5vS2c0OGVwUTI2YUxFbklpdTdKSl9ZanZpZkNpaFlF?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Newsquawk)",
+   "title": "US crude oil inventories dropped unexpectedly by 2.074 million barrels instead of rising.",
+   "ts": "2026-12-16T20:31:02.562940+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch US oil inventory levels closely because unexpected drops can push global crude oil prices higher."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a1aa2cd4039acb64",
-   "impact": 4,
-   "line": "Saudi Arabia increased its oil supplies to 9.534 million barrels per day in November.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTDd5VDNoMHByTG5GZlFucmFHR2tNYzBibi1McGQ4OVNuOTdYdHU3elRwMVJYdnZ5THNSLUl2cHBOWTEtbW5FMlNHQkcxWHhBdkhHd2VFbjV6SXRWc2c5X01Mdm9iaTk4bFFxNkluY0N2RUY0U0laUEl4Zy1LbEVhbUxyRENPQTB3SGViUFpBa3BjemxSU1N1bU5ON0FLM01wUXhZWVBVVGVWVFh6TkpGRFpxUFROMWNQTlZEMkNlMzNsclpmY2Jj?oc=5",
-   "norm": "saudi oil supplies rise to 9 534 million barrels per day in november opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in Saudi oil supply directly impact global crude availability and energy company valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Saudi Gazette"
-   ],
-   "title": "Saudi oil supplies rise to 9.534 million barrels per day in November: OPEC - Saudi Gazette",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T14:29:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a6c2fa8ebd55775f",
-   "impact": 6,
-   "line": "Foreign investors pulled out ₹5.61 lakh crore following strict disclosure rules by India's market regulator.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTU9wbDA0Q0xYVkpGV05rNU54NXR5dWF3cmtRZld2Vmg2VHE2YkNKRDVZdTk1U0VWazlYdGRkeVJiWnljZEpDU1VBR2hIclU4WVVmblZTNFVEeHUyR1pmY1JTVXZmVmczRWZwTUh1U0hmTmRVSlI0YUMwY1VKU0czSmxn?oc=5",
-   "norm": "sebi fpi disclosure rules after 5 61 lakh crore exit can foreign buying sustain",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Foreign investors hold large stakes in major Indian banks, so their exits affect bank shares.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "NiftyTrader"
-   ],
-   "title": "SEBI FPI Disclosure Rules: After ₹5.61 Lakh Crore Exit, Can Foreign Buying Sustain? - NiftyTrader",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-14T09:06:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "258608e185c69c4a",
-   "impact": 5,
-   "line": "Saudi Arabia's oil supply has recovered to 94% of levels seen before the war, according to OPEC.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDdUMzRObVVQS3A2WEZaVFk3cm5OOGM2NXhUY0ZCRHI2Q0RhWGlBVW5faG9vbm5HRlREc0UzUDQtTGZBQk1Db2tlUWp3MkFTUmh5OEEyak5yUmlZOE1TWkxmUWtZcEhsTGxOOUwyem5lVVZ6dXd5dF94SXQzamFrMEdYQWhHcW9reWViQVFUUVdRbXc4anhjQ0Fn?oc=5",
-   "norm": "saudi oil supply recovers to 94 of pre war levels opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Recovery in Saudi oil supply stabilizes the overall energy sector and production flow.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Arab News"
-   ],
-   "title": "Saudi oil supply recovers to 94% of pre-war levels: OPEC - Arab News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T14:55:17+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1b86b9e619d9a6f3",
-   "impact": 5,
-   "line": "Saudi Arabia has restored its oil production back to the levels seen before the Iran war.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUVRHcmI3QU1VWlRyY3gtajVJUk5pOVI4RHJtUTFNckxqWGN0N3VhQWFVT3ltNmdfWGpLdFAzcTVOVG0xZGdtdjg1S0dveUs1N0ZqVTROM0d0WUdDSnVnQjZXTk1mSEpKajdPV1RWLWRLMDlzMmZiMFpkeFFLRkRhZVRpSHdTcjVtQXVVdQ?oc=5",
-   "norm": "opec saudi oil production returns to pre iran war levels",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Restored Saudi oil production stabilizes global energy supplies and crude availability.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "صحيفة سبق الإلكترونية"
-   ],
-   "title": "OPEC: Saudi Oil Production Returns to Pre-Iran War Levels - صحيفة سبق الإلكترونية",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T15:05:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10370,6 +10306,110 @@
    "ts": "2026-12-16T20:01:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e0c2408030fbdbd5",
+   "impact": 5,
+   "line": "Crude oil prices fell despite attacks on a transit route.",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZSG5yQzlMODNha3h5elFHbWNPMDI0Nks4ZmtvWU85YV80TUlmcHN5OFU0cUctUFhQb2hySEZ0blVVbGhneWRRck9ZYVJDMVBDYy1rZlNEMHdSN1JCcGhTMlJrUWRBdkctTmc?oc=5",
+   "norm": "oil price week 51 2026 attacks on the transit route brent falls",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent oil prices fell during the week.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Oil price week 51/2026: attacks on the transit route, Brent falls - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:41:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "72d002762a7093ca",
+   "impact": 5,
+   "line": "Crude oil prices tested support levels as supply flows from the Gulf region recovered.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE8teHF5bllWalpMT2YxX0JTQnc1QnU1Z2VoRGNndkpKNy1vUF9DeTBSYUhkTzd1OWpFalNVc0ZwSFJUcTgzSE92bGNxdHNhaExTd1NyV0FKTnBZRmxxSXMzLThjbE1KOEc3aVFuWUZ0TzdneXAyUGRQYzVIYTdPRUpLOXBUenIwWnQtYlpTd09YdEE?oc=5",
+   "norm": "crude oil tests support as gulf supply flows recover",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Recovering supply and testing support levels suggest easing crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Crude Oil Tests Support as Gulf Supply Flows Recover - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:14:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2cab9e886d5af345",
+   "impact": 5,
+   "line": "Crude oil prices surged by three percent while Annexon shares dropped sharply.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGIyMzZyMGdLRTlJNFNNVzVoeXlBWk95ZzBEZVZmaEtQMVgzYlRrTDdsTGRwZDZfa2NUdzdETGtDeVhUQ0U4Y0NSWWNBa1V1c0poMXlhZTFLbE91TTY0ekpsQlE0X1Fzd1BCV3RnVEpYeXRyd1BLZWtaT0Jlc2lHRzdCYmlMTC1UUFhSa1R1OVduT2V3dk41OW9GdkFBaDRCRXBmMDNR?oc=5",
+   "norm": "crude oil surges 3 annexon shares plunge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices surged by 3 percent.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Surges 3%; Annexon Shares Plunge - Benzinga",
+   "topic": "Crude oil surge",
+   "ts": "2026-12-16T18:17:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "47af5bf43e468dd3",
+   "impact": 5,
+   "line": "US crude oil inventories dropped unexpectedly by 2.074 million barrels instead of rising.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNiY1BKN2M2Z1BaOVpEaFd3Mi1KYlEtVWFCdURCd1VDN3Q2QWlnNHFWTFlBaUZ0eUpTYmdzeDdOdzRQY0dIZTVjbVNIQUJiTWRVenR6YVczcmdYV19vakgxM09ZSTlqcUVwRm5WT0loN3VPcHR4TTJIZUliQnJiZFB3VG5vS2c0OGVwUTI2YUxFbklpdTdKSl9ZanZpZkNpaFlF?oc=5",
+   "norm": "us eia crude oil stocks change dec 11 2 074m vs exp 0 9m prev 2 360m",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower than expected US crude inventories can support oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "US EIA Crude Oil Stocks Change (Dec/11) -2.074M vs. Exp. 0.9M (Prev. 2.360M) - Newsquawk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-16T15:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10384,7 +10424,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2cab9e886d5af345": 2,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10392,7 +10431,6 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "72d002762a7093ca": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10401,6 +10439,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
+  "e85256e2d66ddf67": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10699,13 +10738,6 @@
   }
  ],
  "seen": [
-  "a1a4c6ccc8e2eaf0",
-  "cff8e1509bf38b5b",
-  "ce621d3f3969c08b",
-  "bdf76033525eac5b",
-  "c694346cb1532e67",
-  "0ec4ad47ea4c8e35",
-  "69147b639c66eb11",
   "80fd8d74007afe08",
   "bda6eb788249ee8b",
   "6bedd3cdd744903e",
@@ -14698,6 +14730,13 @@
   "0d90f04114883661",
   "1ad24b257146bb4a",
   "d2dbc090a653aadf",
-  "a344951c984ed6c4"
+  "a344951c984ed6c4",
+  "954efe4f7e388810",
+  "0a32bc68e9abdf23",
+  "aef1d2faf6463026",
+  "e0c2408030fbdbd5",
+  "72d002762a7093ca",
+  "2cab9e886d5af345",
+  "47af5bf43e468dd3"
  ]
 }
