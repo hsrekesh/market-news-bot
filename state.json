@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a0ba4d423205afe2",
    "impact": 5,
-   "line": "Crude oil prices fell even though Saudi Arabia made a large production cut.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREpfX096TXAwdi05QldBM1hZRGdkbjdfd3FJYlJvZ0kyTkJzRHdhVHJEMDJpa25hWk5hWWo2WWlUel9GRUhmOXgxX1RWOVBGUDVIRzhGQ3J1YWNZa1JiQUpVVXdWbXpHdEhRUnZKcDV0endsdWYtT1ZKRVc1VjR5V1BqbDN2NmtNd2NuUkxQeGJvZVQtVjF2Ry0zcnFXLXFwMU00Z2lJQnBuQdIBrwFBVV95cUxPVGxPOFdxcDNlYVdTbHpYQmlSeERwaTZWZ3R5R2JjRjZfZVdYOXIzNzh6c3JXQnJ5V1p3b1JZd09GaDRydm56WHN4Sm1CQmE5akZSd19YbmJ3alI0NUdzY2ZPWmJQX2s5YkhaM2ZMLTF3aXIyMG4wek9YbnpQNW9Uc1Y3ZFNSd0JuT3pYSUdjX2F1dHNIaThFZl91ZXdYaGdRM3ZNc0E0VHFTMFJPZGJV?oc=5",
-   "norm": "oil prices decline despite saudi arabia s double digit production cut",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global oil prices have declined.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Investors King"
-   ],
-   "title": "Oil Prices Decline Despite Saudi Arabia’s Double-Digit Production Cut - Investors King",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T06:31:11+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80cEkzT0YzWFA0X19fQXgxQWFhT0ktUnJRRlpldGtSNDlJSVVrMy02aXg0ZzNTNWlnUkNWdF9tZXpIa2hlamVOQ2VtYkV4S2ZxeFZ4UEExd2ZvZFg2MnpDZHpZN2JKZEZUclpLdHNGc08?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "Gold buyers in India and globally are on alert ahead of the US Federal Reserve's interest rate decision.",
+   "ts": "2026-12-17T15:01:30.921304+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in US interest rates shift global money flows and directly impact gold prices worldwide, including in India."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -10270,6 +10255,26 @@
    "ts": "2026-12-17T09:54:12+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0f678b536e325f30",
+   "impact": 5,
+   "line": "Gold buyers in India and globally are on alert ahead of the US Federal Reserve's interest rate decision.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80cEkzT0YzWFA0X19fQXgxQWFhT0ktUnJRRlpldGtSNDlJSVVrMy02aXg0ZzNTNWlnUkNWdF9tZXpIa2hlamVOQ2VtYkV4S2ZxeFZ4UEExd2ZvZFg2MnpDZHpZN2JKZEZUclpLdHNGc08?oc=5",
+   "norm": "will gold prices rise or fall us federal reserve s interest rate decision puts gold buyers on alert",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
+   "topic": "US interest rates",
+   "ts": "2026-12-17T13:29:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10286,7 +10291,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
-  "4e6251974f53986a": 1,
+  "4e6251974f53986a": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10662,14 +10667,6 @@
   }
  ],
  "seen": [
-  "d3147072cf106dcb",
-  "e11a52c55919f125",
-  "12b744883f61e364",
-  "242f99f2bb5b692e",
-  "60ba00c3d017e33b",
-  "5ce07bf9a219d05a",
-  "1c17dde041780f2d",
-  "f5dc3a9e8a44f871",
   "0b0c764e961f2410",
   "139071db53c102bd",
   "b510b27d6e1dc988",
@@ -14661,6 +14658,14 @@
   "8ad738338388fe61",
   "239456f2ff378a09",
   "0d8a0b99b0f9ea0c",
-  "3a408f30094a2433"
+  "3a408f30094a2433",
+  "c1b8b3805f9c4eab",
+  "b6a00926418b8864",
+  "d4265f845fd1e5c5",
+  "a309cff9cef59948",
+  "5f0407f0f8378c04",
+  "b4ebca9edb75c1b2",
+  "103064485917ad0d",
+  "0f678b536e325f30"
  ]
 }
