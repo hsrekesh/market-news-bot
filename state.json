@@ -179,61 +179,29 @@
    "ts": "2026-12-17T09:45:45.588705+00:00",
    "verdict": "negative",
    "why": "Higher crude oil prices and a weaker currency hurt corporate profit margins and increase import expenses. When both happen together, investors tend to pull money out of the stock market."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjFrYnNpMzFRWXFwTlZwOEpaamtvR3NKSTFWR1NJZ29vdm8yN3dyZ3NQdHdhdUxXM0MtZktvWlBIN3pCLVdTOGRaakxERVZCLTZiNXJUU0tvSzlWdGtVcl9RUFpqUXExLWVNZ2hFYnVoOXdzYnUyMkhiaTFONk9WeUxKWU9zMFQ1NXZRTjZqdjFFWnBSME11b1pia3ZHcFU2VDdPVzVMdGJTTkpYLWFB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (UCapital)",
+   "title": "Brent crude oil prices rose by 2.16 percent to 88.04 following attacks on oil tankers.",
+   "ts": "2026-12-17T10:01:16.717200+00:00",
+   "verdict": "negative",
+   "why": "Oil is a vital raw material for the global economy, and higher prices increase the cost of energy and goods. Markets care because supply disruptions can quickly push up inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRktCZm5WajFQMjBBR1YybmNhaVdIYmxwbWxiZnp0c1RFUV9fb2JOX010TWsxeUJ2bzQ3QzhUalVRY2NwTy1UcjV1UVgtaU5JM0ktajlIdnhHaVVONHBXRnBCT3JMOVhYZExucXU2c3ltZw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "The US central bank raised interest rates and signaled more hikes.",
+   "ts": "2026-12-17T10:01:16.717200+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US interest rates draw global money away from emerging markets like India, affecting local currency values and stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c2c7433eb5f0b31e",
-   "impact": 3,
-   "line": "The Reserve Bank of India released the statement of position for scheduled banks as of November 30, 2026.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
-   "norm": "scheduled banks statement of position in india as on november 30 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Regular periodic data release on banking sector positions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
-   "topic": "Bank Position Statement",
-   "ts": "2026-12-15T04:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fc2de62eec420759",
-   "impact": 3,
-   "line": "Brent crude oil prices edged lower despite an optimistic demand outlook from OPEC.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmdYcGJNVEN6SlhPSTV4OEdMM3ZsMUhERUFDUTNsbENoVjM0a01uR2o2WF9vNTdJM3MtcS1pTkEtWEMyNE5hQTc5QnFoYUsyXzVXZDVCaTgzemVuWU5mR3lQNGZnRF9wR3RWbGE3bHVFd1lPRVhoQVdrSlFrS29CX3RwdGk3VGxtT3JvcnVrdnh5eE5hcHh1NlNicS1BbElIakpTQm16WGxGalUwYnRaMTFBeDF4enRwZDE2WnF5NnNMV05LODdFbXo3a0dGWDdwVEpNeUdiQ3R0ekxwTFRKMFVJTTRSOXM?oc=5",
-   "norm": "crude oil price today brent edges lower despite opec s higher demand outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil price today: Brent edges lower despite OPEC’s higher demand outlook - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T04:33:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9354,7 +9322,8 @@
    "sentiment": -2,
    "sources": [
     "Moneycontrol.com",
-    "TradingView"
+    "TradingView",
+    "Kotak Neo"
    ],
    "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains - Moneycontrol.com",
    "topic": "Crude oil prices",
@@ -10404,6 +10373,58 @@
    "ts": "2026-12-17T03:53:35+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d2012e27d6741eb9",
+   "impact": 6,
+   "line": "Brent crude oil prices rose by 2.16 percent to 88.04 following attacks on oil tankers.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjFrYnNpMzFRWXFwTlZwOEpaamtvR3NKSTFWR1NJZ29vdm8yN3dyZ3NQdHdhdUxXM0MtZktvWlBIN3pCLVdTOGRaakxERVZCLTZiNXJUU0tvSzlWdGtVcl9RUFpqUXExLWVNZ2hFYnVoOXdzYnUyMkhiaTFONk9WeUxKWU9zMFQ1NXZRTjZqdjFFWnBSME11b1pia3ZHcFU2VDdPVzVMdGJTTkpYLWFB?oc=5",
+   "norm": "brent crude rises 2 16 to 88 04 on tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "UCapital"
+   ],
+   "title": "Brent crude rises 2.16% to 88.04 on tanker attacks - UCapital",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T09:44:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "092f76e30378816b",
+   "impact": 6,
+   "line": "The US central bank raised interest rates and signaled more hikes.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRktCZm5WajFQMjBBR1YybmNhaVdIYmxwbWxiZnp0c1RFUV9fb2JOX010TWsxeUJ2bzQ3QzhUalVRY2NwTy1UcjV1UVgtaU5JM0ktajlIdnhHaVVONHBXRnBCT3JMOVhYZExucXU2c3ltZw?oc=5",
+   "norm": "us fed raises interest rates by 25 basis points signals two more hikes in 2027 impact on indian markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global monetary tightening can lead to foreign capital outflows and tighter liquidity conditions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
+   "topic": "US Fed rate hike",
+   "ts": "2026-12-17T07:57:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10772,33 +10793,6 @@
   }
  ],
  "seen": [
-  "265be21d60527610",
-  "c197fa0404037218",
-  "b5c57a9758c01726",
-  "9e8830b2f676dc70",
-  "5a5e0c0d9eb31752",
-  "d61788b8202e0fda",
-  "220a769ba142c6dc",
-  "bace8695d7753fc4",
-  "840e0dbf87cc63a0",
-  "b2a17b028833973d",
-  "b2a6e70313a2b72e",
-  "728a99f2048b56b4",
-  "0868e163cb6a6dd4",
-  "870057c9f74557aa",
-  "c1820a78de63c24a",
-  "4be13d61ef198cfb",
-  "ba0be926f5aa1138",
-  "9f2130865cdcfb8e",
-  "d252cfb3002d7747",
-  "5a32c504d603630e",
-  "b0642cba1c441da2",
-  "d4ee8f45a6b14d48",
-  "3efa811f0de4206b",
-  "e833b74a4d1b6cb3",
-  "99ddfc833e109f77",
-  "374c3b994985dc81",
-  "ba796cc9195bac64",
   "526d2a5bfefb1b72",
   "cec40bef6c641bb0",
   "fd256d74e814b95c",
@@ -14771,6 +14765,33 @@
   "116c44c4ede9a39f",
   "88ba9f505e090d38",
   "f031a4e547b00123",
-  "4b51444b51421e6a"
+  "4b51444b51421e6a",
+  "982de3c486e5474b",
+  "f9fd3b2bc97f3a57",
+  "b787b8002b7a9a08",
+  "f10eda03784dc4fd",
+  "e859ab92358f38b3",
+  "05e06d946554cd04",
+  "7584857afea42a68",
+  "d9f53c88ad8e2196",
+  "8d8f60ebead45e7c",
+  "61c7e4ee52a1af8e",
+  "678baaf261fc6707",
+  "3f8670c5f3377e91",
+  "957c1143b377db04",
+  "61a0886ab8136761",
+  "b8b1ba548098c885",
+  "6156891093110a36",
+  "8262cb101132a4db",
+  "356b8cde0884daa4",
+  "d3fa1836aab5c24e",
+  "b7aacfdbd1281373",
+  "899d78a474c0fc0d",
+  "33fdba084231133c",
+  "85d873e9a8ee63f8",
+  "2110f3a47be114bd",
+  "d2012e27d6741eb9",
+  "092f76e30378816b",
+  "1741b7de6d495f5c"
  ]
 }
