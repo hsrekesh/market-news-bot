@@ -59,62 +59,29 @@
    "ts": "2026-12-17T12:45:47.320806+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices and bond yields usually mean higher borrowing costs and inflation pressures globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejJ2Z1BaN0QwbUxJdTcyNmRod0FBTjRzZkQyTGx0MlllQ0F0T2t1MHE0R0RHZnNNZ0I5dE9vei1MNS1LdHFwbGw4LXJNNkZmbV95RXgtNEx0dm5FS3BKN3kyeWsxZ1I2TEpwVUVXMVJ2bUlubThzeThONWNEczg3R09PMVhRam5EN3pGQ2NZSEZXT0JPeGMxWGlZYjZBbFJTaVZpN0hiSFFMS2F2T2t3dXJnQWlMTDBOWlBaYk1ZeUZ6S2o1NjlHQTFWaDlxQ2w4SnRIY2ZCcVZBcFpreVcxai1LRzYyN1BIZVFOSzRKMHF5SjZ2S1ppQmFZUElvc2NEMkQ2dTlmelNHQjA?oc=5",
+   "sec": "Metals, Energy",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "In 2026, gold fell 8 percent and silver lost shine, while steel, zinc, and crude oil moved differently.",
+   "ts": "2026-12-17T13:01:22.934058+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in commodity prices directly impact manufacturing costs, inflation, and investor sentiment across different sectors."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcjR1aUtBdV91OTFsTVMtUDVlTnItN084X0cwdTZqTEN1OFMyUzRKQTR2R1RUSWNGSy1XZGprUGx2MVdacHRPNkxBbGNoY0J2U3RSSFN3MkR4TXhwbmwtOGk4enRLenpoUFBRdHBCS0twUTZlR0JBZHlVNzNVQ1ZSMW5fRXNJbkw5YlotZjNqZUZWblFLRHNsdG5iZXNKakw5bkhzd3BodmlXZHhKeW9QV2dQaXU5YUZ4MEVueDhTWl9haVlYQ3FMX0xIMjAweVpOMzlZRg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Global oil prices rose due to Middle East tanker attacks and a drop in US crude supplies.",
+   "ts": "2026-12-17T13:01:22.934058+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices can increase inflation and strain the country's import bill, affecting overall economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a520f11f7bbece05",
-   "impact": 3,
-   "line": "OPEC keeps its prediction for worldwide oil demand growth in 2027 the same.",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3M0hUckEtMEFwREFtekRsbFJnVTVEYzFVN2g4aWt0WndZYk16Wk05SExvcUwya0JNLVVuMW56TkRmaVBmXzdMcGo2NzBIdUZ5LXJR?oc=5",
-   "norm": "opec maintains forecast for global oil demand growth in 2027 unchanged",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Unchanged demand forecasts keep oil companies steady without sudden price shocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "شبكة تواصل الإخبارية",
-    "ASHARQ AL-AWSAT English"
-   ],
-   "title": "OPEC Maintains Forecast for Global Oil Demand Growth in 2027 Unchanged - شبكة تواصل الإخبارية",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T06:34:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2f978e94731d3484",
-   "impact": 6,
-   "line": "Brent oil prices rose to $85 per barrel after two oil tankers were hit off the coast of Oman.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY29sbFRNaU1GSUV6aDJxYXRZdk1oVmNfV3ZXalZYTmlNQmp2bUV0Z3kxNHM0N3pod2l1b21LRGg3dGNLVGxUVGxYdzdqRVcyMmx2UG5lV0h1VFA2aFM3NjY2eTNHQkF6ZmctTXNHZHJxUm52NWw1cjQ4eHlHVi1nbnl2cTVaaVRDclBpSlphWEtJeDJ6RVB5ZTNNWFh6OWVu?oc=5",
-   "norm": "oil price today brent 85 as two tankers hit off oman",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FinanceFeeds"
-   ],
-   "title": "Oil Price Today: Brent $85 as Two Tankers Hit Off Oman - FinanceFeeds",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T06:53:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10312,6 +10279,63 @@
    "ts": "2026-12-17T12:35:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c1551bfd1d9cc86d",
+   "impact": 5,
+   "line": "In 2026, gold fell 8 percent and silver lost shine, while steel, zinc, and crude oil moved differently.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejJ2Z1BaN0QwbUxJdTcyNmRod0FBTjRzZkQyTGx0MlllQ0F0T2t1MHE0R0RHZnNNZ0I5dE9vei1MNS1LdHFwbGw4LXJNNkZmbV95RXgtNEx0dm5FS3BKN3kyeWsxZ1I2TEpwVUVXMVJ2bUlubThzeThONWNEczg3R09PMVhRam5EN3pGQ2NZSEZXT0JPeGMxWGlZYjZBbFJTaVZpN0hiSFFMS2F2T2t3dXJnQWlMTDBOWlBaYk1ZeUZ6S2o1NjlHQTFWaDlxQ2w4SnRIY2ZCcVZBcFpreVcxai1LRzYyN1BIZVFOSzRKMHF5SjZ2S1ppQmFZUElvc2NEMkQ2dTlmelNHQjA?oc=5",
+   "norm": "gold down 8 silver loses shine as steel zinc crude oil defy broader selloff how did top commodities perform in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Gold and silver dropped while steel and zinc defied the selloff.",
+     "sector": "Metals"
+    },
+    {
+     "direction": "up",
+     "reason": "Crude oil defied the broader selloff.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff – How did top commodities perform in 2026? - Upstox",
+   "topic": "Commodity performance 2026",
+   "ts": "2026-12-17T12:04:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b5289aff1ddb3786",
+   "impact": 6,
+   "line": "Global oil prices rose due to Middle East tanker attacks and a drop in US crude supplies.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcjR1aUtBdV91OTFsTVMtUDVlTnItN084X0cwdTZqTEN1OFMyUzRKQTR2R1RUSWNGSy1XZGprUGx2MVdacHRPNkxBbGNoY0J2U3RSSFN3MkR4TXhwbmwtOGk4enRLenpoUFBRdHBCS0twUTZlR0JBZHlVNzNVQ1ZSMW5fRXNJbkw5YlotZjNqZUZWblFLRHNsdG5iZXNKakw5bkhzd3BodmlXZHhKeW9QV2dQaXU5YUZ4MEVueDhTWl9haVlYQ3FMX0xIMjAweVpOMzlZRg?oc=5",
+   "norm": "oil prices extend gains as middle east tanker attacks and u s crude inventory decline renew supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher global oil prices can benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Extend Gains as Middle East Tanker Attacks and U.S. Crude Inventory Decline Renew Supply Concerns - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T11:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10319,7 +10343,7 @@
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T11:45:47.418507+00:00",
- "last_risk_check": "2026-12-17T11:45:47.418507+00:00",
+ "last_risk_check": "2026-12-17T13:01:22.934058+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10334,6 +10358,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "7de1802036dbb2df": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10341,9 +10366,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c1551bfd1d9cc86d": 2,
   "d5a74427ca9602e0": 2,
-  "dbe525abe8880edd": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10691,30 +10714,13 @@
   {
    "score": 45,
    "ts": "2026-12-17T11:45:47.418507+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-17T13:01:22.934058+00:00"
   }
  ],
  "seen": [
-  "6cbd9c05e7560674",
-  "2175f42df0d12984",
-  "02b772ae46e8bd72",
-  "f4667a584f8d508d",
-  "e448c2f47c253ddc",
-  "797d7dab5678d1c4",
-  "913d0624f7d25fde",
-  "e1abf107aadfa46a",
-  "541e9bd3fdc8a2d8",
-  "9c58311410286f7a",
-  "9411b7d8c46a38f3",
-  "07d1870511a5c497",
-  "75160e6717dadb1a",
-  "8499cddf1381d948",
-  "08c9073c947b486a",
-  "23a4025cb61677b6",
-  "aff8a6296ddc411e",
-  "2414946b8ec38282",
-  "7ebc7d2266d855f5",
-  "b7dcc3b2feb7b817",
-  "2325cec75e41a2d2",
   "30fbcf0bf615a1b7",
   "9804643abf87936c",
   "bf538c403c506e0a",
@@ -14693,6 +14699,27 @@
   "f117aee85e20c8f5",
   "09a89a52345b03f0",
   "426b36fab7c300b1",
-  "e4c7bec15c40b30e"
+  "e4c7bec15c40b30e",
+  "ea6d3188df962878",
+  "f22935a69658d1c6",
+  "e4637c46d0386049",
+  "edcc74a13f2af914",
+  "377ad31a897fcb90",
+  "673b731a5dfd280f",
+  "a1f2c496bc3c5606",
+  "6175022d9d694546",
+  "71b7831fe946e958",
+  "117a98388c018536",
+  "21f3efa513db79d6",
+  "c227ce6825fd85db",
+  "9f41c3b35315d53f",
+  "3b00d84839a8d350",
+  "9f76244939c89fc4",
+  "f28e36466be84d16",
+  "dbe525abe8880edd",
+  "65b4d7a369d3cf78",
+  "c1551bfd1d9cc86d",
+  "b5289aff1ddb3786",
+  "3a41b0c5e86113ee"
  ]
 }
