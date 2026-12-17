@@ -199,123 +199,29 @@
    "ts": "2026-12-17T19:45:54.120032+00:00",
    "verdict": "positive",
    "why": "Crude oil prices directly affect India's import bills and inflation levels, which in turn influence broader market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMm5aM3M3M0pUOGRFR3QyV0xSeXdWUG9vWTVyZ3hUeGdwemVvLTFtUEo5ZTZWMmwyMmN4RVFfN0hBdXhIN0hIN3M2MlhUQ3RLa2NSeERCRU9MQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.tokenpost.com)",
+   "title": "Major global banks have raised their price prediction for Brent crude oil to $90.40 a barrel for the year 2026.",
+   "ts": "2026-12-17T20:01:22.370590+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation pressures and raise costs for energy-importing economies like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGRMampTbXZucTNjUVNYLXZYQThubms5UnRJZHlPTnZydExMV0RZanJUeUQtRzlBQi1mVHZfeEQwWEs4aGpLU1dnSzhHMUt0bEtJajlPSDROQ0x2VUZGUHRyZWdOMjJMN3M5Z3FjUi14dkl6OGRITEpuZzBBbjZNLVlPSHctRHdJZjlybkZPUXJmclptcnVmYjhMYmlhNUZwcGJqNThhWElwWXU3Rk45dmJTZ3NOalNLQVAxVU1IVmxlb2NiYkljR3QwejZLZk1rWGU00gHaAUFVX3lxTE5RUmY3MEtHZldwem1CMVdzd2pKenNDV1A2VXNYN09IYkRMSEl2UnRLWlhKNmNkVXN5bDA3NlJ2VzdYODlaQldkeEhIaFFHOFdlanJfZElOQWc3bnlLWU4wMjVvVUtYaW04aV9Ma0thM1RaS253MThWb1FhMUgtT1VfWUxGRmFBdVp4ZUEyRDRTa1NUTkVtLVN3b2gxa25SZGlnZkJNWjZ5WHptbHZjRXBqbDNpQkpBc3BNMHBvU29JNHRlQWFmLTh2UHVhSEsxVWRzSUJmeHllZ29n?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "Foreign and local investors continued to buy more Indian shares than they sold on December 17.",
+   "ts": "2026-12-17T20:01:22.370590+00:00",
+   "verdict": "positive",
+   "why": "Continuous buying by both foreign and local institutional investors shows strong liquidity and confidence in the Indian stock market."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "f0a729fb63fe5eb7",
-   "impact": 5,
-   "line": "Financial firm TD Securities expects the US Federal Reserve to raise interest rates two more times.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ19NWmdrOUhHNlJSUTJHb0lYdXdSTW5leFF2b1pEX0xiTE9hcWFQUE9WUnl1bDV5UUhiUTZEQWRoZDhMbm8zMTZuNGFWbzRNcGY3VEl0RVl0MGxTcEhmS01qY1RQZ3lKT0YzTjRsOEZNQXNrOFJpTW9jakdseVRRRHZRV0VqczRidFRWNDJqVElmRmVoNWdjcWQ0UFNiaW0yaVJtcWFwZWtJcUR3WTlOUGVkcjBnc05xeE5YUENyX05raUVmRzhYd0NsVUhiVzFIUWV1a1k4ZEd0RkU?oc=5",
-   "norm": "two more federal reserve rate hikes expected despite equity sell off td securities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.tmgm.com"
-   ],
-   "title": "Two more Federal Reserve rate hikes expected despite equity sell-off - TD Securities - www.tmgm.com",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-15T09:43:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e9813e7197f8757a",
-   "impact": 6,
-   "line": "Oxford Economics raised India's 2027 growth forecast to 6.9 percent and expects another rate hike by the central bank.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmE2dlRjOHhQdmE3NVpZWFpLM203MUNuamFOYWJkeC1NdjI2a0hSMFE1UWNleWY0LXh5NEVVeVpPdDBpNk9DdFplMXFhNjdSYnFxSnYtcS1JaVZuSl9teE1vLWx4a20tR0pldVFlV1ZWaHdBb1BYYVJlZGoxUExoaHFmX3lXT1R0aVUzamJBZlhQQS1HV1ppMTJCWHJfaDNTZ1Z2QUkzR092V2RSM0tYaDV5dGE3SWdzYklDaUo1VdIBxAFBVV95cUxOV2xGZjZWVVQzT25HZG5wSWp1Qkh2X2h4MlgxbXE3MjB0X2w2cmJFYmlHdFd1ZVJ5LTJkc045SHFFNTgtOS16VFlYclR1VXVVMU5mZWdhRGVnaTlZb0NQR2t5Y19Cb1M2WWV1VU9TaXEyeXdNQ29QMlVwNFRSR3ZfUmhjU2pqbmNkN1RZeHBkRTJaSjRVX0wxY2hfWm9oMml6d3p2OFRpRUNiQzBjU0NtRy1IQXpMbkhwaTNtUmZGeG5HRUxk?oc=5",
-   "norm": "oxford economics raises india s 2027 growth forecast to 6 9 sees another rbi rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can increase borrowing costs but may also affect loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates tend to make vehicle loans costlier, which can slow down sales.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher loan rates can make home buying more expensive and slow down property demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "ThePrint"
-   ],
-   "title": "Oxford Economics raises India’s 2027 growth forecast to 6.9%, sees another RBI rate hike - ThePrint",
-   "topic": "India economic growth",
-   "ts": "2026-12-15T09:35:58+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "22c4435e6e208b0d",
-   "impact": 4,
-   "line": "Crude oil prices lost momentum because Middle East tensions did not cause a lasting price surge.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUFrSWxXeUpmSGJBcUI4TjdoaUY3VExqaENUVjVKbXVtOW5lTGEwbU9zU19sMXYyMjFXdWtfVDQ4NDFYYjlJbmdXUXp5cTFJUFlvSFpJSUhxOE1lY2lVMlBPbXlBc3RQVUhGQ3IxRFY2cE5fYWhmc056M0VOZEJqT0Jyb1ZRcUgtTWRvM1UtZlZOLUF3d2pad05GeGoyeEJ2MEtIaU1JV1k1SFZvT0pCN0RWSGNWd3p0?oc=5",
-   "norm": "crude oil loses momentum as middle east tensions fail to spark a lasting rally",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices lost their momentum.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil loses momentum as Middle East tensions fail to spark a lasting rally - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T10:08:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e1be623390b66750",
-   "impact": 5,
-   "line": "Global crude oil prices have dropped, with WTI falling to $76.63 and Brent slipping to $83.45.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaU16LWE5XzhRR3FzcGUtNzNoX1FGVFF1RDJtNnNqR1pwQTJGYXRUcFBENlgtLU1EVmJpSkE1MFhmVFBHNEt2c2l0V1BGQlhfMUtrV0ZpSXFxc3A4bG91RjlBT1pYUnRISFNuUDh3NmxVek1NSmhFX28yTUZmaGZ1RXRrckk?oc=5",
-   "norm": "oil prices today wti drops to 76 63 brent slips to 83 45",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue per barrel for exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Arbiterz"
-   ],
-   "title": "Oil Prices Today: WTI Drops to $76.63, Brent Slips to $83.45 - Arbiterz",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-15T11:11:50+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10555,10 +10461,119 @@
    "ts": "2026-12-17T16:08:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c430e682debc66f1",
+   "impact": 5,
+   "line": "Major global banks have raised their price prediction for Brent crude oil to $90.40 a barrel for the year 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMm5aM3M3M0pUOGRFR3QyV0xSeXdWUG9vWTVyZ3hUeGdwemVvLTFtUEo5ZTZWMmwyMmN4RVFfN0hBdXhIN0hIN3M2MlhUQ3RLa2NSeERCRU9MQQ?oc=5",
+   "norm": "major banks raise 2026 brent forecast to 90 40 a barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.tokenpost.com"
+   ],
+   "title": "Major Banks Raise 2026 Brent Forecast to $90.40 a Barrel - www.tokenpost.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T14:09:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "4b4386de94cf5dbc",
+   "impact": 4,
+   "line": "The number of sovereign wealth funds registered as foreign portfolio investors has decreased, but their assets remain resilient.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTWtuUmFtSXpMbnNHaG5RQkZjYVFVWFpwczFCcGdTRTlHRmNnZE96SENrdGZpTzBmZWpJRnVsRjZyclBLdXMxT2VVWWU3c3g2Y1NlRThfODF4b0k3RUg3NG1Ed2NGTkcwWndQQU1SdjhoRUJwcWhidjdYejVGdmltbXl1aGQ2akdFa01VSDhGVmxTZ0RvakpqTnRWUUxhaHZJcHotd09tMDU4cFk1NUtvTjBGM3ZZT25YRlZyOGkwZU5EUHZGaXJKZHRnMUNVdmvSAdQBQVVfeXFMUFhWZEpUaGFsRmJXRURWaFdOQndrQkJNMFItX1ktbnA5cVphYWZTa3N0V1BfS2N2VmpiOHZ5R0tjZEpDc3RxT3lZcHhVQjhRWldMdkhPOGFnd1lUcUt6WktTUWxlcWpLZnVzUWlPLVpGUDFQRVVfNnc5MTh5LUFJUmVBQnczWF9KZ25XckpsQWdlS2xkUmZuZTdDc0JKTjdqYy1Zbk1vYUFIT0tFVXQtUkYyTXRiNXlianBJZmNrU01aMjBYSWF4ZEd1MnBNQ1A0emU1NFM?oc=5",
+   "norm": "fewer sovereign funds among registered fpis though assets resilient",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Foreign investment flows impact overall stock market liquidity and banking sector valuations.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Fewer sovereign funds among registered FPIs, though assets resilient - Business Standard",
+   "topic": "Foreign Portfolio Investors",
+   "ts": "2026-12-17T17:04:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "88fc424b639e7a57",
+   "impact": 5,
+   "line": "Foreign and local investors continued to buy more Indian shares than they sold on December 17.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGRMampTbXZucTNjUVNYLXZYQThubms5UnRJZHlPTnZydExMV0RZanJUeUQtRzlBQi1mVHZfeEQwWEs4aGpLU1dnSzhHMUt0bEtJajlPSDROQ0x2VUZGUHRyZWdOMjJMN3M5Z3FjUi14dkl6OGRITEpuZzBBbjZNLVlPSHctRHdJZjlybkZPUXJmclptcnVmYjhMYmlhNUZwcGJqNThhWElwWXU3Rk45dmJTZ3NOalNLQVAxVU1IVmxlb2NiYkljR3QwejZLZk1rWGU00gHaAUFVX3lxTE5RUmY3MEtHZldwem1CMVdzd2pKenNDV1A2VXNYN09IYkRMSEl2UnRLWlhKNmNkVXN5bDA3NlJ2VzdYODlaQldkeEhIaFFHOFdlanJfZElOQWc3bnlLWU4wMjVvVUtYaW04aV9Ma0thM1RaS253MThWb1FhMUgtT1VfWUxGRmFBdVp4ZUEyRDRTa1NUTkVtLVN3b2gxa25SZGlnZkJNWjZ5WHptbHZjRXBqbDNpQkpBc3BNMHBvU29JNHRlQWFmLTh2UHVhSEsxVWRzSUJmeHllZ29n?oc=5",
+   "norm": "fiis extend buying streak net buy rs 1 472 cr on dec 17 diis infuse rs 1 350 cr",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Institutional buying generally supports heavy-weight banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "FIIs extend buying streak, net buy Rs 1,472 cr on Dec 17; DIIs infuse Rs 1,350 cr - The Financial Express",
+   "topic": "Foreign investor buying",
+   "ts": "2026-12-17T14:28:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "039939dfb9ea79d5",
+   "impact": 4,
+   "line": "Non-tariff barriers might slow down Indian basmati rice exports to the European Union.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1VnQTc4X1VaaGFRTkRSUnBQMWhNendhbXZzOURyRVNvU0lmVjhwa1ZNMHNKRTRaMXdhMXVobHZQUnlkemFFRkNYMWc2MHk5M1ZWZ1BVTW9TWk10VWR3ZFp5Unh0ZU9HR3BDY0hRSnIwTXdoUWJyWDdRVC1zRG5Ub3BqaklxeTVhaGhUMDUta0xJVDlVSFY2VlI2ekI1N0FmRm9VQzZNV0JlSG5zVmVpLWhEdGtHUVNHNXFKZXVQUFI3c19GWUFHV2x0akh1a0xuMlJEWtIB2gFBVV95cUxOVFhFZ0lwbEtTQW83TncyYV9CYjhUZXIwU3B5VjlzcXRQZk5abzJZR1RUTjVOWkI1R3BRUzBiNk5FcWpjS1EwQjFURTJzTTUyRGlXYzZFTk5mQ3UtTGo5b2F0bG83aU5yN04wWEF6NmJlZ2EtVXJsUURjMzNmaUVEUXF4S1RTc0NGVC01M1VDczNxSXlKcUJGYXZCcGoxNl9rOTdhWkRGbldfTjd0WnVyVHdPN00wUjFCZi05UTBIcEN5U0tzaUlmWmtNWDdOMkU3bzNGSnZuZ1dHdw?oc=5",
+   "norm": "non tariff barriers may weigh on india s basmati rice exports to the eu",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Exporters of food products may face hurdles selling to the EU.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Non-tariff barriers may weigh on India's basmati rice exports to the EU - Business Standard",
+   "topic": "Basmati rice exports",
+   "ts": "2026-12-17T14:48:52+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10955,18 +10970,6 @@
   }
  ],
  "seen": [
-  "0e3921e46ab2340f",
-  "823d05da2a9408ba",
-  "eb2a5b86fee2f0cd",
-  "2ae498093833c3fe",
-  "bc5ef2c787fbfaaf",
-  "3d80f7ab88e8c26e",
-  "97b32cf813da03ea",
-  "adfaaf25c6ab5605",
-  "8a777405f49d386a",
-  "b489128fd88ffefd",
-  "6ebe5f3aa37ae2c9",
-  "d89bd5dc5846e452",
   "7987b1b2440823c6",
   "fefa348e026b053b",
   "544e5644ce9585db",
@@ -14954,6 +14957,18 @@
   "b9621b69b555fbbb",
   "6420102041f3521c",
   "72c301e1602535e4",
-  "0c3307d27a85871d"
+  "0c3307d27a85871d",
+  "bf0e884df6ed7934",
+  "10e6c3084b55314c",
+  "263b5c7bd01bb053",
+  "58187b51dc6985e2",
+  "1b6c59bdced095a2",
+  "aa89802b2797e027",
+  "c430e682debc66f1",
+  "a148d89d504f5dd1",
+  "4b4386de94cf5dbc",
+  "88fc424b639e7a57",
+  "6c41a65bca4790bb",
+  "039939dfb9ea79d5"
  ]
 }
