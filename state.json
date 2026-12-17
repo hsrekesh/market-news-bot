@@ -219,35 +219,19 @@
    "ts": "2026-12-17T10:15:45.663407+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade barriers can boost revenues for Indian exporters and support overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3lOZ2pHelJ2SEdIQkppUkliRU5sa2JYUHgzYlZka2oyaDdubmRZbHFWRk00aDMzdFFaaUtuVmNrRGd5eUFDVlJmZDNMUkxkeV9sa3o4cHpnN1kxMDlLdHNLX1V3Ty1QTEc1UENvbWpQRUk3VFM1Rk5lMkROTFFJUTFZcnItaDJ0YVp3QndsMC0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Arbiterz)",
+   "title": "Brent crude oil prices rose to $87.63 as prices rebounded.",
+   "ts": "2026-12-17T10:45:47.145097+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs and can fuel domestic inflation, affecting the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9e5a889805be8b54",
-   "impact": 3,
-   "line": "OPEC published a report in December 2026 highlighting global oil market trends for November 2026.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYXFiT0k3VDV4dTFQeFlVOXdYcmV0amFKOUtxVG5jVk1WdG5GZEhVWEhWd180Wjlhcy1zeTVDN1RPT1VjYnZBeHluNHJnV3NRUXJRY2hFRzhuRzJQT2V6SVIzZkc3Vnc1dHZQQ1M4TzdqUXZHOE12ZG92Q1BIMEdnUThVMm5ySGUyS0FzdU1KUmM0WGZkeG5OV0JUa0p6M0lRNThmZUZleEttQkxNbDlJa3RLSmlwcjhQb2pLNkR0RVpGay1BUmgxT2RkTjU1clk?oc=5",
-   "norm": "global oil market highlights in november 2026 as reported by opec report",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil reports influence sentiment for energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "IranOilGas"
-   ],
-   "title": "Global oil market highlights in November 2026 as reported by OPEC (Report) - IranOilGas",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T05:26:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6724,7 +6708,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "ET EnergyWorld"
+    "ET EnergyWorld",
+    "KNN India"
    ],
    "title": "India-US trade deal may boost crude oil, LNG imports and fuel exports: S&P Global Energy - ET EnergyWorld",
    "topic": "India US trade",
@@ -10431,20 +10416,41 @@
    "ts": "2026-12-17T04:30:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "84590b6178d1aa81",
+   "impact": 5,
+   "line": "Brent crude oil prices rose to $87.63 as prices rebounded.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3lOZ2pHelJ2SEdIQkppUkliRU5sa2JYUHgzYlZka2oyaDdubmRZbHFWRk00aDMzdFFaaUtuVmNrRGd5eUFDVlJmZDNMUkxkeV9sa3o4cHpnN1kxMDlLdHNLX1V3Ty1QTEc1UENvbWpQRUk3VFM1Rk5lMkROTFFJUTFZcnItaDJ0YVp3QndsMC0?oc=5",
+   "norm": "oil prices today brent crude rises to 87 63 as oil prices rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Arbiterz"
+   ],
+   "title": "Oil Prices Today: Brent Crude Rises to $87.63 as Oil Prices Rebound - Arbiterz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T10:42:20+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T08:31:11.750074+00:00",
- "last_risk_check": "2026-12-17T09:45:45.588705+00:00",
- "last_wrap": "2026-12-16",
+ "last_risk_check": "2026-12-17T10:45:47.145097+00:00",
+ "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
@@ -10800,30 +10806,17 @@
   {
    "score": 45,
    "ts": "2026-12-17T09:45:45.588705+00:00"
+  },
+  {
+   "score": 44,
+   "ts": "2026-12-17T10:45:47.145097+00:00"
+  },
+  {
+   "score": 44,
+   "ts": "2026-12-17T10:45:47.145097+00:00"
   }
  ],
  "seen": [
-  "5d9e47733280a2c9",
-  "2f2e31c93319f2f3",
-  "b3268207254c7add",
-  "c93b6056364c1e93",
-  "ea74dab1152680ca",
-  "575084b6e9119440",
-  "7642ca0a1ae66ffa",
-  "82bb7577abeffa0a",
-  "a08cbd5536263fc7",
-  "db8cbf1a5fe83087",
-  "fdafa1f08165fe3b",
-  "bbf4eb170322fdb3",
-  "f77e40cb28e52db5",
-  "e0c7e1787928d303",
-  "9f6546f08704686c",
-  "9a7688217f3233ec",
-  "8f87411d9d5299a4",
-  "b4ead363603efb25",
-  "bb7fef3adf82cf22",
-  "b5744ca2638d4531",
-  "736d210766558413",
   "1201a8b262619994",
   "f060e478290eb832",
   "50d101fa292aaa8e",
@@ -14802,6 +14795,27 @@
   "1621dde4ffe3f82e",
   "d1c8fb4fe0bcc6c8",
   "04711c3d24250bcb",
-  "28f939e4cda7b3ec"
+  "28f939e4cda7b3ec",
+  "6fc6fa35f36d39df",
+  "ccad628d0e3bbc4c",
+  "91796c20be99363f",
+  "e640f4e589a193d4",
+  "967f6fc89fe59636",
+  "7e439a1fb3a37e03",
+  "ee1a274c0179b07f",
+  "62861e04d4101c47",
+  "3180d3990d7ec84c",
+  "0e0c6cb0f8c4587f",
+  "1d30c9a0cea1a897",
+  "22eee26863a82143",
+  "72767f6943078d10",
+  "ff7e90c1b1750d30",
+  "f8cb20caf2372756",
+  "1a68c25e6e29ab38",
+  "76c4f61451d0cd22",
+  "4e7f3ce824b7efb0",
+  "454acf552b2d72c4",
+  "84590b6178d1aa81",
+  "c68fb0c98adb5393"
  ]
 }
