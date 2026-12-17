@@ -39,55 +39,29 @@
    "ts": "2026-12-17T12:31:09.025258+00:00",
    "verdict": "mixed",
    "why": "Changes in benchmark interest rates typically guide the cost of loans and affect overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVjJSMFFXNFNpNGp6SlhoMFBXQ2pMZ09DLXQwVTVNcy1NSWVSUUVRX2J6eWtMRnQxV1FfRHh6UEdnZE1FWmI0WWhCdXdwMWIxX0JYbl9kVHBERTZtUTk4bWQwTVMyRGo5cEg4eXk5UmFILWRUWE1xZVp3NHZia1VRcHktTVRERlNJalBQdG1GMDNPeVdjUl9aN01wLU11OWhrQXNuUnpUd3NlRGRXM1ZacXRKMkxzSXFXcG1XS3BueVpOMHdudTE2RjlVRUgwM2VKQlFQSDd0T1JWLWo0TG16MHc1cFRGX3FvaG1RdkVqNG8wNkd1LUY2LUJSUUJBd9IB_gFBVV95cUxQVjJSMFFXNFNpNGp6SlhoMFBXQ2pMZ09DLXQwVTVNcy1NSWVSUUVRX2J6eWtMRnQxV1FfRHh6UEdnZE1FWmI0WWhCdXdwMWIxX0JYbl9kVHBERTZtUTk4bWQwTVMyRGo5cEg4eXk5UmFILWRUWE1xZVp3NHZia1VRcHktTVRERlNJalBQdG1GMDNPeVdjUl9aN01wLU11OWhrQXNuUnpUd3NlRGRXM1ZacXRKMkxzSXFXcG1XS3BueVpOMHdudTE2RjlVRUgwM2VKQlFQSDd0T1JWLWo0TG16MHc1cFRGX3FvaG1RdkVqNG8wNkd1LUY2LUJSUUJBdw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Hindustan Times)",
+   "title": "US Treasury yields and oil prices rose due to inflation concerns.",
+   "ts": "2026-12-17T12:45:47.320806+00:00",
+   "verdict": "negative",
+   "why": "Higher borrowing costs in the US can pull foreign money out of Indian markets and weaken the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQ3FxVjIwbDdLbnRCT0JyOU9wckQ4NThTa25lRTI3a09SUXgyQVE0MXdLdWRIZ3RrM2ZWRVNyTVlwMkoxSTQ4am40T3VsSlZOY3hEeUJJSzZSSGx0dVpMWWlR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (재경일보)",
+   "title": "Global oil prices and bond yields rose, pushing South Korean government bond yields higher.",
+   "ts": "2026-12-17T12:45:47.320806+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and bond yields usually mean higher borrowing costs and inflation pressures globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d73b56429be56424",
-   "impact": 3,
-   "line": "Indonesian crude oil price dropped sharply to $95.11 per barrel in November.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHFyS2oxYW43MWhoSHJ0cHpyZkZqd3lObVJURl9VVjd6c2s0bTFYclREcnAzQU16UjdibHQxS1dpdnYyWGJBWlh5ZXZhOHpuanpzRzRMUHlJc1BnVVdoZ0tyZkNkb0FtYi1GbWloRGdJcjdYQ1ZENC05U1RxRklUcEo0b0tHekdHLW1PZkotRFRYTkhTdElRTTc2VHh4VVpSZlVzbmh0VnRPT2M?oc=5",
-   "norm": "indonesia s november crude oil price falls 18 9 to 95 11 per barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Petromindo"
-   ],
-   "title": "Indonesia's November crude oil price falls 18.9% to $95.11 per barrel - Petromindo",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-15T06:00:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "0709ea7c351cafb1",
-   "impact": 5,
-   "line": "A timeline of key events outlines the progress of the India-US trade deal from reciprocal tariffs to an interim pact.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS3BKUXNBNHpQdGRMVld5MWZHN3RNeFVtRS1QWFlJV19oUy02cE9VekQzVDVDRmhjU2c3OTNzUm41bkR3bzhhOEhQejlEU2lNVk45Ul9zOW5IYkJlYkJyalo5T253RzNBbnVkTmhsblFQM0RhUFg2b0dsSUhMdGdPbUpESS1PZEhRM09xZVgyTnAyQmpNS1Q1WFlWczB5ZUN6Rl9IUDdhUm1WY05TdGZWb04xVGljeGZRTmhyUkdaelg2a3FNUFktdUt5d3N6X3I2WGtocTRLd2FYZGJJN2dJOWxjVWlEOWJqeE9F?oc=5",
-   "norm": "india us trade deal from reciprocal tariffs to interim pact a chronology of key events",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "India-US trade deal: From reciprocal tariffs to interim pact, a chronology of key events - Upstox",
-   "topic": "India US trade",
-   "ts": "2026-12-15T05:39:31+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10286,6 +10260,58 @@
    "ts": "2026-12-17T12:23:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "09a89a52345b03f0",
+   "impact": 5,
+   "line": "US Treasury yields and oil prices rose due to inflation concerns.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVjJSMFFXNFNpNGp6SlhoMFBXQ2pMZ09DLXQwVTVNcy1NSWVSUUVRX2J6eWtMRnQxV1FfRHh6UEdnZE1FWmI0WWhCdXdwMWIxX0JYbl9kVHBERTZtUTk4bWQwTVMyRGo5cEg4eXk5UmFILWRUWE1xZVp3NHZia1VRcHktTVRERlNJalBQdG1GMDNPeVdjUl9aN01wLU11OWhrQXNuUnpUd3NlRGRXM1ZacXRKMkxzSXFXcG1XS3BueVpOMHdudTE2RjlVRUgwM2VKQlFQSDd0T1JWLWo0TG16MHc1cFRGX3FvaG1RdkVqNG8wNkd1LUY2LUJSUUJBd9IB_gFBVV95cUxQVjJSMFFXNFNpNGp6SlhoMFBXQ2pMZ09DLXQwVTVNcy1NSWVSUUVRX2J6eWtMRnQxV1FfRHh6UEdnZE1FWmI0WWhCdXdwMWIxX0JYbl9kVHBERTZtUTk4bWQwTVMyRGo5cEg4eXk5UmFILWRUWE1xZVp3NHZia1VRcHktTVRERlNJalBQdG1GMDNPeVdjUl9aN01wLU11OWhrQXNuUnpUd3NlRGRXM1ZacXRKMkxzSXFXcG1XS3BueVpOMHdudTE2RjlVRUgwM2VKQlFQSDd0T1JWLWo0TG16MHc1cFRGX3FvaG1RdkVqNG8wNkd1LUY2LUJSUUJBdw?oc=5",
+   "norm": "us treasury yields rise as 10 year rate nears 4 95 amid oil price gains and inflation concerns hindustan times",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign investors might pull out money from emerging markets when US yields rise.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Hindustan Times"
+   ],
+   "title": "US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times - Hindustan Times",
+   "topic": "US Treasury yields",
+   "ts": "2026-12-17T12:37:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "426b36fab7c300b1",
+   "impact": 5,
+   "line": "Global oil prices and bond yields rose, pushing South Korean government bond yields higher.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQ3FxVjIwbDdLbnRCT0JyOU9wckQ4NThTa25lRTI3a09SUXgyQVE0MXdLdWRIZ3RrM2ZWRVNyTVlwMkoxSTQ4am40T3VsSlZOY3hEeUJJSzZSSGx0dVpMWWlR?oc=5",
+   "norm": "oil prices rise 2 and u s treasury yields climb south korean government bond yields also jump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices rose by 2%.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "재경일보"
+   ],
+   "title": "Oil prices rise 2% and U.S. Treasury yields climb... South Korean government bond yields also jump - 재경일보",
+   "topic": "Oil and Bond Yields",
+   "ts": "2026-12-17T12:35:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10304,6 +10330,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "62ef89c0506ab192": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -10314,8 +10341,9 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c1551bfd1d9cc86d": 1,
+  "c1551bfd1d9cc86d": 2,
   "d5a74427ca9602e0": 2,
+  "dbe525abe8880edd": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10666,26 +10694,6 @@
   }
  ],
  "seen": [
-  "b0620cd14d102eff",
-  "2a9232da08e7e0f8",
-  "d62281d5c9be42dc",
-  "55c3f466e628ae5f",
-  "e2d93ba6bcf9642f",
-  "f5929d623d73a5d9",
-  "4165598519d0f999",
-  "761be2b7e3910099",
-  "d96e1000369bb35b",
-  "a882404fc693cdd5",
-  "208a7ba2462fbade",
-  "6f806eeb0bbb2577",
-  "eb81171ad19494be",
-  "772f74498996c274",
-  "ff14b4741e5f2cf4",
-  "b27138e72cb130ca",
-  "0d5790c1ae3c9c49",
-  "c99b5e70b8c9a8e2",
-  "a0febe8f18bccb9d",
-  "9ae036cfdef84c3b",
   "6cbd9c05e7560674",
   "2175f42df0d12984",
   "02b772ae46e8bd72",
@@ -14665,6 +14673,26 @@
   "aeb48cbe2103e0bd",
   "cc81ce2bf29ba0c5",
   "ee3253035d07e60c",
-  "3a4f53e5067227ab"
+  "3a4f53e5067227ab",
+  "aede48c7956fa2e2",
+  "28a359d39d77d220",
+  "6fed1aa13e9c6c6a",
+  "0269a6ddcca11e88",
+  "895f58c69b612e4c",
+  "329e4985c1c3626e",
+  "9c47f469a56cb9b1",
+  "fcc27c43870ebc36",
+  "420ea01ae7064992",
+  "300a1b251ccfa8d9",
+  "809664ff6e73dbf6",
+  "8d0c5a4676a7a721",
+  "c2a91515a20f8f3e",
+  "704373d64a692a43",
+  "d0bf4ee26a4ebe76",
+  "50248b4d9746e97d",
+  "f117aee85e20c8f5",
+  "09a89a52345b03f0",
+  "426b36fab7c300b1",
+  "e4c7bec15c40b30e"
  ]
 }
