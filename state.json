@@ -39,81 +39,19 @@
    "ts": "2026-12-17T05:45:49.317958+00:00",
    "verdict": "mixed",
    "why": "Oil prices affect import costs and inflation in countries that buy oil from abroad, like India. Higher oil prices can pressure the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2ZzU3duYTU3RXh3WG9pLUJMUFN0UUw1c0ZyVmgwNUJiZVR1Q3VERkpvZ3F6NFJGd3BCdFctaXlnQjhXVFZHVktsdXNUbGhLYmFKQUJfY0hzdXJIMk1DRDUxQzhka0pSdkJGTHdzLW9MX3ZTeGFhUHlhZDRzc1F5eUg3bzBoaU45QXFXZjY0YXdwcTAtMlJ6d1prOFBuNFcxX0drWm1YY3JZSUFUVXkyYVgwN3lVY0ZZNEpEdjdSOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (IBTimes India)",
+   "title": "The Indian rupee fell by 28 paise to 92.41 against the US dollar because crude oil prices went up.",
+   "ts": "2026-12-17T06:01:21.110913+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee and higher oil prices increase import costs and inflation risks for the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0c8e2a0ab3e71be6",
-   "impact": 5,
-   "line": "Crude oil prices settled around $77.50 after hitting a four-month low.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSFhqQXZSc0lEOF9qZ2syby0xZU44dGNXRWJjS2dnVzZGeFlwN0xIbHRUTXBEdGE3QjRUU3ozQklqR1k1WHhpRGFRbURaVFdweGpydjJzZlZSeUNaS1pkUGswbk1kNVZFWTlfem00My1VeWRSb2I4ZHAwb1ZXTU9jN2pqTTJQYXNRVkc3QjZhaVZGLWJzbUlwRFlDVE05NTBDZlFqejhfdVlYbEJpSEs5LTN0UFdHbE1CN005c3kzbmQ2N05nbGNRMGFB?oc=5",
-   "norm": "wti crude oil futures stabilize near 77 50 after 4 month low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "CME Group"
-   ],
-   "title": "WTI Crude Oil futures stabilize near $77.50 after 4-month low. - CME Group",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-14T23:46:24+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7d2d6c0a7d797409",
-   "impact": 3,
-   "line": "Two major energy groups disagreed on Russia's oil production numbers for November.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXluMWRLd21BbDJHUWJpN2RCczlxUXYyeEhraHlyMXVtZFo2cmxfTkV3eDV2bDNUSHlOSFpWYkhON2FwNHdrWDMzNEp6RGt2akV4b0NDSU05WkR0VlJIOEd2cjFKaXlDMy0ydDdaN1prT192S29DbTcyeXdEVzZmQW1FWWQwZDZDYUNZUllQbzNKV3NnU0E?oc=5",
-   "norm": "opec iea disagree by 430 000 bpd on russia s november oil output",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Differing views on Russian oil output create uncertainty for global energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "IntelliNews"
-   ],
-   "title": "OPEC, IEA disagree by 430,000 bpd on Russia’s November oil output - IntelliNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T21:36:50+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2d52c1e51124fec5",
-   "impact": 6,
-   "line": "India and the US are targeting a 500 billion dollar interim trade deal with a 17 percent US tariff for India.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUMxVGU0MVZjMEV1ZXF2azRpS0tLYmlLeEh0OXdRamZ0Ynh5WnRqVTEtMDQ0V1hsUGs2S1BnSVhYYU5HMjFMRERZNE90QWFDS1B5a2tjMk5xZ0FKUW9FWHFMTmRDNzFLbnJNeVpyWnh1VlZwbkpSR3V2RkNocVI3bVdubUlXTkw4c3UxT19Iem4zdWN0cElySGU0V1BVendhdXZ1UWdjclRqZlc4OTBDSy1GWlhrZjEzSUt4QllGV2N4NzJTcXhPWTFOVjQ3bmZ3XzlENlRjV09TUkFXd09CcVRkcWdyUdIB6wFBVV95cUxOTkRtdGRERWxPVTZOMkFMWTZjMm84RmFXaFJVRHI4bUIwZWM4VWtybVQyUmlXcnh0LTQxZ2xJclNZUUFyeFJDZ0c4em5mN0JfM0ltcUV0bHZKMzM2d3ViejFrczllcHNObWlzRTZsLXpYUVZFbzAxLUcwLVpxb0pZVW95S3J1TzQwZmpTNHdITkxSeHBFNC1DNDNPVjRYVXU2czRNQnE5TnhxclhORXRZVTJmTG5kV1ZLOFdxRnNaWVZTZVBKbXpJNXVZZl90WmhXaTMxZXF3VWhKUGtKQVhUTGkzQTJkVExlMVhj?oc=5",
-   "norm": "india us interim trade deal targets 500 billion gives india 17 us tariff",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "India-US interim trade deal targets $500 billion, gives India 17% US tariff - The Economic Times",
-   "topic": "India US trade",
-   "ts": "2026-12-15T01:32:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10207,6 +10145,84 @@
    "ts": "2026-12-17T05:20:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "e193cb5f785059e0",
+   "impact": 4,
+   "line": "IndiGo shares dropped two percent because crude oil prices went up.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOFpqZktHd1pDaDlTcmZobjc3bGJ1T2k5RERZNnJoc3U0Y1NQVHozVHFTcFZfdFlwZmRQVkJJOFhPVmN6SzJiaXNJZ2tPTkJOV2tFWDZQekFVTmJOaGEydEhfQ3A0MmkwdC1IZ09WWmY2aklzekV5YU1yZTJYS3FEdmpWRzJ5VzhVeVN6ZjM3bE1wczh0Vm1kei1BWGhJNVVVSlNtRWNIQmdsZG4taGZQck8xOGl0TnQ5QlZ1WlFKMGhhdENQellwVl9IOENNdmZBQjBVSXlfZF81Q0dmZXpCTtIB5gFBVV95cUxQUEJFbGswZlpxLVRvSWN6enZjd1NHRzhseEFfRG8telFRZnIyb2hwT2xhenR0OWJ4ODc4bUdOZlM1S2JIRi1vaV95aEpzNWY5T1JiSjZ5cVFjdVo1Mk5kdmVJVzdXcEJjNHNZazRyMmFpN3VLemlNWGhQdlpyS1haUmNxaDM4Ujh2WHZsY0otdHJYY3FHUjFLcUwycURCeGw2QVo3LTNFUm94OUtfNkkxcGVoTzZxTDdDWmd6TUdkTGxjeGtGWkxrSk9haHMwVnNLaXVBaTNOR0dsRmZoenJOY0JuSlVXUQ?oc=5",
+   "norm": "indigo shares fall 2 to emerge as top nifty loser as crude oil prices extend gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices extended their gains",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "IndiGo shares fall 2% to emerge as top Nifty loser as crude oil prices extend gains - Moneycontrol.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-17T05:53:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "aa9469a30b4350cb",
+   "impact": 5,
+   "line": "The Indian rupee fell by 28 paise to 92.41 against the US dollar because crude oil prices went up.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2ZzU3duYTU3RXh3WG9pLUJMUFN0UUw1c0ZyVmgwNUJiZVR1Q3VERkpvZ3F6NFJGd3BCdFctaXlnQjhXVFZHVktsdXNUbGhLYmFKQUJfY0hzdXJIMk1DRDUxQzhka0pSdkJGTHdzLW9MX3ZTeGFhUHlhZDRzc1F5eUg3bzBoaU45QXFXZjY0YXdwcTAtMlJ6d1prOFBuNFcxX0drWm1YY3JZSUFUVXkyYVgwN3lVY0ZZNEpEdjdSOA?oc=5",
+   "norm": "rupee today indian currency falls 28 paise to 92 41 against us dollar as crude oil prices surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are surging.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "IBTimes India"
+   ],
+   "title": "Rupee today: Indian currency falls 28 paise to 92.41 against US dollar as crude oil prices surge - IBTimes India",
+   "topic": "Rupee and crude",
+   "ts": "2026-12-17T05:54:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "26c1ca42e93c8afa",
+   "impact": 3,
+   "line": "Brent crude oil is facing an important market test to determine its next price direction.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT2dXMVFiUE12REVGNkdpb2JHeDBZT2dWSk1rYnFqVUtDb0h5TXl6Uzh0azN3aVBFSnB1UkdWY2dGQk92ZGFnZ3J5RVJNMjRRVmRkanJzcWJiLVZaUFc1S1dDSzA0RzBKcWMwNnZ2ZGFCMjZZWlRJQUJsVXY5SGlEVGRJcnhjMUtzU3YzS1JacGM4cW5fR2V2TWlvWUF3eFBzbU5QMmRXSHppZUp3TkN6eEF4am1IVWh0YzBqRXZlY2UtNl9VMGUxTWhLQURRRm04S1JrSUo1WEdnN3lJQ3NkNGxyOEI0aDRNSFJxNjZtSmQtajdqSURjbTJDcWFsYXFkU3ZHcA?oc=5",
+   "norm": "brent crude oil faces an important test to determine its next direction analysis 17 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price direction tests affect energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Brent Crude Oil Faces an Important Test to Determine Its Next Direction – Analysis –17-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T03:22:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10558,36 +10574,6 @@
   }
  ],
  "seen": [
-  "6141bff80129d348",
-  "55fc59911557fe6f",
-  "185f7ce6807e166a",
-  "8e7cbfe770be839e",
-  "5417a84599ac90f9",
-  "bcd7797d4d8cb5f1",
-  "5b639edf8cc60f35",
-  "6b02fa354b94799d",
-  "bf87e67808098359",
-  "24b5920dfd689d49",
-  "99b4864a75baa19c",
-  "d99446d2f36b5ffd",
-  "d788b9fdaef82bff",
-  "c56ed60029c9e187",
-  "44b7353f3fb343d5",
-  "f50b71ab15363af9",
-  "a792e9db06397634",
-  "f553728d78e048bf",
-  "cf73e02f8cb82f2d",
-  "6ff4fb9361eaabee",
-  "098c1a79ab211114",
-  "56dc1c68037fecc8",
-  "71966bc182fbbecb",
-  "f4c540993c393186",
-  "9437fac5aa652019",
-  "a3bb00965aa67d79",
-  "3e015234c5bcc4f1",
-  "f43e206c304b53c5",
-  "9bd2d6383f830c5c",
-  "574e2b02eeeee49b",
   "3ba36c872f84b019",
   "22b5ac4cc4be7561",
   "7b2f152ba65bfc60",
@@ -14557,6 +14543,36 @@
   "525d4a5e09d5fae9",
   "bbe144305ca6135c",
   "b741606d83da2ee2",
-  "e177dba54fa32720"
+  "e177dba54fa32720",
+  "b0831c33a8f960b1",
+  "53229cd49d3655a1",
+  "aa2fbc96a3f414a2",
+  "b3195872b14da605",
+  "5343c77414071680",
+  "428915527a1393ed",
+  "d419c546fe2aa79e",
+  "dcbeb6ffca2dd40e",
+  "b1c64cbe4faed98c",
+  "6b1fe8dd5d51d1a4",
+  "d400cc6a1f3d6b7e",
+  "475db68fde7aef8e",
+  "b30ac2cbeede048f",
+  "b55719ad3ae6b51a",
+  "ba8a76ca44d8c1be",
+  "93a7112528fd9af4",
+  "ec147da5dda1f724",
+  "afbc2a260c0359f9",
+  "b18af8df0c2b87d2",
+  "ef8158bc200808bd",
+  "d1c546c2f4e7928f",
+  "e363c504775da52f",
+  "6944cbdc599c7112",
+  "f75dfe2bbd6cbd85",
+  "fdb702c5fff91d3f",
+  "ffc8b1448c96fb05",
+  "cbb3e1d820b586b8",
+  "e193cb5f785059e0",
+  "aa9469a30b4350cb",
+  "26c1ca42e93c8afa"
  ]
 }
