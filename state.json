@@ -229,112 +229,19 @@
    "ts": "2026-12-17T21:06:51.848786+00:00",
    "verdict": "mixed",
    "why": "Global financial markets closely monitor comments from political leaders about central banks because they can hint at pressure on monetary policy and interest rates."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHQ1X3BMSTZNMmI0RVVuVENoZzJTMVVBakViX0tveVdiUEdfRHRRU0kxSTI0OWdVRUJjV1pLMHZPUkRqVTM3MUpBN1UzQTZ0cU5LRmVnZ3hyajJvaG1FbVlGTFVybzRwWWNtTm1XZTNWam9vUUZBRmFBUzVOc0hKV1RjV3BtSDR4?oc=5",
+   "sec": "Energy, FMCG",
+   "src": "UNCONFIRMED - single source (Ag Bull Trading)",
+   "title": "Rising crude oil prices and a weaker dollar caused agricultural commodities to bounce back.",
+   "ts": "2026-12-17T21:15:55.020498+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil and global commodity prices directly influence domestic inflation and the cost of imported goods."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "33f29975fde9e7cb",
-   "impact": 6,
-   "line": "Trump announced trade deals with India and Vietnam, easing tariff threats.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "norm": "trump announces trade deals with india and vietnam easing tariff threats",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Reduced trade tensions generally support cross-border business confidence.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The New York Times"
-   ],
-   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats - The New York Times",
-   "topic": "US India trade deals",
-   "ts": "2026-12-15T09:21:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a193ef78648dc62b",
-   "impact": 4,
-   "line": "The Reserve Bank of India announced the full auction results for state government securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
-   "norm": "state government securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks are major buyers of government securities, affecting their investment portfolios.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "State-owned banks hold substantial government debt.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "State Government Securities - Full Auction Result",
-   "topic": "State Government Securities",
-   "ts": "2026-12-15T11:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "19155b70f3181122",
-   "impact": 4,
-   "line": "Crude oil prices may not fall much despite a surplus due to global tensions and supply issues.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUGJTdTMzeDBTemd5LW9yMTJQMmFhc3prWVJ0SXE3aUs1RWhwWHNHZkdnS0xoazNROWxvamNBY2N2dWdueG9KVk5fandzd0pCcnlJaVowX0tjWWw0c19ibXZpTnhwVUN1T193MUdQVXh3R0lVMHVLYy1qRU9hX3llWnUzRy1NT0poN3ZGSW9mdkZJUnRXc2FtRGJBZGh2MFh4eXdiUEdQMlA4ekliRS1jZ3VWTmtNMVJWYTM1UHB3RzRwaGN5VkJZZXZWY2ltT1JoWmdET0s4ekJyYndmTnhiQkhoMTltekd6RVdfY9IB8wFBVV95cUxQYzBfRzc0TU14UzJjbE1WbDRHdDlXR3d0V1NpX3RlUXNhMGwzNXVMX3hxTnpTaWlMN2FlN2Q0OUUxbjZvMWFGaUlWcTY1VTgwUzc2Z1VGU0dJTkxDbGtVT09vRkNlZUR1bzZ5d2lYQlJiaVhjMzA2YlU4MFU2eEpSZFdzSmQxbzlOYktvYzdKUHVpOC04NFZuaWE5M1FKWW1DWGhpUU95VUY5Vm5rWERreFJsX2Y0NUtpWGt1RmNvWldxTGNFcUYxY2JRVW1pRnQ5N09yVUVhemVOVUNzOEstSTh4RC1yb2hPYklKdExzZXZJQmc?oc=5",
-   "norm": "crude oil outlook geopolitical risks supply disruptions to limit price decline despite surplus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil surplus and supply disruptions create mixed pricing pressures for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "Crude oil outlook: Geopolitical risks, supply disruptions to limit price decline despite surplus - The Financial Express",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T11:16:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "28fe8eaf691b0292",
-   "impact": 6,
-   "line": "India secures a reduced 17% tariff under a trade deal with the US, gaining an edge over Asian competitors.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3hZOFJwZEgtb3R3cGc5NVZuX1BlWk1LbWp5TlV2Y2liN3MydFNKTjZYRGY4ZWRaRjVHbzMzOW9TTTNvMWZTTVJCNGVGQmk1NmZ5cGRYSWdCM0JDdUd4OW56QWhMd3dxbGpTN3J2WDVsVTA1UHQ5QklZY0ItYm94SHhyVFJ1dHZqdi0zRF9tbldaR1hWdDR2UnIyY3pRUzBCU0x2d2VFeUhGNDTSAbABQVVfeXFMUG1WYVBILWdsaGZnYlFMYS1USDNyOFZvSGx3dHB0dVlDTUNJRFIwRVFoN05nNVc1VGs5SC1LbV9hREg3eUduTnRTUDB6MGZ1bHNXQVFvZ2p1aWdXM21jMlZHQzh2X1czZ0FRTUlLQXNKTHFrUVhzVEVBcWd2RGNGODdpQnlpZXNIMHJ0QWFRRVVGUmpCZ0tTTldzOFptS2Q3ZXlILWlpTG9TNnF6ZExPNFA?oc=5",
-   "norm": "india us trade deal how the reduced 17 tariff gives new delhi an edge over asian competitors",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Firstpost"
-   ],
-   "title": "India-US trade deal: How the reduced 17% tariff gives New Delhi an edge over Asian competitors - Firstpost",
-   "topic": "India US trade",
-   "ts": "2026-12-15T10:51:10+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10564,6 +10471,109 @@
    "ts": "2026-12-17T16:40:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ecc1ed2732cf581b",
+   "impact": 4,
+   "line": "The head of India's central bank discussed ways to make it easier for small businesses in Shillong to get loans.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzZnNzl6T2hCUzhzV2lyM2QxZmxSRXRrRmM2ejN3VUI5NHhRb1VOOERTczZGaV92elJGc2xqUDljaXJXX2lDVG5KWlFXdndGaXY1eENSUTNPYjlqNDNmX29BZFJhVGtwaEJmTk5wTmtxdGU0MVdLMUwyakMtcVRtcnNNbnc4aUU?oc=5",
+   "norm": "rbi governor discusses msme credit access in shillong",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Easier credit may increase lending volumes but requires careful management of loan repayment risks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.newsage.in"
+   ],
+   "title": "RBI Governor discusses MSME credit access in Shillong - www.newsage.in",
+   "topic": "MSME credit access",
+   "ts": "2026-12-17T21:06:13+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "bd7caeecfdaa423a",
+   "impact": 3,
+   "line": "Wheat, corn, and soybean prices rose globally as the US dollar weakened and crude oil prices surged.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFdJOFVDanNtTU9JMXBqd3JPVGZHbmM1NmJOZmgzNk9FdnFUb2JkZ1gtSTlkUVFCSFVuQl9XbTNMakdkdk1wYmFyY1J4akJQUUFMZ1lfOGhaSS15NURfUWZ2bE9aSVpqRmhYWFFZbEZIMkhDS0lNeXFOV3JwRkRoNkNXYlVOblN0Qy1vVmhjcHNyR0cwb3owZDdQbWZaY1c3SDZOV3VsS1FnZzZybWdFYUZQX3EtMzZ1Zi1JdzJIZ2lrN0xCTExYY0RWel9Tdw?oc=5",
+   "norm": "wheat corn rise soy climbs as dollar eases and crude oil surges",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher global grain and soy prices can increase raw material costs for food makers.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Wheat, corn rise; soy climbs as dollar eases and crude oil surges - TradingView",
+   "topic": "Global Commodity Prices",
+   "ts": "2026-12-17T19:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0b67bb0b2a7636d9",
+   "impact": 5,
+   "line": "Rising crude oil prices and a weaker dollar caused agricultural commodities to bounce back.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHQ1X3BMSTZNMmI0RVVuVENoZzJTMVVBakViX0tveVdiUEdfRHRRU0kxSTI0OWdVRUJjV1pLMHZPUkRqVTM3MUpBN1UzQTZ0cU5LRmVnZ3hyajJvaG1FbVlGTFVybzRwWWNtTm1XZTNWam9vUUZBRmFBUzVOc0hKV1RjV3BtSDR4?oc=5",
+   "norm": "surging crude oil weaker dollar fuel ag commodity rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Surging crude oil prices support energy sector momentum.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Rebounding agricultural commodity costs can increase raw material expenses for food companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Ag Bull Trading"
+   ],
+   "title": "Surging Crude Oil, Weaker Dollar Fuel Ag Commodity Rebound - Ag Bull Trading",
+   "topic": "Crude oil rebound",
+   "ts": "2026-12-17T21:06:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c6c9cff935989317",
+   "impact": 4,
+   "line": "Arthur Hayes predicts stock market pain before a central bank policy change and crypto bull run.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW55ZmJUN3lzN3R5cHFBdUdTcTZlRG5lWW5SaklPS2ZmbzRqd2NCdW5OUThkOFRIdUtCeVk4YmJhVnZ4cktXNjlLcGxpUV9CamM3bnZLWHVnempWRVFmSDBJZTJIT1lBUFJEb0p6SVdVRGh1N2tOV0N2UTh1ZVcxYjI2QXdEbTkyaHdvQ3BxN1JXd0RTWUN3SUNreEl3U3RZS1JxNnlyWDVSUFQ4T3JpUEdmQUI5bUFvUWFObFpuTU5hUXUtam1iSExNWFBOVTFubUticTR5bFZIdnZpMDM1b0MwaGotZXVOWnc?oc=5",
+   "norm": "arthur hayes predicts major equity market pain before a federal reserve pivot and bitcoin crypto bull run",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Crowdfund Insider"
+   ],
+   "title": "Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run - Crowdfund Insider",
+   "topic": "Crypto market prediction",
+   "ts": "2026-12-17T17:39:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10587,6 +10597,7 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9fda320bfaef7980": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
@@ -10964,19 +10975,6 @@
   }
  ],
  "seen": [
-  "ed9b84721035bab0",
-  "863d862ad8880aba",
-  "c47a1cfe8daff45a",
-  "b89dae54fa008cd3",
-  "32248d3ebb365736",
-  "a520f11f7bbece05",
-  "088ad18d55fcb38a",
-  "51e9aabdc47b1bdf",
-  "b637b38d5c64e76a",
-  "d168c3637dd11ac5",
-  "fdd5785560409cd4",
-  "c38be0df7d551318",
-  "58cf9047d0483790",
   "df32c0dcbdf6afe9",
   "0435d715832758f1",
   "cc7b74a72821a941",
@@ -14963,6 +14961,19 @@
   "47ad78dd73ccb5d5",
   "ec7ed121faf95c64",
   "41e432f92f606af3",
-  "e7341da8f20e245f"
+  "e7341da8f20e245f",
+  "43e0f728d86955a7",
+  "eb13d6ff13c53969",
+  "caef5469b67f2c0e",
+  "a4147d64d3f57871",
+  "8aea7b5545d205ff",
+  "faf67043b386b79f",
+  "571c76af67e98a57",
+  "dffd072e8d2274bf",
+  "507c2be74aa31b1f",
+  "ecc1ed2732cf581b",
+  "bd7caeecfdaa423a",
+  "0b67bb0b2a7636d9",
+  "c6c9cff935989317"
  ]
 }
