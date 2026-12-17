@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "05de7dd2642db23b",
-   "impact": 6,
-   "line": "The US Federal Reserve raised its benchmark interest rate to a range of 4% to 4.25% following a December hike.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFMxaHhTU0xyWVVtOUlnNG53SG85VXNLajJHOWFYdmxfUlVRRzk4MTJ2eTNTdnVDM1ZLYjl6djVwcmlqOXNwOGdiU0k?oc=5",
-   "norm": "federal reserve interest rates now at 4 4 25 after the december hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global interest rate shifts can influence borrowing costs and foreign capital flows for financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Norada Real Estate Investments"
-   ],
-   "title": "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-14T19:23:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2NLWmdDdjhFUDhfRmJLQy1fSEFJUVB5dkZEZG5DbDJyMlZjNFN0TmNMb240WGM4ZEtTQzYzM0hsQkxIWnBzTUZ1VlMwMC1QSXY4QnhaUHN5WGJ6OTNzaERhTkp6SldNX01mTWNQVzZiSUVqYmlHVW1OMHBHVkpva2lyZFlDU2d2MHBia1NXT0FzVzdwS0piUU53MEdzcnRCdzFlYko4TmpxQXhwaExKY2ZvbU14a3BUUmJ0R1Y3VFExTlhfVzlGWmRBd01YcjlaZEpkaFhZTWRHZTRR0gHiAUFVX3lxTE5PbGNNekJzYlI4TFZPWWpCV3VWUExKQ0VkeG5fOG92eDlVeXJSeDhKMFc4TFBTMGFjTUpIR3ZBYmh2X2xQNnhSN0pId0duRTVkNmFyNGVCRnlWVU1ydW5FdHBKeDJvTW5vdDRqSGxCYU9FU0Fyb0x1aE5MaUt3OVNKZW9tVnY5TGFMeXdsS1Q1SGpXcUVENmZYOFhHQkpIMEp5T0gtb3B3YS1Ha1MzYTBEU0JTWUZKeHg5OG1YNXNQdllSbWUzRFBULXNVY2g5SEtaSjI1d3otNXE1Xzl3ODBmZUE?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (News18)",
+   "title": "The Reserve Bank of India is set to announce its December 2026 meeting outcome on the repo rate.",
+   "ts": "2026-12-17T02:45:52.724432+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets closely watch the central bank's rate decisions because they directly influence borrowing costs, corporate investments, and banking sector profitability."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10125,6 +10110,32 @@
    "ts": "2026-12-17T02:15:47+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "184125f0bc1e87d1",
+   "impact": 5,
+   "line": "The Reserve Bank of India is set to announce its December 2026 meeting outcome on the repo rate.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2NLWmdDdjhFUDhfRmJLQy1fSEFJUVB5dkZEZG5DbDJyMlZjNFN0TmNMb240WGM4ZEtTQzYzM0hsQkxIWnBzTUZ1VlMwMC1QSXY4QnhaUHN5WGJ6OTNzaERhTkp6SldNX01mTWNQVzZiSUVqYmlHVW1OMHBHVkpva2lyZFlDU2d2MHBia1NXT0FzVzdwS0piUU53MEdzcnRCdzFlYko4TmpxQXhwaExKY2ZvbU14a3BUUmJ0R1Y3VFExTlhfVzlGWmRBd01YcjlaZEpkaFhZTWRHZTRR0gHiAUFVX3lxTE5PbGNNekJzYlI4TFZPWWpCV3VWUExKQ0VkeG5fOG92eDlVeXJSeDhKMFc4TFBTMGFjTUpIR3ZBYmh2X2xQNnhSN0pId0duRTVkNmFyNGVCRnlWVU1ydW5FdHBKeDJvTW5vdDRqSGxCYU9FU0Fyb0x1aE5MaUt3OVNKZW9tVnY5TGFMeXdsS1Q1SGpXcUVENmZYOFhHQkpIMEp5T0gtb3B3YS1Ha1MzYTBEU0JTWUZKeHg5OG1YNXNQdllSbWUzRFBULXNVY2g5SEtaSjI1d3otNXE1Xzl3ODBmZUE?oc=5",
+   "norm": "rbi mpc december 2026 meeting outcome when and where to watch repo rate decision live",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate decisions directly impact bank lending rates and profit margins.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "News18"
+   ],
+   "title": "RBI MPC December 2026 Meeting Outcome: When And Where To Watch Repo Rate Decision LIVE - News18",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-16T23:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10132,7 +10143,7 @@
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T02:31:08.017073+00:00",
- "last_risk_check": "2026-12-17T01:31:10.510205+00:00",
+ "last_risk_check": "2026-12-17T02:45:52.724432+00:00",
  "last_wrap": "2026-12-16",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10461,23 +10472,13 @@
   {
    "score": 52,
    "ts": "2026-12-17T02:01:18.730534+00:00"
+  },
+  {
+   "score": 49,
+   "ts": "2026-12-17T02:45:52.724432+00:00"
   }
  ],
  "seen": [
-  "a6a8a144959513e5",
-  "5bac20e609b81fae",
-  "3410f8d61efca582",
-  "dc9a0cedbd74fe2a",
-  "5c1bc474ac525c8f",
-  "98136d0f83558eb7",
-  "8ae1364553a16453",
-  "906ad6cd03b8bbf1",
-  "45d4e35ddd3019b8",
-  "6f05de37ae20685b",
-  "97ddc0af404905a9",
-  "571ab5fcd2f252b7",
-  "97b54dcfa23696a8",
-  "39370011fcdf59cb",
   "8963da621a09d13a",
   "e476512dedc80567",
   "d1da2cdfaaa646d2",
@@ -14463,6 +14464,20 @@
   "470e9165b21c86a5",
   "13b0be0ef8060d57",
   "f8e851b0bc081037",
-  "a4158996517b80fc"
+  "a4158996517b80fc",
+  "1bd2547e02013b12",
+  "8d8b9dd09f7ffbe6",
+  "93898de0f08a1090",
+  "648a4d01a20574d0",
+  "572d726d4b8fb97b",
+  "fe68a73b55ac9420",
+  "d906532bbd6e1fcf",
+  "33bb91bfdbf279c8",
+  "4e9b47e1e14fe4e6",
+  "1e5acae03572d6d0",
+  "6f9f0b7de1ed6fc3",
+  "2a624c88e2c94ebb",
+  "184125f0bc1e87d1",
+  "3ca1fc910684ebba"
  ]
 }
