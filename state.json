@@ -99,61 +99,19 @@
    "ts": "2026-12-17T17:01:32.426986+00:00",
    "verdict": "mixed",
    "why": "Markets care because changing interest rates and oil prices affect corporate profits and the wider economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHBvT2x4amVma0NCRU1HOFRuQlI5ZDNaelFxeG9jSkY3RHlqSVpVbk5mUDRCYmo5R20zUWZyNm1UeHYtRUJPSE8zMWV4MU91cXEzTzRBd0FKQ0szWXlSajczdFFsQjRIYXQ2aHhxXzdaQmdyV3RpRzNweU4zU05NdjR2U3Z1U0hwaVUtTFVkMlFFU0hKaEE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (energynews.pro)",
+   "title": "Crude oil prices crossed 87 dollars after fresh attacks near a key shipping route in the Middle East.",
+   "ts": "2026-12-17T17:45:53.881240+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so higher crude prices increase import costs and pressure the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "fa8109e77dd25019",
-   "impact": 3,
-   "line": "The Bank of Korea is facing internal disagreement over raising interest rates due to a semiconductor boom.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEpvZHdHeDBpay1GYnZXTzd1ckFnZ0lsYjlmajB6dXBUQ3FzTTZyaGdWUjVQVjUwdXVTMTdQMWRtZUg0TURYM2JTQklEcjEycjAzZDhjbEZHb096cnJvTlJZQ2hrcDVQRXo4MC1rRU83bmVfdXpmMmlkRWdtdExlYXBpbUltY1JQWnJlZkV3?oc=5",
-   "norm": "bank of korea rate hike faces internal dissent over semiconductor boom",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Semiconductor trends affect global technology supply chains.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "조선일보"
-   ],
-   "title": "Bank of Korea Rate Hike Faces Internal Dissent Over Semiconductor Boom - 조선일보",
-   "topic": "Bank of Korea rates",
-   "ts": "2026-12-15T08:02:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "da4b4ae72a3fe0e8",
-   "impact": 5,
-   "line": "Global oil prices stay steady around $85 per barrel as the market worries about a potential oil surplus in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDloRFNYZl9LUG9kbWY5dGk2ZXVDM0tXNVB1ZG9YNmY0eDJGUEVQUm44M1NkalJDbUlDT25jcl9DdlhJOXNlTkEtbENKYUNSdEhEU25ONjY2OE1nOHNDU3k2MkEwVXp4dlZDRkpsR2Q4c1hCX19LU1RKckNCQlM3YWVsRTdvXzdvaGxISg?oc=5",
-   "norm": "oil prices hold near 85 amid 2027 surplus concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady oil prices near $85 affect profit margins for oil companies differently depending on production costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "grafa.com"
-   ],
-   "title": "Oil prices hold near $85 amid 2027 surplus concerns - grafa.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-15T08:54:56+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10401,6 +10359,58 @@
    "ts": "2026-12-17T17:12:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7f9073473be976c6",
+   "impact": 7,
+   "line": "Crude oil prices crossed 87 dollars after fresh attacks near a key shipping route in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHBvT2x4amVma0NCRU1HOFRuQlI5ZDNaelFxeG9jSkY3RHlqSVpVbk5mUDRCYmo5R20zUWZyNm1UeHYtRUJPSE8zMWV4MU91cXEzTzRBd0FKQ0szWXlSajczdFFsQjRIYXQ2aHhxXzdaQmdyV3RpRzNweU4zU05NdjR2U3Z1U0hwaVUtTFVkMlFFU0hKaEE?oc=5",
+   "norm": "brent tops 87 dollars after fresh attacks around strait of hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for domestic oil explorers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "energynews.pro"
+   ],
+   "title": "Brent tops 87 dollars after fresh attacks around Strait of Hormuz - energynews.pro",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T13:31:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "76809d437ef66bf3",
+   "impact": 3,
+   "line": "The article discusses how Brent crude oil nearing USD 87.45 could affect United States Oil Fund investors.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcG1uRnZDeTBQYWdQNkc1bEFGdnBwSnpleUZ1eUNUM3Z6OFNzTXF4M25QYlhiM2FWcE1KUEU5dGc4b0laMU5JWW85Qmd5aENoZ2I5amVmNHVFYld0X3R2cTk3VWgwV2lzS1ROWjN0WHVVbExDYThfTGNMZjY0M21vR1huTG9WYUlTaUR2TFYwdEYzV1VfYWVheF9LQnAzZm9MdFFYcmhfelI5ZHNIMTBhZlp5S09fTFU?oc=5",
+   "norm": "how could brent near usd 87 45 affect united states oil fund nysearca uso investors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy sector investments.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Kalkine"
+   ],
+   "title": "How Could Brent Near USD 87.45 Affect United States Oil Fund (NYSEARCA:USO) Investors? - Kalkine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T16:08:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10408,7 +10418,7 @@
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
- "last_risk_check": "2026-12-17T16:31:13.798434+00:00",
+ "last_risk_check": "2026-12-17T17:45:53.881240+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10419,13 +10429,10 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "62022f394e4d0c05": 1,
   "63121390eab5080e": 1,
   "69eaa6d502530db7": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "76809d437ef66bf3": 1,
-  "7f9073473be976c6": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10799,20 +10806,13 @@
   {
    "score": 43,
    "ts": "2026-12-17T16:31:13.798434+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-17T17:45:53.881240+00:00"
   }
  ],
  "seen": [
-  "1c29eac6ae9f6a46",
-  "3b9d8ece33be3568",
-  "68e2194e17184bb2",
-  "e990efff541a2438",
-  "7913551ac4f96296",
-  "f399d573a04d2d06",
-  "496dc78e666e4ee4",
-  "4e03ebec167c194b",
-  "edc313be337de468",
-  "7dd7165ea9127679",
-  "3f927ac8601359fd",
   "48ca0c8160c8a924",
   "546b15b169960b96",
   "9eb87e1fcde193d7",
@@ -14801,6 +14801,17 @@
   "0f58ccbd9c2adcad",
   "6ebbfb485ef688c0",
   "00f3706bfc2ff933",
-  "acf6291469eb1362"
+  "acf6291469eb1362",
+  "28b41e4c6faff7a8",
+  "0d8dea7f57b0cebb",
+  "29925e0eac03d3cb",
+  "9135f9ec1b9a6088",
+  "8a1495c59b166fda",
+  "c3f67a1b39c4e907",
+  "7f9073473be976c6",
+  "76809d437ef66bf3",
+  "fbc1ca23dc45c6a1",
+  "d073043f0ba1cf3b",
+  "62022f394e4d0c05"
  ]
 }
