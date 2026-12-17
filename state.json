@@ -344,59 +344,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "0ad988482463cf89",
-   "impact": 5,
-   "line": "A US Federal Reserve rate hike tightens rural credit availability.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWhlaTJJVHpUOWtSVkg3TFl6azBsLWlfRVZ6dUlvd2lCXzB3WmtWWDFNSVRYbXpjYXExdW9tbXZXa1ZoaGh6SVFrcTd6UVdVbTRZekNqRE9XWDBUT2FiY0FmRFFzUGdlMlgwR1F0VzV6VXNjZm9zT2pBcThvaVlUYWxBWQ?oc=5",
-   "norm": "federal reserve rate hike tightens rural credit outlook rfd tv",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher interest rates tighten credit availability and raise borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "RFD-TV"
-   ],
-   "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
-   "topic": "Federal Reserve rate",
-   "ts": "2026-12-14T17:08:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "8f437a68e6ad778b",
-   "impact": 5,
-   "line": "Deutsche Bank expects the US central bank to raise interest rates in January and March.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnQwaVF6U0dPaEtydWdaUXlxcnA3dmI2UGVRekY4ejVpVXRYM0V3T3ByRGxhak42aUVkOGZxRDh5bVFGNDQtSWhjS0hXY1ZPT2FyS1JMajBraXBLT0EwX1NJek95MkpkSjRRaFVHUkVLR0Q4SFlmX2NoZDM2QjFvUEVRS3BXbXk0UXJYUE5sWGY2U1BzWFo2YWxSTGxpWVlWMDJ6RDBDenIzMGpTekhNOF84RDZubzJ3U09lVHhOOHltanJ4aFR0MnNHYVFBQQ?oc=5",
-   "norm": "january and march deutsche bank expects federal reserve rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten financial conditions everywhere.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "www.tmgm.com",
-    "FXStreet"
-   ],
-   "title": "January and March: Deutsche Bank expects Federal Reserve rate hikes - www.tmgm.com",
-   "topic": "US interest rates",
-   "ts": "2026-12-14T18:13:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "c3d46d70f47dae94",
    "impact": 5,
@@ -10480,6 +10427,58 @@
    "ts": "2026-12-17T00:00:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "51a23822c2b2b176",
+   "impact": 3,
+   "line": "Hyperliquid crude oil futures recorded $4.15 billion in monthly volume during 2026.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS2pqV0JfaXZPVmFmSGs0QkxxNkxweXF6a1RtX3RKLUExcUZZb285WkFtYU9XRUZZX3lUZXFrQ3ktMWt4bDJKYUViT2tlMkpHS0VRX3NvTjJ2X0p6NXktMW43QUtkTFdlOGZ2X0NST2t3TzRQWVpNd3psYU9mVjJTYjNTT3p6c3MwSnhUY3ZEUlpnWkZNUGxzRGh2T0wwUFNaLWQxWVgwMkpkZjJGN1hhLVlB?oc=5",
+   "norm": "hyperliquid crude oil futures record 4 15 billion monthly volume in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tracking oil futures trading volumes on digital platforms.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "OneBullEx"
+   ],
+   "title": "Hyperliquid Crude Oil Futures Record $4.15 Billion Monthly Volume In 2026 - OneBullEx",
+   "topic": "Crude oil futures",
+   "ts": "2026-12-16T21:33:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "238737435ac78110",
+   "impact": 4,
+   "line": "India signed a quiet technology agreement in Miami.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnhGaGo0MTNvMGFHWXY5c0k2bkZieTBDdkpkc2ktbE5LV055cW1fRXR1M3d0S2lGUnZoMWk4TFZ2SXV6Tm9NOGh5dE5FbnZjam5wcGF2MTZYdG03RER0R1BRQW91WHZ2Ti1McEc4LWpmOGNtVEt3aE1CTFBEM1hCMmpQTWRrNENSX0dsdlM0U1VQT3lVMnNodzUwMENpR2dvYnRHaWlGOE1QeUJzUjREVWU3TzMzQU9CcU82TFVQb0NHZ0ZzMjVSSA?oc=5",
+   "norm": "india s quiet tech pact in miami could outlast today s tariff drama the business guardian newspaper",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Tech pacts support software and technology cooperation.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Magzter"
+   ],
+   "title": "India’s quiet tech pact in Miami could outlast today’s tariff drama | The Business Guardian - newspaper - Magzter",
+   "topic": "India tech pact",
+   "ts": "2026-12-16T22:34:45+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10487,14 +10486,13 @@
  "initialized": true,
  "last_brief": "2026-12-16",
  "last_digest": "2026-12-16T14:45:48.816077+00:00",
- "last_risk_check": "2026-12-16T17:45:49.230384+00:00",
+ "last_risk_check": "2026-12-17T00:31:05.305796+00:00",
  "last_wrap": "2026-12-16",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "238737435ac78110": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10805,20 +10803,13 @@
   {
    "score": 52,
    "ts": "2026-12-16T17:45:49.230384+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-17T00:31:05.305796+00:00"
   }
  ],
  "seen": [
-  "cf73d4819209344a",
-  "843e625f5b8a7911",
-  "9020cc62988183f7",
-  "e7de2ff455d545ea",
-  "d885b43ca278f881",
-  "35d44b284c90cb83",
-  "c7265a95494cb2d3",
-  "6a37f99d32007b01",
-  "03fb49087ecfcb75",
-  "f5639f7acb21b738",
-  "68b965814bc9bfbb",
   "ac143057483a141d",
   "ba8803eb89ef5a22",
   "a601e9c06de75bf1",
@@ -14807,6 +14798,17 @@
   "c30fe1cf39c4b9a5",
   "ad7523e7ca3edc86",
   "62f6f7511b93c4ac",
-  "831ecac87b0842c8"
+  "831ecac87b0842c8",
+  "e2e4b795d0708b4c",
+  "2a45c3ef005f8be7",
+  "33dc46b622016a1a",
+  "3177c1f131985728",
+  "0ecf1e208a442e14",
+  "d0d3beecd0f05203",
+  "eb4779586e0af438",
+  "51a23822c2b2b176",
+  "630d510101c4556b",
+  "ea5e37358ad5b4b6",
+  "238737435ac78110"
  ]
 }
