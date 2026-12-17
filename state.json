@@ -109,56 +109,19 @@
    "ts": "2026-12-17T13:15:52.999574+00:00",
    "verdict": "mixed",
    "why": "Markets care because unexpected extra costs like carbon charges can hurt company profits on large international trade volumes."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Bloomberg.com)",
+   "title": "A US central bank official stated that more interest rate increases will likely be needed in 2027.",
+   "ts": "2026-12-17T13:31:09.882687+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US interest rates can pull foreign money out of Indian financial markets and weaken the Indian rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a555b2802c1d1af4",
-   "impact": 5,
-   "line": "Crude oil prices stay close to a four-month low level.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bGRCR1ZZeVFnWER0b3ZEeVJCTzBidlp1MWs5R09NeGRpSFFqTWJGdG13eUNqSlFxVThWWFk3OWNPRm5Najhoc2Z3TW9uY0dRTDN6MzgydHRIUlR6QlRXUlBGZVFIbEs4cXdQdHFnYjRQdUJIdEE?oc=5",
-   "norm": "brent holds near four month low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices generally reduce revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Oil & Gas Middle East"
-   ],
-   "title": "Brent holds near four-month low - Oil & Gas Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T07:17:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "64cc1cd5d8d74eec",
-   "impact": 4,
-   "line": "US government bond returns moved in mixed directions as investors worried about a possible economic downturn.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-   "norm": "u s treasury yields trade mixed investors wary of recession signals",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "WSJ",
-    "marketscreener.com"
-   ],
-   "title": "U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals - WSJ",
-   "topic": "US bond yields",
-   "ts": "2026-12-15T07:42:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10366,6 +10329,58 @@
    "ts": "2026-12-17T11:32:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "dd35db90f613152e",
+   "impact": 3,
+   "line": "The RBI Governor met with small business owners and bank officials in Shillong to discuss easier loans.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+   "norm": "governor s interaction with msmes and banks",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Focus on improving credit delivery to small businesses may influence lending targets and procedures.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Governor’s Interaction with MSMEs and Banks",
+   "topic": "MSME credit delivery",
+   "ts": "2026-12-17T13:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "258f7a2c8b4ef17a",
+   "impact": 5,
+   "line": "A US central bank official stated that more interest rate increases will likely be needed in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
+   "norm": "fed s hammack says a few more rate hikes needed in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten liquidity and increase borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027 - Bloomberg.com",
+   "topic": "US interest rates",
+   "ts": "2026-12-17T12:48:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10384,13 +10399,16 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "62022f394e4d0c05": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "aa853cbd8d805e46": 1,
   "ac649e20e7f13197": 2,
+  "acf6291469eb1362": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10749,19 +10767,6 @@
   }
  ],
  "seen": [
-  "33bd9458dc9e847b",
-  "d8b77f509e7e4683",
-  "92221f7aa0c47a91",
-  "b6f2ac87349d25d6",
-  "1f413110a6efa9c5",
-  "9cb1ce53489d5036",
-  "e7d48b571d2b1136",
-  "74fccbe28fdc8337",
-  "660598ea2b1def1f",
-  "d98a23ec6ba245c1",
-  "4d9708e0ebd47661",
-  "45f3133e52cc3e70",
-  "c0a178310900f1c0",
   "a76da53b19855341",
   "582caf6ea4e82bd8",
   "58fc95ca535a375a",
@@ -14748,6 +14753,19 @@
   "7de1802036dbb2df",
   "4f440427c25b9236",
   "b42807d9d21fd9ce",
-  "62ef89c0506ab192"
+  "62ef89c0506ab192",
+  "a522c2e5758092c8",
+  "e4043bc44bfa2619",
+  "f9e1e563585e121d",
+  "a868dc45766f8019",
+  "60f4bbd74c7a8167",
+  "ffdeb9b49c92473b",
+  "d0fa8b9d821d6baa",
+  "699ebdfb3bc5f083",
+  "042f94be8cb4ab44",
+  "e6685eb31c501f69",
+  "dd35db90f613152e",
+  "258f7a2c8b4ef17a",
+  "391d87474f3adfdf"
  ]
 }
