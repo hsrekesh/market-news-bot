@@ -9,49 +9,29 @@
    "ts": "2026-12-17T12:01:23.925265+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in crude oil prices and global yields affect inflation and investment flows. Higher oil prices can increase costs for importing nations."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkE2NHNYSVY0NWNYYlNVRmdwTDJsNlpDLVdUQTI4N1Z4MkVpTUMwNk5yX2hLVklhNFczMkEtbG1xOXVsWUhrUUh4RWlrdUE3TzFIRmFNd3NYNndrbkpSS1J0dXFMZGR1aC1TRDdYdVc5S2N0cVZ5X01QNUx4Sk1zbjhhX2FyZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Yahoo Finance UK)",
+   "title": "Brent crude oil prices are nearing $88 per barrel due to Gulf shipping problems and lower US stockpiles.",
+   "ts": "2026-12-17T12:15:50.681209+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, putting pressure on inflation and the currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tX3lUR0JMb3VMNUI3cFNodHhPSDZDUkhiR0E0bU9tb3hzUlA3dTFNN0RmWmlnRHQ4c0xodld4NTMtclc4d095R3g1M0EyVVpIQjJldFpiUk11dGpYaWczSVpMUU5VUm9jQnlzY1RFRFhvUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "The US central bank raised its interest rates, affecting gold prices and global markets.",
+   "ts": "2026-12-17T12:15:50.681209+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates can influence foreign investments in India and alter gold prices worldwide. Global financial markets watch these moves closely to understand where money will flow next."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8a777405f49d386a",
-   "impact": 5,
-   "line": "An explanation of the terms, tariffs, timeline, and implementation of the India-US trade deal was published.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZi1ZLUt2YVk1QVRjUkFaWDdJazNFSDdIWWt2blNUT0RMU2YxM09pU0t2TzJWZUhiNWQ0bVFkZVpHdUV2Z0lxRk9SUUdQcVREV3lxam1aWEtuRjF4TWZxZkwyWTAySm1LSUpvbzNSbFZpaUc0RGxZR2dLZUtrZWdPb0NyVDlSd0N2UFlZOGtGczlham5jSHhtc0taNHJ3ellBSGRsWG94bVBsZkVEd2w1WFN3VTlKRE1fN1ZoNXhYcV9zSHlyak82cHpSTkVHd2tnX2JOSg?oc=5",
-   "norm": "india us trade deal explained terms tariffs timeline and implementation",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "India-US trade deal explained: Terms, tariffs, timeline, and implementation - Business Standard",
-   "topic": "India US trade",
-   "ts": "2026-12-15T02:02:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "b489128fd88ffefd",
-   "impact": 6,
-   "line": "India and the US reached a major trade deal involving a 17% tariff and protected exports.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaGJFVVI4T1BrWVBQQnJjQWduMjAwNExPY1FzZjhpTVNoa1M1bHF4RlhLaEljRmNsQTFGNkYwM3JDWTNsRUoyd09VcWplTFNPUzAyM1dLb0dtdGJHV1BfQkdEcjg5dzczaHRudEUyaG92S3BZaklFa21FSjBESjN2R2V1VlF0bTltclBOWVFiUkZHeURuOUtCSEVtbzQzRmhHSUJBdE1hdHMwVFQzS3pMcWY5Z3dGV3hjakNwX0Z1Vi1wSGxwZDVlenZkcDBYWnJLd2dxQndfZ1pvcldhN0lpck5EVWw4d19hcmc?oc=5",
-   "norm": "india us trade deal reaches substantial conclusion with 17 tariff and 16 billion exports spared extra duties",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "India-US Trade Deal Reaches Substantial Conclusion With 17% Tariff and $16 Billion Exports Spared Extra Duties - Kotak Neo",
-   "topic": "India US Trade",
-   "ts": "2026-12-15T03:37:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10246,10 +10226,61 @@
    "ts": "2026-12-17T11:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d77cda32c40de5f4",
+   "impact": 6,
+   "line": "Brent crude oil prices are nearing $88 per barrel due to Gulf shipping problems and lower US stockpiles.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkE2NHNYSVY0NWNYYlNVRmdwTDJsNlpDLVdUQTI4N1Z4MkVpTUMwNk5yX2hLVklhNFczMkEtbG1xOXVsWUhrUUh4RWlrdUE3TzFIRmFNd3NYNndrbkpSS1J0dXFMZGR1aC1TRDdYdVc5S2N0cVZ5X01QNUx4Sk1zbjhhX2FyZw?oc=5",
+   "norm": "brent crude approaches 88 as gulf shipping disruptions and falling us inventories support oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "title": "Brent Crude Approaches $88 as Gulf Shipping Disruptions and Falling US Inventories Support Oil Prices - Yahoo Finance UK",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T10:15:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d9ddce9ca4fb33d3",
+   "impact": 5,
+   "line": "The US central bank raised its interest rates, affecting gold prices and global markets.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tX3lUR0JMb3VMNUI3cFNodHhPSDZDUkhiR0E0bU9tb3hzUlA3dTFNN0RmWmlnRHQ4c0xodld4NTMtclc4d095R3g1M0EyVVpIQjJldFpiUk11dGpYaWczSVpMUU5VUm9jQnlzY1RFRFhvUQ?oc=5",
+   "norm": "us fed raises interest rates what it means for gold prices and global markets",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
+   "topic": "US interest rates",
+   "ts": "2026-12-17T09:18:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T11:45:47.418507+00:00",
@@ -10625,34 +10656,6 @@
   }
  ],
  "seen": [
-  "ee4c22288d528029",
-  "afa7c179911e195c",
-  "0fceba5483376f70",
-  "01df74ae423003c3",
-  "c0e79ebbf6f9b859",
-  "ce377371ad0acdb3",
-  "dd15cbb30bdab5b9",
-  "403f08b5a49998de",
-  "54f977aa3b886d9e",
-  "e5c2288dab208045",
-  "b42c8d15704424c2",
-  "b14d6896a7cda40f",
-  "888483943aeacbcb",
-  "8e010b29221b0bf8",
-  "6221a0b67d93e406",
-  "0dd6836c54c4ce33",
-  "d675a186d5b525ed",
-  "eec2311f5d5779ba",
-  "a901041e7ec2f081",
-  "b4c95513fad7b887",
-  "e6af989e6e42d647",
-  "815a9f5e375c709f",
-  "98404a5a36945416",
-  "e66e2c84244d88c4",
-  "8c3c3e4eb47274be",
-  "5a6a61e27ac047c3",
-  "586ebe1233fb9c17",
-  "9157c18930549698",
   "bab73f840e50ff40",
   "766bd10993795abc",
   "d6a049ad5853911c",
@@ -14624,6 +14627,34 @@
   "b362d73264975a81",
   "36211a12164a4eff",
   "910bcb522e549d39",
-  "f3ad05e1571d09dc"
+  "f3ad05e1571d09dc",
+  "3e5e6cf3e5425e1e",
+  "c88d7dd1d2a033e9",
+  "f54d54760cbae1b8",
+  "94bfc132adf6f67f",
+  "d9985d3640767a4c",
+  "e39450a8074df2a7",
+  "9b6a67ff7b6f9446",
+  "587ad64c7a709b72",
+  "a3e10595cbb95a1a",
+  "5f994150fca276f4",
+  "190a2341479499ca",
+  "d04be1b62979c6e8",
+  "12f26435cdad5276",
+  "39f4cc9d4cffba55",
+  "5af29eefbc393405",
+  "4ac82b1ade810c75",
+  "64a9c6a5056dff50",
+  "aeeaf6941e83ffe0",
+  "bd50d94f2ba719f0",
+  "35b0fc4026d2fc39",
+  "06ea5ae9d3afd9cc",
+  "024d511d4ffd7f72",
+  "79c4f8e83e614137",
+  "d4803c6c060eeb6d",
+  "d77cda32c40de5f4",
+  "5b2945e8877f0576",
+  "3e2d300a4f26ab18",
+  "d9ddce9ca4fb33d3"
  ]
 }
