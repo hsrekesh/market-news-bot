@@ -279,60 +279,19 @@
    "ts": "2026-12-17T22:31:07.722933+00:00",
    "verdict": "positive",
    "why": "Markets care about trade announcements because changes in tariffs can affect the profits of companies doing business internationally."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVd6LWFnNGlycmpLNk5XRHpzOWhzM1FlVWJqS19KOUQ3aVBNQTd1S2xvT0thRkNkQlk4V0QxQ2NTb1dDZFRESkJoODV2WXNxU0hrOW5QYWtBdnN2ZU5LRjhMX182cVBadDk1Rjd5SGYyR0lKU2hHMkpsUFd4YWlzOWhDWWt2NDktTjFTRmFSTEdIY1JYdzhVMDRmWVZVS2g2NGNv0gGoAUFVX3lxTE9mTGx5c2NVVkpYZW00WkxQcERJTTV0RFJVRG0zQ1Bnd2dwbUo1NFVSTE5VcXVjNjFyWXFHcGZsOEhIQUlvY0hSQmQzZjZ2SGFxcDJxdk1tODJsS0UyRnM1aGZ3WV9VTXZRYmRrSFBlWlZ2aWxuOUFldU8yMjdnVUhsZUpQSnVrVlBUYTdTWFV4b29HYjlSUnU5Xy1vczFHUlJZUFk1UXczZQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Al Arabiya English)",
+   "title": "US leader Trump stated that India and Vietnam will receive tariff-free trade.",
+   "ts": "2026-12-17T23:15:43.877177+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade taxes can boost exports for Indian businesses. This can affect company earnings and overall economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "ae929f60c3fc31c3",
-   "impact": 5,
-   "line": "Three Indian jewellery stocks surged up to 16 percent following a tariff relief from an India-US trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1RSUHUyZ3AzZ01sbVhxNk12MEo5Z1Y2ZVJSMmR5OGl2amxBN1RvU3pSY19nOVdieUxjNnlBTjRScnVUNDJhMmdaVmM0Ulo5U1RfX2xtNGxxWW9MeTlSRGJOV0pOMlFZS1pROHRMS19MZ1I2VUwzNVlqVnlYS3BJcnE5NndrTG1wNEE4bXRNUUxyTUVTd2FLZ2V0V0phNlpORGUtaGlUUFk0Tmk0MzdPb0Vna3hPZmc?oc=5",
-   "norm": "india us trade deal these three jewellery stocks surge up to 16 on tariff relief cnbc tv18",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "LinkedIn"
-   ],
-   "title": "India-US trade deal: These three jewellery stocks surge up to 16% on tariff relief - CNBC TV18 - LinkedIn",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-15T10:52:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "077238eda47554f6",
-   "impact": 5,
-   "line": "India's residential housing market faces a test due to a 6 percent repo rate.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmJMUzNFQ3J6LTNFSGN6VURfbmpuQ0UtSjJlV3lmaFlrZnpvT1VvdktUZGRfY3pZQzFQVDlia0JDNlFGazBOUWFyUmtfU1FhLXg1dUJvRmNuX1A4ZG5SNWwtWjlMUzA4a1IxeDhGZFEwUmJjTWJScmRrZjNfcXlDNg?oc=5",
-   "norm": "india s residential housing market faces 6 repo rate test",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Housing market activity is tied to borrowing costs.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Interest rate changes impact home loan growth and margins.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Multibagg AI"
-   ],
-   "title": "India's Residential Housing Market Faces 6% Repo Rate Test - Multibagg AI",
-   "topic": "housing market repo rate",
-   "ts": "2026-12-15T11:04:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10596,15 +10555,56 @@
    "ts": "2026-12-17T22:28:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "77f3314f32179827",
+   "impact": 3,
+   "line": "The US is holding early talks to send crude oil to China for refining.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOHNNWmhFdXZsMHBqLTVMWnNuSi00WDFIUFhlMkdWbHQ5d3VBYUM2RE95bWNkX01YbVg3Q1MzR0swNkxUdGxpTGxjWGtiaTIwZHB5OC0tT0xEaEpMRnMwTXhTZ3FYeHFiTkE0MGMtajdNQjM4c0V6M0dfQ3NybVVfYjBoZHB6VzVQaWI3ejdOdWVFM0NjT3djR0N2Vl9VMFoxWWRyVkQxWnY3QQ?oc=5",
+   "norm": "us in early talks to send crude oil to china for refining energy secretary says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Potential changes in global oil refining and trade routes.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "US in early talks to send crude oil to China for refining, energy secretary says - PrimeXBT",
+   "topic": "US China oil",
+   "ts": "2026-12-17T21:02:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "a47a9b17cfcf1e0e",
+   "impact": 6,
+   "line": "US leader Trump stated that India and Vietnam will receive tariff-free trade.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVd6LWFnNGlycmpLNk5XRHpzOWhzM1FlVWJqS19KOUQ3aVBNQTd1S2xvT0thRkNkQlk4V0QxQ2NTb1dDZFRESkJoODV2WXNxU0hrOW5QYWtBdnN2ZU5LRjhMX182cVBadDk1Rjd5SGYyR0lKU2hHMkpsUFd4YWlzOWhDWWt2NDktTjFTRmFSTEdIY1JYdzhVMDRmWVZVS2g2NGNv0gGoAUFVX3lxTE9mTGx5c2NVVkpYZW00WkxQcERJTTV0RFJVRG0zQ1Bnd2dwbUo1NFVSTE5VcXVjNjFyWXFHcGZsOEhIQUlvY0hSQmQzZjZ2SGFxcDJxdk1tODJsS0UyRnM1aGZ3WV9VTXZRYmRrSFBlWlZ2aWxuOUFldU8yMjdnVUhsZUpQSnVrVlBUYTdTWFV4b29HYjlSUnU5Xy1vczFHUlJZUFk1UXczZQ?oc=5",
+   "norm": "trump says india vietnam to get tariff free trade",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "Al Arabiya English"
+   ],
+   "title": "Trump Says India, Vietnam to Get Tariff-Free Trade - Al Arabiya English",
+   "topic": "Tariff-free trade",
+   "ts": "2026-12-17T22:42:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -11001,12 +11001,6 @@
   }
  ],
  "seen": [
-  "877b01dd9cc227a1",
-  "867251ec3b698921",
-  "b123700e75ccab68",
-  "a555b2802c1d1af4",
-  "94f0e10a2e11cc4e",
-  "74f53113d28491ea",
   "9c0f1e882f6818fc",
   "4b0db815da1706a7",
   "813aa22b3f856085",
@@ -15000,6 +14994,12 @@
   "578e2dd110f6a83c",
   "32d2822392083901",
   "64ac310080927bdf",
-  "a145692d0c4be3b0"
+  "a145692d0c4be3b0",
+  "ef68b2044294696f",
+  "1d006f0ef094dd57",
+  "af72f0c170fbf1c6",
+  "3e50c6ab8d7c2596",
+  "77f3314f32179827",
+  "a47a9b17cfcf1e0e"
  ]
 }
