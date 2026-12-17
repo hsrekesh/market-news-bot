@@ -49,101 +49,39 @@
    "ts": "2026-12-17T16:45:49.539183+00:00",
    "verdict": "mixed",
    "why": "Crude oil prices affect the cost of importing energy into India, which can influence inflation and the value of the rupee."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGIzOHE4NHBhS1N0OEgxeFhYQ0hEOXhtNVhDLU5zYWhiampVTDBVbVVGd1VxeXpqQmJmT2hsU3R6b0E2d09vSUxhXzQxZ29PWWtZRnFMU3FGQmFPbWk0RzVKUkJEODZSdlI3S25NT0Jtb3NxRXRHWlE5blV4RnFMY3VEQjVheXpHcTBZR3laNzM2LVY4TFZHb0dRVlg4cDc5bDFZMllPeV92RjVkUHN4VzlPUWhPb0RtSDF5eXY5SmwydE82TllBeUExTl9aMVR3ZHZmOWRzdkdIclgzanM1d0x3?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (www.marketscreener.com)",
+   "title": "Crude oil prices rose because attacks continued against ships in the Strait of Hormuz and Arabian Gulf.",
+   "ts": "2026-12-17T16:52:56.032681+00:00",
+   "verdict": "negative",
+   "why": "Markets care because trouble in key oil shipping routes can reduce oil supply and push up global prices. Higher oil prices create inflation worries for importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWhYcGowNjByOFBjazFvRjE0N2xOUjVGcmM2TnliYmF6VFZ6YldOdENDTFpSR1VxdmZzR2VPa0xJa0cxdTlIWkU4WUFWQWdubEFyRmpCcE5fWTM3U2xPcTFqZEJ0TUFfSlFOZl9hcVU1SVFlcDRaOG5zRmF1VU1ScVdRWXNmeXBzVGJ0YlNGYi1GSTZzcHhMZjctQlJrdnMyYjBDcVZ0cGZ2dDFOSU8wSw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Oil prices have risen because shipping risks in the Gulf are disrupting supply routes.",
+   "ts": "2026-12-17T16:52:56.032681+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase energy costs for countries that import most of their oil, impacting overall economic health."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVTBiaWJDNDVOWUxYOE4yd1NZd005N3ZXakIzb2ZxMURNSURRTW9YbFFsSER6M0tMQXJEVFlJRzhpekZQRV9JUDJvWHRDNUdVdm9fU0NsNy1sd09kRkxRamFWQmhuSVBBcGo2WGdBaS13bnd2M3c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Brent crude oil prices crossed 88 dollars as attacks on oil tankers in the Middle East widened.",
+   "ts": "2026-12-17T16:52:56.032681+00:00",
+   "verdict": "negative",
+   "why": "India imports the bulk of its crude oil requirements, meaning higher global prices increase import bills and pressure the domestic economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5e64611c1d9f614f",
-   "impact": 3,
-   "line": "Oil markets saw a flat trading session as forces of oversupply and supply risks balanced each other.",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3gzNTZCWUtCQnpubUpfSG1ubGM1U3hYTkJhVTg5QndLQm4xT3FFQmhhMmFSZ2ViaDFoZndyQUhYS2hjMnB1QWp0WnhRMHRZNkNvaDl1ZU1RUXZPa3Rza2VTaGVZSmJhX0VHMzNSWjF6OXpXUC1EUWU4Qm5rb1FjR0NIWmI0anJnakEtQ1Q0d3JQTEZIQWl6bHVvOXlPQV9HRjdJcUcySGRCVVhxSFIwMjgtMVFKSmFBTUxQNi1waENJZGRyYVJXZ2hkUnF3T1Z5MV9yaFNTVWxBQQ?oc=5",
-   "norm": "woodside energy asx wds how does a flat brent session reflect the tug of war between surplus and supply risk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Flat crude oil prices keep energy sector movements balanced between supply and demand factors.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "Woodside Energy (ASX:WDS): How Does a Flat Brent Session Reflect the Tug of War Between Surplus and Supply Risk? - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T07:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8ee3837c20eaaf03",
-   "impact": 5,
-   "line": "OPEC oil production increased as major producers boosted their output.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0pvcW9OYzFibHF5VG4xa3hGUnFlNjJsTkZiMHk2cGZlMmJPQzU0UUVPQ3lfamVOQlJhMEUxZU5CUUhBVXVsR0FjRWNPUjlXZ0NFOGIxZDRnZFVmTmIzWHAtbUM3R2ptMVlzY0x6d1lfcHhpc095NThManFNMXEzX25yU1hKUGJuQkpZ?oc=5",
-   "norm": "opec oil climbs as saudi arabia iraq kuwait boost output",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in OPEC oil output and prices affect oil companies and energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "MarketForces Africa"
-   ],
-   "title": "OPEC Oil Climbs As Saudi Arabia, Iraq, Kuwait Boost Output - MarketForces Africa",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T08:20:43+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f01ee30351369938",
-   "impact": 5,
-   "line": "An India-US trade deal is being discussed regarding taxes and market access.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVaNnNUV3YxMERRMTF2bDhNUGRRbnpiaHp6c0dIOVNhNE1sT3VhNGR3WGp2T3BSLURlckpwMnEwZVBWU2dVSlFxVEZXcS1mSEJkQV9XbU5UZ3hOVnJtcGlNVEtnOHkwTkVZVUlQWEJGbTVPR3BmNzNoTXVIVzI2SEs5Z2NaZ0tFbGl5a1JmaC1HZzlYUUpmYktGZkRSNTk4ekg2RjdZMkk5NHp2TzB4UtIBuAFBVV95cUxNU0hyWXVmRXRrb0w5WlRCX1hYVm1pUGtqbWJZa19qS0lXajFYU1BJdW5oZmhVVWF4c1lYemZNakM3aFBadjd3Q1FoWG9UNDBRa0VKUTBxQThpWV9XdU9LeHVuX2F2TzdVblhoWUd3eDRzWXQ1WWh4YW1UNHFXRkRVMmZieXdnQjZVRDRReDJMM2wxVV9qeTI1MC1HTzNyTVhCcHdJREpSNHBKUHRqMkNxX3NaWm9VaDFj?oc=5",
-   "norm": "explained how india us trade deal will change tariffs and market access",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "NDTV"
-   ],
-   "title": "Explained: How India-US Trade Deal Will Change Tariffs And Market Access - NDTV",
-   "topic": "India-US Trade Deal",
-   "ts": "2026-12-15T07:52:34+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "204f49b2eac66344",
-   "impact": 6,
-   "line": "India and the US have discussed a trade deal covering tariffs, farm protections, export opportunities, jobs, and investments.",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMnptUVJxSkxRV2U2T1l0aTFmNFlpYkktaTBfLVFFVGJGd0I3ckVCaXZtZmRpdks2aFVsM3BoX3JTaGdTS1FuUVh6ZHhfcGU0aE14bjJnNnU0RGhIQnpCMEQ2dFpGRmZzRE10aEZORlplRWNDa1VPaVBsRUwwWmJRVG1WbW1pQkFyT25oSnBmUDZzNmRLR0diVlFPZ2FadkFNUWhYYUR6RlN2N1RVOWlpeG5LZlBBcDNWY3lRRmF4T1BlNzJ3OEc0Ty1kY0xFc3JZbXE2RHhOR3U2SjFqbDNiNjV4a2s2Qnd1djFGak43Z253SU5qekh0S0tPM1RZZHA1eUw4d2dob1R3aVJaS1ppbFlSUE3SAZoCQVVfeXFMTmFmMmZZRkRMV3d2UWtZZkFrXzVkaVByX1ctSVhIN2lLWHhGZ1ZDOEtoNnpOY2FBNzQ0aGZ6T3dfSEZTX29JWmUydzFFTm9KaFBCM21XR3FFVzNiRGFIWHNTZ1liLVUxRFpfcFhHc2dOYkhiR3hjV0RjNjNlX2pCUENZTU1XbFhKcUxpOXg2b1h1Z0JqSWpOTi1Pb1o0WjFFcmprb1B1Q3dmUnJsbmF3cHV3TlQ1Q0QyN0JRaHVrSU1kd2llU3FaUTVwOHZuZkZybWFtVVE0S0RMMTVwYjV6NEhxdEpUUDlKc3J1NXJHOEFMNVF5Zll4dGJwWGtZZVVPZlZrdlR1NXJyem02QTJSMnZtdEg5T2RSQWR3?oc=5",
-   "norm": "india us trade deal 20 key takeaways on tariffs farm protections export opportunities jobs and investm",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "India-US trade deal: 20 key takeaways on tariffs, farm protections, export opportunities, jobs and investm - The Economic Times",
-   "topic": "India US trade deal",
-   "ts": "2026-12-15T05:36:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10318,6 +10256,115 @@
    "ts": "2026-12-17T13:07:38+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d34ea74b2f91a25d",
+   "impact": 6,
+   "line": "Crude oil prices rose because attacks continued against ships in the Strait of Hormuz and Arabian Gulf.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGIzOHE4NHBhS1N0OEgxeFhYQ0hEOXhtNVhDLU5zYWhiampVTDBVbVVGd1VxeXpqQmJmT2hsU3R6b0E2d09vSUxhXzQxZ29PWWtZRnFMU3FGQmFPbWk0RzVKUkJEODZSdlI3S25NT0Jtb3NxRXRHWlE5blV4RnFMY3VEQjVheXpHcTBZR3laNzM2LVY4TFZHb0dRVlg4cDc5bDFZMllPeV92RjVkUHN4VzlPUWhPb0RtSDF5eXY5SmwydE82TllBeUExTl9aMVR3ZHZmOWRzdkdIclgzanM1d0x3?oc=5",
+   "norm": "crude oil prices rally as attacks against tankers continue in the strait of hormuz arabian gulf",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher oil prices increase transport costs and can hurt vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T15:20:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9ec66a21e8fc15bd",
+   "impact": 5,
+   "line": "Oil prices have risen because shipping risks in the Gulf are disrupting supply routes.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWhYcGowNjByOFBjazFvRjE0N2xOUjVGcmM2TnliYmF6VFZ6YldOdENDTFpSR1VxdmZzR2VPa0xJa0cxdTlIWkU4WUFWQWdubEFyRmpCcE5fWTM3U2xPcTFqZEJ0TUFfSlFOZl9hcVU1SVFlcDRaOG5zRmF1VU1ScVdRWXNmeXBzVGJ0YlNGYi1GSTZzcHhMZjctQlJrdnMyYjBDcVZ0cGZ2dDFOSU8wSw?oc=5",
+   "norm": "oil prices rise as gulf shipping risks disrupt supply routes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil Prices Rise as Gulf Shipping Risks Disrupt Supply Routes - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T14:02:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "076f16517cd02aa7",
+   "impact": 3,
+   "line": "A crude oil leak has hit the Barmer fields for the third time this year.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQi1OMy1Vd2tNSWpObWNaVEV2STNOdGh6aG52V3RIZEdHci1seWVqcmZ1czhaQThoM2lUaHN5ZU9hY011S0Vwc3JadFk2TDN2SXZfT19xc1dUNGExdXdiOGRiU2x2eklWXzNyZDdiY2RkUzNJemFqOHVueVE3bmc3aGNNX2o0c25ybUZpUzJCMkZ2Q0tIY0tWajlxV1FOYVpsaHZvUjF3VzhQYkhzZVJoYks3ZDgxZGpRTVFXdF9na2fSAcYBQVVfeXFMTTVIaFZXZzFPb0FKN2FCbmwxVjN6QjA5eEkzNzE3bUhaUDduSkI2Q1pETEl0VjJZazQ2dGMxcU5SVGlrNmtRWFZRR0dIZGd5TVM0SWJQdEJVbGlfRXZmY2xJbF9sa09USlVZZzFxVlFXTlZOSUlUTjNFTkVvTk1TN0dBMVpmY1U5MHlRazdJMHJneHFidUstTjhFNnM2dUpIak43NXVOUzFZWmNtS0NzM2VHa3VXRFQ1UEdlZk9XUGxTVkRyQi1B?oc=5",
+   "norm": "third crude oil leak this year hits barmer fields",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Repeated oil leaks point to operational or safety issues at the fields.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Third crude oil leak this year hits Barmer fields - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T16:06:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e51945d5697b77fe",
+   "impact": 7,
+   "line": "Brent crude oil prices crossed 88 dollars as attacks on oil tankers in the Middle East widened.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVTBiaWJDNDVOWUxYOE4yd1NZd005N3ZXakIzb2ZxMURNSURRTW9YbFFsSER6M0tMQXJEVFlJRzhpekZQRV9JUDJvWHRDNUdVdm9fU0NsNy1sd09kRkxRamFWQmhuSVBBcGo2WGdBaS13bnd2M3c?oc=5",
+   "norm": "brent tops 88 as iran widens tanker attacks u s crude stocks shrink",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Brent Tops $88 as Iran Widens Tanker Attacks, U.S. Crude Stocks Shrink - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T16:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10329,7 +10376,6 @@
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
-  "076f16517cd02aa7": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10340,11 +10386,10 @@
   "62022f394e4d0c05": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
-  "712de57ca7c08788": 2,
+  "712de57ca7c08788": 3,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9ec66a21e8fc15bd": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "acf6291469eb1362": 1,
@@ -10719,16 +10764,6 @@
   }
  ],
  "seen": [
-  "a71cf87df1faff35",
-  "577c83986e23f525",
-  "d39d353d237d256c",
-  "d3e068dfa626c79d",
-  "a21ed4f6581f8cc2",
-  "a2e9858ab002e851",
-  "63ccbc1ac99423da",
-  "fa1180d7eda57a10",
-  "b873593abdc9f15c",
-  "c9d339db5c8bb61e",
   "4f9e89acb87ad431",
   "9597e24b21df3ceb",
   "c2c7433eb5f0b31e",
@@ -14718,6 +14753,16 @@
   "087f2a826a39dc67",
   "f4d2d45aeaffa9be",
   "6ccbd905bf2c4f12",
-  "18aa392d6a39d245"
+  "18aa392d6a39d245",
+  "334c8d71688cd748",
+  "e7a70cefc0413e1a",
+  "31c3b2235855664e",
+  "0444c6be98427709",
+  "746d4075d127c5e2",
+  "d34ea74b2f91a25d",
+  "a65779796e88509c",
+  "9ec66a21e8fc15bd",
+  "076f16517cd02aa7",
+  "e51945d5697b77fe"
  ]
 }
