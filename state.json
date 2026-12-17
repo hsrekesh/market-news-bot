@@ -379,35 +379,19 @@
    "ts": "2026-12-17T01:01:21.105734+00:00",
    "verdict": "positive",
    "why": "Markets care because better growth prospects and a focused central bank can create a stable environment for businesses and investments."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90aTJwakd3bVZSWEgxMlR5VklTVUJaSEwyVHZVQnBVZVI1UVg3MlBnbjlIdGdCOUtKZ19BVDFlQTJBZ2pOTGRabjhlRDZKb2dlZHlQVDl3cjFjeUpITmZj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Global oil prices rose after attacks on ships in the Gulf region.",
+   "ts": "2026-12-17T01:15:52.345006+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import bills for countries like India and can push up inflation globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7e0bc79f7418caea",
-   "impact": 3,
-   "line": "Iraq has halted crude oil flows to Turkey through the Kirkuk-Ceyhan pipeline due to a leak.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTC1pdnYzUFJhNzN3QjVKVGtXOFdUR3lmMGFSNDlDVlFaXzQ5UW1iTnFBRjZBbkZ0bDhlTWMyR3hWVXFQeWdDdHlzdFB2Y1dnTTNlS0FNMXRiU3NXMncwRUk5NUF2UGk5dG9BUU9kYUJMSFM3amhRNUxsNVl1TjJRU3BJQmE0cGtzbzRyaWlKZ2JHckZhQTY5MWRXVXNlTlpuV3JHVXB3cFZWYWZKMDg3d0NXNFdlUm5QOXZqNmtLRURVbjdlOXZxVm90UWxxZmJXRTYzaEVrUkxpV0RST0pDQkdtYXNRNXc?oc=5",
-   "norm": "iraq halts crude oil flow through the kirkuk ceyhan pipeline to turkey after a leakage according to two oil officials cited by reuters",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices can help upstream oil producers but hurt fuel refining and marketing margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "Iraq halts crude oil flow through the Kirkuk-Ceyhan pipeline to Turkey after a leakage, according to two oil officials cited by Reuters - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T18:37:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10503,6 +10487,32 @@
    "ts": "2026-12-16T23:34:14+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c2bc468ed4833293",
+   "impact": 6,
+   "line": "Global oil prices rose after attacks on ships in the Gulf region.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90aTJwakd3bVZSWEgxMlR5VklTVUJaSEwyVHZVQnBVZVI1UVg3MlBnbjlIdGdCOUtKZ19BVDFlQTJBZ2pOTGRabjhlRDZKb2dlZHlQVDl3cjFjeUpITmZj?oc=5",
+   "norm": "brent crude rises 3 62 on dec 16 after gulf tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher global oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent crude rises 3.62% on Dec 16 after Gulf tanker attacks - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T00:39:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10834,11 +10844,6 @@
   }
  ],
  "seen": [
-  "721f3300d848e002",
-  "65cfd774d2630a3d",
-  "64a7b93fdf46ab95",
-  "b58b05359759f36d",
-  "5b680be5a001a6dd",
   "062138bf9cb521ce",
   "9cbe085f06794d2b",
   "8e341eeccff6e8e8",
@@ -14833,6 +14838,11 @@
   "6204faaf8aa63b6a",
   "9e0c08cdd1a5a8f7",
   "f23ac049d32a77ec",
-  "0bdec74c7103b019"
+  "0bdec74c7103b019",
+  "559d1d1c63e708f3",
+  "24a357837c37d3f2",
+  "dcb240e4314892c1",
+  "27db16f78b845ce0",
+  "c2bc468ed4833293"
  ]
 }
