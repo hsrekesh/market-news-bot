@@ -54,26 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "aef10089094880fb",
-   "impact": 7,
-   "line": "India and the United States have sealed a new interim trade agreement after nearly two years.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOamUwVFhaWWxvZktEbzR6MkFPUDZ3ZU5iVkRsbklkNzh0c1RRNjM1SEhSc3otaFMtTVFtRHliLWpNb2lLb3dZaXdPYzN6ZjhoS1BEOHU2aUJIT3Y5SlE4RGRBM2EtQy1UVDV5aGZkT28xdGJETTRrc2tRMGF1MlppY1Q2T3plVWY5MmVabXBMSEZuQWxNd2JoNXdlNWxkNHRpMGxfZXVtdk1HMmtvQTE0Q0VwMkNyWmljZV9YVXFDdzhySVI0ZlpVTXpZdzhLRnVOa2FnOUVJNm1xejRVak4tMGVxWmgzYXdHVWxVYjlzTjl3VGZITVF0NmRKR0Vjd9IBgwJBVV95cUxQTTdpZjl4UnN5UHFJbkpRLWE5UEZEVTNsdkZpY0ZKVVVOQk9WSFF4RFI5TThQckdoSnNLZ081SzFDVGlPQ3dVTmd0b3JHazRjbjV1bV9IODAtYUgycjhUVzNsTDdkcXF1OTJsdzVhMUVSUzE4Z2JvVW51Q1pydm1oMWVQSG90Q3RpQ3pQeGowTWhCQmJvUnc0RWM2NzJqUWlCdlhITkpiYXZ4eS1fNEE4Mm1TTE1FNmJLNTd3SDlJWm5CR0ludHFubWV6Vzc3czdUeW1SMV9fRGZkMklaajk2aFFVdzJxbVBNalBaaVBBNFdNODFuNXZMajllbjg0TTJRRDhn?oc=5",
-   "norm": "india us trade deal from tariff relief to 500 billion in purchases what the agreement means for india",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "India-US trade deal: From tariff relief to $500 billion in purchases, what the agreement means for India - Business Today",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-15T01:30:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "a87c10908551d8f9",
    "impact": 5,
@@ -10225,6 +10205,32 @@
    "ts": "2026-12-17T06:15:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c4bdc8d088daef33",
+   "impact": 4,
+   "line": "IndiGo shares dropped by two percent due to rising crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFdWeDZtUzZ0a0NZNDVra0p6WkJ6cjNYZEZLR2RUSXM2LWNDS1BwR2Q2RjlUaTJydC10Rk9WWkhaUmpENXlVbWVnOS1Gc2dmRWNaMVN3bU1ibjJQQldxa0RMZzhaRUMxczR5NDRjWmdIYlBEal9fbER2ZElMX3BORFAyX1dSNmVwSFI3TUotUC1CRFZITklIWWhKSmdKajhkWE9j?oc=5",
+   "norm": "indigo shares slip 2 to lead nifty losses as crude oil prices rise further",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Airline stocks like IndiGo fell due to rising crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "IndiGo shares slip 2% to lead Nifty losses as crude oil prices rise further - FlipItMoney",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-17T06:24:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10249,12 +10255,12 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9c69812cb2bc2936": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c4bdc8d088daef33": 2,
   "d5a74427ca9602e0": 2,
   "dd01ff4750f34da8": 1,
   "ee73408efaa7668b": 1,
@@ -10583,27 +10589,6 @@
   }
  ],
  "seen": [
-  "ebacebc68d7dc630",
-  "983d2748904bb888",
-  "44d5e622faa90223",
-  "402adf097ae17fbb",
-  "71df53d43ed1b75c",
-  "3fcdb88035390cbe",
-  "e4b6e59822d32075",
-  "fdbad5238664db97",
-  "bc3067f059df7d0f",
-  "b3065f7aae0e9217",
-  "c77bd2312dcaf736",
-  "961a95f1683ee509",
-  "b3d46b0c4ec7297c",
-  "d1a833051616cf8a",
-  "6215ed24b6f92ad5",
-  "c6538a7c36f8826c",
-  "9296e44733f1faec",
-  "9f09b86753cfddca",
-  "7e0bc79f7418caea",
-  "f87a17924dcb6fa6",
-  "fc609fc17cba3f7a",
   "c74b003b38511277",
   "cbccffe86a0bab2b",
   "f017625874b1b219",
@@ -14582,6 +14567,27 @@
   "ca22c50824d497c7",
   "cbd3a1f69fc06baa",
   "4d83f4845550c623",
-  "654cda02e04255b0"
+  "654cda02e04255b0",
+  "d03136bac696f422",
+  "8a873ee8fabcb855",
+  "4a05ae8410bd122b",
+  "8544b6b19f914417",
+  "2f01c23f6d3917c1",
+  "77ceea67ade9849c",
+  "80137512eb2b94e1",
+  "8a7f51f8871a4d8a",
+  "00fb15a8e3768de9",
+  "24cce760efa074f3",
+  "a146c04fc3f5a5ea",
+  "e5c1fbbe2eb70b0a",
+  "aa32fcc51373031e",
+  "4ac84ce14dc5257f",
+  "351d122cb764d3cf",
+  "dc11326b5bcacb16",
+  "765aac7669a558ab",
+  "f92fe6f160a54866",
+  "99ff168082a6aba1",
+  "66080ee1e4117bb5",
+  "c4bdc8d088daef33"
  ]
 }
