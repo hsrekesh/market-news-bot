@@ -119,118 +119,19 @@
    "ts": "2026-12-17T07:45:48.131772+00:00",
    "verdict": "mixed",
    "why": "Gold is a major asset class globally and a popular investment in India, so big price shifts affect investor sentiment and household savings."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRjk4WU15WHFiRzJkUWVxdTc1TEpFYjEtT29sQy11MFAwTFl0MTR3b3VjWmVIZ25RbXVDX3Jhck1BWnJJMzFwSDVoTEFXVHB5Q0EyTEM1VF9oUGp5TUVPQUxMUWYxV1IzNGtYSldyS09mYl85NFFrVUJHY2poLUtTd2piYnNIYnpYYmJnVm9vVEVQeEdVV2ZHWkFaWEZHbDd1OGpKZk9UOUg2amh6azhKWjhKZ1g3WGpUZWs1eEVBWjhGREQ2Q183UENSS1VwZXhic3dmNjY0bV90U2ZvSW93eHdGaTFtR1p1RUZ5UNIB7AFBVV95cUxPRjk4WU15WHFiRzJkUWVxdTc1TEpFYjEtT29sQy11MFAwTFl0MTR3b3VjWmVIZ25RbXVDX3Jhck1BWnJJMzFwSDVoTEFXVHB5Q0EyTEM1VF9oUGp5TUVPQUxMUWYxV1IzNGtYSldyS09mYl85NFFrVUJHY2poLUtTd2piYnNIYnpYYmJnVm9vVEVQeEdVV2ZHWkFaWEZHbDd1OGpKZk9UOUg2amh6azhKWjhKZ1g3WGpUZWs1eEVBWjhGREQ2Q183UENSS1VwZXhic3dmNjY0bV90U2ZvSW93eHdGaTFtR1p1RUZ5UA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Trump's tariff war helped accelerate a landmark trade deal between India and the European Union after twenty years.",
+   "ts": "2026-12-17T08:01:31.276588+00:00",
+   "verdict": "positive",
+   "why": "Markets care because trade deals can alter how goods and services move between major global economies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a47a9079e1b3135d",
-   "impact": 3,
-   "line": "Australian shares dropped as crude oil prices fell to a four-month low.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnZUYjgwWlhzbTkzVmh3endZTlA1T2ZqekY2dnJFdWh1enFNZi11QXBSWWV0MU1YU0lVOVdQU1pHaFotZDFkOWNGUXQ5RlNpS1BqVHV1cVkyY1BkZUdld2hkWm0tMEdZZ2lwMlNTd3U0bUJzckRKclhXcjViU3lreGhhMmx6RmRfM1lINnln?oc=5",
-   "norm": "aussie shares slip as crude oil hits a four month low aap",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Michael West Media"
-   ],
-   "title": "Aussie shares slip as crude oil hits a four-month low – AAP - Michael West Media",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-15T02:30:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2a9232da08e7e0f8",
-   "impact": 5,
-   "line": "Artificial intelligence shares faced pressure, oil prices dropped, and US bond yields declined.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5",
-   "norm": "ai stocks under pressure oil prices slide us treasury yields fall across the curve as seven wall street banks bet on flattening",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil prices are sliding globally.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "AI stocks are under pressure.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "AI Stocks Under Pressure, Oil Prices Slide; US Treasury Yields Fall Across the Curve as Seven Wall Street Banks Bet on Flattening - BigGo Finance",
-   "topic": "Global markets and oil",
-   "ts": "2026-12-15T02:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "55c3f466e628ae5f",
-   "impact": 5,
-   "line": "Fears of US interest rate hikes pushed up the US dollar while stock and crypto markets fell.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
-   "norm": "fed rate hike fears lift dollar as s p 500 and bitcoin slide",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global currency and market shifts impact multinational IT earnings.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
-   "topic": "US interest rates",
-   "ts": "2026-12-14T23:56:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f4667a584f8d508d",
-   "impact": 6,
-   "line": "India and the US have signed an interim trade deal, with Washington setting a 17 percent tariff on Indian goods.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUjNDV2ZEaGhocFU4RTRtdUd4RzVmV2tlTEhSd0VtVFlNOWNKMDFmeUNJY003a3hvSVl6ZG1hWUJZY3Jnb0NDRHdUT0habHFtOGJVbGF0Yno2MDZBQ3hvOHVTN2R0OFNMd1VKUkNHenRJZGRBT09kUi1MbS1tX2VLbEsxNnFuMmxtdzBaZWdXMENQTjZvMmgtNHNzVndBajAyMmZqYUp3eGFLLUZaaTI2RXdZMjJuVG1QRjJraEFZY0dsR1hhY1RiRjY4dlUzZ9IB2wFBVV95cUxObG1oTlNVTHRUV184TFBCV1VoRlljZ3FOSDJ2aFZZdWlLcEJGQllSbXdQR2dpMTNkdkIySFVfNU1hT1BhODBJd0VvQU1yYVRmTzBUdjFBdVBncmdnY3dKLUIxZnpXdlMyaTZkUWk2Z0lrQ3RoTUlXd1AwMDdMcFhfa3NSeVRvbk1GZU9LQXRoSENTdXFvUEgxQnNkZnAzdng1OGlBVkgwWXBmSjItUVpFUDhST1F0bUp2RXRpRGhaWFVQVWliOXN0cXNqWlBYNWYycVZQcV9KUHBldTQ?oc=5",
-   "norm": "india us seal interim trade deal washington agrees to 17 tariff on indian goods",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Trade deals between India and the US can influence overall business sentiment and cross-border commercial ties.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The New Indian Express"
-   ],
-   "title": "India, US seal interim trade deal; Washington agrees to 17% tariff on Indian goods - The New Indian Express",
-   "topic": "India US trade deal",
-   "ts": "2026-12-15T02:03:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9853,7 +9754,8 @@
    "sentiment": -3,
    "sources": [
     "TradingView",
-    "The Economic Times"
+    "The Economic Times",
+    "BW Businessworld"
    ],
    "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries - TradingView",
    "topic": "Crude oil inflation",
@@ -10302,6 +10204,104 @@
    "ts": "2026-12-17T01:48:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9e2f033de0c55b3d",
+   "impact": 6,
+   "line": "Trump's tariff war helped accelerate a landmark trade deal between India and the European Union after twenty years.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRjk4WU15WHFiRzJkUWVxdTc1TEpFYjEtT29sQy11MFAwTFl0MTR3b3VjWmVIZ25RbXVDX3Jhck1BWnJJMzFwSDVoTEFXVHB5Q0EyTEM1VF9oUGp5TUVPQUxMUWYxV1IzNGtYSldyS09mYl85NFFrVUJHY2poLUtTd2piYnNIYnpYYmJnVm9vVEVQeEdVV2ZHWkFaWEZHbDd1OGpKZk9UOUg2amh6azhKWjhKZ1g3WGpUZWs1eEVBWjhGREQ2Q183UENSS1VwZXhic3dmNjY0bV90U2ZvSW93eHdGaTFtR1p1RUZ5UNIB7AFBVV95cUxPRjk4WU15WHFiRzJkUWVxdTc1TEpFYjEtT29sQy11MFAwTFl0MTR3b3VjWmVIZ25RbXVDX3Jhck1BWnJJMzFwSDVoTEFXVHB5Q0EyTEM1VF9oUGp5TUVPQUxMUWYxV1IzNGtYSldyS09mYl85NFFrVUJHY2poLUtTd2piYnNIYnpYYmJnVm9vVEVQeEdVV2ZHWkFaWEZHbDd1OGpKZk9UOUg2amh6azhKWjhKZ1g3WGpUZWs1eEVBWjhGREQ2Q183UENSS1VwZXhic3dmNjY0bV90U2ZvSW93eHdGaTFtR1p1RUZ5UA?oc=5",
+   "norm": "india eu fta how trump s tariff war accelerated a landmark trade deal after 20 years",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "India-EU FTA: How Trump's Tariff War Accelerated A Landmark Trade Deal After 20 Years - Business Today",
+   "topic": "India EU FTA",
+   "ts": "2026-12-17T05:24:11+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0d89374d9b6d1182",
+   "impact": 4,
+   "line": "US crude oil stocks have decreased according to a report by the EIA.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEx1V2FIVEtGOVhaaXVVTE1NeWxBYThjcUEzSFFEdGhfMzJtemFxczIyUjNtUzd2UGZGN1pmOWpuMzlRVm5ONEtacnFSam53V1BWLXVqLTM4WjFNQ1h6WW9wc0twcFAtRkF1OHFMcGFRZEN2UDV6SlJ6T3ZlajRRSVFBRnBCSUU?oc=5",
+   "norm": "eia reports a decline in us crude oil stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower US crude stocks can influence global oil prices affecting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.engine.online"
+   ],
+   "title": "EIA reports a decline in US crude oil stocks - www.engine.online",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T06:48:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3646318a00e31541",
+   "impact": 3,
+   "line": "Crude oil futures went up because of positive global trends.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGs3bG5zMDZNM0pMNWxFVUdjVUxEQkh6ZGZYYm5heElodHhBOTZJWG90QjhBa2NTUzdFSVFaemN0U2Zwc0EwejVFa3ZOR2YxdmstdEN0cUE1LVpQSjY4QXJOdVlIRE5mSWJCR1dDTlF1eDlDWjdFbmJLQ1ZhSjNPRXZuaEI3dkpsa1ViVXNwYl85NndQMjlpZllLbkNnblk0SWfSAacBQVVfeXFMTndMX3JxU28tWkJpWnhPMjFneHo5QzBZcTl0LUVRSTN5Ujd0UHJEdVpNLWs1QzRoOFFzSHJuU3V6NExxbjRwLTRzOE9HT1dyV3lyUTBhN2RKSGlBVC1yU01Nb1VtbzBWWXVkVkNTNDFrZWxHSHk3M1VIRDBUNjhPNDdENXBvNDBjVEROeWtVY202ZUxFXzYtR3gtdFhKSzN3NFVCYnZhcFU?oc=5",
+   "norm": "crude oil futures rise on positive global trends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil futures have risen globally.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T06:20:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dd01ff4750f34da8",
+   "impact": 3,
+   "line": "Crude oil prices are testing a major price ceiling in the markets.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblhDczExU19vUzdtdzVfNnVodnRVQV9rRzVRSUUxcWM2RXA2Q1NrS3dUeWdIdzBLNm5KTG9GRzFiblE1UWNqQjZCZ25pLW1SM284OUxjbUFZd3ZTOGtyVENBT3J3R294ZzNlcjdDOUU4THRqX2VBdUVTclZNb0RWak5va0xLN3QwcmhTd1c3Z2VZZ0tmVkVNSUxMMXlQQ0wzVzcwR3c2WHB6ZmNOQm1ua0ZvLWtpRVdvWkN6WnFFZ0pNbVBIb2I5alduQmtNeHk1NzVJ?oc=5",
+   "norm": "crude oil retests a key resistance level analysis 17 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Retests a Key Resistance Level – Analysis –17-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T02:37:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10316,7 +10316,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "3646318a00e31541": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10326,14 +10325,12 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9e2f033de0c55b3d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
-  "dd01ff4750f34da8": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1
  },
@@ -10664,30 +10661,6 @@
   }
  ],
  "seen": [
-  "a8c5ee64b43102db",
-  "05de7dd2642db23b",
-  "0774cfb647e91cde",
-  "1fcad348aae77b41",
-  "cd83ce558fd4bebe",
-  "943e6524592d1416",
-  "2086f065176c4830",
-  "e0e1eb09ba97688e",
-  "8cf0f20885fa839c",
-  "f823a7e4eacec7f2",
-  "209219f83c9a9ef1",
-  "31b48517dca08530",
-  "cd5be39088e8c8f2",
-  "d9687dc449c205be",
-  "88605f8a44eac62f",
-  "c6bf82a511dfb9a2",
-  "8cc6a7fc53d3bfb2",
-  "16a9a746e96a0bac",
-  "54aacdb916b81383",
-  "857687ac04ec3d81",
-  "702d767487290559",
-  "386b18fb29b12925",
-  "c6d1e7baba0afd7a",
-  "6f9ea962afb953fe",
   "50430a9a8f3e2de4",
   "c2bf1bc78de87dca",
   "305759564d116a6a",
@@ -14663,6 +14636,30 @@
   "78a251055c563727",
   "ff790801ca3111e7",
   "e0d0a44fd750e1a6",
-  "0ba6c579a24ec3ff"
+  "0ba6c579a24ec3ff",
+  "804c61ba45082219",
+  "649eeec1f3742fcf",
+  "17a0a1761b586485",
+  "8319db3949842073",
+  "473edc1a6ff277c4",
+  "18139be274b40cb7",
+  "bf63e72cc1bd067b",
+  "62d85b6925fa8f8e",
+  "4a1375cede3decf0",
+  "6b5b30feab107881",
+  "e122389ad003cb4f",
+  "8ce264ad3a520f27",
+  "1ae270d569156ccd",
+  "f76f427e5b195f58",
+  "bf6b0b593f756a7f",
+  "d0f852617d5731ee",
+  "b495becacb3a1e98",
+  "ad37c618d02fc408",
+  "2a0dafff111dec89",
+  "9e2f033de0c55b3d",
+  "0d89374d9b6d1182",
+  "3646318a00e31541",
+  "a8695d553beab34d",
+  "dd01ff4750f34da8"
  ]
 }
