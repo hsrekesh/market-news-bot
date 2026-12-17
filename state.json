@@ -224,63 +224,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "15b75c1f243605d6",
-   "impact": 4,
-   "line": "Crude oil prices fell as worries about a future oil glut in 2027 outweighed fears from tanker attacks.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGRPRVBnbzV0Vng1dmFwbHY3YUhuQURvM0JHNm5qUjNiRDNkdVNvazh4Nk5zWlRqS3VMd19TVTdzUmMzOGQyQ0lLbmdWcGpuLWo0TlFWdXpmelRWQTRncWgwRVNYV00yUURrcklsSnBFd0tlUnNGTURDOUFJRlI2dEExdGZmX1BaVW1lbFhrRy0wcU0zSDh2OVFnWVo?oc=5",
-   "norm": "brent eases as 2027 surplus concerns outweigh tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can reduce revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs are generally better for vehicle demand and transport economics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "https://www.engine.online/"
-   ],
-   "title": "Brent eases as 2027 surplus concerns outweigh tanker attacks - https://www.engine.online/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T10:03:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8545870b7ba38111",
-   "impact": 5,
-   "line": "WTI crude oil stays around $77.69 per barrel as sellers put pressure on prices.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFBuWnZQbHVLVm9Hcnp6b1J0UjR3SFNYckt2cnFScFVZYW1nQ1RLQW9jRzNFdVFZTmdRZkdwNTJrNFVHSmozRUNlaHgwSmNlbWQ0VlVKUVUzWHBTWFhoZllXTkgtT05tSXI0WEtGYU0xTGg0UHpJNmxjY0pCOFhiVXN5cXNFNWhJclM1cTA3VGI?oc=5",
-   "norm": "wti crude oil consolidates near 77 69 resistance amid ongoing seller pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices directly influence energy company revenues and margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "WTI crude oil consolidates near $77.69 resistance amid ongoing seller pressure - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T09:31:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "ddb40ef3273cebd7",
    "impact": 6,
@@ -10565,15 +10508,62 @@
    "ts": "2026-12-17T14:48:52+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0c7b078bbe870e72",
+   "impact": 3,
+   "line": "The price of Oman crude oil went down by 0.81 US dollars.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52TzV2N1EyQVV3SWpLTW1NZXhDRkNwNXV4VXRwMkp5SXVjUk1ZNFJQWXFHWS1PQXhJQzFzTFBOUTB1c25aUkU2N3hGc1NCajVDMEpzR3dOZFYybUtSLV9PZkdnMA?oc=5",
+   "norm": "oman crude oil price drops by usd 0 81",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices generally reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "وكالة الأنباء العمانية (العمانية)"
+   ],
+   "title": "Oman Crude Oil Price Drops by USD 0.81 - وكالة الأنباء العمانية (العمانية)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T17:01:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fab3559457b17169",
+   "impact": 3,
+   "line": "The US Federal Reserve has re-proposed credit limits for large bank holding companies and foreign banking organizations.",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMmhKR19adHdLRVdIdEdBVjFINUxBaktlcy14SHVYNExqZURQRE5JaFRPR3JZcHBGZ3RKUlh1dVJVUUNIVWhITjNlMnc3bjF4aXlDaF9PdlAyY05FZjljTkVzaFVZMGE3MlRVTE00ei1NU1paN1NXaWdwWmNteElhRDhWS2JNM2dxWDV4YWtKYTZFZ2tEZ1U0LVV4by1xM3FWendZY1pWQ1VscGYtZjhmNEJLV3ZIRGhmNjRXWW1JMjhDYXkweGdORDZtaUNETHo1Mlh3WFdYNzZid1hOSTE1ejJHM3hPZVM5bk5HOGgyX2lYR0Z0RUk5VWx1SWZDaF9iN01CbHZwOFJ5Yk9pMXA2bHpuaUZUTHRJMDVhY0hkbzhQQ1VEU2NYMUtkQmNrR0owbVZmUnNLdjZWVmx2TTE4Vjc5ZkE4VEhqZ1J4d1JwRkdxZw?oc=5",
+   "norm": "us board of governors of the federal reserve re proposes single counterparty credit limits for large us bank holding companies and foreign banking organizations",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Large global banks face re-proposed lending limits in the US.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Legal 500"
+   ],
+   "title": "US Board Of Governors Of The Federal Reserve Re-Proposes Single Counterparty Credit Limits For Large US Bank Holding Companies And Foreign Banking Organizations - Legal 500",
+   "topic": "US bank lending limits",
+   "ts": "2026-12-17T15:43:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10584,6 +10574,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "41e432f92f606af3": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10970,16 +10961,6 @@
   }
  ],
  "seen": [
-  "7987b1b2440823c6",
-  "fefa348e026b053b",
-  "544e5644ce9585db",
-  "8899727a5cfb576c",
-  "c3d9109dca124c19",
-  "d363325f73efdfda",
-  "d3bd0e1b9eacdf4a",
-  "b199afbb6aa04914",
-  "74e8b520e00b4b34",
-  "98bff53ed9f6542b",
   "1faccd75c1bc9d76",
   "775c6ce993bdc1e2",
   "28d09132fae8ca2d",
@@ -14969,6 +14950,16 @@
   "4b4386de94cf5dbc",
   "88fc424b639e7a57",
   "6c41a65bca4790bb",
-  "039939dfb9ea79d5"
+  "039939dfb9ea79d5",
+  "aed412a50ad0a808",
+  "e4b6e59822d32075",
+  "e9c9430ea8fb2815",
+  "82f3a6b5e996ff82",
+  "979884b38dc196cf",
+  "ccd0ff4f32b20baf",
+  "5d4c6750569b1982",
+  "60380ff66596e0b5",
+  "0c7b078bbe870e72",
+  "fab3559457b17169"
  ]
 }
