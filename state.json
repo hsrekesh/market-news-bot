@@ -264,53 +264,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "605475e31220a6c6",
-   "impact": 5,
-   "line": "India and the United States have signed an interim trade agreement to repair ties strained by past tariffs.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
-   "norm": "india and the u s ink an interim trade deal in a bid to repair ties strained by trump s tariffs",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "NBC News",
-    "AP News"
-   ],
-   "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs - NBC News",
-   "topic": "India US trade deal",
-   "ts": "2026-12-15T10:18:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "a89f601bb3b40e3a",
-   "impact": 5,
-   "line": "Indian state-run companies are rushing to raise $4 billion through debt sales due to fears of rising interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2pIUG84TXRjNE5CSW5Vak5KMldJTUVfdENwYmhqUFhXV0tQTXhVOU5zOVNZNVJfRnFUU0lJUW9rNDV1WGI0Znpsbml5eUFJSUNXeEg1Z3hRUjRxM1VkQUxrYjREQjVJcF9XRlhPdzVDUVNQQ3BKdEswVW9xcFlIOFNyX3hSR08zeV9vSVVSOWJFYzVNcFRIdENBanVFZ0lGNkstSFMtZHJnMng0TjdPMC1SdFg0clFxRzFZVEtjRmUyazNsdlE?oc=5",
-   "norm": "indian state run firms prepare 4 billion debt sales on fears of rising interest rates",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "State-run firms rushing to raise funds may face changing borrowing costs.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "Indian state-run firms prepare $4 billion debt sales on fears of rising interest rates - Reuters",
-   "topic": "State Firm Debt",
-   "ts": "2026-12-15T10:55:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "6aca336a5f495e8f",
    "impact": 5,
@@ -10589,6 +10542,46 @@
    "ts": "2026-12-17T17:18:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "aa45bcf425fbff0f",
+   "impact": 4,
+   "line": "India has joined a World Trade Organization challenge against US tariff actions.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdmNYVHY1ZTlzN2ExRWV0cHQ4dEhMS3ZFckg4SkdQbmZoMlp4R3h2QXgtRkV6TVZfZzZsUm5kQUhoWmZXWkFPUGhFT0lrTGxFNF9GUnJxbWFQSHVGWXF5S3diVXpMMmh6TER6U0Y5U1NhanpQT0FBUEJmY1dxODRqYnY5Y1A3RlhkZWg3LUxrcW5BLWtmbWlsVExTcjZOWXZPb2NwNTM2OExGeFQ5THdaZjN1a09vN3ZNNURjVtIBwwFBVV95cUxQRGZSYVM0Qm42YlJ2RjRwYUdsS3BOR1hSaUxNQzh0VHgxZjJCems4THRmcnlNLWlrQzVnbG94N3ZZZFVSRmR5Y3JDT1N0bFFpblJaM2RlYWF6Q1lpVklHVnVzYjNrRmVMT0NSSzRJWThWRGVIblBVTXJJVUxzMHNEdlYwSk5WV2NPWllhUGJPaDlqY3hRUFdFcDBjYTFTa2MtR3FoQlFHamlYMzNQT3hhc2VOM090YnYzS1hsU2VzTklmNE0?oc=5",
+   "norm": "india joins wto challenge to us tariff action under section 301",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "India joins WTO challenge to US tariff action under Section 301 - The Financial Express",
+   "topic": "WTO US tariffs",
+   "ts": "2026-12-17T17:34:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e91e7271edb00bd8",
+   "impact": 4,
+   "line": "The Chief Economic Advisor explained why a small one percent tariff advantage in a US trade deal matters for India.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzlXSUZxYVVaT3VGamMwbnZOTWtkcUlkeHgwN3Qwa1NqTC1teG95enBYOXZMRDNydXpkTmYyV0drTU1OM29XTG1EMzVlYTN0dlE1eW16Ukc5ckU3eTV1eFhrYnEySTZkY2c5SVRoQWlJWU41YmxJWjFSY1NqY0c1MV9peU93NkJFdmdRdXlLZGtmQjUzOTFTTUllYlZQXzg4SWU4b1RpVlVVVGlOUkdtU2pSemhqMzF1QmxCLVVkQ21SZUJXYWVOUDNRNkQzZ0NWZExXNk42aGFfWUNhdDd5T0NhUzJMVkxaV1pfaEFDTUNNYWx40gH0AUFVX3lxTE1DOVdJRnFhVVpPdUZqYzBudk5Na2RxSWR4eDA3dDBrU2pMLW14b3l6cFg5dkxEM3J1emROZjJXR2tNTU4zb1dMbUQzNWVhM3R2UTV5bXpSRzlyRTd5NXV4WGticTJJNmRjZzlJVGhBaUlZTjVibElaMVJjU2pjRzUxX2l5T3c2QkV2Z1F1eUtka2ZCNTM5MVNNSWViVlBfODhJZThvVGlWVVVUaU5SR21TalJ6aGozMXVCbEItVWRDbVJlQldhZU5QM1E2RDNnQ1ZkTFc2TjZoYV9ZQ2F0N3lPQ2FTMkxWTFpXWl9oQUNNQ01hbHg?oc=5",
+   "norm": "india at 17 bangladesh at 18 cea explains why even a 1 tariff advantage in us deal matters",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "India at 17%, Bangladesh at 18%: CEA explains why even a 1% tariff advantage in US deal matters - Business Today",
+   "topic": "US trade tariffs",
+   "ts": "2026-12-17T16:24:58+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10989,11 +10982,6 @@
   }
  ],
  "seen": [
-  "ba3260a155506b54",
-  "a3062c01dd8a29d3",
-  "bc64740f23446520",
-  "c6fb550fb1c9f5c1",
-  "0d823d82441a1e82",
   "664151a3c4227e4e",
   "9e1532ab41c19d35",
   "01c6cb6b992103e4",
@@ -14988,6 +14976,11 @@
   "3cc70fb077a525c5",
   "cdf77facbfa917c0",
   "7158586ae4fa3a9a",
-  "734ffd83960b79b1"
+  "734ffd83960b79b1",
+  "c72eebb540a83f53",
+  "332b8281e98b4fc9",
+  "4651cbd91e6fc3b0",
+  "aa45bcf425fbff0f",
+  "e91e7271edb00bd8"
  ]
 }
