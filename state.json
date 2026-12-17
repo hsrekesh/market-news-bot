@@ -109,66 +109,19 @@
    "ts": "2026-12-17T17:45:53.881240+00:00",
    "verdict": "negative",
    "why": "India imports most of its oil, so higher crude prices increase import costs and pressure the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzeXhBaGxDY2VNa3cyX1VvaWRLa3Z6ZnZDcVJpdlNtVjFHb3VXcmo2V1NUdDE2VGRHNmNwcFpRLXAybmtzMVA5UXRGaDVXTTBaTEkzbHFNR3E?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (www.tokenpost.com)",
+   "title": "An analyst suggests that credit risk might push the US central bank to lower interest rates by spring.",
+   "ts": "2026-12-17T18:15:51.207579+00:00",
+   "verdict": "mixed",
+   "why": "Global interest rate expectations influence foreign investments in Indian markets and overall global financial stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "538501a41b345022",
-   "impact": 7,
-   "line": "Indian stock markets rose after an India-US trade deal boosted investor confidence.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0JRbkRyb0d1eFZ0SGNIN2h4S3g0NUlsY0xpQ3ZjWktiRDVtVlhtNnp5aE9hMUZQek9QMFZEdDFsSUNaYWpvQzluOExVa2I3ei1kN3dLbFVRaThwWmRESHFqZWVOeFdEZ19WS1VlcGFaRVQ2S1Bob1NXNVVrUm5wQldGaWQ5NUlvcDNHU0Q5SGlEbVJDeVB0eWRfT1dRMnBNeVNwOUx5eVhxM0RJYU14bjVScHpMOThrVEhhd1RSSQ?oc=5",
-   "norm": "sensex nifty rise as india us trade deal lifts investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Tariff relief for car part makers",
-     "sector": "Auto"
-    },
-    {
-     "direction": "up",
-     "reason": "Retained tariff-free access for generic medicines",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment - TradingView",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-15T04:21:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3ef5cb0e7923e1b4",
-   "impact": 7,
-   "line": "A trade deal with the United States helped push Indian stock market indexes higher in early trading.",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00YnFXSGVfSE1hcUNhcExoRXN2bTJoX1p0Z2JGYUs1X3ZmUzVjTFEzX1B5MmxYZjZZRm5zdjUzOHExOHlmcVBDWHk5ZjdEM1dvSmkwOTZxQ1hTaUJWRnk2N2xNSzNTYnM0RmMtNk1Wa3ZoeGVPQnVrZFdhZTNFV1k?oc=5",
-   "norm": "us trade deal lifts sensex nifty in early trade",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Trade deals with the US can benefit technology and export-oriented businesses.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Telangana Today"
-   ],
-   "title": "US trade deal lifts Sensex, Nifty in early trade - Telangana Today",
-   "topic": "US trade deal",
-   "ts": "2026-12-15T04:47:08+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10411,6 +10364,58 @@
    "ts": "2026-12-17T16:08:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f286d6c129e3c7dd",
+   "impact": 3,
+   "line": "US and China are discussing a potential crude oil deal, though it is just business and not between governments.",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWEJ2TG9mTTRaNm1SMl82OG4tZm5FVThOSE9GaWk3WFFfU0NxTGZqTUVGVmY2czJXVFJLNzVRbDhJbjdmc0ZLSXhwNGFHZldMSWlaOS1GQW1CcllwNmNZRUhZZzVuVVR3T0VuYkQ0YktJSTh6a19RaGhRclFUM2pGazZ1S1VYaTNFdlN6Zkx6S1RnNFdLRVBySDg2ZmlDV3NHRm42VVNDRTBaWGE5VWJzeUg5bkNZREdFQkxESnd1bUI5MG4zQjFrWDNBY1M2LUExQkRaYXdfc2FjMVVfTUdWbjFVRkVyUDc3bHMzM3NTUVFoWDNQMUxWMy1Yc3gxLXJMRXljZFFWVk5KejlNaldtRjY4b1NLWEczUGxQTGJB?oc=5",
+   "norm": "us energy secretary wright says any us china crude oil deal would be a commercial transaction not a government to government agreement talks are at early stages",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil trade talks can create ripples in international energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "US Energy Secretary Wright says any US‑China crude oil deal would be a commercial transaction, not a government‑to‑government agreement; talks are at early stages - Newsquawk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T16:34:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "66dcc49655237ef3",
+   "impact": 5,
+   "line": "An analyst suggests that credit risk might push the US central bank to lower interest rates by spring.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzeXhBaGxDY2VNa3cyX1VvaWRLa3Z6ZnZDcVJpdlNtVjFHb3VXcmo2V1NUdDE2VGRHNmNwcFpRLXAybmtzMVA5UXRGaDVXTTBaTEkzbHFNR3E?oc=5",
+   "norm": "credit risk could force fed rate cuts by spring mcdonald says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower interest rates affect lending margins and credit demand.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.tokenpost.com"
+   ],
+   "title": "Credit risk could force Fed rate cuts by spring, McDonald says - www.tokenpost.com",
+   "topic": "Fed interest rate",
+   "ts": "2026-12-17T15:40:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10437,10 +10442,10 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b13bae4d7ad674e8": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "d11a9b2024be801a": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -10813,15 +10818,6 @@
   }
  ],
  "seen": [
-  "3cb72c7596dfa531",
-  "a88eee57d6033450",
-  "52dabbd9778779de",
-  "861ea12b8fd8a673",
-  "6d1b3943777b1617",
-  "42ffce03ca3a98cf",
-  "84f74cfe0599999a",
-  "d73a19ac6f96ad7f",
-  "ceb9071af4d4f873",
   "917b09b46c4716c0",
   "e7ed0aade667512c",
   "2557638e7966b4b8",
@@ -14812,6 +14808,15 @@
   "35864b339aba882a",
   "0df6808c8702640e",
   "86467ae6c625f052",
-  "3be14835a1420c59"
+  "3be14835a1420c59",
+  "43218fb02fe24d2c",
+  "c79bc76e1d0b8c54",
+  "09857ddcff0a087b",
+  "fd0cfc6fc75367ee",
+  "b13bae4d7ad674e8",
+  "f286d6c129e3c7dd",
+  "4c6ad4248d95a31f",
+  "66dcc49655237ef3",
+  "c9b7a74c5d67cf7e"
  ]
 }
