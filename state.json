@@ -39,40 +39,19 @@
    "ts": "2026-12-17T16:15:48.145880+00:00",
    "verdict": "negative",
    "why": "Markets care because damage to oil refining capacity can tighten fuel supplies and push up global crude oil prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUwwTGxNZ0cwNnJ0WkpFRThoeFEtVHBYQnI4eW5KNV9oaG5TQ185b01LWUlwR09yR3JScm9weTlVREhycjdmZnBRUUttRzBnOXlqLXoyR0hiSlZVcUQ0RG1KOG9iSjlzS1BuT01kblJnVXN2ZVdYMU5NdFpnTjEtRWI4eVNvQWoyejV6b1F4VU16ZWY2X1JuNERHdVUzWTd5bzEzVVZ2dnA5RTZxcDlkVDFzQ3h6bmFPM2k4cFM1dEgtVExsNm5hdEJYZlQ2azdL?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Crude oil prices have reached $80 per barrel for WTI.",
+   "ts": "2026-12-17T16:45:49.539183+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil prices affect the cost of importing energy into India, which can influence inflation and the value of the rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6af181453c0fef24",
-   "impact": 5,
-   "line": "Crude oil prices may drop towards $75 due to a supply surplus expected in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOenhHYS13ZnNxQVpUQ1BYOFRrM1RFWWhrSnBNb1R3U2dJZUFGYmdrQkhsc1hSMncwYVhTazhHbkZ0Sy16OUJjal94dzBvLTNNVVg0OUF5M3V0Zk1mYnVuM243ZVNqb3pvLTlHVUZuN0FiNzZKcndnTm5hUnpuOU00YTJrS29MaHRjU0pFbngySlpyclJvU0pRNGl5VnJlNzVSXzVadU1mcDNGbTVocGdfcHVCTlpnOXppMEhHTXVDeXBCQTFCdXNwTEdSWmd0UldHeGVRODZIdkpYZEZsbFE?oc=5",
-   "norm": "nymex crude oil faces resistance at 79 may dip towards 75 amid 2027 supply surplus icici direct",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can affect revenues for oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can support transport and vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Investment Guru India"
-   ],
-   "title": "NYMEX Crude Oil Faces Resistance at $79, May Dip Towards $75 Amid 2027 Supply Surplus - ICICI Direct - Investment Guru India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T07:03:05+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9823,7 +9802,8 @@
    ],
    "sentiment": -1,
    "sources": [
-    "Upstox"
+    "Upstox",
+    "Dailyhunt"
    ],
    "title": "Gold down 8%, silver loses shine as steel, zinc, crude oil defy broader selloff – How did top commodities perform in 2026? - Upstox",
    "topic": "Commodity performance 2026",
@@ -10312,6 +10292,32 @@
    "ts": "2026-12-17T14:31:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "18aa392d6a39d245",
+   "impact": 5,
+   "line": "Crude oil prices have reached $80 per barrel for WTI.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUwwTGxNZ0cwNnJ0WkpFRThoeFEtVHBYQnI4eW5KNV9oaG5TQ185b01LWUlwR09yR3JScm9weTlVREhycjdmZnBRUUttRzBnOXlqLXoyR0hiSlZVcUQ0RG1KOG9iSjlzS1BuT01kblJnVXN2ZVdYMU5NdFpnTjEtRWI4eVNvQWoyejV6b1F4VU16ZWY2X1JuNERHdVUzWTd5bzEzVVZ2dnA5RTZxcDlkVDFzQ3h6bmFPM2k4cFM1dEgtVExsNm5hdEJYZlQ2azdL?oc=5",
+   "norm": "trading crude oil in a prop trading challenge these are the price levels to watch as wti hits 80",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and downstream costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Trading crude oil in a prop trading challenge? These are the price levels to watch as WTI hits $80 - investingLive",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-17T13:07:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10323,8 +10329,8 @@
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
+  "076f16517cd02aa7": 1,
   "07b5ca3a8f211dd4": 1,
-  "18aa392d6a39d245": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
@@ -10338,6 +10344,7 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9ec66a21e8fc15bd": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "acf6291469eb1362": 1,
@@ -10712,19 +10719,6 @@
   }
  ],
  "seen": [
-  "fd0a72c93430faed",
-  "b0f3bd4b80b96f1b",
-  "ce7f7f64ac303990",
-  "70c0fe6b5477f705",
-  "4a1648712db11b89",
-  "fadca091f20adc89",
-  "21ee91430a8fc976",
-  "8e886d390200c81d",
-  "39cd325a67b13c24",
-  "4f901c7df6c0c603",
-  "aa80982997d894bc",
-  "1df310c3645f8fec",
-  "7767cf5f741fff78",
   "a71cf87df1faff35",
   "577c83986e23f525",
   "d39d353d237d256c",
@@ -14711,6 +14705,19 @@
   "876bf2a1da313c89",
   "0ed2959a40c12fff",
   "bf3b2e95ca624bab",
-  "2e18b9c3d4130ec9"
+  "2e18b9c3d4130ec9",
+  "485908017c6bf4cd",
+  "fc006e53fc46c960",
+  "8cc05c64a1ebc7ce",
+  "cb8491d74f013ce0",
+  "68e2f5f28a594e83",
+  "cdae1a312d50c06c",
+  "63d02325b3269a53",
+  "a8d0dc7a00d44161",
+  "3a170c18f7cbd717",
+  "087f2a826a39dc67",
+  "f4d2d45aeaffa9be",
+  "6ccbd905bf2c4f12",
+  "18aa392d6a39d245"
  ]
 }
