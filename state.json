@@ -329,35 +329,19 @@
    "ts": "2026-12-17T00:01:23.849204+00:00",
    "verdict": "mixed",
    "why": "Markets pay attention to trade discussions between India and the US because any changes in import taxes can affect businesses that sell goods abroad."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVWNWam53WGhmeFBic3BiM2MzRTVKbzB0QUVHcTVXUWVvRGJzUTc4OG5kbENTaWlIcEpYU0Z2Z2huckVTcTdzbnIyVVNSNVZYcHZXMWlSZ25zcWFHZm10cjJIT0M3M0lTMVpjT2NraXJGQktDWjhFbU51OHctcWM1eHlfaWF5TFVPVnh2OWplZEVPRUJua2ExTmdDb1E0elVtakVkRTYxVFVtcnU5Qno2VXlsMWdHZDV2TEY2cGMzdkZZcW9jSlVZbGExOXB3WDI3Vi1hQkdzb3NudEx1TkJJSGR3TFJ3QTVtS1VuVGV4RXNvRDhF0gH6AUFVX3lxTE9TMFBzT2hURjdaRElYVzRuakdfdUgxNTFObWRYZmFWMTBsbUR6Y004ZDRfMWJYUWdVb1N2akFKUG8zZjgycUZ4ckh2VFpLNzJPWHg5TzY3aU1fUTV2R3ZBVUk3MjNUeWp6RTZFcjMzUHhBLWI3VDdkNGF2ZXlDSlNyVDRpOTRlRU81RERpeTJIVDl1M215dkJDV2FJS2d2VnlfQWo2YmRiXy01akRiYnpBMWdCR1lPaG12VEVfM2hfTkNtcnhjN21IV2psVWJsV284ZmxpRGltQk43MVUyNGJJSXhuV0lpcnIxZUZqd291bFU3NDRWR28zdnc?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "India and the European Union are discussing a major trade deal involving tariff cuts and luxury cars.",
+   "ts": "2026-12-17T00:15:44.914550+00:00",
+   "verdict": "positive",
+   "why": "Markets care because trade deals can change costs and profits for companies that export or import goods."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "eb632ebdc1fc3a86",
-   "impact": 6,
-   "line": "Oil prices rose with forecasts pointing to higher targets due to Hormuz mines.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDZfWWtOVlJ1N3M2dU5jUUQwTlAyOEQzelVodlZjeDJfREdKMEZ6dC1uS045S0haN2kxOVVxQl9KZTREdG5iT2ZXZ2ZHMzU0S1lldTloTVF5VDJLMkc0Z0JTNVhwcHZpTFRCWkdQY1kxd0RORTA0S25LcGgycDQ1b2dSVHZnQzFnX05BVWVBV2dWN0ZXTFpEbjVKRDRFSnBUUW9tNVBzUEkxcV9zejBVb2xEN1JJa2dnSVVTZzlHd1FPSzV6Wi11ZDBNbjIxLTA?oc=5",
-   "norm": "oil price forecast wti 78 33 1 5 81 90 brent 86 00 1 5 90 20 upside targets on hormuz mines",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T17:51:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10470,6 +10454,32 @@
    "ts": "2026-12-16T18:08:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "831ecac87b0842c8",
+   "impact": 6,
+   "line": "India and the European Union are discussing a major trade deal involving tariff cuts and luxury cars.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVWNWam53WGhmeFBic3BiM2MzRTVKbzB0QUVHcTVXUWVvRGJzUTc4OG5kbENTaWlIcEpYU0Z2Z2huckVTcTdzbnIyVVNSNVZYcHZXMWlSZ25zcWFHZm10cjJIT0M3M0lTMVpjT2NraXJGQktDWjhFbU51OHctcWM1eHlfaWF5TFVPVnh2OWplZEVPRUJua2ExTmdDb1E0elVtakVkRTYxVFVtcnU5Qno2VXlsMWdHZDV2TEY2cGMzdkZZcW9jSlVZbGExOXB3WDI3Vi1hQkdzb3NudEx1TkJJSGR3TFJ3QTVtS1VuVGV4RXNvRDhF0gH6AUFVX3lxTE9TMFBzT2hURjdaRElYVzRuakdfdUgxNTFObWRYZmFWMTBsbUR6Y004ZDRfMWJYUWdVb1N2akFKUG8zZjgycUZ4ckh2VFpLNzJPWHg5TzY3aU1fUTV2R3ZBVUk3MjNUeWp6RTZFcjMzUHhBLWI3VDdkNGF2ZXlDSlNyVDRpOTRlRU81RERpeTJIVDl1M215dkJDV2FJS2d2VnlfQWo2YmRiXy01akRiYnpBMWdCR1lPaG12VEVfM2hfTkNtcnhjN21IV2psVWJsV284ZmxpRGltQk43MVUyNGJJSXhuV0lpcnIxZUZqd291bFU3NDRWR28zdnc?oc=5",
+   "norm": "eu india mother of all deals tariff cuts luxury cars and export winners explained",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariff cuts on luxury cars could change competition in the vehicle market.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "EU-India ‘Mother Of All Deals’: Tariff Cuts, Luxury Cars And Export Winners | EXPLAINED - The Times of India",
+   "topic": "EU India trade deal",
+   "ts": "2026-12-17T00:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10798,13 +10808,6 @@
   }
  ],
  "seen": [
-  "1781030d784f2134",
-  "345f2b663163752f",
-  "dd96953d872a8096",
-  "064471856a548ea7",
-  "b22d14a0b017f1a9",
-  "dab6ab7dd70994aa",
-  "cfd2be1b190e0785",
   "cf73d4819209344a",
   "843e625f5b8a7911",
   "9020cc62988183f7",
@@ -14797,6 +14800,13 @@
   "aa11734a3477333b",
   "b9a7e022e41b9822",
   "81cbaa897694249e",
-  "dac0ebda98bc6516"
+  "dac0ebda98bc6516",
+  "7202fa3432c2aed6",
+  "d7da5f42e57c18f7",
+  "8b797edd463aa427",
+  "c30fe1cf39c4b9a5",
+  "ad7523e7ca3edc86",
+  "62f6f7511b93c4ac",
+  "831ecac87b0842c8"
  ]
 }
