@@ -269,75 +269,29 @@
    "ts": "2026-12-17T11:15:47.476503+00:00",
    "verdict": "mixed",
    "why": "Markets watch Chinese energy data closely because China is a top global oil consumer whose buying habits can shift international prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CR3pKQTdRRENTQlVpbnNaQmJoN3NOLUFEbXJ1Qjd0aHBIWlR2VlU5UXJCQnFOb3h2QS1jbTRHbmUyVUhEcXRPek5ENGxpc3d2Njd0Z3hhRTVwZFVneUJnZW53?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (وكالة الأنباء العمانية (العمانية))",
+   "title": "The price of Oman crude oil went up by 3.47 US dollars.",
+   "ts": "2026-12-17T11:31:08.885768+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import bills and can lead to higher inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXdhaTFMRF9jV0lnVTEtZzdkUFNQZWJmMnpreVpobUNoNjA4VzlkWDJqOU94RmdLdVBSZDRXSkR6bERzOWlwTVd0OWRicnc2cTBITUk0eWdwT3NxQ05pREdQVFpJei00OFRNZURCOWRVYTFRRllHT0hiU0dDa3pJTw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Anas Alhajji | Substack)",
+   "title": "An analysis suggests looking beyond standard crude oil benchmarks as different countries pay vastly different prices.",
+   "ts": "2026-12-17T11:31:08.885768+00:00",
+   "verdict": "mixed",
+   "why": "Energy prices dictate import bills and inflation for importing nations like India, though this text provides very limited data."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "26572faf2eb30c26",
-   "impact": 6,
-   "line": "An India-US trade deal brings tariff relief and benefits certain sectors.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYlBZZWpZWWprbkVFN2Exd1A0MW5ZdFpXZHgwbFpqSi1MNXRDT1k3YXlGaUM1XzFSOS1OZjRrblF6Z2RNUUs3dGhjNWU3VktDZi1ldmh0bzBfWTBxLXJ0UGFJN2h3YS1ISlJhc3ozMVhfMHlrZ293ZURDc1JOYXJTdkkzVVVfQmlGZ2p6ODd1X1N1dkpySzJCMGVEZ3lwXzVaa1JYZUhtb3U5bjhHRFBqLWM1OEFXTENpS3RMc2lOaS1Wdw?oc=5",
-   "norm": "india us trade deal key highlights tariff relief and sectors likely to benefit",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "India-US Trade Deal: Key Highlights, Tariff Relief and Sectors Likely to Benefit - Kotak Neo",
-   "topic": "India US trade",
-   "ts": "2026-12-15T03:51:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7838623eff94e0cf",
-   "impact": 5,
-   "line": "The U.S. and India have signed a new trade deal, though specific tax details remain unclear.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-   "norm": "u s and india sign trade deal with tariff details still unclear",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "WSJ"
-   ],
-   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-   "topic": "US India trade",
-   "ts": "2026-12-15T05:18:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e0104a84674f708d",
-   "impact": 3,
-   "line": "Global oil prices showed mixed movements as an organization of major oil producers predicted higher future demand.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0cxdmt1WUJFWXhRdDhIWjVzMTc5UW9HdFBnbTRpS2Rjc0t4bjVqQ1dHWGJZc0ZwZW4tSGVkb2tTWTBlOHJzVFRTbGJCeEtFeFlITmFUenJBNG5vejZBSDB0X2hRWlUxUnpzT1VVc2g4NHRsVUY1Nmw1LWJWN2JPMG9UVkkycndfWl9lTTR4RWE5NnZkbzVjaTRFV0M4OEU3MWJN?oc=5",
-   "norm": "oil prices edge mixed as opec forecasts higher demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Mixed oil prices affect energy companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Oil prices edge mixed as OPEC forecasts higher demand - NewsBytes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T04:49:43+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10488,6 +10442,84 @@
    "ts": "2026-12-17T09:38:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bef75223f52a9d96",
+   "impact": 5,
+   "line": "The price of Oman crude oil went up by 3.47 US dollars.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CR3pKQTdRRENTQlVpbnNaQmJoN3NOLUFEbXJ1Qjd0aHBIWlR2VlU5UXJCQnFOb3h2QS1jbTRHbmUyVUhEcXRPek5ENGxpc3d2Njd0Z3hhRTVwZFVneUJnZW53?oc=5",
+   "norm": "oman crude oil price rises usd 3 47",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly relate to energy values.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "وكالة الأنباء العمانية (العمانية)"
+   ],
+   "title": "Oman Crude Oil Price Rises USD 3.47 - وكالة الأنباء العمانية (العمانية)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T10:46:59+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7c9485648ef190b1",
+   "impact": 3,
+   "line": "A market report advises investors not to expect falling oil prices to boost stock markets.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQl9CckY5QU1sYUx1Y3VDRjJXbXpERTVHY1FSWHhwNkNLUHpKUS1FZ0FWYU1LVkNyZDJiSGMwbFFMRlF6YmhHbFZZdVVpX3JudnAxT1FyaFM3amU2VWtNTS1RZTYwdVNLb2tBaVN5WU5tcUNwdGNwN3B4ZzB2Z05IVm9FYnhSYTJwOW5DZmUtZm1BS0l3MEo4WQ?oc=5",
+   "norm": "market minute don t bet on falling oil prices to bolster stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "The report discusses oil prices and stock performance.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Real Economy Blog"
+   ],
+   "title": "Market Minute: Don’t bet on falling oil prices to bolster stocks - The Real Economy Blog",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T11:00:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1fefc9551c0ba1bc",
+   "impact": 5,
+   "line": "An analysis suggests looking beyond standard crude oil benchmarks as different countries pay vastly different prices.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXdhaTFMRF9jV0lnVTEtZzdkUFNQZWJmMnpreVpobUNoNjA4VzlkWDJqOU94RmdLdVBSZDRXSkR6bERzOWlwTVd0OWRicnc2cTBITUk0eWdwT3NxQ05pREdQVFpJei00OFRNZURCOWRVYTFRRllHT0hiU0dDa3pJTw?oc=5",
+   "norm": "stop watching brent and wti on hormuz iraq gets 55 japan pays 125 and a 2027 price war is likely",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Varying oil prices and future price war expectations impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Anas Alhajji | Substack"
+   ],
+   "title": "Stop Watching Brent and WTI on Hormuz: Iraq Gets $55, Japan Pays $125, and a 2027 Price War Is Likely - Anas Alhajji | Substack",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T11:24:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10499,6 +10531,7 @@
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
+  "05debd40abc701d7": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10514,11 +10547,11 @@
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
-  "ba549785f48a4ee4": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
+  "f74aa393d1df8291": 1,
   "f8e8e4ab41fcc2c5": 1
  },
  "risk_history": [
@@ -10864,30 +10897,6 @@
   }
  ],
  "seen": [
-  "59ff866a8277ebe3",
-  "64e16f2dc91b8562",
-  "751b5d365337ba68",
-  "2f964e7c248dd8ac",
-  "ac705a5a0e7cccc0",
-  "5aec9e2e914ac7f4",
-  "674f7c22ab85e80c",
-  "97f5a5cbdb5b0ead",
-  "eaaaf18d5079da56",
-  "0acd7946acab784d",
-  "860d7d580c4e7828",
-  "c6a3bdcdba06feca",
-  "b2b832f47ed3663f",
-  "d35d82ea2d9a2257",
-  "bdad3b1367b90cba",
-  "47a7d2920b32f230",
-  "c106bf35abe79074",
-  "8d1557240c2f15ff",
-  "f916de86cc8fc3cd",
-  "3e13b09b575eeb10",
-  "8b323adac17e6699",
-  "8571ce40607d242c",
-  "bdca61447d67ed1d",
-  "dd4756b6d964de38",
   "f96cf8517c127340",
   "15375a3367255db9",
   "535ad00800c96826",
@@ -14863,6 +14872,30 @@
   "f083f06ca5306c76",
   "bb632c4e28fb241c",
   "41bc4d065da4a16a",
-  "fd8ca56b11f87884"
+  "fd8ca56b11f87884",
+  "908e3379c813e756",
+  "7a61fa9adcca82ad",
+  "5c66ed046e697c73",
+  "43aa862c2cb04a5c",
+  "b6ca258b968102a6",
+  "deabcd573c7e0aa3",
+  "ce27be095ce76985",
+  "187e1e7c4bfbaa6b",
+  "83707be0ca9ae202",
+  "dc033c903a59dbf3",
+  "4b548fa2e38cfdab",
+  "73389f755d30c529",
+  "1e845db7a994ec02",
+  "1f5802b68b6b354e",
+  "fff519ce58a11e87",
+  "057108429be7f7a3",
+  "5120b4ddb5f27394",
+  "db0dc9b652c6cf30",
+  "120a2d5ee742d880",
+  "e2c99ee7708faaec",
+  "bef75223f52a9d96",
+  "7c9485648ef190b1",
+  "1fefc9551c0ba1bc",
+  "ba549785f48a4ee4"
  ]
 }
