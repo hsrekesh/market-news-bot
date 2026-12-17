@@ -269,35 +269,19 @@
    "ts": "2026-12-17T22:15:46.056192+00:00",
    "verdict": "mixed",
    "why": "Markets care because future oil prices influence inflation, currency values, and the operating costs of energy-reliant companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2NWOC1JM05PRlFOZFhqWkZJaXNPTWxQX1cxM2RLdHgwMEtxb29Eam9qVGFLNlk1R2p6T2lEZjFvNVo5a3d0bGdZd3A0elpyQTZvSjdEVWJfUDZ1Rm9MOGo2Z1hiOG9pXzVWMEZGbWdRc3UzUHZ0aE9ZYWpVcy1qLVZnYU5taU9OOGExSWlrS1QtUTNSRGgyR2Q3TlA1bDhVYzBwa1hGbUVRT0NxREdMa1FnMzlwZ3hXOUxkTV9td0drNWJVcVFtN3dLZDdQSmZBd1BZV0NmcXdvdG9yTDAwRGZJNFRCYWk2SXlsN1BIOG9XY3FCUF8w?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ANI News)",
+   "title": "Donald Trump spoke about upcoming economic pacts and mentioned tariff-free business involving India.",
+   "ts": "2026-12-17T22:31:07.722933+00:00",
+   "verdict": "positive",
+   "why": "Markets care about trade announcements because changes in tariffs can affect the profits of companies doing business internationally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "89084d966c29adfe",
-   "impact": 5,
-   "line": "OPEC reports that Saudi Arabia's oil production dropped by more than 10 percent.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0RESUVXeWtHRXlrQXhEQ2w0U0lmSEVPZF93bWdKOGZ1ZW90NkNDU0JhUlRrX2o1MkpkRkI4UDhWS0UyamdLc25pZXcyUHZrYnpNMUw4c0VQMnZrRS1ZSDFTUmhfdXJDS0cwLUFRNWNRLU9qa2F5SFhrRVJzYTR3aERKbHk0RGRIUG5B?oc=5",
-   "norm": "opec reports saudi oil output fell over 10",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower Saudi output affects global oil supply and pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "IDNFinancials"
-   ],
-   "title": "OPEC reports Saudi oil output fell over 10% - IDNFinancials",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T12:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10592,6 +10576,26 @@
    "ts": "2026-12-17T18:39:14+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "90d1907c1178dd42",
+   "impact": 5,
+   "line": "Donald Trump spoke about upcoming economic pacts and mentioned tariff-free business involving India.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2NWOC1JM05PRlFOZFhqWkZJaXNPTWxQX1cxM2RLdHgwMEtxb29Eam9qVGFLNlk1R2p6T2lEZjFvNVo5a3d0bGdZd3A0elpyQTZvSjdEVWJfUDZ1Rm9MOGo2Z1hiOG9pXzVWMEZGbWdRc3UzUHZ0aE9ZYWpVcy1qLVZnYU5taU9OOGExSWlrS1QtUTNSRGgyR2Q3TlA1bDhVYzBwa1hGbUVRT0NxREdMa1FnMzlwZ3hXOUxkTV9td0drNWJVcVFtN3dLZDdQSmZBd1BZV0NmcXdvdG9yTDAwRGZJNFRCYWk2SXlsN1BIOG9XY3FCUF8w?oc=5",
+   "norm": "a lot of deals are in the wings donald trump touts major economic pacts highlights tariff free business in india",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "\"A lot of deals are in the wings\": Donald Trump touts major economic pacts, highlights \"tariff-free\" business in India - ANI News",
+   "topic": "US India trade",
+   "ts": "2026-12-17T22:28:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10992,12 +10996,6 @@
   }
  ],
  "seen": [
-  "c5bb542cd52a9b92",
-  "c650e573d3c6d285",
-  "0c31ef304b056220",
-  "15bd3add38929f05",
-  "aabe346ff61860c4",
-  "02a3c6ab46c0886d",
   "bb031c6bcdd42439",
   "9ae24bd8a0759037",
   "1532a74b926b993d",
@@ -14991,6 +14989,12 @@
   "3b7aaa91f0fda125",
   "cdb61b5fda8d8221",
   "c56639fa71763abe",
-  "53c714a030b147da"
+  "53c714a030b147da",
+  "0b566574d67384a2",
+  "411038701422e74b",
+  "633347cb859d020b",
+  "17776f659e28e9a5",
+  "6a88730cbb65e2fa",
+  "90d1907c1178dd42"
  ]
 }
