@@ -135,32 +135,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "e448c2f47c253ddc",
-   "impact": 6,
-   "line": "Indian goods secured a 17 percent tariff advantage over Asian competitors in an interim trade deal with the US.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQlZkX3Z5dUhWQ3hWYVd4Ung1LXZkY2dTYmg0LUtvQXFtWFg0a1ozY1F5RkhXNlhRalVkSDhkYXpNbnR1OVlDWG1NQk16VHpfdUFqcHBZcWoxTDZJQTdLVldPMmZXTW5QMG91QjloOU9zM2hiWWxUTnRQaC1FNXlaTVptbDJpY0VWLVhtNng3OXJkNzM3LXFQanVkaVBOeU1YZ3RWajFwOUJjMC1INml6bVloS2hQNDRBMXNEQk5SZ1RwMUpIOVRqVlM1bXN1RWpHM3p5UVhNNWtFamh6ekxDTGdvZ0l5X0F1UktQbDhJbVBWdjh4Nm1ueE02dWFkQdIBgwJBVV95cUxQNXc1c3B6a3lOY1NoMGlkUGJUVWxaWGVGdzlTNDVIWk9TM2Q4bGZ4YnNuOEd5QmpqbS15dEdwNnpQeWNZOEVVMTFHMGdSTFJKZmtZQ29SOGpnaTFfQlJremxuZWcwV2xEaGs3bmdYWlNvajZuZjRZNWV6RUNtbVc5NFo3UHZJQWkxLUlXdUdsdWNYbTlQc3NIU1FhM0EyTDVzX1lJejRJeE5MQm0xU0ZKZW0zWlpXS2lnMnZzYWRXRHFMaDd4a0JqTm16WlFiWWpFcTBKX05iWEFubzEzN2Q0QUowc01IX2ZZQ21pOVVvTzloUnNKaUdPb2FOQ1JTbm1rckVZ?oc=5",
-   "norm": "indian goods get 17 us tariff edge over asian rivals in interim trade deal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "May benefit from better trade terms in the US market.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Indian goods get 17% US tariff edge over Asian rivals in interim trade deal - The Economic Times",
-   "topic": "US India trade deal",
-   "ts": "2026-12-15T01:59:29+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "797d7dab5678d1c4",
    "impact": 5,
    "line": "An India-US trade deal has been announced, but details on taxes and market entry remain unclear.",
@@ -7544,7 +7518,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "The Edge Malaysia"
    ],
    "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com",
    "topic": "Crude oil supply",
@@ -9618,7 +9593,8 @@
    "sources": [
     "The New Indian Express",
     "Deccan Herald",
-    "The Hindu"
+    "The Hindu",
+    "India News Network"
    ],
    "title": "Stock markets fall in early trade amid rising crude oil prices - The New Indian Express",
    "topic": "Crude oil prices",
@@ -10302,6 +10278,32 @@
    "ts": "2026-12-17T02:37:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c78b99a4151ac1f0",
+   "impact": 4,
+   "line": "Crude oil prices bounced up slightly from a four-month low following a drop in US oil inventories.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZGRzVhb3BVTDFOVWxHcHVPODA3SHdiVHVrSHJERzdJN2dKeFBiZmJuM1VJWDUyX0U0T01xeDdjWFh3ZTZ5XzVkMU1DTS1QcGRpellWODdzcEhDRUNWS0lZWnF6b3JQWjFGcHZ4d3c3YXpvSDBIV3BCd3dfQVBPYlVSWV9uQ0FSMl9UcHdZN0ZOUUd4RXhBM2FQZWdpZW96bDNnQjQ3UDJTbGJnblozWg?oc=5",
+   "norm": "wti crude oil futures bounce off 4 month lows after eia draw",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally support energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "CME Group"
+   ],
+   "title": "WTI Crude Oil futures bounce off 4-month lows after EIA draw. - CME Group",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T08:08:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10312,6 +10314,7 @@
  "last_risk_check": "2026-12-17T07:31:06.948620+00:00",
  "last_wrap": "2026-12-16",
  "retries": {
+  "052a6c641516ddb5": 1,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
@@ -10327,6 +10330,7 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b3cde8ec40c3d176": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10661,28 +10665,6 @@
   }
  ],
  "seen": [
-  "50430a9a8f3e2de4",
-  "c2bf1bc78de87dca",
-  "305759564d116a6a",
-  "a4fc879033cc1076",
-  "6228d8afe57715d4",
-  "cded76ba3a9df2fd",
-  "1ff4d78ac449beaf",
-  "3ea00d9e2d54db91",
-  "0494d49d64a42ea3",
-  "03b865ebae609f24",
-  "d7315c5aea1f4028",
-  "200639387d439272",
-  "1752949a90a565b9",
-  "fcf449c2bf372580",
-  "a07d611a119654fa",
-  "96b3253f690a1aee",
-  "07a5a3c0d56bd9cf",
-  "c6afb480ded3b926",
-  "16cbdc9eaa862130",
-  "9f64ee96c999a5f9",
-  "a763bfd1e6bd4a6b",
-  "98acde374ac78f8b",
   "ded3c56108ed5ffc",
   "bba728ed3fee1ff2",
   "19cfb8a7bb56e46e",
@@ -14660,6 +14642,28 @@
   "0d89374d9b6d1182",
   "3646318a00e31541",
   "a8695d553beab34d",
-  "dd01ff4750f34da8"
+  "dd01ff4750f34da8",
+  "32720deac68cad59",
+  "c272c59b435f967d",
+  "1554a644bfa0b0ee",
+  "55f59530fe2376c3",
+  "06a42beb28495dce",
+  "d05bbb8315c24474",
+  "1fc18d308155ce27",
+  "80147ce1dacb9414",
+  "152908d92c5482bb",
+  "58f2d2e10b43a1c1",
+  "df749c8b7d82e023",
+  "1da8038982fb2140",
+  "9b0318f3256f48f3",
+  "2363f95a0a4bc172",
+  "76150a49a922ba5b",
+  "0645ba0c4fedfe22",
+  "ab59f77de55e2c0a",
+  "40a6b42920c81d5e",
+  "6d2c0fa1303d7b95",
+  "e86f47d46de934bd",
+  "c78b99a4151ac1f0",
+  "f73444a1736641a6"
  ]
 }
