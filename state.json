@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "adfaaf25c6ab5605",
-   "impact": 4,
-   "line": "Dangote Refinery and other depots cut petrol prices following a drop in global crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVF3VndTRUJvdDBlOGsyODZKeENqaTA4dWlEblV5RzFXTENFYWVCSlJoSG5pNkFzOFhvY29QaF93Tk8xQmJ3cndma091dmJ4T2NTY3Q5RTdSNXlXWWM3dUlpbmZRS3RfaUFsMFFTc1QwUnRRYjF3Z3hieU9ZcWJWRm9JeHEyblc2MVE3d3g2M1NhdFA5UWNLZXhNQV9td3RoZ2g3MF9VT1Q3QmxtejhQX0hjeGZMeHlIbHlQcDNrOFI?oc=5",
-   "norm": "cheaper petrol dangote refinery other depots cut prices as crude oil falls",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil and petrol prices reduce revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Legit.ng"
-   ],
-   "title": "\"Cheaper petrol\": Dangote Refinery, other depots cut prices as crude oil falls - Legit.ng",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T06:01:16+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenlzWnBZdk1RVG4tbkRpMkNjVUlkMkVBRDR5eDRwS3c0X0poMEIxSzhESldDY2NESmpidEZ3QVQtRURvS3FsS3pYdkVGQml1VWs4aktaRTdSMmJKNkVOUG5qcjlyaHNnZjRxZVJSSFdkU1h5VjF2TE56M0loT1YzOHpsM3luSDlMZkJZZ0dHVDlDMHZX?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (richtv.io)",
+   "title": "Treasury yields went up while stock markets bounced back and Brent crude oil reached $87.84.",
+   "ts": "2026-12-17T12:01:23.925265+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil prices and global yields affect inflation and investment flows. Higher oil prices can increase costs for importing nations."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "global_macro",
@@ -10235,6 +10220,32 @@
    "ts": "2026-12-17T11:27:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f3ad05e1571d09dc",
+   "impact": 5,
+   "line": "Treasury yields went up while stock markets bounced back and Brent crude oil reached $87.84.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenlzWnBZdk1RVG4tbkRpMkNjVUlkMkVBRDR5eDRwS3c0X0poMEIxSzhESldDY2NESmpidEZ3QVQtRURvS3FsS3pYdkVGQml1VWs4aktaRTdSMmJKNkVOUG5qcjlyaHNnZjRxZVJSSFdkU1h5VjF2TE56M0loT1YzOHpsM3luSDlMZkJZZ0dHVDlDMHZX?oc=5",
+   "norm": "treasury yields rise as stocks rebound and brent crude reaches 87 84",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Brent crude reached $87.84.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "richtv.io"
+   ],
+   "title": "Treasury yields rise as stocks rebound and Brent crude reaches $87.84 - richtv.io",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-17T11:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10265,7 +10276,6 @@
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f3ad05e1571d09dc": 1,
   "f8e8e4ab41fcc2c5": 1
  },
  "risk_history": [
@@ -10615,23 +10625,6 @@
   }
  ],
  "seen": [
-  "a397e0759d186ea6",
-  "e0acc9a365eba328",
-  "639c8b43c6805583",
-  "b585e5705e6e035b",
-  "4e981cf453bf96b2",
-  "9656be29a7c5a3e1",
-  "9fae1010a0f64d73",
-  "aef10089094880fb",
-  "40630f8e4b6f8958",
-  "914883423d307277",
-  "9f095223929b9074",
-  "a87c10908551d8f9",
-  "6e6bb59e746910d2",
-  "1f5d54a5e3f3e3ef",
-  "bd9f6cd0cfd67d75",
-  "5d2967aff26c558b",
-  "92d47b552656b000",
   "ee4c22288d528029",
   "afa7c179911e195c",
   "0fceba5483376f70",
@@ -14614,6 +14607,23 @@
   "4d7247e8a9c7d27c",
   "f74aa393d1df8291",
   "ea767dfaeac5eb98",
-  "05debd40abc701d7"
+  "05debd40abc701d7",
+  "b0553c7ed9bf52f2",
+  "3430aa9e46d5c7be",
+  "29d1d277aea4b241",
+  "5356e8d6a9942396",
+  "92546f58a2132ea7",
+  "e4e3937495455a4f",
+  "232c835d3d39d003",
+  "6bd876a13b59e41a",
+  "717f1bcd1826d97e",
+  "a03358aeabe4f7f4",
+  "7805d5e0263d45fc",
+  "3abc757ae107c1e9",
+  "141351cebcc6af98",
+  "b362d73264975a81",
+  "36211a12164a4eff",
+  "910bcb522e549d39",
+  "f3ad05e1571d09dc"
  ]
 }
