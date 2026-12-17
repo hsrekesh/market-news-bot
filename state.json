@@ -339,97 +339,19 @@
    "ts": "2026-12-17T00:15:44.914550+00:00",
    "verdict": "positive",
    "why": "Markets care because trade deals can change costs and profits for companies that export or import goods."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEhjVjhzUjJNc2twSGw2RlFQbXl3ZGRzRFpXMUxtM2FRMklNc3ZQeGt5bkNad3N6TTIzWW9UN1k4dkRUMGJ6d2JTNFFHOVlYZWRLa1NFV1R3ZGpIR0M2MWZiTGQzdEdFbGtud0xUS3ZiRjkwMWQ5WDU5US12TlhvMVRPdkR5Y2tJMm9Sb1ZHc2tlUXNhNFNONEVVTmVIdjh4czltcG0xMzFBODRKcjZ3dWxvWHEySmxnNXBQYkJUOW05em1t0gHKAUFVX3lxTE1jWlhfbHh1QzhIcGlQXzZlbXpnVG5JOG5oQ3FqR3pGRnllTW9WeUtCdk9tUWRZZG13ZE03LWRzbXBWbENnOWZFTVdyUC0wUmJjMUt4YUpQVDBWUXBOdFkzT2VGazkwUzd3eWdfZUpybzNvLUZxa0ZHWnlGRVBwZUNaZHU3U1BtcEJxR2xHVXlNRHVRcXlFTUNRV1RJcXE3NDhsOUItWWJUQnRBTl9LVVJwdk53eVJvVkxCVDFzVEZfdlQ5aERxZEtKeUE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "India and the European Union have progressed on a trade deal involving tariff cuts.",
+   "ts": "2026-12-17T00:45:53.667736+00:00",
+   "verdict": "positive",
+   "why": "Trade pacts can alter import costs and business competition, which matters for broader economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "c3d46d70f47dae94",
-   "impact": 5,
-   "line": "November inflation came in lower than expected, but economists still anticipate more interest rate hikes from the RBI.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQXdOWlN3eU5HbGkyUWJHa0VGNUZncEsyMkxLbEdSekdRYnpNelM2X0E5eXdGLVlPTFVfQXczaUM3Q190Y1J1SFcyQ3g0SGYyQWhCZWlrNWpoc1dVWkxaTjM3OWZvc2VLamJVc0VlVzBUWE1rYnkwdDVXUXZGZm5NZTFDYWl2SW5XaC1fMmctaVdSWm5MSng1R2pBSmlwUdIBowFBVV95cUxQT1l2b1l0YTdmT3NfVmpnV2FiSk9XLWNobGlLdkpVWXZNSDlfVFlGa01fU2RvY2F6VzItYmRFMC1MWnRmRWl3ckV4OGxhbmlLbVBEb2VnR1Y4S05LRkYyVGw4endhVTBDYXFjOU50amFwSUFBdkFRcmVUTDYwOF9xZ1VHeTdDMDl1a21BcUVVaUF1RFN5Ti1GVjdoVldXUVltRnAw?oc=5",
-   "norm": "november inflation comes below estimates but economists see more rbi rate hikes ahead",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates help lending margins but can hurt total loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans costlier, discouraging new property buyers.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising loan rates make vehicle EMIs expensive, which can hurt sales.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "November inflation comes below estimates, but economists see more RBI rate hikes ahead - CNBC TV18",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-14T17:11:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e4b6e59822d32075",
-   "impact": 5,
-   "line": "OPEC lowered its oil demand growth forecast for 2026.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdGo3eTVDUWp5UkpkRVF5RXk1VlRKM3ZkbHhCNnhoUVZqTmMwYkpEOUdwR04wQ0NkLXpNdlktRDZuU3daU3RXZWFscndMZFFad3k4Qk5IVGc5ZDJzcERxeERnUm50MkZSVEtWQ2gxY01vNFdrbUpTRjhSZ1kybnZld01yWEt4dw?oc=5",
-   "norm": "opec revises down oil demand growth forecast for 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower expected demand growth can weigh on oil prices and energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "OPEC revises down oil demand growth forecast for 2026 - News On AIR",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T16:02:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fdbad5238664db97",
-   "impact": 5,
-   "line": "Crude oil prices fell significantly despite tanker attacks spreading in the Gulf of Oman.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOei0wU003QVhqTzBTZjZXWXlNUE51NFNzdEZDMGpvVlgxM3pfNERRNlE0M1ozMkdmbThkNGhNYkVkc3gtUTc4bnNIMlNvQ2x4RGlSMDVVQWxYMmd2MDZOaGRYSHgyYXp3dGhfeWR3NmdUaHM2MlNtUjZOUi1yZUVPNHptbVNNbWxSTGgxbXdqX3hSeExQdnNybWNnTVNXaGV4SkdxQWNEajhUZUlMVlVQUFlwd25mTlc5WUVpaWRldUFOaEFVdjlzSWNB?oc=5",
-   "norm": "tanker attacks spread deeper into the gulf of oman and brent still fell more than 7 last week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Energy News Beat"
-   ],
-   "title": "Tanker Attacks Spread Deeper Into the Gulf of Oman, and Brent Still Fell More Than 7% Last Week - Energy News Beat",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T17:54:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10479,6 +10401,78 @@
    "ts": "2026-12-16T22:34:45+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fd74614bf1559f50",
+   "impact": 3,
+   "line": "Bessent criticized the US central bank for past rate hikes hurting stocks.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORS1adVlaN083UENhOVNyQXY1clFKTEZtNFZpMVJ2dzRFaGQ0N1BjYzROOGdaMURZTTYwZWZFZk50VzFCNzdBVzg1UXVMVlpXUVJva2t5U3dvSFRnZ2k0SkxGTjk3QW00ZVZXeDBXMGxLbzRNSGU1TTJNc04wVjFLMGlqQkp2c2FBWE5WR1kxLUxkaldzOXh0bTFTVXVqOHJETXhyNExjbTZUbUFwMDdnVw?oc=5",
+   "norm": "bessent criticized the federal reserve for lacking a forward looking perspective implying that excessive interest rate hikes have weighed on u s stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Indian IT firms depend heavily on US markets and clients.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Bessent criticized the Federal Reserve for lacking a forward-looking perspective, implying that excessive interest rate hikes have weighed on U.S. stocks. - 富途牛牛",
+   "topic": "US interest rates",
+   "ts": "2026-12-16T21:54:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0db8d897a0ac46f7",
+   "impact": 4,
+   "line": "A potential India-US trade deal could increase gas imports from the US while leaving crude oil imports unchanged.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkxrZFhzQ2FoTnVVWVd1SlpEUmdhSGRJODBSTzBsNWJsLVk4LUZvSnNBQkhvazFXWGNSOUhaR3NUaFg5dFY2d2dhYk5KWWkxR2M0VmxVNHFZaEwxeTZwZHNFbVlFS0N5NkR1c1hMVmU2TEZscW0zcHM2ZXJWZnBrZHhFNUhsUjhMeEwyZ0wxZEpSakNoWHphZms0T1NZVjg?oc=5",
+   "norm": "india us trade deal could boost gas imports but not crude oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Gas imports may increase under the trade deal, while crude oil remains unaffected.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Industry Odisha"
+   ],
+   "title": "India-US Trade Deal Could Boost Gas Imports, but Not Crude Oil - Industry Odisha",
+   "topic": "India-US Trade Deal",
+   "ts": "2026-12-17T00:00:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "85981e7a17341210",
+   "impact": 6,
+   "line": "India and the European Union have progressed on a trade deal involving tariff cuts.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEhjVjhzUjJNc2twSGw2RlFQbXl3ZGRzRFpXMUxtM2FRMklNc3ZQeGt5bkNad3N6TTIzWW9UN1k4dkRUMGJ6d2JTNFFHOVlYZWRLa1NFV1R3ZGpIR0M2MWZiTGQzdEdFbGtud0xUS3ZiRjkwMWQ5WDU5US12TlhvMVRPdkR5Y2tJMm9Sb1ZHc2tlUXNhNFNONEVVTmVIdjh4czltcG0xMzFBODRKcjZ3dWxvWHEySmxnNXBQYkJUOW05em1t0gHKAUFVX3lxTE1jWlhfbHh1QzhIcGlQXzZlbXpnVG5JOG5oQ3FqR3pGRnllTW9WeUtCdk9tUWRZZG13ZE03LWRzbXBWbENnOWZFTVdyUC0wUmJjMUt4YUpQVDBWUXBOdFkzT2VGazkwUzd3eWdfZUpybzNvLUZxa0ZHWnlGRVBwZUNaZHU3U1BtcEJxR2xHVXlNRHVRcXlFTUNRV1RJcXE3NDhsOUItWWJUQnRBTl9LVVJwdk53eVJvVkxCVDFzVEZfdlQ5aERxZEtKeUE?oc=5",
+   "norm": "3 deals in 4 days tariff cuts on 99 5 eu imports under fta",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "3 deals in 4 days: Tariff cuts on 99.5% EU imports under FTA - The Times of India",
+   "topic": "EU trade agreement",
+   "ts": "2026-12-16T21:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10810,18 +10804,6 @@
   }
  ],
  "seen": [
-  "ac143057483a141d",
-  "ba8803eb89ef5a22",
-  "a601e9c06de75bf1",
-  "3e39bbd4591914b8",
-  "b5500cec9483cc3f",
-  "5fdd73d352729507",
-  "3bea0239141b2b97",
-  "5877bdbbb552deae",
-  "33bd2f45543974b6",
-  "b9425b689b190d44",
-  "82052faf110f09cf",
-  "492658ddf476b7c2",
   "10257cc7930d52ca",
   "51a7517202b037a2",
   "90cd3eef2528458c",
@@ -14809,6 +14791,18 @@
   "51a23822c2b2b176",
   "630d510101c4556b",
   "ea5e37358ad5b4b6",
-  "238737435ac78110"
+  "238737435ac78110",
+  "342d6cb34c8d8fda",
+  "d64ca00af904cc48",
+  "e687f35bff036d5b",
+  "1e2a8e547421e052",
+  "5bbe65716522a531",
+  "cf3df14b2a435ddb",
+  "a742ee75cf3fae1e",
+  "fd74614bf1559f50",
+  "0db8d897a0ac46f7",
+  "c10aeaafdab7468c",
+  "5e312d9cf6b5a91c",
+  "85981e7a17341210"
  ]
 }
