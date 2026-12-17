@@ -119,56 +119,19 @@
    "ts": "2026-12-17T13:31:09.882687+00:00",
    "verdict": "negative",
    "why": "Markets care because higher US interest rates can pull foreign money out of Indian financial markets and weaken the Indian rupee."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXZnRlkzMUJPX2hzSUdaM0RYYzRFc292cUoyLXBxLUdZQno3V1g5YmhRbnk0TG1vX2hqZDA1NVc2RDRIWDc4YXlTa21xTlBuY1d4WDdrVzl5VkhKTUtQcmpMZUY1MEVSRXk5OE1jOXdLUXNOc3RvTS0wTG9jV3dqMEMyb3A3cUVsMUVjRDdqaXBhWEo2QTR3OC1MNWxicHBmYjNqSHF3cGd5V3M?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FinanceFeeds)",
+   "title": "Brent crude oil prices rose to $88.83 after attacks on oil tankers near Fujairah and Basra.",
+   "ts": "2026-12-17T14:15:51.500378+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, creating inflationary pressures across the wider economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "107ffd32ea69c714",
-   "impact": 5,
-   "line": "Avanti Feeds and Gokaldas Exports share prices rose after an India-US trade deal led to lower US tariffs.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTERpcEFXdFhsandDYXU4M3FaUmozWDdUOFZhVnRaOEc4OHM5bTZ6SGxqaUdyWEhpeFJmUURHNVRWcE5hNzAzNzRkaThmcjNPX01PU2M3alpPMmVGbENVYWtsM0NmMGo4b0czdjR5YlFqcldLMDBpZ051b29GQzJ2TlhjdEU4VnkyQ0hSUEs0ckNjclVuNC1TWTZYN2RRcE56anVNQWJFT0NnLXFON2tQSk50TWFCVVhrLVE3eERTN3h1V1JBcHpGdWc1NXl4V29qSUQwMVo5M1dVWmM?oc=5",
-   "norm": "india us trade deal impact avanti feeds share price climbs gokaldas exports gain on lower us tariffs",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "India-US Trade Deal Impact: Avanti Feeds Share Price Climbs; Gokaldas Exports Gain On Lower US Tariffs - Kotak Neo",
-   "topic": "India US trade",
-   "ts": "2026-12-15T06:12:57+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f5edb86001b1fba9",
-   "impact": 5,
-   "line": "India and the US signed a trade deal keeping tariff-free access for Indian generic medicines.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHRhcTdhZjZ6VnlGRUFRYUN2Q2xMN0lyVDlRbU9raGllU1pSR2FJRGYwdjR2aGxzeXpIVDBTWFRZeU5IZ1p3TG5fVE00NER4ZlR6Y1dBSmd3TzBRejdHa0ZWQkQtdWhQUzg3Qzd5SGxVNkRDLVMweWg4WWJhcG94SG9nLWRhdHc0UnFhMkxjc3piOXhRRzdHal9ET0ctSl9fbzlnbDdTWFE2VTQ2NG1fYzdjQ0tGd1dpbzdqV0VKLV9hdDlDYVdyQTB3azJRcVdi0gHWAUFVX3lxTFBvd2IweUh1RjExQUFydU4zb2xrUVpkME82UmVza1c3TU1rNlR2OXVmTmZucVVBZHpjcjJsOTgyeTZSbWg2dXdobmJHYzBFdm5VWkc2V3NpVGwyX1dnbHViTzlldjRXOHRmMGRtalZHZGJhSE9NcG1aQTV2VWlVQUN2RE5XZjFKaU9zaXNxcW5Uc0VLUGN3UHhLbXNQeHI0WldnNWVGclN1RURwVExaN0RJYXNtb1U0S3E5QVhBNjFIbGdURUJVbU9kdU1uaFRxdDQ0STRqaGc?oc=5",
-   "norm": "india us trade deal retains tariff free access for generic drug exports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Tariff-free access to the US protects export earnings for Indian drug makers.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Business Standard",
-    "The Economic Times"
-   ],
-   "title": "India-US trade deal retains tariff-free access for generic drug exports - Business Standard",
-   "topic": "India US trade",
-   "ts": "2026-12-15T07:14:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10381,15 +10344,56 @@
    "ts": "2026-12-17T12:48:36+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "aa853cbd8d805e46",
+   "impact": 7,
+   "line": "Brent crude oil prices rose to $88.83 after attacks on oil tankers near Fujairah and Basra.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXZnRlkzMUJPX2hzSUdaM0RYYzRFc292cUoyLXBxLUdZQno3V1g5YmhRbnk0TG1vX2hqZDA1NVc2RDRIWDc4YXlTa21xTlBuY1d4WDdrVzl5VkhKTUtQcmpMZUY1MEVSRXk5OE1jOXdLUXNOc3RvTS0wTG9jV3dqMEMyb3A3cUVsMUVjRDdqaXBhWEo2QTR3OC1MNWxicHBmYjNqSHF3cGd5V3M?oc=5",
+   "norm": "oil price today brent 88 83 after tanker attacks near fujairah and basra",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T13:26:57+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "179376b531c3c534",
+   "impact": 4,
+   "line": "The European Central Bank raised its key interest rates by 0.25 percent in December.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDZEcW5yWlhvVk8tQlNhWmN6c3lQRE9vQVpPRTZPUEVLck1HMzJHSmhzNTA1QWUzb3poMlIxM2hILWJlRk8tVmxaNkdkaWRzVXpaaU5oMXFtOG1xbVVoU25uZldhN3Axbi1EMC1jeDRBdWJsRktUdHZQSmlRQjJJSjlSbkRzc1lnZkFHdG1UdXQyVC1yUHh2Y0M4aUZrM1JvU1J3NWRSZUw1TVVKSmZFS2dCbzZaclpZLUtlcVl5YVdrdUVsX2Vv?oc=5",
+   "norm": "ecb raises key interest rates by 25 bps in december monetary policy meeting as expected",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected - investingLive",
+   "topic": "ECB interest rate",
+   "ts": "2026-12-17T13:15:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T11:45:47.418507+00:00",
@@ -10398,10 +10402,10 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "179376b531c3c534": 2,
   "18aa392d6a39d245": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "3a408f30094a2433": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10413,7 +10417,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "aa853cbd8d805e46": 1,
   "ac649e20e7f13197": 2,
   "acf6291469eb1362": 1,
   "ba2f5e9be92deba0": 1,
@@ -10421,7 +10424,8 @@
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f8e8e4ab41fcc2c5": 1
+  "f8e8e4ab41fcc2c5": 1,
+  "f8f66f2935ba8533": 1
  },
  "risk_history": [
   {
@@ -10778,24 +10782,6 @@
   }
  ],
  "seen": [
-  "7d447c6f7a2fd62e",
-  "8ce763acfa9269bb",
-  "c130e9493e851f69",
-  "da97217e3c50c1fa",
-  "b54a90b46ecd7355",
-  "f3ad0ee69285a358",
-  "f5826d0c8e70507e",
-  "0c6b64417d6f5285",
-  "1ade2a51a16fdd93",
-  "5d805991e08f148b",
-  "f697843e73dcda94",
-  "3ece7da08ea9b4f9",
-  "67d9cf74755f60e9",
-  "381b0424cebfd7a4",
-  "f9819c8ad6b50967",
-  "6e079e48905ac9c7",
-  "f3053bc3f513e2bd",
-  "9a8c839cc3bf3a6b",
   "7e56529012e3ef1d",
   "c1f7c1d702ea2017",
   "f528dcc82227b86e",
@@ -14777,6 +14763,24 @@
   "47f939773ecc4402",
   "9fc0a2a831d27b62",
   "6897c0624dbda068",
-  "1f9c8bc9f7c11360"
+  "1f9c8bc9f7c11360",
+  "5ae8f87f93b02490",
+  "55be154437793fbd",
+  "9bc8ffe68c19f6c0",
+  "00b573fe828aa7e1",
+  "ca4f36135d79719e",
+  "d99457c08f92adfd",
+  "5f2a713fa2ee879d",
+  "053bcd142708539c",
+  "6af9d0f939b9b01c",
+  "3cbff1f1885710b8",
+  "b0599ca0fdcacaa1",
+  "6acd5f2976992825",
+  "700eaa1cd7965c3b",
+  "6448fdfd88bf2160",
+  "0eff6e48474498a6",
+  "5e835566ff4aaf46",
+  "aa853cbd8d805e46",
+  "179376b531c3c534"
  ]
 }
