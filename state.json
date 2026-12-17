@@ -10383,20 +10383,11 @@
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 403",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 403",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T02:31:08.017073+00:00",
- "last_risk_check": "2026-12-17T04:01:21.205515+00:00",
+ "last_risk_check": "2026-12-17T05:01:24.047288+00:00",
  "last_wrap": "2026-12-16",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10412,8 +10403,8 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9cc094ec7c85f45b": 1,
   "9ff197509c232072": 1,
-  "a55ebde2b0b40b0e": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10734,30 +10725,13 @@
   {
    "score": 50,
    "ts": "2026-12-17T04:01:21.205515+00:00"
+  },
+  {
+   "score": 52,
+   "ts": "2026-12-17T05:01:24.047288+00:00"
   }
  ],
  "seen": [
-  "a67872ab1654f660",
-  "b4abc15d39f5ee2e",
-  "575f5529ada332fe",
-  "6145e79ed14bdb14",
-  "1be7429fa6a57a00",
-  "3f4acae5158c2801",
-  "40cdfd2c0d1022cd",
-  "dbefffcaa1e941f4",
-  "3cac881f8a614d45",
-  "07dd4ca63dcd61cc",
-  "7103f542755100e2",
-  "12a3cb15b02f5a35",
-  "c7ccf900540c7e0d",
-  "aab30f5864f494b5",
-  "335bddd6bf634994",
-  "c77411f16944e5fa",
-  "f80f5a5d2d0c533a",
-  "8790b8d6a10ea295",
-  "a048993dd8fea8dd",
-  "aec28bc9e52760e6",
-  "dc15347788831ac1",
   "622ff784a963a7eb",
   "4dec89ad5c61d392",
   "02b67c0274065022",
@@ -14736,6 +14710,27 @@
   "87a6b756872d3c1d",
   "eea926e52894bf60",
   "a0f4b4a652a4c17d",
-  "e5e72abcadb0cf53"
+  "e5e72abcadb0cf53",
+  "54d459de2c04db64",
+  "2fba86a09a364461",
+  "54c3f72232c9f356",
+  "1e45a5cdff6f1b54",
+  "7d692e36f277b84f",
+  "f96f986e47a68c30",
+  "7eee8a88bea1822d",
+  "a55ebde2b0b40b0e",
+  "0c81e0adc60cde5d",
+  "5381f9bb57eeb55a",
+  "c9fdf13e537a735c",
+  "7ef34cfc4bc23adf",
+  "0c6788329ffe8a06",
+  "3d67058d2c332e35",
+  "ddd4f1b973ba6f5b",
+  "aa0e84c399039428",
+  "6ee0682823abe832",
+  "c408da4095587f8d",
+  "e4a3739e0bceda60",
+  "41217e27d8670dee",
+  "85cbb4dbe9f2b9db"
  ]
 }
