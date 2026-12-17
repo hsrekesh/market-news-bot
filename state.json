@@ -259,61 +259,19 @@
    "ts": "2026-12-17T21:31:10.394556+00:00",
    "verdict": "mixed",
    "why": "Markets care because trade pacts change import taxes, affecting local competition and manufacturing sectors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNzlQcWJ5Q09wSlJOd0ZBU1ViRWstRk9rTTVnT2dJTEZJeEFtVWtWekdkMFFOR2FlTi15dlJvbU5jdWpBZTZpR3pMcUdnVE1RS1pjNTBOZnZqTl9kUEhYaWpmMS1XSUJySWQzT3BXQW0wamlMTW91TC0xTllRMzVLNnpXY01saF96ZDFyQ1dlYVlsMS0yajVBYlhISTlOdUxRTGxRT0w5MDRjS2ZpZEFQSTRkU3BFRG5XYXlmRVgyV2RSMnMzVXJGUTdqUTRNdVNSQWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Exchange Rates UK)",
+   "title": "Financial firm Natixis predicts Brent crude oil will average $85 in 2027.",
+   "ts": "2026-12-17T22:15:46.056192+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because future oil prices influence inflation, currency values, and the operating costs of energy-reliant companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6aca336a5f495e8f",
-   "impact": 5,
-   "line": "Global oil prices remain near August lows even after Saudi Arabia cut its oil production by 12 percent.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQk0ya3dyM2hmaEJZaWt1d3pKcGtqZDF5czRnTVY2LUIwQ2l1VGRzUENvTThpUWZsV2tXbzY4dGN0SUhPUFZwU2JMZ2JMemp4aVJoX3dOQkJ0M1RpcjJhQ2FXQkZYR1lYTGVGNU9Kd2gtQXZBTk5vdFhjRHcxNE9uUmhRcGg2cjA?oc=5",
-   "norm": "oil price near august low despite 12 saudi output drop",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global oil prices can reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Gotrade"
-   ],
-   "title": "Oil Price Near August Low Despite 12% Saudi Output Drop - Gotrade",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T10:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "80799843d49e6750",
-   "impact": 5,
-   "line": "An India-US trade deal gives tariff protection to the pharma sector, leaving medical devices questioned.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHRtUU1JeGNsMEZraFl5OVZCNHJHMmFaNzVFMEg4aHZqeWFfTy1PMFNBSHVfSFl3TjItdlVidFloenFhaTB4Vm5RSDBrNEFXdGcxclgzZFM0SjRINElHNjN0MWJsUDQzU2tMaTl3R3h1NnEzbURCaDdVV0tnVmdUQlpMUU5oOGlaUHJqYXRiRmRfb0gwY0x0QVU2UXc2WDhjcFN3cmlTYWpvX21YQXIxTUpzWWx2ZWw5?oc=5",
-   "norm": "india us trade deal pharma gets tariff protection but what about medical devices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Pharma gets tariff protection under the trade deal.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NDTV"
-   ],
-   "title": "India-US Trade Deal: Pharma Gets Tariff Protection, But What About Medical Devices? - NDTV",
-   "topic": "India US trade",
-   "ts": "2026-12-15T11:53:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10582,6 +10540,58 @@
    "ts": "2026-12-17T16:24:58+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c56639fa71763abe",
+   "impact": 5,
+   "line": "Financial firm Natixis predicts Brent crude oil will average $85 in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNzlQcWJ5Q09wSlJOd0ZBU1ViRWstRk9rTTVnT2dJTEZJeEFtVWtWekdkMFFOR2FlTi15dlJvbU5jdWpBZTZpR3pMcUdnVE1RS1pjNTBOZnZqTl9kUEhYaWpmMS1XSUJySWQzT3BXQW0wamlMTW91TC0xTllRMzVLNnpXY01saF96ZDFyQ1dlYVlsMS0yajVBYlhISTlOdUxRTGxRT0w5MDRjS2ZpZEFQSTRkU3BFRG5XYXlmRVgyV2RSMnMzVXJGUTdqUTRNdVNSQWc?oc=5",
+   "norm": "wti and brent crude oil price forecast natixis sees 85 brent average in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price forecasts impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Exchange Rates UK"
+   ],
+   "title": "WTI And Brent Crude Oil Price Forecast: Natixis Sees $85 Brent Average In 2027 - Exchange Rates UK",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T22:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "53c714a030b147da",
+   "impact": 3,
+   "line": "A proposed trade deal between the E.U. and India could lower import taxes on certain European wines.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHVtZFdqVVg3ZUM4cXl2QTFndDMtaW5xam1odjlscjB0TVlVLVJLZTF5Z3YwWWk0MGZ1UTJwcy14bTBzWVBPUVJYZ0hKazNEbE5OVHBydVh5MHhqSnJPcjZTejlvVkdMdzZ2YWphWnlkeDZNckxVYlhKREZycnVGejY0ZkNYeDJzTktuQVdqd2ZTSGQtSkljWnJKdkVOTk5hU2Q5MFI1TUx3YVZFZVNKQUwyWjZVUDZ6cHN6aHNqVXAyakF2OExDd2RsQlQ2aUFMc1V6eXpaY9IB3AFBVV95cUxNMElDbGt2WVBqM2g4NXRMNDRjZThzeEplNDNQNlRKcHdXaXNzSU5vNDNVU1JpS0NWQllqRXZhOUVNb0Fxd1Q0d3ZoM053UlVydzZEQ0E4NHhLdFBOTG4ycHNQREFsY2RCT3FRN2laRVdFUGZhSU5PVmJFYjBzT29qNXlPckRheHUzb2pPcTlPWVlRZ214b1N1WHlfczg3ZVN3MVhNYVJEU2oxMzdVUjlWVmNKQzFEMmw5VUJPcXBpbndOY2xqdllTWks2NkdaSlNuVzRRNnVfUEIxMGsx?oc=5",
+   "norm": "e u india trade deal would cut indian tariffs on some european wines from 150 to 20 30",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Imported beverage costs and domestic competition could shift.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "E.U.-India Trade Deal Would Cut Indian Tariffs on Some European Wines From 150% to 20%–30% - Vinetur",
+   "topic": "EU-India trade deal",
+   "ts": "2026-12-17T18:39:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10982,9 +10992,6 @@
   }
  ],
  "seen": [
-  "311098e99c71c314",
-  "c87142881ad1f0f5",
-  "12942588d283b634",
   "c5bb542cd52a9b92",
   "c650e573d3c6d285",
   "0c31ef304b056220",
@@ -14981,6 +14988,9 @@
   "21af78314dae69d6",
   "c28a6791babe1609",
   "14bd17834ccbd78f",
-  "3b7aaa91f0fda125"
+  "3b7aaa91f0fda125",
+  "cdb61b5fda8d8221",
+  "c56639fa71763abe",
+  "53c714a030b147da"
  ]
 }
