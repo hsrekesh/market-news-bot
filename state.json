@@ -54,32 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "9fae1010a0f64d73",
-   "impact": 3,
-   "line": "Crude oil prices showed mixed movements with some grades slipping and others edging higher.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEhuV2Y0dmZ2R21OVDU0U3k3YUozdlY4X3YxeXdnN1MyU2pvZTlxQkJBQi1PY1ZYUnAyT19OM21HcDM1WENlTm52OE9fYlJocHl1dHU1Vy16aG9Yc043TnBhOVJrUzNJOUZnUmJaWjZJOEtHSUt1MXhUUThmMGV5WlRuMXZiT1lMUGxJVEx1TkxIZjJIWm5xOTd5amxLTWl2dUZEcWJrZmtqWU5PcHVwTU5CbTVxenBmUUs2eHRTTENQdWfSAdYBQVVfeXFMUHlIZ1FmRjlva19Jc2xSVFV6OEdJZ3VQU0kta09VUnI2cmpPNnFMQkNTOVBfcDgtQng1ZTJ6dnhPRUF1Tmt1UVlDVy02RHlDb21VNkxMYXBrN1k1ell2ZDJGTE05MEc4Z3NWZHpWREV1RkNCbk5FcHBHNnNZY0ktWXE5c0tjOG1OZWx5S0hPOExLMHFqbE1iQURkNFdlRzdmSm5NWFNNanhFMmhhSlhqM2JKRjdqc3JqbFBDcUJxYXo5NHpLdFJCY0pTaUZrbXJ1elVTOUNJQQ?oc=5",
-   "norm": "oil price wti and uae s murban crude slip as brent edges slightly higher amid",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Different crude oil benchmarks moved in opposite directions.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Gulf News"
-   ],
-   "title": "Oil price: WTI and UAE's Murban crude slip as Brent edges slightly higher amid - Gulf News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T01:47:24+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "aef10089094880fb",
    "impact": 7,
@@ -10225,6 +10199,32 @@
    "ts": "2026-12-17T03:22:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8583aed2ca5aab62",
+   "impact": 4,
+   "line": "The Reserve Bank of India announced an underwriting auction to sell government securities worth Rs 33,000 crore.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+   "norm": "underwriting auction for sale of government securities for 33 000 crore on december 18 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks act as primary dealers in government bond auctions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+   "topic": "Government Securities Auction",
+   "ts": "2026-12-17T06:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10239,6 +10239,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "3646318a00e31541": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10253,6 +10254,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "c4bdc8d088daef33": 1,
   "d5a74427ca9602e0": 2,
   "dd01ff4750f34da8": 1,
   "ee73408efaa7668b": 1,
@@ -10581,24 +10583,6 @@
   }
  ],
  "seen": [
-  "3d29ee97c3850df9",
-  "fcc88e772f5677b4",
-  "5468ee13dcb3278c",
-  "ca4a09442904b5bb",
-  "bf8cd25b7c712173",
-  "470c791898ae8539",
-  "8d01045b5bad591a",
-  "8a1efc69f6a053d2",
-  "d1eb1618f366ca5c",
-  "0dc6ea92f55d6f95",
-  "b97822b55a5fc783",
-  "214ee6cfbb7d138e",
-  "d9768826ac222205",
-  "18d616ced9f4931a",
-  "eb632ebdc1fc3a86",
-  "0ad988482463cf89",
-  "36285802258f295b",
-  "96d972d7d154ca06",
   "741700398739955b",
   "815527087c5b6304",
   "65eb931df7a498ab",
@@ -14580,6 +14564,24 @@
   "d3bcf2774b478397",
   "6beeeeabff54e708",
   "7da6fc273d298f1c",
-  "3fe5608c45d67b0c"
+  "3fe5608c45d67b0c",
+  "df91cfa96daace2f",
+  "4b7b6865ae5d8378",
+  "bf9049a7e11eed65",
+  "6e9b6a540a93f7ed",
+  "0973f824a3dd1a99",
+  "b9367604c2943551",
+  "70f1e30670f47be1",
+  "8a3f3e473236d91f",
+  "b224e3a82bbd1b39",
+  "5d334904e8970b86",
+  "37e3a7eb74ae87ec",
+  "65130c76c46dec37",
+  "32c4cdd396803d86",
+  "e96702efa3fdc5aa",
+  "fe5d6e9558991e7d",
+  "2dd2a3119fa4fb38",
+  "74ac17e0c3fd73b8",
+  "8583aed2ca5aab62"
  ]
 }
