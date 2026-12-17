@@ -1,124 +1,37 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZU92cERfM083SkVEbk5RRUFqUF82UUVjZGVFX3JhbndpSWVsQjBhYTRtSkl4MnZBVzNLUmZNdHlLOWZiNGhaMk5GUEdjVUxwM2luQm04YjU2OF9KdDdfRWtidDZ3SXN1dkJTOE1QajZZcjA2VG5DVHhRYUVuSnJ3YkNZUnZuUzA?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (MarketForces Africa)",
+   "title": "Crude oil prices have risen, with Brent crude moving close to US$88 per barrel.",
+   "ts": "2026-12-17T08:45:56.316187+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can negatively impact inflation, the rupee, and overall market sentiment."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUng2MXJRR19yV0M3QUtQd1VKT3R3clBvYWw0eUpXQVFTT1V2TEVsR25uY0hNR2pSd1F2MVp3LTJFYU1qUTdENU5iS2toaXlfSC1jYUEwd01uWW9KdVFTOGMzVGJJYXdubzFBMFhBTUhoZTF2ZW0wUGw0ajR1LWFwMFBVejd4Y3JaM3c?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (grafa.com)",
+   "title": "Brent crude oil prices rose to US$88.05 following attacks on oil tankers.",
+   "ts": "2026-12-17T08:45:56.316187+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India and can trigger inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnNaWE90MGxjMkN3TTNkT0F2aFZqUXBNcVNmUGYxajBGQTIyb1UwcnBCUXJPMTJyM1dqOFQtWTlfbHlSeEhzYkFHMkI0c3lNMVlYcEtBZXVBam5oWFZMMmM3a1ctSXExRGg1VGFXc3ZYRWJaOVhRZFJXVlNmbHg3VlFuTEYteFN4b0RlM0RNNTJYRlZJWXlyOGZUUEZrTkhGc2Rla2lTWEVEemtCSkM3U1I0SG4zbldoZmZUWDRLYTMxVFFoTGtfZg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ChiniMandi)",
+   "title": "India has secured a 12 percent weighted average US tariff under a trade deal.",
+   "ts": "2026-12-17T08:45:56.316187+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower tariffs can boost exports and support revenues for companies selling goods to the US."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "e1abf107aadfa46a",
-   "impact": 6,
-   "line": "An interim trade deal between India and the US involves tariffs, implementation plans, and a large purchase plan.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMi03amtiZUVQN3dXcEJPMmZZcG5BTWNZY0pzRlFiZEpRZkZOQXdaNGV0Q2VrZ1ZjSWpYYURxUUV2ZlhsclNKLWlVaUdFV2ozX2JRWHlveFFsbklnYmktRS1NQjBYeUhDX3phLXMyeGtPZGZXeXNHMWNOYTJ6dXM5NXBRM0RkNXhLT3dCLUl6TW5HaXh5YW54Vk5kc1NRakxuVnNGbW5YSjZ2RWQ3bUVzV2dwV2syMG9QcF9zLWE1MC04a1FUMno1dFRIaW5vc0VqNFhLY2d2Rjg2eWlUOHFybi1n?oc=5",
-   "norm": "explained india us interim trade deal tariffs implementation 500 billion purchase plan and key provisions",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "Deccan Herald"
-   ],
-   "title": "Explained | India-US interim trade deal: Tariffs, implementation, $500 billion purchase plan and key provisions - Deccan Herald",
-   "topic": "India US trade",
-   "ts": "2026-12-15T00:41:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "541e9bd3fdc8a2d8",
-   "impact": 6,
-   "line": "India has secured preferential tax treatment on exports to the United States through a trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFHNzgwaXBuNzhBSEZUaVVScVhCMmIxOUlIYkNnM25aT2NEOFpLLUJndGZqMlhTQ2duRVhBX21uVnM0N1ROaGlpM0ZWQTd1WDRJZFRGeVpvYm5PZnJWaXBXb2NEVmpFZVY4UThhNTZxNTBKQkQxOGhYY3VlZC1lNExJZ2t6QjFrSEVlcGxWeWF4V1dsUl8zTDZWS2o5dUkzOUHSAVZBVV95cUxNRXlwa3N5bUg1Y2pta0VJYU9UZk5JNWJ5MGdQa3oxQzBSM2hubDZJZ05ObzhKZm1HeGZ0Zkl6R1NPZ3dpZXZseHdiU3lEekJMLTE4SDlOdw?oc=5",
-   "norm": "india secures preferential us tariff treatment in trade deal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower US tariffs could help Indian pharmaceutical companies sell more drugs abroad.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Law360"
-   ],
-   "title": "India Secures Preferential US Tariff Treatment In Trade Deal - Law360",
-   "topic": "US India trade deal",
-   "ts": "2026-12-15T01:28:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ecc634d2b9a9faa3",
-   "impact": 5,
-   "line": "Rising inflation in America is forcing central bank officials to consider faster interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzNKUFhkOEVRUlZIeTlKMm5KMjBOUnRxRmpISWtBeEd1dWlsM1ZUOXJiX25hU3ZhSjJHaHdlcG04bWQ2S1p1dW91NmRjaVh6cnZWRHlBX2Z0QnVRdWpLelRTQl9lQTQ2aEtocS16UERPTXMxZGdfVjJjcnhDbExsb2gtNWsxNnVJeWl2aU10aTRPNkEyb2ZjOGFLbWdsNkpjS2lQSUxnaFVSejJIdVJ6eEFDdmd5d1o1SGZiYW9ZQkt0NWJ2SnhJ?oc=5",
-   "norm": "inflation spreads across economy putting pressure on fed to accelerate rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global capital outflows and rising yields can pressure banking stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "WBFF"
-   ],
-   "title": "Inflation spreads across economy, putting pressure on Fed to accelerate rate hikes - WBFF",
-   "topic": "US Federal Reserve rates",
-   "ts": "2026-12-15T01:59:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a809570f194ee8c5",
-   "impact": 5,
-   "line": "The US is discussing an oil deal and plans to resume crude oil exports to China for refining.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRk8tRHdmWGpMb18ycnBsQl80Wnc4aTBpd2gxOFRsRVpQZDltVDY1ZWRHNDZRY2lIMnB1Rm5QMm5LbFZvdEp5LTd2b016N2NmVHNoYTRVcWVzcDc1QVFFdUNTb2JVQ0lmVUdZV1JidGx6U2UwdUlmOUd3c1hka2U1NmtWTlRfWXZEemdr?oc=5",
-   "norm": "trump us discussing oil deal with cn plans to resume crude oil exports to cn for refining",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global crude oil flows and refining dynamics impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "AAstocks"
-   ],
-   "title": "Trump: US Discussing Oil Deal with CN, Plans to Resume Crude Oil Exports to CN for Refining - AAstocks",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T00:27:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "6889bd0bd596d4d9",
-   "impact": 5,
-   "line": "India's Trade Minister Piyush Goyal said the India-US trade deal offers safeguards against future tariffs.",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVFRIRmNiQlBPMzJfdy1uVUZ4Z1dPWkcwSDJLWHF2TFY2MHItcm1XcnJxelRLekdXWVBQRXFxSWxlRzEyYlBJVzdyaEUtUk9NaDBxRW4welJ5TmstbzJLV1plcHI0OHlvUkR6WmJfU1JjREpqMndxUFlIcENHVXIwRlIxZEg4bE53VVhVTEtLcUtLWk91SklHWXZzcWV4RmV3MlA3M2RWUDFkdExCOWtXTVVIQ24tbk5INW9lcGI5V2djT3pIM1hKV2syYjFuWTdpUmJfbmtLdFpYTEF2SW5XWDFSemlkUS14SnFKaVNfbjluUUxHRmJsVVN6WGJVbFU3cVpENXA5MNIBjAJBVV95cUxQY2t2TlNpLXJJVWVUWV9PV2Y4UkF3WWJaNklzRXpDa2xJaXVucnNmcEhSVTRCWUFUbWVDSWpiMmtQV1Jhb21JOVJBVzRjSWw2ZjNuWjVVNnpGejhMNDJndklTY0lFREc3emVNalA4cnVhTGpIcDNkTEIwNHpuNzExR2dCYWlIUVl3bFI0QkZCaG5yS0F4NllpYVhHVFA2NHo1dExlLXBMVkJtcl9ZUlBBaTNPRTI0cnd6T1UxRFRBMUkzWC1QOUxxQWZzaWZqVnhYR01uM2RrWlRNenIta3B4MDBMRV92dVJDY2l2aERpcWw2N2F6V1BVTkh0WHpya1JzbmM0WHBJeXBjNGRt?oc=5",
-   "norm": "india us trade deal provides safeguards against future tariffs trade minister piyush goyal",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "India-US trade deal provides safeguards against future tariffs: Trade Minister Piyush Goyal - The Economic Times",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-15T03:03:10+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10180,6 +10093,145 @@
    "ts": "2026-12-17T06:00:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f4cff650f7b110e7",
+   "impact": 5,
+   "line": "Crude oil prices have risen, with Brent crude moving close to US$88 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZU92cERfM083SkVEbk5RRUFqUF82UUVjZGVFX3JhbndpSWVsQjBhYTRtSkl4MnZBVzNLUmZNdHlLOWZiNGhaMk5GUEdjVUxwM2luQm04YjU2OF9KdDdfRWtidDZ3SXN1dkJTOE1QajZZcjA2VG5DVHhRYUVuSnJ3YkNZUnZuUzA?oc=5",
+   "norm": "crude oil prices increase brent nears us 88 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can slow down vehicle demand and squeeze margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "MarketForces Africa"
+   ],
+   "title": "Crude Oil Prices Increase, Brent Nears US$88 Per Barrel - MarketForces Africa",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T08:32:45+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "454310a8cb0cd814",
+   "impact": 4,
+   "line": "Gold and silver prices dropped in early trading on the MCX, while crude oil prices went up.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVFCdUwtdS01c0NfcEN3VjJnMFRwYjViMHZ2VTNQOWtWakwwREtjUkI0R2x0eDdTZzZsRTJGck1IM0E2anBXalBGNlZycjhTU2lRcE5WMVRKaFU0bVRiVk55ZDI3MVJYX0FnYWV2YndZci16VkU2QXQxbjNwMS10UGZXRnhqLWhTZEo1cA?oc=5",
+   "norm": "gold and silver under pressure in early mcx trade while crude oil prices surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices surged.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Gold and silver are under pressure.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "Gold and Silver Under Pressure in Early MCX Trade, While Crude Oil Prices Surge - Hindusthan Samachar English",
+   "topic": "Commodity price movement",
+   "ts": "2026-12-17T07:55:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6f4f9d4940a898c3",
+   "impact": 3,
+   "line": "American crude oil stockpiles decreased by 0.5% during the week ending December 11.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1JmaTgwV0wzZ0NVN1ItWHpPMlRSVW9BYmVUc25nbzVpbVg5UjlnTjZuUnVLQlE3VW81M1pRbTZqYVp5X215LTNzcnR5SE1nUldUZC1zOXNvZ0tERm9vQmpxb2VkQWctY2hxZ042ak94Wk9TOXhLeG51S1dVTkZvVWpHX0x1R0lGTWVmYS1hbkxBZ2p0Vm1pMUJORnM?oc=5",
+   "norm": "us crude oil inventories down 0 5 in week ending dec 11",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US oil inventory levels influence global oil prices which affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Anadolu Ajansı"
+   ],
+   "title": "US crude oil inventories down 0.5% in week ending Dec. 11 - Anadolu Ajansı",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T08:38:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bde81c99e83ebda6",
+   "impact": 6,
+   "line": "Brent crude oil prices rose to US$88.05 following attacks on oil tankers.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUng2MXJRR19yV0M3QUtQd1VKT3R3clBvYWw0eUpXQVFTT1V2TEVsR25uY0hNR2pSd1F2MVp3LTJFYU1qUTdENU5iS2toaXlfSC1jYUEwd01uWW9KdVFTOGMzVGJJYXdubzFBMFhBTUhoZTF2ZW0wUGw0ajR1LWFwMFBVejd4Y3JaM3c?oc=5",
+   "norm": "brent crude hits us 88 05 amid tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil companies may benefit from higher crude prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can impact vehicle demand and operating expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "grafa.com"
+   ],
+   "title": "Brent crude hits US$88.05 amid tanker attacks - grafa.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T08:16:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "90ddb8305dec57bd",
+   "impact": 5,
+   "line": "India has secured a 12 percent weighted average US tariff under a trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnNaWE90MGxjMkN3TTNkT0F2aFZqUXBNcVNmUGYxajBGQTIyb1UwcnBCUXJPMTJyM1dqOFQtWTlfbHlSeEhzYkFHMkI0c3lNMVlYcEtBZXVBam5oWFZMMmM3a1ctSXExRGg1VGFXc3ZYRWJaOVhRZFJXVlNmbHg3VlFuTEYteFN4b0RlM0RNNTJYRlZJWXlyOGZUUEZrTkhGc2Rla2lTWEVEemtCSkM3U1I0SG4zbldoZmZUWDRLYTMxVFFoTGtfZg?oc=5",
+   "norm": "india gets 12 weighted average us tariff under trade deal competitive edge over regional peers report",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "ChiniMandi"
+   ],
+   "title": "India gets 12% weighted average US tariff under trade deal, competitive edge over regional peers: Report - ChiniMandi",
+   "topic": "US trade deal",
+   "ts": "2026-12-17T06:30:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10207,7 +10259,6 @@
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
-  "bde81c99e83ebda6": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
@@ -10544,26 +10595,6 @@
   }
  ],
  "seen": [
-  "0a7f771bb9fca768",
-  "6560c502551da8ca",
-  "14b727560a82158d",
-  "d6305ac3906ce85b",
-  "32bff5cc6c7ff3b1",
-  "3133a963658ce7b1",
-  "e45e52dafa6363a6",
-  "1e635fcedb0855c8",
-  "a4f3fdcf0b7d0daa",
-  "6b3a00ac7527015f",
-  "36c4cfd5ed8171af",
-  "3954741fa4512216",
-  "8bb8a47393eb683e",
-  "2b1b6f1a176cb285",
-  "0fe63b4d32ad9aac",
-  "8bb8babe9674b66c",
-  "07bbdf71769fa372",
-  "f18212646282d360",
-  "f083c021b0a8fa09",
-  "9817ee2b8461ad17",
   "4962de51841acf48",
   "53a58e545e0b7732",
   "ca93b121ecea10d3",
@@ -14543,6 +14574,26 @@
   "b3cde8ec40c3d176",
   "052a6c641516ddb5",
   "a2b73186b0e84c5a",
-  "47413364900d8329"
+  "47413364900d8329",
+  "5763b1428923da03",
+  "4082c378d61d8631",
+  "9ca66840b0edd6f2",
+  "6294fbc7deaea0f4",
+  "8a0fb6c84d8c8ae5",
+  "bbf17ace1ff7954e",
+  "1148cf2ba7a48734",
+  "bc8b21fc5c65e9fa",
+  "c1ce878b19d7d7ef",
+  "b94d3a2cd02ef140",
+  "8ea119ef5aee0ebc",
+  "2295436b6279b14a",
+  "7b0d9d905e9b3398",
+  "f3ddae17198d12e3",
+  "f4cff650f7b110e7",
+  "454310a8cb0cd814",
+  "6f4f9d4940a898c3",
+  "bde81c99e83ebda6",
+  "4847c7623fd81758",
+  "90ddb8305dec57bd"
  ]
 }
