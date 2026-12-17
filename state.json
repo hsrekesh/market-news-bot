@@ -219,87 +219,19 @@
    "ts": "2026-12-17T20:01:22.370590+00:00",
    "verdict": "positive",
    "why": "Continuous buying by both foreign and local institutional investors shows strong liquidity and confidence in the Indian stock market."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "US President Donald Trump expressed disappointment with Federal Reserve official Warsh over interest rates.",
+   "ts": "2026-12-17T21:06:51.848786+00:00",
+   "verdict": "mixed",
+   "why": "Global financial markets closely monitor comments from political leaders about central banks because they can hint at pressure on monetary policy and interest rates."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "ddb40ef3273cebd7",
-   "impact": 6,
-   "line": "The Indian Rupee strengthened to a nine-month high below 92.00 against the US Dollar because global oil prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWjcyLS1RdTVTT3NZTXVTeVQ0X0FiNmFlSXJvS25PLXNVbURsanJJOHBxdzd6cmFMd3U5UmxZV0R0MTNXNG12ZzExZVVQMVdpa0xUVE1LaVFqVGt5a1ZGQ1BnOFZMZkpPamJpTFkyWm94enlQZjRzbEo0eEFHTlQ3eDYxak1OTFljbDVfVng2elFVRlRnLXVCUkZPNnluWXpsV2pwcWRucDc1SDZ1WDdLd1YwSQ?oc=5",
-   "norm": "indian rupee hits a nine month high below 92 00 as oil prices slide",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower oil prices typically reduce revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Indian Rupee hits a nine-month high below 92.00 as Oil prices slide - FXStreet",
-   "topic": "Rupee and oil prices",
-   "ts": "2026-12-15T11:09:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "32ff8bcf54f968a8",
-   "impact": 5,
-   "line": "Global oil prices fell as experts predict an excess supply of oil in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMDl1eGdKNEowNWtVYzJWQUdlNktpUEQxWU5KVVdPVzlpRHBtcnBSdFo2SXgzSXliYXVEUzVJZWFLSkNOOTFOZXZ6QWtfTnRfRlVKU21FVHU1UUNFY2hOTDNmV0d0ZkluMHF6cHRNNDQ5X3NSbzdUXzdTVmRFWlJWYg?oc=5",
-   "norm": "brent and wti retreat as 2027 oil surplus forecasts limit impact of saudi output cuts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global oil prices can reduce revenues for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "title": "Brent and WTI Retreat as 2027 Oil Surplus Forecasts Limit Impact of Saudi Output Cuts - Yahoo Finance UK",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T10:10:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "10896d0e6800c125",
-   "impact": 5,
-   "line": "A new trade deal between India and the US opens export chances for small businesses, but doubts over taxes remain.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdXhZNjNwNUZ6V0IydTlfRWxSczRtLUY5aU1JbXA0NGJWVWVrbG5xMHpobWVpOEUtdzZsTk1wMnk3dUpMQk92Y3ZiZFk4aEFITmdkMlgxZGJNdUsyVnFBajRfanE2Nnd2TWd3LTQxZmZJWW1KSGRzVEdFYXdIcVE3a0FHalBIZ25Bel9FTlQwb0pYcDJYV3V5ZWp1WW5KMWtmWnU1X2tteGk5cTQ?oc=5",
-   "norm": "india us trade deal opens export opportunities for indian msmes but tariff uncertainty remains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Export opportunities improve, but tariff uncertainties create mixed conditions.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Federal"
-   ],
-   "title": "India-US trade deal opens export opportunities for Indian MSMEs, but tariff uncertainty remains - The Federal",
-   "topic": "India US trade deal",
-   "ts": "2026-12-15T09:34:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10560,6 +10492,78 @@
    "ts": "2026-12-17T15:43:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "526320027ca97a3a",
+   "impact": 3,
+   "line": "Brazil has extended its 12 percent crude oil export tax for an additional 60 days.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFFIcWRVU1Z5M2M0WE9VUkNEY0JvUXhiSmxVUVByZEZKS0xBVjlWc1FxZkZJUUZaMEtuTFpnUFQxN182MEppM29mdWJBOWdEYURIN1o5dGdRd2NZTmdqS09EWnBpejhRYmFnaEhpWjdwblY5NmgtMDBkZWQ0T0k2ZllMOTJkUUNTQUlqNnBtcm1pdU96UXA0?oc=5",
+   "norm": "brazil extends 12 crude oil export tax for another 60 days",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Export taxes from major producers can sway global crude oil supply and pricing trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "DatamarNews"
+   ],
+   "title": "Brazil extends 12% crude oil export tax for another 60 days - DatamarNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T20:45:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "8d0c579f5c1cdef9",
+   "impact": 5,
+   "line": "US President Donald Trump expressed disappointment with Federal Reserve official Warsh over interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+   "norm": "trump disappointed so far with fed s warsh says rate cuts could help pay down debt",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
+   "topic": "US interest rates",
+   "ts": "2026-12-17T20:28:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "41e432f92f606af3",
+   "impact": 4,
+   "line": "The US Federal Reserve's policy tightening keeps global financial conditions on alert.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1ItNWRNaEtQck0yVFZmcFJsUWxwWkJpTDFlb2ZGYWl4UUxvZ3ZybUdpRWVRc1JoWGFrbFR5bWdQSjQ3U2RCOHdyX2tVQmpfaVIyNW9QYVlDYzZROE5aOE15MnRKRDFxRGt1OGhzeS0wZ05rbWZXRnAwUl96dmFpWmtENXJBTFNKc2NwcF9OYjhBQVoxWTZyMnJlbmZ5Z2NxY1pIZ0hZWkRkb3ZRZW9JaEhDRGc?oc=5",
+   "norm": "federal reserve policy tightening keeps global financial conditions on alert",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global monetary tightening can influence borrowing costs and foreign fund movements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Federal Reserve Policy Tightening Keeps Global Financial Conditions on Alert - kalkine.ca",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-17T16:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10574,18 +10578,14 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "23d0712ac7c9414a": 1,
-  "41e432f92f606af3": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
-  "526320027ca97a3a": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "8d0c579f5c1cdef9": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10964,17 +10964,6 @@
   }
  ],
  "seen": [
-  "6cf813a413c92c11",
-  "1487b28d918dc622",
-  "8235a5c47c4fb62b",
-  "9c4c45d4f3906e9d",
-  "afa1dd5463af802f",
-  "9e70b0a2ef0f1b2c",
-  "26a97a7713f5cb9f",
-  "4474e55c88edbdea",
-  "821456f4edd418bd",
-  "a01d48c396672e45",
-  "7a6808c6de0f659c",
   "ed9b84721035bab0",
   "863d862ad8880aba",
   "c47a1cfe8daff45a",
@@ -14963,6 +14952,17 @@
   "046aef01ef8c3c6b",
   "9597e854e808cc58",
   "48d06e2df4db2905",
-  "9f900a511c01337f"
+  "9f900a511c01337f",
+  "23d0712ac7c9414a",
+  "0fa360d44e9bd178",
+  "4ef2d9577ebb3935",
+  "67e9637ddd1b1232",
+  "658a2c265c46165e",
+  "526320027ca97a3a",
+  "8d0c579f5c1cdef9",
+  "47ad78dd73ccb5d5",
+  "ec7ed121faf95c64",
+  "41e432f92f606af3",
+  "e7341da8f20e245f"
  ]
 }
