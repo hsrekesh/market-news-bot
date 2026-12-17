@@ -23,36 +23,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25931.5,
-   "ma50": 24252.38,
-   "ma200": 24008.71,
+   "nifty": 25666.7,
+   "ma50": 24382.88,
+   "ma200": 24011.42,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.39,
-   "vix": 14.97,
-   "vix_5d_chg": 0.07,
-   "breadth": 86
+   "swing5": 0.56,
+   "vix": 14.58,
+   "vix_5d_chg": 0.9,
+   "breadth": 82
   }
  },
  "watchlist": [
+  "SBIN.NS",
   "SUNPHARMA.NS",
-  "LT.NS",
-  "APOLLOHOSP.NS",
-  "HEROMOTOCO.NS",
-  "EICHERMOT.NS",
-  "ADANIPORTS.NS",
-  "RELIANCE.NS",
-  "ICICIBANK.NS",
-  "ADANIENT.NS",
-  "BAJAJ-AUTO.NS",
-  "POWERGRID.NS",
-  "TECHM.NS",
-  "HDFCLIFE.NS",
   "INFY.NS",
-  "AXISBANK.NS"
+  "LT.NS",
+  "HCLTECH.NS",
+  "RELIANCE.NS",
+  "HEROMOTOCO.NS",
+  "TCS.NS",
+  "WIPRO.NS",
+  "ADANIENT.NS",
+  "ONGC.NS",
+  "TRENT.NS",
+  "INDUSINDBK.NS",
+  "SBILIFE.NS",
+  "APOLLOHOSP.NS"
  ],
- "last_morning": "2026-12-16",
+ "last_morning": "2026-12-17",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1039,13 +1039,172 @@
     "promoter_pct_latest": 49.02,
     "promoter_pct_change": -0.04
    }
+  },
+  "SBIN.NS": {
+   "ts": 1797477411.1093686,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 12.0,
+      "from": "/financials[0]/stockFinancialMap/CAS[16]/period Length "
+     },
+     "pb": {
+      "value": 1.92,
+      "from": "/financials[0]/stockFinancialMap/BAL[2]/Cash Equivalents "
+     },
+     "roe": {
+      "value": 43.02,
+      "from": "mtEffectiveness[17]/Return on average equity - most recent fiscal year"
+     },
+     "net_margin": {
+      "value": 63.92,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.0,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 8.91,
+      "from": "keyMetrics/growth[3]/Revenue Change % - most recent quarter 1 year ago"
+     },
+     "eps_growth": {
+      "value": -6.28,
+      "from": "/keyMetrics/growth[14]/EPS Change % - most recent quarter 1 year ago"
+     },
+     "div_yield": {
+      "value": 0.0,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 3.28,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "SBI Funds Management Ltd",
+    "industry": null,
+    "percentChange": "0.96",
+    "yearHigh": "624.95",
+    "yearLow": "433.65",
+    "news": [
+     {
+      "title": "NSE begins valuation exercise for mega-IPO after strong institutional demand during roadshows",
+      "link": "/market/ipo/nse-valuation-exercise-mega-ipo-institutional-demand-roadshows-qibs-domestic-funds-sebi-11787025810104.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "SBI Funds raises  <span class='webrupee'>₹</span>1,655 crore in pre-IPO share sale",
+      "link": "/market/ipo/sbi-funds-anchor-investors-ipo-azim-premji-360-one-neo-group-3p-india-equity-fund-11783691442497.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "SBI Funds launches biggest IPO of 2026, price band set at  <span class='webrupee'>₹</span>545-574 per share",
+      "link": "/market/ipo/sbi-funds-launches-biggest-ipo-of-2026-price-band-set-at-545-574-per-share-11783578057891.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 88.21,
+    "promoter_pct_change": 0.02
+   }
+  },
+  "HCLTECH.NS": {
+   "ts": 1797477427.6875973,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 8.85,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 8.85,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 24.87,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 12.8,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.08,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 11.54,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 7.99,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 3.92,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 2.22,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "HCL Technologies",
+    "industry": "Software & Programming",
+    "percentChange": "-4.10",
+    "yearHigh": "1770.00",
+    "yearLow": "1030.00",
+    "news": [
+     {
+      "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "link": "/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
+      "link": "/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
+      "link": "/market/stock-market-news/stocks-to-buy-sudarshan-chemical-itc-hotels-sbi-more-icici-direct-picks-9-shares-with-up-to-27-potential-gains-11797063159094.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
+      "link": "/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mint TOTM: India IT stocks get a quantum boost amid AI scare",
+      "link": "/newsletters/top-of-the-morning/mint-totm-india-it-stocks-get-a-quantum-boost-amid-ai-scare-11796657282718.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected returns, stop loss, target price",
+      "link": "/market/stock-market-news/aurobindo-pharma-hcl-tech-acutaas-shares-top-3-stocks-to-buy-on-8-dec-check-expected-returns-stop-loss-target-price-11796659886806.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Raja Venkatraman recommends three stocks for 8 December",
+      "link": "/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-8-december-11796691702965.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India's IT services firms sniff Y2K redux amid cybersecurity worries",
+      "link": "/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 60.88,
+    "promoter_pct_change": 0.07
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 12,
-  "today": "2026-12-16",
-  "today_used": 3
+  "used": 14,
+  "today": "2026-12-17",
+  "today_used": 2
  },
  "plans": [],
  "card_log": [
@@ -1129,7 +1288,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 1.8,
+   "nr1": -0.12
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -1141,7 +1302,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 2.59,
+   "nr1": -0.12
   },
   {
    "sym": "ADANIENT.NS",
@@ -1181,7 +1344,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.08,
+   "nr1": -0.12
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -1193,7 +1358,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 2.04,
+   "nr1": -0.9
   },
   {
    "sym": "LT.NS",
@@ -1205,7 +1372,9 @@
    "sent": null,
    "fund": null,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.68,
+   "nr1": -0.9
   },
   {
    "sym": "APOLLOHOSP.NS",
@@ -1217,7 +1386,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.11,
+   "nr1": -0.9
   },
   {
    "sym": "HEROMOTOCO.NS",
@@ -1229,7 +1400,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -1.47,
+   "nr1": -0.9
   },
   {
    "sym": "EICHERMOT.NS",
@@ -1238,6 +1411,68 @@
    "close": 8460.0,
    "overall": 91,
    "tech": 85,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend",
+   "r1": -0.35,
+   "nr1": -0.9
+  },
+  {
+   "sym": "SBIN.NS",
+   "name": "State Bank of India",
+   "date": "2026-12-16",
+   "close": 1074.0,
+   "overall": 60,
+   "tech": 45,
+   "sent": null,
+   "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SUNPHARMA.NS",
+   "name": "Sun Pharma",
+   "date": "2026-12-16",
+   "close": 2084.300048828125,
+   "overall": 89,
+   "tech": 93,
+   "sent": null,
+   "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INFY.NS",
+   "name": "Infosys",
+   "date": "2026-12-16",
+   "close": 1127.800048828125,
+   "overall": 57,
+   "tech": 29,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "LT.NS",
+   "name": "Larsen & Toubro",
+   "date": "2026-12-16",
+   "close": 4290.0,
+   "overall": 93,
+   "tech": 93,
+   "sent": null,
+   "fund": null,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "HCLTECH.NS",
+   "name": "HCL Technologies",
+   "date": "2026-12-16",
+   "close": 1462.0,
+   "overall": 90,
+   "tech": 84,
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
