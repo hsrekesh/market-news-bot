@@ -9,134 +9,39 @@
    "ts": "2026-12-17T15:01:30.921304+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in US interest rates shift global money flows and directly impact gold prices worldwide, including in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUZBUkJUNDlKdGVyTTEtaVpCeGM0QnNMYWQ3bEJWMGFDSllOeVFjbEN1VFJIVklCTm9ZQWRwdkNfTlY4emU0Y2VyU1hWMnJSbmFMYXdnMnJuTWVuaHhGM29yXzRycl8tRW80OUV4REVhQ0ZyajZIeWNNOHF5SXlMUVZodHRFRmVkdXpBVE5MU08yOER6QzZraFdMOERva0U?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.equiti.com)",
+   "title": "A report forecasts a crude oil supply surplus for the year 2027.",
+   "ts": "2026-12-17T16:15:48.145880+00:00",
+   "verdict": "mixed",
+   "why": "Changes in oil supply forecasts influence global crude prices, which affect India's import costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYV9fc0lXOWVIUGRMYmF6cUlQazNhMVhlMWxrWFkwaVoyYTNqNUxESktGRFpKNXpueWM3QXFzeVI3VGMxRXVTRWNFTU93YzZqRWVEcEd0cDlDaE81SVE3c2pGS3JtR2wxT1lFZVM1T0pyZWg5V0ZXSVducTN4LXFVNk9ocktCaTBHRzdnUm9YMmx2VXRBcV95bjFXTjJfU2N1M2p0N0pKM18xTFZ4N1R6d1VKWG1Ub3BaREN2WHAzNlp1b1hlem95TjRGRGNmS0lRVnhidGNPYTdvTVRvdmVISnRjc1o?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Crude oil prices rose by 3 percent due to attacks on ships in the Middle East.",
+   "ts": "2026-12-17T16:15:48.145880+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for businesses and stoke inflation. India depends heavily on imported oil, making the country sensitive to supply disruptions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGh1UzB4LVVaWkwtSUVTcHNsLW0tSUdzX1cyekFVQTgxOTNBNU41cklLX2hWczhHZFJRUEltX1N2SU9aMTdLdXBpdGVRY1RDN2hsdklnY05wdTQ5Ymc1SVF2LXduLWJwNEVlNnl1UUF2ZDdBcFNWOXNHQmVmTVBSSDBzdC10Qzd5X2MtUTYydTVzM0x1Nl9lSTY3SXB6Rk9uYzFoVW8xZVJmWWpxZHlIOFZBbTI?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (zsu.gov.ua)",
+   "title": "A military strike hit two crude oil distillation units at the Ryazan oil refinery.",
+   "ts": "2026-12-17T16:15:48.145880+00:00",
+   "verdict": "negative",
+   "why": "Markets care because damage to oil refining capacity can tighten fuel supplies and push up global crude oil prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9c053e593ace09c0",
-   "impact": 5,
-   "line": "Sticky inflation may prevent the Reserve Bank of India from pausing its interest rate path.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1NEMDJlZzRaRDZsS2xOYmJyX01PYXJBVmYxZC10Q2RzSVNycERUUVg1U2l6UUZEbVZiNWtGRnFENnRaSHJaSy1Nck9DTG5PYlRXeTVRTURMMXFPVlAtU1k5YUZTWk1JWTN6Z2pWNnM5T1o2OFNYalhsSmEtcHBkaFlpSHl3cno5SHZMM0xZVllRNm4ybzdaakQxcVl4ckprYkhMRXlDNDJ0VjZ6cE9xaw?oc=5",
-   "norm": "indian rupee sticky inflation limits scope for rbi pause commerzbank",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Interest rate expectations impact lending margins and credit growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher for longer interest rates can dampen home buying demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXStreet",
-    "www.tmgm.com",
-    "Mitrade"
-   ],
-   "title": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank - FXStreet",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-15T06:33:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7215b259a4a52319",
-   "impact": 5,
-   "line": "State Bank of India has increased its fixed deposit interest rates by up to 30 basis points starting December 15.",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVnFKMll5elJNQ2gzZ3lXZktubThXYlZza2I2bE12cVJ3MTdzczdSMzRlUTQtWEZjOXB5dkNwZ0dOWU5Pc2oxend5UDAzcU5NaHBYZVExV3RYMDFnRWtnM0lwbW1SMzBYeVlXOVJoNHZXVTVlNXNYeDhpeFZUS2FzV1dLdm9BTnNRNF9kXy1pVF9feUpYVW4wemt3eXZ6WGZNRjFWM3lnVnJRc2R6alNWRm1icWJZbnA5bGNTN1V1VmtHVlNma2VWdGE5QTZyeW1xQ1FHRVNRV3BRUGdTeEFUcE1JM21vMEVVdkdRczllVzZwbEZENWo5aTN6ZGlSeHNVRTFvR0dvRmlEc3B6WFBhbEZPbF9nZkc0V21IcVBuZ2s1Z2NGWFAxMWZ3a2U2bXZqYlVpTUp6NzZPLVo5d0tLSl9xYk54QQ?oc=5",
-   "norm": "sbi hikes fd rates by up to 30 bps check revised fixed deposit interest rates for general and senior citizens effective today 15 december",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher deposit rates can help attract more savings into the banking system.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "SBI hikes FD rates by up to 30 bps: Check revised fixed deposit interest rates for general and senior citizens effective today, 15 December - Upstox",
-   "topic": "SBI FD rate hike",
-   "ts": "2026-12-15T02:53:56+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "f069bc0196c726d4",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell after early gains due to inflation and global cues.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5aNXQ3c3Z2dWtkY1QzNnFSblJ6bGhRcGsyWkljX0R4X2dCOWEweXNyME14d21Ua3VxWlVOcFlCNjQtLUkwUHN5eWtxenBwVlZXS2RmcWJpV1hwWXhmTXNhbFN3LWltMFRDZ0h0NkZzNldibllDR2xIdnVnTHVVcUt6Y29Id2ZlNE96eU00QXNCTVkwSGkwS3BydTRxcGFFZkRoM25WU0FZal9FVmpHblNOQ3ZOT2VSQmJtbWpMUHRqakdEZUp6bnhqY0VtRTZwNGZkd0QyWHI2MVRpRVFN0gHkAUFVX3lxTFA4aUtHd2tIbS0ybkxYZ3dxOGRObVhZeF9pR0c1eDBDZkQxS3FjVk5ab3ZQTFp1VkZVT2hKbmFrT1pnYWlsVmk5V0lnSWl2QWNMcTFFYnAzalhUYWl6b3JBMHZFSy15emE5S0JzNVNEaDZCZVRVRlNVMTMwWFY0UjdXSm1nZi05QVRsanl6bEx3TDNxMGpSbFE2cDhNdzc0SmtwNzdJcDZOb2YtWUxOLS1pM1dlLV9ETWVkdzF0b2V6bjlDYTZHRmR5MVRLY2w1VXR1eWdTX21CQ05faHF3ZFczQXBSZQ?oc=5",
-   "norm": "sensex falls 169 points nifty at 25 878 55 after early gains as inflation and global cues weigh",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Sensex falls 169 points, Nifty at 25,878.55 after early gains as inflation and global cues weigh - Telegraph India",
-   "topic": "Stock market fall",
-   "ts": "2026-12-15T05:01:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "b2d78de388b31b17",
-   "impact": 7,
-   "line": "Indian stock markets fell despite the signing of a historic trade deal with the US.",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLTVBTl9WOWtmd1BnWXdqNk5uMHdheFlUOENvYnBpLVFQZFJITmF3NHlEQ18xbWszRU1LMjl0UTFpOVVwZFA2dC1IemNlYm55cG9DcExCMGZ1NENSTFVXbnl6d0RGUUQ4ZnNTUHRKMHBSQzgyTlRoUklrT0VXNWt4cG5xWGFYZWt3QXhlaGRvbnVpbjlpc0Z3VkZCY0pJN3c3ZmZkNHpqUzY3WWkxR1p3a1NJS0ItRHZ0UXc2RDZadk9JX2lxQjhad2NSQmJyVkdfRk5ZVEFzaDJ6X3VfNWtuSkhFZkhoSnpfcmJ0dEw2LWN3Zk5oR0Y1a3A4WDhDOU5KWmfSAYcCQVVfeXFMT0pYZWktejE5a1hBbjJIT1dFbW9Xb2VKajd5a2RWWkdJZEk5b0xBbDUzSG10SzZPZmtEaE53YzAtZmRaUExFWGUxeUNVcXRhcUozeXpTazBnbWF2cXl5R1ozWlhqXzVScHNUMlZ6VHZjZnJYZnBvcHp4VEZKTWNwdEVCUHpRd3I0Q2w0a3FkeHJxRW1hRHlKTjByRFlUZFFmM29rdDdXQ3UwUEhaRkwtWW1GcjFPNXZlODNwUi1HMVRPRHZac0hwcG4tRld4S0VNcTNUMzVkX2dXVHlsYzRpMHNYUTV6T0VDT0RBeUx4dmN4VWQ0dm5DdXdFLTAxMlFGYmZDN0RfQWc?oc=5",
-   "norm": "sensex nifty in red even as india us sign historic trade deal why market bulls are not celebrating",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Sensex, Nifty in red even as India-US sign historic trade deal. Why market bulls are not celebrating? - The Economic Times",
-   "topic": "India US trade deal",
-   "ts": "2026-12-15T04:26:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "28a80bb3f2c5f860",
-   "impact": 4,
-   "line": "Crude oil futures fell due to weak demand.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWkxWEwyV0xvY0ZtWDE4bmg4V0tyRXBzOUVKdEhCSmo0SER2dU1RS2VqSS1vU3F1T0VDYkNEeTk1TF80TEpBdzlBU2hISHd0MXNYQ3M1cmszLVlCT1ZmajhFaWF0NlNIYzNvLUJBMTU5NDZYMnc0dU5jNVl0c2RxVFBIM0RMa0gtbmE0d0hfRUI0dEJqTUdz0gGcAUFVX3lxTE9NdWhBakdScmRTdW1mUjBFYWVnLXg1akRQdkxnWDBqNnUwQTZ5RC1HSEVQZEhLNl93TURtcjlvYkNibGV6UVRUVmotUDV5UUp6TEZYT3BvNDZ6SHFCM1hkTXZfRExFenFIYS1yLVpkSF9KME05d0FHeV9hTHRDdl9KZE45UEc2REszWWtyTGc2NFhIYlhuNDRITW9WUg?oc=5",
-   "norm": "crude oil futures fall amid muted demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil futures suggest falling prices or weaker demand for energy products.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Crude Oil Futures Fall Amid Muted Demand - Rediff MoneyWiz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T08:06:40+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -10275,6 +10180,136 @@
    "ts": "2026-12-17T13:29:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9da7a97197624f2f",
+   "impact": 5,
+   "line": "A report forecasts a crude oil supply surplus for the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUZBUkJUNDlKdGVyTTEtaVpCeGM0QnNMYWQ3bEJWMGFDSllOeVFjbEN1VFJIVklCTm9ZQWRwdkNfTlY4emU0Y2VyU1hWMnJSbmFMYXdnMnJuTWVuaHhGM29yXzRycl8tRW80OUV4REVhQ0ZyajZIeWNNOHF5SXlMUVZodHRFRmVkdXpBVE5MU08yOER6QzZraFdMOERva0U?oc=5",
+   "norm": "crude oil price forecast 2027 supply surplus wti",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Forecasted supply surplus impacts crude oil pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.equiti.com"
+   ],
+   "title": "Crude Oil Price Forecast: 2027 Supply Surplus & WTI - www.equiti.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T15:21:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "150161c10f9daccd",
+   "impact": 6,
+   "line": "Crude oil prices rose by 3 percent due to attacks on ships in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYV9fc0lXOWVIUGRMYmF6cUlQazNhMVhlMWxrWFkwaVoyYTNqNUxESktGRFpKNXpueWM3QXFzeVI3VGMxRXVTRWNFTU93YzZqRWVEcEd0cDlDaE81SVE3c2pGS3JtR2wxT1lFZVM1T0pyZWg5V0ZXSVducTN4LXFVNk9ocktCaTBHRzdnUm9YMmx2VXRBcV95bjFXTjJfU2N1M2p0N0pKM18xTFZ4N1R6d1VKWG1Ub3BaREN2WHAzNlp1b1hlem95TjRGRGNmS0lRVnhidGNPYTdvTVRvdmVISnRjc1o?oc=5",
+   "norm": "crude oil futures climb another 3 as middle east shipping attacks threaten energy flows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Crude oil futures climb another 3% as Middle East shipping attacks threaten energy flows - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T15:40:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "791e21afc79f9865",
+   "impact": 5,
+   "line": "A military strike hit two crude oil distillation units at the Ryazan oil refinery.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGh1UzB4LVVaWkwtSUVTcHNsLW0tSUdzX1cyekFVQTgxOTNBNU41cklLX2hWczhHZFJRUEltX1N2SU9aMTdLdXBpdGVRY1RDN2hsdklnY05wdTQ5Ymc1SVF2LXduLWJwNEVlNnl1UUF2ZDdBcFNWOXNHQmVmTVBSSDBzdC10Qzd5X2MtUTYydTVzM0x1Nl9lSTY3SXB6Rk9uYzFoVW8xZVJmWWpxZHlIOFZBbTI?oc=5",
+   "norm": "strike at the heart of the ryazan oil refinery two crude oil distillation units hit",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Refinery disruptions can tighten fuel supplies and alter margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "zsu.gov.ua"
+   ],
+   "title": "Strike at the Heart of the Ryazan Oil Refinery — Two Crude Oil Distillation Units Hit - zsu.gov.ua",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T12:04:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7274406dd92838e1",
+   "impact": 3,
+   "line": "RBI Governor Sanjay Malhotra met small business owners in Shillong ahead of a central board meeting.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOenF6R2I2QmR5QUE0dVNlQlFuMWpTUFdrR0NrVzMzWl9mS1JNMGZZOTlVc2otM01ScGwzb29GYktqRGhOV08xbkZ2SUhuUl9wbkpyS2Q0bm1TdkV4VVlsT3hsN1VmRnBGY0lrSEFpY0VhWTBiYWhRb2RmMElydW44UEVSSmRrZ3hvc1dsdUN3VXhCdVI4dndrMnh0M09iVHY0VFQ4bU9uZ0hXeWhIM1Nza09uOWRtTXRnOTJWUEFpRHE5RU1sTDRGOWRVaXhzM2pROGVldkY4S1dvaERibFNvN1MwLUVFVnVxdnhkSmRzQjPSAfYBQVVfeXFMT0VPX1o5MlpDMFU5NkZjV1NDeUZ0VWV0b3VBd3VsOVNuNUNOY0c0Y08xbUpxOTJ0V25TWmxIVE5xMXdLLU9hdDhCdmpKalFOeG5qSDBtZ1NCSTZEMlJoU05kTlhmWDNDUVktblBtdEI3LVQxVW54SllZM3dCR1MwVU05dEhEQ0oyRHFZdW1yTGhTYVdKVTJVcFAwT2M0ODVPaXprdXlFRzRiMzdpemVONVpxTkx4WDBEdjQzOTFzYlEzX0pGT0FaNmhEUy15RXFkMlZ1aG9YTGxHVEI3eWU2bEtGZ1JfeDBZODUzalZ0M3N1bnY4Y3FB?oc=5",
+   "norm": "rbi governor sanjay malhotra meets msme entrepreneurs in shillong ahead of central board meeting",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Potential focus on credit growth for small businesses.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "RBI Governor Sanjay Malhotra meets MSME entrepreneurs in Shillong ahead of Central Board meeting - Moneycontrol.com",
+   "topic": "RBI MSME outreach",
+   "ts": "2026-12-17T15:06:28+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "5e7e953351787965",
+   "impact": 3,
+   "line": "The RBI Governor met small business owners in Shillong to help them get loans more easily.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObkhYSnZyVEpoUXZfN2N1VWNSemN5Yk9TcHY3cDBYeFhZb1VURGQ2QzdTeU5Vc2lvVUFCN0g4UHoyXzhUTlpsU3ctaU1xZzNOWmpSbDlxWmRnaUVpMk9OYzgycFJrUXpZZUswaTBHb1YxVTJOT1gtOWRVa1ZnR3Y0RFlnSy1CT1ZpMk5SYm9aYUZQdWpaemp5MXdxZmIwY00yQ1dFYk9GcGxVM2JIeVgxZTJrVzhzdWN0RWs1cG1pd1k0dHMwLVZfc2FXazFmbjItejJzZE0yTjfSAd4BQVVfeXFMT3NGanNCV3FDR2hKVGozeE5rc204SU1sWlVjMy1xV2l6c1p1ZkdBVk55Z1pYX003czE2NGotWUg2T2FPQ0RITzRCV0lDdUN0MjZ5UGZLZURGVjFxNjU4MFg0MXMwRW45Ulc1dmtyVzIwcDRxUVMtMFBCbU9pT2xVdlVZV2RkclE5ZTJuWklWYjlzaUF3QUZaclBNV1ZscEdDYXZheWhNRnY1eGVTNjZ3ZHF1R0pDRGVpQmFOaVJzWTdNMXV3bmRLRmFESS1oOTRLb2ozaDNaalJ3Szh5cUZ3?oc=5",
+   "norm": "rbi governor meets msme entrepreneurs in shillong to improve credit access",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Potential for increased lending to small businesses.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "RBI Governor meets MSME entrepreneurs in Shillong to improve credit access - Business Standard",
+   "topic": "MSME credit access",
+   "ts": "2026-12-17T14:09:34+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10291,7 +10326,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
-  "4e6251974f53986a": 3,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10300,10 +10334,8 @@
   "6fc88b75c2f58060": 1,
   "712de57ca7c08788": 2,
   "71f2ea525b22bebe": 1,
-  "791e21afc79f9865": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9da7a97197624f2f": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "acf6291469eb1362": 1,
@@ -10674,22 +10706,6 @@
   }
  ],
  "seen": [
-  "5bbaba6ef3a4e9d2",
-  "59d4f3238c905456",
-  "7c4294bd6e019863",
-  "f23486ca5690e65b",
-  "6550667e20edf131",
-  "6bb832ad0c18274e",
-  "219624b371366e24",
-  "c6fd55aa2124022d",
-  "dddbe5f147c68d8c",
-  "34c9c9a5b7cc60a7",
-  "ce98b233318dbc48",
-  "134fad4ec32b5c0a",
-  "da8c2efe2ed81a6c",
-  "dedb20d85dc6436e",
-  "4f19ce6d6adfb156",
-  "f12135cae55f19a7",
   "5782c1e37c787d6f",
   "e44acee0e6788fd6",
   "3f11a30021d309f7",
@@ -14673,6 +14689,22 @@
   "b562c04a08880032",
   "7b297c22a13ba8fd",
   "a5a0d65ffcdf4f09",
-  "19776ed1c966d1d3"
+  "19776ed1c966d1d3",
+  "2f9efda2b66c6270",
+  "1763853939de5353",
+  "c70b9a794955139e",
+  "539f25482139966b",
+  "aabc32051b71e746",
+  "4c657822e885bebd",
+  "cab220740a045bc8",
+  "007f79f0837a54f4",
+  "88a29b2eac4d45c5",
+  "28aedacb6c0c7d97",
+  "9da7a97197624f2f",
+  "4e6251974f53986a",
+  "150161c10f9daccd",
+  "791e21afc79f9865",
+  "7274406dd92838e1",
+  "5e7e953351787965"
  ]
 }
