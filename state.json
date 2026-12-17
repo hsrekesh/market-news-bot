@@ -104,26 +104,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "6ed9682b339d1303",
-   "impact": 6,
-   "line": "India secured a 17 percent tariff in a new trade deal with the United States while protecting its dairy and farm sectors.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejRRdFdIYjV0aERiN3Y3WFdPNDhkeVI4SjlUNFJDRTUxSC02UV8tdzVIYldfWHREOE5qQnZidnFoVEJQYVFnRnR1cXNFeExGbVNVMmxsNUstSVRwSllTZVhoTEVNLXg5ZFNkNEw0dE5ReU9nR1lOdFpxeW4xS1dCc2h0QlZ2OXVNenkwUjBKZW1SWEFEN0VLTktqMA?oc=5",
-   "norm": "india lands 17 us tariff in trade deal holds the line on dairy farm",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "India Lands 17% US Tariff in Trade Deal, Holds the Line on Dairy & Farm - APAC Media",
-   "topic": "US India trade deal",
-   "ts": "2026-12-15T08:26:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "fa8109e77dd25019",
    "impact": 3,
@@ -10395,19 +10375,36 @@
    "ts": "2026-12-17T16:59:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ebbdf1694d0db5fe",
+   "impact": 3,
+   "line": "A financial publication released future price predictions for crude oil in India.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTRnVmhDZVBCYmFJNDJURlU2QWxJSnVhYWNEUzNVQW9JYmlMTi1hakZCQ05zd1VtTkE0THhVS3BLTlNfLWU3SWphSy1zMXRDVE1NeVJteEZtT2tqZW1rdl9GbkpiOWt5bTJ0S0Mtd0E5MlFDYVBIeWRSbmRrTzhrQS1zd0g4VmhSTEFqQWlSbmg?oc=5",
+   "norm": "crude oil price forecast in india 2026 2027 and next 5 years predictions wti in inr per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price forecasts influence energy sector expectations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "LiteFinance"
+   ],
+   "title": "Crude Oil Price Forecast in India: 2026, 2027 and Next 5 Years Predictions (WTI in INR per Barrel) - LiteFinance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T17:12:41+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10431,7 +10428,7 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "acf6291469eb1362": 1,
+  "acf6291469eb1362": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10803,17 +10800,6 @@
   }
  ],
  "seen": [
-  "531fb714dc60ade8",
-  "57c416babc63c8cd",
-  "c234e2db6fb3ac7b",
-  "feb58eaf047f2227",
-  "231d9625bc22873f",
-  "872e55ee19d12681",
-  "638351529a87a8df",
-  "6ee062824f3b5ffa",
-  "6b8b129047a8621d",
-  "a86e9b9821ff36ca",
-  "4dec85678317424d",
   "c3079cd2876222da",
   "d4f1831882591fb2",
   "c4af3ac71a811bd5",
@@ -14802,6 +14788,17 @@
   "933e694656df63a1",
   "762cd7b873909ef8",
   "712de57ca7c08788",
-  "def29ebb78e6384f"
+  "def29ebb78e6384f",
+  "b6218d1eba8e5ebf",
+  "4e523d19388272ba",
+  "a608ef8a14517f3b",
+  "89c948b81421673f",
+  "abf4162c5d839068",
+  "1f75f913f70ca135",
+  "8d0bd9ca12472f6e",
+  "b1d73698572f42e6",
+  "ebbdf1694d0db5fe",
+  "7d78643d36cdd93c",
+  "1cca1385c0367593"
  ]
 }
