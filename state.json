@@ -1,131 +1,47 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VWa1F6SEQxblRkUzhSVWtSbVl2ejhKZHR4U2lWVHdzZ1p2Zy1HS0lBRk9paWlVUWNaWld0OXlVX1hzZ0JDN1oxRk1mTGQ2Z0VSUk93R0xFbFY0UnlwczRLdUVVY2xTUERseC1vRjNqQm9ocy1JcFV0LXZYVXpsQXdWQUxZdS1ud0x3WHUzNHpOOFJCd3QybWoxdGt3bUF3WEh3RlBzLWZDQW5fREFKSzNxLTA3SjM4Z1c1T29hZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Crude oil prices rose by 1.7 percent due to rising tensions in the Middle East.",
+   "ts": "2026-12-17T05:45:49.317958+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude prices can increase inflation and put pressure on the country's import costs and currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcHc2MVozR2x2XzNkVjNoOTRDSlN5TXNnOW9LaFY1M3FzdDdISEJOUFhza1BLQ0hIYXZndkhUNThJOEs1cjhDUHE5RXp1blJDMnNCYVhwYWhnX0xVcUphbVZDeW9fVWdENFRKdFlmZkNRSHpBVkxXb0FCUDVIdGV0ejBWRFpYN2J6Rjd5UE1LVGJOUzN4U3dQQ2hFUkNVM3NqRU1Ra0tWa2tBQjZJRFZJY2wxLVp4T0FoVGx1NFhHcUdINUJMRU1YMEVweFlEZUJpZ3Y1cjF6Mlk5c3dKWVhwUHlSOHZZeEpMYUQ1c05VM25wcXduNktvb0Y4czdJc0w4ekNGYkRsTDRTYlJUaXZ6ZDJGODg0TEXSAZwCQVVfeXFMTThVVnZYbkNzWVFRU0VHdlM1bVg5ODJHeUJ6MjBDQS1DU0JJdng5d2VsTEtuc3MzeUtyMHhPbXpzQ0JmM0VJM0hQQkU3NVVaUHVkeGtnVFJOcGpzT25lMi1uRFVuVGVxN3l1N2QxOS1mMGJhYWFpYU9Na3RsS1Y3cnhtN1FrNmhHNTlxalItaVBZSm5iVi1yT2k1Tmw2STU0SkRxd05iWmVoZkg1aWJGUmpVMDhzN0ROREpiS2tpcU4yR1N2X0llNHhrZ0xpWVp3ak1lMVlCRGQ3dnpVV3ZSM3ZhdTNiR2dOa0FPV0FycTN5Tk5ZUHZmMy05Nnk2NGpmdVNha2IwdzZUNXZfMmV1bUFUa1pEektldjM3SG0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Financial firm Citi says the Nifty stock index could reach 30,000 under certain positive conditions.",
+   "ts": "2026-12-17T05:45:49.317958+00:00",
+   "verdict": "positive",
+   "why": "Investors watch big forecasts from major financial firms to gauge long-term market potential and economic confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0lKd3dUZGtBQlJQS0JuZHpYUGpYUGRYS1hPVGYtOUNYTDg4WFE4N1pzVlNSRWhnQjZFZGk5T0o3ZVRweUs3V05VOEF5MVJJMmtSRjBrV3Y2cnA5cXhhOXkyZ2pIT00xX2tibzh2LUQ0MUk0NUJDclBsSWg0Q1QtY0ctRlZiVk1jN2NOcHR5WU9FVmx4eXlOQTI2OHhzOHZUay1vZUJlTXpIMTJfaVdzVWtvSC0xaEs2YVltNk16VXFkOWZIWjdGRl9sQzV6Wk0?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices went up because of lower US stockpiles and supply issues in the Middle East.",
+   "ts": "2026-12-17T05:45:49.317958+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation pressures and impact the country's import costs. This directly influences the broader economy and corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY194QUpVZ1hDUmltRXJtdFBNb2JUQ1FXcHhaUWU2dWx2Q1c1elhxTTdmZkUteDJ1RlVCUmszZFQzNVN4eXJ3ZHJMMjBCMjNRZGdDWnhweERxNWZOWXNzSVRwd0Q2SkpfUTRLQnpkeUl1djJVOTJzcTIzTzFHY3pBWmZyVzYxdjcwV2lIYTRxcDRxa2N5dnJnbA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (IDNFinancials)",
+   "title": "US oil inventories fell, causing Brent and WTI oil prices to rise by 3 percent.",
+   "ts": "2026-12-17T05:45:49.317958+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices affect import costs and inflation in countries that buy oil from abroad, like India. Higher oil prices can pressure the economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "57782ec2b889ebd2",
-   "impact": 5,
-   "line": "India and the United States have signed a trade deal at the G20 summit.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPa2VTbFVJZEFLMTlyMXM4eHJybUlmTHE0WU90dk96Y1pMX1hyZWdNYjE2UFlCbGNvUklWNHVGS1kwaGNXYjRFbjR2U005NWFzOFZ6eVNmR0M5U25JVDJuQ3RnaTJrd2toZ3FmX3lkbDFIV1FuMmV1LW9kRl8wZlJ1cDBlUXNiVXI3Q1NmRzd0WUJ5R1BObUhvQXY4ZGdHekp4U3B6LUdaN2pkM1gyUG1kbGZ5ZnUzNHoyNVpLV1hSWXpibTlNUWRTQ0laakZud1RyV0tNenhSVXhwbjFNdUZKckcybk5NMjVaaFA5Q0pfems3M29VVWhBREs3LU83dzDSAYQCQVVfeXFMUFItSVc0SFJwQ3pMemhVLV9LTGg0YlFjalBsa0F3SWtjOUo2OWJGYlY1NGtUWmR2SG9BcTZCbzJJUFVUbVJZS2JPaGxycnZQRElUQXBta2V3VDZRTUo4UTY5TGg4ZTQxcjlMSDRqeWUxd2E1VFBCR2ZLcW5YSXlsZ2hGNXJfR2xzb3lhREVHYklQWURXVDBVaXlzMTN1ckJNOERQNkJ2bGxWYU1XaFN5ZHlkaXJGSWUyYkE2UjNKUXRDSXBjYldwLWdXd3pGeTlDaGdhYWY1NmlBcWoxTkpReFEwSGQ1R2tYZVA0OEI3b3NodUdDTHNqNlFnaFlISnlrMDBacVI?oc=5",
-   "norm": "india us sign trade deal on the sidelines of g20 weeks after washington offered discounted tariff rate what we know",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "India-US sign trade deal on the sidelines of G20, weeks after Washington offered discounted tariff rate | What we know - Livemint",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-15T00:42:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "64e16f2dc91b8562",
-   "impact": 4,
-   "line": "Brent crude oil prices held steady at US$84.78 on December 14 due to expectations of an oversupply in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpc2EySGt6Q1hkRWxCMmx3NU8xeHNNMXBvQnRya2hQczFxTXhxMlZMVzIyT0g3aW1XMkFRYkJMUlBTSjNwenliUTlqQnoyYmJQdnlHQVQwNDhtVHdwMkU4?oc=5",
-   "norm": "brent holds at us 84 78 on dec 14 on 2027 surplus outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude prices holding steady affect energy companies and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nation Thailand"
-   ],
-   "title": "Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook - Nation Thailand",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T00:31:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "47a7d2920b32f230",
-   "impact": 5,
-   "line": "Global crude oil prices remained steady near a four-month low with Brent crude trading close to $85 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGZpeG5oTF8xYTZ3ZEpYNjJlTFlhLWlnMFhsRXE3WVFSa0JhVmd2eFlmNGdSR0ptM3UyYnVMelI4NGpnWmZTaFJXYmQ5YzR1WFJSR2t1SjNzM3ZzWERJVUhySnR5N25EbXJCbGRtQm9hdDVPQnpyRjVNc0gzd3JwZHNoeXhXZklEWXNnMG5DdUpFcjV3XzVvNDdhTUQzdUhEWUZlTFAzR1pCaDBkd3NoQzY1M3VBMEnSAbwBQVVfeXFMT1hWQzFNZGwtTzNreU1uTDRYS1NPVGd4UU1MNFlteHM3bC1jTHZQbHVQY3hUa1Vod0xpOC1RNGJsaEc2b2M5b2Ntaklod1NCWFBZZlNUZWdTTktxcDVmVHNRWXRYUldKUGt0SHZuMUh1N0FXQ09feGdfdjJDUmctVTl1WHJNRUtTS2l5Vy1Kbm0wU3A1ZjR4SzJNa3N1dlJ4MExfNF9vRXJDWjBfYjdVVnYtaGU5Zjh2SkhnLVU?oc=5",
-   "norm": "oil remains steady at four month low mark brent near 85",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady lower crude prices affect oil companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Oil remains steady at four-month low mark; Brent near $85 - CNBC TV18",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-15T00:55:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c106bf35abe79074",
-   "impact": 4,
-   "line": "Analysts are skeptical about a potential deal for the U.S. to ship crude oil to China for refining.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQmNmdWg3alcxa0VsVzJaTlVORGJkZHA0Z1R5RnZSNFZhZHN4YTVNTnVtS19HUV83MzdzWHd5MThuQjc2dUttd1lWa2NKVEZlNTEyckx5NXE5UXdqUU9xak5DalY3YldoSEZTNkI3MTNHV0xnS0lpaWQyYnpsRFEyLXlvZzh2SmxDUXJpeTdWNkNlZmRsWGdyZUZXdU8xVy1iSVdyNUxETlhuSkRaeVBHOVpJZ05ES3g1Z1dhTHNIcTVBcmh2UE14enNaX3AyTXRYU0VpdXc3UDJJeG5GeVE?oc=5",
-   "norm": "analysts skeptical as trump seeks deal to ship u s crude oil to china for refining",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Potential changes in global oil shipments and refining can create uncertainty for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "Seeking Alpha"
-   ],
-   "title": "Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T00:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8d1557240c2f15ff",
-   "impact": 5,
-   "line": "Crude oil prices rose because of worries about tensions between the United States and Iran.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVgyd3gzSkVobVlPT1pfTXRLWEFzOW5nbDk3dlVMdXJPWEgxdGg4ZEZrWWE1ZE16S2FPWTRhUlp4eWZpdlJVUUptRlN0QjVlb3U3Z2FFNmEtbF9TSHVtRVI3Ym50aXhTOGVOemZ1cHI0MVZsMkhONDJJdmk5Ymt0OEJoUXZmNXpYbUpYeDRBdk1TQWstYWVuWnVjYmNHUldiMDBwTUlKYmZsS2VJZ0ZCYmlFQ3FQaHRmZ1FrTQ?oc=5",
-   "norm": "crude oil advances as geopolitical risk premium returns amid possible u s iran re escalation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Crude Oil Advances As Geopolitical Risk Premium Returns Amid Possible U.S.-Iran Re-escalation - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-14T19:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6607,7 +6523,8 @@
     "The Tribune",
     "ANI News",
     "Investing.com South Africa",
-    "Investing.com Nigeria"
+    "Investing.com Nigeria",
+    "Goa Chronicle"
    ],
    "title": "India’s crude oil imports drop 16% in November to 5-month low - Investing.com India",
    "topic": "Crude Oil Imports",
@@ -10155,6 +10072,141 @@
    "ts": "2026-12-17T04:24:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "53c16eabb5d9ad4c",
+   "impact": 5,
+   "line": "Crude oil prices rose by 1.7 percent due to rising tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VWa1F6SEQxblRkUzhSVWtSbVl2ejhKZHR4U2lWVHdzZ1p2Zy1HS0lBRk9paWlVUWNaWld0OXlVX1hzZ0JDN1oxRk1mTGQ2Z0VSUk93R0xFbFY0UnlwczRLdUVVY2xTUERseC1vRjNqQm9ocy1JcFV0LXZYVXpsQXdWQUxZdS1ud0x3WHUzNHpOOFJCd3QybWoxdGt3bUF3WEh3RlBzLWZDQW5fREFKSzNxLTA3SjM4Z1c1T29hZw?oc=5",
+   "norm": "crude oil prices rise 1 7 as middle east tensions escalate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Crude Oil Prices Rise 1.7% as Middle East Tensions Escalate - HDFC Sky",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T04:36:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "021abb95a7d5123b",
+   "impact": 5,
+   "line": "Financial firm Citi says the Nifty stock index could reach 30,000 under certain positive conditions.",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcHc2MVozR2x2XzNkVjNoOTRDSlN5TXNnOW9LaFY1M3FzdDdISEJOUFhza1BLQ0hIYXZndkhUNThJOEs1cjhDUHE5RXp1blJDMnNCYVhwYWhnX0xVcUphbVZDeW9fVWdENFRKdFlmZkNRSHpBVkxXb0FCUDVIdGV0ejBWRFpYN2J6Rjd5UE1LVGJOUzN4U3dQQ2hFUkNVM3NqRU1Ra0tWa2tBQjZJRFZJY2wxLVp4T0FoVGx1NFhHcUdINUJMRU1YMEVweFlEZUJpZ3Y1cjF6Mlk5c3dKWVhwUHlSOHZZeEpMYUQ1c05VM25wcXduNktvb0Y4czdJc0w4ekNGYkRsTDRTYlJUaXZ6ZDJGODg0TEXSAZwCQVVfeXFMTThVVnZYbkNzWVFRU0VHdlM1bVg5ODJHeUJ6MjBDQS1DU0JJdng5d2VsTEtuc3MzeUtyMHhPbXpzQ0JmM0VJM0hQQkU3NVVaUHVkeGtnVFJOcGpzT25lMi1uRFVuVGVxN3l1N2QxOS1mMGJhYWFpYU9Na3RsS1Y3cnhtN1FrNmhHNTlxalItaVBZSm5iVi1yT2k1Tmw2STU0SkRxd05iWmVoZkg1aWJGUmpVMDhzN0ROREpiS2tpcU4yR1N2X0llNHhrZ0xpWVp3ak1lMVlCRGQ3dnpVV3ZSM3ZhdTNiR2dOa0FPV0FycTN5Tk5ZUHZmMy05Nnk2NGpmdVNha2IwdzZUNXZfMmV1bUFUa1pEektldjM3SG0?oc=5",
+   "norm": "citi sees nifty at 30 000 if earnings growth oil prices and global factors support markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are a key factor mentioned for market growth.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Citi sees Nifty at 30,000 if earnings growth, oil prices and global factors support markets - CNBC TV18",
+   "topic": "Nifty milestone projection",
+   "ts": "2026-12-17T05:24:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "bbe144305ca6135c",
+   "impact": 4,
+   "line": "The price of synthetic rubber went up because the raw materials cost more, even though crude oil prices fell.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTjV0LUVoRkFYUHlmY0JybFVSS0o5RERoWkI5bmpLTkZuZ2tkYWszTU5wa0Y4anlqV3FGSmFJTWtEVGNib0x5OTVRYWlqLW1ESC1pczhTTE91MDBnWGpqUjVQREkwNTJnVS1nRXFGdUd0LTk3SUFLVEN6QUFXOEdWNnhLVjEwUDNFNFRwd0dYMGUtTWF1UHAzSXJEd2pPcVB0VnVDVU9JOFQ1bDRrOHFuajhnYktEcVRLbkE1WTQ5OE9Kd3h0SWtTQ2pDb1JEaEx6dEdjWEhsUlUzRGtYcWgwREk1Ync5YUtSWG9uMQ?oc=5",
+   "norm": "global synthetic rubber prices climb on feedstock costs despite falling crude oil and mixed tire demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher rubber and tire manufacturing costs can put pressure on vehicle companies.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.dowjones.com"
+   ],
+   "title": "Global Synthetic Rubber Prices Climb on Feedstock Costs Despite Falling Crude Oil and Mixed Tire Demand - www.dowjones.com",
+   "topic": "Synthetic Rubber Prices",
+   "ts": "2026-12-17T01:51:41+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b741606d83da2ee2",
+   "impact": 5,
+   "line": "Crude oil prices went up because of lower US stockpiles and supply issues in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0lKd3dUZGtBQlJQS0JuZHpYUGpYUGRYS1hPVGYtOUNYTDg4WFE4N1pzVlNSRWhnQjZFZGk5T0o3ZVRweUs3V05VOEF5MVJJMmtSRjBrV3Y2cnA5cXhhOXkyZ2pIT00xX2tibzh2LUQ0MUk0NUJDclBsSWg0Q1QtY0ctRlZiVk1jN2NOcHR5WU9FVmx4eXlOQTI2OHhzOHZUay1vZUJlTXpIMTJfaVdzVWtvSC0xaEs2YVltNk16VXFkOWZIWjdGRl9sQzV6Wk0?oc=5",
+   "norm": "crude oil gains as us inventory draw and middle east supply disruptions persist by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact the energy sector.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel and transport costs can hurt vehicle demand and profit margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Gains As US Inventory Draw And Middle East Supply Disruptions Persist By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T05:19:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e177dba54fa32720",
+   "impact": 5,
+   "line": "US oil inventories fell, causing Brent and WTI oil prices to rise by 3 percent.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY194QUpVZ1hDUmltRXJtdFBNb2JUQ1FXcHhaUWU2dWx2Q1c1elhxTTdmZkUteDJ1RlVCUmszZFQzNVN4eXJ3ZHJMMjBCMjNRZGdDWnhweERxNWZOWXNzSVRwd0Q2SkpfUTRLQnpkeUl1djJVOTJzcTIzTzFHY3pBWmZyVzYxdjcwV2lIYTRxcDRxa2N5dnJnbA?oc=5",
+   "norm": "us oil inventories decline brent and wti both gain 3",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "IDNFinancials"
+   ],
+   "title": "US oil inventories decline, Brent and WTI both gain 3% - IDNFinancials",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T05:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10506,33 +10558,6 @@
   }
  ],
  "seen": [
-  "bd686e62f4af7ba0",
-  "64e11bfc91c5ffbe",
-  "82683d446c93ee09",
-  "066ad1150ead2cee",
-  "9d9f33568d92718c",
-  "d17f76f7324b2bd6",
-  "15927c087353f078",
-  "64c6ad2a5cdd7390",
-  "79b82cbd177127f1",
-  "0f272a4597de4227",
-  "cca229d88ed2fab1",
-  "8c8e559df0eee671",
-  "8fcf61dcc311e365",
-  "dc7f1c5d21cfba11",
-  "35b9f74cfb56a247",
-  "6083ec4f223142b3",
-  "0fc2a85980331989",
-  "6fce492b6917636b",
-  "8159650227480b5d",
-  "b06c71b3fac48e87",
-  "2e9c5b6818ea58d8",
-  "3fbcaed0b528af56",
-  "ae71c7a284ba3ec6",
-  "f79c1e103e18da29",
-  "2fca55c22e13d539",
-  "6936e78595ce4058",
-  "3da4fb737928a8ac",
   "6141bff80129d348",
   "55fc59911557fe6f",
   "185f7ce6807e166a",
@@ -14505,6 +14530,33 @@
   "5c5efe87cad0b8a3",
   "ac5ed4971c282930",
   "a77695b3c43faf13",
-  "457e1c76c3d12776"
+  "457e1c76c3d12776",
+  "af2c0c9fae408379",
+  "eb885b0c04fedb19",
+  "be6107dc72f41ec2",
+  "fd9dcb6b3f082d41",
+  "72e49825e03bdbd2",
+  "ac8f0816aa9c83d1",
+  "72feefa227ae8325",
+  "42a4bea7cf4eb7fe",
+  "74b19abcf0e1bf4f",
+  "571aa8d8a19a4643",
+  "8c41f83a969515d4",
+  "6a7f750292cac71b",
+  "89cafeb5068df4da",
+  "b90b84c50b31d173",
+  "1a506d9016535b65",
+  "511f0228448c8764",
+  "eeac4705d7434ae3",
+  "12af3c84e8827983",
+  "39793160419ad295",
+  "3a55d471a573b4ca",
+  "43e5b68d0019cc4f",
+  "53c16eabb5d9ad4c",
+  "021abb95a7d5123b",
+  "525d4a5e09d5fae9",
+  "bbe144305ca6135c",
+  "b741606d83da2ee2",
+  "e177dba54fa32720"
  ]
 }
