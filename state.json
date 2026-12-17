@@ -139,87 +139,39 @@
    "ts": "2026-12-17T18:31:18.026503+00:00",
    "verdict": "negative",
    "why": "India imports most of its oil, so rising global crude prices directly increase import bills and inflationary pressures."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0pJbVY5dEZGUXBHVmhzTFlZellPeW1YRUpTWk1aVE51b2hkRFR4cjgzYjd5Q1RIWlNsc1JqUWNCX1RjS2U1X2F3SGU4cmdOakgycElJMWFsSjNzTVhjTndUZG5iTGEyb1VjNDkyekJzVThzUE1sNzBpT1hmUjhKVkNmZmdZRS05MW80ZkFKMlNNWlI4NmJYNFJRZ3NvcHFNcDE5aDBLU0tybnRoNWZlMkwybS1yR2VEWS1UY2c0VVUyMDBq?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices are rising toward higher targets due to tanker attacks near the Strait of Hormuz.",
+   "ts": "2026-12-17T19:01:28.978465+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import costs for countries like India, which can drive up domestic inflation and pressure company profits."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices soared after Iran attacked another vessel in the Strait of Hormuz.",
+   "ts": "2026-12-17T19:01:28.978465+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its crude oil, so higher global oil prices directly increase import bills and stoke domestic inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDVFRXE1NmdZaGhfTG1KRGowQ1JjM3RVbExWamNQRzJxYk4tV2F3bHJOWW52S2c0RFlFaVhWU3dTNFhydzdxSlY4NDRfM2phak9pTkRReTZSM0tzRXEycmczbUdMTW91QU9PcFhSdFh3WHkxcXpfS0prSnR6cm5BcUJRNlZTMHJQcGRXRTB3dnVSd0l3aC1mN20tNmtHZGhUclhhUGZWakZhSERmbXRqdXhqYlhxM3NqeVYtTzhXTVdzYzBQRWJCY0ZxTlBtVFdrd2xEUEtZU01Ea0tPQ192SWRZaTZrSUU?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Axis Bank forecasts the Indian rupee to weaken to 100 per US dollar by December 2027.",
+   "ts": "2026-12-17T19:01:28.978465+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a declining currency and higher interest rates affect business costs, inflation, and foreign investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fc12648d37019d11",
-   "impact": 4,
-   "line": "Brent crude oil prices are consolidating below resistance due to seller pressure.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFl0clJUcUtBRXhWaUh3bGFjNWxqZ1Vvb04wWkhUaXRkdEpDVFdHTDRvck5SWjJUQ2JqNUFXYkFFSjZBNy1PQy14bThFYTBqS1hfb3pINm5aMC1PTHdhOWROX3p1SHBqblRPNFdhT09VVXZZaThEMjZiY2haMXcyN0JFWWpUaE1ibG01M19pR0VGQQ?oc=5",
-   "norm": "brent crude oil price consolidates as seller pressure keeps contract below resistance",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price consolidation affects oil-related companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude oil price consolidates as seller pressure keeps contract below resistance - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T09:19:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "812ebc95d72f76c4",
-   "impact": 3,
-   "line": "Rex Shares and Citi have launched new investment products linked to crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRsOGhCUVZUSFVaVGthb3Y4OV8zM3luMnlTNnNCdjJBdGo5cnFHVkZld3V3RTFhdVFLbnJZX0phUk5GN2E3SjUzcXQxSjQxWXltV3YwWVRLNEg4NFFVa21qdUVnQ0J2T1ZXTEhvOUhYeU93TkxjcG5lU0RpWkFFenh1eThHSUZvcHpwSUlqdV81d3VZaFI1bkZuR1ZRMkNpX19GZnp3?oc=5",
-   "norm": "rex shares citi launch leveraged crude oil etns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New investment products target crude oil, which affects global energy sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Structured Retail Products"
-   ],
-   "title": "Rex Shares, Citi launch leveraged crude oil ETNs - Structured Retail Products",
-   "topic": "Crude oil products",
-   "ts": "2026-12-15T08:01:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "10e99ec564de760f",
-   "impact": 5,
-   "line": "Trump is seeking a deal to resume US crude oil exports to China.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1RBZFNkSDlEcTdTLXpvWGtjcDBWV19iUW1uQThXZDNNMVZvN1B5aHQ5M0F3ZHQxaUtrUUlRcnRBVFhoTmUyTnpzZ1lLV0lfYWl1c29KVk9neXNUMGdtSHBoWGlobkk2a2hJdy1wcFV5dEh1WDN6TE1vVTQtcHZYOA?oc=5",
-   "norm": "trump seeks deal to resume us crude oil exports to china",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in US oil exports to China can alter global crude supply flows and energy pricing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Yahoo"
-   ],
-   "title": "Trump Seeks Deal to Resume US Crude Oil Exports to China - Yahoo",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T09:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10084,7 +10036,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "www.marketscreener.com"
+    "www.marketscreener.com",
+    "Moomoo"
    ],
    "title": "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com",
    "topic": "Crude oil supply",
@@ -10470,39 +10423,104 @@
    "ts": "2026-12-17T18:24:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d11a9b2024be801a",
+   "impact": 7,
+   "line": "Oil prices are rising toward higher targets due to tanker attacks near the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0pJbVY5dEZGUXBHVmhzTFlZellPeW1YRUpTWk1aVE51b2hkRFR4cjgzYjd5Q1RIWlNsc1JqUWNCX1RjS2U1X2F3SGU4cmdOakgycElJMWFsSjNzTVhjTndUZG5iTGEyb1VjNDkyekJzVThzUE1sNzBpT1hmUjhKVkNmZmdZRS05MW80ZkFKMlNNWlI4NmJYNFJRZ3NvcHFNcDE5aDBLU0tybnRoNWZlMkwybS1yR2VEWS1UY2c0VVUyMDBq?oc=5",
+   "norm": "oil price forecast wti 79 85 82 30 and brent 87 75 92 upside targets on hormuz tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil companies see higher valuations when crude prices rise.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase transport costs.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher transport and packaging costs squeeze profit margins.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($79.85) $82.30 and Brent ($87.75) $92 Upside Targets on Hormuz Tanker Attacks - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T17:43:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cffeb73a16c18007",
+   "impact": 7,
+   "line": "Crude oil prices soared after Iran attacked another vessel in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5",
+   "norm": "natural gas wti oil brent oil forecasts oil soars as iran attacks another vessel in hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-17T18:54:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "084b122810012f1e",
+   "impact": 6,
+   "line": "Axis Bank forecasts the Indian rupee to weaken to 100 per US dollar by December 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDVFRXE1NmdZaGhfTG1KRGowQ1JjM3RVbExWamNQRzJxYk4tV2F3bHJOWW52S2c0RFlFaVhWU3dTNFhydzdxSlY4NDRfM2phak9pTkRReTZSM0tzRXEycmczbUdMTW91QU9PcFhSdFh3WHkxcXpfS0prSnR6cm5BcUJRNlZTMHJQcGRXRTB3dnVSd0l3aC1mN20tNmtHZGhUclhhUGZWakZhSERmbXRqdXhqYlhxM3NqeVYtTzhXTVdzYzBQRWJCY0ZxTlBtVFdrd2xEUEtZU01Ea0tPQ192SWRZaTZrSUU?oc=5",
+   "norm": "axis bank sees rupee at 100 against dollar by dec 2027 expects another 50 bps rate hike in fy28",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Expected future rate hikes and currency shifts impact lending margins and deposit costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "IT companies earn significantly in US dollars, benefiting when the rupee weakens.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingView",
+    "The Pioneer"
+   ],
+   "title": "Axis Bank sees rupee at 100 against dollar by Dec 2027, expects another 50-bps rate hike in FY28 - TradingView",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-17T13:59:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10510,9 +10528,9 @@
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
+  "06435263bf3d80dd": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
-  "1d3e57ed929928b8": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10528,7 +10546,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "d11a9b2024be801a": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -10901,25 +10918,6 @@
   }
  ],
  "seen": [
-  "2acb1f5d4701ec6c",
-  "2307e7aa1b8c3de1",
-  "6f414c21299ed857",
-  "b0db116a02f32e18",
-  "bbab85add2aac1e9",
-  "0068bbe6bcbeec96",
-  "f4c1e12ba68dca75",
-  "bba3d58141b8b799",
-  "10a3c5775ee74200",
-  "64d8a61e62795a28",
-  "a14e8755eca0be9b",
-  "d5bb99093300360b",
-  "fbb159f8e6309d9b",
-  "6c0c2e647ee97402",
-  "c43546327400f480",
-  "7ce9e88ee291a932",
-  "205f890c9f735763",
-  "fbb03dd2aca01305",
-  "04e388e00cf1a495",
   "1d97b5f84aafa84b",
   "fee79ad40389f131",
   "89cba28592c76fbf",
@@ -14900,6 +14898,25 @@
   "c2988ba5a44f2152",
   "9b3ceaff47808d42",
   "ebc3d521ce5923c3",
-  "69eaa6d502530db7"
+  "69eaa6d502530db7",
+  "a2c7282ffcb1674c",
+  "48902d7b457f7e01",
+  "21649f4ed523b84b",
+  "3b7f4b6d2e57b829",
+  "5e5ae30a85eae3c2",
+  "645a6887c5126606",
+  "9df6cee81d20bfd6",
+  "bf15351fc17cacf2",
+  "fad4967007ce9a4f",
+  "66bd5456b3b6ffec",
+  "82548b2accb35979",
+  "fa857941f5185684",
+  "dd63165afe0a4a58",
+  "e7de2ff455d545ea",
+  "d11a9b2024be801a",
+  "8203133f21df7f31",
+  "cffeb73a16c18007",
+  "084b122810012f1e",
+  "1d3e57ed929928b8"
  ]
 }
