@@ -119,40 +119,19 @@
    "ts": "2026-12-17T03:29:00.232530+00:00",
    "verdict": "negative",
    "why": "Changes in crude oil prices influence import bills and domestic inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQll4S1M4UTVmbmJSZkhzZFpYSkIwSENWSnhWWUlqWkVPMEtRcTl6MFF5RE10UDJPeE1MWVM1aHhyLVR6enZ1ZkgyN1FjazE5MXN5NlJJMUIzV1BjbWZ1MHkzYmxhdFdNZkRzdFl5Sko0VlV6ZHJuV1NoRHptUDkzbFhKV2haZmd2QmJJS2huMFZfWGs1Y0d0dTlicVJGb1Q2alZtNy1IbVdjMzZnMlJnS1JCSTRkd3o1QUs2TlF3RUZmS3hSUWRjeS1IUnlqNV81U2JYQXRjNNIB3AFBVV95cUxQQ0hHaXBDUkRtY1NSaEpaTGVFS3hEdnFYcTFaZlJpWWNIOWVtM2NfSThSbjljSjdxOHg5bDNqVVVaUmIwTkpZczZZazJpdVZpV2JYbmFtYVRmMEdTT0ZYM2JrUlJSeURkV0thVk50NGtKUDhXbWVZOUxvR2tvMVNEWXhUdERZTG1Va0tQZ0Q1SlY2NzBPZjdNWFhTcWEwSnZOU2M5TnNYRjk3UkNDTGFma2dvYmZvX0NSbGlNM0M0NDhUbWdsOG85WVdpd0lWTTZiNkdVMGNZRTFGOTAx?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "An outlook report discusses future tariff hikes, satellite technology, and artificial intelligence in India's telecom sector for 2027.",
+   "ts": "2026-12-17T03:31:05.947044+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about telecom trends because mobile services are essential infrastructure that affect corporate revenues and consumer wallet share."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "eb464070b9a9c05d",
-   "impact": 6,
-   "line": "India and the US have reached a trade deal involving a 17% tariff and exemptions for numerous product categories.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeFdtczF1R1N4M2tsNWpmbG1qOTV6eFBiYjdmVzVUbl9leElDZ1VZQXQzSUE5RUEzcjN2cUtzWlE5MHNPZnk3N21MU3RuQTJubzMtOVBldVc3VVQ1SzQzZ0RUajBqWW9rWXRGZVVBdF9hU2pveXYzX1N1ZVBmOURNTmJaYmRFSU5YZFZMNDJ5NUhNeWxpZTFGN0Q3cUlOMC1FTndEd1RmUWx6c2RfS2FGbUNBOG9KcThwUl9iT1FIbDhtTWlpTFp0enBsYWVnWjllUmRKQ9IB2gFBVV95cUxPU1lqYjh3bmRSQl9NUGdqWEptV092eHNHSDdyN0pEQS1pc1FQVVFhbzdrNWl6MW44SGsySF80U3RKMlB3NUZmX0R2SkZob0JaMk9ZYlplUC1UM05aN3Y4WEVtOU9OR2ptLXRDT0pyZ2tVcTdGV2c4azE0c01Udlpjbm9qcnZUNnktMkJnbWxySlZnd0s2aFowUG9NQ2N2dTZGdVVaSWFJcTZFWjQ2TXljdi1xMGMtTzlHaVh4T3RhU3l5ajE2RG8wVHJVTjVKQS0ydGlha0t5NWdkZw?oc=5",
-   "norm": "india us trade deal decoded 17 tariff 1 850 exempt product categories and what india gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Trade deals can impact cross-border business services and regulations.",
-     "sector": "IT"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Exemptions and tariffs affect export revenues for medicine manufacturers.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "News18"
-   ],
-   "title": "India-US Trade Deal Decoded: 17% Tariff, 1,850 Exempt Product Categories And What India Gains - News18",
-   "topic": "India-US Trade Deal",
-   "ts": "2026-12-14T21:42:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10019,7 +9998,9 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Reuters"
+    "Reuters",
+    "TradingView",
+    "Investment Guru India"
    ],
    "title": "Rupee set to retreat on Fed-driven dollar rally, higher oil - Reuters",
    "topic": "Rupee exchange rate",
@@ -10230,6 +10211,32 @@
    "ts": "2026-12-17T00:06:13+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "cf6aa5f9b178474a",
+   "impact": 5,
+   "line": "An outlook report discusses future tariff hikes, satellite technology, and artificial intelligence in India's telecom sector for 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQll4S1M4UTVmbmJSZkhzZFpYSkIwSENWSnhWWUlqWkVPMEtRcTl6MFF5RE10UDJPeE1MWVM1aHhyLVR6enZ1ZkgyN1FjazE5MXN5NlJJMUIzV1BjbWZ1MHkzYmxhdFdNZkRzdFl5Sko0VlV6ZHJuV1NoRHptUDkzbFhKV2haZmd2QmJJS2huMFZfWGs1Y0d0dTlicVJGb1Q2alZtNy1IbVdjMzZnMlJnS1JCSTRkd3o1QUs2TlF3RUZmS3hSUWRjeS1IUnlqNV81U2JYQXRjNNIB3AFBVV95cUxQQ0hHaXBDUkRtY1NSaEpaTGVFS3hEdnFYcTFaZlJpWWNIOWVtM2NfSThSbjljSjdxOHg5bDNqVVVaUmIwTkpZczZZazJpdVZpV2JYbmFtYVRmMEdTT0ZYM2JrUlJSeURkV0thVk50NGtKUDhXbWVZOUxvR2tvMVNEWXhUdERZTG1Va0tQZ0Q1SlY2NzBPZjdNWFhTcWEwSnZOU2M5TnNYRjk3UkNDTGFma2dvYmZvX0NSbGlNM0M0NDhUbWdsOG85WVdpd0lWTTZiNkdVMGNZRTFGOTAx?oc=5",
+   "norm": "india telecom in 2027 tariff hikes satellite disruption and the ai race",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Telecom infrastructure faces new tech investments and potential tariff changes.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "India telecom in 2027: tariff hikes, satellite disruption and the AI race - Livemint",
+   "topic": "Telecom outlook 2027",
+   "ts": "2026-12-17T03:00:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10573,13 +10580,6 @@
   }
  ],
  "seen": [
-  "3942b2f90112a3ca",
-  "f966abcf02ff3e9b",
-  "aabfb4b66dd6d3ec",
-  "7e55c3b1e0ca68b4",
-  "0dd449a3d2b1aae4",
-  "0d0fb1fc2ed64caf",
-  "d020ac988dbf9dc3",
   "dc13c64a124924ea",
   "0e7bebbd4a8ef7f5",
   "07ec39e32cce8084",
@@ -14572,6 +14572,13 @@
   "5dbeb14b04966872",
   "d02ebc1257c112db",
   "b44d96333172e9df",
-  "bbcb3892687eb586"
+  "bbcb3892687eb586",
+  "d7e8a719ea3b3d5a",
+  "a8d9d598a7c022fa",
+  "b8d728af15cd2fe5",
+  "bd3987ca87c0c5a0",
+  "cf6aa5f9b178474a",
+  "163cea628f9778bf",
+  "778bba23910770fb"
  ]
 }
