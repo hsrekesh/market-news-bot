@@ -1,106 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDViWW9qQ25hLURTbVlQU3JqcFdkVjdzTWhjcmlJblZJLUtQVmxDQWRKLVhsOG1XdmFXclhoSlBkUUNtSWQzQmtNWE5HZTlnMTVwdVdWdGl1dmJnaGdodnV3UW9Sekh0Y21fYnp2YUJLV1FySUc2Q3RCU2EyZTdQd1pzQ0Zia2V1OTE1RnFTNVk4blNnTHNxQldwZEdEaTFjMF9lcl9tRERnVGZuTlhXc2Nvc0s?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices are heading for weekly gains due to rising risk premiums.",
+   "ts": "2026-12-18T09:01:19.995142+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher oil prices can increase import costs and inflation for energy-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUC1SM0psU1J2N0NiMXJuczRfdE1KWVYtS1VkZHNyUFZOU0Nmclk3Z3hfSDJQU05DTnJKay1IM0U4M1lnZEp5Mm5sV3FTbG8taUZOTVB3WGZaN0RxZ091bDFxSVp5QTdtYzRiSVExaWVIRTB5NDFOVkxScHo2R016RFJNOERJLTJ5Vm9JSDVwcndPUWpaTERubFpFc3daMm8wSVdORF9BZHhUR21BbzZkU2o3ZFNnWExUMVdKeEh4Zlc0R2dpTlRNenJQXzFlZHpxM2xTT09jX0tObEHSAdsBQVVfeXFMT1AtUjNKbFNSdjdDYjFybnM0X3RNSllWLUtVZGRzclBWTlNDZnJZN2d4X0gyUFNOQ05ySmstSDNFODNZZ2RKeTJubFdxU2xvLWlGTk1Qd1hmWjdEcWdPdWwxcUlaeUE3bWM0YklRMWllSEUweTQxTlZMUnB6NkdNekRSTThESS0yeVZvSUg1cHJ3T1FqWkxEbmxaRXN3WjJvMElXTkRfQWR4VEdtQW82ZFNqN2RTZ1hMVDFXSnhIeGZXNEdnaU5UTXpyUF8xZWR6cTNsU09PY19LTmxB?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (India Today)",
+   "title": "India and the US have agreed on a new 17 per cent tariff for trade.",
+   "ts": "2026-12-18T09:01:19.995142+00:00",
+   "verdict": "positive",
+   "why": "Markets care because clear trade rules and fixed tariffs help businesses trading internationally plan their finances and grow with confidence."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "6074df6ae2b35599",
-   "impact": 5,
-   "line": "Nomura expects long-term export advantages for India under an interim trade deal with the US despite a 17% tariff.",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWDJNMXJhRjF0bWViMFFlODVwN0E2d1pfalN1ZkFMZ2pzODYwYlhPVHVBbEQ2T3NrNl9OcktlRksxM1A4dEFYWkgwblRpdW5vaG9WMy10QzR1aFRrY0JlOXAybmp6alF3U2VnRnlaUm5NQk1RbFNxNEZ4LUoxQkt1R19sWWp2Ykc4aEF5Mk5MeUR0M01UNnlDMHNWcnQ5SUtmT3Nqc3lqaDF1ZmNRaUxHOXlXOUZUSGF0U0JwZ3M1emJyeHlsSFNURkxadEZKaThkcWhIRWlMaEFsNl9Dc3JsMG83Qlk5ZU9HN1M2TnRVWlNEVmQxTkVrc3BxclRYWkt1V3c?oc=5",
-   "norm": "india us interim trade deal nomura sees long term export advantage despite 17 tariff picks four stocks to buy",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "India-US interim trade deal: Nomura sees long-term export advantage despite 17% tariff, picks four stocks to buy - TradingView",
-   "topic": "India US trade",
-   "ts": "2026-12-16T03:33:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1d4e57ac06c30edb",
-   "impact": 3,
-   "line": "Indian stock markets face a weak opening as investors watch foreign investments and crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU5OSEF3UFMtT0tVbndvWTdnU3RmNFIzdzVQM2pYdENiNmZZRVIyd2l1cGlYNDNGSTZwcmtkUkJyaDY3aUZBVThCb004a25mZlJtbVpLU1NMYnJ2TXEwNTlpdEpLU05ON1QtbXd2a1VRcmE2WlFZNi02eXRwUmo3UC1PUTl5T2czNm1yVnFzYw?oc=5",
-   "norm": "stock market today sensex and nifty face weak opening cues as investors track fii flows and crude oil",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Tracking crude oil price movements.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Stock Market Today: Sensex and Nifty Face Weak Opening Cues as Investors Track FII Flows and Crude Oil - theopenpress.in",
-   "topic": "Market Opening Cues",
-   "ts": "2026-12-16T03:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "78f0c13d69458eb2",
-   "impact": 5,
-   "line": "A US central bank official says interest rates might need to go up next year because the AI boom is pushing up prices.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclZPT0xPRDF2cWx2LWViMDgtQTJiV0VjdktHMEhuaWUtb3VHand3TjZ4cmMwOW1ybS1wUjVjek14RE80WmwtdkFJN2pzWmdmcDh3SEprWGM4N0I4MGQxNlFyYVQ2ZW0zYXNraVd2SlpSYkx1YkFoLU82dDBiZ0hqdEhaenVoaUlJYWMxQS14YlNBTjQ?oc=5",
-   "norm": "williams federal reserve may still need further rate hikes next year as ai boom continues to drive up prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "AI boom drives demand, but higher US rates can impact valuations.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "深潮TechFlow"
-   ],
-   "title": "Williams: Federal Reserve May Still Need Further Rate Hikes Next Year as AI Boom Continues to Drive Up Prices - 深潮TechFlow",
-   "topic": "US interest rates",
-   "ts": "2026-12-16T02:23:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "414eb1eff94030d8",
-   "impact": 5,
-   "line": "The Indian rupee rose to 91.96 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGltMjJxWEtMTzFsN0pHdl9zNDJENUl1WWxnX3lRT1NDVHJobVpPbVBNNzVISGJXUl84UUw4R0xMYk9hTlV2SlNvU2tEMHZCVEk0RkJERkpSQmlVS1pwMlFNdnVhd0xYMlVVblNpclM3YV9JTFdQT01sY0JDbjZWRmtBUUtHdjJtdnVmMDFtRnhWb0RTM0ZmS21n?oc=5",
-   "norm": "rupee rises to 91 96 vs dollar on fpi inflows us trade deal optimism",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "A stronger rupee usually reduces earnings when foreign revenues are converted back to Indian rupees.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FlipItMoney",
-    "TradingView",
-    "Moneycontrol.com"
-   ],
-   "title": "Rupee rises to 91.96 vs dollar on FPI inflows, US trade deal optimism - FlipItMoney",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-16T04:42:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8379,7 +8300,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "PrimeXBT"
+    "PrimeXBT",
+    "Serrari Group"
    ],
    "title": "US in early talks to send crude oil to China for refining, energy secretary says - PrimeXBT",
    "topic": "US China oil",
@@ -10316,6 +10238,109 @@
    "ts": "2026-12-18T05:42:12+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a828d4510d8e72a4",
+   "impact": 4,
+   "line": "The government successfully sold bonds worth 33,000 crore rupees to raise money.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
+   "norm": "government stock auction results cut off",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks are major buyers and holders of government bonds, affecting their investment portfolios.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Government borrowing helps fund public infrastructure development.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Government Stock - Auction Results: Cut-off",
+   "topic": "Government Bond Auction",
+   "ts": "2026-12-18T08:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2020192138a1eb35",
+   "impact": 3,
+   "line": "Gold prices are heading for their second weekly drop because of worries that the US central bank might raise interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtlbEFMN09wdDBYaVBZVkt0MTg3X2stMnh2eDdQdWs2SHhaSEhGRjhkVU4xUGtibUhDX2tLUVdqZjNwLUYyUnAzM1Q2RXRlcjlwU2RBQ21Pa2JWX19vdTZWQnh1RWltNXllNmVSVlAwX21ySnVfNUNfUE1tMnZ4WlVvcnVXYV9zN3kxdUVRTU9Da0JfcmwyX2lKZ0xqVDlSaFlWRDNpQWFrRXF4d2hHaENVS0wtRDkyMTJCSmRaVk83WC1hdlVV?oc=5",
+   "norm": "gold heads for second weekly loss on fed rate hike fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global gold prices are falling due to rate hike fears.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Profit by Pakistan Today"
+   ],
+   "title": "Gold heads for second weekly loss on Fed rate hike fears - Profit by Pakistan Today",
+   "topic": "Gold price fall",
+   "ts": "2026-12-18T07:49:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d44ed1d7c3f0f444",
+   "impact": 5,
+   "line": "Crude oil prices are heading for weekly gains due to rising risk premiums.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDViWW9qQ25hLURTbVlQU3JqcFdkVjdzTWhjcmlJblZJLUtQVmxDQWRKLVhsOG1XdmFXclhoSlBkUUNtSWQzQmtNWE5HZTlnMTVwdVdWdGl1dmJnaGdodnV3UW9Sekh0Y21fYnp2YUJLV1FySUc2Q3RCU2EyZTdQd1pzQ0Zia2V1OTE1RnFTNVk4blNnTHNxQldwZEdEaTFjMF9lcl9tRERnVGZuTlhXc2Nvc0s?oc=5",
+   "norm": "oil news risk premium returns as wti and brent eye weekly gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rising global crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil News: Risk Premium Returns as WTI and Brent Eye Weekly Gains - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T08:31:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c054800bf74256eb",
+   "impact": 5,
+   "line": "India and the US have agreed on a new 17 per cent tariff for trade.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUC1SM0psU1J2N0NiMXJuczRfdE1KWVYtS1VkZHNyUFZOU0Nmclk3Z3hfSDJQU05DTnJKay1IM0U4M1lnZEp5Mm5sV3FTbG8taUZOTVB3WGZaN0RxZ091bDFxSVp5QTdtYzRiSVExaWVIRTB5NDFOVkxScHo2R016RFJNOERJLTJ5Vm9JSDVwcndPUWpaTERubFpFc3daMm8wSVdORF9BZHhUR21BbzZkU2o3ZFNnWExUMVdKeEh4Zlc0R2dpTlRNenJQXzFlZHpxM2xTT09jX0tObEHSAdsBQVVfeXFMT1AtUjNKbFNSdjdDYjFybnM0X3RNSllWLUtVZGRzclBWTlNDZnJZN2d4X0gyUFNOQ05ySmstSDNFODNZZ2RKeTJubFdxU2xvLWlGTk1Qd1hmWjdEcWdPdWwxcUlaeUE3bWM0YklRMWllSEUweTQxTlZMUnB6NkdNekRSTThESS0yeVZvSUg1cHJ3T1FqWkxEbmxaRXN3WjJvMElXTkRfQWR4VEdtQW82ZFNqN2RTZ1hMVDFXSnhIeGZXNEdnaU5UTXpyUF8xZWR6cTNsU09PY19LTmxB?oc=5",
+   "norm": "india us trade deal sets 17 per cent tariff giving exporters clarity and growth opportunities india today",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "India Today"
+   ],
+   "title": "India US trade deal sets 17 per cent tariff giving exporters clarity and growth opportunities - India Today - India Today",
+   "topic": "India US trade",
+   "ts": "2026-12-18T08:46:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10345,7 +10370,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d1c2c44021bdbd9a": 1,
-  "d44ed1d7c3f0f444": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -10754,27 +10778,6 @@
   }
  ],
  "seen": [
-  "d50944147b4aaeb7",
-  "d0fc2324ef1edfd7",
-  "6efc3514aa9ca52a",
-  "b1c6dbb1cd5fc5fb",
-  "b6aacdf3a8833e28",
-  "7fc3beb06ae7d73e",
-  "72ed1d04b9ffb352",
-  "92ffa080fe3ae187",
-  "7a69a1cb71c009af",
-  "83346be7d84af23b",
-  "efe0611022603f38",
-  "67e0dafb6bb2c9f8",
-  "bd39cd8c6aa4a09d",
-  "9e9d0ab9d5d3e3bd",
-  "c0fd01a4285154e3",
-  "2f6a77e1c766546a",
-  "3bf9e407449ffaac",
-  "c9edae2c9b1eb50a",
-  "0ca2b67ffb14fdb4",
-  "4c9c5c7c4c6fa28e",
-  "ed204aa0a1ef2520",
   "12a023214fb3dadd",
   "4b9244849d74e0ed",
   "4e0b4548217b8cb2",
@@ -14753,6 +14756,27 @@
   "e659f452c9d14a67",
   "ad304963821265e4",
   "a94582776b8d489b",
-  "65c40a60c233e1ce"
+  "65c40a60c233e1ce",
+  "40f057155c5794a1",
+  "66477c4614729476",
+  "69ce0b8be7568cd0",
+  "e1bc8687d9b48d06",
+  "158c0d8a534f7e3b",
+  "7ca7989ad301c9ba",
+  "32202a8af57b925a",
+  "7bcb286233d8ca4b",
+  "85449df0313d850f",
+  "7c72045bbd7d1037",
+  "c3c714b57f7e7b52",
+  "1838b780e4145420",
+  "4807cdd44fe75085",
+  "f9811f55f1ba28c0",
+  "df6dfd824eda3a40",
+  "a828d4510d8e72a4",
+  "2020192138a1eb35",
+  "d44ed1d7c3f0f444",
+  "9c2aebbcf47be18d",
+  "c054800bf74256eb",
+  "de56f5c006f7eea0"
  ]
 }
