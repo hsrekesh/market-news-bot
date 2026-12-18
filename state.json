@@ -189,29 +189,19 @@
    "ts": "2026-12-18T14:31:22.146014+00:00",
    "verdict": "negative",
    "why": "Markets care because sustained high inflation and the prospect of delayed relief mean interest rates could stay high, impacting business costs and consumer spending."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVRlcENyNnVJMV82WV8zbW9fTHFQZmVYRExla3ZETWh2aWZMNlktenlqY0cyWENtdlp0ZTlqS1V0NTdlOVd6a1BaYnZGamdVa1VZTi1Oa1dNWkszYTZ1bUF0Wk5GU1dTd2ZMQkFIYkRmZ25Lem40bTBEVUwzcmppdXZMMjJ4STBEMzNxck0zUHo1RWlXMm9DbzVYdWtRNkpqX2g3dm1tX1lfcFZ3TFpxdk04V2hrOFBnZjRvQU9HaDh0YW9FaU81OWhJVDZhNU3SAdcBQVVfeXFMTlNtS3BJVV94Z0pBMzRRNW1VRWJMZFlVTWc4MTVMdlRnMFIxcUp1RTNTemFXWWljUmZLcDBmLVB1OW56TENIeDRudHNCNlV5cVJzal9OT01zcmlLTURHaGdXTThnR2ppNXhuOWlvRGdLUzZjWUxhZGpaTGNvMWJjTzZ0cm9BWjEyOGVjZjJkRUtlNHB2WVh0LWhvTGJwM2QxQU11dkJPM3M4cDQ1UzZ5V091dGxJd0tJZkQ3dnliMUtBQWxlM052RFJsbGFPZ3Rrdkx3TEUwOHc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent crude oil prices saw a five percent weekly jump, nearing ninety dollars.",
+   "ts": "2026-12-18T14:45:48.039389+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "5daee01159aa523c",
-   "impact": 3,
-   "line": "Indian stock market indices Sensex and Nifty dipped slightly as investors waited for the India-US trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnF6TlRzSzhEdmNnMDY5cHZOaFB5c09aOE9uVm9vVktKODZuNWo0Nk5OdERzQ0wtakRMWDBIU1NQc1pXa2dZdzhNU3FZN2VIcmpSMC1SWWxXVEN2a1ltX2ZVQ1pmOEhxRnpPNUt4YkpUQVdZZVE3UUxObkplVkZZaU9HQ252ZjZYSjZZMDJfa2hSc3pCcWwyQ0lydEJkcDNTaEE?oc=5",
-   "norm": "sensex nifty edge lower ahead of india us trade deal",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Sensex, Nifty edge lower ahead of India-US trade deal - NewsBytes",
-   "topic": "India US trade deal",
-   "ts": "2026-12-16T04:05:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10576,6 +10566,32 @@
    "ts": "2026-12-18T14:06:51+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9fb82d487f4e1342",
+   "impact": 5,
+   "line": "Brent crude oil prices saw a five percent weekly jump, nearing ninety dollars.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVRlcENyNnVJMV82WV8zbW9fTHFQZmVYRExla3ZETWh2aWZMNlktenlqY0cyWENtdlp0ZTlqS1V0NTdlOVd6a1BaYnZGamdVa1VZTi1Oa1dNWkszYTZ1bUF0Wk5GU1dTd2ZMQkFIYkRmZ25Lem40bTBEVUwzcmppdXZMMjJ4STBEMzNxck0zUHo1RWlXMm9DbzVYdWtRNkpqX2g3dm1tX1lfcFZ3TFpxdk04V2hrOFBnZjRvQU9HaDh0YW9FaU81OWhJVDZhNU3SAdcBQVVfeXFMTlNtS3BJVV94Z0pBMzRRNW1VRWJMZFlVTWc4MTVMdlRnMFIxcUp1RTNTemFXWWljUmZLcDBmLVB1OW56TENIeDRudHNCNlV5cVJzal9OT01zcmlLTURHaGdXTThnR2ppNXhuOWlvRGdLUzZjWUxhZGpaTGNvMWJjTzZ0cm9BWjEyOGVjZjJkRUtlNHB2WVh0LWhvTGJwM2QxQU11dkJPM3M4cDQ1UzZ5V091dGxJd0tJZkQ3dnliMUtBQWxlM052RFJsbGFPZ3Rrdkx3TEUwOHc?oc=5",
+   "norm": "brent is suddenly eyeing 90 again what drove crude oil s 5 weekly jump from four month low",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Brent Is Suddenly Eyeing $90 Again: What Drove Crude Oil’s 5% Weekly Jump From Four-Month Low? - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T13:57:27+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10592,16 +10608,17 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "45215f08a918506a": 1,
+  "459ff4add8d4ab04": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6b5c78294f59ddf8": 1,
+  "6f1709564fe3b6f5": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9fb82d487f4e1342": 2,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "adc5739fd8d7b66f": 1,
@@ -11042,18 +11059,6 @@
   }
  ],
  "seen": [
-  "3585344a881a0aee",
-  "afaf20df218c10a8",
-  "cc6c12ac8a86191b",
-  "27f54c92a45089b5",
-  "f97f7f6ad04a751b",
-  "93d93927492f99fe",
-  "59c0c97d401913bd",
-  "a5357aff86ba5fe5",
-  "a1989acb5b369e29",
-  "5722ef4c38e067a3",
-  "2adce0ac0e3a33a1",
-  "28ae8e11e611e39f",
   "c8e377b269e6b441",
   "59413a58985fb53f",
   "d61c4a2b46a8e446",
@@ -15041,6 +15046,18 @@
   "2f7797df5507139b",
   "9bf0c1213af4e90f",
   "6ba6afd3ad584f18",
-  "a96fb19792d2f459"
+  "a96fb19792d2f459",
+  "4e8525ccdb970217",
+  "0dcde8e648c538f9",
+  "d2bfc7d2f73feff1",
+  "8cabd1cb6e9ab2a6",
+  "1fcf6261de82fb98",
+  "c8d79fc177a859c4",
+  "dba7e86bb5f7f22c",
+  "7b020ed50e2b6fd8",
+  "41e66fdfe15d1c16",
+  "d68a134929a3ae18",
+  "e5275a3930930414",
+  "9fb82d487f4e1342"
  ]
 }
