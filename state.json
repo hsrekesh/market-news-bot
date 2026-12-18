@@ -129,29 +129,19 @@
    "ts": "2026-12-18T10:31:15.733455+00:00",
    "verdict": "negative",
    "why": "Markets care because rising crude oil prices can increase inflation and pressure the country's import costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSU1vejBOcEhlX19nZDhaZ3FWaHdZZm5GWGxoV0RsVWlmemlLaUQ1NGRfLWMwRUVGM3hDb0FQUmhBVmxSbVctR3N5TC01T21oeUVHbkZ1S0hZUmZ0VG8tMGNKM013R1JKSHVDcnQ5cERvY0FTY0h5TlI2R1FPQkZsM20yWTBsZU1pM0RQOW1fQi1qS010?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (https://www.engine.online/)",
+   "title": "Crude oil prices went up further after a record number of attacks on oil tankers.",
+   "ts": "2026-12-18T10:45:48.070110+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks on oil tankers threaten the steady supply of oil, which quickly pushes up global energy prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7bc9da42cc4439ed",
-   "impact": 5,
-   "line": "US President Trump stated that American industrial goods will receive tariff relief under an upcoming trade pact with India.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWU81SW9XWXllSldDb0RHNzY5WWtHbFVaUnBEX205N3BNUDlqN3JNNjBSdWZGeWNUbVkxbFQ0Q1dDZHdPbFBQVThyMjE1YmtEdW1vMktCZ013X1pxV3psY2liZnA2Y3pqNi0weFN5cmRhc0dmazJtdWRLalN2RGRvTGVIem9nWm1SYll2OVpsTGlaUXpJUnFwM2ctdXkzdWs1TFRLTHRkSElRM3ZrWlZwMTRmaV9vb3lwc0lJazZ1ZmQwa0RW?oc=5",
-   "norm": "video india us trade deal us industrial goods will get tariff relief under india trade pact trump",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "NDTV"
-   ],
-   "title": "Video | India US Trade Deal | 'US Industrial Goods Will Get Tariff Relief Under India Trade Pact': Trump - NDTV",
-   "topic": "India US trade",
-   "ts": "2026-12-16T01:59:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -10433,6 +10423,32 @@
    "ts": "2026-12-18T10:11:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4c10d2ce93f12562",
+   "impact": 6,
+   "line": "Crude oil prices went up further after a record number of attacks on oil tankers.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSU1vejBOcEhlX19nZDhaZ3FWaHdZZm5GWGxoV0RsVWlmemlLaUQ1NGRfLWMwRUVGM3hDb0FQUmhBVmxSbVctR3N5TC01T21oeUVHbkZ1S0hZUmZ0VG8tMGNKM013R1JKSHVDcnQ5cERvY0FTY0h5TlI2R1FPQkZsM20yWTBsZU1pM0RQOW1fQi1qS010?oc=5",
+   "norm": "brent extends gains after record day of tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally lift energy company values.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "https://www.engine.online/"
+   ],
+   "title": "Brent extends gains after record day of tanker attacks - https://www.engine.online/",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T10:33:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10441,13 +10457,14 @@
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T08:45:49.282201+00:00",
  "last_risk_check": "2026-12-18T09:45:52.474368+00:00",
- "last_wrap": "2026-12-17",
+ "last_wrap": "2026-12-18",
  "retries": {
-  "01ea4a097c9a7ad7": 1,
+  "01ea4a097c9a7ad7": 2,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "40cc8096c352a3f6": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10464,7 +10481,7 @@
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "ef88a214d797c28a": 2,
+  "ef88a214d797c28a": 3,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -10872,26 +10889,13 @@
   {
    "score": 35,
    "ts": "2026-12-18T09:45:52.474368+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-18T10:45:48.070110+00:00"
   }
  ],
  "seen": [
-  "3f700ee0ddbd2a94",
-  "99d3eb7a461b49ab",
-  "b6748055cb993960",
-  "c6c74641c3618175",
-  "b4996ac1d8c82dab",
-  "6083b31b5e7aba53",
-  "cfa681e14402c2ec",
-  "01b045c6fe7b9267",
-  "b62fca4c55e81f0d",
-  "b8d929a9aef0ef12",
-  "1c0d97dd59a32860",
-  "a78b5e87f7eb3714",
-  "8396b7b1f1b74427",
-  "5a0fad10a1fc5af6",
-  "b8ee427cce5eb8c4",
-  "2aefef32f0191555",
-  "a2f07a5cc612c004",
   "cc9a10c5f5af2f61",
   "3a01eb277681cbad",
   "91b400c7cc4ca675",
@@ -14874,6 +14878,23 @@
   "2c66cdd4ec8877d1",
   "947db102a52b4a11",
   "560532964e82b257",
-  "65179cdbaf6a2bca"
+  "65179cdbaf6a2bca",
+  "ae0a9071b73a1e15",
+  "ff90e055373848a8",
+  "8d7238c4d3eb273a",
+  "7bcbd854819ccfb2",
+  "14214b08dbd8bdda",
+  "174641a4c7e73b37",
+  "109740a2a4758f8d",
+  "6b082d6434445bed",
+  "56a836311e60a660",
+  "e1690657e1a8a4db",
+  "4ec7c657f8b8e361",
+  "d572a52ccaaa9930",
+  "13ac42de32ea406e",
+  "244e440b9f7dd168",
+  "20212344d23503ed",
+  "4c10d2ce93f12562",
+  "df54011bfc3a406a"
  ]
 }
