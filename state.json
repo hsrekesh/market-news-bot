@@ -309,35 +309,19 @@
    "ts": "2026-12-18T00:29:02.970066+00:00",
    "verdict": "negative",
    "why": "Oil is a major import for India, so higher global prices increase the cost of energy and can push up inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOa3BPN1FyV3VTOXBnUDQyM29mdlYwc0ZMUHJoaE1FVmw3aDZkcFRCalNxYzNGOFRrN3VlWEdMSUtNaUxkeDdrUzdKNFZqMUlFOTVKTzFvcnBvNk5wdXh5N093SmVWSnB2bjdKelllbkNNeUNfa29CMmZ1MTZpX1ZWdGZudkZPRnR0WWJ1RXN4ck1pM3FOM2dhRF9HeFdHck1pR0NSeUU1UC1oNXdJVUkyLVhiSVVSTXZIY2w0VEpxNDd6elY1M21ya1ZObmZMU0l6ejZRZ3pFcHktRWExTGNtNW1IRjFvcU5iRkIxNGp2Zm1xVGEyYzlSVFVQTUsxZ1V1dTVkZERUY1hpQTBFVE10OGJDdXI5Nkcx0gGgAkFVX3lxTFBGOXR3LTFfLXROU0JxMzZCNFZoWWVSZnlwYWZIUEZWTEs2VDliV2JNbWVRNUVFaU1RWmRzUjlDcHdES0NNZnYwVVE4Vmxxa3I2blRXakhHOF8zbUZ1anhHV1g0N1dCZVhQN0NnQURxSjRoTjFOOEhOck4wM1FJa2N1dm84WnJqeE1NREpjc2RCWnRGYk1HLXIxMjY1X3ZoWnRPZzc2aWZxY0N1am5wMndnbmxHYlUwYXg0ZlBfOFM4b0xyZlF6c2xaXzM0b0s0NDUtQ3dGY1lsUW5qT1ZZOV9BUXAyVkpqekpLSldoNV9mODlyUXRaTGV3b0RFODBXWDZsMkhOWnVXTzVOai1CbU1NZkVDVV9TZlYyemt4M2tGNQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Global oil prices stay near $89 per barrel despite recent tanker attacks.",
+   "ts": "2026-12-18T01:01:36.683126+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices dictate import bills, inflation rates, and corporate costs across many industries."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "14f342008f464328",
-   "impact": 5,
-   "line": "Global oil prices dropped by over one percent despite continuing dangers in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGhkQi1EbEx6cDFlU080LTU1eWFaNG9sdXlUREhPVng2bHpuQjFlSjlfVTR6ZjlpOUlpenRJN1oweS1sOVRrQzlnR01ETmMzSUpxYUhBa0tCZE94azNLR0swRi1rbzBDZElRTXBnbHNUMXZOTk1qejRVQ1ZQV01kZnBzblE1aFZuZWdlUGJ0THNkelJTR0g5WUltSDAzUjU2eXFpbHkxWlBpWVhpS1NqNHFnb3Z3SDV0ZllucmZqb190cmJ4M0lmLQ?oc=5",
-   "norm": "oil prices fell by more than 1 despite ongoing threats in the middle east",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "المتداول العربي"
-   ],
-   "title": "Oil prices fell by more than 1% despite ongoing threats in the Middle East - المتداول العربي",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T11:12:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10612,39 +10596,36 @@
    "ts": "2026-12-18T00:18:53+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "63458e10a38e9986",
+   "impact": 5,
+   "line": "Global oil prices stay near $89 per barrel despite recent tanker attacks.",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOa3BPN1FyV3VTOXBnUDQyM29mdlYwc0ZMUHJoaE1FVmw3aDZkcFRCalNxYzNGOFRrN3VlWEdMSUtNaUxkeDdrUzdKNFZqMUlFOTVKTzFvcnBvNk5wdXh5N093SmVWSnB2bjdKelllbkNNeUNfa29CMmZ1MTZpX1ZWdGZudkZPRnR0WWJ1RXN4ck1pM3FOM2dhRF9HeFdHck1pR0NSeUU1UC1oNXdJVUkyLVhiSVVSTXZIY2w0VEpxNDd6elY1M21ya1ZObmZMU0l6ejZRZ3pFcHktRWExTGNtNW1IRjFvcU5iRkIxNGp2Zm1xVGEyYzlSVFVQTUsxZ1V1dTVkZERUY1hpQTBFVE10OGJDdXI5Nkcx0gGgAkFVX3lxTFBGOXR3LTFfLXROU0JxMzZCNFZoWWVSZnlwYWZIUEZWTEs2VDliV2JNbWVRNUVFaU1RWmRzUjlDcHdES0NNZnYwVVE4Vmxxa3I2blRXakhHOF8zbUZ1anhHV1g0N1dCZVhQN0NnQURxSjRoTjFOOEhOck4wM1FJa2N1dm84WnJqeE1NREpjc2RCWnRGYk1HLXIxMjY1X3ZoWnRPZzc2aWZxY0N1am5wMndnbmxHYlUwYXg0ZlBfOFM4b0xyZlF6c2xaXzM0b0s0NDUtQ3dGY1lsUW5qT1ZZOV9BUXAyVkpqekpLSldoNV9mODlyUXRaTGV3b0RFODBXWDZsMkhOWnVXTzVOai1CbU1NZkVDVV9TZlYyemt4M2tGNQ?oc=5",
+   "norm": "oil prices today brent near 89 despite five tanker attacks but 23 million barrels a day keep supply fears in check",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices remain steady despite supply threats from tanker attacks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T00:53:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10663,6 +10644,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8e1d3d5dbf99ec4c": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11045,19 +11027,6 @@
   }
  ],
  "seen": [
-  "35bd9c80665c57f1",
-  "e66cdf5b09684f95",
-  "fb66bd06aff75e05",
-  "e519223317510d9c",
-  "0f8208366c9cc5a0",
-  "2fd77fe4efcfc37f",
-  "521dcc3287109816",
-  "70079d59fb25f736",
-  "b235ce9eb1bb9064",
-  "cce02a8d144c341a",
-  "d6939b72e4f1ee20",
-  "0ae03b267c6d948d",
-  "9e3d32be9319ab5d",
   "f530134ed332f421",
   "b28ca2ef96705aa0",
   "c6e9f5a19be79f1a",
@@ -15044,6 +15013,19 @@
   "660146ea2a13fc8b",
   "de67fa2c5b5c16a4",
   "e585c7aed5529ea9",
-  "2c6b63abc548f944"
+  "2c6b63abc548f944",
+  "1dbfb2c586331678",
+  "a776a60d12f8429b",
+  "37dbcd9f7d6f422e",
+  "c7ca0ccab74bb313",
+  "e50d8756db3b6872",
+  "28be31fc00cbbf20",
+  "57804d5773c37ec2",
+  "3c32cbbe8a6d54f1",
+  "e4e18d4e0ecd8b68",
+  "78dcac03fb0f0015",
+  "11d7e950da7ef8ca",
+  "97133dba30a3b3d3",
+  "63458e10a38e9986"
  ]
 }
