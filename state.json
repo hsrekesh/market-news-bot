@@ -219,61 +219,29 @@
    "ts": "2026-12-18T08:01:15.823836+00:00",
    "verdict": "mixed",
    "why": "Markets care because foreign investors bring large amounts of money into India, and their preference for certain sectors directly influences stock prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUMzcEdEdmFFd2JfTUhWSGFneUNXTTlyYXlkSkpUYXFDTmY5aWJIZ2t1OUwzdkVxZFRDNi15VVpadGRvbDNwUC14ZnQtcUV4ckQyWDJLNXprdGdXNmxFbFFxeU40dGNLWmlqZ0w1QWlydUM2cGRhcFliSlowb1NOUk55UWQ0em5aYllqU2ZIcno0SXBDM0h5cDE4TG1MX1ZoUlVrZVgtOXpLUXlyVEx5blVIWVJKcUhH?oc=5",
+   "sec": "IT, Energy",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "The US tech stock market rose and crude oil prices stood at $89.66, which may affect Indian markets.",
+   "ts": "2026-12-18T08:15:42.741693+00:00",
+   "verdict": "positive",
+   "why": "Indian markets track global technology stocks and international crude oil prices to gauge investor sentiment and import costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUU0QmRiUnhKcDRndzFNdktJNm5wTk5CSEItUnBrUVZrenpkdHBBdkV0bk9qU0Jycy10ekxnSDV2UzFRUFpVTlBtcERDcjNMQ0o4QU9UX1NmOHIyOVlkYkgyMEMwT1JQVkd2bHpRZXpBQzRWRW1JT0ZlUmlYaWszempHY2dtX0F3bDBQMzNvLWhXNVhPekJwcm44WFFkMERFTFV2V2NIWkRtcjhqcW1EZVF1RGlXUDZlZC1oaGNld1dLSnJDaS1va2VtakNBUVdW?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Federal)",
+   "title": "Trump claims India agreed to zero tariffs and major US purchases.",
+   "ts": "2026-12-18T08:15:42.741693+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because major trade deals can alter import and export dynamics between nations, affecting corporate earnings and currency values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d364029ea357432a",
-   "impact": 5,
-   "line": "Asian stock markets fell because rising prices in the US led people to expect higher interest rates there.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTmNzRzM0OS1ucHBVYTM4eno3Ym8tMDNqNUh6bVAxeTM0T3dFbTZMWGx5UjBMa2ZnX2pNVHNvVi1FYlhpNGRaZkJYRE50YUNFZDdtWE16ak1ONWNIbEU3VDF1WnVFOTBxMWdsdjVDZnIzMlZYV2p6dXFneEVxTjRXel9HMmNxcGdpYzdlNXMtUUVMYlJYSmI3dWJjdVRfUjZKcnZQOGlOZkdQOWZ2V2ZUNzAyMW5wcnc1LU9Ud0VORzkwTnoybFRNb2dyUlR3b20zWDh0YzJvWXRGc0NfMXJpVHIyV1J5QdIB6wFBVV95cUxOb2xmQ0FydHBzdXg2eXdHeHVPQlJVU1Rwdk9hN1lpc3IxZG9vNUdOa3luNU44X19NVUxQcFg3WFloOVZOazZNcHJXankwZ2JEeWNCRmJ3QnR3MW0zLWVDSUlja1hlTFktTUVCQTlUcXpISVcyYzRJTzFNd0NrbHlGb3ZvVEdOemIyNUl3ZWJBQVNGZWRHd1ljM05sbEJBUTAxdUdkeXRETHhFTlNKOHZKb1I4TUZiZkp0QmVfb2kyQzFwQ2tNSWZ2eUdobkFWdmszZ3plVVJmX1FPU05hdTRCQndCY1YzVDVvYjhj?oc=5",
-   "norm": "asian markets slide as us inflation fuels fed rate hike bets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global market sell-off impacts sentiment.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Asian markets slide as US inflation fuels Fed rate hike bets - CNBC TV18",
-   "topic": "US inflation rate hikes",
-   "ts": "2026-12-16T01:42:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "87a36f75cee63a87",
-   "impact": 3,
-   "line": "The Reserve Bank of India released data on daily money market operations and bank liquidity for December 15, 2026.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
-   "norm": "money market operations as on december 15 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks manage daily cash balances and short-term borrowing needs based on these liquidity levels.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Money Market Operations as on December 15, 2026",
-   "topic": "RBI money market",
-   "ts": "2026-12-16T03:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -7528,7 +7496,8 @@
    "sentiment": 1,
    "sources": [
     "Business Standard",
-    "shillongtoday.com"
+    "shillongtoday.com",
+    "Indian Masterminds"
    ],
    "title": "RBI Governor meets MSME entrepreneurs in Shillong to improve credit access - Business Standard",
    "topic": "MSME credit access",
@@ -10565,6 +10534,57 @@
    "ts": "2026-12-18T03:48:36+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f4ff4e4259ae36f9",
+   "impact": 5,
+   "line": "The US tech stock market rose and crude oil prices stood at $89.66, which may affect Indian markets.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUMzcEdEdmFFd2JfTUhWSGFneUNXTTlyYXlkSkpUYXFDTmY5aWJIZ2t1OUwzdkVxZFRDNi15VVpadGRvbDNwUC14ZnQtcUV4ckQyWDJLNXprdGdXNmxFbFFxeU40dGNLWmlqZ0w1QWlydUM2cGRhcFliSlowb1NOUk55UWQ0em5aYllqU2ZIcno0SXBDM0h5cDE4TG1MX1ZoUlVrZVgtOXpLUXlyVEx5blVIWVJKcUhH?oc=5",
+   "norm": "nasdaq gains 4 brent at 89 66 impact on nifty",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Strong gains in the US Nasdaq index can positively impact Indian technology companies.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Brent crude price is at $89.66, affecting energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Nasdaq Gains 4%, Brent at $89.66: Impact on Nifty - Univest",
+   "topic": "Global markets and crude",
+   "ts": "2026-12-18T03:56:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "198ce8e5f800e5b3",
+   "impact": 6,
+   "line": "Trump claims India agreed to zero tariffs and major US purchases.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUU0QmRiUnhKcDRndzFNdktJNm5wTk5CSEItUnBrUVZrenpkdHBBdkV0bk9qU0Jycy10ekxnSDV2UzFRUFpVTlBtcERDcjNMQ0o4QU9UX1NmOHIyOVlkYkgyMEMwT1JQVkd2bHpRZXpBQzRWRW1JT0ZlUmlYaWszempHY2dtX0F3bDBQMzNvLWhXNVhPekJwcm44WFFkMERFTFV2V2NIWkRtcjhqcW1EZVF1RGlXUDZlZC1oaGNld1dLSnJDaS1va2VtakNBUVdW?oc=5",
+   "norm": "trump claims india agreed to zero tariffs usd 600 billion us purchases under trade deal",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "The Federal"
+   ],
+   "title": "Trump claims India agreed to zero tariffs, USD 600 billion US purchases under trade deal - The Federal",
+   "topic": "US-India trade deal",
+   "ts": "2026-12-18T08:08:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10997,30 +11017,6 @@
   }
  ],
  "seen": [
-  "46e85411f292e121",
-  "7a5e4270ce3ae3cb",
-  "aa6bcfc0fad8d6b2",
-  "5cba1c3ba85d41ee",
-  "0423bfff6832bb7b",
-  "33a0dc4e653faaa8",
-  "d8a35cd915cf54ea",
-  "a2f2cec8f41873bc",
-  "589f921046bf3a6b",
-  "3e6d90be5872a139",
-  "2444229c74f7f22f",
-  "d966413a67c40e86",
-  "428aaaadddd29b9b",
-  "292b807a481b739c",
-  "665d6ccaadd32953",
-  "b13e658c19efb164",
-  "42454688aa198915",
-  "911e4273d9ba95fc",
-  "12dd90bc7993a008",
-  "d63ed72559373dee",
-  "045d68ede409fffb",
-  "ba2461e0d3d6d2e9",
-  "2f0b8fbda817fee0",
-  "d945419a63c0620d",
   "fea1f74ecabe8552",
   "9aada521dea187f4",
   "b277c598482d1d86",
@@ -14996,6 +14992,30 @@
   "ebb390eaa42ae2ce",
   "d5fbd76e717ae9cc",
   "bd1839603f1938e1",
-  "7680957d8ddb0b65"
+  "7680957d8ddb0b65",
+  "3a19f9834c87be74",
+  "7cb6d69f10e5a1cf",
+  "294e925c0fd03f07",
+  "0486f7660551b975",
+  "0fff8ea0ed5bf945",
+  "74716e166a0ecff9",
+  "10744742ffab755b",
+  "ad46fa8c0aa26bc6",
+  "0b02c090b500a018",
+  "925b070ed5fb6a90",
+  "5d36020440761e11",
+  "75eec30b345be712",
+  "88cfeb1397d7a19f",
+  "3e3333e26877e9d4",
+  "a6909845b8f6f664",
+  "53ef2b998b2b131f",
+  "98974c006739be81",
+  "27044aee0545ed5c",
+  "a6a1414d765bf498",
+  "91488f7bbe8f39fe",
+  "29f9eec76ce9f97a",
+  "f4ff4e4259ae36f9",
+  "198ce8e5f800e5b3",
+  "a4a853510b188843"
  ]
 }
