@@ -199,35 +199,19 @@
    "ts": "2026-12-18T21:31:06.199429+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase import costs and stoke inflation in oil-importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEZHcFZqOWdseWdoY242bzJteDlZZWRfZU1wbTgxWGw4OFVwYTd0dEx1ZnBGS21oQzBPS1h0WmV6SzRJSVR2TmpOZE5ZRnNIWWpvc21ielhOTjVxTzJxTm5qcXZ4RnVocUlCUHhRY1RYa1pIUXJ4LVBJaC1vd09nRnAtTHR5b1hDTDUwSWJ1QQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices increased because of attacks on Iranian tankers in the Gulf.",
+   "ts": "2026-12-18T21:45:47.625312+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so higher global crude prices push up import bills and stoke inflation. Markets worry about the pressure this puts on the country's trade balance and economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "f21ccf595f6f233c",
-   "impact": 5,
-   "line": "India has reduced the benchmark import values for crude palm oil and soybean oil while increasing them for Palmolein.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQzYwQnN3bkFtbDE5a2FEUWZTblQ4MjNySVhSNUVhaWNTd0VjZGM3ZlBjNDUydExmZzZfcG16elVZV0lZNU5FbzlRbDNmZ0VPd3ppWk9JM1Fob2JjdndNeEw5UzBveVJiMTdJS1VScC1NNzZBV1dROURRN1BFSHVPQ0Q4V2tWTkpUaTBaNXFLQ1RlS3g4MURhM3FJbGE5M1FmWGdMWDI3RVZENFY1MGZlbzB5UkczVTNkNWRjSQ?oc=5",
-   "norm": "india cuts crude palm oil soybean oil tariff values raises palmolein rates",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in import tax values alter raw material costs for food and consumer goods companies that use edible oils.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "BigMint"
-   ],
-   "title": "India cuts crude palm oil, soybean oil tariff values; raises Palmolein rates - BigMint",
-   "topic": "Edible oil tariffs",
-   "ts": "2026-12-16T12:30:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10659,6 +10643,32 @@
    "ts": "2026-12-18T17:07:38+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0cf6e177c6b46eb5",
+   "impact": 6,
+   "line": "Brent crude oil prices increased because of attacks on Iranian tankers in the Gulf.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEZHcFZqOWdseWdoY242bzJteDlZZWRfZU1wbTgxWGw4OFVwYTd0dEx1ZnBGS21oQzBPS1h0WmV6SzRJSVR2TmpOZE5ZRnNIWWpvc21ielhOTjVxTzJxTm5qcXZ4RnVocUlCUHhRY1RYa1pIUXJ4LVBJaC1vd09nRnAtTHR5b1hDTDUwSWJ1QQ?oc=5",
+   "norm": "brent crude rises as iranian tanker strikes elevate gulf supply risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude rises as Iranian tanker strikes elevate Gulf supply risks - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T18:43:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10673,6 +10683,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "3f66639411ef91fa": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11132,15 +11143,6 @@
   }
  ],
  "seen": [
-  "4eb9438d06a07b4a",
-  "6849c945c72ed16d",
-  "2440ce44a9552204",
-  "9bce3b2097c9214f",
-  "e5a01d5b215f046c",
-  "0b57f4f505e5f8eb",
-  "b7a34a233e06a49f",
-  "993c76c1b7cc47c3",
-  "2890f18a445218ba",
   "58e207cba537e0e2",
   "af21de903c1daeee",
   "1682c64f79a3da6c",
@@ -15131,6 +15133,15 @@
   "a8b6d9b3bcea853f",
   "9b24b3129a60c40d",
   "803ad470b63cf7f5",
-  "725d53aa732252b8"
+  "725d53aa732252b8",
+  "0867b035d5ffe2ac",
+  "d0505f38b96fefa7",
+  "70f1ce723bae731b",
+  "5676b9d7377e0916",
+  "a18ef95fccc161bf",
+  "8a53caa9e0db9c1d",
+  "5c507c3f326b71c6",
+  "0cf6e177c6b46eb5",
+  "70fff4af0a77969c"
  ]
 }
