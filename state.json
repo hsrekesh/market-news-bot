@@ -109,69 +109,29 @@
    "ts": "2026-12-18T13:31:04.782384+00:00",
    "verdict": "mixed",
    "why": "Financial markets and everyday borrowers care because interest rates dictate the cost of loans and affect business investments."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdm44SlF3VWNmdldaRXdqdTFUdTBsLV9tYzhaMU55UlB3ZVJ3S0pRaDBmZzBUQUVHR0hUU1N1dnBLNlhZZXNCR2dCZUVvaXAyeHVaanRmNGE3TW9MZ01kRGFrc3gtdzdBRk8yVGdkVGtPY2hTa0Z2bnByMndMb3hHN0lvakZ0amQzSUpHVkxTbEEydDRDTkt6Z3FsNFo0WTdlX2JwUWtZMzRuQlBya0N6ZzZHRkhSdzlpTnd0TnRZSG1ZMGJ2VFV4d1I1T2RNMEJrMjNtUWdRYmM0VHNqUmFGaGwwTkxOdkZlZEdmZ183eGZ1SEFiZkF2QldfQlVRdGtvTVMycER6YW50anRScVFOSl84RFXSAZQCQVVfeXFMT3ZuOEpRd1VjZnZXWkV3anUxVHUwbC1fbWM4WjFOeVJQd2VSd0tKUWgwZmcwVEFFR0dIVFNTdXZwSzZYWWVzQkdnQmVFb2lwMnh1Wmp0ZjRhN01vTGdNZERha3N4LXc3QUZPMlRnZFRrT2NoU2tGdm5wcjJ3TG94RzdJb2pGdGpkM0lKR1ZMU2xBMnQ0Q05LemdxbDRaNFk3ZV9icFFrWTM0bkJQcmtDemc2R0ZIUnc5aU53dE50WUhtWTBidlRVeHdSNU9kTTBCazIzbVFnUWJjNFRzalJhRmhsME5MTnZGZWRHZmdfN3hmdUhBYmZBdkJXX0JVUXRrb01TMnBEemFudGp0UnFRTkpfOERV?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "Reserve Bank of India raised the repo rate by 50 basis points in December.",
+   "ts": "2026-12-18T13:45:50.668626+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher repo rates increase borrowing costs for banks, businesses, and consumers, which influences economic growth and lending."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "The Reserve Bank of India minutes show no quick interest rate cuts are coming due to high inflation.",
+   "ts": "2026-12-18T13:45:50.668626+00:00",
+   "verdict": "negative",
+   "why": "Markets care because steady or high interest rates mean borrowing costs for businesses and home buyers will not decrease soon."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5feb35fdcd7c2345",
-   "impact": 5,
-   "line": "Global oil prices rose back to $84 a barrel after falling to a four-month low.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXZCZHNsb0lXTGRKdVRWMTd4ZHNIaUpGUDFsWjA4N2EzdjhRaERDRTNjVm9JVWtPaDFjRXdYeW1qbU1Zc0h4SG1MWW1OdXBDd0hTeHphRmZ1b3BJaWtnRUNVOFNRQ1FCZG5uVGVUYUpnQTdCcVlIZkFQTTZpOWJUQXBpZmNTb0JRYU9USVQtOEJuOW9uaVE?oc=5",
-   "norm": "oil prices today brent rebounds to 84 from four month low as us stockpiles drop and tanker attacks spread",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "International Business Times Australia"
-   ],
-   "title": "Oil Prices Today: Brent Rebounds To $84 From Four-Month Low As US Stockpiles Drop And Tanker Attacks Spread - International Business Times Australia",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T07:42:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ad7a0eb81446fc89",
-   "impact": 4,
-   "line": "India's crude oil imports dropped in November to their lowest level since August.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5",
-   "norm": "india s november crude oil imports fall to lowest since august",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude import volumes affect domestic refiners and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Reuters",
-    "marketscreener.com",
-    "TradingView",
-    "Business Standard",
-    "Traders Union",
-    "tennews.in",
-    "CNBC TV18",
-    "Mena FN",
-    "ET EnergyWorld"
-   ],
-   "title": "India's November crude oil imports fall to lowest since August - Reuters",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T08:33:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10469,6 +10429,68 @@
    "ts": "2026-12-18T12:39:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "aba2e2f8267f252b",
+   "impact": 7,
+   "line": "Reserve Bank of India raised the repo rate by 50 basis points in December.",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdm44SlF3VWNmdldaRXdqdTFUdTBsLV9tYzhaMU55UlB3ZVJ3S0pRaDBmZzBUQUVHR0hUU1N1dnBLNlhZZXNCR2dCZUVvaXAyeHVaanRmNGE3TW9MZ01kRGFrc3gtdzdBRk8yVGdkVGtPY2hTa0Z2bnByMndMb3hHN0lvakZ0amQzSUpHVkxTbEEydDRDTkt6Z3FsNFo0WTdlX2JwUWtZMzRuQlBya0N6ZzZHRkhSdzlpTnd0TnRZSG1ZMGJ2VFV4d1I1T2RNMEJrMjNtUWdRYmM0VHNqUmFGaGwwTkxOdkZlZEdmZ183eGZ1SEFiZkF2QldfQlVRdGtvTVMycER6YW50anRScVFOSl84RFXSAZQCQVVfeXFMT3ZuOEpRd1VjZnZXWkV3anUxVHUwbC1fbWM4WjFOeVJQd2VSd0tKUWgwZmcwVEFFR0dIVFNTdXZwSzZYWWVzQkdnQmVFb2lwMnh1Wmp0ZjRhN01vTGdNZERha3N4LXc3QUZPMlRnZFRrT2NoU2tGdm5wcjJ3TG94RzdJb2pGdGpkM0lKR1ZMU2xBMnQ0Q05LemdxbDRaNFk3ZV9icFFrWTM0bkJQcmtDemc2R0ZIUnc5aU53dE50WUhtWTBidlRVeHdSNU9kTTBCazIzbVFnUWJjNFRzalJhRmhsME5MTnZGZWRHZmdfN3hmdUhBYmZBdkJXX0JVUXRrb01TMnBEemFudGp0UnFRTkpfOERV?oc=5",
+   "norm": "rbis december repo rate hike of 50 bps could reduce need for further sharp rate increases deputy governor poonam gupta",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher repo rates increase borrowing costs for banks but can affect loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, which can reduce property buying.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "RBIs December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta - The Tribune",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T13:07:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "938af6127597342f",
+   "impact": 6,
+   "line": "The Reserve Bank of India minutes show no quick interest rate cuts are coming due to high inflation.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5",
+   "norm": "rbi minutes signal no immediate rate cuts amid elevated inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "High interest rates affect loan demand and deposit costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher borrowing costs can slow down home sales.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "RBI minutes signal no immediate rate cuts amid elevated inflation - News On AIR",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T13:24:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10492,10 +10514,11 @@
   "6b5c78294f59ddf8": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "77289f243bb9cf43": 1,
   "8770d6c3026de17f": 1,
+  "8bad76cfdf29cbe4": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "aba2e2f8267f252b": 1,
   "ac649e20e7f13197": 2,
   "adc5739fd8d7b66f": 1,
   "ba2f5e9be92deba0": 1,
@@ -10930,31 +10953,6 @@
   }
  ],
  "seen": [
-  "e5f40cc0bec0242d",
-  "399c3e91dcec94aa",
-  "fcf273d19968fe1c",
-  "d151f9dfa0522e77",
-  "7ecdbad3fbad83cb",
-  "e4f895249d74ab44",
-  "a3f2523f9ef114d7",
-  "bce89f36baadab6b",
-  "5d98f16e59966c48",
-  "f87c5baa3cc986a7",
-  "ed22b7b587b05d64",
-  "31fcf3eb1c36e81f",
-  "add755921aab9c13",
-  "575f2ddf9c2f7f56",
-  "fa2e8b0fe2990639",
-  "ef05b96368bdeb3f",
-  "3c1c53b84bfc4435",
-  "4eea929edcc9e2a4",
-  "a52a437eab225677",
-  "238c4ec2ebe72568",
-  "7c224dfda1d8bc4f",
-  "e80ccc74322ec1a3",
-  "e16d42b54ed1be87",
-  "efd276856ef1bcca",
-  "34769058883cea85",
   "8776bdd74abe0d6c",
   "f671c967fcbccdd8",
   "164523b800508760",
@@ -14929,6 +14927,31 @@
   "02c697661467fab9",
   "3469eaa0f52868f4",
   "e338b9f056b08d2f",
-  "246d1931a5ed9853"
+  "246d1931a5ed9853",
+  "801cbeeda9c9de24",
+  "3db28370dd6a703b",
+  "2a1f87ecf1fe01eb",
+  "412be85b0a29fd04",
+  "18e55857e12a7713",
+  "73691c332bc4c14a",
+  "e727f7d00ba9033d",
+  "ed45934f1a75e855",
+  "a9c381f219ea8152",
+  "df39235867ab8585",
+  "3697ef78f528f318",
+  "d27760e85f42973c",
+  "47f2f30fb4482d11",
+  "2e92cde0632766b5",
+  "f5aa7f601307942d",
+  "1798fae657638e67",
+  "47a4a7eda7a9d665",
+  "46d9b038f7220b63",
+  "99e0def0f49e31f2",
+  "bea555443294f935",
+  "43252adc7f3c0ba9",
+  "09ea29d389798b34",
+  "aba2e2f8267f252b",
+  "4868c2d9c1f9b446",
+  "938af6127597342f"
  ]
 }
