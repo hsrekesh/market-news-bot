@@ -29,61 +29,19 @@
    "ts": "2026-12-18T05:50:12.955610+00:00",
    "verdict": "negative",
    "why": "Markets care because rising crude oil prices increase import costs and can fuel inflation, affecting the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9FT0NTUmFacDBUdnQ4elkyR09JWmxWU3lYS0wxNXpLekh3Y204dFlOQjNteG1Zb0ZTdGh6cGxHSklwMFg3UHl3SUxKQ2ZmZUp4eTNnRWhidGp6MTBxd0tsSzBlYVA0al9OcnVJaVRGeHJ4QVZoZWowa24tMVhPb0tKNlpneVlnVXBGU3ZHYzBvTjdLNGNPdjFtczFTaWdTX3R4RFRoc3NsMTNObWVfUjNR0gG6AUFVX3lxTFBqdE00bkREUVBEVGY0bURGT2Z1OVhvbktuY2QtTnBYakF2VzVjbjdpdzBSSTFIeDNuMmZUckI3RnpFdk9TOUpSZWxzRUpfX0FfYjBRc1BuTk84eG5aSV9waTZEeXVEZmU4d016SGpBNUk4SkFsaGVmN3lRRGFZM29qVHZWT0JCU09jdTJicUlpUGc5azRqSXFqWmFZbFgzYzAxQy1hRDM3Wkpvamh1aXhXUVJ1dWpYV3hXZw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NDTV)",
+   "title": "Trump made inflated claims about a trade deal with India involving no tariffs and a massive pledge.",
+   "ts": "2026-12-18T06:01:26.790521+00:00",
+   "verdict": "mixed",
+   "why": "Markets pay attention to trade discussions between major economies because they can affect import costs and business revenues. Unverified or inflated claims create uncertainty for investors."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9bd8cf034c4c9274",
-   "impact": 5,
-   "line": "Crude oil prices fell to August lows even though Saudi Arabia reduced its supply.",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYmVPYnBEY0NIRjIyYVhBY1d2UEVqeXJjYno1YWstUVlSV196R25HTlR2Z3ZUSFVuYU1lSDdhQmdBWUF6a19fWnR0aEpfQXhBdVdScUZPb1owLXAyQVBzX0hwdGFVZHFtSHc3NUtZOUh4bFMzVGhFNXdBSExmS2EyUHdJbTNqeC05Y1FSdXZKOUpncGN3U21fNW1CdWZoMXh3dHl4UFU0aFhkS2sxWUZDRWQxN0pzbkF2X012N1VuSlFRejM1ZEE5WVMzamlZSUNQaXE4X2xpRmtCWmtXdXo3bmpYS0tmVW9WcGxFTmZXQURRTjduVWpCa2FBMi1hdlU0dEE?oc=5",
-   "norm": "wti crude oil futures hit august lows despite saudi cuts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CME Group"
-   ],
-   "title": "WTI Crude Oil futures hit August lows despite Saudi cuts. - CME Group",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T23:43:42+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bb04786ccfd8bd1a",
-   "impact": 5,
-   "line": "Global crude oil prices hit a four-month low.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMU9icGJGc2JnV3ZIbFlGTW9yNG0tQmtYdUdCT1pveFY1Y251bWlIMlNDd09iM3kxYUdBc0U2RE1QUVVBS1NDQ3h3VDYzQXR0RkNBMWo1Tm5YUVhVRmZDMUlVS19XQXlWQ0I3VllLaGVqUG5KZ1FzMHdybWFfbkk3bHdQeS0za2FmeW5VZjlfLW9aOC15TDhZV05WenY3V0YtN2hmOVFB?oc=5",
-   "norm": "west of suez brent hits fresh 4 mth lows lsgo cracks rebound",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices generally impact energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent hits fresh 4-mth lows, LSGO cracks rebound - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T18:17:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10344,6 +10302,53 @@
    "ts": "2026-12-18T04:03:45+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "85c23408a20101ce",
+   "impact": 3,
+   "line": "Crude oil prices are trying to cool down after recent high buying.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb24wbEF2NGpKNXg1R2dWbTNLSWxEaXVDNjNNS2xBNGFyc0ZwelRlY051cFV1d19hZFdON0FqN2htaXBsMzlubGUyOFlTeWVNMjZlaGhMME95amQtMjJJU1MwbjMtUnQ0c0JvVlhTbVBrcDdrNUFFYVgwS1Y3Wk1PdE0zYTVmX1RYZGtWN1VwalRPd3JyXzBFR1d1WlpKS0VxRmcxZWl0ZU1zR0Q3OWYwQWtPNjk5TUdaV0JXV2tEN3JhVDE2emQzWllfaVU0REtCYnVpa05qX2xjbWJybmc?oc=5",
+   "norm": "crude oil attempts to ease overbought conditions analysis 18 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price adjustments directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Attempts to Ease Overbought Conditions – Analysis –18-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T03:00:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7ba8347621bd7b36",
+   "impact": 5,
+   "line": "Trump made inflated claims about a trade deal with India involving no tariffs and a massive pledge.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9FT0NTUmFacDBUdnQ4elkyR09JWmxWU3lYS0wxNXpLekh3Y204dFlOQjNteG1Zb0ZTdGh6cGxHSklwMFg3UHl3SUxKQ2ZmZUp4eTNnRWhidGp6MTBxd0tsSzBlYVA0al9OcnVJaVRGeHJ4QVZoZWowa24tMVhPb0tKNlpneVlnVXBGU3ZHYzBvTjdLNGNPdjFtczFTaWdTX3R4RFRoc3NsMTNObWVfUjNR0gG6AUFVX3lxTFBqdE00bkREUVBEVGY0bURGT2Z1OVhvbktuY2QtTnBYakF2VzVjbjdpdzBSSTFIeDNuMmZUckI3RnpFdk9TOUpSZWxzRUpfX0FfYjBRc1BuTk84eG5aSV9waTZEeXVEZmU4d016SGpBNUk4SkFsaGVmN3lRRGFZM29qVHZWT0JCU09jdTJicUlpUGc5azRqSXFqWmFZbFgzYzAxQy1hRDM3Wkpvamh1aXhXUVJ1dWpYV3hXZw?oc=5",
+   "norm": "no tariff 600 billion pledge trump s inflated claims on india trade deal",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "NDTV",
+    "India Today"
+   ],
+   "title": "'No Tariff, $600 Billion Pledge': Trump's Inflated Claims On India Trade Deal - NDTV",
+   "topic": "India US trade",
+   "ts": "2026-12-18T02:54:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10366,7 +10371,6 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7ba8347621bd7b36": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10770,28 +10774,6 @@
   }
  ],
  "seen": [
-  "095d32f5cc2354cc",
-  "f7b76db9d4d2b316",
-  "96d1420532401b16",
-  "e9813e7197f8757a",
-  "f7d01204b38460b7",
-  "407bf6b1c35920fb",
-  "22c4435e6e208b0d",
-  "32cb3f1c7acea643",
-  "65ebf08f3a98022e",
-  "4be6f1a41554882c",
-  "9e4f54a849520f12",
-  "6c0f83f5b40dc8e0",
-  "49647e31e485292b",
-  "ec38caec1a3dec1e",
-  "dc0e3dba4db3b136",
-  "d4b751d55bbe2d9f",
-  "10b3e7c5d3da9f8c",
-  "a3bbd50d5dc5dedf",
-  "642fbb5188e0d63d",
-  "2105138740019238",
-  "db9d3a38e275b2ab",
-  "9874ea1aa802460a",
   "6cfd227a5d016e1f",
   "3bc855fac0d82515",
   "01e657ea750f1b27",
@@ -14769,6 +14751,28 @@
   "67e0e3faed9c1433",
   "b22c83fd8c06e723",
   "e861108636a63c34",
-  "96c1a4e5f385f2de"
+  "96c1a4e5f385f2de",
+  "66822cdd151aa8b1",
+  "432369dcc1114503",
+  "975df1b5db896671",
+  "ec4cf493ec1e1c15",
+  "cd3e542c8936a721",
+  "4779e9c37e485317",
+  "31b998678d714d18",
+  "2bb1a4721a7d8422",
+  "ac47de4cc2a08110",
+  "5fc6bde316e46b17",
+  "afa29d8f7f57aa80",
+  "ad3092dc5038384c",
+  "8abf59fbc3b165a4",
+  "3168298e7ae3a5e3",
+  "d4412f75b770cff2",
+  "120bb36260ef8889",
+  "85c23408a20101ce",
+  "25539d69ca230d66",
+  "218d5cea2322dbef",
+  "541c29fa6a1d7ab4",
+  "7ba8347621bd7b36",
+  "07cabeab250a7129"
  ]
 }
