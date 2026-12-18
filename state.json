@@ -249,93 +249,39 @@
    "ts": "2026-12-18T22:01:17.272700+00:00",
    "verdict": "positive",
    "why": "Markets care because trade deals shape how easily countries can sell goods to each other and protect domestic industries from foreign competition."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQWIxT21zZTUtYlJfNzE1eHFud3hMQ0FDemI3OFNfTG5lU0JzRVp5ejF0YXdXZ29ENTlvOHRYWVh3ajY4MnNiVVJJbHhaUFpkckxVbmJPX204UEl2SjFPZ2g2aDhyZEs2enFrdzVwVnlsQ2g4ZDRmeml3R3RpSWRkalh1dWpwaThGR0d6REliSVNpOVQ5M3ByVzhwWUNOdmhnaFVPUUNYV25QQmRlY2g1UkdlWmdyZ2tfNHpBQXF3RWlSMWxESVFvWHNrRV96aUQydjR1Qjh5Y2E?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Goldman Sachs expects global crude oil prices to drop to the high $70s per barrel by the end of 2027.",
+   "ts": "2026-12-18T22:15:47.951965+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and inflation pressures for oil-dependent nations like India. This can improve the health of the broader economy and corporate profit margins."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ueDl0WmhxUXlBQlFURFp3SVl4ckQzZWx1ZUoxWk1fWDByYktLMXV2ZFhna1p6OFp4QklnT3FfVzNHQnAxZnd0ZFA3ZU1xSlMydGxVUjRjVHpxdVJaZjBSeDlNWS1YRlRmMWdOWnlzVUE2aHJtb3lLaFln?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (bfsi.economictimes.indiatimes.com)",
+   "title": "The Reserve Bank of India has set the repo rate at 6 per cent following a rate hike.",
+   "ts": "2026-12-18T22:15:47.951965+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a higher repo rate increases borrowing costs for banks and businesses, slowing down economic activity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjRxUEJtLUlXbENXcTllc1lhMjV2UXBxaHJ4X0I1NGdqcVo5WWhHblB2dXVNbDlXcEgwS05tTEVyalRyYi1xTk01dmZRTjJ3WGt3U1lneUVTSW5YMTRJaFEzeEJVOFQzZENib1VRUm9HOEx3WGM2UUZiMk8taW5VbUUxcXQxZGpVejcwZDRJZDAtTGJHVmhCQUpCOExTaHk4M3B3aklNNnRlNmNCUEpBdDBiY0dpWUd3YU1PVlJEYXpMN0FCZWhvLUwtaHBZbllN0gHWAUFVX3lxTE1EWmFzVVhNbU9BWlg3bVZ2RHRmcWwzM2VUU0NMT3ZnZXY1VHRaZFlkSXB3ejR6TkFQZDUxd29BdmZvVDNpR09HQjRENE1ZejU3X0VSSFdweG13by1OWlhieEdPZWptai1zb1ZPQW05dFM0NktlbEl1NWdlbU95dnVVR25fdi1NWUJLR2I5NVZiWjZjUEpfc081RnNFVEFKTWlMRzhDampYWlFiWkU1WVQwWm5oSndKSkpQUERobkpETzZpaS1KamRBUzI3SU0xaHJCY2RSTUE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "The Bank of Japan has raised its interest rates to a 31-year high and hinted at more increases.",
+   "ts": "2026-12-18T22:15:47.951965+00:00",
+   "verdict": "mixed",
+   "why": "Global markets watch Japanese interest rates because they influence worldwide borrowing costs and investor money movements."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0f539fd9a6c7cff1",
-   "impact": 5,
-   "line": "Brent crude oil is priced at $85.54 following a surprise drop in US oil inventories.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUJzM1ZBVHVyVzNIUUVQWmt4WDRzSDRkOGU0dXlVYjAyMkVMa3RERVRmTXo4MTRtejJBM3BDZ1pEV0djZjJFWUw1NXVYWlVCc3VuZF9Va3BVT24zRjhXQzlNR0FHMkZuR3Y1Wk5Md3AxT3JMWHEwNE92X3BjZ3diMnFhZkdVWkZxckZUX0hHa1lGaVNKc0hhR0Y3eWJ0c05iMndNYkt2ZUhZcklrYkhROGdjY04?oc=5",
-   "norm": "oil price today brent 85 54 after surprise us stock draw",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally impact energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FinanceFeeds"
-   ],
-   "title": "Oil Price Today: Brent $85.54 After Surprise US Stock Draw - FinanceFeeds",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T13:35:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "9e3f7426457f22f7",
-   "impact": 4,
-   "line": "A US central bank official stated that energy prices and artificial intelligence growth will guide future interest rate decisions.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2NITFZ4cV9ILV93SjZ5TUN2aGJITlhjTHhYV2pRTXlnMTB2V2VVdkRUOVV3WWduSC1XUmtiTGpoNEQwMEhscUZ3dWVvMWxNaVk3TW9XQVpfSGhyeE1lLWd5NHVISzFfaFRSVktUNUVIeGludG0xclo4TnBpUEZOMGhKejNuWUdfRWdxN0dmUzZFTlJac2tCOGJ0Y2w0MFV2Z1ZxY1B5cXZRSFVoWHhSV0hrQUt6bVdHUnc?oc=5",
-   "norm": "fed s bowman will focus on energy prices ai buildout in informing monetary policy tlt",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Energy prices are highlighted as a key factor for future policy.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "AI buildout is a central focus for future economic tracking.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Seeking Alpha",
-    "TradingView"
-   ],
-   "title": "Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy (TLT) - Seeking Alpha",
-   "topic": "US interest rates",
-   "ts": "2026-12-16T14:28:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c8dc51359d3cc323",
-   "impact": 3,
-   "line": "Yahoo Finance published an update discussing the drivers of crude oil prices and what investors should watch next.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5",
-   "norm": "crude oil prices today what s driving wti and what investors should watch next",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price movements directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - Yahoo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T14:20:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10715,6 +10661,88 @@
    "ts": "2026-12-18T17:58:41+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "541df2dc77c66ef3",
+   "impact": 5,
+   "line": "Goldman Sachs expects global crude oil prices to drop to the high $70s per barrel by the end of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQWIxT21zZTUtYlJfNzE1eHFud3hMQ0FDemI3OFNfTG5lU0JzRVp5ejF0YXdXZ29ENTlvOHRYWVh3ajY4MnNiVVJJbHhaUFpkckxVbmJPX204UEl2SjFPZ2g2aDhyZEs2enFrdzVwVnlsQ2g4ZDRmeml3R3RpSWRkalh1dWpwaThGR0d6REliSVNpOVQ5M3ByVzhwWUNOdmhnaFVPUUNYV25QQmRlY2g1UkdlWmdyZ2tfNHpBQXF3RWlSMWxESVFvWHNrRV96aUQydjR1Qjh5Y2E?oc=5",
+   "norm": "goldman sachs sees brent oil prices falling to high 70s bbl by end 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global oil prices generally mean reduced revenues for oil-producing and exploring companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper crude oil lowers input and operational cost pressures, aiding transportation and vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Goldman Sachs Sees Brent Oil Prices Falling To High $70s/Bbl By End-2027 - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T19:49:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3ac3981471c3a201",
+   "impact": 8,
+   "line": "The Reserve Bank of India has set the repo rate at 6 per cent following a rate hike.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ueDl0WmhxUXlBQlFURFp3SVl4ckQzZWx1ZUoxWk1fWDByYktLMXV2ZFhna1p6OFp4QklnT3FfVzNHQnAxZnd0ZFA3ZU1xSlMydGxVUjRjVHpxdVJaZjBSeDlNWS1YRlRmMWdOWnlzVUE2aHJtb3lLaFln?oc=5",
+   "norm": "rbi repo rate 6 per cent",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher interest rates can expand lending margins over time.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan rates can reduce property demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "bfsi.economictimes.indiatimes.com"
+   ],
+   "title": "rbi repo rate 6 per cent - bfsi.economictimes.indiatimes.com",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T21:19:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3ba5805ba292b093",
+   "impact": 5,
+   "line": "The Bank of Japan has raised its interest rates to a 31-year high and hinted at more increases.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjRxUEJtLUlXbENXcTllc1lhMjV2UXBxaHJ4X0I1NGdqcVo5WWhHblB2dXVNbDlXcEgwS05tTEVyalRyYi1xTk01dmZRTjJ3WGt3U1lneUVTSW5YMTRJaFEzeEJVOFQzZENib1VRUm9HOEx3WGM2UUZiMk8taW5VbUUxcXQxZGpVejcwZDRJZDAtTGJHVmhCQUpCOExTaHk4M3B3aklNNnRlNmNCUEpBdDBiY0dpWUd3YU1PVlJEYXpMN0FCZWhvLUwtaHBZbllN0gHWAUFVX3lxTE1EWmFzVVhNbU9BWlg3bVZ2RHRmcWwzM2VUU0NMT3ZnZXY1VHRaZFlkSXB3ejR6TkFQZDUxd29BdmZvVDNpR09HQjRENE1ZejU3X0VSSFdweG13by1OWlhieEdPZWptai1zb1ZPQW05dFM0NktlbEl1NWdlbU95dnVVR25fdi1NWUJLR2I5NVZiWjZjUEpfc081RnNFVEFKTWlMRzhDampYWlFiWkU1WVQwWm5oSndKSkpQUERobkpETzZpaS1KamRBUzI3SU0xaHJCY2RSTUE?oc=5",
+   "norm": "bank of japan raises interest rates to 31 year high signals more hikes",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes - Business Standard",
+   "topic": "Bank of Japan rates",
+   "ts": "2026-12-18T16:46:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10745,7 +10773,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
-  "e934f0718af5545a": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
@@ -11189,20 +11216,6 @@
   }
  ],
  "seen": [
-  "aee1f02d31dd72e7",
-  "3c2f2b5fbadf906d",
-  "1c000e41c179e2a3",
-  "48e0f6edb13aaa33",
-  "e8d62351c2a5cb67",
-  "f8e2638a7aa0f302",
-  "594e719d6f751899",
-  "35731eb4963c1711",
-  "6074df6ae2b35599",
-  "e4e6bfcbce6a75d6",
-  "430fa0eb117d0937",
-  "a6a824328d8998bb",
-  "0905e0c8e6485173",
-  "aa4bcde10928e4af",
   "3532f224a1744a96",
   "f454b5695a348bd3",
   "e092c25c5e430fc8",
@@ -15188,6 +15201,20 @@
   "d2f915c0e4c73a45",
   "612b01270c5285ed",
   "66a7a5151cb49747",
-  "9fd4d6cfd2a54d7c"
+  "9fd4d6cfd2a54d7c",
+  "e934f0718af5545a",
+  "3f1cfe04a00aff73",
+  "f69beae3b8c583f3",
+  "1009e90d84ba3b41",
+  "fac5dac17598ee1a",
+  "7e3e2b53722ca04c",
+  "a93eee01b655e3b7",
+  "51dcaf016dd039b4",
+  "541df2dc77c66ef3",
+  "9e6e27cadb59e841",
+  "3ac3981471c3a201",
+  "3ba5805ba292b093",
+  "4a708511b66eed2a",
+  "d07174d5ea120071"
  ]
 }
