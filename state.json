@@ -89,86 +89,29 @@
    "ts": "2026-12-18T05:01:35.247428+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases overall costs for India, which imports most of its oil, hurting company profits and investor sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTy0yaWpPLTR0cnpmeDBMZTQ3V21RMGpsZFo3d1ZVUXJBTWoxd2RQVU5kSE5MdnIyZVA2dmg1d2ZyVVI2Z1U1Vm1zMjNlWU5DTGN4V1FiejFteF9YcEZwVFY3Q1UzMklWcElhd1gtYkkxcU9jQVpLR2Z4Vm9PQmhLSHo2UTJzWkxSRnlrZWc5VlpxakxudldEeEh6c3VRTUdDNDUwZDc5dDdpNlVseEl0MGhRajEwcW9yRFRLWFhKUnVwZDdoR1BJZ2hfOTlTT3FfMXc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Economies.com)",
+   "title": "Brent crude oil prices have extended their gains according to market analysis.",
+   "ts": "2026-12-18T05:15:52.238005+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation pressures and raise costs for various businesses."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZreGNsUmFFbzVNQW9neVRxNEFDaHQzaTZTQ3dUTzkxWnpjXzFlWmY2eE5adTQ5MnRtaGhEQlJyZ2pZNzUzbmYydXFGYnBjSFZRNlRMNkt3dXg0cTRtWFpING5qMEVLU0VoSkpCM1JwNGM2QllzYlViSHd3cWNJYm5GSV95Wm5USHAtWkNBTVhXUk1tcUx4VDczQkcxZVhPZTVTdjgzRGItR0tfSjBwOVA5cUtqb3VXaHJDdXhFY2wxNWdVbm9remhPMjZCTEUz0gHeAUFVX3lxTFBVMXI1R0NRazI2OF8tdDNybFRrZ1lseldfX0p6Qnp5ekRnM0RJcjZuWGNlR1dZR3R4c3Rwb3dzSThNT2VtX0NBMS1sSzVxbFY1b2NkUjNOWXNLNEtLMzlKakdGQ21zaTc2Tzh5T3V6Q25MSll1MjEwZFktT2xjanVENDBXeVNLZ1h0OUZONUY1ek1TU2VsSDQ1aVAwWU9pcGJMSVZrYkRXRkFINjVlSmFVOGU5Rmc1dmcza0stRHFJM1VUanJqUmV3RW4yMUFkT1NiN0c1WTFUWEQyZ3gzZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PSU Watch)",
+   "title": "The Indian stock market fell as high oil prices worried investors.",
+   "ts": "2026-12-18T05:15:52.238005+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices increase costs for companies and the country, which usually pushes stock prices down."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "02eafa8493e934be",
-   "impact": 6,
-   "line": "The US central bank has increased interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OdHlVNXF3NlJmRDk3UmVzckF6cmFzQnRIS0hhdEV0MnowMEJEamZMYWx5VFFuM09JR19XS0pKOWFJYTZZcWg2aGxrb3g3bzY2d2d5akNtcEhSRUtOZC1v?oc=5",
-   "norm": "the us federal reserve raises interest rates",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten liquidity and lead to foreign funds leaving Indian markets.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "US rate hikes reflect economic shifts that can impact foreign client spending.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Polymerupdate"
-   ],
-   "title": "The US Federal Reserve raises interest rates - Polymerupdate",
-   "topic": "US interest rates",
-   "ts": "2026-12-15T17:34:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "956d0b4dd48ecc61",
-   "impact": 3,
-   "line": "A US central bank official stated that import taxes push up the inflation rate in America.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE1hSFVXc19DcHFvU3BqUmNxN0V0eFNWS0lFVHJyOTNmTU9YcUFUVTR1RFBWQk1jbGQ4SjlINVU3LUZScUpDZHhYcE1RUUp2cUJMV0NmaWRhVmpyejFrbjhKYXQ1U2FQUUJycVphLUc2RXJWa1RfcDVBOHNtR2Z4eEh6SENhVmdoX3htSjQyUXBUSXRDN1h5Mnl4aUZ2a2RjRkE?oc=5",
-   "norm": "fed s williams says tariffs hit u s inflation rate",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Fed’s Williams says tariffs hit U.S. inflation rate - Investing.com",
-   "topic": "US inflation and tariffs",
-   "ts": "2026-12-15T19:21:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b5c0987b6e3b3207",
-   "impact": 5,
-   "line": "Crude oil prices dropped because people worry there is too much oil available.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmlycEJjM3lWU0l1TFdaWFJ4SS15Vkhyb0w1Z0ZpckZMbnlyeGpfa2RvenVYMHRXa1Z6TGNUNG1SQy1xcm5hT0RocUtfWExBTVBZdk1FSUFVTHRUbi1zUGFWQWloMzAxc2Z1LXNtZ0JYLUkzZW55cE43Yk9uTHRwWk5zVG5USGJjMGI1NUtpSWZIdVRrX2tTTi1vSExmY195clpjWkVydkpBZDAzUTNOVg?oc=5",
-   "norm": "crude oil slumps as excess inventory concerns overshadow supply disruption worries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T19:34:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10397,6 +10340,84 @@
    "ts": "2026-12-18T04:57:44+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fa9323d2a0727708",
+   "impact": 3,
+   "line": "The Reserve Bank of India conducted an underwriting auction for government securities totaling 33,000 crore rupees.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+   "norm": "result of underwriting auction conducted on december 18 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Primary Dealers who buy and underwrite these government securities are often major banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of Underwriting Auction conducted on December 18, 2026",
+   "topic": "Government Securities Auction",
+   "ts": "2026-12-18T05:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "384a6d62a29b89e0",
+   "impact": 5,
+   "line": "Brent crude oil prices have extended their gains according to market analysis.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTy0yaWpPLTR0cnpmeDBMZTQ3V21RMGpsZFo3d1ZVUXJBTWoxd2RQVU5kSE5MdnIyZVA2dmg1d2ZyVVI2Z1U1Vm1zMjNlWU5DTGN4V1FiejFteF9YcEZwVFY3Q1UzMklWcElhd1gtYkkxcU9jQVpLR2Z4Vm9PQmhLSHo2UTJzWkxSRnlrZWc5VlpxakxudldEeEh6c3VRTUdDNDUwZDc5dDdpNlVseEl0MGhRajEwcW9yRFRLWFhKUnVwZDdoR1BJZ2hfOTlTT3FfMXc?oc=5",
+   "norm": "brent crude oil extends its gains analysis 18 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Brent Crude Oil Extends Its Gains – Analysis –18-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T04:13:09+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c80968e361a50567",
+   "impact": 5,
+   "line": "The Indian stock market fell as high oil prices worried investors.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZreGNsUmFFbzVNQW9neVRxNEFDaHQzaTZTQ3dUTzkxWnpjXzFlWmY2eE5adTQ5MnRtaGhEQlJyZ2pZNzUzbmYydXFGYnBjSFZRNlRMNkt3dXg0cTRtWFpING5qMEVLU0VoSkpCM1JwNGM2QllzYlViSHd3cWNJYm5GSV95Wm5USHAtWkNBTVhXUk1tcUx4VDczQkcxZVhPZTVTdjgzRGItR0tfSjBwOVA5cUtqb3VXaHJDdXhFY2wxNWdVbm9remhPMjZCTEUz0gHeAUFVX3lxTFBVMXI1R0NRazI2OF8tdDNybFRrZ1lseldfX0p6Qnp5ekRnM0RJcjZuWGNlR1dZR3R4c3Rwb3dzSThNT2VtX0NBMS1sSzVxbFY1b2NkUjNOWXNLNEtLMzlKakdGQ21zaTc2Tzh5T3V6Q25MSll1MjEwZFktT2xjanVENDBXeVNLZ1h0OUZONUY1ek1TU2VsSDQ1aVAwWU9pcGJMSVZrYkRXRkFINjVlSmFVOGU5Rmc1dmcza0stRHFJM1VUanJqUmV3RW4yMUFkT1NiN0c1WTFUWEQyZ3gzZw?oc=5",
+   "norm": "sensex falls 285 points nifty dlips below 25 600 as oil prices weigh on market sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Weighed down by unfavorable oil price sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "PSU Watch"
+   ],
+   "title": "Sensex falls 285 points, Nifty dlips below 25,600 as oil prices weigh on market sentiment - PSU Watch",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T04:36:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10413,7 +10434,7 @@
   "1d4fb4ccd613357e": 1,
   "2bede95e8d1d44ad": 1,
   "45215f08a918506a": 1,
-  "50f5aba03328af59": 1,
+  "50f5aba03328af59": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10825,28 +10846,6 @@
   }
  ],
  "seen": [
-  "2e4b926baa377874",
-  "59d258b44f99a837",
-  "ba2d986a849c908f",
-  "1ccc782ef4617e5c",
-  "2b14e9528b4a9069",
-  "44eb1b88b2ab4254",
-  "0f8cb50e6eb0312d",
-  "82b0f1f6751ade57",
-  "820140d8e5393042",
-  "6802a3cc05c915f5",
-  "d3c059356dcf313e",
-  "8424569aa0f5ba80",
-  "58a4d51b6d08e1bf",
-  "2aa8bb8a49ee674a",
-  "8c74d07c4437beec",
-  "c4f53f20c14f8a9a",
-  "b20fb23929bf0e1f",
-  "21b4081469705d54",
-  "819739de5efc8569",
-  "e89880bed2aebbe7",
-  "12047ae40686551d",
-  "e3ea317f3838ee98",
   "e75e9e8cc2592f0b",
   "4bde713a6c39df4f",
   "4142388886b3b9dd",
@@ -14824,6 +14823,28 @@
   "ff4c3b0d90795c6d",
   "44aa6f928f057167",
   "858e2b5f88599a69",
-  "0c0d1706e5b7a370"
+  "0c0d1706e5b7a370",
+  "03e0f3e68f8d5f4a",
+  "0c078b5b9604e930",
+  "a5667141e76b187b",
+  "f1ca48497f8589e4",
+  "26bba263cb0075c5",
+  "63414ab24de3d1f6",
+  "c9da9e91124c53f7",
+  "88f682a31d1e30d5",
+  "735070cb4eaea06d",
+  "4fb6b94b1e4226c3",
+  "b3455af0dc98f4cc",
+  "c1c13c85c70c48dc",
+  "eb839bd1544a4920",
+  "dd975726e7fb0167",
+  "8b7d96a3be405960",
+  "a5041ff86fb86181",
+  "d76440c0171e43de",
+  "5379ad51f3f1a70c",
+  "27def3be568247ec",
+  "fa9323d2a0727708",
+  "384a6d62a29b89e0",
+  "c80968e361a50567"
  ]
 }
