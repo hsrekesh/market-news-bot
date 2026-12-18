@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "cc9a10c5f5af2f61",
-   "impact": 4,
-   "line": "India's 10-year bond yield dropped to a three-week low.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0hYM3NsYkRKUS1ON1hXZDczRjEzei1OYk1iRkZHN1ZENE40NTJVT1h3S3J4eDhHME9XZTE0R0JLMFlfYTBBNXlmcVlWNjhIcVBOdEROc0x6U19rTzdpUmZlc2t3YlZLd2s1Z1dYTzZWREpFaFJnWDlZWm5hUTBxdUZ4b1l2SG45MFFhRnZ3R1F3UHVIZVV6NjB6UUZDUFBGREdNZy1iTG1fcUZTd2M0bjY5QVVmUG9UZU40cUk3ejNqX281OFFEUlMyUjNUWEwybzc2UFNvSzdqOFhTaVozM0psY9IB6AFBVV95cUxPYVg0T2lLWVJuMGIzWUg4TVA1eTR0STJINDlwc1c5cmhrSV9mb0h6TkMzRVl3TERzQ2JMMlJ4czROLTYwOThDVUZVbHZZN245RmI3c1VFdVFUT3ZZbWM1TVF4alo4VFdvZ1NTZ1RQOENlTVNBdGlNRnRpNjc1RnR2WDNIcUhuR3djdC1LbXkza0l2UUs1YWkzakViUnpDbWRDY1FmQjREYjFSZXNHM0NlU3NjMFFreFJraTMxT3VrRGx6RGJtSnNzX2t2S1M0S1dwNGpqSWVZUmNucGs3UkdVMDFQRFlUalJL?oc=5",
-   "norm": "india 10 year bond yield at 3 week low on lower oil prices steady treasury yields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower bond yields can mean gains on bond investments for banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields - The Economic Times",
-   "topic": "Bond Yields",
-   "ts": "2026-12-15T12:32:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "bf8b9525dd170088",
    "impact": 5,
@@ -10307,39 +10281,41 @@
    "ts": "2026-12-18T01:36:04+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "542384dce5db552c",
+   "impact": 3,
+   "line": "Stock market indicators hint at a slightly positive opening for Indian share indices.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNHpmaG5iOFNOVlh5TTR6d3RrQUl0RTZ2UFltV0VVTTN2NzRMSzdzR0lBRHQxc0czcXVBTEdpTzNWYXp4UFowSlRGdDJGeWtpUjgyVnJPenF4WnZSMndtbU11RWFnWmVqRVpyV1BmR2h6MUE1dGsyUmNPSGQ2c3lPbG9yNWt0ZWZfajlBY1lGMkJXeUZTYmVtM1N1R1JMNTJ2TnJRVllLbm9PUVNFQnBXc21IU0Z0QktZZVpodHA0bUx5REJERU9GdUVJT1pnQXBKWHRjYmtudHJMVmx4Zm1ZOTVXZHFFek1MTU9xZ2ROcTI2VF9fanA2c2p4OTE4OUEwV0HSAYcCQVVfeXFMT3MxaEppaHF0TXdqbWdvbi1zdDhjTUxicjFNeUQ3bmRLdkF1WHcxZWJSa0VUUlpKczl3dVZvQVFEdk95QlhIdUY1bGlZeWhXV2lzYlFJcjFva1FaOWxWVElyN0doTWktRUhyS1pvc1NoWlRXalZsUnhjdmpLRFFtMWJlNFZsNkFSNW42UFJrTW12VXR1RE1vcDVsc2RtQy1xYWVaeTNoTlBveXpUcno1cVp6a093Z0JNdVNfMW4tYmctQ0NRdUw0b0F0R0JKc0htSEtmZDRCOTNST0c5UjhiRVBCdGtKdDItaDlJOUEzNk84MkM1LWp2SkxCcFNyX3QtMWhXTXRxR2s?oc=5",
+   "norm": "gift nifty inches up signals mildly positive start for sensex nifty nasdaq soars crude oil remains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Supported by strong performance in the US Nasdaq index.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty inches up, signals mildly positive start for Sensex, Nifty; Nasdaq soars, crude oil remains... - Moneycontrol.com",
+   "topic": "market opening signals",
+   "ts": "2026-12-18T02:36:43+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
   "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 2
+  },
+  "RBI Press Releases": {
    "error": "HTTP 418",
    "fails": 1
   }
@@ -10347,7 +10323,7 @@
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T02:31:16.101901+00:00",
- "last_risk_check": "2026-12-18T01:45:46.825953+00:00",
+ "last_risk_check": "2026-12-18T02:45:54.350262+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10359,6 +10335,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "6ae973d7263bc692": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10749,35 +10726,13 @@
   {
    "score": 45,
    "ts": "2026-12-18T02:01:11.764133+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-18T02:45:54.350262+00:00"
   }
  ],
  "seen": [
-  "511ca39f62d6319e",
-  "64d5d77c91242146",
-  "6a3b51a309a3218e",
-  "7c73ecf4cb265069",
-  "01b5daf904eef5b1",
-  "e3327a730ba64b58",
-  "0c6f04201413b9c4",
-  "b97fa62441c41f3e",
-  "728cdf5f66dd2788",
-  "556a5978c8789c0b",
-  "c90fbb18451155ad",
-  "9c76ba0de45733a9",
-  "b36ce82c792f98ef",
-  "e33679ff5cb15291",
-  "6aa831231d4b85de",
-  "0d359e8b9da0a440",
-  "1acecfb94a07f786",
-  "3e3dc4e151cadf57",
-  "50a438e0bae88b1d",
-  "ca959070cae87ee2",
-  "18844649515e3158",
-  "14fa1a562ae3fdab",
-  "a84cf75bd0b3f496",
-  "109c5f1924967b05",
-  "574fc5871e63a277",
-  "6ed9682b339d1303",
   "668a7cfc15cecb7b",
   "fa8109e77dd25019",
   "24f257d8547df28f",
@@ -14751,6 +14706,32 @@
   "3bd4d20baf174fee",
   "6dacfa258995d544",
   "7186603caa72655b",
-  "46ded28370a373f9"
+  "46ded28370a373f9",
+  "b7f8ef8fcdeb77b8",
+  "709ab0d965f65ac6",
+  "6f416e82911e7d8e",
+  "fd8aa29f86ef52a1",
+  "dafee37602fb489b",
+  "5b9907de2ae85d64",
+  "7563692f2500620b",
+  "01d53716ab2112c1",
+  "a83764d09a8ac63d",
+  "90db485a0fbc5732",
+  "060c96478b305abb",
+  "2618905dbb90adb2",
+  "0a44c754937f5985",
+  "9d8cb97031932a8e",
+  "56ceac38deabff70",
+  "c28bf55ebc3cb047",
+  "e5658fc14c422da3",
+  "2319b629985882bc",
+  "f24a462355563212",
+  "87703b4e67fd6bb4",
+  "a609f76b26601894",
+  "b7a9b9d2cad6dfb5",
+  "50f5a05f5c158f68",
+  "06443c5fdff5e46d",
+  "542384dce5db552c",
+  "165f075cda7e57d1"
  ]
 }
