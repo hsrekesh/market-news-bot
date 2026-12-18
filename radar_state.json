@@ -23,36 +23,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25666.7,
-   "ma50": 24382.88,
-   "ma200": 24011.42,
+   "nifty": 25660.25,
+   "ma50": 24444.97,
+   "ma200": 24011.16,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.56,
+   "swing5": 0.37,
    "vix": 14.58,
    "vix_5d_chg": 0.9,
-   "breadth": 82
+   "breadth": 78
   }
  },
  "watchlist": [
-  "SBIN.NS",
-  "SUNPHARMA.NS",
   "INFY.NS",
-  "LT.NS",
+  "SHRIRAMFIN.NS",
+  "ICICIBANK.NS",
+  "BAJAJ-AUTO.NS",
+  "SUNPHARMA.NS",
   "HCLTECH.NS",
-  "RELIANCE.NS",
-  "HEROMOTOCO.NS",
   "TCS.NS",
-  "WIPRO.NS",
   "ADANIENT.NS",
-  "ONGC.NS",
   "TRENT.NS",
-  "INDUSINDBK.NS",
-  "SBILIFE.NS",
-  "APOLLOHOSP.NS"
+  "APOLLOHOSP.NS",
+  "EICHERMOT.NS",
+  "ITC.NS",
+  "DRREDDY.NS",
+  "WIPRO.NS",
+  "HDFCLIFE.NS"
  ],
- "last_morning": "2026-12-17",
+ "last_morning": "2026-12-18",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1198,12 +1198,186 @@
     "promoter_pct_latest": 60.88,
     "promoter_pct_change": 0.07
    }
+  },
+  "SHRIRAMFIN.NS": {
+   "ts": 1797563806.8198175,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 5.91,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 5.91,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 14.75,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 20.78,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 2.12,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 22.62,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 14.7,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.41,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     }
+    },
+    "companyName": "Shriram Finance",
+    "industry": "Consumer Financial Services",
+    "percentChange": "-1.92",
+    "yearHigh": "1153.65",
+    "yearLow": "810.20",
+    "news": [
+     {
+      "title": "Shriram Finance vs Bajaj Finance FD: Interest rate hiked — Check money gains on  <span class='webrupee'>₹</span>1 lakh,  <span class='webrupee'>₹</span>3 lakh and  <span class='webrupee'>₹</span>5 lak",
+      "link": "/money/shriram-vs-bajaj-finance-fd-interest-rates-hiked-check-calculate-money-gains-rs-1-lakh-3-lakh-and-5-lakh-fixed-deposits-11797494376181.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mirae Asset Nifty NBFC ETF: Get exposure to 21 non-banking financial stocks; check NFO details, past returns and more",
+      "link": "/money/personal-finance/mirae-asset-nifty-nbfc-etf-get-exposure-to-21-non-banking-financial-stocks-check-nfo-details-past-returns-and-more-11797494832053.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers",
+      "link": "/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Shriram Finance hikes FD rates by 0.25%: Compare fixed deposit interest rates for senior citizens, women across tenures",
+      "link": "/money/personal-finance/shriram-finance-hikes-fd-rates-by-0-25-compare-fixed-deposit-interest-rates-for-senior-citizens-women-across-tenures-11797152482529.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator",
+      "link": "/money/personal-finance/high-fd-interest-rate-top-nbfc-offers-8-40-returns-to-senior-citizens-check-calculator-11796985120389.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details",
+      "link": "/market/stock-market-news/rbi-mpc-meeting-50-bps-decision-sparks-market-rally-heres-how-banking-financial-and-home-loan-stocks-reacted-details-11796361821562.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "RBI MPC meeting: 25 bps or 50 bps — Market mixed over rate hike bets; expects these segments and stocks to act positive",
+      "link": "/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "RBI MPC meeting: Market expects up to 50 bps rate hike — experts unveil this investment strategy; 15 stocks to buy",
+      "link": "/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 20.3,
+    "promoter_pct_change": -5.08
+   }
+  },
+  "ICICIBANK.NS": {
+   "ts": 1797563810.943603,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 2.29,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 2.29,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 16.27,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 25.85,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.76,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 16.97,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 10.12,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.73,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     }
+    },
+    "companyName": "ICICI Bank",
+    "industry": "Regional Banks",
+    "percentChange": "1.53",
+    "yearHigh": "1688.70",
+    "yearLow": "1187.55",
+    "news": [
+     {
+      "title": "Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?",
+      "link": "/market/stock-market-news/private-banks-may-outperform-psbs-says-motilal-oswal-icici-bank-hdfc-bank-kotak-among-top-picks-what-lies-ahead-11797506070706.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+      "link": "/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "link": "/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "ICICI Bank to end free insurance, INOX movie benefits on select credit cards from 15 December: Check affected cards",
+      "link": "/money/personal-finance/icici-bank-to-end-free-insurance-inox-movie-benefits-on-select-credit-cards-from-15-december-check-affected-cards-11797267529972.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Planning a holiday? From zero forex markup to flight discounts, Credit card travel benefits that can save you money",
+      "link": "/money/personal-finance/planning-a-holiday-from-zero-forex-markup-to-flight-discounts-credit-card-travel-benefits-that-can-save-you-money-11797163825463.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 14-20 December. Check RBI calendar",
+      "link": "/money/bank-holidays-next-week-sbi-hdfc-icici-axis-branch-closed-three-days-14-20-december-check-rbi-calendar-shillong-weekend-11797126204388.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
+      "link": "/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
+      "link": "/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+      "source": "IndianAPI"
+     }
+    ]
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 14,
-  "today": "2026-12-17",
+  "used": 16,
+  "today": "2026-12-18",
   "today_used": 2
  },
  "plans": [],
@@ -1428,7 +1602,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.82,
+   "nr1": -0.03
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -1440,7 +1616,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.45,
+   "nr1": -0.03
   },
   {
    "sym": "INFY.NS",
@@ -1452,7 +1630,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -2.89,
+   "nr1": -0.03
   },
   {
    "sym": "LT.NS",
@@ -1464,7 +1644,9 @@
    "sent": null,
    "fund": null,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.0,
+   "nr1": -0.03
   },
   {
    "sym": "HCLTECH.NS",
@@ -1475,6 +1657,66 @@
    "tech": 84,
    "sent": null,
    "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INFY.NS",
+   "name": "Infosys",
+   "date": "2026-12-17",
+   "close": 1095.199951171875,
+   "overall": 53,
+   "tech": 22,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SHRIRAMFIN.NS",
+   "name": "Shriram Finance",
+   "date": "2026-12-17",
+   "close": 871.5999755859375,
+   "overall": 33,
+   "tech": 15,
+   "sent": null,
+   "fund": 60,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ICICIBANK.NS",
+   "name": "ICICI Bank",
+   "date": "2026-12-17",
+   "close": 1659.5,
+   "overall": 90,
+   "tech": 84,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BAJAJ-AUTO.NS",
+   "name": "Bajaj Auto",
+   "date": "2026-12-17",
+   "close": 10311.0,
+   "overall": 56,
+   "tech": 29,
+   "sent": 50.0,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SUNPHARMA.NS",
+   "name": "Sun Pharma",
+   "date": "2026-12-17",
+   "close": 2075.0,
+   "overall": 79,
+   "tech": 77,
+   "sent": null,
+   "fund": 83,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
