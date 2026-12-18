@@ -1,58 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamR0ZjJZVTBDR0lYa2VhR1NncDA3Q0VHQWxhWlB0SGxadFJkZ3R1eU96aGNiRXpCNjhJdU03U0ZHQVcxMFVCWDRmSWdreTBXNl9JeFhHS21qdThfMzhpRlFTa3NZWmpBblIxbGdSeW5ET1NFNXZYWjZYbUNIU29FVWxyWmw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Arbiterz)",
+   "title": "Global oil prices rose with Brent reaching $90.56 and WTI climbing to $82.05.",
+   "ts": "2026-12-18T17:45:48.886367+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can lead to higher inflation and pressure on the rupee."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "221c06bf4042344a",
-   "impact": 5,
-   "line": "Crude oil import prices in Japan hit a 47-year high.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHkwTHkwNzgyakN3eEk2MTlEUGw4ZUc0YTBFcnNrU0huMHoxb2tuVlN0RWZNczhrM1hHZm8yY2VONGx3allGeUlyVHhKUDJHUWR2TzVJdGltbzNvQURkX3JoeUJpNzJOby1MR2w3cWczMkxYeWNPajlLVi03R2xrLUVwZEdzMzczcTV2WFgzVURBZlpTa2J0a3NPdzhKQUFVQ3MxaXlCQnNpdkpGM2hBZlc3WFFyT0p4Q2FaWVMtaUxHWklzMVVR?oc=5",
-   "norm": "crude oil import prices in japan jump to their highest level in 47 years",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices affect energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "صوت الإمارات"
-   ],
-   "title": "Crude oil import prices in Japan jump to their highest level in 47 years - صوت الإمارات",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T08:07:24+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "23dc52909626b285",
-   "impact": 5,
-   "line": "Crude oil prices might rise back to ninety dollars per barrel because worries about having too much oil in twenty twenty-seven are exaggerated.",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVEg4dWJoTGE2WDliLVJLdU00ODRBTXNud0hLekFpUkYtMjNTTWl5enk0cV9ZTE5DQW82LXRLWjVDcXJ0ZUo2dmZlR1MxLXFDWnBsR0FFR0YyOFdBaVZPNnVTSHFkRGdMTUdqbmZpYUxBWGY1d3NpclNJVGlUMmNuMnowbWFOMDdrWkF5T1MtSTdFTFhtZlU0c1JUakdjbzFpZ0tWcURCUk4teTAwbkwyV09ZZ2VJWGY5bTlleEFQSktvbU8zNjlpWFJ3SkFvbWlERnFhN184bmtZZ21DbV9ReWdwYS04dm4zMXFVZGlVazA2VFZmS3FNVkNYVG55ZnFWRUpxcGRjbHBVYlZWaVdjMTVSX0pyS000cV9tdFBIN1ZKcXBRa05IYWxybUV0TjNUUWUxX24yY9IBvAJBVV95cUxQZC1HY0Q4X2t3a2w0QkstQW1VVlFFQThxVDJ2QmkzQzF1Tl9HYmJlU1Vhc2F6a1g0Z2kyOW9pV0l3Y0dGd2lxdjFRV21WRnhFZC0xYjNKcWYtUlNuTDVsSkZES09Sd3I3UkhPOUxsVndGTHdVb1hTQVVnOXVaX3kwMzI0NDdRbngtTi1mM3ZLR1JlRTU2U0JZemV5b0hMV2E0TG4wQ1E4QUNTSWNuYVI0a0hRSWlCd3BJY1FOYy15LW9NT1p5dVRzTF9JU1NudG5iM2ZLZkp1TFUwOWNiXzFROE5lcF9JWFFyS2tMTklGa1BrNlFhQXJldGNON1dVUW0zcEhPNC1XUWo3M2xtZmZ3Z0tPdmd4a3FNblhkREJQWGczemcybEJOS05ZLWdEeFF2eC1lNktTVzBpQ0Fr?oc=5",
-   "norm": "crude oil could climb back to 90 bbl as 2027 surplus fears are overstated says x analysts ceo",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Crude oil could climb back to $90/bbl as 2027 surplus fears are overstated, says X-Analysts CEO - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T09:12:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10207,7 +10166,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "RBI MPC minutes: No predetermined path for interest rates, says Governor Sanjay Malhotra - Moneycontrol.com",
    "topic": "RBI interest rate",
@@ -10392,6 +10352,63 @@
    "ts": "2026-12-18T14:27:11+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "45d390a47b1f1514",
+   "impact": 4,
+   "line": "Crude oil prices are supported by worries about supplies from the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnB5VHpKYVBhTS00TEdzWThxcFlObmJ5MXQ5MU5Lcjl1Z1U2dl9SQmxLNVVkbHJ3ZkdCNnRjODZhSVp5S292cEZWcmxBT2FDUV9FcVAyRHNRakJnck1hb29VLVdFck16YWpxbTlzbjRfV2o5VnFOTFNTaWQyR0k5ajJ0NXRBU2dRYzY5dTJxeXVNRV9qSzNPQ3RWSG93UQ?oc=5",
+   "norm": "middle east supply concerns underpin crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally support energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Middle East Supply Concerns Underpin Crude Oil Prices - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T16:39:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6b35508146ac15ba",
+   "impact": 5,
+   "line": "Global oil prices rose with Brent reaching $90.56 and WTI climbing to $82.05.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamR0ZjJZVTBDR0lYa2VhR1NncDA3Q0VHQWxhWlB0SGxadFJkZ3R1eU96aGNiRXpCNjhJdU03U0ZHQVcxMFVCWDRmSWdreTBXNl9JeFhHS21qdThfMzhpRlFTa3NZWmpBblIxbGdSeW5ET1NFNXZYWjZYbUNIU29FVWxyWmw?oc=5",
+   "norm": "oil prices today brent reaches 90 56 wti climbs to 82 05",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact the energy sector.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce vehicle demand and squeeze margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Arbiterz"
+   ],
+   "title": "Oil Prices Today: Brent Reaches $90.56, WTI Climbs to $82.05 - Arbiterz",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-18T16:01:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10408,11 +10425,9 @@
   "1cb449feefc15ff2": 1,
   "1d4fb4ccd613357e": 1,
   "281008749c556065": 1,
-  "3be257e296c3c74b": 3,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "459ff4add8d4ab04": 1,
-  "45d390a47b1f1514": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10870,22 +10885,6 @@
   }
  ],
  "seen": [
-  "c0e3fa44225ae041",
-  "0bb8b19ae33c087c",
-  "1a46412f0e0bc4d5",
-  "5802ec917e867d80",
-  "1a2905521f80ec4d",
-  "3bf1a03ca2fc2913",
-  "2c20bedb60ee138a",
-  "13b06677f939a59a",
-  "347317aee0eeefc5",
-  "e41cf6be1c1b28d7",
-  "7d720ecd5b8850e5",
-  "b072e999d977741a",
-  "09f06b3b58cca50a",
-  "98f63e9fa4896a73",
-  "c3e9f3b2c33dabfc",
-  "b13ff5154d530d4b",
   "14d10357c4f7a539",
   "5d599867b1a63c69",
   "115b7e95a550968c",
@@ -14869,6 +14868,22 @@
   "9fbeee75b266bd36",
   "118bdd49f3b95d14",
   "d1640fbc8ad6ea69",
-  "1ee705b4037bf6ef"
+  "1ee705b4037bf6ef",
+  "0b044241f51b1974",
+  "6117caa36b6069fe",
+  "e6b4d28d795fd8fd",
+  "bd087d13b00ced66",
+  "529c826543acd82e",
+  "3135eecdbb29a3bd",
+  "aba44ecfecb34ade",
+  "4dcb42990d886933",
+  "18cd1208e5c24390",
+  "b87931ad3ce51f6c",
+  "3be257e296c3c74b",
+  "4e6eb2240d5b736e",
+  "a7f4d6124407ff74",
+  "45d390a47b1f1514",
+  "6b35508146ac15ba",
+  "8ebc632e127a6b23"
  ]
 }
