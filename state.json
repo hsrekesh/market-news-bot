@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bf8b9525dd170088",
    "impact": 5,
-   "line": "Crude oil prices rose because Saudi Arabia decided to cut its oil production.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWtpMlRTZzZncTEwU3lnOVNNNWt0S2pSd0M4OG9yajRkQUk1V1I3ZUtnN2dpUVRSVHkyMUZRRkcxcUUwQ2MwOEYxS0NucnkyOG5IdTdJa0NfU21IT1RaejNDMzZ2VGtmeU5icUw2eXhlZjZ0U1FyWHVtRm5VeEg4Yk1nbWp6b3YxZmpCWUtMTmJlaDVjVVF6R1NpRTk?oc=5",
-   "norm": "crude oil prices rise on saudi output cut 15 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T15:12:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVFYVUdjbnU4TUM1a2ZOS1JLcnVlT1drQmpkVVRrQ1pQM01WalFuMU9tX2F2WlFpei1yZS12eWZid1paMUJfYXQ0MzBJTnRVb01qQ0N2bjFIdHJSNk5YY0djOUstdE5RYUMycXFMSU1YUVhIaXJmTXpUTURmcGhBS1R3ZEUyS3R4S1VqTV9KbGJldHNPUjNGRURoVjhRR1AzVG1XelRpVXIxdlFwRVhhaTZ1enFKWXNMZE5Famg4SnlCYXVhSG9DOVRB0gHPAUFVX3lxTE5aNktGb0Nsb1A3NThrQVl2NXZ5M2tJTllFcVRNaGVLZ1p6akhESzRHbkQwYW9GUWkwSk1vM3R4dm93d2RXbS14SU5GaU56SERTN0d5OXllU092TUNCSFBPSTl0MHFkZGxJYWdSODZRX0lmUWk4ejFpejVwcElXWk1sUUpwcF91VDdVS2V1RGlqTjNVM2VPX0VhakxVU2d4R2NXVHdwQ2FudTdwVWcxem1UNnJ3R3NaRGVfUWxZMnZpa25mTEt3OE1RYkdzLUxYRQ?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (India Today)",
+   "title": "India and the US reached a trade deal offering tariff relief to aerospace and preferential access to auto parts.",
+   "ts": "2026-12-18T03:01:17.199889+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in trade taxes directly affect the profits and costs of companies involved in manufacturing and international trade."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10307,19 +10292,36 @@
    "ts": "2026-12-18T02:36:43+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6ae973d7263bc692",
+   "impact": 5,
+   "line": "India and the US reached a trade deal offering tariff relief to aerospace and preferential access to auto parts.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVFYVUdjbnU4TUM1a2ZOS1JLcnVlT1drQmpkVVRrQ1pQM01WalFuMU9tX2F2WlFpei1yZS12eWZid1paMUJfYXQ0MzBJTnRVb01qQ0N2bjFIdHJSNk5YY0djOUstdE5RYUMycXFMSU1YUVhIaXJmTXpUTURmcGhBS1R3ZEUyS3R4S1VqTV9KbGJldHNPUjNGRURoVjhRR1AzVG1XelRpVXIxdlFwRVhhaTZ1enFKWXNMZE5Famg4SnlCYXVhSG9DOVRB0gHPAUFVX3lxTE5aNktGb0Nsb1A3NThrQVl2NXZ5M2tJTllFcVRNaGVLZ1p6akhESzRHbkQwYW9GUWkwSk1vM3R4dm93d2RXbS14SU5GaU56SERTN0d5OXllU092TUNCSFBPSTl0MHFkZGxJYWdSODZRX0lmUWk4ejFpejVwcElXWk1sUUpwcF91VDdVS2V1RGlqTjNVM2VPX0VhakxVU2d4R2NXVHdwQ2FudTdwVWcxem1UNnJ3R3NaRGVfUWxZMnZpa25mTEt3OE1RYkdzLUxYRQ?oc=5",
+   "norm": "india us trade deal aerospace gets tariff relief auto parts preferential access",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Auto parts get preferential access to the US market.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "India Today"
+   ],
+   "title": "India-US trade deal: Aerospace gets tariff relief, auto parts preferential access - India Today",
+   "topic": "India US trade",
+   "ts": "2026-12-18T02:36:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 2
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T02:31:16.101901+00:00",
@@ -10330,17 +10332,18 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "2bede95e8d1d44ad": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6ae973d7263bc692": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a99c24511e9eb8e2": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10733,15 +10736,6 @@
   }
  ],
  "seen": [
-  "668a7cfc15cecb7b",
-  "fa8109e77dd25019",
-  "24f257d8547df28f",
-  "38f2f066f173bc7a",
-  "95b546aa15d7e2e5",
-  "ace957310b2d15f0",
-  "1ba5d7b6ba8dcb32",
-  "782bad478249c2e9",
-  "73eb452d193637b4",
   "89d251c5348d2ebe",
   "6c4549846519b6c3",
   "8f4e13d7dc138afd",
@@ -14732,6 +14726,15 @@
   "50f5a05f5c158f68",
   "06443c5fdff5e46d",
   "542384dce5db552c",
-  "165f075cda7e57d1"
+  "165f075cda7e57d1",
+  "e199826d0e026906",
+  "efbcf2dcdc11dde8",
+  "40246ad1be116923",
+  "7c854222744cdf21",
+  "1cc888e2ceeab2c3",
+  "c7ff001054e7bc79",
+  "0c6f04201413b9c4",
+  "c26d8d9561b8815f",
+  "6ae973d7263bc692"
  ]
 }
