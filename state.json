@@ -69,67 +69,29 @@
    "ts": "2026-12-18T04:45:43.913116+00:00",
    "verdict": "mixed",
    "why": "Oil prices affect import costs and inflation in India. Markets care because unexpected price drops or spikes can change company costs and everyday expenses."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3lLdmZVYk1SVm1KcWp5V2xvRFNMdnZhVTdvU3o3bEF5ek93RjZJM212ZVRQUXh3WU1iT012czg4VWw0d1RRMDdVM0hwM2hJX0JLOWJUTFJUVEY5bmNOeExWSkFUWVBDSmdJT0RBZVdGLVF3ekg1NVRHamF4b0ptcGxCNkc1cVgtZWlvRGFGX3hKLWNvbDI0ZDRuajFsVWpUdmVZa3dzNGpJM21KZ1dsQk5vOHNwdUZqUjlhSnZ3U0s4V1ZWOEVFYktVSTNMZHZ5bjU2S1JGS3l6bDNLRFdaOGJtaG9Ua0lhMDZkdHBTRV8wQVY1cUhF?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Crude oil prices rose by 5 percent due to escalating attacks on tankers near Iran.",
+   "ts": "2026-12-18T05:01:35.247428+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for India, which can lead to higher inflation and pressure on company profit margins."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGZYdEt0eUdOM2JYX3d3cDZTNWNyaXpETWV2UEVYMVE5MEpxU3dvM25ldWJJUGM3clpwY0F0a1dpcUdGbzVtckJoNGJEUlJGQ0c0MGZPcWo3WjlrcVBTWkJYa2k3VTRUYkhycFRpeVYyREJsZHlnX3pkeWo1UzZHVXpBQXFsMi1zZE04NHF3aDRvTXVkR25fYmJzUVBOUnpKX0xYVklVcHktWXNDRkhhOHIydkxkVFNFeXRoXzFKONIBxAFBVV95cUxOWUx0ZUVkV19KVjZHcmpMX0d4SDlSTEVUQS1NeUswN0F4Rm1MbU10YWdub2IwcGlPQWs2eGlfYVNhYzJqN2R5RUVkLU9CVzdObHhaSFJwaHdHakxfV1dxdTRKeW9seThJRHIxTWtTbFZFNXpic2stZS1CLTEybmM1SXZYZkotMzdkbW83WFlyZkJBVXY1djEyelVwb25ITzBIZEgwTmdhZU84bVlzV1ROMi0wNzVRRmR5X2RKM3hTNjQzOThR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Deccan Chronicle)",
+   "title": "Indian stock markets fell as global crude oil prices moved closer to ninety dollars a barrel.",
+   "ts": "2026-12-18T05:01:35.247428+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases overall costs for India, which imports most of its oil, hurting company profits and investor sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "efb7204da20704c5",
-   "impact": 5,
-   "line": "A US central bank official says more policy tightening may happen.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
-   "norm": "fed s williams says some further tightening of us monetary policy likely",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign fund outflows can put pressure on overall market liquidity and banking stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Reuters",
-    "investingLive",
-    "Newsquawk",
-    "Raleigh News & Observer",
-    "Kitco",
-    "San Luis Obispo Tribune",
-    "Investing.com"
-   ],
-   "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Reuters",
-   "topic": "US monetary policy",
-   "ts": "2026-12-15T18:16:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9e3fbc278f601459",
-   "impact": 4,
-   "line": "Global oil prices fell as traders focused on strong supplies.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1owS2JQcHVzTTlScVNQbElpM2xwM3ZLN0s1c01XUTBwOGtjSkNNQ290Wk1sSjk5ZnlrN0w3VVY5SXdLdlB3QVIta1ZPN25JZVVXejcyQU5VbVlpV3pCS25SWEFZdzI3UlB6NXBnY3NDQ1IxbkN5VUFvZjk0S3p0Um1jRzUtLWxwRWhETHRiUVo3ZU81bDhzOVpZeG5hYkJ2Q3VjMmRaVzNTQUhXdThPVFJYQWpaTkZOcmJ2aXdfOGM5ZmFfMU5aTFBiTWhXd2laLXJj?oc=5",
-   "norm": "natural gas wti oil brent oil forecasts oil retreats as traders focus on strong supply",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil prices retreated due to strong supply.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Retreats As Traders Focus On Strong Supply - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T18:48:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -7308,7 +7270,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "HDFC Sky"
+    "HDFC Sky",
+    "Fortune India"
    ],
    "title": "Sensex Falls 380 Points, Nifty Below 25,600 as Oil Rises - HDFC Sky",
    "topic": "Oil rises stock drop",
@@ -10377,6 +10340,63 @@
    "ts": "2026-12-18T04:18:53+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "44aa6f928f057167",
+   "impact": 6,
+   "line": "Crude oil prices rose by 5 percent due to escalating attacks on tankers near Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3lLdmZVYk1SVm1KcWp5V2xvRFNMdnZhVTdvU3o3bEF5ek93RjZJM212ZVRQUXh3WU1iT012czg4VWw0d1RRMDdVM0hwM2hJX0JLOWJUTFJUVEY5bmNOeExWSkFUWVBDSmdJT0RBZVdGLVF3ekg1NVRHamF4b0ptcGxCNkc1cVgtZWlvRGFGX3hKLWNvbDI0ZDRuajFsVWpUdmVZa3dzNGpJM21KZ1dsQk5vOHNwdUZqUjlhSnZ3U0s4V1ZWOEVFYktVSTNMZHZ5bjU2S1JGS3l6bDNLRFdaOGJtaG9Ua0lhMDZkdHBTRV8wQVY1cUhF?oc=5",
+   "norm": "crude oil prices rise 5 as iran tanker attacks escalate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can negatively impact vehicle demand and operating costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Crude Oil Prices Rise 5% as Iran Tanker Attacks Escalate - HDFC Sky",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T04:24:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0c0d1706e5b7a370",
+   "impact": 7,
+   "line": "Indian stock markets fell as global crude oil prices moved closer to ninety dollars a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGZYdEt0eUdOM2JYX3d3cDZTNWNyaXpETWV2UEVYMVE5MEpxU3dvM25ldWJJUGM3clpwY0F0a1dpcUdGbzVtckJoNGJEUlJGQ0c0MGZPcWo3WjlrcVBTWkJYa2k3VTRUYkhycFRpeVYyREJsZHlnX3pkeWo1UzZHVXpBQXFsMi1zZE04NHF3aDRvTXVkR25fYmJzUVBOUnpKX0xYVklVcHktWXNDRkhhOHIydkxkVFNFeXRoXzFKONIBxAFBVV95cUxOWUx0ZUVkV19KVjZHcmpMX0d4SDlSTEVUQS1NeUswN0F4Rm1MbU10YWdub2IwcGlPQWs2eGlfYVNhYzJqN2R5RUVkLU9CVzdObHhaSFJwaHdHakxfV1dxdTRKeW9seThJRHIxTWtTbFZFNXpic2stZS1CLTEybmM1SXZYZkotMzdkbW83WFlyZkJBVXY1djEyelVwb25ITzBIZEgwTmdhZU84bVlzV1ROMi0wNzVRRmR5X2RKM3hTNjQzOThR?oc=5",
+   "norm": "sensex falls 384 points nifty slips as brent crude nears usd 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil costs pressure energy-related sectors and overall market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Deccan Chronicle"
+   ],
+   "title": "Sensex Falls 384 Points, Nifty Slips as Brent Crude Nears USD 90 - Deccan Chronicle",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-18T04:57:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10384,7 +10404,7 @@
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T02:31:16.101901+00:00",
- "last_risk_check": "2026-12-18T04:01:25.225735+00:00",
+ "last_risk_check": "2026-12-18T05:01:35.247428+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10392,8 +10412,8 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2bede95e8d1d44ad": 1,
-  "44aa6f928f057167": 1,
   "45215f08a918506a": 1,
+  "50f5aba03328af59": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10798,24 +10818,13 @@
   {
    "score": 42,
    "ts": "2026-12-18T04:01:25.225735+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-18T05:01:35.247428+00:00"
   }
  ],
  "seen": [
-  "0bd7a243004ed505",
-  "922d5101d2344e08",
-  "a9f4f5da762ae028",
-  "c165502d1632f6a0",
-  "0d3b5da76dd7d9a3",
-  "7916123c3f4b38cd",
-  "5288511169bd1d28",
-  "8e499ab303de1b0e",
-  "e396981b956a7009",
-  "1e91054000defcea",
-  "9ae3ee8bf2c0a172",
-  "43ef0bb8c26cf0cf",
-  "ac8ac3985360ee46",
-  "0c7b27d216093f38",
-  "97f92b599bbda181",
   "2e4b926baa377874",
   "59d258b44f99a837",
   "ba2d986a849c908f",
@@ -14800,6 +14809,21 @@
   "d5c637ed1f40407e",
   "aab1df70e1bb43dd",
   "db5ebc9aba810bb8",
-  "41e040c60ff607f7"
+  "41e040c60ff607f7",
+  "c05693b1567d3948",
+  "8c6e7a8921d9a775",
+  "ab1fab9211557fe8",
+  "b7b304a9edbaee2d",
+  "cecbc4d1e6a3da12",
+  "66aa16bb519a689c",
+  "50f027dc6d5c0219",
+  "726d8be585603ca5",
+  "ebd978d071c379c2",
+  "87b4ffbc47793494",
+  "9ac5740fbe5fa801",
+  "ff4c3b0d90795c6d",
+  "44aa6f928f057167",
+  "858e2b5f88599a69",
+  "0c0d1706e5b7a370"
  ]
 }
