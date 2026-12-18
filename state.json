@@ -1,135 +1,47 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f9878a6ece76a112",
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlFWZEt5cXNYNHpPVHIyWkd6RFY2UVltQTFmZjJmU09UaGRvMnZjcV9DNW9nS09ueU1ZaE9MenpsR1hDMlJ5R3JsVl9XU3BqckhNQlZ5RXNMa2lmejhuTER0YWs0d1RnNC1jNDdZUnRZNnV1Q3dxcDZ6SXZxSFpJRzBvbXczVUJuTEdvOFFJQ1JYOGlCQkw2SnpyMmRZSjZ0OUxtS1M3cWFmZw?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Sahi)",
+   "title": "Reserve Bank of India members highlight inflation risks and justify further interest rate hikes.",
+   "ts": "2026-12-18T12:29:52.078439+00:00",
+   "verdict": "negative",
+   "why": "Financial markets watch interest rate signals very closely because higher rates increase borrowing costs for businesses and banks. This can slow down corporate growth and reduce market valuations."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpqSkJWcEhEeU96R0gwUGcwUGNvTnNLMXdMWmpULXl2OGpTaXRla3dJMVdNT0VZT19uY0tRYk1mSDhpOEpucXV5Z0pRVWpYbERxbHY0bklXT1BDUGJFNEF1b0ZEUkp3dW1hd01DSkJhMDBWTy00eElrRjZfZUxmVVJoSlVJM19YVU5rbUhJU1JRT0JidG9iZUxEMUotVzlkRVdoUk5KVlJUdV9IQ0Ffcm9LRTV6dm5IR0htb19KZDRCZnpZYUtMNmNQUdIB0AFBVV95cUxNMHJhYXAwSU9uNVMzaVc4eUNEN1JzbDdxTXR1dG5HcjBHU05ZZkYtZ0ZQMy1GRnpwWERpU0RUczNwT184ekZ4SWxMd3ZndnJIOU1VTkg3Y3F5bzhLNl82X3hHT1JDQUhTRVN1RElOeWNmRVZzRU9nVGxyd0xJb0JfeGhxd09MQ3pzTWdqUFZ0MXpXeThNd092MlE1ZUkwRmMtbndOeWZJdTNRdmVtdS1ENHBXUVhLY1Mwa0FDdEV5RlctbWI5ZHowOG5hNmhKVkJn?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "The RBI Governor stated that stronger action is needed to control price rises, believing economic growth can handle higher interest rates.",
+   "ts": "2026-12-18T12:29:52.078439+00:00",
+   "verdict": "mixed",
+   "why": "Higher interest rates make loans more expensive for everyone, which can slow down business spending and consumer purchases."
+  },
+  {
    "impact": 6,
-   "line": "Indian stock market indexes are expected to open weak following a sharp drop in Asian markets and GIFT Nifty.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZGpodmZaY245WTI0Tk8tYzNWN2pzZUhSQ1JpYndEeHZMSWsxbkhpakdmaHhCbndFZmpNM1Ftd0s1dmFKOE5hcjBFeXI0alZwM3kxQ0Q0RzduVFNGTU4yNS1hSENNaEQzcXpWMTN3ZDFKUzVTQ0JaUjhLREFlNlFfdVctNFNsOUdCMjVINGJlcXpjMnBqTnVVdC1CbjhFT2daM3VoaTVWRllnWmMyNHhfS1VQUUV0UGtoYll1RllyVVZmb1ZJYks5UGxLYVJwOXFEQ1RIVWNxRFBOY3J3TUx1TDJ4cXBVRXpYSGRaSHgybi1qNlVsSzFuUGRKV2E4X2_SAYQCQVVfeXFMTl8xZVlLSE9ydnVwWE93b2FSdWx3dE8yMDdpMlRXS3hoeFVMT1FZaC05eWlmdVN4QkhkcjJXVWVGS3F2YVczMzFmSXhsMEZQb19ZNUxCRU01SmtTaDdxOU90amRYOHlRV3ZDZFFkSkpVaXY5eThrb0lYVERXaHBlWHUyeFhXOHlma1I4NDhzaHlvbEFDZDhQek5TSHd0QjZaQU8tMUdhUlFzYnJiT0RVaG14TFZFejdTOFJ4MzZwWExYc3hRV3JIcUEyRlJfOGVzeWROX1I4elpPTnIwWnNVQW43cmR6VDU1d0FnOGF4bDZsNnRSanRfb3ZidXVBVVFEeFFseTE?oc=5",
-   "norm": "gift nifty down 180 pts signals weak start for sensex nifty asian markets plunge as ai fed concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tech and AI concerns impact sentiment for technology stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns... - Moneycontrol.com",
-   "topic": "global market slump",
-   "ts": "2026-12-16T02:32:06+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmxVblRsZ0t0TlhKdnpudVA4UTZJenZ2alpKVm5KYkVodEZpdmFGYXkzZnh3Y3hFb1p5YzhQZkVVMTA3cjlhQUhqRFpmdE5uMENub1ItejZsZ2k5ZDdJVWFnZkhLZGVlbGF2T1NDM3hueDZmQkRpRG9vcGJ0cjhadVFaV21YdnFZVXR0RUFiQ0JZNTczcExzcV9rUTUzRVV6aGFmOGZHSWI4VkZRMDU5anhvRQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Bloomberg)",
+   "title": "The Reserve Bank of India raised interest rates quickly early on to control rising prices.",
+   "ts": "2026-12-18T12:29:52.078439+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because faster rate hikes directly affect borrowing costs for companies and liquidity in the financial system."
   },
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1f13ce53b4aee8af",
-   "impact": 4,
-   "line": "Gold prices fell in the UAE because US inflation data supports more interest rate hikes by the US Federal Reserve.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmUtV2p3NlAwZUJkM2tPWEZabWpvN0FIeW9vdWc1RG5KNjlZOHI4SGozbHFmS09sMGtaZmgtd1N3TmhvSjhTNmVZWVFiZUlSS3ZZU1E2SlJiWFhqUXprUEFKNVdKU2hfNGhVcGQ0c0FSQXlCaF9hWnhULWhqVzAzemY0LTUwSEpvLUk2YWVEdXkwM1hfelJud2ItZlFhbXdKT0dDVC1n0gG4AUFVX3lxTE5sNWs1bW5GS2FPV014SXFqTUVmQkdaaTdKaXZuUTBPY1duZzk4b2Yyby0xbnVSN185TWpSVWxmd3puR2JCazNlRXpsWHluTFhrUTZPU1h6R3NnTk9aWndVR0tLRnI5c29uaTAxZUk1emtWUGtyQzBwd0doZjY1cWlSREI1ZHJjR1B2RV9VdDRCcE5VV2xKTlFqN0x6cXozXzdXWGZNdzZkajBMSzYxZmxHdHdyeUVEeXk?oc=5",
-   "norm": "gold falls in uae as us inflation backs fed rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Gulf News"
-   ],
-   "title": "Gold falls in UAE as US inflation backs Fed rate hikes - Gulf News",
-   "topic": "Gold price fall",
-   "ts": "2026-12-16T07:32:52+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2392184cc0cc4891",
    "impact": 5,
-   "line": "Japan saw its crude oil import costs hit a record high following an 82.1 percent increase.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81OEZ2UW5uRi1FOVRZY0J0QzE1Uk9EcVpRN3k2VDNqT3duZVB4SjY1emFVdEtScS14a3dSQzU3RmxNWTJGUnF6VG4xdHlvUV9USFdkRUpta1Z0Zw?oc=5",
-   "norm": "japan s crude oil import costs reach record after 82 1 rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Surging import costs reflect higher overall crude oil values.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "Japan’s Crude Oil Import Costs Reach Record After 82.1% Rise - www.tokenpost.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T07:49:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a283fd4d18fd036a",
-   "impact": 5,
-   "line": "Expert Krishna Sanghavi says 2027 will be a better year for Indian markets with strong foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ0lHcTVjM0JZaGl6T3pnWlhOVkktYmM1a0xyR3AtYW5RZW5hTEZaanRqRGhOXzNDNlAwUFRpbTd3TzhSYXpDb29GQVdlN3JIU0xTQUpkVDN3Rl9vMklDaDZCZGJyX2Y1SFVXTlZ1YzR6SFBIT2VoOWxFVXY0OHQ1bUw0UjN1Tm1fV1BxbWdkVURiVWxYTC1XWEl2cVNLMXlnczhTVDkxeHNhY0xqcjNfX2NjbXJDR1paMnlYRlpSRktMbWFzLWRBUUE1cFAxSHEyMm93cmNEdEluRjhDcnR3T0pmdWrSAeoBQVVfeXFMTUJfeFRtRmN4TVFxbE54WkpCS0JIMTNPMVd6ZFlzeTY2WkJibjVJeFBEdjEzVWNVZ1RRSXQwU2VkU2FaY3FXa3RoS196WnBoSEFCQjkxZ3FjZkwxNkZ4VDZvU2RoT0VQckUydEk0cFdDaTZ3MnMwVXZKUl90WmJlcXM2WmhQekZ2emVwQ25ramJYWjcxM19Xc1lkeGFUQW5UVU1CTGFHdEJYS3hDMEc1ZG5jQXVsUzlCMVU0T0M4UkJsZTdnZGF6MmF4RkVhWG03Tlk2ZXRoV1ppUWpEMW4wNTNrbnVCZUlqckxR?oc=5",
-   "norm": "2027 to be better for india mkts strong fii flows likely krishna sanghavi",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign investment flows generally benefit large financial institutions and market liquidity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "2027 to be better for India mkts; strong FII flows likely: Krishna Sanghavi - Business Standard",
-   "topic": "market outlook",
-   "ts": "2026-12-16T07:11:50+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9547453c291b740e",
-   "impact": 5,
-   "line": "Crude oil prices might drop towards $80 as global supplies increase and geopolitical tensions ease.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQm5Ud3I0UzhEcFR1RUVYcGVfTVJadFpmemNNYm9xSWM2MUVHZk9rNE1EOFRVODN5TkkzMlBvRUkyb0JZbFBqQ0taYnAxV29tTEl2clBaT25hcnZkRFFSVnBtR0JHTjRUMEJmZEdyTWNBOHF2a2FCLWZJeDdYVzlWNHoyaWVDSVJMWmhROFcxTTdiSjVWNnpLc0V6QVl4WFZ4VTJma1hXNFdqUHREYXpDQ1dhS0hEU24yUzc4MGFTOFJYYktKbEVQODNtdC0zYmpEX2QwQUZB0gHbAUFVX3lxTFBFaEo1MU5QRFFTSnRzNGR6dUtEcFJJY2RiNy1OWTE3NWZ4LTV4eC11NVBNMnFmQkxFZHc4VzlRd0pxZTNXYkVZT21IZzR1OHFBaGZYT0pLU2dIeERhRkh0c1pPRXZCLWQwWVBRcW5vYXRDQTVjelpXV3NFV19xOGktaHJQQXlBZlRCQ3NHc1VLamRzdjVrQ2tMZTNSWmZWdW5ycGpKdVlPc0htUGFoY0tMWU1GWDZnYXo0T28xUV80TGdpU1BTSzNpYTc4dVphdmEycUsyY0VOZEdtWQ?oc=5",
-   "norm": "brent may slide towards 80 as supply returns and iran risk premium fades",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can impact earnings of oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs generally support better consumer sentiment and transport economics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Brent may slide towards $80 as supply returns and Iran risk premium fades - Business Standard",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T07:48:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc0tsSmtOT05ib09LZW0tSjNDODgyb1JtLW9xWUZNOXg1Z0tlX0lqVXdDaTZfS1RXNHRfb0dFM3JGWnh6MzRyM21TUXliVzZOZmY4amItNDZ2Rms1NU4zeUN3VnJCdnhTYmZuX21TNlVmakVfaUliZDZUMFlhTzFYUTlYcGg0S2NhN3p6cTZReC1iOHNrOGRnc3A5Vl9oMlAzaDl0aktYd1AxUGlMQW03ZGhZTUNIRk1qd1YteFoyMTNsOTk3REtqUXZ0a192bE9YNE9tX3p3?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Crude oil prices rose because worries about economic growth reduced and political tensions increased.",
+   "ts": "2026-12-18T12:29:52.078439+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation and put pressure on the country's import costs and currency."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10306,6 +10218,155 @@
    "ts": "2026-12-18T12:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "cfb98e972aea20b8",
+   "impact": 7,
+   "line": "Reserve Bank of India members highlight inflation risks and justify further interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlFWZEt5cXNYNHpPVHIyWkd6RFY2UVltQTFmZjJmU09UaGRvMnZjcV9DNW9nS09ueU1ZaE9MenpsR1hDMlJ5R3JsVl9XU3BqckhNQlZ5RXNMa2lmejhuTER0YWs0d1RnNC1jNDdZUnRZNnV1Q3dxcDZ6SXZxSFpJRzBvbXczVUJuTEdvOFFJQ1JYOGlCQkw2SnpyMmRZSjZ0OUxtS1M3cWFmZw?oc=5",
+   "norm": "rbi mpc members signal widespread inflation risks and justify further rate hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates and inflation concerns can increase borrowing costs and slow loan growth.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher loan interest rates usually reduce home buying demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Sahi"
+   ],
+   "title": "RBI MPC Members Signal Widespread Inflation Risks And Justify Further Rate Hikes - Sahi",
+   "topic": "RBI interest rates",
+   "ts": "2026-12-18T12:04:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c4f0097f9c0cddfd",
+   "impact": 4,
+   "line": "Trump has renewed pressure on the U.S. central bank to cut borrowing costs.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2JDbVNiSDNlN2I0c2N4dVY0bmltcUYtVm9ISER2U0Y3RURibjluMHVNalgtTWplSUc1Wk9kOUFJdDJ0Wm9pU2ttTkhPM1JiS0pkLU9pd05qRnRRMDRyRVhXMFlxaXNoNWZnc01iY2lfb3o5OVZVR29lRFM1TURXNVVySXNEZ0lSNzVCd0FteTJXdw?oc=5",
+   "norm": "trump renews pressure on the federal reserve lowering interest rates is key to paying down u s debt",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "صحيفة مال"
+   ],
+   "title": "Trump Renews Pressure on the Federal Reserve: Lowering Interest Rates Is Key to Paying Down U.S. Debt - صحيفة مال",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-18T12:09:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "6f66062380a3f841",
+   "impact": 7,
+   "line": "The RBI Governor stated that stronger action is needed to control price rises, believing economic growth can handle higher interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpqSkJWcEhEeU96R0gwUGcwUGNvTnNLMXdMWmpULXl2OGpTaXRla3dJMVdNT0VZT19uY0tRYk1mSDhpOEpucXV5Z0pRVWpYbERxbHY0bklXT1BDUGJFNEF1b0ZEUkp3dW1hd01DSkJhMDBWTy00eElrRjZfZUxmVVJoSlVJM19YVU5rbUhJU1JRT0JidG9iZUxEMUotVzlkRVdoUk5KVlJUdV9IQ0Ffcm9LRTV6dm5IR0htb19KZDRCZnpZYUtMNmNQUdIB0AFBVV95cUxNMHJhYXAwSU9uNVMzaVc4eUNEN1JzbDdxTXR1dG5HcjBHU05ZZkYtZ0ZQMy1GRnpwWERpU0RUczNwT184ekZ4SWxMd3ZndnJIOU1VTkg3Y3F5bzhLNl82X3hHT1JDQUhTRVN1RElOeWNmRVZzRU9nVGxyd0xJb0JfeGhxd09MQ3pzTWdqUFZ0MXpXeThNd092MlE1ZUkwRmMtbndOeWZJdTNRdmVtdS1ENHBXUVhLY1Mwa0FDdEV5RlctbWI5ZHowOG5hNmhKVkJn?oc=5",
+   "norm": "rbi governor wants stronger action to tame inflation says growth can withstand higher rates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher rates can improve profit margins on loans but may also slow down credit growth if borrowing becomes too costly.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, which often reduces home buying and hurts real estate sales.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier vehicle loans can make ordinary people delay buying cars and two-wheelers.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "RBI Governor wants stronger action to tame inflation, says growth can withstand higher rates - CNBC TV18",
+   "topic": "RBI interest rates",
+   "ts": "2026-12-18T12:12:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "94c20fe4e8044ff5",
+   "impact": 6,
+   "line": "The Reserve Bank of India raised interest rates quickly early on to control rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmxVblRsZ0t0TlhKdnpudVA4UTZJenZ2alpKVm5KYkVodEZpdmFGYXkzZnh3Y3hFb1p5YzhQZkVVMTA3cjlhQUhqRFpmdE5uMENub1ItejZsZ2k5ZDdJVWFnZkhLZGVlbGF2T1NDM3hueDZmQkRpRG9vcGJ0cjhadVFaV21YdnFZVXR0RUFiQ0JZNTczcExzcV9rUTUzRVV6aGFmOGZHSWI4VkZRMDU5anhvRQ?oc=5",
+   "norm": "india s rbi frontloaded rate hikes to cool prices minutes show",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher rates can squeeze credit growth but improve deposit mobilization.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher borrowing costs tend to slow down property sales and home loans.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Bloomberg"
+   ],
+   "title": "India’s RBI Frontloaded Rate Hikes to Cool Prices, Minutes Show - Bloomberg",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T11:55:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c811f3aa935fc9bd",
+   "impact": 5,
+   "line": "Crude oil prices rose because worries about economic growth reduced and political tensions increased.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc0tsSmtOT05ib09LZW0tSjNDODgyb1JtLW9xWUZNOXg1Z0tlX0lqVXdDaTZfS1RXNHRfb0dFM3JGWnh6MzRyM21TUXliVzZOZmY4amItNDZ2Rms1NU4zeUN3VnJCdnhTYmZuX21TNlVmakVfaUliZDZUMFlhTzFYUTlYcGg0S2NhN3p6cTZReC1iOHNrOGRnc3A5Vl9oMlAzaDl0aktYd1AxUGlMQW03ZGhZTUNIRk1qd1YteFoyMTNsOTk3REtqUXZ0a192bE9YNE9tX3p3?oc=5",
+   "norm": "crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can hurt vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up - investingLive",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-18T11:02:56+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10335,7 +10396,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "cfb98e972aea20b8": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -10760,19 +10820,6 @@
   }
  ],
  "seen": [
-  "e2929b5658f01f66",
-  "0885f8c28b6783dc",
-  "a3a23a94703feae6",
-  "d3c5aec6fbf1ac96",
-  "1798de9ec986fbc2",
-  "a0805065f96401d1",
-  "1e9d5a11a27ed7c9",
-  "44bdf0bd976e709f",
-  "fc155b8897764379",
-  "8d054cf3ec4dfdd5",
-  "243b227e5182f67f",
-  "83fc6a2e08ae8567",
-  "1fcfb6349143faff",
   "f3f6fbc3b1a0d6af",
   "5456fa37779c2f6d",
   "4804f29d01b91a6a",
@@ -14759,6 +14806,19 @@
   "58db9c60783ef177",
   "c161d91cc6da1ca1",
   "d248a111d1e89562",
-  "4ea86c343f2c6ab3"
+  "4ea86c343f2c6ab3",
+  "aa5e3e0d85207375",
+  "07e5f3c3f3ae83ab",
+  "d299e20ace40052a",
+  "d3017596a85df706",
+  "2b5bce101495c637",
+  "46ba6ba9c8ba71db",
+  "183f147bfed424a8",
+  "cfb98e972aea20b8",
+  "184ccb3399be242b",
+  "c4f0097f9c0cddfd",
+  "6f66062380a3f841",
+  "94c20fe4e8044ff5",
+  "c811f3aa935fc9bd"
  ]
 }
