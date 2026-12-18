@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "36658d1487531fc8",
-   "impact": 4,
-   "line": "Indian stock indices, Nifty and Sensex, slipped lower as global oil prices increased.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzFZVDlPZGY2ZVZ6R21Kc3BKeFVJV21RMFo4UjhuVWRXd0drcFU0Y3c5dGRYa0owZGhPeVFFMEVuZmlPTS1SWkIyOWJoeHdfOEIxNHRsZDhQSEF3ZWRUQ0R2QXN0VWFiZ2VwcHBjbGJxNzRULXFhNFRRRUE2aEZla05YRGY1SW9MalVkOGFac2RMeHRtYVh1bl9hQXR6SGhUd3oyZ01MZGlDSmQ2dmFIYk1rMUdXQQ?oc=5",
-   "norm": "indian stocks edge lower as oil rises nifty and sensex slip",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher oil prices can increase costs and create pressure.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Indian Stocks Edge Lower as Oil Rises, Nifty and Sensex Slip - Investing.com India",
-   "topic": "Oil and stock dip",
-   "ts": "2026-12-16T03:57:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "f9878a6ece76a112",
    "impact": 6,
@@ -10306,6 +10280,32 @@
    "ts": "2026-12-18T10:07:17+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d248a111d1e89562",
+   "impact": 3,
+   "line": "The Reserve Bank of India announced regular auctions for short-term government loans known as Treasury Bills.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+   "norm": "auction of 91 day 182 day and 364 day treasury bills",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks invest heavily in government Treasury bills to manage their short-term funds.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "topic": "Government debt auction",
+   "ts": "2026-12-18T12:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10335,6 +10335,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "cfb98e972aea20b8": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -10759,34 +10760,6 @@
   }
  ],
  "seen": [
-  "41c6d09569a75d99",
-  "1f8a638fc993ad7c",
-  "49ba2de24c2a9075",
-  "e9413a668834ed2f",
-  "e0c1169e88e80017",
-  "c1c9a6e518f40377",
-  "769a44cd50bcaf07",
-  "54cead9c358796de",
-  "1db63d58bc6d18d1",
-  "eed1a995a11915f7",
-  "4f4931e3baea8c0b",
-  "73d28245a72260f8",
-  "4910cbec5bf35a10",
-  "cdb8a282a100fa03",
-  "4769e517cf15f30b",
-  "468ec025a4ab8c89",
-  "229dc26859867e9c",
-  "fcfbcc8059e0bfd0",
-  "558e7692db6d76f3",
-  "b51102bcb1c6644e",
-  "a31aedec803f4c9f",
-  "f78e735e135a22bf",
-  "a3d7d1098e8fe261",
-  "b851dd30940d7175",
-  "b079fb352439be0b",
-  "e50284ac822d3a2e",
-  "ca8d47554b4eb287",
-  "f0b81fe3fb43e2b3",
   "e2929b5658f01f66",
   "0885f8c28b6783dc",
   "a3a23a94703feae6",
@@ -14758,6 +14731,34 @@
   "83fe268704b76ed7",
   "17637f5a509d590e",
   "88154fd2ce2d883f",
-  "e4e6064410a00296"
+  "e4e6064410a00296",
+  "d03ec490a430deee",
+  "efebce3e5b60691d",
+  "1473b5ab76902992",
+  "b32ac96b18e006f4",
+  "b72b8372e03857e1",
+  "737f0e9fdac26d5b",
+  "4251d3935e4dcd6b",
+  "3a8f1f92750cefc5",
+  "4d177d162842b8a5",
+  "370d4914284cea31",
+  "0f766d10f884b5c0",
+  "f1a1d046539db3b0",
+  "d290e32b7fa3d789",
+  "0aa6b0e90bc625af",
+  "1ca10dbf11d5bd8b",
+  "2929ee4f3b591380",
+  "04932fee8ff4b062",
+  "e9adac772377c848",
+  "cc660467c84e32cd",
+  "568a6b50e9734ef0",
+  "a72517857d19800d",
+  "c4716b37fbd88f60",
+  "e0a24ebbb98152b1",
+  "5494de5a1d0fc9ea",
+  "58db9c60783ef177",
+  "c161d91cc6da1ca1",
+  "d248a111d1e89562",
+  "4ea86c343f2c6ab3"
  ]
 }
