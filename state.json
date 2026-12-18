@@ -59,132 +59,49 @@
    "ts": "2026-12-18T09:31:04.862488+00:00",
    "verdict": "mixed",
    "why": "Markets worry whenever oil tankers face danger because it can disrupt the flow of crude oil and push up prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India released the full auction results for government stocks.",
+   "ts": "2026-12-18T09:45:52.474368+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets closely watch government bond auctions to understand government borrowing needs and prevailing interest rates."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Z2cXNqQU5teWpZaWNOek03MHo1VHJFWGpvbnA1Zm1zWTJmWnVRbWRxWXBHOGZfWWE2UHpjbV9XSThSUXFFbXNqeGRxM0VjQ0ZYWWpYc3RITHUtZEtVak5OZnptVVhESDhJcjlpM2YwckR5VDB0Y2xlcWF3b0Vneld6V0t6MXE2Mi1aTm1CSzhfYmZxRzNjOTZWUTZJQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "Eight oil tankers were attacked in one day, pushing Brent crude prices close to $90 per barrel.",
+   "ts": "2026-12-18T09:45:52.474368+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import bills for India, which can stoke inflation and put pressure on the rupee and corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX21HNG1vWlZJLTBYVm45WGIyY2ZXN05HdXZwdnJ3cUR2RzZVbTFvT3dMYnhPSFBPTDFmUFU0MGtWVGR2cHRFLXRCeE9jNDBuSm82eWdoXzN6d0E2eGRIR3ZBTTNZWGxsUlRFX0JuanFFVTZfd0FXS3RlTHdxN0E3dzAzeFgxNWZpRVBkaUw4MWwtN081VkJtV2tCdXN6Q0VnOVV0dTdMa1JPenRoLVpyZEEzNzhVT2cwOTN3LU14MXQzWnE3NHFQcjBRdTZUdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (联合早报)",
+   "title": "Chinese refiners delay supply contracts because Middle East conflicts disrupt crude oil trade.",
+   "ts": "2026-12-18T09:45:52.474368+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any trouble in Middle East oil trade can quickly push up global energy costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQ9IB7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ET Telecom)",
+   "title": "India's starting 5G mobile plans are 17 percent more expensive than older 4G plans.",
+   "ts": "2026-12-18T09:45:52.474368+00:00",
+   "verdict": "positive",
+   "why": "Markets care because higher mobile plan prices improve the financial earnings of telecom companies, affecting investor sentiment in the sector."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6e99bf0413ad0106",
-   "impact": 5,
-   "line": "Crude oil prices may face downward pressure in 2027 due to rising supplies from countries outside the OPEC cartel.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTk9NaVB0c1RhZ3JQcFRHNExxakkzSEliektZVWhlbl9OQTdINXFNNGtnVjlYMWpLSm0ydkxONXR6OGZaQ3l6V0FFaFJraWlpRmJOWkxKQjVIZDNNUlppU2pqc3BXc3k4YmRCREFvb2dpYnRHQkpwY18teHRzbDQzRVNWTjBBejN5UWhuWTVWYmcybTBwWTN3YmtTbzBDTFhENElkdENPUnZUM2ZyUWRpVjBIX3lUTVB3MkFHUjB6ak_SAcYBQVVfeXFMTkxjUzUycThna19yVjFFODRZWUM0MHgyblVMbkxPUjlJMTB3d0M3Q2dXUUZPQVpOZFNmVUF0ampjS3BYcllqdVdoNDhCN2g4NVZ4dkVaSjZ4NkJTZHBlOTUwY1dWOENXeVZmRFNDUV9UUG1zUkVCOEkySUZoNFBYSHE3c0hDLVZSLUdwdENjR1ZGNmdtN0Nkc253czRnd19CNjBCUXpkMm1lZ1BQQ2tnb1ZtSjRkd1Q0UXhtQ1lhcUhTdzk0RGl3?oc=5",
-   "norm": "crude oil market outlook rising supplies from non opec producers may pressure prices in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can reduce revenues for upstream oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper fuel outlook generally supports transport and vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Crude oil market outlook: Rising supplies from non-OPEC producers may pressure prices in 2027 - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T05:19:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1a7af2e026067c47",
-   "impact": 4,
-   "line": "Gold prices dropped because people expect the US Federal Reserve to raise interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVRpMjM4MklMNnNtc2JFRS1nYmctbWhFV09sMUFtVzVqeFNHS05hc3ktS29NcXExaVVmMV9xNmhuYktiMl85LU9xRTF5LXBEYlNEWHltaXdVMWJ6c2pIR2lXWFo4b1VhR0YxVWFGRDlzX3JMM3RkN1JHQUVoWGdzMGpvd2ZzeWRubjhqRVA2QWF2YTM0bkEyTUZ6dExlcTFuRlRyN2c4NmVCSXZyei1jU3YtM2U?oc=5",
-   "norm": "gold slips on us federal reserve rate hike bets",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "The Business Times"
-   ],
-   "title": "Gold slips on US Federal Reserve rate hike bets - The Business Times",
-   "topic": "Gold price movement",
-   "ts": "2026-12-16T01:57:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "071ac33ab951702b",
-   "impact": 4,
-   "line": "The Indian rupee fell 11 paise to reach 92.10 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTlhNcEZfeC1JXzhDYmR6dWxJeFFTaWFwMHVDeFdVTGs2OGt3aWgzemVYa0ltSTJGaURGVkpfdDNGZXNkWlpueEF4T2dtTnprSlBPdHZCa2hpUV9wcEhYbEJOanp3MkpoR3I0WllncThMd1JwakNmdm1raTcxMWFJelUyYmU3YTVxR25PVzBnZTV2d1dYMjNCOVNEUjJFWXpkd29VUFZvNWN4ejB3ekd0czJNb0tacTlJbDFSOXVIMV9ENE9ueXVpUFF6WmjSAdIBQVVfeXFMUHJlRmdXSkI4SmNJanlzdWJZbUR5THJHbEs2ZlA1R01GbTZWR0Z6MWVhbUZJdG1YeDAyQXVlTm9JRE5yNFQtZ0JqVnFzT2RzdWZqakQzSXN0d0VXUWZwak5KekF4WURHMjJXLWlVOHU4TEplRTBkTUpPNU5ZQTdYN2sxT0VNejNVMnBYZ3VRRVRzX1VVbzRVci1mWWlUNERSMUU1NS1uTFlTVWxma2FGam16MWxnQVlxUUUwN2w4TGpScjR4c2lCZ0VRdkswbE9nT2JB?oc=5",
-   "norm": "rupee slips 11 paise to 92 10 against us dollar rising oil prices dampen trade deal optimism",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising oil prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Rupee Slips 11 Paise To 92.10 Against US Dollar, Rising Oil Prices Dampen Trade Deal Optimism - Free Press Journal",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-16T04:54:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "20bd45e946b13af9",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open weak on December 16, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUW5aTzZ0cHJJdkZMQkFvdzcyT1JzdERkVnZvWFBHaWVKNW5fT2dUOXhBa2Jwa3BCLXNGVmRVV1AtOU1UN2xjWi0wRWtYUUtHZE5nak53dVYtT0RXbTZKUGZXbExNV21QSUl3dnV4eHMzdWdoQld0WkVKQldFX3c3bGxfZC1Ha1JFR01pUXo4YlV0TmFpOXVjUzRPV3FnNXZFb01NZ2R6eGN2UFl6dTY1YUcyaEZhYmQ0cXR1WWZhQ011MFp6RVZlNUc0dHRuRHRqX1FQamdVZktCTllDTjg4QTNYTUkwX2JJMEpueXF3?oc=5",
-   "norm": "pre market 16 december 2026 gift nifty points to weak start india eu fta crude oil and global cues remain in focus",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Pre-Market 16 December 2026: GIFT Nifty Points to Weak Start; India-EU FTA, Crude Oil and Global Cues Remain in Focus - Kotak Neo",
-   "topic": "Pre-market stock opening",
-   "ts": "2026-12-16T02:45:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "fef827fc668986d8",
-   "impact": 5,
-   "line": "The Indian rupee strengthened to 91.93 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYm1IYmRieVJaaDNPbGtpY3FDZFB6WXFJWUprOUFQcjJMNEpLM05TSEFHcnhadm9obC1qdGwtal9oZEZBVjJleGF5Zm1lS0FibzhWSDctV3ppcTZwU19oYmJQbjRLc3haTjMwYlV1SHdlWVV4LUFydnZKWmotRWpZcDV6dXBGQnFtMEd3OXZxTG5RWGRaeUxrS3p4M0RfeG9xblY1ZHUybW1KeFhQdnlTRHA1VTFRd2UzUUJ3MFlPZjhLZlUwWFppR2F6TWRGNFFvMlYxUWF2NzNHa2hQQXg4?oc=5",
-   "norm": "rupee strengthens to 91 93 against us dollar as falling oil prices and foreign inflows support gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling oil prices generally impact energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Rupee Strengthens to 91.93 Against US Dollar as Falling Oil Prices and Foreign Inflows Support Gains - Kotak Neo",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-16T05:14:36+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9885,7 +9802,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "www.tokenpost.com"
+    "www.tokenpost.com",
+    "PrimeXBT"
    ],
    "title": "ICICI Bank Forecasts Brent Crude at $80 to $90 for Most of 2027 - www.tokenpost.com",
    "topic": "Crude oil supply",
@@ -10372,6 +10290,130 @@
    "ts": "2026-12-18T09:20:42+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "23187e0394829f9d",
+   "impact": 5,
+   "line": "The Reserve Bank of India released the full auction results for government stocks.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+   "norm": "government stock",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Government bond auctions directly impact bank investments and liquidity.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Government Stock - Full Auction Results",
+   "topic": "Government bond auction",
+   "ts": "2026-12-18T09:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "19ebcfa763f35db3",
+   "impact": 7,
+   "line": "Eight oil tankers were attacked in one day, pushing Brent crude prices close to $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Z2cXNqQU5teWpZaWNOek03MHo1VHJFWGpvbnA1Zm1zWTJmWnVRbWRxWXBHOGZfWWE2UHpjbV9XSThSUXFFbXNqeGRxM0VjQ0ZYWWpYc3RITHUtZEtVak5OZnptVVhESDhJcjlpM2YwckR5VDB0Y2xlcWF3b0Vneld6V0t6MXE2Mi1aTm1CSzhfYmZxRzNjOTZWUTZJQQ?oc=5",
+   "norm": "eight oil tankers attacked in a single day brent crude nears 90 goldman sachs warns of renewed right tail risks for oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Eight oil tankers attacked in a single day, Brent crude nears $90! Goldman Sachs warns of renewed right-tail risks for oil prices - 富途牛牛",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T09:31:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7b92f1b9153e4309",
+   "impact": 4,
+   "line": "China and the US are reportedly discussing an agreement for China to refine US crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlZHeVRLSUljTGNEdS1QMEF4VFFkVmpXQ3FzOTlibXlwX2JuTDY2VXNKWW4wSWdMeDhWekNONmpHYnp2MjdvbV9ZQjBFbnFRczZoWWFXTGRWdjIxdGhmam56WjRQTHNlWFZYZnYzS0xYdThTZ00xNTBJMTdONVM5UTZBSnRsUQ?oc=5",
+   "norm": "cn us reportedly discuss agreement on refining us crude oil in cn cn fm mutually beneficial co op serves common interests of both countries",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil processing discussions can influence international crude benchmarks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "AAstocks"
+   ],
+   "title": "CN, US Reportedly Discuss Agreement on Refining US Crude Oil in CN; CN FM: Mutually Beneficial Co-op Serves Common Interests of Both Countries - AAstocks",
+   "topic": "US China oil",
+   "ts": "2026-12-18T07:51:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b45f6bab42e1e525",
+   "impact": 5,
+   "line": "Chinese refiners delay supply contracts because Middle East conflicts disrupt crude oil trade.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX21HNG1vWlZJLTBYVm45WGIyY2ZXN05HdXZwdnJ3cUR2RzZVbTFvT3dMYnhPSFBPTDFmUFU0MGtWVGR2cHRFLXRCeE9jNDBuSm82eWdoXzN6d0E2eGRIR3ZBTTNZWGxsUlRFX0JuanFFVTZfd0FXS3RlTHdxN0E3dzAzeFgxNWZpRVBkaUw4MWwtN081VkJtV2tCdXN6Q0VnOVV0dTdMa1JPenRoLVpyZEEzNzhVT2cwOTN3LU14MXQzWnE3NHFQcjBRdTZUdw?oc=5",
+   "norm": "chinese refiners delay signing supply contracts as middle east conflict disrupts crude oil trade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Middle East conflict and delayed contracts disrupt global crude oil trade flows.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "联合早报"
+   ],
+   "title": "Chinese refiners delay signing supply contracts as Middle East conflict disrupts crude oil trade - 联合早报",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T09:20:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "1cb907de2ea02f98",
+   "impact": 5,
+   "line": "India's starting 5G mobile plans are 17 percent more expensive than older 4G plans.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQ9IB7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQw?oc=5",
+   "norm": "india s entry level 5g tariffs 17 pricier than 4g tariff hikes to boost arpus report",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "ET Telecom"
+   ],
+   "title": "India’s entry-level 5G tariffs 17% pricier than 4G; tariff hikes to boost ARPUs: Report - ET Telecom",
+   "topic": "Telecom 5G tariffs",
+   "ts": "2026-12-18T07:54:20+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10379,7 +10421,7 @@
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T08:45:49.282201+00:00",
- "last_risk_check": "2026-12-18T08:31:06.935837+00:00",
+ "last_risk_check": "2026-12-18T09:45:52.474368+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10393,12 +10435,10 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7b92f1b9153e4309": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b45f6bab42e1e525": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10808,23 +10848,13 @@
   {
    "score": 38,
    "ts": "2026-12-18T08:31:06.935837+00:00"
+  },
+  {
+   "score": 35,
+   "ts": "2026-12-18T09:45:52.474368+00:00"
   }
  ],
  "seen": [
-  "9ff4931f4acf296c",
-  "8556025173edf96a",
-  "30c0f569f89090a9",
-  "e34294a364ac2b67",
-  "927f35f6a8663066",
-  "f5021f4cae039e6f",
-  "068d254271499eef",
-  "fd993a7bae509a10",
-  "e26810408b28d2f6",
-  "0cc76c29ac9d49b3",
-  "75e575883a9a948f",
-  "32521f588f6f0a54",
-  "8249204fb115f7f2",
-  "bd685399c7b63b15",
   "f0d87dddb4b19548",
   "bd4b616778ed1c33",
   "f524a1ff92c9167e",
@@ -14810,6 +14840,20 @@
   "5c454f2a1fd72f38",
   "dbdb425c9b95c9ce",
   "0933735bb6cef93a",
-  "fde2584598ad104e"
+  "fde2584598ad104e",
+  "db0eb819bc90341f",
+  "42ac5f437afe0278",
+  "1af180ec28c87cfe",
+  "ae1f23ef3184e0cc",
+  "1b2356e088d6a60d",
+  "67ca49c5cd5485bd",
+  "6d87d1dc66a75285",
+  "f77a63b4ef2ef5da",
+  "23187e0394829f9d",
+  "19ebcfa763f35db3",
+  "7b92f1b9153e4309",
+  "b45f6bab42e1e525",
+  "06824732cdf74bf6",
+  "1cb907de2ea02f98"
  ]
 }
