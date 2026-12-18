@@ -299,35 +299,19 @@
    "ts": "2026-12-17T23:45:57.448779+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in trade taxes directly affect how easily and profitably companies can sell goods between the US and India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Crude oil prices crossed $80 per barrel because of attacks on shipping by Iran and falling oil stockpiles.",
+   "ts": "2026-12-18T00:29:02.970066+00:00",
+   "verdict": "negative",
+   "why": "Oil is a major import for India, so higher global prices increase the cost of energy and can push up inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "292b807a481b739c",
-   "impact": 5,
-   "line": "Trump's talk of an offensive against Iran raises questions about crude oil prices after a weekly drop.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWJrQUtQdzJfNXdyc1lmNHV6UVZNSlZuXzlCYVM5R3hUemVfVlRYN1VFMkpXYVltbzVOZFEwdl9xdkNQVC1DNk5MMUJYS1lLclU3V3k2MGFzcTZTRE52UUtoVW5QYzBJQ21GVGRmVGh4YVFaYW9fRk11UmY1X3Jtb3BUaEV5dV9IT2xPN19tT2EtQzZKOGhUUFcxQkszZ1hqX2JTNnhFU1ROUjVzUV9HUHFkRWs?oc=5",
-   "norm": "could trump s talk of an offensive against iran lift crude oil after a 7 weekly drop",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price fluctuations impact energy companies and downstream costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "Could Trump's Talk of an Offensive Against Iran Lift Crude Oil After a 7% Weekly Drop? - kalkine.ca",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T11:31:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10597,10 +10581,50 @@
    "ts": "2026-12-17T23:26:53+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "de67fa2c5b5c16a4",
+   "impact": 6,
+   "line": "Crude oil prices crossed $80 per barrel because of attacks on shipping by Iran and falling oil stockpiles.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5",
+   "norm": "wti rises above 80 00 as iran steps up attacks on shipping crude oil inventories drop",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase transport costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T00:18:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-17",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
@@ -10997,16 +11021,6 @@
   }
  ],
  "seen": [
-  "42f295719bb44179",
-  "f693387c349ff1b4",
-  "a4ab7437364322c5",
-  "a0ba4d423205afe2",
-  "9c053e593ace09c0",
-  "7215b259a4a52319",
-  "7cfc8bef2cfacc6b",
-  "f069bc0196c726d4",
-  "b2d78de388b31b17",
-  "78de80d1f93da513",
   "6d6b796657713462",
   "35bd9c80665c57f1",
   "e66cdf5b09684f95",
@@ -14996,6 +15010,16 @@
   "46293a5f36edcb55",
   "51df6df104f671ac",
   "dd748ca4a4f198f3",
-  "1dd5d5da6a272f61"
+  "1dd5d5da6a272f61",
+  "15ab1bf33f7ec99e",
+  "c9efce860e83ac27",
+  "57e2fee0e8bec862",
+  "0621db5306316e12",
+  "2f3dd4f9a752ed25",
+  "05355450a23e847d",
+  "eb6c9c788082a94f",
+  "660146ea2a13fc8b",
+  "de67fa2c5b5c16a4",
+  "e585c7aed5529ea9"
  ]
 }
