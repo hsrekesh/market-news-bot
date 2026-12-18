@@ -149,35 +149,19 @@
    "ts": "2026-12-18T20:31:26.221448+00:00",
    "verdict": "negative",
    "why": "Markets care because higher interest rates increase borrowing costs for businesses and cool down economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckZ3T1JUX2xlLUg5YmZxYkNnSXZuVmNtVzUyc3F3bk9FRlhMU1hXZ2R0X3ljc1dNNW5ub1BzV01zRWRuOEk2Z2JtQ0NQY25MZmhiTHk5S0FrbGtNaWk4U0dhSjZuZW1yblZfUDlZY2xkQktEN1pDTmw0U0l5UkdGdUxfR0pjUEhrWUx4TGlZTHhVMDlDVWlSUzBmMW10YVNs?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "Reserve Bank of India official Malhotra says there will be no rate cuts for now.",
+   "ts": "2026-12-18T20:45:48.244437+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because interest rates dictate the cost of money for companies and consumers, affecting overall economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8f5f42617b0023da",
-   "impact": 5,
-   "line": "An India-US trade deal will likely boost imports of LNG and LPG more than crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTJkQkNjNHg4RjJVcXpOZEZzdHBkLVVZX2pIREVhb2NiY1BFWjV0LU9yTDJ1X3F5eTVLYnE5MjBoRWhYLU9RVHpialhyUy1UMmdoVnBXeExid2VhWnhJR0ZuR1pUUzNNdWwxVl9LR3cxR3VMS0ZONGRGeVFzUlEyaEg5X2NEME9DZXJoWEdsSmQ1Z3FfY2llNGt0WkU4Q0FJajRaLWEyZ2p2TTlmLUxZdUlGNEJQbk04dHgtekVaUEZDTHo4dmdjRThyWTVJM2wzakotbUlR0gHbAUFVX3lxTE5SVmFLLWI1V0xYNmdtbkdvZmJTLWFqZzd0SG83VXFrX0xEczJjZXNwQk52Y2thNVBKZEoxN09SRU9ScDhVcEVnTTdPNkJ1WWQyRlhkSjM5TGdBTHRfQ19YeDh4TVRIZjEwM1VSdGktcENBMmpscUxISmlTOWNQNkRRaUpzWXotbHB5NHo3ZWhGSDV2c0lZM2hXWFZZWG9nNFJSaUNiaWU5R0pPV1p0OVN2cy1zUl9qZ0Z6UmR2aE5YNndtb1lUVGNZenlRMDY2OFV3Qng1VGVuQlc0VQ?oc=5",
-   "norm": "india us trade deal to benefit lng lpg imports more than crude oil flows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Increased trade deal benefits for gas imports like LNG and LPG.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "India-US trade deal to benefit LNG, LPG imports more than crude oil flows - Business Standard",
-   "topic": "India US trade",
-   "ts": "2026-12-16T12:10:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10598,6 +10582,37 @@
    "ts": "2026-12-18T15:05:49+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "922c812393dd9f36",
+   "impact": 5,
+   "line": "Reserve Bank of India official Malhotra says there will be no rate cuts for now.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckZ3T1JUX2xlLUg5YmZxYkNnSXZuVmNtVzUyc3F3bk9FRlhMU1hXZ2R0X3ljc1dNNW5ub1BzV01zRWRuOEk2Z2JtQ0NQY25MZmhiTHk5S0FrbGtNaWk4U0dhSjZuZW1yblZfUDlZY2xkQktEN1pDTmw0U0l5UkdGdUxfR0pjUEhrWUx4TGlZTHhVMDlDVWlSUzBmMW10YVNs?oc=5",
+   "norm": "rbi s malhotra rules out rate cuts for now says no fixed policy direction",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Stable interest rates mean lending margins remain steady, but credit growth might feel the pinch of high borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Without rate cuts, home loans remain expensive, which can slow down property buying.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "RBI's Malhotra rules out rate cuts for now, says no fixed policy direction - FlipItMoney",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T16:21:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10621,13 +10636,13 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "922c812393dd9f36": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "d56f5fa5d259f21e": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11072,10 +11087,6 @@
   }
  ],
  "seen": [
-  "e24a46f12f37be6a",
-  "63a51aed68b53e7a",
-  "4b0529514c247d92",
-  "b64246bc24c82eb9",
   "e3b4c44a082bfa4b",
   "1da2e315b0ae07de",
   "f6c464062c3da642",
@@ -15071,6 +15082,10 @@
   "6f1709564fe3b6f5",
   "ce0cc503954cb210",
   "792e451f2b0a5a13",
-  "7f6c5fe8ea7c5c0f"
+  "7f6c5fe8ea7c5c0f",
+  "09871a8b35fa7116",
+  "4b610bc89cf6ffdf",
+  "9b9c2b3baf956ad6",
+  "922c812393dd9f36"
  ]
 }
