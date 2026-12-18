@@ -99,35 +99,19 @@
    "ts": "2026-12-18T09:45:52.474368+00:00",
    "verdict": "positive",
    "why": "Markets care because higher mobile plan prices improve the financial earnings of telecom companies, affecting investor sentiment in the sector."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnJfZFpXQmdHakd5X3J1OGpmbzRxalBEWjRjYnZ1d1gyeTlvcjhUalVzX3RKTVd1TzN0emotX1NoMjdBNFA0dFFrR1AtdGtoMVZJWFVSeDdVUGhta1RhdVRLZ0p4UTFlWk9mSzhFMHlEaE1YT1A1cU9WUGNYa0dsSVlOX3FwNnlaYTdua3pfYU5rV2tPMVBwY2w0TnhMb2pXbjUtOFF1R3F1c0lyMnk3U2J1QlM4eFJCYkZpNk8tcWNIZ1cySW5Z0gHMAUFVX3lxTFAtVmVmYlF1aVVjQi1MdGpFamM2NlpZaGhlRHFUTnBscTlmNVdFNUpKSGQ1Vk5OQm5KWURnMmlpRWp2VnpwXzdFdGR4bkZQNTJzTE14T3BmZENOVHh1NnlWc2tFWGc5bzd3Sm95dW45S1ZhVWkwS1JFejZtS0drLW5jeExzVkFSYlVfblFaVF9TVkE1NHJTLUZuWGtNbTlkWmhPNmdFSVFjX3NCUFB3Y19CelQ3SzJpWHRpNUQ4ejVkN1lHNEdTUmV6cXFBQw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DNA India)",
+   "title": "Questions have been raised regarding claims about an India-US trade deal involving zero tariffs and large purchases.",
+   "ts": "2026-12-18T10:01:24.693390+00:00",
+   "verdict": "mixed",
+   "why": "Trade deals or disputes between large nations can impact businesses that export goods and influence overall market mood."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c3c8c54bdc1e4d8e",
-   "impact": 5,
-   "line": "Global crude oil prices fell because of worries about too much supply in the world.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVN1cUZrb0pCVnI4bTcyVGlDaWxmbWFfUjZSTDhEamtpeEFQNVgwLWhKM2ZON3hSU2xmSmNPRFZjVDE0UlY3QTdKS25XQ3VkWC1qZnBGNThXX0p2TXdncmltQTN2dGY4bmxYeng2bVN6ZzdiRmhXaDhuWkxaSTdnUXlxV2R5MThiWmFPTEZwSW83RWVJa2RMQ05PbnBNQ2NFa1hScE5kQjBJYVJvVlJiSmswVmFJUlJLNnNGNDlsWmtnYXZmdjVwRENyVzNBU1Y1?oc=5",
-   "norm": "crude oil falls as global supply surplus concerns outweigh saudi production cuts by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the revenues of oil-producing and exploring companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Falls As Global Supply Surplus Concerns Outweigh Saudi Production Cuts By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T04:47:48+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10414,6 +10398,26 @@
    "ts": "2026-12-18T07:54:20+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "d294213bb8703e91",
+   "impact": 5,
+   "line": "Questions have been raised regarding claims about an India-US trade deal involving zero tariffs and large purchases.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnJfZFpXQmdHakd5X3J1OGpmbzRxalBEWjRjYnZ1d1gyeTlvcjhUalVzX3RKTVd1TzN0emotX1NoMjdBNFA0dFFrR1AtdGtoMVZJWFVSeDdVUGhta1RhdVRLZ0p4UTFlWk9mSzhFMHlEaE1YT1A1cU9WUGNYa0dsSVlOX3FwNnlaYTdua3pfYU5rV2tPMVBwY2w0TnhMb2pXbjUtOFF1R3F1c0lyMnk3U2J1QlM4eFJCYkZpNk8tcWNIZ1cySW5Z0gHMAUFVX3lxTFAtVmVmYlF1aVVjQi1MdGpFamM2NlpZaGhlRHFUTnBscTlmNVdFNUpKSGQ1Vk5OQm5KWURnMmlpRWp2VnpwXzdFdGR4bkZQNTJzTE14T3BmZENOVHh1NnlWc2tFWGc5bzd3Sm95dW45S1ZhVWkwS1JFejZtS0drLW5jeExzVkFSYlVfblFaVF9TVkE1NHJTLUZuWGtNbTlkWmhPNmdFSVFjX3NCUFB3Y19CelQ3SzJpWHRpNUQ4ejVkN1lHNEdTUmV6cXFBQw?oc=5",
+   "norm": "is trump telling lies on india us trade deal has delhi really agreed to zero tariffs and 600 billion in purchases",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "DNA India"
+   ],
+   "title": "Is Trump telling lies on India-US trade deal? Has Delhi really agreed to zero tariffs and $600 billion in purchases? - DNA India",
+   "topic": "India US trade",
+   "ts": "2026-12-18T09:39:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10424,6 +10428,7 @@
  "last_risk_check": "2026-12-18T09:45:52.474368+00:00",
  "last_wrap": "2026-12-17",
  "retries": {
+  "01ea4a097c9a7ad7": 1,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
@@ -10855,27 +10860,6 @@
   }
  ],
  "seen": [
-  "f0d87dddb4b19548",
-  "bd4b616778ed1c33",
-  "f524a1ff92c9167e",
-  "426a796929a5944b",
-  "13ffa9333a0dd835",
-  "12babd4c9e66b48d",
-  "baf6db212116e4b4",
-  "e211e6f5136b2eef",
-  "ac837e22be37fab9",
-  "3a15fe460d325ef7",
-  "10cf2536b50a2157",
-  "b8b02c5ac1ab8222",
-  "10139482bc536cbc",
-  "348f49e4e628be30",
-  "4f7db0815aaeb04c",
-  "dc122bfc66d97604",
-  "530a532422213b15",
-  "492a1f4130f378ed",
-  "31a2d10bce34c49b",
-  "da44668a6de4b808",
-  "61d1b01e74766fa5",
   "82bea3c50b76c60c",
   "543653419e3dbef0",
   "9a4c53e2cc69e787",
@@ -14854,6 +14838,27 @@
   "7b92f1b9153e4309",
   "b45f6bab42e1e525",
   "06824732cdf74bf6",
-  "1cb907de2ea02f98"
+  "1cb907de2ea02f98",
+  "8249204fb115f7f2",
+  "bd685399c7b63b15",
+  "f02c1e7a58acb31e",
+  "fede499dc0cdff54",
+  "04f4314b5d4f8e16",
+  "44bf76db33fb6725",
+  "110c0dd3f88ee4ed",
+  "6cb962de2bf2f780",
+  "1b5b842e43c107b5",
+  "7707e8870a58ab6a",
+  "ad0a4d5d9a77ac46",
+  "d000e4f032e1a511",
+  "6e49a4171fc5fe4d",
+  "b05bd6d944cb46f9",
+  "4445c728aee05db5",
+  "476bfb16b03dba8c",
+  "e5501d816d7ec236",
+  "7c8a1102a8e859aa",
+  "f6e2814ba5dbfb43",
+  "d294213bb8703e91",
+  "4ff70d94d996373d"
  ]
 }
