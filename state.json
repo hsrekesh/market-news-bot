@@ -309,88 +309,29 @@
    "ts": "2026-12-18T22:45:48.858610+00:00",
    "verdict": "positive",
    "why": "Markets care because higher foreign investment can bring more capital into state-owned banks, boosting their growth while protecting management control."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUc2UzFRMnFUNklGQVNNTXRHdE9FdWNILW10Z0xRUnV6aWZiaXg2OG80bi1QcEIzX0lGR2F6cmRZQUpwZjRBbGdpQ3J0TFBFeHQ5NWZFa2dTMFZtcVdsMUR2cWFpd2NvWWdaSlBJLWxRdV9UaWZGdFRCbkV2dkVjQW9NMmxIUzFaZ29ZY1hETnVaWkk5Q0htSXRyTTRWTmM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (IntelliNews)",
+   "title": "The US has placed sanctions on traders from India, Turkey, and Pakistan dealing in Iranian oil products.",
+   "ts": "2026-12-18T23:31:09.084121+00:00",
+   "verdict": "negative",
+   "why": "Markets care because actions involving international oil trade and sanctions can create legal and supply uncertainties for energy companies. Any disruption in trade pathways can sometimes influence fuel supply dynamics."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Washington Post)",
+   "title": "Donald Trump stated he would like to fire Federal Reserve governor Lisa Cook.",
+   "ts": "2026-12-18T23:31:09.084121+00:00",
+   "verdict": "mixed",
+   "why": "Changes in leadership at the US central bank can influence global financial markets and investor confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "02b667b8c49c496d",
-   "impact": 5,
-   "line": "A potential India-US trade deal could increase crude oil, gas, and fuel trade.",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUC1SM3A1Wko2VnoxNnVKc1NaTFU0cTk0YU9HMHFnS1Rvc3JNYWVXN1NnVDM3b1BSYk5zWWNUYlVmblNSOUxRa2Z3N2dVRGhkUUxyU1JtLV9XY3o5VmNjYm51NEJId19sUHJTNHMtUnZXTldteWdQelZKTDBFbXg0RGV1akJYaVM3SzVKeWw4OE5XNmxIR1dZVC1hTXdrTVNtWGZYLUIzT20xQkM3bzNqMWFVSF9HVjlzaWVtSm4zak1MYzl4am5kbzhHZXVGenhPZlA4dEhIYlQwbVE3VkxSSmpscjBzRzVkb1U1MWN4clNHR1dHQkpyanBwZVgyRlVqMTRHa3NBaWw0NTIzd2ZjTUFDSGowOWRaLWJwWUZfWW9PTHfSAfIBQVVfeXFMT2tNZHpJM2VfRjQ3ODlWbWtOV2IzZU1DUWZyX2M3TDNfbWNqWmowTnJCdDVWVEpTcmhxR2sxWkxfSS1YMjlzQVpRMjRRLVRYc2tkR09OYWc4Q2JjSkxZRzdvRlBwbmczR1lzUzdwcG16M0xmQ1Jybnk4d3c2QkI1WldoQW82Rm1ZY1k2NFh4bi14dk1ldTVra3EwblBObmtmZHZSVEFKMEV0aTFEckZ1UTd4WkxDc1dOalRkMmp2RExYYjlyUm1GVzB4emRkTTJzaUtfVm15dDMwY2ptaEpZbkd3Z1QzUDBnMDRTU01uZnhobnc?oc=5",
-   "norm": "india us trade deal may boost crude oil lng imports and fuel exports s p global energy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Potential boost in crude oil, gas imports, and fuel exports.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "ET EnergyWorld",
-    "KNN India"
-   ],
-   "title": "India-US trade deal may boost crude oil, LNG imports and fuel exports: S&P Global Energy - ET EnergyWorld",
-   "topic": "India US trade",
-   "ts": "2026-12-16T15:01:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "22069cfa331d0d19",
-   "impact": 3,
-   "line": "Expectations of tighter US money rules are putting downward pressure on gold prices as traders look at interest rate signals.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmdXdVJmZ25fVFZNTXV5VXBFeG02b3BWTTVmYWo1RV9LZFkySEQ3TDZhNnFSQ1lKcFEwYW1uWWE4YmJpUmxRZkVqM0U5TTZrckRIamt5Ym9JTEpPNUtyTnhmY2M2R0VNUDFpTy1Fb1hzWkN5VFduTXhUcWJlczAxWnpQQQ?oc=5",
-   "norm": "anticipation of tighter us monetary policy keeps pressure on gold as traders watch rate signals",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Gold and precious metal values face downward pressure due to tighter US rate expectations.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Anticipation of tighter US monetary policy keeps pressure on gold as traders watch rate signals - Traders Union",
-   "topic": "US monetary policy",
-   "ts": "2026-12-16T17:11:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f32ebb3c9dee4714",
-   "impact": 5,
-   "line": "Global oil prices rose after a drop in U.S. crude stockpiles.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFZrUUhDcGpWWm9kNnA2T2pLdEU1V0RrUjhNU0xtZk1paF9UZEJvYzR5ODRJNzI5bl96bzN0eHZTOFduSWVTNGQtNjNEWm9xRjAxemlLNFdIREZoYjU3N0ZPZ3RCb2EzdlBuMnByTDRCeDhqOWlndVl1UmNnYkp2QXExckg3M3ZtbS1lMlJqOVVIM0s4MzhBWThrX1czcnplNXkxSkg1M1lzX2VtN3F6M2J3bXI?oc=5",
-   "norm": "oil price forecast wti 76 68 0 8 80 and brent 84 01 1 0 90 upside targets on api draw",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast — WTI ($76.68, +0.8%) $80 and Brent ($84.01, +1.0%) $90 Upside Targets on API Draw - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T17:47:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10767,6 +10708,72 @@
    "ts": "2026-12-18T18:19:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7235bd89d015e98a",
+   "impact": 5,
+   "line": "The US has placed sanctions on traders from India, Turkey, and Pakistan dealing in Iranian oil products.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUc2UzFRMnFUNklGQVNNTXRHdE9FdWNILW10Z0xRUnV6aWZiaXg2OG80bi1QcEIzX0lGR2F6cmRZQUpwZjRBbGdpQ3J0TFBFeHQ5NWZFa2dTMFZtcVdsMUR2cWFpd2NvWWdaSlBJLWxRdV9UaWZGdFRCbkV2dkVjQW9NMmxIUzFaZ29ZY1hETnVaWkk5Q0htSXRyTTRWTmM?oc=5",
+   "norm": "us sanctions indian turkish pakistani traders of iranian oil products",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Sanctions on oil traders create compliance and supply chain concerns.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "IntelliNews"
+   ],
+   "title": "US sanctions Indian, Turkish, Pakistani traders of Iranian oil products - IntelliNews",
+   "topic": "Iranian oil sanctions",
+   "ts": "2026-12-18T20:54:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c877caf27b0c7c3b",
+   "impact": 5,
+   "line": "Donald Trump stated he would like to fire Federal Reserve governor Lisa Cook.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+   "norm": "trump says he would like to fire federal reserve governor lisa cook",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "The Washington Post"
+   ],
+   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook - The Washington Post",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-18T23:09:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "other",
+   "id": "cea9933b7dfb1946",
+   "impact": 3,
+   "line": "India and the UK are considering a correction document to fix a dispute over Scotch whisky import taxes.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2NfbWtIRXVkTEw1cklyUnhmQVI1MGhVOVJVdDVDVFBTNG5OY1oxbUlWb3FONHMyMWlDSTl4c0dFRl9nVElIZGY0YlRlWE9kYkc1N056R2c4ZEpmbVdZVk55aGNlVG5KMEFBZDZuRU5TMWVQMmt6czJLRWVpWnNlbF9nclBwbmtwbnR2WmJvSHNaeWlqZ005MFJLeDZ6eWl1VUpxU04zYklUUzduNWpwY9IBtwFBVV95cUxQekwyZ2k4anRsbGlIbVJGdmctM3drY1E4dVZNTl9tcWRsd3lERVFoZFItdkF3clZpNGI5RzI3U3k2aTcxWkdRWmt0UlRFeW5tTVFXRnI2WTdjRGl1a3lfVTBDTndFSHQ1UWFQeDVEanVCUk41YkVZY1VPMURoT0V5MHhiOHZtbUhIeHlndkstOHBwTktDMGlPdFlna2NxdTc0OUIzMjV4NjhfYXlva2tWcHpaUzdtMlk?oc=5",
+   "norm": "india uk consider corrigendum to fix scotch tariff row",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "India, UK consider corrigendum to fix Scotch tariff row - The Financial Express",
+   "topic": "UK Scotch tariff",
+   "ts": "2026-12-18T19:06:50+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10789,7 +10796,6 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7235bd89d015e98a": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11243,18 +11249,6 @@
   }
  ],
  "seen": [
-  "456744310bffa053",
-  "be5ed3569eab0523",
-  "de84dc5f6842d543",
-  "148d97fea82f13ac",
-  "59dbe75c5da25e91",
-  "4a188a883b86aa8a",
-  "fea648affac45027",
-  "d2b709b259ca25c4",
-  "7fc4f27e67c3783a",
-  "787b23c8f9e9d0f6",
-  "9a6a3099872d35cc",
-  "be324ee8a949b056",
   "1294483182dd2b09",
   "53afd67f5d8d89da",
   "2d17a7c48b758753",
@@ -15242,6 +15236,18 @@
   "c368d1e82af09877",
   "6bdeb31044da90e2",
   "7bed6688a18f6241",
-  "96306724576dfa31"
+  "96306724576dfa31",
+  "28ab49e0ca278106",
+  "b1a109fc6337c59a",
+  "96b6490af9ac9bf1",
+  "8bed36a0b31584c7",
+  "f95aaa06e82fbfd3",
+  "32196fb749b37e91",
+  "d416902d57863424",
+  "7235bd89d015e98a",
+  "30d72dcf0fae11f7",
+  "c9f5b0f00132f0a3",
+  "c877caf27b0c7c3b",
+  "cea9933b7dfb1946"
  ]
 }
