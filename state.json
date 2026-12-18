@@ -59,35 +59,19 @@
    "ts": "2026-12-18T04:15:56.624995+00:00",
    "verdict": "negative",
    "why": "Markets care because higher fuel costs reduce airline profits, and new competition can put pressure on ticket prices and market share."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWxvX3FxOVF3UGNtVlFuSGswVnlqSmZtSlBzcjdybUpKSjhSTGxPeXNyVWg1WXk1THZvT2RocHRiQkpQLUxaczRCenB5b2swejFfZWs1Z0V2ell2SHhWQ1BnM0JYaDRmaEhiM09NaTBST1VGSnNFRHpUbmFKWWJaTURYU254RjA3ZzI4S3g2RDczMV91SFFjU25tRWYtU3pDXzdYVy01enBrV1QxYWh0R3hPQU05WDdDZ2RhXzFqYjVJakl3U1JjSkphaHlpVFRXWlBhQ9IB2wFBVV95cUxQQ1dJWW04b2NMU29NMmdwSlcwZ3RUdUlhU2ZFYUFRMDF6WGdRM1pibjV3bmdQTk84VWdIQW1STzZmMF9DNjZ1azVPRVBlTkhZVXlGbmNORFlVd1FTX3hyTlVBUS1Uc09HcmdTbTh0UUUzREttUHdVenV6RmVpU3M5Znl3MHNrY1BBMTZpX1BiRWlQeW0waWFPVkpudEJYUkg0Z1h5emRmMHVSMkR3cGxCVHAySVZXUGdyb042UXl5bVZtYUdXUTlPWDRnVkI1aDdsRGRUdzV2a3V2SUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "Crude oil futures fell despite recent attacks on tankers.",
+   "ts": "2026-12-18T04:45:43.913116+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices affect import costs and inflation in India. Markets care because unexpected price drops or spikes can change company costs and everyday expenses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "164523b800508760",
-   "impact": 5,
-   "line": "The Reserve Bank of India has issued draft directions on loan interest rate disclosures for lenders.",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbGhNX3ZDa2YwRk93cVdYM29KRXdrLURvdDhJYTg0eGNHZlI3VFFIdHFRc1ZFT0hlZDJtUzNDdlowbk5YM2pYdDJyTmNZbVNvU25jMXprWFBvNmVSUXhlT2llMWVZbzNmeGxQN2l3UWV4YjhIcE0yTzVWYTlNSWtseGVVaTAzZTFyZ3hUajV2VWQzV0s4anJBZW5uY1ZRWkl6dXpiRGdDRG1CcVFlQTU2NGhibW9yOEZqSlZBY3BpaGVRVmt2X3hldGZfamhJbXlfVFVON2lIOXBlaEg2UmI2a2FtbEthQmdjU0s3cnhHM251Q1E0MFBySWtlNEpyemRqLWthREU1NGJIUVFueDJCcA?oc=5",
-   "norm": "loan pricing goes public rbi s draft interest rate disclosure directions and what lenders must build before 1 april 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New disclosure rules and system requirements change compliance duties for lenders.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Legal 500"
-   ],
-   "title": "Loan Pricing Goes Public: RBI's Draft Interest Rate Disclosure Directions And What Lenders Must Build Before 1 April 2027 - Legal 500",
-   "topic": "RBI loan pricing",
-   "ts": "2026-12-15T17:01:08+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10367,6 +10351,32 @@
    "ts": "2026-12-18T04:05:07+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "41e040c60ff607f7",
+   "impact": 5,
+   "line": "Crude oil futures fell despite recent attacks on tankers.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWxvX3FxOVF3UGNtVlFuSGswVnlqSmZtSlBzcjdybUpKSjhSTGxPeXNyVWg1WXk1THZvT2RocHRiQkpQLUxaczRCenB5b2swejFfZWs1Z0V2ell2SHhWQ1BnM0JYaDRmaEhiM09NaTBST1VGSnNFRHpUbmFKWWJaTURYU254RjA3ZzI4S3g2RDczMV91SFFjU25tRWYtU3pDXzdYVy01enBrV1QxYWh0R3hPQU05WDdDZ2RhXzFqYjVJakl3U1JjSkphaHlpVFRXWlBhQ9IB2wFBVV95cUxQQ1dJWW04b2NMU29NMmdwSlcwZ3RUdUlhU2ZFYUFRMDF6WGdRM1pibjV3bmdQTk84VWdIQW1STzZmMF9DNjZ1azVPRVBlTkhZVXlGbmNORFlVd1FTX3hyTlVBUS1Uc09HcmdTbTh0UUUzREttUHdVenV6RmVpU3M5Znl3MHNrY1BBMTZpX1BiRWlQeW0waWFPVkpudEJYUkg0Z1h5emRmMHVSMkR3cGxCVHAySVZXUGdyb042UXl5bVZtYUdXUTlPWDRnVkI1aDdsRGRUdzV2a3V2SUE?oc=5",
+   "norm": "crude oil price today futures fall despite attacks on tankers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil futures can impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Crude oil price today: Futures fall despite attacks on tankers - BusinessLine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T04:18:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10382,7 +10392,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2bede95e8d1d44ad": 1,
-  "41e040c60ff607f7": 1,
+  "44aa6f928f057167": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10791,22 +10801,6 @@
   }
  ],
  "seen": [
-  "88a9b652236139f6",
-  "5993b92af29457e8",
-  "42f07ecf0a53e267",
-  "c18acb52808e022c",
-  "7af4054d1a1f6e02",
-  "085d36bc865c64c1",
-  "707080ef68de1f9b",
-  "90a469ba17d43e26",
-  "1bedb9bd3a9c5339",
-  "67ba0aecea41f515",
-  "be5932a10a74435c",
-  "ac04c1529d84ac82",
-  "ba988e8e2fc162df",
-  "3be043b9fca90a24",
-  "678ea9bb93bef9f9",
-  "4a3fa31298a21c9b",
   "0bd7a243004ed505",
   "922d5101d2344e08",
   "a9f4f5da762ae028",
@@ -14790,6 +14784,22 @@
   "6c18402b1a12a531",
   "c71588474d9f9942",
   "cbf3f2ef31b8eecf",
-  "cda2e56fd75335af"
+  "cda2e56fd75335af",
+  "e897e67139ac67b3",
+  "61a8c6fdd3112e6f",
+  "b4e0d9db3361b2ef",
+  "8750aad0142aa435",
+  "b99a50058f94d8be",
+  "696445f71ddf2ba2",
+  "3acb27a20c135c07",
+  "2b7cbe1c7df54abc",
+  "7d832e2417d0ab47",
+  "c803e4b5685b59fe",
+  "ba8ccb3229cbfa5e",
+  "8ae2bc3b7f5dc427",
+  "d5c637ed1f40407e",
+  "aab1df70e1bb43dd",
+  "db5ebc9aba810bb8",
+  "41e040c60ff607f7"
  ]
 }
