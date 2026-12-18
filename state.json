@@ -359,35 +359,19 @@
    "ts": "2026-12-18T01:30:59.289416+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks in the Gulf region threaten oil supplies and push crude prices higher, which hurts oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdVQ3ekJrUGdneHhyMnFiaFVpb1NxRkg0LVRQeVRXYXI4ZW5EM2ZKT0dyRVVBcHVBaUQ5QTFOcmhqOEVZMnd1MVFsV1I1TkFoVEJHN3htQ0FOWXNYM3ItZ2NScDI2dWNFS2RZZF85WHVMTktNNjV1aGJ3SHZHb3hOdDJUb0xZTWNuLVVkMTIwWnJEb0dNaloxakRFM3pEelZxaEpZN0hKMF9xQ1ZmaVo0UGkyQ2tJYktnSmJYSF8zMUo4LVJYel9BcXNBNEoyb2JyeWJ6V1RVVFZnd21kY2NrYjJBVUoxY29PSE8tLU9Jb0lZSnpZODlSZnNLMHbSAYQCQVVfeXFMT3VWSWd0UnFtRS1nU0pkZk1zWWVhV1RRSkl0UFc3Y0liaVRMTGZFV1lsZGlhektYUmpwbWJrMFBJQloxYVlsQTJYRTRaVWo1dllzbVF3M0dSWXhYdjV5ZjlhNktLWXoxQ1F4TmtGaGtvaWVtU1VWRkNnWkRCNG5GVEpLSEJHdGtRXzlCUFpaQ25sWF9CUGNyQkxkcGhfamRfdXdwRnlTZXpDaWMxaE8xUVlzMWpROUxpUkhXdFFzVnduX0FudGNjTmVvdmxtWlFtdmRsYlR4STlucFVwRWlYVmt3ZzRaeThXWU1ac0J4bVd0RW9lYnBiQnloMWdOUVBMejdLN08?oc=5",
+   "sec": "IT, Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Gift Nifty, chip stocks, and oil prices are among five key factors expected to drive the Sensex and Nifty 50 today.",
+   "ts": "2026-12-18T02:01:11.764133+00:00",
+   "verdict": "positive",
+   "why": "Markets care because global cues and regional indicators dictate investor appetite and daily trading direction in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f27c558909c841e8",
-   "impact": 5,
-   "line": "Global oil prices slipped slightly because worries about too much oil supply outweighed production cuts by Saudi Arabia.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0Y2ME5HQVkxaWRqWExQdVh2bFBTeU9yZXFuUllZNW8zNGhDdHNDYzZsU2xxeF9oZWJpeGJqc1NXblJwaERPS1NLdEQzRlpuT0JWVkNLbFp3ekpUbDBDVGRrbFJXMlpIZDhNSW0zMFptaEtwYWFuQUlpSjBpdk1PSVZYd0pxVXM2aFZ2YmFkc2xmUTB6Qy1lZTdIUUJtbjl4WEFNVm1aRFU5dW5lZzl2RV9ReFU0UVlJ?oc=5",
-   "norm": "oil prices edge lower as global supply surplus concerns outweigh saudi production cuts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can reduce revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-15T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10663,12 +10647,43 @@
    "ts": "2026-12-18T00:52:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b5882a61bd96cd5c",
+   "impact": 5,
+   "line": "Gift Nifty, chip stocks, and oil prices are among five key factors expected to drive the Sensex and Nifty 50 today.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdVQ3ekJrUGdneHhyMnFiaFVpb1NxRkg0LVRQeVRXYXI4ZW5EM2ZKT0dyRVVBcHVBaUQ5QTFOcmhqOEVZMnd1MVFsV1I1TkFoVEJHN3htQ0FOWXNYM3ItZ2NScDI2dWNFS2RZZF85WHVMTktNNjV1aGJ3SHZHb3hOdDJUb0xZTWNuLVVkMTIwWnJEb0dNaloxakRFM3pEelZxaEpZN0hKMF9xQ1ZmaVo0UGkyQ2tJYktnSmJYSF8zMUo4LVJYel9BcXNBNEoyb2JyeWJ6V1RVVFZnd21kY2NrYjJBVUoxY29PSE8tLU9Jb0lZSnpZODlSZnNLMHbSAYQCQVVfeXFMT3VWSWd0UnFtRS1nU0pkZk1zWWVhV1RRSkl0UFc3Y0liaVRMTGZFV1lsZGlhektYUmpwbWJrMFBJQloxYVlsQTJYRTRaVWo1dllzbVF3M0dSWXhYdjV5ZjlhNktLWXoxQ1F4TmtGaGtvaWVtU1VWRkNnWkRCNG5GVEpLSEJHdGtRXzlCUFpaQ25sWF9CUGNyQkxkcGhfamRfdXdwRnlTZXpDaWMxaE8xUVlzMWpROUxpUkhXdFFzVnduX0FudGNjTmVvdmxtWlFtdmRsYlR4STlucFVwRWlYVmt3ZzRaeThXWU1ac0J4bVd0RW9lYnBiQnloMWdOUVBMejdLN08?oc=5",
+   "norm": "stock market today gift nifty chip stocks rally to oil prices five key factors that may drive sensex nifty 50 on december 18",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Chip stocks rally globally can lift domestic technology shares.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are among the key factors driving market trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Stock Market Today: Gift Nifty, Chip Stocks Rally To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 18 - NDTV Profit",
+   "topic": "Stock Market Triggers",
+   "ts": "2026-12-18T01:36:04+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-17",
+ "last_brief": "2026-12-18",
  "last_digest": "2026-12-17T14:46:30.418791+00:00",
  "last_risk_check": "2026-12-18T01:45:46.825953+00:00",
  "last_wrap": "2026-12-17",
@@ -10688,7 +10703,6 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b5882a61bd96cd5c": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11069,19 +11083,13 @@
   {
    "score": 45,
    "ts": "2026-12-18T01:45:46.825953+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-18T02:01:11.764133+00:00"
   }
  ],
  "seen": [
-  "24daa76a3df83f69",
-  "f6c52f1594819439",
-  "f6ae30510bc1266e",
-  "28fd81a18c866aa1",
-  "c32daa7b1683baa3",
-  "8c890a1587baa369",
-  "6af181453c0fef24",
-  "5e64611c1d9f614f",
-  "8ee3837c20eaaf03",
-  "f01ee30351369938",
   "204f49b2eac66344",
   "a9162fe106f843b7",
   "72ea871a759843bd",
@@ -15071,6 +15079,16 @@
   "04fe84a7da8c36fb",
   "e47f5f334e9035e4",
   "f4c2b58fbde495eb",
-  "23b13e006bd66262"
+  "23b13e006bd66262",
+  "9fbd3d79d54c9b93",
+  "833b405c6aeb8a0d",
+  "eee37836f72e3de1",
+  "95b6a2514bd5ec74",
+  "d01e14815be9b056",
+  "3cfb19986d4fbc60",
+  "b581c6e18bf52d21",
+  "ea2366aa5cce3fde",
+  "b5882a61bd96cd5c",
+  "3bd4d20baf174fee"
  ]
 }
