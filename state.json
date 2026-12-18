@@ -169,55 +169,29 @@
    "ts": "2026-12-18T14:15:59.218912+00:00",
    "verdict": "mixed",
    "why": "Financial markets care because shifts in how the central bank views inflation and credit growth can signal future changes to interest rates."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Yahoo Finance)",
+   "title": "Crude oil prices and global tensions drove a rally in the shares of energy company Chevron Corp.",
+   "ts": "2026-12-18T14:31:22.146014+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because shifts in crude oil prices can influence global energy costs and inflation trends."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVFnNDlILUZqdUJDZVpLTzFTb3JVUWdjY09pQWZrMHcwbkI5eE5BOFhqTjBzd0ZFdnhuc2tmTk1fbWFPNEN2aFRma0FRNURmZTlIRVVYa1JHY0lRZ3g4V3hTSThHWjZVb1J3MUxQLUdzeVBKTjRFVzZJWU82X0NmSnJNbEhQNFhOQ2VqSTB3TG9uQmFlWFVBU1BQYXFaR1BhSll5dkdZMXdCMHFSMEYtYkcwUF9jZ0NNcUFz?oc=5",
+   "sec": "Banks, FMCG",
+   "src": "UNCONFIRMED - single source (LinkedIn)",
+   "title": "The Reserve Bank of India says inflation has not peaked yet and may only slow down by early 2027.",
+   "ts": "2026-12-18T14:31:22.146014+00:00",
+   "verdict": "negative",
+   "why": "Markets care because sustained high inflation and the prospect of delayed relief mean interest rates could stay high, impacting business costs and consumer spending."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "116af4b3aa44d19a",
-   "impact": 4,
-   "line": "Ireland has become the third-largest source of foreign portfolio investment in India.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmtpZmNlNzZReGp1bXh2NHVCZ0FwdExHcHkya2FSUHUwVnBfWWpzQ0FCdDJIaTdDd25YY29rSlFqajBFdEZuQkotdkNMaVQ3X2pWZUFDNXI0MDNFc2ZZa0RESmRlM3p4SGhDbWpub0p3X0JzV01wUi00MzZVd2NMZ0N0YlpSaFJ4aEFPdUpJMmR4WHQ5OFIxLW52ZmlFYzM3MTVtMEpJQ2FlV2dzbkFiTnhwTDFSZVRG?oc=5",
-   "norm": "ireland now 3rd largest fpi source",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "Ireland Now 3rd-Largest FPI Source - Rediff.com",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-16T04:51:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "6e4754adb35b286b",
-   "impact": 8,
-   "line": "Foreign investors have poured a record 17.3 billion dollars into Indian stocks.",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZVB4bFJhMkdqWERxX05Zd3VxMldta3RVS1BINkppVXF5UmlfamljTWxXd0ZOczVtaUdFdWNhTFJvQy1Md2lZOUFzbTdsTFhIdjNoN0ZMUHo0TjFQeWdIeFRiOEdId2VqaDk5Um9rVjZWVl94NlF6bHd0ZmZBMUZHNU9mQzZjWk1WMDlfbnNaQjFLVGRnRmVxajhidVRneGxVNnhaeXV3b1JYMElyeWktODkzVDFwVzA2X3FNR2tHMzFWZng3SWdyWnV0MFIxMnZxdmJRS3JVOXhTM3M3QWI0eWNhT3dEbFRWZUdNM1E0WGQybHdKNmZ0LXJ3MUFGSS1kR25zZUozMGswcm8?oc=5",
-   "norm": "fiis pour record 17 3 billion into indian stocks what changed",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Strong foreign investment inflows generally boost broad market sentiment including large infrastructure companies.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 5,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "FIIs pour record $17.3 billion into Indian stocks: What changed? - The Economic Times",
-   "topic": "Foreign Portfolio Investments",
-   "ts": "2026-12-16T04:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10536,13 +10510,72 @@
    ],
    "sentiment": 0,
    "sources": [
-    "TradingView"
+    "TradingView",
+    "Moneycontrol.com"
    ],
    "title": "RBI MPC minutes: Strong monetary, credit growth alters growth-inflation balance, warrants attention, says Indranil Bhattacharyya - TradingView",
    "topic": "RBI monetary policy",
    "ts": "2026-12-18T13:39:46+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2f7797df5507139b",
+   "impact": 5,
+   "line": "Crude oil prices and global tensions drove a rally in the shares of energy company Chevron Corp.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5",
+   "norm": "rising crude oil prices and geopolitical uncertainty fuel rally in chevron corp cvx",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rising crude oil prices support energy sector companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) - Yahoo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T14:06:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "9bf0c1213af4e90f",
+   "impact": 6,
+   "line": "The Reserve Bank of India says inflation has not peaked yet and may only slow down by early 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVFnNDlILUZqdUJDZVpLTzFTb3JVUWdjY09pQWZrMHcwbkI5eE5BOFhqTjBzd0ZFdnhuc2tmTk1fbWFPNEN2aFRma0FRNURmZTlIRVVYa1JHY0lRZ3g4V3hTSThHWjZVb1J3MUxQLUdzeVBKTjRFVzZJWU82X0NmSnJNbEhQNFhOQ2VqSTB3TG9uQmFlWFVBU1BQYXFaR1BhSll5dkdZMXdCMHFSMEYtYkcwUF9jZ0NNcUFz?oc=5",
+   "norm": "rbi mpc minutes inflation yet to peak may moderate only from january february 2027 says poonam gupta moneycontrol com",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher inflation and delayed rate cuts could keep borrowing costs elevated, affecting credit growth.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Persistent inflation strains household budgets, reducing spending on consumer goods.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "LinkedIn",
+    "Moneycontrol.com"
+   ],
+   "title": "RBI MPC minutes: Inflation yet to peak, may moderate only from January-February 2027, says Poonam Gupta- Moneycontrol.com - LinkedIn",
+   "topic": "RBI inflation outlook",
+   "ts": "2026-12-18T14:06:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10568,8 +10601,7 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9bf0c1213af4e90f": 1,
-  "9fb82d487f4e1342": 1,
+  "9fb82d487f4e1342": 2,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "adc5739fd8d7b66f": 1,
@@ -11010,29 +11042,6 @@
   }
  ],
  "seen": [
-  "e8b8aed60042769b",
-  "1d926746e8921f54",
-  "ddd947964e86c253",
-  "956d0b4dd48ecc61",
-  "c71003aff92e3684",
-  "cb87508f805b5d0e",
-  "3d47c3cae81003c5",
-  "4db25da77269080a",
-  "a55544f064ed1a5e",
-  "c7603889c79ad477",
-  "695554463748596c",
-  "f321abf7e8d503c6",
-  "b5c0987b6e3b3207",
-  "3dbc253c92ea1e8c",
-  "2beafe10938a3d79",
-  "fdba57e69634c452",
-  "b6664a81275422d1",
-  "97455fc57ec9e6a4",
-  "4c52cd8fff6fa544",
-  "4cb10fb6e0919289",
-  "288c31c70a32de0d",
-  "b3c336617c34b777",
-  "e8ecbebc6403c576",
   "3585344a881a0aee",
   "afaf20df218c10a8",
   "cc6c12ac8a86191b",
@@ -15009,6 +15018,29 @@
   "85a865c95ad96a40",
   "8d2e8b830bc719d0",
   "8bad76cfdf29cbe4",
-  "edaf51cd74e2b6dc"
+  "edaf51cd74e2b6dc",
+  "a19c5aefd4afe0ea",
+  "9c37300f37620244",
+  "2b1619ba368d58bd",
+  "beb94026ac1ed9c3",
+  "8f431b1a3171b034",
+  "04bb4e6820ef0ef3",
+  "9453d6742ae5c379",
+  "5eede2fc1594151e",
+  "250a1bb5d34205d2",
+  "80c99e0d2396e614",
+  "b3e96e1bb1691cf4",
+  "dba57d7b9e29aa87",
+  "913bcd9593cb0b1d",
+  "7a0fdfd89fb56975",
+  "2f82e65105446974",
+  "557184b70a193ccc",
+  "585db165468257b4",
+  "039885ad85417241",
+  "a6621076bb11a574",
+  "2f7797df5507139b",
+  "9bf0c1213af4e90f",
+  "6ba6afd3ad584f18",
+  "a96fb19792d2f459"
  ]
 }
