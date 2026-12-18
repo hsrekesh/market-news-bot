@@ -139,88 +139,29 @@
    "ts": "2026-12-18T10:45:48.070110+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks on oil tankers threaten the steady supply of oil, which quickly pushes up global energy prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "Global oil prices fell back after rising due to tanker attacks in the Middle East.",
+   "ts": "2026-12-18T11:16:03.393769+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because Middle East disruptions threaten global energy supplies, which can quickly change fuel and manufacturing costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0NMTmxOYzdIbm5uVk5vY3ozY0hEcnpwTm5GQ2dfUmtrNFV0aEt1RWlCOXY3T1BzZjVzZm4wcVRWRzk0U2hVQ2tnNlpMOHVsOG1jYTc0VFhMWHhGMkYzcmJSVzU0QmV0bWs1eUUxWTRieUpkeHExZ1pqWGpmSlMyYldsMlh0elpWNmR2N2UxNGlIV1ByMU05ekd1N3pYNHN2N0pLalFTQzU0X1U0cWw1Z1NBX0xfSk9JRDhGSWtzek00QdIBxAFBVV95cUxPcENCV0ZEZTVnZkFtNXhtN2JGNVZxaEpvSDBIaFRxWGluNnAyLUxiVHhsVXdGNjBOX1BCcmZRRGxqNWtwOVRPRWFDMWJ3V0RkVm45TGFHQWlNQ0JMZ0V2NU0zM0diY29FSHV1SEZwb1FJSXJ6U21NNS1UN0ZuaFhxbmt1dW9lR1ZtdkswQ3JKOUN3Z2xNWXdfdldhR2R3RDdkZW56UmlJcFhEdVJlWlZqNHItdzRHcWFDOFhTeUdaX0FnS0xw?oc=5",
+   "sec": "PSU Banks, Pharma",
+   "src": "UNCONFIRMED - single source (Rediff.com)",
+   "title": "Indian stock markets closed higher due to buying in government-owned banks and healthcare shares.",
+   "ts": "2026-12-18T11:16:03.393769+00:00",
+   "verdict": "positive",
+   "why": "Markets care because buying from overseas investors and strong interest in government banks and healthcare shows confidence in the Indian stock exchange."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "5182d8f9fbcaed17",
-   "impact": 5,
-   "line": "Indian Bank expects its profit margin to grow in the March quarter following an interest rate hike by the Reserve Bank of India.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnZCR0RFemZITHBHajYtZlVrelhYNFZRMDFqRnVraDdXTlUwN3l3YnBjRkxKanl5bnE1aTRPeV9Hb0NTeFpLc29zamtRSVdETHJGTDJmQVV3QXNWVXF0Tm8wRmx1NE9jNnlCQ0M2eWFtZzZfRWtOVW9RdjBFbDZJQTBkT0dOZF84Sjh0WkI5Yzh5azNsR2ZhQWdsUGhrSk1oWFVfTmFjM2E0b2RZWTNXSEFoSEYxRE9fVEpBdGJlRjVfOXRHblN5dEtOaU9NUC1NNlRNRHEwQ1RiRmdVZ29PcVZrdlM2Rkd5ZnRidtIB8gFBVV95cUxQSVh6MjBSVnFFQWJjZFFiXzF5dUdsMUFOMkMwcXhYeWRHbU9oRFkwSnNwR090c0J0MnZ0Xy13aDA1enJVX3o3MmlwTGtLcEhNWHNyMjdNdHBwTzM3dHAwcHplOEhyQlVEWUN3TnZPRXROcERJZFk2c1VLRFoxTzZ4blp0bW93cDYyeUNkS2FKYUNPLUZtY1ZjSEhNYWMzOUJ4YUFkT2dzZmh2cFJ6akdkTEJ1YmZCNlVZd0plSEl0VUxTUnFOcmpqX0lObmg5aDdHWGdQLVZBVTN2YjdGcDY1VnNENkloNzIzbmo0RHJ6djBuQQ?oc=5",
-   "norm": "indian bank expects nim expansion in march quarter after rbi rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Expected expansion in profit margins following rate hikes.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Indian Bank expects NIM expansion in March quarter after RBI rate hike - CNBC TV18",
-   "topic": "Bank NIM expansion",
-   "ts": "2026-12-16T06:34:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5e2b1d7c0210433e",
-   "impact": 3,
-   "line": "Crude oil futures rose slightly following global trends.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXJJOGh0c0lYclNjcUd3NnhBVTdrMEZGaGhzR011YmdWUzNKa2w4VFg0SzBNalE0b0EzYm1rcHc0cS10M2FvbkRlSUEwbi1tdkVielhPOHhrdGF4V1lxb1NUOFBjX1Nmd20wXy1QUmM4dkFnWE5sYkZDVTlQRnUtTHVzOXdGRkJzRXMyT2RmR3ltSzZ2VVpPTVJGeENra3hCTEQxYTRiMnlEcFVO0gGyAUFVX3lxTFBEWld1SW9mLWx1QnJrclNTTzhjbzZQaEU1ZzJGR3UzWW0tMVZIQVVqczlPZmpYZ0tuY3JxXzBaMlpXS2ZLLUdveTF3WTcwcDY0MVBvYlBKM2h6QVJPUDc3NUI5Y1ZfanpfTW5la2JGakNXaUtOaURFN2VJV2Y1NEhRdlJTV1didUk4Ty0ya3VKVUQ5QlByNTVOU3kyLVk5RHlKcW04WEhEUVZXaU1zS1BoVEE?oc=5",
-   "norm": "crude oil futures rise marginally tracking global trends",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price changes directly impact energy companies and downstream users.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Rediff MoneyWiz",
-    "ET Auto"
-   ],
-   "title": "Crude Oil Futures Rise Marginally Tracking Global Trends - Rediff MoneyWiz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T06:54:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "83acced45ea53bf0",
-   "impact": 3,
-   "line": "Russia has started sending crude oil shipments to Syria again after stopping for four months.",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBybDlSQ3hScG5RTlpXY2lXbm1kd29UV3Z2RG11TXJlY09iemxsQlhMelFWLVZGa1pETGFn?oc=5",
-   "norm": "russia resumes crude oil shipments to syria after four month halt",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil supply adjustments can influence overall energy sector sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Howl.Link"
-   ],
-   "title": "Russia resumes crude oil shipments to Syria after four-month halt - Howl.Link",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T06:30:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6377,7 +6318,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "Forextraders.com"
    ],
    "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027 - Bloomberg.com",
    "topic": "US interest rates",
@@ -10443,10 +10385,102 @@
    "ts": "2026-12-18T10:03:10+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "15bb57c08296cfff",
+   "impact": 5,
+   "line": "Global oil prices fell back after rising due to tanker attacks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "norm": "oil prices pull back after gains on middle east tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T10:10:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3dc7ec684f987737",
+   "impact": 5,
+   "line": "Indian stock markets closed higher due to buying in government-owned banks and healthcare shares.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0NMTmxOYzdIbm5uVk5vY3ozY0hEcnpwTm5GQ2dfUmtrNFV0aEt1RWlCOXY3T1BzZjVzZm4wcVRWRzk0U2hVQ2tnNlpMOHVsOG1jYTc0VFhMWHhGMkYzcmJSVzU0QmV0bWs1eUUxWTRieUpkeHExZ1pqWGpmSlMyYldsMlh0elpWNmR2N2UxNGlIV1ByMU05ekd1N3pYNHN2N0pLalFTQzU0X1U0cWw1Z1NBX0xfSk9JRDhGSWtzek00QdIBxAFBVV95cUxPcENCV0ZEZTVnZkFtNXhtN2JGNVZxaEpvSDBIaFRxWGluNnAyLUxiVHhsVXdGNjBOX1BCcmZRRGxqNWtwOVRPRWFDMWJ3V0RkVm45TGFHQWlNQ0JMZ0V2NU0zM0diY29FSHV1SEZwb1FJSXJ6U21NNS1UN0ZuaFhxbmt1dW9lR1ZtdkswQ3JKOUN3Z2xNWXdfdldhR2R3RDdkZW56UmlJcFhEdVJlWlZqNHItdzRHcWFDOFhTeUdaX0FnS0xw?oc=5",
+   "norm": "markets end higher on buying in psu banks healthcare stocks fii inflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Increased buying in public sector banks.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Buying in healthcare stocks.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows - Rediff.com",
+   "topic": "Stock market rally",
+   "ts": "2026-12-18T11:05:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f323ba11a83be972",
+   "impact": 4,
+   "line": "A potential trade deal between the US and India might reduce import taxes on spirits.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1QyQzdVVmdIaE1yQV9QQTRWMlpmQXVhN0ZEdHY5Z0tCUTV6QU9TVFoxbXd1TVZJNUkwVFdJMFVvWWhrUVFGNkNLRzA5YlJEd0hfQlpwZDFBcnQ3N1pGM2dSdkE1REEwdVZWbHJpU3BmOFFtNkx6ZW84THU3bzhyVWYxd2pENjhzY2h4Y0xFNUQ2dUQ2MUE0OHc4WUM4LXd6Zk1FQlBSczZpZ9IBrwFBVV95cUxNWDFtN1JIdXF6WTBkZXZ1TEkxcU02YVRGdUV0ZmNFbDFyWGVTLXowbEJtdWYzdmMwWlJLcmhpRGlpaEdJYzZVc0RkUzFhTWxHbElGT2lGb003eFdGaGJORFg0RjRpM2piQkRqd1Y1ZjMyWmpPaWkzLVdBeDN5Y25wMFBYeEhmc2YzcFM5RmttVnZndmdWd1llY2lROHE3Njk2UlVMNnljcGxOQTFVWndz?oc=5",
+   "norm": "us india deal could slash spirits tariff",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on imported spirits could alter competition for beverage makers.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "food.economictimes.indiatimes.com"
+   ],
+   "title": "US-India deal could slash spirits tariff - food.economictimes.indiatimes.com",
+   "topic": "US India tariff",
+   "ts": "2026-12-18T09:38:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T08:45:49.282201+00:00",
@@ -10892,28 +10926,6 @@
   }
  ],
  "seen": [
-  "2fc0b3f098a1e2b6",
-  "ff744e4649c2ad35",
-  "a0ec82ef98735aa8",
-  "afe08dc40e329c7a",
-  "65f2bdc4833be36a",
-  "bc8e04b21bd77534",
-  "ad89f76127c410e5",
-  "23e9c4e6eba0af4a",
-  "36beefa02048f1e4",
-  "d868292bfaf3dbf5",
-  "0e1f6852e3ed7a88",
-  "d78f3725ff5286f1",
-  "5b9baff204b31b96",
-  "da22efe49d3814fe",
-  "dc5e8d4c963a0058",
-  "a04255444e1f6f92",
-  "6e2d404d8e521eac",
-  "6efa3e8c4024f9b2",
-  "6c149b4597d9be8c",
-  "bd9a5e35f28c2129",
-  "f74eee3c4bde36ac",
-  "1971fe009d2ca6cd",
   "5313de332afa571a",
   "439df9806ce69d77",
   "5ad0c35bab533a08",
@@ -14891,6 +14903,28 @@
   "2f67305d9cefb016",
   "40cc8096c352a3f6",
   "675f88aaf0012885",
-  "1bec63386943447f"
+  "1bec63386943447f",
+  "0f3534e28508e967",
+  "e08442744033d14a",
+  "898d916baaabc0c7",
+  "9edb2221f0e9667a",
+  "b5831cbdd7b8361b",
+  "99c2bb47a3b08945",
+  "029be0e7dd871469",
+  "58a5a5477d1ee619",
+  "58b7ebaefe252761",
+  "0cdf1921e4f2d2ad",
+  "2afc47b9309fd5f1",
+  "520e9c9327b39d03",
+  "483a4474e0a28e29",
+  "85b4e4f2ccdb1799",
+  "4facf95209334177",
+  "d9d8bbb0f0860187",
+  "6d0adef9f02dbc04",
+  "15bb57c08296cfff",
+  "7dcbc9a1d20edf0a",
+  "3dc7ec684f987737",
+  "a46ab68ed0a042ef",
+  "f323ba11a83be972"
  ]
 }
