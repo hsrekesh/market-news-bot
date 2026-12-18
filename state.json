@@ -159,55 +159,29 @@
    "ts": "2026-12-18T20:45:48.244437+00:00",
    "verdict": "mixed",
    "why": "Markets care because interest rates dictate the cost of money for companies and consumers, affecting overall economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Oil prices jumped over 5 percent this week after attacks on oil ships in the Middle East raised supply worries.",
+   "ts": "2026-12-18T21:15:50.921803+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can push up inflation and hurt the country's trade balance. Markets worry that persistent supply disruptions will keep energy costs elevated."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxPcmZnanZmUm5RTUh2bC1kbEFsbk1DSXI2cWtNeTRocWFkaWRNcDJVUTVJa2hLWDVOOHNmWVVqaWNwNHpUeE1Xei02VFpIXzh5N0ZYQUNXNVR5enFUdElMRjZVZndrcXh2R3RyWWozLUZ3WHJxdndlSUhxeWVGcnRoZW0taUJhd0NkV1JIamdGTHot?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Quantum Commodity Intelligence)",
+   "title": "Global oil prices rose toward $90 per barrel after attacks on oil ships in the Middle East.",
+   "ts": "2026-12-18T21:15:50.921803+00:00",
+   "verdict": "negative",
+   "why": "Higher global crude prices strain India's import bill and can push up domestic inflation, affecting the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "db0e87915afd2f2c",
-   "impact": 5,
-   "line": "India imported nearly 16 percent less crude oil in November 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTBqYjNJV2ZZLS1GUUdhZ0lGd1JGVENuQUp2WkRUU1UxaHFCRUZnVmpqd0lfdTVoT3ZaaTNGaTFfRXY2S0NoVVVlUmVMNkZGUlIxcnNHWEZpaTJ0U3RZVkN0Q1ZJblcxeHZPZk94MzNoQ25fV2UwWTExR3dySEhWMF9MY1RyS0oyMlZEbi13WHJxSE5VeHNydkNoM0tCWTFlWDhGdlNFS2VEbktNbWdjaGE3MGhvMEU3S1lV?oc=5",
-   "norm": "india s crude oil imports decline by nearly 16 to 19 65 million metric tonnes in november 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower import volume affects refining operations and crude purchasing costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "India’s crude oil imports decline by nearly 16% to 19.65 million metric tonnes in November 2026 - News On AIR",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T12:12:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "fd6795c357102517",
-   "impact": 4,
-   "line": "Gold prices fell as traders prepared for more US interest rate increases.",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51M3FrTzJaYmxOLXNUcHRhMEtZS0VJLVFUOWRMTXd6bzJORWZacWxRaFZENExEWWRRdC1sWC1tZDN6VURVMTlsQUNJbFZwN0Rjb1pYNUNrYTEwNWZ2VVE?oc=5",
-   "norm": "gold slips as traders brace for further u s rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "وكالة الأنباء العمانية (العمانية)"
-   ],
-   "title": "Gold Slips as Traders Brace for Further U.S. Rate Hikes - وكالة الأنباء العمانية (العمانية)",
-   "topic": "US interest rates",
-   "ts": "2026-12-16T12:24:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10613,6 +10587,63 @@
    "ts": "2026-12-18T16:21:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "82a1a4ba727b80b6",
+   "impact": 6,
+   "line": "Oil prices jumped over 5 percent this week after attacks on oil ships in the Middle East raised supply worries.",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5",
+   "norm": "oil prices rebound more than 5 this week as middle east tanker attacks renew supply concerns wti closes at 81 25 brent at 90 01",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T21:04:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d56f5fa5d259f21e",
+   "impact": 7,
+   "line": "Global oil prices rose toward $90 per barrel after attacks on oil ships in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWxPcmZnanZmUm5RTUh2bC1kbEFsbk1DSXI2cWtNeTRocWFkaWRNcDJVUTVJa2hLWDVOOHNmWVVqaWNwNHpUeE1Xei02VFpIXzh5N0ZYQUNXNVR5enFUdElMRjZVZndrcXh2R3RyWWozLUZ3WHJxdndlSUhxeWVGcnRoZW0taUJhd0NkV1JIamdGTHot?oc=5",
+   "norm": "west of suez brent tests 90 b on hormuz attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices raise values for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent tests $90/b on Hormuz attacks - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T19:13:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10636,13 +10667,13 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "94e9132dc5dbe06d": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "d56f5fa5d259f21e": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11087,11 +11118,6 @@
   }
  ],
  "seen": [
-  "ed5bfc63443aae0d",
-  "8817429b23d23552",
-  "1c6eeabab8b22041",
-  "875e93fbc01f44b0",
-  "44571dcebe937591",
   "87bfa2893e6579fa",
   "4f2f87049627ec84",
   "58699008013f2540",
@@ -15086,6 +15112,11 @@
   "f52169eb9ad63ded",
   "5a6e011620b30bef",
   "287b817b4a6ad786",
-  "67705abdcd2823c1"
+  "67705abdcd2823c1",
+  "d6800ba3000fc5c2",
+  "15004371463b881b",
+  "921f6991d8413def",
+  "82a1a4ba727b80b6",
+  "d56f5fa5d259f21e"
  ]
 }
