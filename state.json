@@ -49,61 +49,19 @@
    "ts": "2026-12-18T09:15:49.806099+00:00",
    "verdict": "positive",
    "why": "Markets care because higher foreign investment in government banks can boost their lending capacity and support broader financial market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2dseGVBd3U4OGRuVUZ4WVBPWDFPcENnMHRCWi1tUFQ0dVFXbVdyM2YtLWl1Q1d1X2VtbEhPOFg3eUZMN0NEUG9JdmZrS2JCc25WSXlDaDJwNGRfRy1rTHdfR08yTVozX09jaFlrb3pSNXVMVTNONnVIWmhIeVI4b2dWSXhpNE1ZOFU0TWFDQTlMak5OQ3I0a3MxcXhqSjZmQThtcGFsUENKU2lIWk1pUkZuTkN5NFF6RExkYWd4S2ZVSFFVV1pFOVR30gHPAUFVX3lxTE1ZaHlnSkxPRndZZm02VzN3LWk3WnlwVkxpZ1h1Mm5penJhRDBBUVN0UFZmWkRzTHFlX21URmZFck5ENW1EZUdIa3BGckpPZEtuNERHc3ozV3FNejJ2cVI4dVUtbHpsRVI4XzdhbXItTVdGYnlCeGlpcXhtQURLM3BKRFBNYVVDcWlnaVd1eFRNT1FNclI3Q1JETmtZYU5WZkJZa0NXekIwMk93MGhOOWJlaE51bnFzTTBMX29VcnBiM2p1SGo4VURwUlJwWHUxYw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Telegraph India)",
+   "title": "An oil tanker carrying 15 Indian crew members was targeted in the Strait of Hormuz, but everyone is safe.",
+   "ts": "2026-12-18T09:31:04.862488+00:00",
+   "verdict": "mixed",
+   "why": "Markets worry whenever oil tankers face danger because it can disrupt the flow of crude oil and push up prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "379e89f036d2474d",
-   "impact": 5,
-   "line": "Indian stock markets fell as rising oil prices worried investors.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5",
-   "norm": "sensex nifty extend losses as rising oil prices weigh on investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising oil prices weigh on overall market sentiment and company costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment - INDIA New England News",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-16T03:30:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fd2381d7b3913c80",
-   "impact": 5,
-   "line": "Brent crude oil prices stabilized near $83 as supplies from West Asia recovered.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1RxVnJfMFpEZUlXXy1RS0tEaWFjclgxSXE4XzdBVXdISTFjYTJodl96Z1VkWVZWdTVwVjZHb0dYa1AxNlUxRjFXbGNoWF84TGI5OHJXMDNhcUQ4Sm5GLXdkd3NDTlVaSWFLeGZmdFhfV1VQd2xiZEt6X0xGMzNNTXc5WjYzV19rWlBNbDZWZkwzMXFFX3RTQ2NIeHFGS2ZvN1JHTGZ5TThfSXh5VTZZaS1hQVFWZWhHSXlRVkdSakdqT1piZDQxQkVWNkpYZWs?oc=5",
-   "norm": "brent crude oil price steadies near 83 as west asia supplies recover despite tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Steady oil prices provide a stable operational environment for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Brent Crude Oil Price Steadies Near $83 as West Asia Supplies Recover Despite Tanker Attacks - Kotak Neo",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T05:08:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10301,7 +10259,9 @@
    ],
    "sentiment": 4,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView",
+    "LinkedIn"
    ],
    "title": "Sun Pharma, Cipla shares jump over 4% as pharma stocks rally; India-US trade deal eases tariff concerns - Moneycontrol.com",
    "topic": "pharma stocks rally",
@@ -10360,6 +10320,58 @@
    "ts": "2026-12-18T09:01:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5c454f2a1fd72f38",
+   "impact": 3,
+   "line": "Oil prices were mixed as Brent and WTI slipped while Murban crude jumped.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnhCbUs1MUpQZjBlVVJ1X1YwY2VqRGJCSkNHUVhlcDVhbXZ3SlJRaE8wUkRKWnJkdTlncFlzeUNqUVRpemVzVU5IaXBGQjhWemxYVTExNVAyUXcwNnBONjNiV2d3ei1vdjUwODBSQUVDSHNtRVp0WTV2RU1GT25xTnBKRFN1aVhfSlRLMzRhbDdCa2xXVU03SWdWT2ZxTzBVLVM1bGlqVy16ZE9ZZm1rX2ZNLXg1U1RrOW40SlI2b2s1UG4za0RPZNIB2wFBVV95cUxQSTF0cHYwS1lyam5YWnVkNkY0SWNvQTcwV2dobzNQUnhJdlB4UVpHRVNISDE2V3Y5aDJDMVh3NjM1MEVrX09PT1hwQWJ6elktZ0lWOVlic0FPS1BFaGoxdWJIQnM1bUxvM1dSbXlCSjhhdEsta0tSSkxTZkVzbXBZY1JDNlFGaHVGdWRPZncyTG5KeTJiM3dvTGljY0d6Wk5IbEN3V3pIQ21UdElzbkxIMXJGTnprcm5PUVJZQmk5cFhYeXhreG9hWTV2bVlISDN1UVI0ZU5yTnN0M1k?oc=5",
+   "norm": "oil prices mixed as brent and wti slip as murban crude jumps 4 2 outlook for 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Different types of crude oil showed mixed price movements.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Gulf News"
+   ],
+   "title": "Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 - Gulf News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T07:38:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dbdb425c9b95c9ce",
+   "impact": 5,
+   "line": "An oil tanker carrying 15 Indian crew members was targeted in the Strait of Hormuz, but everyone is safe.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2dseGVBd3U4OGRuVUZ4WVBPWDFPcENnMHRCWi1tUFQ0dVFXbVdyM2YtLWl1Q1d1X2VtbEhPOFg3eUZMN0NEUG9JdmZrS2JCc25WSXlDaDJwNGRfRy1rTHdfR08yTVozX09jaFlrb3pSNXVMVTNONnVIWmhIeVI4b2dWSXhpNE1ZOFU0TWFDQTlMak5OQ3I0a3MxcXhqSjZmQThtcGFsUENKU2lIWk1pUkZuTkN5NFF6RExkYWd4S2ZVSFFVV1pFOVR30gHPAUFVX3lxTE1ZaHlnSkxPRndZZm02VzN3LWk3WnlwVkxpZ1h1Mm5penJhRDBBUVN0UFZmWkRzTHFlX21URmZFck5ENW1EZUdIa3BGckpPZEtuNERHc3ozV3FNejJ2cVI4dVUtbHpsRVI4XzdhbXItTVdGYnlCeGlpcXhtQURLM3BKRFBNYVVDcWlnaVd1eFRNT1FNclI3Q1JETmtZYU5WZkJZa0NXekIwMk93MGhOOWJlaE51bnFzTTBMX29VcnBiM2p1SGo4VURwUlJwWHUxYw?oc=5",
+   "norm": "crude oil tanker with 15 indians targeted in hormuz all crew members safe sonowal",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Attacks on tankers in key oil routes create supply worries affecting oil companies and transport.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "Crude oil tanker with 15 Indians targeted in Hormuz, all crew members safe: Sonowal - Telegraph India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T09:20:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10381,10 +10393,12 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "7b92f1b9153e4309": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b45f6bab42e1e525": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10797,21 +10811,6 @@
   }
  ],
  "seen": [
-  "18e8063b958ae65a",
-  "f27c558909c841e8",
-  "ee4634dd257d48c2",
-  "1e6df14add98ed5e",
-  "6451579c5b29b5c3",
-  "80988cacc9937e4c",
-  "d550787b7440e6ba",
-  "c36d07d80b33f88b",
-  "443ea1505ebc2ab1",
-  "8d639bea24137661",
-  "3b7189989423dc75",
-  "e3ef7d88596e6988",
-  "b61e79ca6c35b72a",
-  "bd1801de8f233a11",
-  "9471b04696b0045e",
   "9ff4931f4acf296c",
   "8556025173edf96a",
   "30c0f569f89090a9",
@@ -14796,6 +14795,21 @@
   "c3a92ad8e7abae00",
   "de156f25a6b747e3",
   "350254aa8472e1b2",
-  "41e99d968af6d81c"
+  "41e99d968af6d81c",
+  "90d0a60a14d9e776",
+  "2c01ba7d91ab1355",
+  "199f70c7f7f7f94a",
+  "eb1ca1112b005296",
+  "076b76df751b4835",
+  "dee4250f8fd5df4d",
+  "300164ddff757f02",
+  "9e8ebcfb2db538c3",
+  "ce0b1aa2cb7c6cad",
+  "ca6008636251624d",
+  "fc5b97419c789179",
+  "5c454f2a1fd72f38",
+  "dbdb425c9b95c9ce",
+  "0933735bb6cef93a",
+  "fde2584598ad104e"
  ]
 }
