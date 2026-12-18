@@ -1,118 +1,37 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVo5dnFKdEtPQ0NPaHFpemkyNkRJcG1DTnZxSGgxNG5KZG9KMGg3aHBMdnVaekhXeU4xRkdINVlBRjdlVW1lY0FYQ092MFJrbjZtRkZGQnpZNURldF9tYm9BTmxCbmRZYUo3UjFsY2pFdkZ2QnZOaFFFT2c4YlNxdV9YbDFCbFd6MXdSNWtueXYyOUtTUGtr0gGcAUFVX3lxTE1vNU1uSEpCdkI3a0VDZ3cxckI4MktLMHFrYWpWR2wzNnY2alJtUXg2YTRPTlBKeVM5VUU3UUlsODBYVHd1S1Z0V3ZYbDVKUVViMzkwMWtfXzFvY2toN2xnZ1dac3VsNDlWRVVCa2QzY3BWLU9NYmR1ckN2S2E4bVFLblJsVkt2SGVmVzBuTk5ranR0SEtmeTlsV1dGRQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rediff Money)",
+   "title": "Crude oil futures fell due to weak demand.",
+   "ts": "2026-12-18T05:50:12.955610+00:00",
+   "verdict": "positive",
+   "why": "Markets care about crude oil prices because they affect India's import costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXF6anZFLWRCbEh0WVUwejVEdGlwSi00SmZfYV9BWGloOWlZbGxLOU9XNnpkdXdkU1o0SWpaVXljMVRiUDgzZEQ3UkVESWNCSUZkUE1zYUJoR0dsMm9vcHg1dkdweGRxcVFVVVFPc3FPbE9rWlJHT1hPVGNyOFRYWU1URWFUZ2ZqZS0tZmF5by1ja0JGRkxoRG40eWdXcjMyMXhOVFFOY082UUJ2TzhoUEtIN1FqYVlOS2VyV3U2VWxKbk1YOVRIZDY5dGM3em1oX3k5U2lIUUs0cHUxUmN3RW5LSEFBeV9GMnRIWGFkRjBlbC1JaXRNRDBZMVJWN2JWcmlxRHFzeEJwdHPSAZACQVVfeXFMTkY4UFRJWFJ2bG5XM0VxcF8wbXY3eHFKYnk2X21NaWV5Rm1CMU1zb1RQWHVTY2NDMXltbkE1TDMxT2FuTGxIcjFBSlNLTzE3TkpPbVoyNEtoR1RFZmhacWN1aUZCeEVtWFFieHo3ZzRMQmlLWmtLd0YtLUsyRzY2RXdTbVdpWFFoWEJhQmtLYUw5cTRsSGFCd2lEc2Z4M1luckUzVnlfUUh4cnBreTl4U2VDZDduWG05N1JoYjhUZVlhQXc5MVhQUXl6a3pDV2NNNXRvVG1QRnNDWm1WOXp0VXdmV2t3RnZOX1lPaVdTX3lzb2Q3S3Q4SEpZdHNKM09JMDR3cV82cEtjVHFmMTA5Mlc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "IndiGo's share price dropped over four percent after crude oil crossed eighty-nine dollars and airline talks occurred.",
+   "ts": "2026-12-18T05:50:12.955610+00:00",
+   "verdict": "negative",
+   "why": "Investors worry that expensive crude oil will hurt airline profits, leading to a drop in share prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXpIYlRYdkFMS1BjbWxfeUlIQ2s2cnQ3UDhKYmsyNDNVRzhmQ21DeWhKNE9FY0VETGZBanNXTWtaT3lzaXBYVTJLMHgwY01kdnZ6Ul9pNzl0R2RnLTgyMWRDOUVCcFZUNzExQnZpX2JEU0YybS1CX1VxR1ZZTDlhWTlDSWlvWEZ3d2Y1LTdCaHVHcnRoNUI2dXlTdEc3enI3MWtyOFI0MFhGTmlnNWNocDZ3dGhfOEFOeTA4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Analysts suggest that Brent crude oil prices might increase further to reach a range between $90.78 and $91.89.",
+   "ts": "2026-12-18T05:50:12.955610+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising crude oil prices increase import costs and can fuel inflation, affecting the broader economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8402cf92e6680e42",
-   "impact": 4,
-   "line": "Traders are watching the US Federal Reserve and economic data to see if gold prices can hold their recent gains.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2l3WnZ5TlNKTXUxMllzN3hqdUNfdDRhalo4ZThFbXJIRXQ5eXk4SkY2dUhaRmV2ZkxIalBOYVVHYUNEWDFhT2w0aGl4LXRmYmFmZVFBYTlHMG50VzFKUU5XTm5CNTZNN3dfRFpnSnpNX01DVk55dTNlOTZScmJOQXBmYWFWX1Rm?oc=5",
-   "norm": "gold price outlook can xau hold gains as traders monitor federal reserve moves and economic data",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Gold price outlook: Can XAU hold gains as traders monitor Federal Reserve moves and economic data? - Traders Union",
-   "topic": "Gold price outlook",
-   "ts": "2026-12-15T19:03:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "9cef8d28ba9f5ed5",
-   "impact": 5,
-   "line": "Companies benefiting from artificial intelligence spending are getting attention as fears of a recession grow due to potential US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LdTY2dlBGY2p3MlpFNXRfY29yeTJHQTJnTk91SUU1T1llY2J2YWhOM2lRUjRWdjBCUk5FbzRQUmZ3c3E5S3NKckVzenFBeDdIMmxkRVJVM0o?oc=5",
-   "norm": "ai spending beneficiaries in focus as further fed hikes raise recession concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Tech companies face changing global spending trends and US interest rate pressures.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "AI spending beneficiaries in focus as further Fed hikes raise recession concerns - www.tokenpost.com",
-   "topic": "AI spending and Fed hikes",
-   "ts": "2026-12-15T18:20:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "c3f73e9e63f056b4",
-   "impact": 5,
-   "line": "Financial markets are discussing whether an approaching yield curve inversion signals an economic slowdown or is happening too early.",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XbWhFeEpvdVUzakZVRjhUTllqdGhKa240UVBpTDNMRlpoU2RIdE5xMVltQVVvQ2VleGhnMGhyeXNpLW1QdUNwXzltZmZ6bklXTnRNMmRsXzhOMDJZaF9pQmc1eHA?oc=5",
-   "norm": "yield curve inversion nears recession fears vs too soon",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "아시아경제"
-   ],
-   "title": "Yield Curve Inversion Nears... \"Recession Fears vs. Too Soon\" - 아시아경제",
-   "topic": "Yield Curve Inversion",
-   "ts": "2026-12-15T21:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "4f825dd2a2b555bb",
-   "impact": 5,
-   "line": "A US central bank official warned that interest rates might go up next year.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
-   "norm": "federal reserve vice chair williams stated that further interest rate hikes may be necessary next year while jpmorgan lowered its s p 500 target to 7 700 points",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US interest rates can slow down foreign spending and pressure tech stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moomoo"
-   ],
-   "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. - Moomoo",
-   "topic": "US interest rates",
-   "ts": "2026-12-15T22:35:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "16c6f88b884a7e66",
-   "impact": 7,
-   "line": "India and the European Union are set to sign a major free trade agreement.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5",
-   "norm": "india and eu to sign landmark free trade deal on december 16 cutting tariffs on 99 of indian exports",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "DW.com"
-   ],
-   "title": "India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports - DW.com",
-   "topic": "India EU Trade Deal",
-   "ts": "2026-12-15T18:22:30+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10295,6 +10214,136 @@
    "ts": "2026-12-18T04:55:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "61a8e59eed29c1e6",
+   "impact": 4,
+   "line": "Crude oil prices saw a slight recovery due to oversold signals despite weak market fundamentals.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmZCRUI1bWxsaDNHNmUtNmtPYjV2YzA0RnNQeWl6TFZISzV1a1UyTlFhdk4zejdpYldZYmdNV0JNV0lGdG14WEh5M09kSk0yRFBCU3ZYc0JqdUZCV0ZRUHkyUDBvOFU4QjlwbnB5SDVBRWhMd3NDUjlTNWd3RU1lVjRiOFhmQm85Mk9lTEVfQkM5YWlMTGZVMXBPWG5KLXVCX2pHUmZyd1pMbTVGZlpQNERQREh2VWdmNW5uSTB3dFk1VlpGWDR0SFE4QTQtamhHeWMycF9QeEk3WXFibmZUd9IB5gFBVV95cUxPSjc4TEwxZmVEakJqVHlSdzQtYlE5VEN0bU9jVVdaRFFyVVF1WXVYbDFMblJQeW40TWdWV2c5SldabW5oRE9RSEdIMEtmeXg2X3JKRXVaMFZubUFwWFFPMWprbHZvR0xLS2FReXozOWpRLXNwZk9FeUJUZnd6aUdSQXF1Mlcwcm5Ca1J5eUVyNE1kR0RVZWh4OXU4bkh3YnB6X2RMMW5oTmp4MjVxNVVNWE5Ybk5pZW5PQmtfZVNrZEF5T3RQR3N4ZENnT2lPbFVBVXVzXzFuOEgzYmxkZUtDSktiX0hQdw?oc=5",
+   "norm": "crude oil oversold signals trigger recovery despite bearish fundamentals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T05:22:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "67e0e3faed9c1433",
+   "impact": 5,
+   "line": "Crude oil futures fell due to weak demand.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVo5dnFKdEtPQ0NPaHFpemkyNkRJcG1DTnZxSGgxNG5KZG9KMGg3aHBMdnVaekhXeU4xRkdINVlBRjdlVW1lY0FYQ092MFJrbjZtRkZGQnpZNURldF9tYm9BTmxCbmRZYUo3UjFsY2pFdkZ2QnZOaFFFT2c4YlNxdV9YbDFCbFd6MXdSNWtueXYyOUtTUGtr0gGcAUFVX3lxTE1vNU1uSEpCdkI3a0VDZ3cxckI4MktLMHFrYWpWR2wzNnY2alJtUXg2YTRPTlBKeVM5VUU3UUlsODBYVHd1S1Z0V3ZYbDVKUVViMzkwMWtfXzFvY2toN2xnZ1dac3VsNDlWRVVCa2QzY3BWLU9NYmR1ckN2S2E4bVFLblJsVkt2SGVmVzBuTk5ranR0SEtmeTlsV1dGRQ?oc=5",
+   "norm": "crude oil futures drop amid muted demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil futures suggest reduced pricing power or lower valuations for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Crude Oil Futures Drop Amid Muted Demand - Rediff Money",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-18T05:37:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "b22c83fd8c06e723",
+   "impact": 5,
+   "line": "IndiGo's share price dropped over four percent after crude oil crossed eighty-nine dollars and airline talks occurred.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXF6anZFLWRCbEh0WVUwejVEdGlwSi00SmZfYV9BWGloOWlZbGxLOU9XNnpkdXdkU1o0SWpaVXljMVRiUDgzZEQ3UkVESWNCSUZkUE1zYUJoR0dsMm9vcHg1dkdweGRxcVFVVVFPc3FPbE9rWlJHT1hPVGNyOFRYWU1URWFUZ2ZqZS0tZmF5by1ja0JGRkxoRG40eWdXcjMyMXhOVFFOY082UUJ2TzhoUEtIN1FqYVlOS2VyV3U2VWxKbk1YOVRIZDY5dGM3em1oX3k5U2lIUUs0cHUxUmN3RW5LSEFBeV9GMnRIWGFkRjBlbC1JaXRNRDBZMVJWN2JWcmlxRHFzeEJwdHPSAZACQVVfeXFMTkY4UFRJWFJ2bG5XM0VxcF8wbXY3eHFKYnk2X21NaWV5Rm1CMU1zb1RQWHVTY2NDMXltbkE1TDMxT2FuTGxIcjFBSlNLTzE3TkpPbVoyNEtoR1RFZmhacWN1aUZCeEVtWFFieHo3ZzRMQmlLWmtLd0YtLUsyRzY2RXdTbVdpWFFoWEJhQmtLYUw5cTRsSGFCd2lEc2Z4M1luckUzVnlfUUh4cnBreTl4U2VDZDduWG05N1JoYjhUZVlhQXc5MVhQUXl6a3pDV2NNNXRvVG1QRnNDWm1WOXp0VXdmV2t3RnZOX1lPaVdTX3lzb2Q3S3Q4SEpZdHNKM09JMDR3cV82cEtjVHFmMTA5Mlc?oc=5",
+   "norm": "indigo share price falls over 4 as crude oil tops 89 amid gautam adani rahul gangwal airline talks what s next",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices rose, topping eighty-nine dollars.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next? - Livemint",
+   "topic": "IndiGo airline share",
+   "ts": "2026-12-18T05:08:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e861108636a63c34",
+   "impact": 5,
+   "line": "Analysts suggest that Brent crude oil prices might increase further to reach a range between $90.78 and $91.89.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXpIYlRYdkFMS1BjbWxfeUlIQ2s2cnQ3UDhKYmsyNDNVRzhmQ21DeWhKNE9FY0VETGZBanNXTWtaT3lzaXBYVTJLMHgwY01kdnZ6Ul9pNzl0R2RnLTgyMWRDOUVCcFZUNzExQnZpX2JEU0YybS1CX1VxR1ZZTDlhWTlDSWlvWEZ3d2Y1LTdCaHVHcnRoNUI2dXlTdEc3enI3MWtyOFI0MFhGTmlnNWNocDZ3dGhfOEFOeTA4?oc=5",
+   "norm": "brent oil may rise further into 90 78 91 89 range",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil price forecasts generally benefit energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Brent oil may rise further into $90.78-$91.89 range - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T00:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "96c1a4e5f385f2de",
+   "impact": 4,
+   "line": "Goldman expects Brent oil to average $7 more than US oil in 2027 due to shipping costs.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVNvVmdOU2gycndYS2ttS1VTXzQ5OThId09OdjdVX01EOWZfT2xVVDVxdWNFNkU1Y3VhWFdWbG15QTdrbXpRNGJ3R1oxLS10Ym96dDl5M0NGdFluRk83ZUpqWDgwOFFVdVJaN20zUlo4UDdSZDBZaF9yNEJ4cW0tMy12bkJ1MnpxQWFlMHJfcUliMFYyQWpISzRtYTNReS1RSEFkNDRmUHJ5MDFuU1Roc09KamJUcUhmVHc?oc=5",
+   "norm": "goldman sees brent averaging 7 above us oil in 2027 as shipping costs stay high",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher shipping costs and benchmark spreads affect oil and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T04:03:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10721,24 +10770,6 @@
   }
  ],
  "seen": [
-  "a4fd40003217af60",
-  "cd01aea6ad30b987",
-  "f2c76be0b2329ddf",
-  "9c94801bc7b52b6a",
-  "8a90327039b6951f",
-  "436dc81c52aa8adb",
-  "a773bc2c7bb97fea",
-  "35951122a6664266",
-  "ddb0f444e4453346",
-  "6e4003354f827abe",
-  "016e24e1b78787fc",
-  "4f76302a66a795df",
-  "f0d3353c0e86bbfe",
-  "2c025f6c98b914cc",
-  "e34fcedbbc52958a",
-  "ba22945c380c7f94",
-  "f383ef285672570c",
-  "17308a609381de3d",
   "095d32f5cc2354cc",
   "f7b76db9d4d2b316",
   "96d1420532401b16",
@@ -14720,6 +14751,24 @@
   "97f13b0134cd86fa",
   "4e642d31883cce3e",
   "75f37c660780e25b",
-  "630fe4d7cca0d5c3"
+  "630fe4d7cca0d5c3",
+  "e698127e78cc04c2",
+  "5e11660ec4ec503c",
+  "21545591d09e4404",
+  "6a6afceadb977db9",
+  "a1556d4d555ed09f",
+  "cbfaa2e1a1e960a2",
+  "27360c6da85a9e77",
+  "e7e2e9efac8a5bbe",
+  "87c9e8b442d40175",
+  "4c73806d354981e0",
+  "b89fbafd6deed1a3",
+  "41ba35df58711c31",
+  "cb9a180b6a2597bc",
+  "61a8e59eed29c1e6",
+  "67e0e3faed9c1433",
+  "b22c83fd8c06e723",
+  "e861108636a63c34",
+  "96c1a4e5f385f2de"
  ]
 }
