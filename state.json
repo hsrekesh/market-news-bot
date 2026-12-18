@@ -9,35 +9,19 @@
    "ts": "2026-12-18T17:45:48.886367+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for India, which can lead to higher inflation and pressure on the rupee."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHN6aHVBUHkzSGlPMFNvY3VMb2EyVTBGSVg1aGxFSUU5aFdjREhuQzVPdmppZ01DOEtVczlmVVVDOFNqUk5EM2YzcEwzYVdoN3N2d3V4TlhSQmlZM2ZXNGh2MkRhcjEwUlhfRVZ2WDFWdkI4Ukw5MUJOSXFod2wwQno3Y0oyaVdJbzJheEo1QmhqUV9COXpYRmtGRmNYWEZXZ1pUOFBOR2RtRFkxU0c1Si1IdTR4N0prWHNlcmxTRzAxTzQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Crude oil prices face upside targets following eight Iranian tanker strikes.",
+   "ts": "2026-12-18T18:01:22.810151+00:00",
+   "verdict": "negative",
+   "why": "Higher global crude prices increase import costs for countries like India, raising inflation risks and pressuring the currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "576420b4e2712496",
-   "impact": 3,
-   "line": "Traders are watching if WTI crude oil prices can stay above the 74.64 dollar support level.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9MemZTZEhxNy03ZklPZ0FJcGRZZjFUUjR6SXYySHVxVTZWeFFXa1hwNUstbkV4Tkdxc2M5amgza284b0dEZ21fUE9BR2toajQ5NHZyWEVsVW1LZEdHU19BWGNRVV8yekhWVzhvRy1ITG9UVmdiX2VjclkzanBaT0prbzV6QmhFVkhFNTBOaTI?oc=5",
-   "norm": "will wti crude oil hold above 74 64 support amid range bound trading conditions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices fluctuate near technical support levels.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Will wTI crude oil hold above $74.64 support amid range-bound trading conditions? - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T09:29:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10409,6 +10393,32 @@
    "ts": "2026-12-18T16:01:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a67833c8e7c9e48d",
+   "impact": 6,
+   "line": "Crude oil prices face upside targets following eight Iranian tanker strikes.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHN6aHVBUHkzSGlPMFNvY3VMb2EyVTBGSVg1aGxFSUU5aFdjREhuQzVPdmppZ01DOEtVczlmVVVDOFNqUk5EM2YzcEwzYVdoN3N2d3V4TlhSQmlZM2ZXNGh2MkRhcjEwUlhfRVZ2WDFWdkI4Ukw5MUJOSXFod2wwQno3Y0oyaVdJbzJheEo1QmhqUV9COXpYRmtGRmNYWEZXZ1pUOFBOR2RtRFkxU0c1Si1IdTR4N0prWHNlcmxTRzAxTzQ?oc=5",
+   "norm": "oil price forecast wti 80 36 85 and brent 88 47 93 upside targets on 8 iranian tanker strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($80.36) $85 and Brent ($88.47) $93 Upside Targets on 8 Iranian Tanker Strikes - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T17:56:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10443,7 +10453,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c34904906cceac47": 1,
+  "c34904906cceac47": 2,
   "cd9b20ad5d760b11": 1,
   "d5a74427ca9602e0": 2,
   "e71965ad1e3c53d1": 1,
@@ -10890,11 +10900,6 @@
   }
  ],
  "seen": [
-  "a1f76e1ee5c2993e",
-  "40f5cdd857b00e05",
-  "e5846345896245a4",
-  "18b3312c53d4e89b",
-  "f225aa1ea1174570",
   "b10ffe3bb936fa27",
   "b2d97de70fbfefb6",
   "aeb5be08aa530e54",
@@ -14889,6 +14894,11 @@
   "746cf3f5a3690f38",
   "3268c12860ab2a27",
   "f374903679d46351",
-  "00ddc826bbd09ffd"
+  "00ddc826bbd09ffd",
+  "ef3fa820270da59f",
+  "59fbc5c2ed37ceb0",
+  "fed16729485192c7",
+  "f8ccdb672c1d2748",
+  "a67833c8e7c9e48d"
  ]
 }
