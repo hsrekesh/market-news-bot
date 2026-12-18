@@ -99,35 +99,19 @@
    "ts": "2026-12-18T13:01:19.737331+00:00",
    "verdict": "positive",
    "why": "India imports a vast majority of its crude oil, so lower global prices can improve the country's trade balance and reduce domestic inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzhqdW5PZktheWpLWW9yZWJwLWhLU21ETllsVEI5ZEZMLWEtN3ZmMFllRTU4NzdBaEdmZWd4SUFEZ0taTFZhaFpPb2VmQVZtM0ZMMmx1c3FhMU12T2FMUUZ0NGlBQUV2OEI2VGJQYlplcmRjbDdnMW9BRnY2Sl91RGIzREpIVGphcElBalF2blhEWGF6R2kwRXd2Tk54ekktRVlWT043MXlkanlXYThsdFVBbEtldHdXM1JmOG5aSWRBT0YzX2g5dHNqSnVmUEw0aVHSAdcBQVVfeXFMTnhzT0xpTDU3b2xnOHJIRWV0UWZBTnpjdEgtaGN2SEVzdHVLWWQydFFfaFZKUG9uWEZ0Y2p2NkwtZ3Ayai1reVJJQnV5YW1iUXUyT05fOHFZekxzYXZYeThnRHI2N19wVi1sajZtNUJrOU9RV2dIVXdTQVlOSmFBY2xlcHZiN0kxZ1VVRHU2Y1hOUVc1aFVGV056REhNR2ZkUnlyMjFjVm16VGJXbGw5bklEZF95Qk9fSFVkYUhRNWM0YmZTRGVDSlcxVXZXZE9PRHdBSXRBb0U?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "RBI Governor Malhotra stated that interest rate cuts are currently off the table.",
+   "ts": "2026-12-18T13:31:04.782384+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and everyday borrowers care because interest rates dictate the cost of loans and affect business investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3997180dc83a75a0",
-   "impact": 5,
-   "line": "Expectations of US interest rate hikes are creating challenges for global risk assets.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmd6RnRXMXozeXA0MG1HQkg0OU1FQy11TElOeFpwRk9vMTltd0llQW5waGR4dUF0SktoZDg0UG5qZHpQaDRreXFXWXdBNXRYNWVUeDhoOWpoeFBuZERGanYzTHo5SHh3MXVnNG9qWm9BTUtGMzBCNHVTWE5aLWhCRFJOYUFxX3U2bTRkal82NkJvVHR4d3VYUXZ5UW5RcERUOFBsSElnY2dRcEk?oc=5",
-   "norm": "federal reserve rate hike expectations challenge global risk assets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global capital outflows can tighten liquidity and put pressure on financial markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kalkine.co.uk"
-   ],
-   "title": "Federal Reserve Rate-Hike Expectations Challenge Global Risk Assets - kalkine.co.uk",
-   "topic": "US interest rates",
-   "ts": "2026-12-16T04:44:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10420,7 +10404,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "RBI MPC minutes: Members flag broadening inflation risks, El Niño threat; differ on pace of rate hikes - Moneycontrol.com",
    "topic": "RBI interest rate",
@@ -10453,6 +10438,37 @@
    "ts": "2026-12-18T12:58:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "246d1931a5ed9853",
+   "impact": 6,
+   "line": "RBI Governor Malhotra stated that interest rate cuts are currently off the table.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzhqdW5PZktheWpLWW9yZWJwLWhLU21ETllsVEI5ZEZMLWEtN3ZmMFllRTU4NzdBaEdmZWd4SUFEZ0taTFZhaFpPb2VmQVZtM0ZMMmx1c3FhMU12T2FMUUZ0NGlBQUV2OEI2VGJQYlplcmRjbDdnMW9BRnY2Sl91RGIzREpIVGphcElBalF2blhEWGF6R2kwRXd2Tk54ekktRVlWT043MXlkanlXYThsdFVBbEtldHdXM1JmOG5aSWRBT0YzX2g5dHNqSnVmUEw0aVHSAdcBQVVfeXFMTnhzT0xpTDU3b2xnOHJIRWV0UWZBTnpjdEgtaGN2SEVzdHVLWWQydFFfaFZKUG9uWEZ0Y2p2NkwtZ3Ayai1reVJJQnV5YW1iUXUyT05fOHFZekxzYXZYeThnRHI2N19wVi1sajZtNUJrOU9RV2dIVXdTQVlOSmFBY2xlcHZiN0kxZ1VVRHU2Y1hOUVc1aFVGV056REhNR2ZkUnlyMjFjVm16VGJXbGw5bklEZF95Qk9fSFVkYUhRNWM0YmZTRGVDSlcxVXZXZE9PRHdBSXRBb0U?oc=5",
+   "norm": "rate cut off the table for now but no preset path rbi governor malhotra",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady interest rates affect lending margins and loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Delay in rate cuts keeps home loan costs unchanged, affecting property demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T12:39:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10468,8 +10484,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "246d1931a5ed9853": 1,
-  "3469eaa0f52868f4": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10481,6 +10495,7 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "aba2e2f8267f252b": 1,
   "ac649e20e7f13197": 2,
   "adc5739fd8d7b66f": 1,
   "ba2f5e9be92deba0": 1,
@@ -10915,15 +10930,6 @@
   }
  ],
  "seen": [
-  "8999c53cae519aba",
-  "abaf6b57785e0df3",
-  "f9a0b3b3a5f20a86",
-  "a2054877cb38b34c",
-  "7f41a8849060eeb2",
-  "32f29db5db83b160",
-  "24256b0a0ddc0800",
-  "bced153e36d722c2",
-  "df58e9a1f7f2f343",
   "e5f40cc0bec0242d",
   "399c3e91dcec94aa",
   "fcf273d19968fe1c",
@@ -14914,6 +14920,15 @@
   "726c046bb8588537",
   "96455adbec3f8fb4",
   "664a556450e8c3ed",
-  "85a1148a7a162f8d"
+  "85a1148a7a162f8d",
+  "ac31c1bb21087b7d",
+  "c91fc6e9c42ce548",
+  "6b43a11af61b381a",
+  "35cb6391bcdc3980",
+  "6306400800509136",
+  "02c697661467fab9",
+  "3469eaa0f52868f4",
+  "e338b9f056b08d2f",
+  "246d1931a5ed9853"
  ]
 }
