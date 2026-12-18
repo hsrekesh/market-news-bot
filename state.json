@@ -109,35 +109,19 @@
    "ts": "2026-12-18T10:01:24.693390+00:00",
    "verdict": "mixed",
    "why": "Trade deals or disputes between large nations can impact businesses that export goods and influence overall market mood."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGtJdmVMY1NaenM2Q2RQRFVFVThweVNPeFQ1TmlhYld0QmVPNFNJU3AwM1BkUUs5WGlsb1R0bm9CY2g4d3hxbmllam9adkt1MVN2eTFDYm9zMEJoYzJFMWlQaDRuZklySUFRN1hSbFJjNmJOQl9lZld3N0lqRFp1enJWYUtuWWZt?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (houseofsaud.com)",
+   "title": "Global oil prices stayed close to $90 a barrel following a 4 percent jump caused by shipping worries.",
+   "ts": "2026-12-18T10:15:48.070289+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India, putting pressure on inflation and the currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3a57daed38b60ef4",
-   "impact": 4,
-   "line": "Goldman Sachs changed its prediction for a US central bank interest rate increase to January.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
-   "norm": "goldman sachs shifts fed rate hike forecast to january after williams remarks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global interest rate shifts can impact sentiment for technology stocks with international exposure.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
-   "topic": "US interest rates",
-   "ts": "2026-12-16T04:54:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9583,7 +9567,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "Nairametrics"
+    "Nairametrics",
+    "www.nigeriahousingmarket.com"
    ],
    "title": "US in talks with China to resume crude oil exports to Chinese refineries - Nairametrics",
    "topic": "Crude oil supply",
@@ -10418,6 +10403,32 @@
    "ts": "2026-12-18T09:39:19+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6f1582392ea23efb",
+   "impact": 5,
+   "line": "Global oil prices stayed close to $90 a barrel following a 4 percent jump caused by shipping worries.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGtJdmVMY1NaenM2Q2RQRFVFVThweVNPeFQ1TmlhYld0QmVPNFNJU3AwM1BkUUs5WGlsb1R0bm9CY2g4d3hxbmllam9adkt1MVN2eTFDYm9zMEJoYzJFMWlQaDRuZklySUFRN1hSbFJjNmJOQl9lZld3N0lqRFp1enJWYUtuWWZt?oc=5",
+   "norm": "brent holds near 90 after oil futures jump 4 on shipping fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "houseofsaud.com"
+   ],
+   "title": "Brent holds near $90 after oil futures jump 4% on shipping fears - houseofsaud.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T07:10:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10447,9 +10458,9 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "d1c2c44021bdbd9a": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
+  "ef88a214d797c28a": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -10860,33 +10871,6 @@
   }
  ],
  "seen": [
-  "82bea3c50b76c60c",
-  "543653419e3dbef0",
-  "9a4c53e2cc69e787",
-  "78f10ea6f4b66a81",
-  "df18f4b47164f407",
-  "ff9688b7518eb8a3",
-  "616850c740baa416",
-  "440b7f853268020e",
-  "c412b55bd14c77e3",
-  "4d4aab53f076e527",
-  "31ddffa65cac2bc0",
-  "471d865ddafbcc12",
-  "eb803a63c85b110a",
-  "1629db0127c76ea4",
-  "62a0e6993e0ef273",
-  "f228019305c290c1",
-  "12f87caf7cf5d633",
-  "16f660b8b0f3a37e",
-  "e3f86073bba6f193",
-  "2948a83c5360b70f",
-  "5ccbc745a2b4ea9e",
-  "e671f30f04847e49",
-  "f06e3b97d2d6528f",
-  "b09fe9ec33211b32",
-  "cb522d572a971e4c",
-  "7387ac8166e01228",
-  "7b864b79a76d2fa8",
   "4d497923cfc3da86",
   "f1692583e61c0773",
   "83e8445748a5a4dc",
@@ -14859,6 +14843,33 @@
   "7c8a1102a8e859aa",
   "f6e2814ba5dbfb43",
   "d294213bb8703e91",
-  "4ff70d94d996373d"
+  "4ff70d94d996373d",
+  "f0d87dddb4b19548",
+  "bd4b616778ed1c33",
+  "f524a1ff92c9167e",
+  "426a796929a5944b",
+  "13ffa9333a0dd835",
+  "615de75567f402fb",
+  "92b858878ebc2a51",
+  "15df3acaab8df19c",
+  "b5f88aff3fb005b7",
+  "84bc26429d139ebd",
+  "e5be95ba6697919b",
+  "7e505dc5bbbdefd9",
+  "76db32b297403791",
+  "98ad3eda5e7e5cd9",
+  "d1c2c44021bdbd9a",
+  "0d7a3580083e1abe",
+  "6506c1ae22191590",
+  "6185aff0a06bc34f",
+  "249fe5a482021b67",
+  "67cacc3609732e79",
+  "cd82a2d129449f57",
+  "140f255c15a13c2c",
+  "94de1fe627a0f643",
+  "27e9a27b137a500e",
+  "6f1582392ea23efb",
+  "d70bdf7bca443116",
+  "acb1fb9968fb1d1e"
  ]
 }
