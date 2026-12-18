@@ -279,66 +279,29 @@
    "ts": "2026-12-18T22:15:47.951965+00:00",
    "verdict": "mixed",
    "why": "Global markets watch Japanese interest rates because they influence worldwide borrowing costs and investor money movements."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmJLWEtmNUNiVnM0azJTTmtWY3Rac0NwNlk1WXhpOXBRaXgxSFVlLUFVdFNob3lKdlFwcEhmd0hBMnE1U2JZYXdrMkttUGRoby1BYktvRkRkY1BRS3p2aVJuUVhvRVExcExfWlprX1RXQ0dMYjlscHpXQnl2a21sYmd3dFA?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (bfsi.economictimes.indiatimes.com)",
+   "title": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 per cent to control rising prices.",
+   "ts": "2026-12-18T22:31:07.803133+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in the repo rate directly influence borrowing costs, economic growth, and inflation trends."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1M3MzBOMjZSRTVyWEhkQXJDcUp1NkxyTzZiamFibThUVDZ1ZE9PUHk4a0JORmdhcGNENnc2UUpOb1dZczVPZFc0ZWtHV1hZSlBmT1pJWEVwM0FqV2hlb1dnY0M0QXdNYmR1UnZlVzkxRDRQM3dia0s0NE1KWG43RFRXOWFiM01jWHpR?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Fortune)",
+   "title": "A large majority of top company leaders are worried about a potential economic slowdown next year.",
+   "ts": "2026-12-18T22:31:07.803133+00:00",
+   "verdict": "negative",
+   "why": "Markets watch business leader sentiment closely because caution at the top often leads to reduced corporate spending and slower economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e143a8a58f5a3041",
-   "impact": 5,
-   "line": "India's crude oil imports dropped by 16 percent to a three-month low.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGRGeHhWMVY2amNZY2Y3OXFRVlJQS0x0Y1haaU51TjlMY3hnZF9SU2E3NjV3MkVFdE9XTFhUMkZmMUM1aGg3Z3VJVmpLNVFZVE9mTWx1ZzQyX2hxVER5bEVzaEE1X0J0cENMRkVuYlR5Wi1lYUF6SFhrM1ZvUDN1aElIU3luRzhpc2Rnb3JtZFNHNzJyLUtNM2dMNE90Q3NtZ3FIak9HdDJvZVVO0gGyAUFVX3lxTE1DeUJIWmhrbHZpZU95UkF2NTF3bzFZYWJJOTlGR2wtNTlENjlpellpTkZRNzcwT0dmNjBLX0pSbGpCU29IOTZCVWs4X3RVNzJrVjJlLWhGdjgybHRtNTFmOG9yY05zT2o2Q1R1VzNPeUhOTTdaelFnaUxsOGg0RU1aMENwTnQwNTNWMF9KRFJGbGswelV2cUowRlFMVHF0TUFlM2w2X2gxQjVPTTdCQ0xUWlE?oc=5",
-   "norm": "india s crude oil imports slump 16 to three month low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude import volumes affect domestic refiners and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "title": "India's Crude Oil Imports Slump 16% to Three-Month Low - Crude Oil Prices Today | OilPrice.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "398201a0f0a76a0d",
-   "impact": 5,
-   "line": "Crude oil prices bounced up from four-month lows because of worsening tanker attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkU5Ykxta3pObnhlRzIwTkp6VjV5Qi1uRGJSTmRnVF8yWEIxbDBLNkxRQ0pHRTRHR3JCRUNMYmc3MDZQY1RHOVIxWWdYd0didGZDSTVQRkV2cmpCUWpYQnhnWk9KTTJrYUliZ1VrSGR4OVAwZzE2NDk0NGU4OXVOV2pLS0VHOFZDUWhsMmI3Q21GR0h3R3dxMkZsRVZCeWFCVlg3Skk3N1BDUzRCNTZEQ3ZXZDVlYV9EZXN4ZkVBZ1RFeDNWeTVEMGo3UlN2emliRVNLeWRiMDY?oc=5",
-   "norm": "crude oil bounces off four month lows on escalating middle east tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can slow down vehicle demand and raise operating expenses.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Crude oil bounces off four-month lows on escalating Middle East tanker attacks - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:30:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10743,6 +10706,62 @@
    "ts": "2026-12-18T16:46:35+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "bd3698a53e5302f3",
+   "impact": 8,
+   "line": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 per cent to control rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmJLWEtmNUNiVnM0azJTTmtWY3Rac0NwNlk1WXhpOXBRaXgxSFVlLUFVdFNob3lKdlFwcEhmd0hBMnE1U2JZYXdrMkttUGRoby1BYktvRkRkY1BRS3p2aVJuUVhvRVExcExfWlprX1RXQ0dMYjlscHpXQnl2a21sYmd3dFA?oc=5",
+   "norm": "rbi repo rate hike december 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates can increase borrowing costs and impact loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher loan rates typically slow down home buying and real estate sales.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "More expensive vehicle loans can reduce consumer demand for cars.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "bfsi.economictimes.indiatimes.com"
+   ],
+   "title": "rbi repo rate hike december 2026 - bfsi.economictimes.indiatimes.com",
+   "topic": "RBI repo rate",
+   "ts": "2026-12-18T21:14:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2ecfa2d59b054076",
+   "impact": 5,
+   "line": "A large majority of top company leaders are worried about a potential economic slowdown next year.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1M3MzBOMjZSRTVyWEhkQXJDcUp1NkxyTzZiamFibThUVDZ1ZE9PUHk4a0JORmdhcGNENnc2UUpOb1dZczVPZFc0ZWtHV1hZSlBmT1pJWEVwM0FqV2hlb1dnY0M0QXdNYmR1UnZlVzkxRDRQM3dia0s0NE1KWG43RFRXOWFiM01jWHpR?oc=5",
+   "norm": "behind closed doors 70 of top ceos and leaders are worried about a recession next year they re looking at the data",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Fortune"
+   ],
+   "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They're looking at the data - Fortune",
+   "topic": "CEO recession fears",
+   "ts": "2026-12-18T17:22:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11216,13 +11235,6 @@
   }
  ],
  "seen": [
-  "3532f224a1744a96",
-  "f454b5695a348bd3",
-  "e092c25c5e430fc8",
-  "ceb1ab532af07a75",
-  "382a3e8d929b40bc",
-  "39bcd3edf2cae99f",
-  "096e8aad03953784",
   "3adf0ce91f408bdf",
   "a7275865f24bbb9b",
   "c95497fe8c4725d5",
@@ -15215,6 +15227,13 @@
   "3ac3981471c3a201",
   "3ba5805ba292b093",
   "4a708511b66eed2a",
-  "d07174d5ea120071"
+  "d07174d5ea120071",
+  "10dee7a8e65441d9",
+  "bd3698a53e5302f3",
+  "7664ba0b28a06de3",
+  "b1f64d89b39642a6",
+  "2ecfa2d59b054076",
+  "3f2aaeefc8bf4791",
+  "3a3b75193179f6da"
  ]
 }
