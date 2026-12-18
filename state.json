@@ -144,90 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "inflation_growth",
-   "id": "1e9852b130b81e17",
-   "impact": 6,
-   "line": "Consumer price inflation has crossed the Reserve Bank of India's upper tolerance limit of six percent.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXdNUm9vZV9tWjVzUUZzT2ltWE84SjlTYlJaT0R1UzFrdC1EZXNmZlBPZ3hkTXNBcVFFeU9RZ25SNHF6OWRTYUowWFVEZzc4N2NSRmpUdW5WTEJvd2VWdXowXzNCZXFpUV9USlA1X2E1RFVyQVNIdXBwd3B2RHFsazlaU2ZhZGI5cF9uLUFWZWVxNnp4LUhzQVhhdXhDYnZnaDFoWnJlc2hXc2VJalMxa1EzMjhWRlpUeGhKYmQ5MHBCRDQ0a1d5djVnU1lrc0xsajB6b0MzRFbSAdgBQVVfeXFMUC13TVJvb2VfbVo1c1FGc09pbVhPOEo5U2JSWk9EdVMxa3QtRGVzZmZQT2d4ZE1zQXFRRXlPUWduUjRxejlkU2FKMFhVRGc3ODdjUkZqVHVuVkxCb3dlVnV6MF8zQmVxaVFfVEpQNV9hNURVckFTSHVwcHdwdkRxbGs5WlNmYWRiOXBfbi1BVmVlcTZ6eC1Ic0FYYXV4Q2J2Z2gxaFpyZXNoV3NlSWpTMWtRMzI4VkZaVHhoSmJkOTBwQkQ0NGtXeXY1Z1NZa3NMbGowem9DM0RW?oc=5",
-   "norm": "cpi inflation above rbi s 6 limit will mpc hike repo rate again or pause in february",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher inflation and potential rate hikes can raise borrowing costs and impact loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans expensive, which can reduce property purchases.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "News18"
-   ],
-   "title": "CPI Inflation Above RBI's 6% Limit: Will MPC Hike Repo Rate Again Or Pause In February? - News18",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-16T06:29:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "72fb53d77e2f8c4c",
-   "impact": 6,
-   "line": "The Indian stock market indices Sensex and Nifty 50 experienced a volatile rollercoaster ride throughout 2026.",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVU1yN3lxU0pVLV84d1ZhdEhreWV5ZmExLVJTZzZHQVNidjlNMVJVdy10c3FnZ1dETWJDR1J3a2hiaUtqSE1ReFIwRGM5X1NXcW9lRTE1QmJUR29MOW1iaHZ2c3VpQ0s0ZTg2a042OTlqa2oybXYxc1ljMEpTX2lYV2xrWUFJMVZCOUFnQnpqeFZDRDhkRlJEVVU1WFVtdWRhaXpYRFU5T0NnOGs3MEsyR3dNQVpJenItaGlRVWZNZDBkSi1xNlNJeFZhZ1FYMUpXemw0TXJVYlNxQzNPVmE1OElnMEtlM1lsUEdmdzdXVEtqMGpwOWtYYXBUSUFFV2VGZVdjXzVfUHR3enlsTS13OU03dmNkdzE0Tmc?oc=5",
-   "norm": "sensex nifty50 see rollercoaster ride in 2026 from middle east war to rising crude oil prices key factors that shaped stock market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Rising crude oil prices directly impact energy companies and overall market costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Upstox",
-    "Dailyhunt"
-   ],
-   "title": "SENSEX, NIFTY50 see rollercoaster ride in 2026: From Middle East war to rising crude oil prices; key factors that shaped stock market - Upstox",
-   "topic": "market yearly review",
-   "ts": "2026-12-16T06:38:40+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5f538855e70b8a71",
-   "impact": 3,
-   "line": "Nigeria has successfully met its OPEC crude oil production limit for the seventh consecutive month.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYTU2WkpsVk5MSVJ0TjRRRUhqMGxJODhVdm43ZnRrSF9weWxmRnhnWlFtWWN2cUF6b2UwM2xxeDJSd1E3eElwLXViTWVzY0QwMF9UeXhveVdCOXFTcXJGdnpIeWg4YmlaMWU1UlJNSkVaS3A4c09WVFV5aFVCelNrMzhDMWpiV0tCYzhKZE1mdUZ3OGlxeXVBYUdOU3FpbG1sOFVQcC1qSV90RFhWTTQxS0MwSjJucU9WX1lLemhYd2h2M3lMSWJGUnBNUl9TZTJa?oc=5",
-   "norm": "nigeria meets opec crude oil quota for seventh straight month 8 outlets compared",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Steady global crude production supports stability in the oil and energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsCord"
-   ],
-   "title": "Nigeria Meets OPEC Crude Oil Quota For Seventh Straight Month: 8 outlets compared - NewsCord",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T06:24:54+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "corporate",
    "id": "5182d8f9fbcaed17",
    "impact": 5,
@@ -10449,6 +10365,84 @@
    "ts": "2026-12-18T10:33:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2f67305d9cefb016",
+   "impact": 3,
+   "line": "Indian stock benchmarks Sensex and Nifty moved up, supported by state-owned banks and foreign institutional investors.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanlJY21ySkhwUzhZMkI4UmRPM1BfaFRWamd5dEVKbzRWT2p5WkJjRU9KOW14ZTFRSU5FTk9keFVxU242VHZmRjgzdW0wbml3Mnd0ZUJfZWNHNE1XUEVsdkk1Nzl5eld4SVJxaGFTc1oyRDhMM1ZNcXN2WVhscER6dVpYRmtSZTdGVkJnWWhYeVF1ODlqcjZkaE5YNWlOQ2pwR2Nmd01wbDjSAa4BQVVfeXFMUHRYRDM3NjJXejJ3dy1zVE9RbjVfNTZBcDlnTVcwQnZaNWlCTlJ4dlo4b2p5UlZjWElwcWJWWm94NG9wa1lOUE9FYl9jMmcwTTZhZVV6N2VnTzlqYkQyM2JaR3R6Y3hYZWhhWXppbGhUdEhsYzMwcW9wSDZFSjQ5RnlKUG5oVXpoeW1BMV8tbGxUWEZyX2tQUjhTWGJwVEVycUMwblpfanpiMTNqOU1n?oc=5",
+   "norm": "indian markets rise sensex nifty up on psu banks fiis",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Explicitly cited alongside foreign investors for driving market gains",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs - Rediff Money",
+   "topic": "Stock Market Movement",
+   "ts": "2026-12-18T10:51:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "675f88aaf0012885",
+   "impact": 3,
+   "line": "India widened its crude oil purchases to 41 countries in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkljTU9yOEEwZnlGV3pHU2RQQ2dLQ2NFS1dSbDRIemx1RTVVTC1XS0JBVjV1MEE0QnZvY0NJaVhNLWhTQ2hQWHhrTnlRZXNwdV95aFhjd1B4enFHamdPMW9xdmFmMVpwM2VIZElLc3dSU0VDSFo1VGYyZGQwSTBpSlE3a2w1WkZMUVpIUlJybE1YRVFuS3N4dHVwMllFczVNWVBhc2tIUQ?oc=5",
+   "norm": "india expands crude oil imports across 41 countries in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Broader crude sourcing gives refiners more supply options, but details are missing",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "India expands crude oil imports across 41 countries in 2026 - NewsBytes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T10:41:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "1bec63386943447f",
+   "impact": 4,
+   "line": "Gold prices are heading for a second straight weekly drop as expectations grow that the US Federal Reserve will raise interest rates further.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5",
+   "norm": "gold prices head for second weekly decline as expectations of further federal reserve rate increases strengthen",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling gold prices dampen sentiment for precious metals traders and companies.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen - Yahoo Finance",
+   "topic": "Gold price decline",
+   "ts": "2026-12-18T10:03:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10456,7 +10450,7 @@
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T08:45:49.282201+00:00",
- "last_risk_check": "2026-12-18T09:45:52.474368+00:00",
+ "last_risk_check": "2026-12-18T11:01:18.963800+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "01ea4a097c9a7ad7": 2,
@@ -10464,7 +10458,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "40cc8096c352a3f6": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10481,7 +10474,6 @@
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "ef88a214d797c28a": 3,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -10893,31 +10885,13 @@
   {
    "score": 37,
    "ts": "2026-12-18T10:45:48.070110+00:00"
+  },
+  {
+   "score": 37,
+   "ts": "2026-12-18T11:01:18.963800+00:00"
   }
  ],
  "seen": [
-  "cc9a10c5f5af2f61",
-  "3a01eb277681cbad",
-  "91b400c7cc4ca675",
-  "cc9c73b6f8b87adc",
-  "a8f4ca58f19ebf36",
-  "b5b5e6efdd9c338d",
-  "364c8d6ba11fbb70",
-  "16ba88d3f91f0616",
-  "95e07dc98758fb53",
-  "343000272f1a665e",
-  "ef04b96aeb234d5f",
-  "91aa43064c607ccf",
-  "e05dcf5db09591d0",
-  "1d6bc9257fe91ff0",
-  "26237fae4ec94433",
-  "b16fe3266c9d91c8",
-  "bd41b86dc3ce3291",
-  "9250509eb3177240",
-  "eebe46e454ddc569",
-  "6da9de729be7bbb0",
-  "2463f5aece03a071",
-  "50493af3ec431043",
   "2fc0b3f098a1e2b6",
   "ff744e4649c2ad35",
   "a0ec82ef98735aa8",
@@ -14895,6 +14869,28 @@
   "244e440b9f7dd168",
   "20212344d23503ed",
   "4c10d2ce93f12562",
-  "df54011bfc3a406a"
+  "df54011bfc3a406a",
+  "ca1c48997d81265c",
+  "a3fdd2fe15bc47c2",
+  "43d62f8f24c1efac",
+  "e95867976d8557bd",
+  "e71e2491c03be64d",
+  "6708aa73cc65c4e2",
+  "c739108c5a06448c",
+  "32a180e3a2524224",
+  "63503ad0669176b5",
+  "ef8cec357e7c0d20",
+  "e3206013b3c36a31",
+  "deb736bae6b16e3b",
+  "4cfd51f51022b4e8",
+  "8fc0d99f606f2e96",
+  "19abfbd3b7eddf8a",
+  "89ff62be2f4262bd",
+  "41bd9e872b6b2135",
+  "ef88a214d797c28a",
+  "2f67305d9cefb016",
+  "40cc8096c352a3f6",
+  "675f88aaf0012885",
+  "1bec63386943447f"
  ]
 }
