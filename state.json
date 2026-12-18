@@ -159,123 +159,29 @@
    "ts": "2026-12-18T11:16:03.393769+00:00",
    "verdict": "positive",
    "why": "Markets care because buying from overseas investors and strong interest in government banks and healthcare shows confidence in the Indian stock exchange."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India released its weekly statistical supplement detailing foreign exchange reserves, bank credit, and money supply.",
+   "ts": "2026-12-18T11:31:02.758448+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and analysts monitor these weekly statistics closely to gauge banking sector health, credit growth trends, and overall liquidity conditions in the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVU02dXNrYVotZHpka3V1Y0daaG8zWENwXzFiX2FRdlJZLXQzb202MFJGaWUtcC1oRFhmNGNjbXJvV0NNbEJEV1A1RjJkRU11UXlIdS1TYWhvN25BUVFHRTVlblRIMHZhRExfREFqa3VseG9CMzFGWXNHOUhYbXpCSFJMUTRJUm9LZTRnWUtsS1UxbFphVjRlQXkzc0xQTW1ZLWZiM0dKUWhacGVQRjZ1Y3oydmY0MmtiS1NsdXJYV0dyMjBzbngwWThvRVd4ZTdiWEhWZ1BWcHZsYTV6dE42UHNhcng4T0xHbm1Gd1dPOWVobThKc2tUR0VR0gH6AUFVX3lxTE9VTTZ1c2thWi1kemRrdXVjR1pobzNYQ3BfMWJfYVF2UlktdDNvbTYwUkZpZS1wLWhEWGY0Y2Ntcm9XQ01sQkRXUDVGMmRFTXVReUh1LVNhaG83bkFRUUdFNWVuVEgwdmFETF9EQWprdWx4b0IzMUZZc0c5SFhtekJIUkxRNElSb0tlNGdZS2xLVTFsWmFWNGVBeTNzTFBNbVktZmIzR0pRaFpwZVBGNnVjejJ2ZjQya2JLU2x1clhXR3IyMHNueDBZOG9FV3hlN2JYSFZnUFZwdmxhNXp0TjZQc2FyeDhPTEdubUZ3V085ZWhtOEpza1RHRVE?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Commerce Minister Piyush Goyal stated that India's tariff rates will remain lower than competitors during US trade deals.",
+   "ts": "2026-12-18T11:31:02.758448+00:00",
+   "verdict": "positive",
+   "why": "Markets care because favorable trade terms and lower tariffs can boost exports, supporting Indian companies that sell goods to the United States."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "994fd955c0d3aae6",
-   "impact": 5,
-   "line": "Crude oil prices hit a four-month low, raising questions about petrol prices and inflation in India.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbVdLMG1scnhNYXEtSFhKM0c3SzFkdi1TaUQ3OFBqUzlRQklxTzhud1c3SF9pUlR2Rl80VVZUb29qYll4U0tPVl80QVYyWU1PLTU1NWxDbi10UE1UNzdLMEx5cWptQXEzMzFPcTRBTDJGRWs4emR1MVgxTHRWMnBXVkY3QjZLSGJzOE9tTjlMU3RsUnptSEk0cnJsTTdqLWhqWmNwUnRPUlBSRzRiLTdYUExtckw3Mi1UcjN2dE5wUl9mWVpoTHYzWXE2Mko4Z3fSAdYBQVVfeXFMTUQ5SDBiLVZSVGNndWlzTEx2WWxDdlJHU2I5cmRYUzRPT01pZzhjc3FpbFBEMnNCTHdNYlpaUzBJRXpjMkM1dlBqeEF2T2tGLUZXNGQ5NFpTOTBfRWJGbTFVN2syc3gzMDFQYVk1TTAxdDJlYVRPTERmeC1HamY5SmlwUUNTWTdTNTBiSkM3ZHo0dmpBUHVfMmRNMFIwOUdHc2k0RC1iMTk2ZXJrT1o4X0N4eWxEZkpnQkhGX0UxUWprNnRNZmQ5cENyRDhJaTY4dFFlckZuZw?oc=5",
-   "norm": "crude oil hits 4 month low what it means for petrol prices and inflation in india",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil-producing companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can boost vehicle demand and benefit transport companies.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "Crude oil hits 4-month low: What it means for petrol prices and inflation in India - The Financial Express",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T07:06:29+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9c5dcbc5a5a978cc",
-   "impact": 3,
-   "line": "Gold and silver prices fell on the Multi Commodity Exchange, while crude oil and copper saw gains.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWU9kbXhudVVUenlWcWdTWmJLaHFmTWF6MW44clBmNmFRd2l0ZFlzbXNCZzNTTDQyZzVUOXFWS3FqUjBMOC0zSHNaejY1UTdramFpVHp0MHlTSlF0ZzRUZ3RjRS1yZXY2UzFRUnZLSC03YVRsdWNCMVhtS002dTV0aHFlRHZ6OGhvMXNtdw?oc=5",
-   "norm": "gold falls 0 65 silver drops 1 10 on mcx crude oil and copper gain",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices gained on the exchange.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Gold and silver fell, while copper gained.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Gold Falls 0.65%, Silver Drops 1.10% on MCX; Crude Oil and Copper Gain - Hindusthan Samachar English",
-   "topic": "Commodity market prices",
-   "ts": "2026-12-16T06:44:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "ae1baf3f16fc11ac",
-   "impact": 4,
-   "line": "The medical technology industry is asking for tax exemptions on imports under a trade deal between India and the US.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dhQnlyRzBtR09fRnQ5TDFHTjBOT2pOam9uRnVVS2RWWnBWek9nTlNrYWc5RUxKblp0TlFqcGNtMXdBWUU2NmtkbG9wNFc5LWhWZDJQTEFvT01TT1Nsa2xtMm8tN1lmYnMtRnZwYTJ6dnYwNi1nVEszRk1LRmxjU1c0ektCdFlETURtdUUyODRqa2JYTDVCLS1hMXR4aWlkQVZ3bi11WjhSdnhWWmFMZWJxSGtXTTNVNk41bnVrd29ySnZJS29ack0xb9IB0AFBVV95cUxQM2JzNkVCdWxqUjlHd0hnQjRQeC1YRGtobWRiMDJrWFU0ZldxNV9DeVpJbGVrNldLZHgwQVVnd0g0ZXdQNnY1ek9uVWFBa1FJQUtMNkk1Zk1pbHhhd0dtTDJvRlByWDhDRkpJdk51dHRLWlROazJpY2pzcTNFWTBRWkZCX3FkcGF3VDZTcmtlemttMkRpY0JjV2NKejF6di02bDZPOTNJaEhfTFJYQ1lSaUFtRk5VSmhzanBFYWZvRlZSVlRuVmlxR3NiYy0xZDdS?oc=5",
-   "norm": "medtech industry seeks tariff exemption under india us trade deal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Medical technology and healthcare sectors are linked to trade policy changes.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "ET HealthWorld"
-   ],
-   "title": "Medtech industry seeks tariff exemption under India-US trade deal - ET HealthWorld",
-   "topic": "Medtech tariff exemption",
-   "ts": "2026-12-16T02:19:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "fab133ffdc44604c",
-   "impact": 6,
-   "line": "India and the US have reached a trade deal involving a 17 percent tariff and relief for billions in exports.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWpITnMtVUgwaWJCbTFLeUYtQW9CTG43X1FVb2pMR0ZFWl9yRlJpSl9NWWQxZDhISVBZRWk2cWNHVWRnYmJicU5wY2FiSnU2M0UxQV9jclB2eEpVUURNaGVUNnI2Q2d0RDdQZ1lZMWtwOEVoeTEzYzQ3VnFSRmU1cUJleGR1ekREclcxaExZeFozY3E3bGNIc3puYkg2WUg5NGVkNkwzck1qUlNDYUlpdnJ3WEhHMFJiWUpsdElfcVlMMjRmUkE1Q9IBzgFBVV95cUxPbldONlQtVzZRYzFfSWpZcVdRY0ZzTXkxemRHRV9UY2hlbnl0RUdWbmRrdDZ0RTAza2VpTVB2c21jTUF3TWlTX204ZEkyUzVycE1LLU1sZG5ac2F2UUo4bk00V215dzI5VWF4SUxhazAzWlpWMzg3S1Fsd3NmNTZ6dWpkQmdCTFdpNzRnNnpWNk52XzZ4Q1NUcmNFcGpwRGo3OWQzVTlSQ29tek9sMXRHTGJ3c3l2czdfNkU4Y1UxdmhhVEZ1MkwweEF0bE1Vdw?oc=5",
-   "norm": "india us trade deal 17 tariff relief for 16 billion in exports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Improved trade relations and export relief can benefit companies doing business with the US.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "India-US trade deal | 17% tariff, relief for $16 billion in exports - Business Standard",
-   "topic": "India US trade",
-   "ts": "2026-12-16T06:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10468,19 +10374,119 @@
    "ts": "2026-12-18T09:38:14+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ba00289ccf26b477",
+   "impact": 5,
+   "line": "The Reserve Bank of India released its weekly statistical supplement detailing foreign exchange reserves, bank credit, and money supply.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+   "norm": "reserve bank of india bulletin weekly statistical supplement extract",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady growth in both aggregate deposits and bank credit supports banking operations.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "topic": "RBI weekly statistics",
+   "ts": "2026-12-18T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e0e5d238a4ed35b8",
+   "impact": 5,
+   "line": "Commerce Minister Piyush Goyal stated that India's tariff rates will remain lower than competitors during US trade deals.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVU02dXNrYVotZHpka3V1Y0daaG8zWENwXzFiX2FRdlJZLXQzb202MFJGaWUtcC1oRFhmNGNjbXJvV0NNbEJEV1A1RjJkRU11UXlIdS1TYWhvN25BUVFHRTVlblRIMHZhRExfREFqa3VseG9CMzFGWXNHOUhYbXpCSFJMUTRJUm9LZTRnWUtsS1UxbFphVjRlQXkzc0xQTW1ZLWZiM0dKUWhacGVQRjZ1Y3oydmY0MmtiS1NsdXJYV0dyMjBzbngwWThvRVd4ZTdiWEhWZ1BWcHZsYTV6dE42UHNhcng4T0xHbm1Gd1dPOWVobThKc2tUR0VR0gH6AUFVX3lxTE9VTTZ1c2thWi1kemRrdXVjR1pobzNYQ3BfMWJfYVF2UlktdDNvbTYwUkZpZS1wLWhEWGY0Y2Ntcm9XQ01sQkRXUDVGMmRFTXVReUh1LVNhaG83bkFRUUdFNWVuVEgwdmFETF9EQWprdWx4b0IzMUZZc0c5SFhtekJIUkxRNElSb0tlNGdZS2xLVTFsWmFWNGVBeTNzTFBNbVktZmIzR0pRaFpwZVBGNnVjejJ2ZjQya2JLU2x1clhXR3IyMHNueDBZOG9FV3hlN2JYSFZnUFZwdmxhNXp0TjZQc2FyeDhPTEdubUZ3V085ZWhtOEpza1RHRVE?oc=5",
+   "norm": "india s tariff rates will be lower than competitors at all times says piyush goyal on us trade deal",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower tariffs and better trade terms can boost manufacturing and export activity.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "India's tariff rates will be lower than competitors at all times, says Piyush Goyal on US trade deal - Moneycontrol.com",
+   "topic": "US trade deal",
+   "ts": "2026-12-18T11:20:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2df71375c2fb711c",
+   "impact": 4,
+   "line": "Indian stock markets edged slightly higher, supported by state-run banks, healthcare stocks, and foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkotamF0NjQzZ25tSm1hY3ByaFFQSHBFeGxId2ZteGVRbUhmeEhucFF5OXgwRzFDQ0s2cHByM0ROVGRLNkZSUWpHT29RUlE1ZU1EZEl4MFp4SDh1VXRoT2xTckQ3OW5hOExmbWI1Rk92S0lJVW4zeGlwc1FsZ0VQY204OFRjU2M5aEVwX1AwdTBxOEtMc3ZsTk91a3lvRVdVUEhsYWdmWWxsenJ0RzRhVk56NNIBuAFBVV95cUxPNGZFc1NQT1dvVTJ1WHRXOVFMSWk1cEplQmpEUDJXSU1KcU56U29VUXpWN1JwTm9lekZ2RjBueWdaQXUtNTY4d3lNc3M1cldNNjVBOUJjc2RLbE5mTURSUkc3R1UwNnczSWF3Z29WZjVrdnpBLVhpZjFNYTZFUTFJU1VFUU85Q0NWVmlPb1Q0TG41azZKMFZic01DTlFTS2llcm5ZUTVLeC1UTFNiLVItMHg2eUJ6aHlv?oc=5",
+   "norm": "indian stock markets edge higher on psu banks healthcare fiis",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Mentioned as driving the market higher.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Healthcare sector supported the market edge.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs - Rediff Money",
+   "topic": "Indian stock markets",
+   "ts": "2026-12-18T11:21:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7e60dc45a57bf4bb",
+   "impact": 3,
+   "line": "Brent crude oil prices are facing a strong resistance level during their recovery.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1VrZDJaaTlaUGphYmhZRnVHc1dSQWhOUWphWFdLSDJ4MXJyMnRzV0JJVHB4M2ZsVkVfOGQwWE83R0xnRGE5Zi11NTdsMWhleTJSMHc0LVhFbTBTWmluMW5wb0lYcXcxY3A0b3RtcHlJaEMtZUwwLTk5M2lnR1Q4ZzdQNXRvdDN6N215MlJiZnRqYmdib2dqUm1lQQ?oc=5",
+   "norm": "brent recovery faces key resistance societe generale",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Brent: Recovery faces key resistance - Societe Generale - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T11:22:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T08:45:49.282201+00:00",
@@ -10499,6 +10505,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "83fe268704b76ed7": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10507,6 +10514,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
+  "e59a65624c358ec0": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
@@ -10926,33 +10934,6 @@
   }
  ],
  "seen": [
-  "5313de332afa571a",
-  "439df9806ce69d77",
-  "5ad0c35bab533a08",
-  "570da9749474f9bc",
-  "e84ecea98dec9f58",
-  "0e266f96469b13f3",
-  "a88497c6f48e28b4",
-  "bf8b9525dd170088",
-  "f40153f8ba3cfa72",
-  "7ecc19428e9c44ab",
-  "925f45ced9a25fbc",
-  "f67ef516327947ab",
-  "1fbebee033331aa8",
-  "3d3fc315a9a1f46a",
-  "0d899f612fef1aa0",
-  "e32fd45bf99159c1",
-  "662e15ee297d8d0e",
-  "0995cc998521aa8d",
-  "b88c37c92bb6254d",
-  "b69b7b8ff65baa6e",
-  "c02300712e5280e4",
-  "3a6b3cbc9be9528e",
-  "ad48302a13e0a857",
-  "6ea1322693d952be",
-  "267f3cf66eea0604",
-  "853864a23cd41604",
-  "68578f81776916f0",
   "d99c5420b0e57a97",
   "948d39dd2c4b9eac",
   "97af351f9f6b9643",
@@ -14925,6 +14906,33 @@
   "7dcbc9a1d20edf0a",
   "3dc7ec684f987737",
   "a46ab68ed0a042ef",
-  "f323ba11a83be972"
+  "f323ba11a83be972",
+  "330c91c9a00aec0c",
+  "e35a6e73b5308c0a",
+  "1e494d4a12d58725",
+  "3f7cf2c875f84521",
+  "36e87bf96c027c9e",
+  "0814c1b722ba980e",
+  "fad5e01cde69e75a",
+  "b7bb49c5af03a07d",
+  "e91f1da41cf12a1f",
+  "cbe5e5582b1da031",
+  "4b163b2b19227088",
+  "bbe3634e18a25a3a",
+  "6e28d49472d100a9",
+  "3374cbaada127239",
+  "e0c0c02916b25fc8",
+  "38497f39e9f0aa10",
+  "7464f28123b85b31",
+  "48f0ae3bab42d45f",
+  "e9cdcb4e9eb43a7b",
+  "60250783b4dd4bf6",
+  "adf288eb01de2a03",
+  "41ddf22306edbf58",
+  "0fabc72ae519748e",
+  "ba00289ccf26b477",
+  "e0e5d238a4ed35b8",
+  "2df71375c2fb711c",
+  "7e60dc45a57bf4bb"
  ]
 }
