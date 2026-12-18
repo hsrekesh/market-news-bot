@@ -19,35 +19,19 @@
    "ts": "2026-12-18T18:01:22.810151+00:00",
    "verdict": "negative",
    "why": "Higher global crude prices increase import costs for countries like India, raising inflation risks and pressuring the currency."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTNSdXFFcjVpWnhEMWxXdFg4X05WbHNFLXl1UUxleGo5VklhQTZmM0ppVy1oVEZYWnZlU1gtQ3JPS2drd194NDhqLWc3RDBQNExyblhDTERnQVozcUU5bDNSNS1veEhvQTlIUjc0MnZRZ0VGN1h2YmtCSXRhNVgzZW5UVGhuRThyNkZDLXpIS2tYMzFGeG1WM1o1WXBQMmhxajFyOV9aU3dZeFBYeFNZNWJYUWliLWtmVG5sN21kX19TUGNuMGdmZnZqelNTSVpNTDU00gHYAUFVX3lxTE9rclZEWHYxVENhVEt5TVg3cXFuWFdQY3lqbUZfQjZTS2FOdVp3WnlPTjNOTk0wSVgxUjg0d294bEVXTlV0TVUzZWFyb1FWTkNnYjRDUlNGZDJydnlPNm9mRkdub3VtM2hSNzZMNGNsWld2VHh4c2FzVVNjblIwODVCSmk1NmNNY01Ea2F5dFFHLU9QTTJGbHFkdEg2Z1hfbFBIX2NmeUpRWlpiWmFLMHJpUmFlTmdOZV9IN0d5cFFKOHpZUmFtbmNnVER2VWwtYkUxbUVzMzZyMg?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (Telegraph India)",
+   "title": "The Reserve Bank of India raised interest rates by a large margin to control rising prices.",
+   "ts": "2026-12-18T19:01:36.187467+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for businesses and consumers, slowing down economic activity."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0c7dc6d7f2c90989",
-   "impact": 3,
-   "line": "A forecasted oil surplus for 2027 raises questions about how oil-linked liquefied natural gas sales will be affected.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORWxJa0NiMEtUZG01QWdKN0pLOF81ejVpVkZ0U2xmemh4S011bkN4UUtTWWRGSXdxS3psQVVSOG5NYUpTRnZsMGFDV0lWcVM4dExZc2Y3a3lWdmxVUUxhWlhsdFRLRUhOSl9ONmJfYjlBQlBHU1laZzNxeFU1ckdsZGp4eXdxeklNb0ZKZ1NrUDJrdEduZ3B2VGVsLTBWVTFIaVhwT2tidmQ2OGFGOHh2YTM0NUpYR3hYRF9vdWk3OVVzN09oMHltUmdEOHRLaVBEZGtVS0pZcFdLRi1VX2NZ?oc=5",
-   "norm": "brent crude and woodside energy asx wds how does a forecast 2027 oil surplus feed into oil linked lng sales",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Forecasted oil surplus and its impact on oil-linked gas sales affects energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "Brent Crude and Woodside Energy (ASX:WDS): How Does a Forecast 2027 Oil Surplus Feed Into Oil-Linked LNG Sales? - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T07:19:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10267,7 +10251,8 @@
    "sentiment": -2,
    "sources": [
     "LinkedIn",
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "RBI MPC minutes: Inflation yet to peak, may moderate only from January-February 2027, says Poonam Gupta- Moneycontrol.com - LinkedIn",
    "topic": "RBI inflation outlook",
@@ -10420,10 +10405,51 @@
    "ts": "2026-12-18T17:56:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "77e947f7bca8775f",
+   "impact": 7,
+   "line": "The Reserve Bank of India raised interest rates by a large margin to control rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTNSdXFFcjVpWnhEMWxXdFg4X05WbHNFLXl1UUxleGo5VklhQTZmM0ppVy1oVEZYWnZlU1gtQ3JPS2drd194NDhqLWc3RDBQNExyblhDTERnQVozcUU5bDNSNS1veEhvQTlIUjc0MnZRZ0VGN1h2YmtCSXRhNVgzZW5UVGhuRThyNkZDLXpIS2tYMzFGeG1WM1o1WXBQMmhxajFyOV9aU3dZeFBYeFNZNWJYUWliLWtmVG5sN21kX19TUGNuMGdmZnZqelNTSVpNTDU00gHYAUFVX3lxTE9rclZEWHYxVENhVEt5TVg3cXFuWFdQY3lqbUZfQjZTS2FOdVp3WnlPTjNOTk0wSVgxUjg0d294bEVXTlV0TVUzZWFyb1FWTkNnYjRDUlNGZDJydnlPNm9mRkdub3VtM2hSNzZMNGNsWld2VHh4c2FzVVNjblIwODVCSmk1NmNNY01Ea2F5dFFHLU9QTTJGbHFkdEg2Z1hfbFBIX2NmeUpRWlpiWmFLMHJpUmFlTmdOZV9IN0d5cFFKOHpZUmFtbmNnVER2VWwtYkUxbUVzMzZyMg?oc=5",
+   "norm": "rbi minutes show inflation concerns drove majority support for 50 bps rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher interest rates can support net interest margins.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan rates typically slow down property sales.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier vehicle loans can reduce consumer demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "RBI minutes show inflation concerns drove majority support for 50-bps rate hike - Telegraph India",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-18T16:00:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T15:01:21.865092+00:00",
@@ -10435,10 +10461,9 @@
   "19f5f102ecbaf4ab": 1,
   "1cb449feefc15ff2": 1,
   "1d4fb4ccd613357e": 1,
-  "281008749c556065": 1,
+  "281008749c556065": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
-  "459ff4add8d4ab04": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10446,7 +10471,6 @@
   "6f1709564fe3b6f5": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "77e947f7bca8775f": 2,
   "8770d6c3026de17f": 1,
   "8c92c08255756a45": 1,
   "9aba62657bac4ddf": 1,
@@ -10900,13 +10924,6 @@
   }
  ],
  "seen": [
-  "5021b4639aa161c3",
-  "ed6d372242d26986",
-  "5015988d21d10ee4",
-  "0a175314013ffa97",
-  "402b4ca47d5508bd",
-  "3acbc1e90fe49d1b",
-  "862d48523a6f6190",
   "5d27c85e7c4dc4c4",
   "a2e9b022626a6658",
   "ce32dcff28683e71",
@@ -14899,6 +14916,13 @@
   "e71965ad1e3c53d1",
   "3f08dfc1bd325411",
   "6fb6a898ae97e6d1",
-  "f700ac4ca00289b0"
+  "f700ac4ca00289b0",
+  "154cfe1127bd3f5b",
+  "459ff4add8d4ab04",
+  "d0658967fa9084f7",
+  "7dd025a70b64372e",
+  "40ff75ac6ed67dab",
+  "77e947f7bca8775f",
+  "6133ff358f3e8f57"
  ]
 }
