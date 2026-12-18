@@ -49,35 +49,19 @@
    "ts": "2026-12-18T04:01:25.225735+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks or disruptions involving multiple oil tankers threaten global energy supply routes, which can push crude oil prices higher."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON281MDlQdE9yMlROT1RpeDdzTkE5X3paSHFJNFJTN0J0ODA0U094b0pEMF9zNVdWQk1JN3YzNlhfNHlPcHpEZVZWNmRudXNyRk1tQXFoXzhyalVkWnZPeUZ1WTRjMVdOcHYwMkNRMmNFV1UxcFZJWEEwVGNXNV9SZzAtNUh1d1VLZUJuMXFPWVZaU0Ffc1ozLS1OdlpvbFg4UGo4WnVRYUZMNV9OSW5icktCOXNWeFFsbzRYLXg3RmRrWGtFampWc3FsWFZJQ2VSa25GWlpTQXlGX2Y3cjFvTUhLTUtyVGdibS1YMzln?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "IndiGo shares dropped 4% due to higher crude oil prices and news about the Adani Group entering the airline business.",
+   "ts": "2026-12-18T04:15:56.624995+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher fuel costs reduce airline profits, and new competition can put pressure on ticket prices and market share."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cf053d5d6986dd14",
-   "impact": 5,
-   "line": "US gasoline prices dropped to their lowest point since early March as crude oil prices fell sharply.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZThoVHVUOEZfYWFrWVg2ZVdILWRjNjUtOVI3cEh1QkplTWxFWUhFNEFpZ0FSNDVnbE5hSkRmb1NzYkc1bVk3LUFBcDhyT0c4TFllcVFnemlWc1VoU3ZLLVNLcFdwT1dwSXJiYzQ5UnVzdmVRUk1aTDctemxVWUpQZDBOdFhFYXNYeWItaFd1SzJfQ19Md3dDNTF4YzhkUXNCaC1HWXNZNFU4R2V5MlRMLS1lT3JNS2N4NEU3YmNoWElCYktrQjBYRzdZLUFtZw?oc=5",
-   "norm": "us gasoline prices fall to lowest since early march as crude oil slides 25 from late october",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October - Anadolu Ajansı",
-   "topic": "Crude oil slide",
-   "ts": "2026-12-15T17:36:51+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10357,6 +10341,32 @@
    "ts": "2026-12-18T02:06:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "ab3f179589718c61",
+   "impact": 5,
+   "line": "IndiGo shares dropped 4% due to higher crude oil prices and news about the Adani Group entering the airline business.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON281MDlQdE9yMlROT1RpeDdzTkE5X3paSHFJNFJTN0J0ODA0U094b0pEMF9zNVdWQk1JN3YzNlhfNHlPcHpEZVZWNmRudXNyRk1tQXFoXzhyalVkWnZPeUZ1WTRjMVdOcHYwMkNRMmNFV1UxcFZJWEEwVGNXNV9SZzAtNUh1d1VLZUJuMXFPWVZaU0Ffc1ozLS1OdlpvbFg4UGo4WnVRYUZMNV9OSW5icktCOXNWeFFsbzRYLXg3RmRrWGtFampWc3FsWFZJQ2VSa25GWlpTQXlGX2Y3cjFvTUhLTUtyVGdibS1YMzln?oc=5",
+   "norm": "indigo shares fall 4 as crude oil prices jump reports of adani group s airline plans add to focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and increased competitive pressure.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "IndiGo shares fall 4% as crude oil prices jump; reports of Adani Group's airline plans add to focus - Upstox",
+   "topic": "airline market competition",
+   "ts": "2026-12-18T04:05:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10381,6 +10391,7 @@
   "71f2ea525b22bebe": 1,
   "7ba8347621bd7b36": 1,
   "8770d6c3026de17f": 1,
+  "97f13b0134cd86fa": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10779,19 +10790,6 @@
   }
  ],
  "seen": [
-  "99f58b5bd1198e06",
-  "36f5ee99c349a3ad",
-  "70bace9796bc3668",
-  "fb7b088f9f4f53c7",
-  "f2c45c8d0ccefc92",
-  "f332ae973939f861",
-  "60c15645de624cac",
-  "61c89843faa982de",
-  "b66fe9e8d7e92568",
-  "fc12648d37019d11",
-  "812ebc95d72f76c4",
-  "10e99ec564de760f",
-  "c1a02c17fcc8076e",
   "bbb7caef0bc4c52b",
   "73176c8a29969dba",
   "fde416530ab89114",
@@ -14778,6 +14776,19 @@
   "5a18e0fa4f83aef9",
   "cdc2afce16481a42",
   "329b071b6f3fa105",
-  "24a08c819891d209"
+  "24a08c819891d209",
+  "d44bbc17c21fe2f7",
+  "1b2e5e649fc03900",
+  "0d9e1b3674135229",
+  "6b0dfc77bbd4d5ae",
+  "bd6a3b60fbcbdcd9",
+  "3fac0ec9856cc4ce",
+  "7b36c6abdcd7c8fd",
+  "4d8cf367d1ab6209",
+  "d38f5faff93ea664",
+  "5d3bae43670ed054",
+  "44d1eab3f966e18c",
+  "89c11bdd1e12ef03",
+  "ab3f179589718c61"
  ]
 }
