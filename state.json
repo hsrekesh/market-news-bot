@@ -4,32 +4,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "f19e54112a33f3e6",
-   "impact": 5,
-   "line": "US crude oil inventories unexpectedly fell by 2.1 million barrels.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5",
-   "norm": "u s crude oil inventories unexpectedly fall by 2 1 million barrels",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude inventories can influence global oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:38:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "d97b5f37f93e2620",
    "impact": 5,
    "line": "India's crude oil imports fell in November after refiners finished processing earlier shipments.",
@@ -10281,7 +10255,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "The Hindu"
+    "The Hindu",
+    "The Week"
    ],
    "title": "Two Indian companies, their three officials target U.S. Iran-related sanctions - The Hindu",
    "topic": "US Iran Sanctions",
@@ -10417,6 +10392,32 @@
    "ts": "2026-12-19T01:49:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "16991fbadbe8b977",
+   "impact": 3,
+   "line": "Nigeria's crude oil production fell to 1.542 million barrels per day in October, according to OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeks0cnFoMmQtNUdPQUZQSlBIM2xGaHZfUGpEMDVKQndaSV9LeFZvaXdrcDg4YXJpNUZ6NnFyR3VwS0ZVbzYzenN1WWtwNlBJUlYxQ3Q2NW00MHY5MXNERFlPbTJhYlF2MzdSMzNlV3B6Q2U5WnlhWnJyUlhaVDRTaktXc1VtX2pFQ3JLM28wUU1XczQ5VFZFVlRuQQ?oc=5",
+   "norm": "nigeria s crude oil production drops to 1 542m bpd in october opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Fluctuations in global crude oil production impact energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Realnews Magazine"
+   ],
+   "title": "Nigeria’s Crude Oil Production Drops to 1.542m bpd in October – OPEC - Realnews Magazine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T02:54:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10424,7 +10425,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T02:31:08.679921+00:00",
- "last_risk_check": "2026-12-19T01:45:57.774924+00:00",
+ "last_risk_check": "2026-12-19T03:01:20.895268+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10899,15 +10900,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T02:01:21.566836+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T03:01:20.895268+00:00"
   }
  ],
  "seen": [
-  "3f2f15fa0d34c167",
-  "da160f6dcd18a225",
-  "7c11abbabaaed81c",
-  "ea374afa36e5fc2a",
-  "17b81712e98e5e80",
-  "fa8b6be52c4b054b",
   "74da144061cf820d",
   "fd2381d7b3913c80",
   "6e99bf0413ad0106",
@@ -14901,6 +14900,12 @@
   "8f30a731e973a72b",
   "81d73360514ad629",
   "3ac3f3e52bca7e0a",
-  "b12a3872bc0c7766"
+  "b12a3872bc0c7766",
+  "fdcf42eff51310f9",
+  "d3f134d8f5eaa134",
+  "c15ebb4a0e83d5ab",
+  "ea9c5ab94a6cb803",
+  "16991fbadbe8b977",
+  "b9926cad59422bef"
  ]
 }
