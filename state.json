@@ -24,58 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "244053c1ae7f9cb5",
-   "impact": 5,
-   "line": "Indian companies Reliance and ONGC signed an agreement with Repsol for Venezuelan crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbUQ4Y3ozanpHa3NIQlJBYzNXaUNaTlBCM2V0bzRHSWxPckRZUVVjZFVobnhaaE9ydkgyZk0yekVkbF81Wi1lM2E5MWxiMHlyU0J3NnlKRTVrVDdfUFB4YVJ5R29PdUxVRDEyZHEwd0FXel9DSW5qdzMwdzE5TGJMdXpTT2o2Y3FHUmNnalZXVVQ2Z1c0STNMZ0VpeWxsaFIxUTFDN3F2aVpGVFVWSzdvQmF2dzdDME1WRFpIMjQzVzVXQ2JCdUVOZi1FOGR5ZFlCc2cxaFR5RWhTOEXSAeABQVVfeXFMTkRiOEV0R05Lbi1UTVJEckh2dThXcVlmaGxYWmRIdTV3S2NEdmdwQUVfRXpKQzdUTU45UFBYNkRXNm15T2F6YjV1b0ZVbExVNWJDcWhvN0p0TGpJeEhBeVZVZ2dQM29fMG01aFBaaWlvREdmaDR1cWRtR18yLUtUY2pUSTJoOWxWZ1M0RVo5eVFiYm9CT1NRQld0NWlXNUJucUZJUWtheEZMZThid01TNFAtcjJaeWROaDZKU1VFeGdFUXAxWDFSS0h0eHdVWWN2aHJndVlWU2FUX0U5MzR2WHA?oc=5",
-   "norm": "reliance ongc repsol ink pact for venezuelan crude oil",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Securing new crude oil sources benefits energy and refining companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Reliance, ONGC & Repsol ink pact for Venezuelan crude oil - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T02:47:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "014ee7a7f1e2a670",
-   "impact": 5,
-   "line": "Global oil demand is expected to strengthen in early 2027 as refinery activity recovers.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMWJvZG1LdnpGNTRubDFiUHZyb1ZaZ3otNW9ybm0wakZYOHZlcFVobXFJbkoyS3owdUxNTXhqTWFIX2VnczNVNVlETU9zMWw4V3JMUlN6NGRnek5sZVZtb0dobndiNTRmbW9Ya3VYNU5YQ2RnS2t6Q0ZUYkpmVklvZ01QaVRxWjN1aWVfa0QtNWIxNzhTTDBLU2ZqdzdISmlFazJIZUJWbTdEQWxXSXE1OXY2cE1mOEUtREljU3p4WjlVRVJYbXVLSXdR?oc=5",
-   "norm": "brent oil demand set to strengthen in early 2027 as global refinery activity recovers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil demand and refinery activity affect the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BusinessToday Malaysia"
-   ],
-   "title": "Brent Oil Demand Set To Strengthen In Early 2027 As Global Refinery Activity Recovers - BusinessToday Malaysia",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-17T02:49:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "a88a52e43342fdd5",
    "impact": 5,
@@ -10511,9 +10459,78 @@
    "ts": "2026-12-19T12:53:48+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": true,
+   "category": "monetary_policy",
+   "id": "985cd8702d105132",
+   "impact": 9,
+   "line": "The Reserve Bank of India increased its key lending rate by a large 50 basis points.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmlFeTlwSGZoY3pvMzVvdlFCc1I5NnJXdkxFd0pQMUJXMGtmUU9mOHE1LWpQcmdHWG0wOWRNdVpLX2JQVnBSUmpYX0VqMmN5RmpxVlh4SW15VXdINFdGbGlxZ1k4VjM2VTFhdExSdjR0N2lXelJuTmRmSm1oVUw4UnNtTWFkd0gzaGpMOW9OcFVqajlhTTZiQTFLTmpza2pKcHktazdRSjRtOGFic1JBRW9kN0szNGJjaFE?oc=5",
+   "norm": "rbi announces jumbo 50 bps rate hike amid inflationary pressures robust gdp growth",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher interest rates generally increase lending margins for banks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates tend to reduce property buying demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "More expensive vehicle loans can reduce consumer demand for cars.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Cityairnews"
+   ],
+   "title": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth - Cityairnews",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T11:03:39+00:00",
+   "unconfirmed": true,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a78aa7fd3f137e87",
+   "impact": 4,
+   "line": "RBI Governor Malhotra urged banks to bring more unbanked people into the formal financial system.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUlWbHgyU1Vrc0xIME5Bdkx5R0NiejBfMEFHVDE3cDY2Rnc1dVRmeXQ0RjNJOFdCLVRMS1ZUUjdLMXJEQ1UwTE95c1NYT3Ntc01ySlNzT1ZhWnN4aDBoaHcwekdVSllHNlVuZndia2hYN0FCTWI3TVE1V09mQjRCR3lZMmpmbGloMm1yYjVIVEFXM1pDMHFwa1NVbTVYM1h3QzJzalBJczJ3UQ?oc=5",
+   "norm": "rbi governor malhotra urges banks to expand financial inclusion to the unbanked",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Expanding to unbanked areas creates new long-term customer bases and business opportunities.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Government-backed banks typically lead rural and unbanked financial inclusion drives.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "RBI Governor Malhotra urges banks to expand financial inclusion to the unbanked - FlipItMoney",
+   "topic": "Financial Inclusion Policy",
+   "ts": "2026-12-19T13:29:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
- "flash_log": [],
+ "flash_log": [
+  "2026-12-19T13:31:14.408038+00:00"
+ ],
  "health": {},
  "initialized": true,
  "last_brief": "2026-12-19",
@@ -11036,13 +11053,6 @@
   }
  ],
  "seen": [
-  "51f0eea9e64a8072",
-  "44627140f28399f0",
-  "848391f41c259935",
-  "6a43823af08e6006",
-  "ed4e52993b35b1f7",
-  "5dc50524f03f0c1b",
-  "9205f6020941a485",
   "40f85da3047264a9",
   "fc8dea4029b0980b",
   "e67a84290c581c7a",
@@ -15035,6 +15045,13 @@
   "4ba5a18f60a558fb",
   "4f0413af562fedc9",
   "c9366743614b60c7",
-  "9ed7444883ff6625"
+  "9ed7444883ff6625",
+  "5f9fbf3496a8f79b",
+  "a9291236f64f1be7",
+  "46ec6f3b153e4eef",
+  "6d8051c3c7988445",
+  "7fa596018086c517",
+  "985cd8702d105132",
+  "a78aa7fd3f137e87"
  ]
 }
