@@ -334,32 +334,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "bd1df90201f7e80d",
-   "impact": 5,
-   "line": "Indian bonds fell in value because global oil prices and US bond yields increased.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdzduWG14N3RPT2pFdFJTc3JYMW41Y2hvUVBIdnBvOEtfVjhyS0hsUVFlUjFONWJ5TW9seU1SdU1tOVoxY0VkS2VOUFdWcmZYREpiazRBY3JDbS1PdTUyYjFXZ2dXUEdnRGN3MndiYlUxX1M2SGVXTFNTSG53TlYwS3U0d1U2UFBpdkFjYTFLRWh1bkxTaTMtd1c2UVFveElfVTN0NWhJRldUa2g3V0U5U3AwU1dZaEI5aG1PUNIBwgFBVV95cUxNWWJsMUprTHRBMFQxSWdQUWVDTDZibFoyenJOUnAxWFhNREo1THgxWG9WVXg2M3J2cjRicUpqSHdONFNVTGlJS0swZENBRmY2X1M4NUFvUmNfWU12eGFsb3VyYXFDcExoWXdpVDdLLTR2VGR3ODZWek5zQVFpdGx2VlRSbXFsWDRya2FxZUxpQWs1TWVLNzRhNWM1WVJ6S0RfZlJydHhfRkxPOC1VVFpNQXIzcXdZaGtLWWxLOEVRb09wQQ?oc=5",
-   "norm": "indian bonds fall hit by higher oil prices us yields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling bond prices can hurt treasury holdings of banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Indian bonds fall, hit by higher oil prices, US yields - The Economic Times",
-   "topic": "Indian bonds fall",
-   "ts": "2026-12-16T12:55:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "320bde97e6d3ece6",
    "impact": 3,
@@ -10773,6 +10747,26 @@
    "ts": "2026-12-18T18:21:34+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "0ccf10b4edf2bffc",
+   "impact": 4,
+   "line": "The US Federal Reserve suspended dollar transactions for Libya, causing its imports to choke and its currency to drop.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MQnIzemVNU0JUU0RLQTF0UDlfc0hmMXBnY0Y5MWNlQVVZdjZkYUVjNTZsRHcxazZkaWJSZlZOaFNEWnM0RWdyLUVEdm5SODNHQ1dibDJXT2dCS3p4ZktUWVNpdExieEVPOEhjY1ZjaU9VaWhqRlE?oc=5",
+   "norm": "federal reserve s suspension of dollar transactions chokes libya s imports and drives dinar to 12 per dollar",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Federal Reserve's Suspension of Dollar Transactions Chokes Libya's Imports and Drives Dinar to 12 per Dollar - BigGo Finance",
+   "topic": "Libya currency crisis",
+   "ts": "2026-12-18T23:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10800,7 +10794,6 @@
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
-  "bb024ec03a02478d": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
@@ -11247,12 +11240,6 @@
   }
  ],
  "seen": [
-  "ce35d61b0a5af620",
-  "4b0a5f23f80c89ff",
-  "5fd2037de72921c3",
-  "9f6d76408b6c95ad",
-  "dc4b0ea23d89d5a8",
-  "ee8b537d7d21031d",
   "8a2e163726b0d38e",
   "f9528c0268377ef2",
   "319f1f0ce1cf839b",
@@ -15246,6 +15233,12 @@
   "fc1069f1920dbb06",
   "b14875eaad8af91a",
   "0c9ae1e15613abe2",
-  "f63049ad7892e02e"
+  "f63049ad7892e02e",
+  "6937f9b975740bf1",
+  "bb024ec03a02478d",
+  "fd36b33f599c5143",
+  "fa7414c987254801",
+  "60263bd140555ed6",
+  "0ccf10b4edf2bffc"
  ]
 }
