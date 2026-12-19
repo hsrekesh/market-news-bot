@@ -365,32 +365,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "51b5a2dd9acb3ca0",
-   "impact": 3,
-   "line": "Global oil prices bounced back slightly but continue to face resistance.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzhJOFNiaUFGYlNTbGNSTzNlN0ZrejE5a3Jlc0trUjBvTmFfb0tsVnYzQmgtM3dpUWM5Y3dLd0dTV3lsUzY3MmdjMW4xRF9TSDIyVllQelYxR0ZmUHllQnR0N0Y3TDkwQ3N2ME51WW8zU0xqYUlQTmE4Q2VyQlNfQXhBT3RRQXd6WG5BV3NkYTVRNEo2RkV6Ukg0VQ?oc=5",
-   "norm": "oil prices rebound but still face resistance",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices are rebounding but facing resistance.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Prices Rebound, but Still Face Resistance - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T13:51:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "c42390d6439a7b13",
    "impact": 5,
    "line": "Crude oil prices bounced above $78 a barrel following a surprise drop in stored supplies.",
@@ -10784,6 +10758,26 @@
    "ts": "2026-12-19T01:03:58+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "533115374c2678dd",
+   "impact": 4,
+   "line": "Two Indian companies and three officials have been targeted by US sanctions related to Iran.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUJ5NVdJeWlIMFk3cVJfTER5WmdXc2k4Y2VmSXJhbV9QbS1JN1U2eGhuVF9jQ3BZYWswR2dMeTR0X0t4WnQ2UFh4aE1lNWhaRXBvRDV1M0c5dVUzQnZidXotX2lZMzdUXzItamhfcmsyTkptdHBXa1psME1FLU1NYTduX0tDY293UEdjdHB4a1VmX2d4X0JSZ2puYWNEeE40Tms2UjJhdzBzanVEdjd5VTdhVExiZ1dqVWxJaUpoczVub1lxTXpRcjY2OUxEcTjSAdYBQVVfeXFMT2NSZ0FMNENpZUktLUVKLU4xeGE4RnExM1JzWHNiekR1eElmVFktUGpyQTJFVGsxUEY5LVZQeEU4RW9pbDF4ZHFzVy04SnA4aEZhQ1lVcV9SVzVvVloxUkJ4WldRcm9BSlEtbDNzdklxMWVRSGticC1nMHJxYnhjenNSTlJ0N2ZCc3llamhUbWI2aEtrZkZXMXE1RHJfZjRncGt5YzgtOGpIOFl2ajdlRlRqV2lYZlMxSEs5eThWcldtby1TZEtiZWNKN2xlRFdSY01pUEU2QQ?oc=5",
+   "norm": "two indian companies their three officials target u s iran related sanctions",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "The Hindu"
+   ],
+   "title": "Two Indian companies, their three officials target U.S. Iran-related sanctions - The Hindu",
+   "topic": "US Iran Sanctions",
+   "ts": "2026-12-19T01:06:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11261,10 +11255,6 @@
   }
  ],
  "seen": [
-  "fb96930c60d11d26",
-  "90e520f98e345bc1",
-  "a3ff4f9ec6c4c98f",
-  "3c42a17382cfd60e",
   "111c7bf942228b09",
   "97166c92e033258f",
   "c5f582da28534240",
@@ -15260,6 +15250,10 @@
   "09dfc567141a6fe3",
   "c0c3eac597aa0b2f",
   "b22f5ecfaedfbd99",
-  "144576954fa22f50"
+  "144576954fa22f50",
+  "d40e42e8745a49f0",
+  "6190be416ede7a13",
+  "29cac57fcafaf600",
+  "533115374c2678dd"
  ]
 }
