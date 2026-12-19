@@ -24,32 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "inflation_growth",
-   "id": "0bdec74c7103b019",
-   "impact": 5,
-   "line": "New trade deals are boosting economic growth and exports, giving the Reserve Bank of India room to focus on controlling inflation.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPck1LSFIwYmFYWUQ1aTdiNlJpYlNjZ2NIOXo3bC1HRVp5aWktdmRrNE1DSERSQmdLUzJiR0ZGSWU0QmRoTGlmM2FJSVJ5aE5WTm1qUHh2eDZYS094Q2M1NjZFSzE5OU5HRUFJTHJxQjZLX1pDbzFDVl84UDB5MC1rSHVLUXNWLTFkOWVKM1RIRmlXcjk2SFN3TnBDd1hwTTZfLXBENTZZa3pKTUNTaEtJd0dYeGFPUUhKTFZfX3lmTTlqR2dyWkxDMVJyU1pZMmZBVHVrSUpOX0c4by1yTjB6SUdR0gHnAUFVX3lxTE1iTkJwa1E1Zl9oUVphci1CdmJuUVBTM1hXZ3c0Z0FKMjhqVkFKVk1OXzNEb1NfTUw1WDZZVGlrVjBtMlRjdWxRbjR1d050OGRoVk5Kd1UzZVBRU0MxSzZWei0tV2QtZGpIeUo5cy14WFhoeTVjMFhNeVh0dGdTTlRldnk5UXVDbm5NaExsOVpKeERDd1QwUE1lVVp5OW16SDdVWC1ONkJyazVxbHVzcWhOSDhrR3NvRmZXMVkzTEZlaFpTYzMzbzNkS3ppTlBibmo2djNjZGMwOVFibzdBdkhKZVFLd2JNdw?oc=5",
-   "norm": "room for rbi to focus on inflation as trade deals lift growth and export prospects",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Improved export prospects and trade deals support trade infrastructure.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Room for RBI to focus on inflation as trade deals lift growth and export prospects - Telegraph India",
-   "topic": "RBI trade growth",
-   "ts": "2026-12-16T23:34:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "c2bc468ed4833293",
    "impact": 6,
@@ -7082,7 +7056,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "NewsBytes"
+    "NewsBytes",
+    "GK Today"
    ],
    "title": "India expands crude oil imports across 41 countries in 2026 - NewsBytes",
    "topic": "Crude oil supply",
@@ -10475,6 +10450,32 @@
    "ts": "2026-12-19T08:56:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "e83d76f3a650500f",
+   "impact": 3,
+   "line": "The US has placed economic restrictions on two Indian companies and three executives for doing business with Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEY2MWlKcVVhLTdEVVVzUGlEQ2NnUEQzazB1UjlVV3FoWDV1Q0lWakM2aDB2NXlVOVFOeWRYbG5BMVdWTFZRSVJ0U3F4dXJVWGdtSlZBUlZWd3cwVUFuZExoaVR5d1BuQS1VcGZQOTdRVUR4dFVkLWdfbUJ3WVJmYm95MGNUcGF0c0p5b2hPQ29CU2VYZl95Q3lMZ3ZkSmZNT2RoZTEzNDlpaktEQWhWUFJKR0g4RmFOSXdOV2k4NWdTZ0J0Szc1S2VWSVQ2RF84elF30gHYAUFVX3lxTFBlT0EzVk02bUtqZG13WXFwMDBSWFFWRm9UYlRxV2pfdHNnNGtHTTd0NTdwTFF3T2xVS3ZaWUtId3lEY2ROTlk2a01RaEVreVdpNlBEbWpvUFpoZVRETWphU19HV21GUUtHdlpmdElkdF93NERieFYyazRkdjBGbmhuTWpTZnhEN3hhaVBoakhxTFdybmxycFBySm5zeGNncmNZczBrbUdOY09HMWt5SW5PYS1SZkhKcTlpRi1SNTdQS2xvLXlSVm1CbVFIdm9hejFfX2NiU2lIdg?oc=5",
+   "norm": "us sanctions 2 indian firms 3 executives for trading with iran in latest crackdown amid war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Increased regulatory scrutiny on trade related to restricted nations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Firstpost"
+   ],
+   "title": "US sanctions 2 Indian firms, 3 executives for trading with Iran in latest crackdown amid war - Firstpost",
+   "topic": "US sanctions on India",
+   "ts": "2026-12-19T09:39:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10482,7 +10483,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T09:01:17.820143+00:00",
- "last_risk_check": "2026-12-19T08:45:46.952177+00:00",
+ "last_risk_check": "2026-12-19T09:45:49.207850+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10981,18 +10982,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T08:45:46.952177+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T09:45:49.207850+00:00"
   }
  ],
  "seen": [
-  "f9502820629f2804",
-  "f94c0898397d7568",
-  "791baa6744101c63",
-  "8bbe449756f917a9",
-  "3997180dc83a75a0",
-  "1a2c8086afe5c1a0",
-  "d6d2c7b24f3c2b0d",
-  "eba4c84119c01a65",
-  "cf530be737f7a9e8",
   "63d79322eefd5012",
   "88e4840a871e5680",
   "051acdbba8cae1c9",
@@ -14983,6 +14979,15 @@
   "907b2b8dd4603540",
   "ab411d6c6de5cf69",
   "0682b8bc533a555d",
-  "0ca5c09c002f5927"
+  "0ca5c09c002f5927",
+  "4eacd083ec28f673",
+  "bd5590ed50b1ff02",
+  "a5ef574ce7c34fcf",
+  "0ca7a66434ba9662",
+  "7783af5ec1165731",
+  "4b0efdca4ca5ff84",
+  "c0ffc2f3acaa8826",
+  "5464addd3f8fd3f8",
+  "e83d76f3a650500f"
  ]
 }
