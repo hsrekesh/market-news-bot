@@ -59,41 +59,19 @@
    "ts": "2026-12-19T04:31:04.165873+00:00",
    "verdict": "negative",
    "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, which can slow down economic activity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "The US has placed sanctions on India-based firms for their involvement in the Iranian oil trade.",
+   "ts": "2026-12-19T04:45:47.988438+00:00",
+   "verdict": "negative",
+   "why": "Markets care because international sanctions can create regulatory and trade complications for domestic firms involved in global commerce."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "03cd8ad5cfd0f0be",
-   "impact": 4,
-   "line": "The US dollar jumped as crude oil prices rose and US government bond yields climbed higher.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbU56c25hMHJnU3hOTzFIOXZHdVNGbzh1UDBHcC1WVVlCQ2o3WFZQR0lUS1hsYlJBa3pBX2ExSlI2MU5YblFoYThmY2pSdVlRc0ZiaWVid3NPZnB5RGFFTmc2VVh6RnU3M2JOOWdTZnJ2R2Nadlh4ZFJxNmlwVHdOV2NxR3ppbmZvZWtvWjBkT1NvdS1iSGdlb3ZMOHJlNnpTZ3BlYVd3?oc=5",
-   "norm": "dollar soars on crude oil strength and higher t note yields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Rising crude oil affects energy costs and margins differently across producers and refiners.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "A stronger US dollar can support revenues for companies earning primarily in dollars.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Barchart.com",
-    "Nasdaq"
-   ],
-   "title": "Dollar Soars on Crude Oil Strength and Higher T-Note Yields - Barchart.com",
-   "topic": "US Dollar Surge",
-   "ts": "2026-12-16T20:36:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10061,7 +10039,8 @@
    "sentiment": -3,
    "sources": [
     "Mathrubhumi English",
-    "Deccan Chronicle"
+    "Deccan Chronicle",
+    "Rediff.com"
    ],
    "title": "US Sanctions Indian Firms Over Iran Oil Trade - Mathrubhumi English",
    "topic": "US sanctions on India",
@@ -10485,6 +10464,32 @@
    "title": "RBI Minutes Show Why Five Policymakers Backed a Half-Point Rate Hike - Goa Chronicle",
    "topic": "RBI interest rate",
    "ts": "2026-12-19T04:28:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "33fc11ac1204a100",
+   "impact": 5,
+   "line": "The US has placed sanctions on India-based firms for their involvement in the Iranian oil trade.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5",
+   "norm": "us sanctions india based firms over iranian oil trade in major sweep across 7 countries",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Sanctions related to oil trade can create caution in energy-related sectors.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
+   "topic": "US sanctions on firms",
+   "ts": "2026-12-19T04:28:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -10980,19 +10985,6 @@
   }
  ],
  "seen": [
-  "7781ae971e9f675c",
-  "fcaaca4681ebfdb6",
-  "a0c12fc341811c44",
-  "07541507a8ec1320",
-  "0b531ba538fc9f28",
-  "f8038e7978edc101",
-  "6aa1be97db94f73e",
-  "262ca77a76c2fe7d",
-  "ae453a577a832df1",
-  "876557b5c7f51fb7",
-  "b88a0a53a9487b18",
-  "ab569d24ff361af9",
-  "d674e8a8eb16c9dd",
   "a7bea40db42884b9",
   "7bc9da42cc4439ed",
   "8e70016674307186",
@@ -14979,6 +14971,19 @@
   "f9b00e06e3c0e381",
   "98590389b8bc22a8",
   "64b354d391a26400",
-  "cebd858e8ec3e156"
+  "cebd858e8ec3e156",
+  "63272f524f6c02cd",
+  "755898099cb00c7b",
+  "1a7ceaf66a2d1f40",
+  "79e97b6f065b9019",
+  "f38c3d9986ba5fb7",
+  "5a0aafb28ee1c004",
+  "73aadbf347dcc575",
+  "6849c945c72ed16d",
+  "3e8d38972ab72fe2",
+  "33764f61ca6cdb25",
+  "33fc11ac1204a100",
+  "c14316c5948eae5a",
+  "3b126e94595d01e3"
  ]
 }
