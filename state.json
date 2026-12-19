@@ -49,35 +49,19 @@
    "ts": "2026-12-19T06:45:47.798421+00:00",
    "verdict": "positive",
    "why": "Markets pay attention to international trade agreements because they can boost business growth and change how goods flow between countries. Trade deals can create new opportunities for companies exporting goods abroad."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3lXZTZuek1NN1BMZzJ2SmNpTXpSbWotWXU5MEx0MnlKQkNReVZCdzVHN2w1a3NrV3VhYkI3ZXZUQ013QlVJejA4anphd0JLTTg4Sk1qSS00YnRZdGtWVkNLb282eERvS1k1VWhVRFB0XzhYTklVck9GM04wWlluY0ZpYnZNdlYwTlByTQ?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (TaxGuru)",
+   "title": "The Reserve Bank of India raised its key interest rate to 6 percent in December 2026 to control rising prices.",
+   "ts": "2026-12-19T07:31:24.065982+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, which can slow down economic activity and corporate profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b1fc62afa45e272e",
-   "impact": 3,
-   "line": "Brent oil prices and diesel margins saw upward movements in western markets.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnc4Z3dsNXBia1BZWl9BRTZLcS1xNnhJaEZSOVJPWXpzRzYxT2QzVmd2OWxDWGM5RjhLVXpLV0VUWGZzdU9jZEFXVENVcVRRMTRVbHNQX0JCaW9YR0dvVTFtbUhCYS1lN2pYX09VQ1FnTWhJanBROVEzNkRnUnNRNUR0MmgwLWN5QU50RlJQaFhhU2RMTkF2VlNQSQ?oc=5",
-   "norm": "west of suez brent rebounds lsgo cracks extend gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global oil prices and refining margins affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent rebounds, LSGO cracks extend gains - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T17:38:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10492,6 +10476,42 @@
    "ts": "2026-12-19T06:51:47+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c89b5d0f99b49c07",
+   "impact": 8,
+   "line": "The Reserve Bank of India raised its key interest rate to 6 percent in December 2026 to control rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3lXZTZuek1NN1BMZzJ2SmNpTXpSbWotWXU5MEx0MnlKQkNReVZCdzVHN2w1a3NrV3VhYkI3ZXZUQ013QlVJejA4anphd0JLTTg4Sk1qSS00YnRZdGtWVkNLb282eERvS1k1VWhVRFB0XzhYTklVck9GM04wWlluY0ZpYnZNdlYwTlByTQ?oc=5",
+   "norm": "rbi raises repo rate to 6 in december 2026 mpc meeting",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Cost of funds rises, which can impact loan growth and margins.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan rates can slow down property buying.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "More expensive vehicle loans can reduce consumer demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TaxGuru"
+   ],
+   "title": "RBI Raises Repo Rate to 6% in December 2026 MPC Meeting - TaxGuru",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T07:26:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10499,7 +10519,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T05:45:54.371128+00:00",
- "last_risk_check": "2026-12-19T06:31:03.702888+00:00",
+ "last_risk_check": "2026-12-19T07:31:24.065982+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10990,19 +11010,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T06:31:03.702888+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T07:31:24.065982+00:00"
   }
  ],
  "seen": [
-  "e653c2a7bd52b68b",
-  "61ce9bd41996ca27",
-  "8f0d55bba01a7501",
-  "32bf272c16b6c74c",
-  "2a1b1524b25143c8",
-  "50e84c43ba966b30",
-  "1b1b2471bcb52c74",
-  "994fd955c0d3aae6",
-  "9c5dcbc5a5a978cc",
-  "ae1baf3f16fc11ac",
   "fab133ffdc44604c",
   "d0b469b32ef0ef3b",
   "e017097afb99e47f",
@@ -14992,6 +15006,16 @@
   "bb7090a7be312b17",
   "bfc81ff8bc563288",
   "ffe2af13ebf68f0d",
-  "ee8107a7301952b8"
+  "ee8107a7301952b8",
+  "6d984728f6295e81",
+  "948b7464607ab705",
+  "561a0ecafb842b94",
+  "89baec7d5d283fb0",
+  "314874a6c0c47aca",
+  "dddbe5f147c68d8c",
+  "d854f3aa744f9661",
+  "34d2b5074607a01f",
+  "c89b5d0f99b49c07",
+  "a79f9f0c36ea536b"
  ]
 }
