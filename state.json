@@ -329,68 +329,19 @@
    "ts": "2026-12-18T23:31:09.084121+00:00",
    "verdict": "mixed",
    "why": "Changes in leadership at the US central bank can influence global financial markets and investor confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Global oil prices jumped 6.2 percent in one week due to attacks on oil ships.",
+   "ts": "2026-12-19T00:31:07.088923+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India and can fuel inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "320bde97e6d3ece6",
-   "impact": 3,
-   "line": "US crude oil stockpiles saw a weekly decline according to a report.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
-   "norm": "u s crude oil stockpiles post weekly decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher oil prices can benefit oil producers but squeeze margins for fuel marketing companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising fuel prices can hurt demand for new vehicles as running costs go up.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "WSJ"
-   ],
-   "title": "U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ",
-   "topic": "US crude stockpiles",
-   "ts": "2026-12-16T16:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "49fb4dc0494d8235",
-   "impact": 3,
-   "line": "The head of OPEC has rejected widespread forecasts predicting a global surplus of crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5",
-   "norm": "opec chief rejects widespread forecasts for global oil surplus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Disagreements over global oil surplus forecasts can cause volatility in oil prices and energy company shares.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Bloomberg.com",
-    "The Edge Malaysia",
-    "The Edge Singapore"
-   ],
-   "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T16:44:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10767,19 +10718,66 @@
    "ts": "2026-12-18T23:35:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "30472be68ff966fc",
+   "impact": 4,
+   "line": "Global oil prices settled slightly higher due to US inflation hopes and supply concerns.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaU5kZ1JwUVprenZfUUdIeHRMMlVXM3I3LUFFWl93cEZTVGI4OVg4MUVqVTRBSmpaT1U3SGdsMFA2RGdmclZNTDJMSVhyenJYX1J6VTFzMEhMbkFFMGhENFlEQ1NqWUZlVDdjbEt3Mmd2MThHTUdMRHhKWWU0RU9sR1N5U1k2Q3J3SklVNU1SM3RtekpPa19kMFRWbEZVU0p3STFQbklDeGJscTh2TnotazdJY0NEbjlhNURLZU5OZ2syZy1fS1dNd3BXYzg?oc=5",
+   "norm": "oil prices settle slightly higher as optimism around us inflation data outweighs opec supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices settled slightly higher amidst competing market factors.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Settle Slightly Higher as Optimism Around US Inflation Data Outweighs OPEC Supply Concerns - EnergyNow.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-18T21:08:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6e00bed3a838a730",
+   "impact": 5,
+   "line": "Global oil prices jumped 6.2 percent in one week due to attacks on oil ships.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
+   "norm": "brent rises 6 2 in week to dec 18 after tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-18T23:53:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T15:01:21.865092+00:00",
- "last_risk_check": "2026-12-18T17:50:58.443556+00:00",
+ "last_risk_check": "2026-12-19T00:31:07.088923+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11242,16 +11240,13 @@
   {
    "score": 42,
    "ts": "2026-12-18T17:50:58.443556+00:00"
+  },
+  {
+   "score": 43,
+   "ts": "2026-12-19T00:31:07.088923+00:00"
   }
  ],
  "seen": [
-  "e9163d5b5c017eba",
-  "53ca8ab42d32732b",
-  "209794ae5b5b5bb9",
-  "4931cc638fc210b3",
-  "d99880712d645212",
-  "5e131a74dbe6d68c",
-  "4038ca1f54c15c07",
   "51880ba6560a6af2",
   "75c22b6fcae357d6",
   "48cef4107fee8730",
@@ -15244,6 +15239,13 @@
   "7b4681be70d00ee1",
   "68e81c46c8d3bd25",
   "fd12d26158174edf",
-  "ef896ca0d8caf5cd"
+  "ef896ca0d8caf5cd",
+  "702ce111d960f593",
+  "7d8fde30634db765",
+  "6c1686381e52858b",
+  "9ffe5130aeaee3d7",
+  "8e36d3901744ad5d",
+  "30472be68ff966fc",
+  "6e00bed3a838a730"
  ]
 }
