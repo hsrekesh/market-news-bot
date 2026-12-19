@@ -79,35 +79,19 @@
    "ts": "2026-12-19T05:01:18.687638+00:00",
    "verdict": "positive",
    "why": "Markets care because lower import taxes compared to rivals can help Indian export companies sell more goods in the US market."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUExXbG50YmstRXNxNXRjX1BhamdxNnpGbFpGMlFMSm4tQVVuQ3dHMTNqbnp0SW5KRW9oa25WZzE4WmZoQ1BNRHRxdTRhd1hLSzgtUHN4eXM4b28zRUNONXRBdlBOVE5XOGVWT1FvRmVXVWlLNVROeTA0WmNIbG5yblYtYzllVVpKUUFWQWxNUUZJN2ktUmUwX3h4MnN5RVFjWlJXTFB2MnoxS1dWdlRKLWxzLVh4TE9qRGVFNXMwZWVEaUdWWDRkc3pXTldiZXE1Z2I5eW5ubFpxWVcxOWZyeGI3OEFxRWZaY3k2bzBYMThTbk500gH6AUFVX3lxTE80b0hITDlYOG1pS2czT1BYSzJadlpGVFVBYWpCTUliQ2FtaGxCcE5ZYmgtWVVZb0M2Mkw5NkJRekJLTFhkTDNrbGYwZ3U0WXZYejkyN1plX3pqcHNzR1BXWEhCSXNteUdiRWxsamoxYklKUWR0TzZnWllMdWp2U2RGSV9RRjZPSWM3NDU2Q2pXS3dZc3I2MEc4OTJBcVJnNWsycU1GZkg2Zk9VYTNRaVlsNzhsLTdLZkFLZHVIMGo2RkJVNDVsY1JJamFGQlQzSTdRcWl3ckxDbzdnZC1Cak1tVTBuUGJjcnZKMk9uaEF6NmZ5ZGV0N1VybUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The US removed nine oil tankers from its sanctions list due to tensions involving Iran and the Strait of Hormuz.",
+   "ts": "2026-12-19T05:31:06.992540+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in oil tanker restrictions and shipping routes can influence global crude oil supplies and prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "137faf32136d35e6",
-   "impact": 3,
-   "line": "Oil prices have risen slightly but still sit at record low levels.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vaGFLVXpCQ1U2UE1SR0ZvakpaZG1SZGs0N2RwdHc0VmxNeHBWdDRKN3lLODBxT0xoaUJLQ2FyUkpaSkYyQnpqNVJBVXlFVVl4YTVPQVl4NUpYd2Jqd05oNUNzaGZ3dXJJdUxnck13MmVHVldZV1p1eDlBcw?oc=5",
-   "norm": "oil prices rise but remain at record lows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices are rising slightly but remain at record lows.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Inspenet"
-   ],
-   "title": "Oil prices rise, but remain at record lows - Inspenet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T16:42:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10497,6 +10481,32 @@
    "ts": "2026-12-19T05:03:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "94f1fe58e2d7b0bf",
+   "impact": 5,
+   "line": "The US removed nine oil tankers from its sanctions list due to tensions involving Iran and the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUExXbG50YmstRXNxNXRjX1BhamdxNnpGbFpGMlFMSm4tQVVuQ3dHMTNqbnp0SW5KRW9oa25WZzE4WmZoQ1BNRHRxdTRhd1hLSzgtUHN4eXM4b28zRUNONXRBdlBOVE5XOGVWT1FvRmVXVWlLNVROeTA0WmNIbG5yblYtYzllVVpKUUFWQWxNUUZJN2ktUmUwX3h4MnN5RVFjWlJXTFB2MnoxS1dWdlRKLWxzLVh4TE9qRGVFNXMwZWVEaUdWWDRkc3pXTldiZXE1Z2I5eW5ubFpxWVcxOWZyeGI3OEFxRWZaY3k2bzBYMThTbk500gH6AUFVX3lxTE80b0hITDlYOG1pS2czT1BYSzJadlpGVFVBYWpCTUliQ2FtaGxCcE5ZYmgtWVVZb0M2Mkw5NkJRekJLTFhkTDNrbGYwZ3U0WXZYejkyN1plX3pqcHNzR1BXWEhCSXNteUdiRWxsamoxYklKUWR0TzZnWllMdWp2U2RGSV9RRjZPSWM3NDU2Q2pXS3dZc3I2MEc4OTJBcVJnNWsycU1GZkg2Zk9VYTNRaVlsNzhsLTdLZkFLZHVIMGo2RkJVNDVsY1JJamFGQlQzSTdRcWl3ckxDbzdnZC1Cak1tVTBuUGJjcnZKMk9uaEF6NmZ5ZGV0N1VybUE?oc=5",
+   "norm": "iran s hormuz trap shakes trump s strategy us forced to remove 9 tankers from sanctions list",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in oil tanker sanctions can affect oil logistics and energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Iran's Hormuz Trap Shakes Trump's Strategy; US 'Forced' To Remove 9 Tankers From Sanctions List - The Times of India",
+   "topic": "Hormuz oil tankers",
+   "ts": "2026-12-19T05:02:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10994,15 +11004,6 @@
   }
  ],
  "seen": [
-  "ff81859cf34018d9",
-  "96921ef61185cd65",
-  "b0626bb1901b8645",
-  "ee205d2b99d01a95",
-  "1b941e1d7575c302",
-  "057922a7b2457fbf",
-  "52cb66a6a73344bb",
-  "c9110601221e6687",
-  "b1233520fc56c38b",
   "83dbe55ace1b8a5f",
   "eaf798c8ebb571c8",
   "eef8d329e976c33d",
@@ -14993,6 +14994,15 @@
   "a4ed946a493173ed",
   "4f8dcf8dff900fe2",
   "2ee63bf5c4e17346",
-  "700b07e67258facc"
+  "700b07e67258facc",
+  "d91a837ecb3d0e6a",
+  "8db03c5cc812e5e3",
+  "008450f0ee0476dd",
+  "39cd325a67b13c24",
+  "d7bd612eda1689c9",
+  "d19878d7148797a1",
+  "ba271f2ed645eec6",
+  "a7ae7324ab09d73d",
+  "94f1fe58e2d7b0bf"
  ]
 }
