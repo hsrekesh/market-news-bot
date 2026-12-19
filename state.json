@@ -14,26 +14,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "3a84913b7153aeb6",
-   "impact": 8,
-   "line": "India and the European Union have signed a major trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkkyR1RJc1FxQWZueU4zQW5JblBDamZXVk9vbkVMQjFTNks4aHdpT1JDbmp3dU1qcFplWldrdWl1RU5xOUM2a21rSVoxUUFwTDBXdldyZEhOVmFVNG4wT0JKS0JqaElrQXp5MmlYLTYtdzI1SnFtVXRlTXktYS00V0xWVDVUbGQxeFFYNXFWZ00tT1F5T0VHdTFTV3pIaDR5b2pQcnJvclQwVzNOZzdBRHFBYVlQRWlOZnNQZUpDc29uajFjX0pQZmw1cDFBNTc3U1BheU1ORXAtQ05JbGlwNUxaU1c1TFczQjNXU2VMRUJqSnRi?oc=5",
-   "norm": "india eu trade deal signed key highlights benefits and how tariffs would change after 25 trillion partnership",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "India, EU trade deal signed: Key highlights, benefits and how tariffs would change after $25 trillion partnership - Livemint",
-   "topic": "India-EU Trade Deal",
-   "ts": "2026-12-17T04:10:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "386836f06d698347",
    "impact": 5,
@@ -10540,6 +10520,32 @@
    "ts": "2026-12-19T15:17:09+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "cf5fbe9d440ecd0e",
+   "impact": 4,
+   "line": "RBI Governor Malhotra urged banks to reach people who still do not use banking and insurance services.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGxSVjdfSWdpXzZzTlAxOGNubXk5TzE2UEVSbzBBb29uY21FNWRYRUhpbGFNVl9kTjc1OWlVWXd0RldUU0dKVjd1ZkZTdWtXUWhEZDhqbmRnSFc5QjVOR1l1NXVfSGVzejl2SmxvODhySlg3dllLUlNnUElrZEdjTW5MdjFhY3hlaExuWXlqTGllY2hlcDZPU1FfS1pHVkR3OXZWQmhnaUpYbTk0LXNjOHdFQlJsT2PSAbsBQVVfeXFMUFpNeDhvV0ZpY1d4OVJmWjdDUkNINi05UnB5cUpnVldyR3k1Y01CWFFtb2R2aEQ0Y3VFa0VPdXAwVmpCaGczakIwUE45Vm9wSTdFSEwxU1JEVU9CZGxzSm5XSWpxNjFfMURVS3NZSThsdnpUZS1Pcm9QNS1xanpzVWZnOTF5RmJ3bWJfNWp4T1lNRG1FOE96U0RaX3RLcWxzU1VXcXl5UVZsZFFGd0V6SG55a3pyemVnSEJ6NA?oc=5",
+   "norm": "reach those still outside banking insurance system rbi governor malhotra",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Expanding the customer base into unbanked segments can increase deposits and loan opportunities over time.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Reach those still outside banking, insurance system: RBI Governor Malhotra - The Tribune",
+   "topic": "Financial inclusion push",
+   "ts": "2026-12-19T16:08:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10547,7 +10553,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
- "last_risk_check": "2026-12-19T15:15:49.876876+00:00",
+ "last_risk_check": "2026-12-19T16:31:06.006229+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11071,17 +11077,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T15:15:49.876876+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T16:31:06.006229+00:00"
   }
  ],
  "seen": [
-  "b99712764d32b3ea",
-  "6a727bbe3fe4e260",
-  "64a5fc6823d1e5e5",
-  "666f50cd370cac49",
-  "4ea3b7c64ac558e2",
-  "2361ef717c7d3f4f",
-  "d3b9827ef2eacbcc",
-  "4a772eb1633e05ed",
   "2b3404b2c0357b8e",
   "2b78bd4a6048b330",
   "3bf710492aa4639f",
@@ -15073,6 +15075,14 @@
   "f5d518b6ba489452",
   "b4cc260337434de8",
   "a540d9fdb42c84dc",
-  "4ff925ea69b4db9a"
+  "4ff925ea69b4db9a",
+  "f685d82b2b7844c1",
+  "02d0f334ba947862",
+  "f31d70a4ae3c068b",
+  "3c3b7322dfdf82bc",
+  "8762f32800bd063b",
+  "3a8c63e9a2e5f27e",
+  "cf5fbe9d440ecd0e",
+  "80cc34ca6215dcc6"
  ]
 }
