@@ -339,35 +339,19 @@
    "ts": "2026-12-19T00:31:07.088923+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import costs for countries like India and can fuel inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORng3dzNmX0JwNVhrUVJneUJoSE84RjBVN3NtbXd3d2tlbUdGaEpFRVJ6UTgxRFRjcnFtWHRTYV9fNF8tNGhPTHBzUmRjRVJtNzgxcmJNSWg2VHdkTGxrSm9raUNLTWhJZ2x4U0ZVbWVRMUh6OGZudzdIY28xbzltN0xiZm5rRkg0M0VyRGJXUmZYR2hSOFd0bzFHNTBaM0gySHZRTFVDeTVuZWQ4Tkszc3lUODV3aTZRb2JFX19xUU52YmloakhmelJzR1ZkdGtsMTUyMDNLT1FRNUVZYzlXOEpmWdIB6AFBVV95cUxNQk9HMXpGNDFkTXdUcjNJVWlfQTAtMzBCck5Sak5VZ19PSmVBWmszaGtTMnBPN3dSY0xEWUdJdGtxYnFrWWtQSV9BUEpOd2ZqU1RCN3l6M3RlVFZtNk1OQjVLdjloVXVodHVQdHVhdXdDQUdsYzFXbVNXWHU3YXdpX2Q2VUZjSXhScHg1SUI0S1FrRWNKNlcwMXVOa3hZSWRUeG52Z3puWVJWcXJSMW5jcnA1RUZMQlR2NktyRTI0MWpRTXd0V1VIdmFIOTI1QUcxa2pJem4xMGVSeFJWR1V4WHo1ZXVMREh5?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "A trade deal between India and the US offers a 17 percent tax rate, but safeguards are still needed.",
+   "ts": "2026-12-19T00:45:50.320935+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about trade agreements because changes in import taxes can directly impact corporate earnings and international trade flows."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "4f15be1c97cbee83",
-   "impact": 4,
-   "line": "The US dollar strengthened due to weakness in the euro and pound, alongside strong crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0k2aUN1SDlucmt6aEFCRlhlc2FGTVJrWFlKenZ1LWtyQVFKQzkxMm4xbnlRRVZhYnVaUU81YVlJcmVZeDhnSnNYdlBWemZiWFgxZkNvZDZwelZLNmtkYkVaeFNTV0tuM1pRSGthclVnYzRTN2lXT1dvVFJGOUhGMUlIeXFtbjhYMmYwXzBUMFZUYkx1alVlRg?oc=5",
-   "norm": "dollar rallies on euro and pound weakness and crude oil strength",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil strength is mentioned in the report.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Dollar Rallies on Euro and Pound Weakness and Crude Oil Strength - Nasdaq",
-   "topic": "Dollar rallies",
-   "ts": "2026-12-16T17:09:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10770,6 +10754,26 @@
    "ts": "2026-12-18T23:53:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "4e78617c9439f1bb",
+   "impact": 5,
+   "line": "A trade deal between India and the US offers a 17 percent tax rate, but safeguards are still needed.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORng3dzNmX0JwNVhrUVJneUJoSE84RjBVN3NtbXd3d2tlbUdGaEpFRVJ6UTgxRFRjcnFtWHRTYV9fNF8tNGhPTHBzUmRjRVJtNzgxcmJNSWg2VHdkTGxrSm9raUNLTWhJZ2x4U0ZVbWVRMUh6OGZudzdIY28xbzltN0xiZm5rRkg0M0VyRGJXUmZYR2hSOFd0bzFHNTBaM0gySHZRTFVDeTVuZWQ4Tkszc3lUODV3aTZRb2JFX19xUU52YmloakhmelJzR1ZkdGtsMTUyMDNLT1FRNUVZYzlXOEpmWdIB6AFBVV95cUxNQk9HMXpGNDFkTXdUcjNJVWlfQTAtMzBCck5Sak5VZ19PSmVBWmszaGtTMnBPN3dSY0xEWUdJdGtxYnFrWWtQSV9BUEpOd2ZqU1RCN3l6M3RlVFZtNk1OQjVLdjloVXVodHVQdHVhdXdDQUdsYzFXbVNXWHU3YXdpX2Q2VUZjSXhScHg1SUI0S1FrRWNKNlcwMXVOa3hZSWRUeG52Z3puWVJWcXJSMW5jcnA1RUZMQlR2NktyRTI0MWpRTXd0V1VIdmFIOTI1QUcxa2pJem4xMGVSeFJWR1V4WHo1ZXVMREh5?oc=5",
+   "norm": "indo us trade deal 17 tariff offers relief but safeguards needed says camit",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Indo-US trade deal: 17% tariff offers relief but safeguards needed, says CAMIT - The Times of India",
+   "topic": "Indo-US trade deal",
+   "ts": "2026-12-19T00:24:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11247,16 +11251,6 @@
   }
  ],
  "seen": [
-  "51880ba6560a6af2",
-  "75c22b6fcae357d6",
-  "48cef4107fee8730",
-  "a4f5c42f01d8a012",
-  "ae948b2fab15f828",
-  "ff6d6de6aa86456c",
-  "1be29a1e7271c614",
-  "3e74d1eabcad7e48",
-  "d100562b321b18b6",
-  "051d91def93475eb",
   "ce2b94ef726b9501",
   "29899782f5838edb",
   "dbbaa1136523cf13",
@@ -15246,6 +15240,16 @@
   "9ffe5130aeaee3d7",
   "8e36d3901744ad5d",
   "30472be68ff966fc",
-  "6e00bed3a838a730"
+  "6e00bed3a838a730",
+  "b7b2e3cacc7b7d85",
+  "54be07aa76481bbb",
+  "37d9dd2797ee790a",
+  "26a8b39e79aaa7c9",
+  "ec2d53af6d828250",
+  "c626e9faa2f0cd7b",
+  "888da1ebef33181c",
+  "bcad141f9d5bba69",
+  "79c2d40afd5b2116",
+  "4e78617c9439f1bb"
  ]
 }
