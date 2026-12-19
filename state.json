@@ -85,32 +85,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "7ba0629e6ff6cd9a",
-   "impact": 3,
-   "line": "Chicago soybean prices closed mixed as a jump in crude oil prices pushed up soyoil futures.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPakFvMlRzMzJPS0paTHZPUUUwYnJNU0ZuelNEcERZSW5LdTczVGFvWVZmMmJrM2oxM0F1c0pBeFJJNUtsU2k5RnBqMmFFdWdtd01VSjlfZGxjSGxid0FOMzh2TWc3SkNWYW5feDI1OVBKSV9BWV9XeEhNNkdOcF85QkxmOUtOSUFqOTVGdW1BWDZSaEM4RzU3bE5FelFxekpNX0NlTXkyMG42NFVDcTNIdGNkWkRfNXRtM0k3Q1FYVmFET29RTk9aZ2pFblBuT2Vm?oc=5",
-   "norm": "cbot soybeans close mixed surge in crude oil lifts soyoil futures",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global soyoil futures can impact edible oil costs for consumer goods companies.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "CBOT soybeans close mixed; surge in crude oil lifts soyoil futures - TradingView",
-   "topic": "Soybean and Crude Prices",
-   "ts": "2026-12-16T20:44:08+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "137faf32136d35e6",
    "impact": 3,
    "line": "Oil prices have risen slightly but still sit at record low levels.",
@@ -10503,6 +10477,26 @@
    "ts": "2026-12-19T04:48:40+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "700b07e67258facc",
+   "impact": 4,
+   "line": "US President Donald Trump criticized Federal Reserve Governor Lisa Cook and expressed a desire to remove her.",
+   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxORGxjSnBka1BJZFZmNC1NRzk1QldhVUFqNExjZmlQZlplWTRUUnd6cmRJQVBPaEx3V0UtaE5mOXZNaGNmTjRlakEzVGN3WWJSd0pLOXBUY1RsOXJwZTdDMHlyU0p1emRYV1BSUVNfZ05lQ1BIc19yU0JaZkVJaTVXeTJZbUlLVmhBS3JNRmpyUXBCdGRaRThWeUQ5OXMzWEg2UTBZb1FtQ2FzZjdTVjNyNlBiS1dkVWFTQ05ycVdrRnlGMWhfZGtNQzJrNnl6amRxMUF4MzgyZkZtdnBHaU8xOTlMaUk2NFdwdnNITEtkR0VFajhRV2ppelREeTI5TUhES2J1WkpvemJKYUdnaW1SN1QxNmhCdTFVLXFtWXVNTmVEZjhUcU9nc0RmZVJBQzQ2NDhpTEswWUlmd2ZNN0o0VnlMd09sRkU1aWNSVWtpVUFBb210dHk4YXdxbGJiNnhKZ0FPeGZCMUhlN2dhV3JsamxjTDJPeFh4dUJKSThvQ3VGaWkxYzBLZGJRSEVLcHR1eXo1REt5YTl0RWJTZUNSRHBfVTNXRWMzZmkzRlNCWU5oMEJmS2lSWXJlTHk5LWpVd3JMdGFHZDhtNEJvTG45SHMwVkQwVmFUZUQ4dUZHWHRvaHBwNU84YW50eTBCYVBHV21BaDZ6T2ZBdkphTWFqQmQ5Z1dtWDJBNEJkaEtTcDBTMjR2X3lz?oc=5",
+   "norm": "donald trump us federal reserve governor lisa cook trump lisa cook incompetent donaldtrump lisacook federalreserve usfed trumpvsfed fedgovernor trumpspeech lisacookrow",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Facebook"
+   ],
+   "title": "अमेरिकी राष्ट्रपति Donald Trump ने एक बार फिर US Federal Reserve की Governor Lisa Cook पर निशाना साधा है। Trump ने Lisa Cook को 'Incompetent' बताते हुए उन्हें पद से हटाने की इच्छा जताई। #DonaldTrump #LisaCook #FederalReserve #USFed #TrumpVsFed #FedGovernor #TrumpSpeech #LisaCookRow - Facebook",
+   "topic": "US Fed Leadership Row",
+   "ts": "2026-12-19T05:03:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10510,7 +10504,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T02:31:08.679921+00:00",
- "last_risk_check": "2026-12-19T04:01:21.178623+00:00",
+ "last_risk_check": "2026-12-19T05:15:48.348330+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10993,18 +10987,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T04:01:21.178623+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T05:15:48.348330+00:00"
   }
  ],
  "seen": [
-  "3494a664f639bea2",
-  "355df1be00db5c7d",
-  "345d3e283ab69867",
-  "161101f5e5f7c08f",
-  "25cda8c1ccffd81f",
-  "8e40cfd57e2fd3cf",
-  "29766bec5d9e8d65",
-  "aab5054689d998b5",
-  "9efc57132f7280e7",
   "ff81859cf34018d9",
   "96921ef61185cd65",
   "b0626bb1901b8645",
@@ -14995,6 +14984,15 @@
   "eea6d731442159db",
   "6c0d1721b6098f76",
   "4151633d18b550b3",
-  "f212eda0f4a74cb2"
+  "f212eda0f4a74cb2",
+  "c78d155b6846a3b4",
+  "a6a106d80f3f4aad",
+  "1ee637584d6c5c20",
+  "43de1bcb88e5a2bd",
+  "5e32e3396e659099",
+  "a4ed946a493173ed",
+  "4f8dcf8dff900fe2",
+  "2ee63bf5c4e17346",
+  "700b07e67258facc"
  ]
 }
