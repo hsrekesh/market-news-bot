@@ -369,35 +369,19 @@
    "ts": "2026-12-19T01:31:03.375300+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in crude oil and metal prices directly affect manufacturing costs and overall inflation, which influences economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV0gGGAkFVX3lxTE5tSWs5c2dUVmJwSEpCX2FlcGVRTTMwZWZFUGx4VWNmYmdQMEJ1ODRlLTQ2ZWZqNFdKclFXdy1OV0FqaDJXSzd6NGNOQi14T1RKWHpPUUVFdnZxVjNNYVJ1QWgtSW5HQ25iWkkycEJNNjZRY3h2MVVaNUV4cElfM1JvblBiNTVCMGpUeGM5Y2pQR3pVNndhVy1QNjhSRnc1WEpUWHh5dFZhM2ZoWkZadVhoeU8tdzlLUGE0RXczQlhaZ01rcllBeTNMVHJVNGFpSk5ZejY2UHFjdU8tdkp2Y2kzbXBHS09zWFNxMW9icWFtUG5yd0ZYWV92dy0yVkNnZW9zeXBWenc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The US has targeted India-based firms in a major Iran oil sanctions sweep across seven countries.",
+   "ts": "2026-12-19T01:45:57.774924+00:00",
+   "verdict": "negative",
+   "why": "Markets watch sanctions closely because they can disrupt global trade networks, affect oil flows, and create legal trouble for companies doing international business."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "e520484eed4e0666",
-   "impact": 4,
-   "line": "Gold prices fell as the US dollar rose after a jump in crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEI1WUE5bkc1YTdIMGlLcWJoOUxBRmdZb25sMkJINTRfSFl2SE9fZDk0XzNPbzh0b01YdFdqczZwbzRGZDNmbER3MGZqYTg0a3NlV0JhalAtUkJrM2prdTFrNzlxRDYyRG1WdFhuRnJkSjN3bGR1UWwyYlAtQzJoYUJMLVVZV292aEJNd09LbWs4VmM?oc=5",
-   "norm": "gold slumps as usd advances following a surge in crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices surged.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Gold Slumps As USD Advances Following A Surge In Crude Oil Prices - Nasdaq",
-   "topic": "Gold and USD prices",
-   "ts": "2026-12-16T18:41:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10735,7 +10719,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Mathrubhumi English"
+    "Mathrubhumi English",
+    "Deccan Chronicle"
    ],
    "title": "US Sanctions Indian Firms Over Iran Oil Trade - Mathrubhumi English",
    "topic": "US sanctions on India",
@@ -10793,14 +10778,45 @@
    "ts": "2026-12-19T00:58:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "37178198f6a08283",
+   "impact": 5,
+   "line": "The US has targeted India-based firms in a major Iran oil sanctions sweep across seven countries.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV0gGGAkFVX3lxTE5tSWs5c2dUVmJwSEpCX2FlcGVRTTMwZWZFUGx4VWNmYmdQMEJ1ODRlLTQ2ZWZqNFdKclFXdy1OV0FqaDJXSzd6NGNOQi14T1RKWHpPUUVFdnZxVjNNYVJ1QWgtSW5HQ25iWkkycEJNNjZRY3h2MVVaNUV4cElfM1JvblBiNTVCMGpUeGM5Y2pQR3pVNndhVy1QNjhSRnc1WEpUWHh5dFZhM2ZoWkZadVhoeU8tdzlLUGE0RXczQlhaZ01rcllBeTNMVHJVNGFpSk5ZejY2UHFjdU8tdkp2Y2kzbXBHS09zWFNxMW9icWFtUG5yd0ZYWV92dy0yVkNnZW9zeXBWenc?oc=5",
+   "norm": "us targets india based firms in major iran oil sanctions sweep across seven countries",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Sanctions on oil networks can create regulatory hurdles and supply concerns.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "US targets India-based firms in major Iran oil sanctions sweep across seven countries - The Times of India",
+   "topic": "Iran oil sanctions",
+   "ts": "2026-12-19T01:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-18",
  "last_digest": "2026-12-18T15:01:21.865092+00:00",
- "last_risk_check": "2026-12-19T00:31:07.088923+00:00",
+ "last_risk_check": "2026-12-19T01:45:57.774924+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11267,18 +11283,13 @@
   {
    "score": 43,
    "ts": "2026-12-19T00:31:07.088923+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T01:45:57.774924+00:00"
   }
  ],
  "seen": [
-  "ead652f51bc39931",
-  "d7b318681cde13ad",
-  "379e89f036d2474d",
-  "c786d72bf84a4d62",
-  "bf2aa6c80108bc9b",
-  "bc34febae489bc9e",
-  "c1fe9288fdf06d4d",
-  "60f18859c098dddf",
-  "2313b73c5ebf4e56",
   "50e5ccb0c54021ad",
   "3af680d0d4425e13",
   "cc8a99defc253573",
@@ -15269,6 +15280,15 @@
   "7bcf72ef5cea37e2",
   "6873ff02cd132d48",
   "9131725a9b2ebf17",
-  "7dc456150182e71c"
+  "7dc456150182e71c",
+  "671577e165e8cd1e",
+  "3e9f4f75b6370800",
+  "a44e3e977cc879b6",
+  "997f7634c5b7aeef",
+  "12354ddafc1ec132",
+  "8707031e2dcb50eb",
+  "37178198f6a08283",
+  "71294b200ada24c6",
+  "820bd1f3cd66e511"
  ]
 }
