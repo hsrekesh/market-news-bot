@@ -359,35 +359,19 @@
    "ts": "2026-12-19T01:10:58.352970+00:00",
    "verdict": "negative",
    "why": "Markets care because sanctions can disrupt business operations, block international payments, and strain diplomatic or trade relations between nations."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUElveS1WbUZLTHJhdGh2bWx1LTVPVUNYLUlGZEp3MjVJNzN3Z29YOVBaQWNDbmlKZmt6c2NxcElDNnFXZU16Ql9LLUs0UUNqOUpEUEpVN2FBSkxLM2JCTHhuZnNHME1jbkJwWFFxT25OMklVMk52bUNTUjFfM1hURHM2QUxVbFFjTU1XVmFZdTdiRGYtR2g1RDhvcmZoVm5DWm5wTGEyVlNLUzVmQXVodXBkeHl0WTJITUpiUWMxbEZ3Qm1zV21ySjRHSVNyZXZ1RmJZTGNIdHFCLWs5RTRTVHhkUUhHaUJFLV9lMG1zVjNMQUVlY09JcENtMndEUDZhMl9YV2RhVkZVcHNHdzYyYTQtNGlqbGlCa1JuUkdZV0RxSWFQbnBKemlNZTFuMkkzZHZ4QWRxaDg2TVB0clY5SlI1cklzdTJvSndWRW55YkdJY1BIempoNXo5OHZSd1VwNVNCX0lMcEEzZDgtcXpfNENR?oc=5",
+   "sec": "Energy, Metals",
+   "src": "UNCONFIRMED - single source (Shanghai Metals Market)",
+   "title": "Crude oil rose over four percent for the week, while metals and precious metals showed mixed movements.",
+   "ts": "2026-12-19T01:31:03.375300+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil and metal prices directly affect manufacturing costs and overall inflation, which influences economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c42390d6439a7b13",
-   "impact": 5,
-   "line": "Crude oil prices bounced above $78 a barrel following a surprise drop in stored supplies.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTM1TkQ1aVlhaENtakpjSjFPMi1jU01IU2ZlbmktdnJ3Zk1PMEVqMTI0ZFpkR3k5YjlQV21yZm1TcEg3bGhuNWRPNUpUWXJKMGh1SkZGaHVxSnJOdlc3b3NGWXRQZkh3QjhjN1lQX0pZYVl6WDNpNm1wZV9fWlVFampGX2xhTWhvY3ZjbTI2eEY1RmVCdTZwcFp1ZllETGRXaGY2d2FPalhKZlpfTDlkRXhPOXg0eGpxVTZwR1I4aWJEUVd0Z3Rr?oc=5",
-   "norm": "crude oil bounces above 78 after surprise inventory draw can buyers clear the 100 hour ma",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices affect energy companies and overall fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA? - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T17:15:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10778,6 +10762,37 @@
    "ts": "2026-12-19T01:06:53+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9131725a9b2ebf17",
+   "impact": 5,
+   "line": "Crude oil rose over four percent for the week, while metals and precious metals showed mixed movements.",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUElveS1WbUZLTHJhdGh2bWx1LTVPVUNYLUlGZEp3MjVJNzN3Z29YOVBaQWNDbmlKZmt6c2NxcElDNnFXZU16Ql9LLUs0UUNqOUpEUEpVN2FBSkxLM2JCTHhuZnNHME1jbkJwWFFxT25OMklVMk52bUNTUjFfM1hURHM2QUxVbFFjTU1XVmFZdTdiRGYtR2g1RDhvcmZoVm5DWm5wTGEyVlNLUzVmQXVodXBkeHl0WTJITUpiUWMxbEZ3Qm1zV21ySjRHSVNyZXZ1RmJZTGNIdHFCLWs5RTRTVHhkUUhHaUJFLV9lMG1zVjNMQUVlY09JcENtMndEUDZhMl9YV2RhVkZVcHNHdzYyYTQtNGlqbGlCa1JuUkdZV0RxSWFQbnBKemlNZTFuMkkzZHZ4QWRxaDg2TVB0clY5SlI1cklzdTJvSndWRW55YkdJY1BIempoNXo5OHZSd1VwNVNCX0lMcEEzZDgtcXpfNENR?oc=5",
+   "norm": "crude oil weekly gain exceeds 4 metals mixed lme aluminum and zinc strengthen while coking coal and coke decline gold and silver post second consecutive weekly drop overnight market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices recorded weekly gains exceeding four percent.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Industrial metals showed mixed trends with aluminum and zinc strengthening while coking coal and coke declined.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Shanghai Metals Market"
+   ],
+   "title": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and zinc strengthen while coking coal and coke decline, gold and silver post second consecutive weekly drop [Overnight Market] - Shanghai Metals Market",
+   "topic": "global commodity prices",
+   "ts": "2026-12-19T00:58:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11255,14 +11270,6 @@
   }
  ],
  "seen": [
-  "111c7bf942228b09",
-  "97166c92e033258f",
-  "c5f582da28534240",
-  "78d6731926095015",
-  "5e0bcc0b9706f4cb",
-  "a3d3c9bd10d9f811",
-  "01fb12728ba46299",
-  "2205cce68f992faf",
   "ead652f51bc39931",
   "d7b318681cde13ad",
   "379e89f036d2474d",
@@ -15254,6 +15261,14 @@
   "d40e42e8745a49f0",
   "6190be416ede7a13",
   "29cac57fcafaf600",
-  "533115374c2678dd"
+  "533115374c2678dd",
+  "d6a049ad5853911c",
+  "3a8f9d31106de45f",
+  "b891296ad396ea1f",
+  "bf92e5cb5097b0f6",
+  "7bcf72ef5cea37e2",
+  "6873ff02cd132d48",
+  "9131725a9b2ebf17",
+  "7dc456150182e71c"
  ]
 }
