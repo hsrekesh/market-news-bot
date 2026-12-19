@@ -55,32 +55,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "b0b995aa15bab10f",
-   "impact": 5,
-   "line": "India's crude oil imports dropped by 16 percent in November to their lowest level since August.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1BxNnF4VVF5TlAzVHVrVl96X21LVElVS01jZHBSbjVQeVh0RVFGMDVub1VVajE1Mk1OUnk4ZDhkOWRIeVRSWHZuNUxfbnlEdmVfUzk1bnZ4d2ctWnJuZzQ1dF9lRUNwUGE4ZS1TcGhVMEZicmV0WTBpeW5fMDdabG55ZEZzbUlNZlZWeG9rSjh6S2xWcUk1T3lqTUwzZWxjLTNKVU1PQi1NZw?oc=5",
-   "norm": "india s crude oil imports fall 16 in nov to lowest level since aug",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil import volumes reflect reduced immediate processing demand.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Shillong Times"
-   ],
-   "title": "India’s crude oil imports fall 16% in Nov to lowest level since Aug - The Shillong Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T01:28:16+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "93d67af4c9e408a9",
    "impact": 6,
    "line": "Brent crude oil prices rose above $85 per barrel due to worries about supplies from West Asia.",
@@ -10521,6 +10495,42 @@
    "ts": "2026-12-19T10:02:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "8bf1d0dc0511a3f0",
+   "impact": 4,
+   "line": "ICICI Bank said the RBI's key lending rate may stop rising below 6.5% if energy prices decline.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMFo5aUNzeWlHcDA4MHFKMi0zbVdldDliTlVzblB2UUIzMllURXluZHZqWGhNMWMxWS1zMkd4eGw0MzYwTW53bXJjem1KQ0pGYy05SjBuTXF5M25fMjJXSTRNZkRJaC0xZDJwejNaOHN2TFcwbDgwaEFZZnRIYjhSVEZHdnBTY3JDVmtESDB1amhrclQ1VzVMYlBEZ1Q4UTVmaEYxd244U2JJT3JNcGtmX1U5RUlvSUVqQTJVSXpiZVFfb0lQNGZmVFQzV3djSS00TnfSAdgBQVVfeXFMTU50Zi1iblo0RVhCSFFIMzV6cGduWGhPbEhNWjNLWmFZWTEwM0NGMkd6LTEyeF9TeDItaU9ESjZDYXVTU2E3WE9OOWVZN3JkdXFpeC00TjRNRjFOVnQtZFFoS0tRUzlBREc4NEl1ZEFjNFdIenpncXBVakhUUXppeEU3cTQwMWlkZ203VWFNTkQwTmx3ZUROd2VXTnVRVnBjaDNmeFA2dmp3WnhPZE04TnRoTVppbldzUHZLQnpuWEpfaFplaTNzZUJpYXl4enRqTnVUUWQ0UFhK?oc=5",
+   "norm": "rbi repo rate may peak below 6 5 if energy prices fall says icici bank",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower peak rates could help loan growth but limit increases in lending margins.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Capped interest rates keep home loan EMIs more affordable for property buyers.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper vehicle loans encourage consumers to buy cars and two-wheelers.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "RBI repo rate may peak below 6.5% if energy prices fall, says ICICI Bank - BusinessLine",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T10:33:55+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10528,7 +10538,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T09:01:17.820143+00:00",
- "last_risk_check": "2026-12-19T09:45:49.207850+00:00",
+ "last_risk_check": "2026-12-19T10:45:49.324759+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11031,21 +11041,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T09:45:49.207850+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T10:45:49.324759+00:00"
   }
  ],
  "seen": [
-  "56c2c6a2a7f31e87",
-  "f6d1186266428166",
-  "00246a84f472523f",
-  "18974d84272b83b3",
-  "fe6b9f202ad45b15",
-  "8503f43c70909034",
-  "fbba4fcdef410ec7",
-  "e04129a5f642d06d",
-  "47cf6c39c9cdb815",
-  "8ae52e1a938bf9dd",
-  "ca05bff53e6dc43b",
-  "6ecce9c7a1d22cc1",
   "e482ec271ec154a9",
   "f6830a58d9d168c2",
   "a23afc71865616f2",
@@ -15033,6 +15035,18 @@
   "501e51bdd85a0edb",
   "74e47bd3311482f2",
   "2c570bb6e97f494c",
-  "d6bc05583dcd11d4"
+  "d6bc05583dcd11d4",
+  "bf4bafe1d0556d86",
+  "f9bca97084476fbd",
+  "e6e6e92070883ddc",
+  "6869149f13c9aff1",
+  "07aa45079c7900ed",
+  "2f1b03fa5b1c75a4",
+  "9514989bb9afe2d5",
+  "a8ac9fafed10558c",
+  "89589074524fb7cb",
+  "3729e2ec640d3245",
+  "5a161f145bdeda64",
+  "8bf1d0dc0511a3f0"
  ]
 }
