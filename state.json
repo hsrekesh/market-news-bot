@@ -49,35 +49,19 @@
    "ts": "2026-12-19T10:15:51.627954+00:00",
    "verdict": "positive",
    "why": "Markets care because fewer interest rate hikes mean cheaper borrowing costs for companies and consumers, supporting economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TelpER2Jjamhwei1QWTk0UXZRYk93ckpJdk9tbWhhV0hkRUpNaDhXOTFIdzRGaVptbF92b053QW1kci1aRFZIbVdvQy1vSDF0dHRMeHNJRHk1X0NMNzE3a09CemQwY2RQRjFYNFRsUTdWemFFOHJzU054dw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "The US central bank has raised interest rates, affecting global markets and gold prices.",
+   "ts": "2026-12-19T11:01:21.193315+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher US interest rates can pull foreign money out of India and impact global asset prices like gold."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "93d67af4c9e408a9",
-   "impact": 6,
-   "line": "Brent crude oil prices rose above $85 per barrel due to worries about supplies from West Asia.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSTdpaWtWTnl2RHE5c1dTcFJneXBQOVJjUU15d2xLdG02cWtkeGlfU2dlOUp5ODBYOTZrWDlzUTVLSkcyS1RDalRmNVdKUzRfS25BYzNsR2FyZ1dNVXdCRVBpWU1UZEREcklyRFdiMVFLRXdIMDlKMHBEckhsek1UX1M5TUpFdTNKR281YmZndkxwSVh1Vkl1OHp5YzRCb3FCYW15dDdkRFFIWFZhRGtJa1czTzNITkxsYzRJbEpVM1FzanprNk1zZTA2OFV6NG9TRGpzc2ZTT09xUGREaXh4TnlxSGR5VWt5S0ZLTVRvUlBBbEZyLTB6LURR0gH_AUFVX3lxTE5BNF9DUHhWdGV0S041NTFPTlhHTERxcUQ2ejdmZEVPMXBSMUg5cFdoWlNCSlVpWFBBTERJdnVNMHlHdVl1WGhoUThRWVYzVExjTFUxN0tSVmhRVTRoQ3R3bHhFWElzTjZ0dkdid2dGUjdEYmRsSHI4VkVsNFBzdnVrWjl1djNPXzdCZVFFVkNhdTh0NkNyeWttcVdLUWNIZ1JzQ0kycFlxSE5JdjFUUGFDbklMV0JYcWpGUDFqNHBfdVlSRmh4dFBmanFzN01NWlhXSEFSX1FKNEVQWDB0aWx5SWNjaEYwaHE1dnVKaVF1Y0JUNlRPQlpvVl9JY0pNOA?oc=5",
-   "norm": "brent crude ticks back above 85 as west asia tensions raise supply risk concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent crude ticks back above $85 as West Asia tensions raise supply risk concerns - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T01:12:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10531,6 +10515,32 @@
    "ts": "2026-12-19T10:33:55+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "bbd06aa379070428",
+   "impact": 6,
+   "line": "The US central bank has raised interest rates, affecting global markets and gold prices.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TelpER2Jjamhwei1QWTk0UXZRYk93ckpJdk9tbWhhV0hkRUpNaDhXOTFIdzRGaVptbF92b053QW1kci1aRFZIbVdvQy1vSDF0dHRMeHNJRHk1X0NMNzE3a09CemQwY2RQRjFYNFRsUTdWemFFOHJzU054dw?oc=5",
+   "norm": "us fed raises interest rates what it means for gold prices and global markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate shifts can influence borrowing costs and foreign capital flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
+   "topic": "US interest rates",
+   "ts": "2026-12-19T07:29:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11048,22 +11058,6 @@
   }
  ],
  "seen": [
-  "e482ec271ec154a9",
-  "f6830a58d9d168c2",
-  "a23afc71865616f2",
-  "1d5d5beddfae87ca",
-  "fd9e2cc6241801d2",
-  "b389cdae2108e5d1",
-  "3527eab8c22b2952",
-  "311de5c2febc61f8",
-  "68570e313ccf2ba9",
-  "a3b481a678ffe612",
-  "5acf32ba5d38e8fa",
-  "116af4b3aa44d19a",
-  "6e4754adb35b286b",
-  "5daee01159aa523c",
-  "c44301b02e5a9d49",
-  "2d9f0dd3f666f519",
   "a1a90bcc31165b73",
   "e2a02912d12e0b8d",
   "030fc8eed86b27bf",
@@ -15047,6 +15041,22 @@
   "89589074524fb7cb",
   "3729e2ec640d3245",
   "5a161f145bdeda64",
-  "8bf1d0dc0511a3f0"
+  "8bf1d0dc0511a3f0",
+  "80bc4074f8a64d80",
+  "9c05260dafd858fe",
+  "7f8941d8d49c4281",
+  "8fd496385411ab3f",
+  "e00e02e59fa42497",
+  "195bc56b5c00f9ff",
+  "b92a940d67a31450",
+  "eceac7d13ff73f5e",
+  "cd928ea7cd279ba2",
+  "878cf141a0bf741b",
+  "c64f3e4eb7b9efb9",
+  "14a722643c89362c",
+  "d4ca33e0a7b3d6bc",
+  "bbd06aa379070428",
+  "f1bcf832eeee8f75",
+  "f0be1733aa92da2e"
  ]
 }
