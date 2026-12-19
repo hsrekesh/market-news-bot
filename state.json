@@ -9,61 +9,29 @@
    "ts": "2026-12-19T15:45:49.701609+00:00",
    "verdict": "positive",
    "why": "Markets care because lower interest rates can reduce borrowing costs for companies and boost spending, which generally supports stock prices."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTJNRGlQeU9rcUIydnZDeU91Sy1uT29oZm1NY1FxaDJpNWdvQTVxSElPd0NhTFNNNkxSanQzUThSVm5YNlVPcTVQbkpqeThQWXRua1RIaE5wam5jZlo4UHlLZm9FUFFVQ2xuRFgxUTNlaElOR3VEVmxnV0lGbmZqQlRoajZZdEpzX1QtZjJqMWhob1k0ejhMNE5fclRJZnlwT1VrZlcxWS1TTkJrZ0Q5aE5rd2N3Q1JHY1BIcV8zN0s4am5nTjFfLXJR0gHMAUFVX3lxTE52YXd2RDZIbFdCZTQ1T1RWVmNhMnZfUUxfSEYxTkpKcFdtWm93QUFSODc2eHo3T01ZekdPN0t1NDZ2UG5mdDVjQkh5VWlmSW82R1lFU2pjQkVFVkU2azdocDNvUzlETDZSVzNBT0w5aDJwbHRrd09acl95MXRpUURBamFMTVlpLWM5LVZvZVR6cE5rVUJQUTdXdm1Rck1DbFJFTFAxakhfN05GZUJyQVZLMjNpaTdEMGtLWWM5TmVfcXNMOTE5N01FTHFLRA?oc=5",
+   "sec": "Realty, Auto, Banks",
+   "src": "UNCONFIRMED - single source (Rediff.com)",
+   "title": "The RBI raised its key lending rate by 50 basis points to fight stubborn inflation.",
+   "ts": "2026-12-19T17:01:18.493627+00:00",
+   "verdict": "negative",
+   "why": "A sharp interest rate hike raises the cost of capital for Indian companies and can slow economic growth. Stock markets generally face pressure when borrowing becomes significantly costlier."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUd3dl9LS0FGSkU4Q3dqQ2szdTBhb0ViZ1d1MDhESUU4dEdNZlhBU3BWUTNuNURrVkJVTTRLVFlqeGdhRi1JSVpqMHl3TnRicThQM3pVUHZuRmFSWEw0UHFZUDlBbUJHREwxanB2b3hyOGxYTVVYT0VkSFdTVzdVajlFSUtrNHlDM2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Analyst Mike McGlone says crude oil and Treasuries signal deflation risks in 2027.",
+   "ts": "2026-12-19T17:01:18.493627+00:00",
+   "verdict": "mixed",
+   "why": "Global signals about future deflation or slowing demand can shift foreign investments and change how central banks manage borrowing costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "b12f16296d0b0567",
-   "impact": 5,
-   "line": "Indian stock markets opened lower due to rising oil prices and a weaker rupee.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3dpN0o3VTFyMHh2LUh2TVZEUzhqcy1EbU1Za2ZkU2cyRnVPYkJwTmpCSmRsN3pTUXBNb0o1Z2M5UXdmem9SemhTU3NDX29HUUIwbVpEZ2s1RjkwSDVhVmlFUmpPX1NqVXZkSG5INTJsclBCSUJpU2xtT2lxRXI5TThTeUE1T0Q2OTNfSGNXN2g4UUtNTWF2bEJ3aUtuNVJUT1hOYi1zOTZZeGFtZU1JMzFWU29fanZmU293?oc=5",
-   "norm": "indian stocks open lower as oil surges rupee weakens gold gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices surged.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Indian Stocks Open Lower as Oil Surges, Rupee Weakens; Gold Gains - Investing.com India",
-   "topic": "Indian market opening",
-   "ts": "2026-12-17T03:49:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "932e415425f7902e",
-   "impact": 6,
-   "line": "The price of Brent crude oil is moving close to $88 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWVrOW44bzh2UF9lSGc1TWhiNWpyOTQ4b1BHREotTnA4REtVcjlqR25ldXd4X3RNTWlQcFZnb0dOLWU2dlN3Y0oyUGN6RElkNHNLNjl4S0xLLUh5bDJoVk1EYlI3c1NYMXE0TTAzVUhmeDdhSTNfQ3JJR3dhNVlHRjR4bnVTSnM?oc=5",
-   "norm": "brent crude oil price approaches 88",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices increase revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Apa.az"
-   ],
-   "title": "Brent crude oil price approaches $88 - Apa.az",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T04:42:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10551,6 +10519,68 @@
    "ts": "2026-12-19T16:33:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "585d7a734e324415",
+   "impact": 7,
+   "line": "The RBI raised its key lending rate by 50 basis points to fight stubborn inflation.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTJNRGlQeU9rcUIydnZDeU91Sy1uT29oZm1NY1FxaDJpNWdvQTVxSElPd0NhTFNNNkxSanQzUThSVm5YNlVPcTVQbkpqeThQWXRua1RIaE5wam5jZlo4UHlLZm9FUFFVQ2xuRFgxUTNlaElOR3VEVmxnV0lGbmZqQlRoajZZdEpzX1QtZjJqMWhob1k0ejhMNE5fclRJZnlwT1VrZlcxWS1TTkJrZ0Q5aE5rd2N3Q1JHY1BIcV8zN0s4am5nTjFfLXJR0gHMAUFVX3lxTE52YXd2RDZIbFdCZTQ1T1RWVmNhMnZfUUxfSEYxTkpKcFdtWm93QUFSODc2eHo3T01ZekdPN0t1NDZ2UG5mdDVjQkh5VWlmSW82R1lFU2pjQkVFVkU2azdocDNvUzlETDZSVzNBT0w5aDJwbHRrd09acl95MXRpUURBamFMTVlpLWM5LVZvZVR6cE5rVUJQUTdXdm1Rck1DbFJFTFAxakhfN05GZUJyQVZLMjNpaTdEMGtLWWM5TmVfcXNMOTE5N01FTHFLRA?oc=5",
+   "norm": "why rbi mpc went for a aggressive 50 bps rate hike to tame stubborn inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates increase monthly EMIs and can dent housing demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier vehicle financing can slow down retail purchases of cars and two-wheelers.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Lending yields increase, but loan demand could slow down as borrowing gets costlier.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Why RBI MPC went for a aggressive 50 bps rate hike to tame stubborn inflation - Rediff.com",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T16:32:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "d14efa3049801e79",
+   "impact": 5,
+   "line": "Analyst Mike McGlone says crude oil and Treasuries signal deflation risks in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUd3dl9LS0FGSkU4Q3dqQ2szdTBhb0ViZ1d1MDhESUU4dEdNZlhBU3BWUTNuNURrVkJVTTRLVFlqeGdhRi1JSVpqMHl3TnRicThQM3pVUHZuRmFSWEw0UHFZUDlBbUJHREwxanB2b3hyOGxYTVVYT0VkSFdTVzdVajlFSUtrNHlDM2c?oc=5",
+   "norm": "mike mcglone crude oil treasuries signal deflation risks in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Potential deflationary pressures and lower crude oil signals can weigh on energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Mike McGlone: Crude oil, Treasuries signal deflation risks in 2027 - Traders Union",
+   "topic": "Deflation Risks 2027",
+   "ts": "2026-12-19T14:47:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11089,16 +11119,6 @@
   }
  ],
  "seen": [
-  "0da185536b8f9110",
-  "edf1f489fc2c0c4c",
-  "fd6795c357102517",
-  "a300e5b52048ca0f",
-  "9c200bd28b70a172",
-  "5b568c8e73d825e5",
-  "c47ca3ddef8fc96e",
-  "3ed49d982401e62b",
-  "bd7b615d6fccb08b",
-  "bea5b34e0b202616",
   "82d0b5331b1d4570",
   "272d4a0cf71b8e6c",
   "60c8f71769172718",
@@ -15088,6 +15108,16 @@
   "53641b6793c0ff24",
   "1a6c124d445870ad",
   "c3df2ed52aba6dfc",
-  "ebbe317fe929cdc7"
+  "ebbe317fe929cdc7",
+  "899124aef24b4030",
+  "62aa2d18487f4416",
+  "808ec856fefd46d8",
+  "2b5c8d6d7ec0ef6e",
+  "dc39610a260cc128",
+  "abbf476ed6792680",
+  "f42df56a4a4efe25",
+  "a4666b16e4381960",
+  "585d7a734e324415",
+  "d14efa3049801e79"
  ]
 }
