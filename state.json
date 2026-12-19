@@ -39,55 +39,29 @@
    "ts": "2026-12-19T14:45:50.566489+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import costs, which can stoke inflation and hurt corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s5ZjRyT20xRlFWZ0tKaUdPdGhZN1VfR2d4STAtUmZuRzA5SHp6VzNjZEpoUU93ZE1sb2swcmp3UG1WZHh6T044X3R2STZpdERUVmZSbkxhZE1nQllTWlFjZXFlMnhCZDNfMWlVUHhOUGdxMHUyV0xnbnpiR3RLYWVWREhUdjZvbm5QS1dR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (MarketForces Africa)",
+   "title": "Global oil prices increased due to supply risks, with Brent crude recording a weekly gain of 4.8 percent.",
+   "ts": "2026-12-19T15:01:16.612472+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher oil prices increase import costs for countries like India, which can push up inflation and impact company profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnhKMFpFS0R3RXdPQ2kzZmVxTjF4MU1rai1lQnJ1dHZZUjk1WEN6MWhNdS0yN2ptcVdpdUJQQ2tJaHFwV0FGSHFQb2FfVmFQYzNFX1hQTEZFeDRrT2F4WU9Wdk1PalF3eGY5MnFEcHItLWNXRGJhbFB6RW80ZmM3dl96RQ?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (NiftyTrader)",
+   "title": "Foreign investors bought shares worth ₹10,393 crore in five days, but the Nifty index still fell by 0.8 percent.",
+   "ts": "2026-12-19T15:01:16.612472+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because a drop in stock prices despite heavy buying by large foreign investors suggests underlying weakness or selling pressure from other domestic players."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "300db2ababf68fe4",
-   "impact": 5,
-   "line": "New Delhi is seeking foreign investments alongside tariff reductions for market access.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRG9aODRyWGpDcnlWYU5GbDJaUmxValBqRl8xTXBOWXozZ1QzbUw1NFhmVE1MS1RUUlpuZ1FvT0FoZXpQS3NGY3Y3VlpOLWlNN3VIT2pSUl9vNjFFcGwtYmRRdUVnTWs0Vl90RVJ1WDhaZjJXZzNBWFVVYWEyR2syOXJmZlhKaFUwNXhaN1dNQ19RQjNDY3Fkb09oM1o2NS1BcFRhMXoyX3d2M1NK?oc=5",
-   "norm": "new delhi wants capital not just tariff cuts for market access",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Lowy Institute"
-   ],
-   "title": "New Delhi wants capital, not just tariff cuts, for market access - Lowy Institute",
-   "topic": "Trade and Investment",
-   "ts": "2026-12-17T03:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5749ac2a808e455a",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open lower due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUtJRlAtY3ctT0sxbU9JWThpaVVBTXM1UGpLRzhqTU1TcUFwNWZKd3Q3d0hBdUNxTXZpNjhnLWw3SmtMUlBUSmpLZlZGeWJ0bFFJU1FvMUV1cHVxYU9oU0x1X01BQXFNRW5XUXJyRUZ6MkhiNWFKMVlMaVZDNzNjRFFDSXNoRmc4ZlpLbkZsQlBOanRyWFlNU0U3cFlZbXEwc0h5ZlFQVGFjX3lNbFVRaGdyUENrOG5NckNHb0tpeWMtaWtrRDdNNEZhMUQ?oc=5",
-   "norm": "opening bell markets likely to make negative start amid rising crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil costs create negative sentiment for the market.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investment Guru India"
-   ],
-   "title": "Opening Bell : Markets likely to make negative start amid rising crude oil prices - Investment Guru India",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T03:26:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10562,6 +10536,58 @@
    "ts": "2026-12-19T11:36:42+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "02b5358a5786b543",
+   "impact": 5,
+   "line": "Global oil prices increased due to supply risks, with Brent crude recording a weekly gain of 4.8 percent.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s5ZjRyT20xRlFWZ0tKaUdPdGhZN1VfR2d4STAtUmZuRzA5SHp6VzNjZEpoUU93ZE1sb2swcmp3UG1WZHh6T044X3R2STZpdERUVmZSbkxhZE1nQllTWlFjZXFlMnhCZDNfMWlVUHhOUGdxMHUyV0xnbnpiR3RLYWVWREhUdjZvbm5QS1dR?oc=5",
+   "norm": "oil prices climb on supply risk brent logs 4 8 weekly gain",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy and oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "MarketForces Africa"
+   ],
+   "title": "Oil Prices Climb On Supply Risk, Brent Logs 4.8% Weekly Gain - MarketForces Africa",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T14:48:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8fe97e68deee2bb8",
+   "impact": 5,
+   "line": "Foreign investors bought shares worth ₹10,393 crore in five days, but the Nifty index still fell by 0.8 percent.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnhKMFpFS0R3RXdPQ2kzZmVxTjF4MU1rai1lQnJ1dHZZUjk1WEN6MWhNdS0yN2ptcVdpdUJQQ2tJaHFwV0FGSHFQb2FfVmFQYzNFX1hQTEZFeDRrT2F4WU9Wdk1PalF3eGY5MnFEcHItLWNXRGJhbFB6RW80ZmM3dl96RQ?oc=5",
+   "norm": "fii dii data fiis buy 10 393 crore in 5 days yet nifty falls 0 8",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Broad market movement reflects mixed trends despite foreign inflows.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "FII DII Data: FIIs Buy ₹10,393 Crore in 5 Days, Yet Nifty Falls 0.8% - NiftyTrader",
+   "topic": "FII DII market flows",
+   "ts": "2026-12-19T10:12:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10572,7 +10598,6 @@
  "last_risk_check": "2026-12-19T14:15:49.087680+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
-  "013b3bc26fb2ec22": 1,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
@@ -11092,16 +11117,6 @@
   }
  ],
  "seen": [
-  "bee11aa547c64338",
-  "623172a0f4a0e52e",
-  "27078a7092d66d3f",
-  "74d87a0cb0c65c1a",
-  "98f1f1f6c9c1b7f9",
-  "076ccda1c7152e6c",
-  "c38506a24bbd2fce",
-  "735aaa9b4bde2dc8",
-  "5429c3c29d7021e0",
-  "c664e41481152915",
   "e0bedba16ea0e3c2",
   "0e99acd9e2b0b3aa",
   "d5e4f60d23d8e1c8",
@@ -15091,6 +15106,16 @@
   "1c08b41474dbf83d",
   "1e4a759678f514df",
   "714b0ee638dadeb6",
-  "7d5cadb86a114696"
+  "7d5cadb86a114696",
+  "a04bd16b4397e83c",
+  "a243cc7956557b24",
+  "b09d93c6af70e642",
+  "8a467b2823b6768b",
+  "c0e988b8a2312d9c",
+  "f0a7197a83aceaf5",
+  "02b5358a5786b543",
+  "79104c33a329195d",
+  "013b3bc26fb2ec22",
+  "8fe97e68deee2bb8"
  ]
 }
