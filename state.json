@@ -35,26 +35,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "42d388e9367a4ea0",
-   "impact": 5,
-   "line": "India and the EU are discussing a trade deal involving tariff cuts for sectors like chemicals and seafood.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUJfaWlNNWhfM3JmRTZsbWJ5M0t3VGtaYTF0T2FFdGpYVHJSUGZTNURSeWRDWGJGcVVDN05pekNsbmRndHJkWFFIRDBZUFR0d1lCZVYxT1NNdzVzT2hzWFBUazlETndHeldFV1JkWjBzNm1DVElWTEc2UTN3QkN5b21iaklCN3A2Tk9ENUI0YTBwTHZsdHFZMlctNHV6X2pId1RmVGRpNlgzT0JzOXVuM2pkTVkwVlpDSUpkOThLTHNpVEpTOXFKcS12Y1dZWXJuZlRQWHpYSVZsSXNWMURaZjRmeDFhc2ttaXliRXE0T0Q?oc=5",
-   "norm": "india eu trade deal chemicals to seafood which sectors and stocks will gain from the fta tariff cuts",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "India-EU trade deal: Chemicals to Seafood – Which sectors and stocks will gain from the FTA tariff cuts? - Upstox",
-   "topic": "India EU trade deal",
-   "ts": "2026-12-17T03:09:11+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "a966a35f67b3bec0",
    "impact": 5,
    "line": "An India-US trade deal offers tariff relief but comes at a price.",
@@ -10534,12 +10514,43 @@
    "ts": "2026-12-19T13:42:20+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4206bb7caf187b95",
+   "impact": 3,
+   "line": "The RBI governor highlighted the importance of bringing more people into the formal financial system.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlpCVDdaMVhIU3h1cHJCVmN2dWRRaDRGUW5ITXpBeHpVZ2VQRk9tWnBuc2VsbzhhbldHQ0FpOE1ZeVF3ZmhweERMMTNPa09pQW9QOVlFWnRyUzRJcHo1b2RmN0dCR25wTm5NaE1LckxEYWtQWkVYcDlfbDN1NDk5aEV2bXFpQXdMV2ZMNXQ4MjhZZWJCb0R1WEp2TWtBZjZzakQ5WS1OMFNFMjZCZ0ZFbGVmU0pCS3V2dE5jYTYyWnZfNThaWWhPU01WVjZieDZrLXo5Y9IB2gFBVV95cUxNLVpEZEZvVGVPOTNOaE8yZU56eTUzMXZ5U2g3XzF1MDBjb1FyYnNDZnBiWXI5T19OclVLRjAtc0xaVTRieWxjNVoyRWJaQktnUTNYcDVnLV9ibnhlUWhpczdpZzcyUER4cVVpTFg5RzQzcnQ3RjFJNWUtZjBUdzBhN1djUFlMdzhXZWFnSFVza2YxMjBxZ3MxMTVNVk1VZFpZcHotVkdGOEtXa0F3S3lhQV82bkpQcGVLWDVRS3JKV2lMdzV2N3p4R29iaGk4YjBEUmpCTENEbDFFZw?oc=5",
+   "norm": "rbi governor flags need to reach people outside formal financial system",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Expanding the formal financial system brings in more customers and deposits for banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "RBI governor flags need to reach people outside formal financial system - Business Standard",
+   "topic": "Financial inclusion",
+   "ts": "2026-12-19T14:22:51+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [
   "2026-12-19T13:31:14.408038+00:00"
  ],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T12:01:19.823609+00:00",
@@ -11065,13 +11076,6 @@
   }
  ],
  "seen": [
-  "c395cf83f90798e5",
-  "b80920d24eaa7c2e",
-  "67352a8e3278c31f",
-  "d944fd0e3cc346c0",
-  "629da6caa2fde27b",
-  "2a5fc4b497c8f1aa",
-  "b4ae83db80e44666",
   "fdfe311f2cbd5ee5",
   "03c82ca6a84fad82",
   "da7f8a6860a8e7d7",
@@ -15064,6 +15068,13 @@
   "2b48b8e626b23c73",
   "5dcbd8ae4e7c63c0",
   "40acdc76ea90f61c",
-  "f02c10276dec3401"
+  "f02c10276dec3401",
+  "27a812625f0d5377",
+  "d2e1b796b7f3ef17",
+  "cec128f17d4cca9f",
+  "919de2340b7d5a33",
+  "fae9686fa61f9d13",
+  "192228029d763ea4",
+  "4206bb7caf187b95"
  ]
 }
