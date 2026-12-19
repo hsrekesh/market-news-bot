@@ -29,88 +29,39 @@
    "ts": "2026-12-19T04:15:46.643055+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in rules for overseas investors can impact how easily foreign money flows into Indian stocks."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEFLemhiaGlvV2U0T0xrMkpscjZNT2ZFZWktc0FJOHc3Yi1VVGduWEtNN1RkNWxRaDRYVzB5OVhKdlc1M3g4UlpfQ3kyWFVUZ2NyeTFlbUJkOER5NDcwalZaazhDU2pVcDRyaElBUUtfTnZmb1c0WHVUS0lFMkxhXy1FZWlSQzhuc01J?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CEOWORLD magazine)",
+   "title": "Global oil prices diverged as Brent crude finished the week above $90 a barrel.",
+   "ts": "2026-12-19T04:31:04.165873+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import costs for countries like India, stoking inflation and putting pressure on currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mSUdoTmV3U09zZDZtYVV0c3N2cGU5MEttOXFVdE5oSHlTNVRBOXNmU3U5b1FIYjNQOHlnSXVocktna204NXpvdGxkb1g0bm0xd1VETHlyNVNaV2FDb2JTTEp3Z0ZpSGZuVmRzSFUyS1VKTDQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "US Federal Reserve interest rate decisions affect gold prices in Tamil Nadu.",
+   "ts": "2026-12-19T04:31:04.165873+00:00",
+   "verdict": "mixed",
+   "why": "Gold is a major asset class and store of value for households and investors in India, and global interest rates often drive its price."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm55SW00T3pXWHZxTExlYmphTU44WWdzYlRObnBGU0VhMW80dkEwRm0yS0lORExBTW5BWTFlaE93bGVjX2FoUUxXRzZKdUl6aXdoSlBjWEFIZW9UVVhtUmtpalJNR3J3R3I5TXpFeks2YzZ1MDVrR183RVdobTdGNXBNRVBzdjZBU0ZadkJOVzdnTWFpQ2NaYzJB?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (Goa Chronicle)",
+   "title": "The Reserve Bank of India raised its key interest rate by a half-point to control rising prices.",
+   "ts": "2026-12-19T04:31:04.165873+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, which can slow down economic activity."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "47af5bf43e468dd3",
-   "impact": 5,
-   "line": "US crude oil inventories dropped unexpectedly by 2.074 million barrels instead of rising.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjNiY1BKN2M2Z1BaOVpEaFd3Mi1KYlEtVWFCdURCd1VDN3Q2QWlnNHFWTFlBaUZ0eUpTYmdzeDdOdzRQY0dIZTVjbVNIQUJiTWRVenR6YVczcmdYV19vakgxM09ZSTlqcUVwRm5WT0loN3VPcHR4TTJIZUliQnJiZFB3VG5vS2c0OGVwUTI2YUxFbklpdTdKSl9ZanZpZkNpaFlF?oc=5",
-   "norm": "us eia crude oil stocks change dec 11 2 074m vs exp 0 9m prev 2 360m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower than expected US crude inventories can support oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Stocks Change (Dec/11) -2.074M vs. Exp. 0.9M (Prev. 2.360M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e85256e2d66ddf67",
-   "impact": 3,
-   "line": "US crude oil imports fell by 1.690 million barrels for the week ending December 11.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTUJ1NlY1Vk1oSW5JOGk4bHNyQ3lwQ1ZWalg3a3RERFcyQmtyRDRFSVBXcE5Ndm5jVWhmczhBMVNNNUUwLW1faEMwOGdUVDhaZkpiVWJSbVYtT1RKTDQxc28wWVJyRUFVYWdiZTd5TmdLQlZHV2RwQ1FIaEhtUXFoWWd6c3RlZXdYaWx2UzRLNndBSjJrcWc?oc=5",
-   "norm": "us eia crude oil imports change dec 11 1 690m prev 0 920m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in US oil import data influence global crude prices, impacting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Imports Change (Dec/11) -1.690M (Prev. 0.920M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "776cae6e335ca8c7",
-   "impact": 4,
-   "line": "US crude oil inventories dropped by 2.1 million barrels.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamVPUmZzdUdkdV9ZdXZlbWJlRVczcHg2TExqaHIzM0p0NVZhM1JoZ3dtSk45UTJiSzJPcEI0alZ3ZDBDRV9ad2xKbmRaa2tldkU0NGFRSmVBWHNPVll5R2xUcURYTWtkS0dreDJBek5hYnVrX0I3THNyMXh1OGZNWTVjaTZKT21KWlHSAY8BQVVfeXFMTkZnMG15ZE5KY3d0TURSTEZBa3lMMHNacnc5R3VGdmpnSkd5eXlmY25faXBGcHFiRm1zVW1ydkZ1c0NtUkc3VXZ4dW5VRElSWVpmTnJWTHBDR3A5Q1lnLW0tdlhEOFAxWHItUUIySmRjeWJuTnE3R2MybHJUZmNELTdlUkFBWFRnNHJVcEZIYUE?oc=5",
-   "norm": "eia us crude oil inventories down by 2 1m barrels",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower US crude inventories can sway global oil price trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Forex Factory",
-    "Oil & Gas Journal"
-   ],
-   "title": "EIA: US crude oil inventories down by 2.1M barrels - Forex Factory",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T16:00:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10454,6 +10405,88 @@
    "ts": "2026-12-19T03:57:42+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1f533c05baa2addc",
+   "impact": 6,
+   "line": "Global oil prices diverged as Brent crude finished the week above $90 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEFLemhiaGlvV2U0T0xrMkpscjZNT2ZFZWktc0FJOHc3Yi1VVGduWEtNN1RkNWxRaDRYVzB5OVhKdlc1M3g4UlpfQ3kyWFVUZ2NyeTFlbUJkOER5NDcwalZaazhDU2pVcDRyaElBUUtfTnZmb1c0WHVUS0lFMkxhXy1FZWlSQzhuc01J?oc=5",
+   "norm": "oil prices diverge as brent ends the week above 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "CEOWORLD magazine"
+   ],
+   "title": "Oil Prices Diverge as Brent Ends the Week Above $90 - CEOWORLD magazine",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-19T03:40:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "eb8a2914769c2287",
+   "impact": 5,
+   "line": "US Federal Reserve interest rate decisions affect gold prices in Tamil Nadu.",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mSUdoTmV3U09zZDZtYVV0c3N2cGU5MEttOXFVdE5oSHlTNVRBOXNmU3U5b1FIYjNQOHlnSXVocktna204NXpvdGxkb1g0bm0xd1VETHlyNVNaV2FDb2JTTEp3Z0ZpSGZuVmRzSFUyS1VKTDQ?oc=5",
+   "norm": "how us federal reserve interest rate decisions affect gold prices in tamil nadu",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-18T23:38:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "98590389b8bc22a8",
+   "impact": 8,
+   "line": "The Reserve Bank of India raised its key interest rate by a half-point to control rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm55SW00T3pXWHZxTExlYmphTU44WWdzYlRObnBGU0VhMW80dkEwRm0yS0lORExBTW5BWTFlaE93bGVjX2FoUUxXRzZKdUl6aXdoSlBjWEFIZW9UVVhtUmtpalJNR3J3R3I5TXpFeks2YzZ1MDVrR183RVdobTdGNXBNRVBzdjZBU0ZadkJOVzdnTWFpQ2NaYzJB?oc=5",
+   "norm": "rbi minutes show why five policymakers backed a half point rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates impact borrowing demand and loan pricing.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates can reduce property buying demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier vehicle loans can slow down car and two-wheeler sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "RBI Minutes Show Why Five Policymakers Backed a Half-Point Rate Hike - Goa Chronicle",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T04:28:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10947,19 +10980,6 @@
   }
  ],
  "seen": [
-  "c3c8c54bdc1e4d8e",
-  "3a57daed38b60ef4",
-  "c8e59e714d53509a",
-  "5af222f1e3951922",
-  "398273626dabfd30",
-  "181d3d714d1c29e2",
-  "96b37edee431722d",
-  "a1bf5bfa4db29cbb",
-  "69bb2c69f3152016",
-  "cedb27112c674bef",
-  "1c3d82736bc0b439",
-  "ac21f8fe144ed888",
-  "8367744ee5894d0b",
   "7781ae971e9f675c",
   "fcaaca4681ebfdb6",
   "a0c12fc341811c44",
@@ -14946,6 +14966,19 @@
   "92daea5dba89e4ea",
   "cf57b3eb341c60cf",
   "74bcbed3b918cd86",
-  "2e39abd6939cd730"
+  "2e39abd6939cd730",
+  "1064c5948e70fb07",
+  "d10c72059a96e3b0",
+  "89cd8be80893da11",
+  "7834850e0b59bd09",
+  "e1c83f6e254bcd1e",
+  "aa691a1622a69f9e",
+  "8b44bdaf760e0281",
+  "1f533c05baa2addc",
+  "eb8a2914769c2287",
+  "f9b00e06e3c0e381",
+  "98590389b8bc22a8",
+  "64b354d391a26400",
+  "cebd858e8ec3e156"
  ]
 }
