@@ -19,63 +19,19 @@
    "ts": "2026-12-19T12:31:06.948804+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in trade tariffs directly influence the earnings and growth of companies that export goods to the United States."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3Q0RVNlSzJGWmdCU29fZll4MUNUQVI4dEpieDgxMktic2xyOEJjTVhkdkdxNklQUGd5cXVLQjFtT1lObDlqV2tBMkQzQUt6bm0zODVwa2ZCdWpoanZidUJSWGVoc2dqNm04TTF2bmxZajE2a01KV09kTV9odFRMZ0dpVEJ2UGhXZTRRbmRIRndHbUFyRkRsMVR3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Antigua News)",
+   "title": "Global markets saw the tech-heavy Nasdaq jump while crude oil prices touched $90.",
+   "ts": "2026-12-19T14:15:49.087680+00:00",
+   "verdict": "mixed",
+   "why": "Higher oil prices and foreign yields affect import bills and the flow of global money into India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "a88a52e43342fdd5",
-   "impact": 5,
-   "line": "The Indian rupee is expected to weaken against the US dollar due to a stronger dollar and rising oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
-   "norm": "rupee set to retreat on fed driven dollar rally higher oil",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices increase costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Reuters",
-    "TradingView",
-    "Investment Guru India"
-   ],
-   "title": "Rupee set to retreat on Fed-driven dollar rally, higher oil - Reuters",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-17T02:46:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "11ee4084654a2698",
-   "impact": 5,
-   "line": "A top US central bank official says falling energy prices might help reduce price rise pressures.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdkJEZ2FxTDR5Mk1xeG4xQ2JuZzZzY3E3aklIMkN4d3RrNFBlY3F6QlFTSDNFVVRWUnY1dDlxZzI1Zm01QUtadUpHNldWZXZwM3JkUzZlQklRODhwQzFwZWREcWxyTVN3dnd6cFZTMk1mRlZNNVJBTzVVRVhmcFMyb0RGNjNaUQ?oc=5",
-   "norm": "fed vice chair says falling energy prices may ease inflation pressure monetary policy to be adjusted based on econ data",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower energy prices can ease broader cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "AAstocks"
-   ],
-   "title": "Fed Vice Chair Says Falling Energy Prices May Ease Inflation Pressure, Monetary Policy to Be Adjusted Based on Econ Data - AAstocks",
-   "topic": "Fed interest rates",
-   "ts": "2026-12-17T01:11:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10526,6 +10482,58 @@
    "ts": "2026-12-19T13:29:03+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "40acdc76ea90f61c",
+   "impact": 4,
+   "line": "RBI Governor Sanjay Malhotra urged banks to bring more citizens into the formal financial system.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQLUx5ekMxbGtlU0FNQUo0bVZJbWltTWRjOG52UzgxWEhOVlIwRUJJRUxzemZIOGx2cTdxdXdLZmN4WDBzZ2dmTDRST1J4Z2Z4Tkd4RkxqUmZhS0IteF9FM0l4eElheEhyVWV5bFJONm9MTnA2dTBNbHZ3SnNJYWU1TTRHOUdIUXJJczVkeHg1LUVFNzBKcDFBeEZDNjRoZHNXZFVNcXliUE12YzBybmlhRVlnMjRNNGozUGkzU0RTTEhCdXo5OEx1OHBHWkgzWm12amE4WXd2OHZpNkk4MUVkSWxmbEE3Y0FXWjFrY0xsY1lUVzU5b1lVUGRmaG1RajUzQnhLVDNhQ3B5d9IBjwJBVV95cUxPaWRHR0lBS0c5TG4yamkxUldKREEtUm42dExmLTVGMGdlM2xmVUQ2Nnp4ZjFWLU1BeFA3ckpoVF9KTHN3SnFTd2lYRTVSVDB6SmgxNlZiWEsxekhYMEdGc21tdElYc004RUw1a0ZGVnVvWXZYSEhSQnNPc05CSWZzMzRJT1VLNkh2YzVvQ2I1X2NENk5tMlI3cGNBSkJqU0JNN0d3OV94VVZCdjlVWVNFU1A4b3pZN0RLR1dFSGN6SGhFU1hXRXNrdFVQSjRlV3hUNGJNS2djWV85cjhSTEI4Y2JRZ0xyVkhVVWo4aXk1OVZYSml5TFZZMlVYczBVa2xRZncyMFcyd0xRX2JlVm9Z?oc=5",
+   "norm": "rbi governor sanjay malhotra pushes banks to bring more people into formal financial system",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Expanding the formal financial system can bring in more customers and deposits.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "RBI Governor Sanjay Malhotra pushes banks to bring more people into formal financial system - The Economic Times",
+   "topic": "Financial Inclusion RBI",
+   "ts": "2026-12-19T13:58:23+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f02c10276dec3401",
+   "impact": 5,
+   "line": "Global markets saw the tech-heavy Nasdaq jump while crude oil prices touched $90.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3Q0RVNlSzJGWmdCU29fZll4MUNUQVI4dEpieDgxMktic2xyOEJjTVhkdkdxNklQUGd5cXVLQjFtT1lObDlqV2tBMkQzQUt6bm0zODVwa2ZCdWpoanZidUJSWGVoc2dqNm04TTF2bmxZajE2a01KV09kTV9odFRMZ0dpVEJ2UGhXZTRRbmRIRndHbUFyRkRsMVR3?oc=5",
+   "norm": "the week in markets nasdaq surges 5 5 as brent hits 90 and us yields near 5",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Brent crude reaching $90 affects energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Antigua News"
+   ],
+   "title": "The week in markets — Nasdaq surges 5.5% as Brent hits $90 and US yields near 5% - Antigua News",
+   "topic": "Global markets and oil",
+   "ts": "2026-12-19T13:42:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [
@@ -10535,7 +10543,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T12:01:19.823609+00:00",
- "last_risk_check": "2026-12-19T13:01:34.791543+00:00",
+ "last_risk_check": "2026-12-19T14:15:49.087680+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10559,7 +10567,6 @@
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f02c10276dec3401": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11051,15 +11058,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T13:01:34.791543+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T14:15:49.087680+00:00"
   }
  ],
  "seen": [
-  "3cc3b75d85e86fe4",
-  "2103cfd2cd452222",
-  "9ffda1cc4ca7b54d",
-  "e1eddd4de1d3d817",
-  "d577170f5e52d9cc",
-  "3179031483d3f6c0",
   "c395cf83f90798e5",
   "b80920d24eaa7c2e",
   "67352a8e3278c31f",
@@ -15053,6 +15058,12 @@
   "605a2779d20ab950",
   "7592c38b54e776eb",
   "b554ef4eb780555b",
-  "c157e022310a4d43"
+  "c157e022310a4d43",
+  "521292fbe69ad23a",
+  "76be146e0dfb95f0",
+  "2b48b8e626b23c73",
+  "5dcbd8ae4e7c63c0",
+  "40acdc76ea90f61c",
+  "f02c10276dec3401"
  ]
 }
