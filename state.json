@@ -4,26 +4,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "ea9cc739a0d95a56",
-   "impact": 5,
-   "line": "An India-US trade deal featuring tariff reforms is expected to revive the textile market in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlZJWGNVNmR5SXRrMHg0d1FqU0RaME1lQlF1RVpaTm9HWUJuMEhSRlhBd0RSZkcxSHJDVnhpNWdTUWFydmhGMWI3cDM0TzdBcmx2S1VVVHlMNTlaMWIzT1ZDLUFrbEl1Z2JSMkphdFJMbmtlcmN0ajlwR1pqWEJhVG00RFktT05YSmdNYUlwcTZpckZGZnpjd0NzVUJOelRra3l2Z2VVUEh2ekRQVEo0ZUE3V0VWN3lfaGxsd2t2dw?oc=5",
-   "norm": "india us trade deal sets the stage for a textile market revival in 2027 amid favourable tariff reforms",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "ChemAnalyst"
-   ],
-   "title": "India-US Trade Deal Sets the Stage for a Textile Market Revival in 2027 Amid Favourable Tariff Reforms - ChemAnalyst",
-   "topic": "India US trade",
-   "ts": "2026-12-16T20:05:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "13a0c232f2617398",
    "impact": 6,
    "line": "India secures major tariff cuts with 0% duty on textiles and leather under a trade deal with the EU.",
@@ -10422,6 +10402,32 @@
    "ts": "2026-12-19T05:46:33+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "51ebd1cc514b9fa0",
+   "impact": 3,
+   "line": "Global bunker fuel prices stayed mixed while crude oil prices recovered and Singapore VLSFO dropped sharply.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNnVzb2Q0Sm5INXNBdU5reHhkbkdJVjR2dTZTQlQ0WEJzVVBkTWxTbGJzdTVLSHlvS3dKR3F1QVVkZ3dvenE1OWFwV2VMS0V1cVZ2eEpITGJ6VVVLb1dOVlFMY0trT1ZrSEFSci04QUtYOFhMUk9Icmh5R0dfS3dmcUhWQUJyam5za2F6LXpZZG9SV2RGS3czSUF5Y0NUTjN6em1fOFJFelFQbGlETGNvWmhwT0R3NUtadTBVWU85WFljSnppRmFTRU5DZ3JjV0VIYy1BWEFWQzFQbUV5akN3bUlZM29CV2RVMVQ4?oc=5",
+   "norm": "global bunker fuel prices remain mixed even as brent and wti crude recover singapore vlsfo sees sharp decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil and bunker fuel prices are moving in mixed directions.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigMint"
+   ],
+   "title": "Global bunker fuel prices remain mixed even as Brent and WTI crude recover, Singapore VLSFO sees sharp decline - BigMint",
+   "topic": "Global bunker fuel",
+   "ts": "2026-12-19T06:04:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10919,15 +10925,6 @@
   }
  ],
  "seen": [
-  "c550a22094523ada",
-  "1e9852b130b81e17",
-  "72fb53d77e2f8c4c",
-  "9cc2ea7ed7fd55dc",
-  "95894c7541acea40",
-  "ed1352f7cb9da758",
-  "c219784a7206e8d6",
-  "47722bf40f95dc22",
-  "ad05dd858fee3437",
   "fd28e0db1d96e7ec",
   "8b984dbf3ac42338",
   "3373df3280987fe9",
@@ -14918,6 +14915,15 @@
   "934f0415299e1d4a",
   "24876041db2b444f",
   "f00b36ca7cb5f039",
-  "3662d5ecabf26c23"
+  "3662d5ecabf26c23",
+  "7c73ecf4cb265069",
+  "9f5fb3fbccd8ef73",
+  "f0d49a6c70a54e98",
+  "1ee1376e977e719c",
+  "14cf340cec4c92ad",
+  "a887979f2af6c9d1",
+  "89ee3b94495bfdcc",
+  "51ebd1cc514b9fa0",
+  "96f96a7a8959efb1"
  ]
 }
