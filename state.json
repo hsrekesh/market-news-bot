@@ -349,35 +349,19 @@
    "ts": "2026-12-19T00:45:50.320935+00:00",
    "verdict": "mixed",
    "why": "Markets care about trade agreements because changes in import taxes can directly impact corporate earnings and international trade flows."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkNwTmstbWxKMy1ZVE8wXy1ybXVuQ1hYcEJlY3VjdS1JY2syRDE0azVVdnkyRnlxMVU1RlhIZURHNE5tX0F5MndHZUpZc3NROHNzSnVBeTVGcG5pZkwxS3JGR3ZkdXI3ZENnSnBuNTBmbnRCamtSVU1HOGlDSVpzTlAxM2RsTHBCZWhYSHYxaUFKaDBUQmVoZGlmY9IBoAFBVV95cUxPZDU2dFJkcVpNbk9BdTh3TnotcUNxVzRKcURsRjBEeTBUWC02OWRtMGwzUklxT1FkcWR1ZWV6M1YzNkFHSDJrNXBkRE1jR05WWUlzVWZoTlZoX3NwSHl3N3IycG5FTlFpbXhhaGFoLVEwWlNVSU1iSGlWSWk4bWlJdTk4QkpubUxGb3pOS1lWWWZxQklyWGhxa29GZ3daUHZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Mathrubhumi English)",
+   "title": "The United States has placed sanctions on Indian firms over their involvement in the Iran oil trade.",
+   "ts": "2026-12-19T01:10:58.352970+00:00",
+   "verdict": "negative",
+   "why": "Markets care because sanctions can disrupt business operations, block international payments, and strain diplomatic or trade relations between nations."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7eb8eea9a2456594",
-   "impact": 5,
-   "line": "US crude oil inventories dropped by 2.1 million barrels instead of rising as expected.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb0RHRGFFaHcwenlDS1dJRTdNYkN4ZzUtM1pPSnJnckdhcXg2UjFtUnE3TllhSm40V2NOMnl0aWZFZTB0MTFJUGd2YkJiZE9ubzBjRllrOFNjejg5ZVF1TGFkN1FMLXpYYmREZ21tN3NiVVR5VWJrUmVyeExOVjRGUUlUZjU4aVlsY2F6WlhEZ2tya3oxcWQ0OEYwYm04STcxR1BJQnQybGt0dC1RbU1UTHFKVFdKcEhCekpWUEtxaHZKcWtBQnVFN0ItSy1pRDdTajJ2Z1lWLVdvSXJzMllEczRlUG1qcC1mREtsYkpCWjNNVGtCRjZtWA?oc=5",
-   "norm": "us eia crude oil inventories 2 1 mln barrels in latest week from previous week vs 2 1 mln markets expected",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower US crude inventories affect global oil pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "US EIA CRUDE OIL INVENTORIES -2.1 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +2.1 MLN MARKETS EXPECTED) - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10774,6 +10758,32 @@
    "ts": "2026-12-19T00:24:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "b22f5ecfaedfbd99",
+   "impact": 5,
+   "line": "The United States has placed sanctions on Indian firms over their involvement in the Iran oil trade.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkNwTmstbWxKMy1ZVE8wXy1ybXVuQ1hYcEJlY3VjdS1JY2syRDE0azVVdnkyRnlxMVU1RlhIZURHNE5tX0F5MndHZUpZc3NROHNzSnVBeTVGcG5pZkwxS3JGR3ZkdXI3ZENnSnBuNTBmbnRCamtSVU1HOGlDSVpzTlAxM2RsTHBCZWhYSHYxaUFKaDBUQmVoZGlmY9IBoAFBVV95cUxPZDU2dFJkcVpNbk9BdTh3TnotcUNxVzRKcURsRjBEeTBUWC02OWRtMGwzUklxT1FkcWR1ZWV6M1YzNkFHSDJrNXBkRE1jR05WWUlzVWZoTlZoX3NwSHl3N3IycG5FTlFpbXhhaGFoLVEwWlNVSU1iSGlWSWk4bWlJdTk4QkpubUxGb3pOS1lWWWZxQklyWGhxa29GZ3daUHZw?oc=5",
+   "norm": "us sanctions indian firms over iran oil trade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Sanctions related to oil trade create regulatory risks for energy-linked businesses.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Mathrubhumi English"
+   ],
+   "title": "US Sanctions Indian Firms Over Iran Oil Trade - Mathrubhumi English",
+   "topic": "US sanctions on India",
+   "ts": "2026-12-19T01:03:58+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11251,11 +11261,6 @@
   }
  ],
  "seen": [
-  "176e4011cced4085",
-  "49c067061d957b98",
-  "4b14cdcba32f18ee",
-  "c91f5bc7281724d0",
-  "e074efcf80faf989",
   "fb96930c60d11d26",
   "90e520f98e345bc1",
   "a3ff4f9ec6c4c98f",
@@ -15250,6 +15255,11 @@
   "6ead5b6424f3b339",
   "150e98a9b63a3ce6",
   "765b5e4c2731f0de",
-  "43e5a67ef465517a"
+  "43e5a67ef465517a",
+  "09764db866dff721",
+  "09dfc567141a6fe3",
+  "c0c3eac597aa0b2f",
+  "b22f5ecfaedfbd99",
+  "144576954fa22f50"
  ]
 }
