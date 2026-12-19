@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a4158996517b80fc",
    "impact": 5,
-   "line": "Oil prices extended their gains following strong movement in Brent.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFgwWkE0OHlRakx5NktKY0ctUFJaY2Y1MU8yMUp4bGU0ekJtMnBaeC14amk3OWEtQmYyM1ozR01IVGhpREpmblkwcWxuWFJDcnc3a1RsUFdIRlN2MHIzNWFtWncxaHQzWExxcjcxd3NfQ1FlTmt1Tms4NU9XVmxBTUJQQUIzZ3VZQ2xTb0t5NXZ6Y204Um83cEVKVQ?oc=5",
-   "norm": "oil extended gains after brent s strongest dail",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Pluang"
-   ],
-   "title": "Oil extended gains after Brent’s strongest dail... - Pluang",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T02:15:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVlHQWw0TG53YnFQczhlM3lpTjl5WTBvUV9ZSGhVZW1Td281OXktMU9WcHpwYWotT1J3VGxzZTVuekE4aEMwZ1pEczJxanZQNFZjUV9GZVJkWGFsZGNSUzIzYTJhYnZfUkp2cHNyYU1rbWNad1VDT0h6ZVU4bVN2MjZWeWdJdktLMVNN?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (The Western Producer)",
+   "title": "Diesel prices dropped because crude oil values fell.",
+   "ts": "2026-12-19T12:15:49.375555+00:00",
+   "verdict": "positive",
+   "why": "Energy costs affect the operational expenses of transport and logistics sectors. Lower fuel costs can help ease inflation pressures in the broader economy."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10474,6 +10459,37 @@
    "ts": "2026-12-19T05:50:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9a1292e94b0656f2",
+   "impact": 5,
+   "line": "Diesel prices dropped because crude oil values fell.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVlHQWw0TG53YnFQczhlM3lpTjl5WTBvUV9ZSGhVZW1Td281OXktMU9WcHpwYWotT1J3VGxzZTVuekE4aEMwZ1pEczJxanZQNFZjUV9GZVJkWGFsZGNSUzIzYTJhYnZfUkp2cHNyYU1rbWNad1VDT0h6ZVU4bVN2MjZWeWdJdktLMVNN?oc=5",
+   "norm": "diesel prices respond to falling crude oil values",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling crude oil values lower fuel prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper fuel can support transport and logistics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Western Producer"
+   ],
+   "title": "Diesel prices respond to falling crude oil values - The Western Producer",
+   "topic": "Diesel price trends",
+   "ts": "2026-12-19T12:00:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10494,10 +10510,8 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6ef41bc326c63c28": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "81f996ebaa5d89bc": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10997,18 +11011,6 @@
   }
  ],
  "seen": [
-  "35d9f8027db1c696",
-  "26893f44b1b7ba93",
-  "6a138628c702fc96",
-  "873652e676a38e5d",
-  "01af8efc536a8743",
-  "0d9ecf39ffffea6c",
-  "6601519f43e77813",
-  "2c27695e2d392b72",
-  "79442afd862e785c",
-  "92090bfd74f0dac2",
-  "ee2a4735bf1227b3",
-  "603c9e43b15d277c",
   "049993df6202133d",
   "794a967db4761045",
   "0ce74aa7dcdeb74d",
@@ -14996,6 +14998,18 @@
   "c50967acf282ec82",
   "29b62b357b0fae0e",
   "1dc71be88be282f9",
-  "e2b6c8fef6b3fe58"
+  "e2b6c8fef6b3fe58",
+  "96b61f4e26d774ab",
+  "d7688257d4291d1e",
+  "716616500d416822",
+  "fbc50080d318cad9",
+  "077ea7b845889503",
+  "ba55b6cf353fefdf",
+  "33caae382238c9a0",
+  "81f996ebaa5d89bc",
+  "a58b650660abeae1",
+  "4c96d4e7200e068e",
+  "9a1292e94b0656f2",
+  "6ef41bc326c63c28"
  ]
 }
