@@ -49,95 +49,19 @@
    "ts": "2026-12-19T17:15:49.245324+00:00",
    "verdict": "mixed",
    "why": "Gold is a major asset globally and in India, and its price swings affect local investors and festive or wedding buyers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmlZU1Z1OFZWXzhWek9lRXZlLVp5VDl5N0JqQUZzZ2xORGdnS04zSVJWaGExVEphX3dMQnB4NFlxLXhFUTlwS05LOFR0QTRPNHpXOGlrYTZ4Yjg3Zmt5bkdYYzJNMHh4WkJ1N3pBWHFfMkxpdEZiZkl5Y2REeE1tQ0ljWVZPWEVoZTBIOUlxR3V3aVFwMWNqZzZxSQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Coinpaper)",
+   "title": "Brent crude oil prices surged by six percent over a week, while a US agency forecasts prices at $77 in 2027.",
+   "ts": "2026-12-19T17:31:20.114548+00:00",
+   "verdict": "mixed",
+   "why": "Oil price movements affect import costs, inflation, and economic stability in energy-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a0f4b4a652a4c17d",
-   "impact": 5,
-   "line": "Crude oil futures rose following reports of a tanker attack.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekhyNjd6WkNOSER4c3dFRXVSQWpKSlA0U2ExMTFkbGtxbVMtV2FPcDdSRXpDOWtLd1F0c2htLXRDai0ycm1zaW83dV85QlVGTnZjclZ6QThndm5EV3AweFR2QzFuZV9pTmowa0M4bkx5VVJDMTlHWVJmV3p0bVNOUHJtZFYtZjZhM0FpMXRPUXpiVER2U004MW02Qi04cHZ3eHczNWJBMTNPTzNuOHJFcWRaakhkS3ZBLVVMZVozXzc2LXdPZW5WMFhYaVZKd9IB1AFBVV95cUxNRmx0dXJuWUl5N0kxcEtUSWR2TUd5cV8tS3NsMlBjcjJ2Um1QckxlNDFEYkJjVU9WaC1GSm83Z2JRSzQ5eGg4TzBlRnJaVjk4bDNDSm1lVTgwR2hGUy0tSDRjc0IwdDVQcmRwdFJVdENsSExGNVM5YjVBbWo4S083TXY2NHhrbmZFVnJpdlROS08zLVpLQkhRMzJjRTJGQkl2c1RCbWhQM3dVWko2Yk5CNVVEMk53Nl9MRFBYSmRXRkpiT01IY2xpU1Y1Mm4xaDRnNVZSNg?oc=5",
-   "norm": "crude oil price today tanker attack reports lift futures",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil futures reflect rising global energy prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil price today: Tanker attack reports lift futures - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T04:12:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e5e72abcadb0cf53",
-   "impact": 5,
-   "line": "Indian stock markets opened lower in early trade due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOTNYZnFkM2t4WlFMMGtydzFwVUFzQ0dlaXZZcUI3MTRTY05SZEhPcWFOeS1PUDJUNXFVc05FZkpTZ0Znd0VvNDB3LXV5WWpaUi1XbjlaLWw1b0xDRHY5bUNJWDFyMFZ2THJXVjdjSVZDdFMyUUY1OHI5aXhqRkZlVkFjQkotSEtRTXd2dDE1U0RyLTJjZUdaU2ZpcS0xQnpjTnc2cTFqVE9aYXdaOEJpUWJiT0Y1VTTSAcQBQVVfeXFMTjdudExDakRiTjltanhOYzh3anFlVXFRSXdDTjB5azBHcGNKQlo1U1hkT1p1ejg5NDYtcERWajduVTRlTFRoWkRULXBKWDJuTFNjODJqLWZxYXhhN2FsYjFHand2T2lQN0hzd3M4cWZHeEx3VG4xYjdVV1l0bkRfSWhEMUV0bXVUNFBRVXlSeWJhd3YzSWhBaFpBcUxkYUhReHBoQzBTTFREZWZTc2MySS1tLTlEOG04cWRHSWl5R2pXOEdmTw?oc=5",
-   "norm": "stock markets fall in early trade amid rising crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices affect overall market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The New Indian Express",
-    "Deccan Herald",
-    "The Hindu",
-    "India News Network"
-   ],
-   "title": "Stock markets fall in early trade amid rising crude oil prices - The New Indian Express",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T04:40:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "9cc094ec7c85f45b",
-   "impact": 4,
-   "line": "The Reserve Bank of India announced a 14-day Variable Rate Repo auction to manage money flow in the banking system.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
-   "norm": "rbi to conduct 14 day variable rate repo vrr auction under laf on december 17 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks needing short-term cash can participate in the repo auction to secure funds.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Public sector lenders actively manage short-term liquidity through RBI windows.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
-   "topic": "RBI Liquidity Management",
-   "ts": "2026-12-17T04:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10604,14 +10528,97 @@
    "ts": "2026-12-19T11:26:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6c7ba2ac1d0b433c",
+   "impact": 5,
+   "line": "Brent crude oil prices surged by six percent over a week, while a US agency forecasts prices at $77 in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmlZU1Z1OFZWXzhWek9lRXZlLVp5VDl5N0JqQUZzZ2xORGdnS04zSVJWaGExVEphX3dMQnB4NFlxLXhFUTlwS05LOFR0QTRPNHpXOGlrYTZ4Yjg3Zmt5bkdYYzJNMHh4WkJ1N3pBWHFfMkxpdEZiZkl5Y2REeE1tQ0ljWVZPWEVoZTBIOUlxR3V3aVFwMWNqZzZxSQ?oc=5",
+   "norm": "oil price forecast brent surges 6 in a week but eia sees 77 in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Coinpaper"
+   ],
+   "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027 - Coinpaper",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T17:30:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7987900edd55f113",
+   "impact": 3,
+   "line": "The RBI Governor stated that banks must ensure uniform implementation of government and financial schemes.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkc0akU5WDJfNWdhZTU0ZFRKQTZ5VTQyYjk0STdIOHlLUW9GaHpKRkJLcFJpZnR1azF6WUxpdWlaaWNfcGxOV2p2eDhRc0pXalYyN2c0em9nbWkxaGhpa0YtZXpQd2V3VUFudVYzYjdlMG4zdFM1dGdGY1Z1Y19oTk16TFQ0a2tVeENna0VTb0R6WnVaQkpsckxn?oc=5",
+   "norm": "banks should ensure uniformity in schemes implementation rbi governor lead",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Uniform implementation rules may affect operational processes across lenders.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "tennews.in"
+   ],
+   "title": "Banks should ensure uniformity in schemes’ implementation: RBI Governor (Lead) - tennews.in",
+   "topic": "RBI banking uniformity",
+   "ts": "2026-12-19T17:23:56+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "8e7e3404d1be49e0",
+   "impact": 4,
+   "line": "Canada and India have reached a trade deal featuring farm tariff concessions and investment pledges.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWtOWGZOYktmUm5UcFRDTlBSSkptNEFnYWRNLTJseEhwclJ0TUM1T3N0SjBHSk5aV1ZrTXdXZC04dlgzZFlxSXN1V1FybGhVbE1UY2xMNEgwcFFBYTRKZndObWoydERUaXhLOUZOSHFySGpua1BFVDhHb1Q0M3ZmTGFyZkZxWjlKdzN3OXlER1YzTzgxZ1hQWkM4OHFhT3lBYmtJTElSa211YUZPRDcxcjN6b3RDVjlXMFhwcmtuZHN5N3lOUklULWwxN1Z0RWMtQUYxRE1Uak0?oc=5",
+   "norm": "canada clinches india trade deal with farm tariff concessions investment pledges",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Farm tariff adjustments can influence agricultural and food supply chains",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Daily Star"
+   ],
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - The Daily Star",
+   "topic": "India Canada Trade",
+   "ts": "2026-12-19T15:53:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
- "last_risk_check": "2026-12-19T16:31:06.006229+00:00",
+ "last_risk_check": "2026-12-19T17:31:20.114548+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11138,15 +11145,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T16:31:06.006229+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T17:31:20.114548+00:00"
   }
  ],
  "seen": [
-  "f21ccf595f6f233c",
-  "a3f07d78fab8223a",
-  "fbae4fa538fcf3e9",
-  "6b4f618d442ccfad",
-  "28c4eea895c35b37",
-  "d022de950ca615f4",
   "9e03a081d8e8c9ad",
   "6fb934c8eef6c796",
   "916e0c78db596c2f",
@@ -15140,6 +15145,12 @@
   "322bbac17e0c8540",
   "f9fdd10ef72effb1",
   "f627356dbeb2cb46",
-  "96d575db9180e504"
+  "96d575db9180e504",
+  "27e0e3ba225bda49",
+  "6c7ba2ac1d0b433c",
+  "7987900edd55f113",
+  "8e7e3404d1be49e0",
+  "96335247ce1fff6f",
+  "73a6d894ccc809aa"
  ]
 }
