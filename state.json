@@ -379,61 +379,19 @@
    "ts": "2026-12-19T01:45:57.774924+00:00",
    "verdict": "negative",
    "why": "Markets watch sanctions closely because they can disrupt global trade networks, affect oil flows, and create legal trouble for companies doing international business."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTMzWnBaY2x4SGJ2YUJiSUVOVUFhZXhNUF9GbmNoOHFUUi10SmhZMzFuc2hzSkNlU24wMTVOdGtkckVQYmt5dndsbDM4RFVDbi1Vdml4R1g2dFZqdklkTzRTMXpwRnA1UmlaVk00TVVjMVlCSzVxd29HUHA0Qlp3TklPb0VMZmh6UkZCZWl3amtkenBzRkxTY3dxUjZOTF9SeXctV2hkV2sxcDhGYzdXcUZmWQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Daily Finland)",
+   "title": "The United States has placed sanctions on companies in India and other countries over the Iranian oil trade.",
+   "ts": "2026-12-19T02:15:50.504794+00:00",
+   "verdict": "negative",
+   "why": "Markets care because sanctions involving oil trade routes can create supply concerns and regulatory risks for energy companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "42d8f5d7acb16d33",
-   "impact": 5,
-   "line": "Oil prices rallied due to fresh attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMTEzMkpUUzVnRjFGaF9seHdTQjNYQkI3aTkzbF9UbldtLS1vTlp1STFleDYtSy1udjNYWkJvOThsN0hsMXpqSnpVX3lBQ3F5X3V6emNFQ1pBT2lzeDROVlNhRnB6aTk4dlNIR1pSZU9iTHl1RFk0TU4yY0tMeE8wOTRkVlkwSmRiakRBcEtYcnFiU1V5ZUl1NmpPZ1Z3djZ4TXBPVms3YVgtT1VzbFNBeXdJTzdLU0kwLS1OdGdhdDhhaHRxcVdTbkVuV2VXUXF3bVBlZmd4aw?oc=5",
-   "norm": "natural gas wti oil brent oil forecasts oil rallies amid fresh attacks in the middle east",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Rallies Amid Fresh Attacks In the Middle East - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T19:22:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "67ccf02b6f69fd9e",
-   "impact": 5,
-   "line": "Crude oil stockpiles fell sharply, going against what experts had predicted.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjhJdVZOV05qOWxSbVdWeEtDa01sdDNUNkQxekdNZHV2bk1ZUWxtek9ndi1Pc3VVb2dDNlR4djh6amRJckFqMGtxNVE0dmpBZ2RwZmZPSHRVQzV0RDBLa1Nqenc5X3loV1lpZ19TTTFFVnF1aXVNTzFEeGI3N1g4T2xhVlVBWEh2TEE0Q3cwWWFrVkFaTWE0TFd6enhwNUhsazVkaEFqRkZ1dzF3N3M2RGZFOWNiSHc?oc=5",
-   "norm": "crude oil inventories drop sharply defying forecasts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower inventories can drive up oil prices, impacting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Crude oil inventories drop sharply, defying forecasts - Investing.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:43:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10798,6 +10756,58 @@
    "ts": "2026-12-18T23:26:41+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "71268524f5214926",
+   "impact": 5,
+   "line": "The United States has placed sanctions on companies in India and other countries over the Iranian oil trade.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTMzWnBaY2x4SGJ2YUJiSUVOVUFhZXhNUF9GbmNoOHFUUi10SmhZMzFuc2hzSkNlU24wMTVOdGtkckVQYmt5dndsbDM4RFVDbi1Vdml4R1g2dFZqdklkTzRTMXpwRnA1UmlaVk00TVVjMVlCSzVxd29HUHA0Qlp3TklPb0VMZmh6UkZCZWl3amtkenBzRkxTY3dxUjZOTF9SeXctV2hkV2sxcDhGYzdXcUZmWQ?oc=5",
+   "norm": "us sanctions firms in china india uae pakistan over iranian oil trade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Sanctions related to oil trade can create regulatory and supply uncertainties for energy firms.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Daily Finland"
+   ],
+   "title": "US sanctions firms in China, India, UAE, Pakistan over Iranian oil trade - Daily Finland",
+   "topic": "Iranian oil trade",
+   "ts": "2026-12-19T02:14:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary__policy",
+   "id": "914be6b0ac85316c",
+   "impact": 3,
+   "line": "Twenty banks have raised interest rates on fixed deposits for senior citizens in December 2026.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdHV5bTZSYS1wOWRGQ0V0NWZsWW1zbXpIU3lZcFQ2czRqZDl6TlJEZnd0MDZUM0VVcEZONHlmQmMxcEF3TTZWc1BsX2dHRUZlWEVDWEE5Si0wRmNNUXFJa1JSVUx6eEFuZWpuaGE0aEtwc1VBRW56VE9STzY1UjRoaEpTQVlTWUdsYmJPY0FRbUU3TWJIVnd2RGtUZGV5eVN4aVdBRHZYR0tScGp5bGNzejRUWWd2T2VfQzE5VVdTWmtqQVZudTB1T0oyOW1rdXV5ajV5TUhHa2d6ZjNTbWpDbzdzV1hVR3M5QTFhb1h1bjVtdW1VcFNOLXFjalZzMTlmcW9NcVZhTjVvZHNJanc?oc=5",
+   "norm": "senior citizen fixed deposit rates rise 20 banks offering the highest fd interest rates in december 2026 full list",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher fixed deposit rates help banks attract more savings from customers.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "Senior citizen fixed deposit rates rise: 20 banks offering the highest FD interest rates in December 2026; full list - Upstox",
+   "topic": "senior citizen FD",
+   "ts": "2026-12-19T01:49:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11283,13 +11293,6 @@
   }
  ],
  "seen": [
-  "386846918ef6b16d",
-  "e92ec84bc99f9354",
-  "c0272694c09540b6",
-  "c504fca0e6e638b7",
-  "120afd3346693156",
-  "01fac2697dc82962",
-  "24a82ea231136577",
   "e4bbe67d2510f00b",
   "a0bee3607245c7fa",
   "504d6bbb55df0976",
@@ -15282,6 +15285,13 @@
   "72b846a51371ba0d",
   "6fcb31dc2bfde4a2",
   "d4fab72a6124e4c6",
-  "a852e6e857cac6fa"
+  "a852e6e857cac6fa",
+  "a8b0d0206a5bac15",
+  "2bfed3a33aa05c35",
+  "e8b58d531880455b",
+  "109132713c58e238",
+  "e8ef4af9cf130fd5",
+  "71268524f5214926",
+  "914be6b0ac85316c"
  ]
 }
