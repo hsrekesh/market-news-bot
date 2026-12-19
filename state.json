@@ -14,32 +14,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "7f0bdd300f3d5d56",
-   "impact": 6,
-   "line": "Indian stock market indices Sensex and Nifty fell at the opening bell due to rising oil prices and a revival in artificial intelligence trades.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOejk2eGN6Vnp3Qnd6M2VfU0FzQVZ0RlRjbzhMS0xNbWF1Skh0UmVFNzN2SHB0XzBVeFpBVzI2ZFdwOWtRWHE2blNabmowdjN1N09SMXpjQWhaNkhockZibVZIY09tQU1DbWJ2MjdPa283SVZCbUlsWENlWkJLbjBQdEFhWktkUTVrNjJ2UjN3dGlGM2R4NnAzR3dlSFlIVGNLVUp2dU5VUWM0X0dpQ0JzLWJ1TnBBTHVicmZBNG5GdGNrMjh6a04wOGNQdU9LeHhmT2duUWFabTVYRlNpNFh0cU5Qb2ZKRGtQV3c?oc=5",
-   "norm": "opening bell sensex falls 404 points nifty 50 declines 136 points as oil prices rise and ai trade revives",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are rising",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Opening Bell: Sensex Falls 404 Points, Nifty 50 Declines 136 Points as Oil Prices Rise and AI Trade Revives - Dalal Street Investment Journal",
-   "topic": "Stock Market Opening",
-   "ts": "2026-12-17T04:06:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "3a84913b7153aeb6",
    "impact": 8,
@@ -10539,6 +10513,33 @@
    "ts": "2026-12-19T11:54:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "29577d3ccdfb9a3c",
+   "impact": 4,
+   "line": "The RBI governor told banks to improve digital safety and quickly fix fraud complaints.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3p2OWEzTE1CQXV6Zk1tdjYyUEg1SDdIQ0t0VTJLVjBFeGwxZWJDUXBIYmFrNDhhZnJxS2xTb2VETFVxa0NNZ3Zha1pmb1ZvY2Q2cDIzNkMzY2xXaGx2bE1CQkRIbTIxZ2xNZTZwaHVTLW5MT2psa0VNaDlTbUFrMGJfQVdKRGJ4cE1vTE1adkthQjRScXFNRzZNazF0ODFzbF9MTFZsMXJuYjNjcUxrSDJ0bkRkRTliT2gzeVpqTkZyd1ZEVWMyWndEaVdkTGkxV3dhOGJaQkFZV1lBVEZEdDNZbnJieHR2T2ZrakJOc3oxdWdSdGc?oc=5",
+   "norm": "rbi governor asks banks to strengthen cybersecurity ensure time bound resolution of fraud complaints",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Better security builds trust, but might raise technology costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TradingView",
+    "Moneycontrol.com"
+   ],
+   "title": "RBI governor asks banks to strengthen cybersecurity, ensure time-bound resolution of fraud complaints - TradingView",
+   "topic": "RBI bank cybersecurity",
+   "ts": "2026-12-19T15:17:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11072,14 +11073,6 @@
   }
  ],
  "seen": [
-  "40a99ce2e1581aca",
-  "9abf63db02d43025",
-  "e26089faa01e5406",
-  "46f26e4756f289dc",
-  "eb010574ee681561",
-  "d5287b7864ee66b0",
-  "d85a8c56e509bad4",
-  "54224595dbeb56c5",
   "de5791d46bb1f2a7",
   "3ddaebb57295c4a5",
   "3788b2d8a8037792",
@@ -15071,6 +15064,14 @@
   "a210d74a40c1c77d",
   "341df2a21d1fa21e",
   "c53fe285a860a54a",
-  "1a475028bba73b17"
+  "1a475028bba73b17",
+  "7e368c486b122c12",
+  "a9de7d0164e6fa84",
+  "6e31fa6486e1545c",
+  "29577d3ccdfb9a3c",
+  "6bc067f5810fdfcc",
+  "41da22c99e09065d",
+  "ae45d35a75b7e72f",
+  "685a8f7bfda7df4f"
  ]
 }
