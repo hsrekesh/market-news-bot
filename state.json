@@ -25,58 +25,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "e0c2408030fbdbd5",
-   "impact": 5,
-   "line": "Crude oil prices fell despite attacks on a transit route.",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZSG5yQzlMODNha3h5elFHbWNPMDI0Nks4ZmtvWU85YV80TUlmcHN5OFU0cUctUFhQb2hySEZ0blVVbGhneWRRck9ZYVJDMVBDYy1rZlNEMHdSN1JCcGhTMlJrUWRBdkctTmc?oc=5",
-   "norm": "oil price week 51 2026 attacks on the transit route brent falls",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Brent oil prices fell during the week.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "globaloilshock.com"
-   ],
-   "title": "Oil price week 51/2026: attacks on the transit route, Brent falls - globaloilshock.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:41:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "72d002762a7093ca",
-   "impact": 5,
-   "line": "Crude oil prices tested support levels as supply flows from the Gulf region recovered.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE8teHF5bllWalpMT2YxX0JTQnc1QnU1Z2VoRGNndkpKNy1vUF9DeTBSYUhkTzd1OWpFalNVc0ZwSFJUcTgzSE92bGNxdHNhaExTd1NyV0FKTnBZRmxxSXMzLThjbE1KOEc3aVFuWUZ0TzdneXAyUGRQYzVIYTdPRUpLOXBUenIwWnQtYlpTd09YdEE?oc=5",
-   "norm": "crude oil tests support as gulf supply flows recover",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Recovering supply and testing support levels suggest easing crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "Crude Oil Tests Support as Gulf Supply Flows Recover - kalkine.ca",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T15:14:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "2cab9e886d5af345",
    "impact": 5,
    "line": "Crude oil prices surged by three percent while Annexon shares dropped sharply.",
@@ -10439,14 +10387,76 @@
    "ts": "2026-12-19T03:22:02+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bdd1fd5b597c4290",
+   "impact": 4,
+   "line": "The central government has approved over 43 crore rupees to set up electric vehicle chargers in Kerala.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdWw0aDhZdkhkcjB0VDhHWnlZRXZybTdkTFVkSFlSUG01V2pPWjQwcWJjVzNRQ1F3T0VLWmhnUTFDXzNHeWM5bWlrYm9BLVVTM0Y3UXh2QlVxMFFEbVp0YjNSRUNvNFVMek9yV2dLb29XeVdfbnFOYjFMS2Jrd0NBVVJUVEJqTU5RWWItQ0ZMc193N0ozUGlYWkVlMk5FTXBmeFhfUkdFQjJQT081QUJLWTFYaUhzNm53M0JrNmgwRm5BN1l0RUFISmtfbDNJODJnT0R1VzV3QURLdlg2d0HSAeMBQVVfeXFMUEJBM3MxVzhCejlRRDBIRW1uWExudVNld1ExR3FodDF1R28zOWlTTWNSZjlDNUhVa1puZWR1aGg2M0RrUG5YU1ZKLUV0ZWNIR3RtaWhpci1zVWNHaVg5SENEWGhxd05kUTFVNzRHbEV2SGU0MENmWUFRZU9teHQtVTBjQ2daOXVtYk1wRnAzU1RqdWxzWUh0alI3N1EyeUVaaVhfNUZsV1I5di1TLUhGb1ZNNm9rcXpLbjdVcGNsZ0JkNkNJV2RuZ0pEQmVLMHRYRktUeURLc05WekZxbG9Sd2lKS1E?oc=5",
+   "norm": "centre sanctions 43 62 crore for 236 ev chargers across kerala under pm e drive",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "More charging stations can boost electric vehicle sales.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Government spending on charging stations aids infrastructure growth.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "ET Auto"
+   ],
+   "title": "Centre sanctions ₹43.62 crore for 236 EV chargers across Kerala under PM E-DRIVE - ET Auto",
+   "topic": "EV Charging Infrastructure",
+   "ts": "2026-12-19T03:57:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "1f287a6e81e72fb5",
+   "impact": 4,
+   "line": "Ukraine leader Zelensky outlined a three-phase ceasefire plan after discussions with Donald Trump.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMS1tTEhaajk2b1pJbHNtVlhGa29zeVo0TXZtdmpCdGhmVEVuSWZRbHFaTlJJZTZ1NTdtSXlmZ1phOXZqaEIxNFJURFdMRHNDM0JfNGQ3cWdXaFl3NnkxVDV4UWItRGhDRGhVSGJFZlFFYWg3dEd3bXJWNUR2b1BsN1IyZExFS2FZRDlOQ295aVA5NEZRNWswWUhtVVdyMTVGTy1CZHF4eVpZUktmZXRmY1pHNDhwVzVf?oc=5",
+   "norm": "video zelensky outlines three phase ukraine ceasefire plan after talks with donald trump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Ceasefire talks can influence global energy and oil supply expectations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NDTV"
+   ],
+   "title": "Video | Zelensky Outlines Three-Phase Ukraine Ceasefire Plan After Talks With Donald Trump - NDTV",
+   "topic": "Ukraine ceasefire plan",
+   "ts": "2026-12-19T03:15:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T02:31:08.679921+00:00",
- "last_risk_check": "2026-12-19T03:01:20.895268+00:00",
+ "last_risk_check": "2026-12-19T04:01:21.178623+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10925,18 +10935,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T03:01:20.895268+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T04:01:21.178623+00:00"
   }
  ],
  "seen": [
-  "a05bb2783c9c58c2",
-  "ad7de2826b5e3ce5",
-  "4dd04549bac7cdde",
-  "578c3ab1260617e8",
-  "b044dfc4df5b5ecf",
-  "fd16e68f3aa5c822",
-  "47aabc88f3776248",
-  "756d59946444f185",
-  "ff9ebb93c5599667",
   "e3b5b5b9c1dad429",
   "e68f7176808c4004",
   "4f7e18d594e4f8c2",
@@ -14927,6 +14932,15 @@
   "c50f358e149da0c3",
   "7c0c77a393499e03",
   "3b8f658a47a1070f",
-  "849b5b4dbd79733e"
+  "849b5b4dbd79733e",
+  "971a60c6502fecd3",
+  "ccbda769b6a84a29",
+  "f37383b578e879f8",
+  "904e80582f64f677",
+  "7ed0d84225d16b37",
+  "37bcd8ed9b7fea43",
+  "cc836301e22ba857",
+  "bdd1fd5b597c4290",
+  "1f287a6e81e72fb5"
  ]
 }
