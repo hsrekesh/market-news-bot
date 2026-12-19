@@ -69,37 +69,19 @@
    "ts": "2026-12-19T18:15:48.320274+00:00",
    "verdict": "mixed",
    "why": "Financial markets care because strong actions to control inflation usually mean interest rates will stay higher for longer, affecting borrowing costs for companies and consumers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTUlqQVRPVHZWMGZFYThlTGloWW5uSVcyd3NuYTJPM2RmcTFTaUtIUUtDamphSU9JTWJ1T1EwdElTSWF6dExLZEV5LVVZWlBROVBpNmJTbjZEZUxFRDVqUU4yR21MbllFUnZSX0VJVUZSZmpfazNNRUhBeV81RjVQZDdBYV9CODIybzE0dEJjMkhXTzZSTVUxWWN0TXJUMXBXOWd1TWhtbXFwWXZ3ZTQ1QnVuVDRoeEpiMFd6ZFpOOG1PQTY2aW9xbllqVWw3V2l3N0YwS041S29vbF8xVWlINHZhM3RyR2xtN2p4aXczX0FRbm9TclHSAfsBQVVfeXFMTTdnbEFCTDVVZ25aNDFHOElmMXVxYUxIZXJObVVoNzdneDJsMExUeXd3QkIwbWF2V0YwMGZWWTh5ZzIxakxVMEszUGpXOURPQUJFQUxyY1JjcGsxdlczR0hlbFNiSi1Oak1wMHpnZXcyaFAtOWZwR3lhbTgwd1N1UDRDd0JsNFBtSGZ5VWQwSEpTNVpuQS1naW1hbXl6VzJDT0JZZUNDRmx1QmNwNGZURk16NDJaWVlNem5tVENScXpMZFNUek5QVmtrbllIcnVPWUU1aUt5cDE3WXRoZVFOeWN4dDNJZG1LbmtaYVlKQkwxNlFIMWdPWVJNMFE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "Major telecom companies Jio, Airtel, and Vi are considering a 20 percent price hike in 2027.",
+   "ts": "2026-12-19T18:31:07.363268+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher tariffs can increase corporate revenues for telecom companies, but may also strain consumer wallets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "457e1c76c3d12776",
-   "impact": 5,
-   "line": "Indian government bonds fell in price because global crude oil prices jumped sharply over two sessions.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSU9lSU5XbVZ2SlN4eTZXc2Vvc2NwS0xpTDBSRGVmYnlQTDZJVDRqS2d6TFNpZXJScU9aNE5uQmFVaFRFUy1jcWZ6Sll3V0JOc05qZzFBSGxDVjZWMXBTRjZvMkc1T2ZuUl9lcjgwMzZjR0RsMEtUOS04QUptNmF4RmVPYTJtaElUX0RSeUJGX1FrVWE3UXowcnVZQ2tLeG51VExyajgtbHZ5bmV3b0VJVXo5c0JXa002N05BRHhHNGJRS1E4TmR0azhjc2c1bWJrdkprOGFNUlpuMmNiUnc?oc=5",
-   "norm": "india bonds slip as brent surges 5 5 in two sessions fans inflation worries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Benefits from rising crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingView",
-    "The Economic Times",
-    "BW Businessworld"
-   ],
-   "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries - TradingView",
-   "topic": "Crude oil inflation",
-   "ts": "2026-12-17T04:24:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10621,6 +10603,26 @@
    "ts": "2026-12-19T14:20:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "50323529d7c0fa0f",
+   "impact": 5,
+   "line": "Major telecom companies Jio, Airtel, and Vi are considering a 20 percent price hike in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTUlqQVRPVHZWMGZFYThlTGloWW5uSVcyd3NuYTJPM2RmcTFTaUtIUUtDamphSU9JTWJ1T1EwdElTSWF6dExLZEV5LVVZWlBROVBpNmJTbjZEZUxFRDVqUU4yR21MbllFUnZSX0VJVUZSZmpfazNNRUhBeV81RjVQZDdBYV9CODIybzE0dEJjMkhXTzZSTVUxWWN0TXJUMXBXOWd1TWhtbXFwWXZ3ZTQ1QnVuVDRoeEpiMFd6ZFpOOG1PQTY2aW9xbllqVWw3V2l3N0YwS041S29vbF8xVWlINHZhM3RyR2xtN2p4aXczX0FRbm9TclHSAfsBQVVfeXFMTTdnbEFCTDVVZ25aNDFHOElmMXVxYUxIZXJObVVoNzdneDJsMExUeXd3QkIwbWF2V0YwMGZWWTh5ZzIxakxVMEszUGpXOURPQUJFQUxyY1JjcGsxdlczR0hlbFNiSi1Oak1wMHpnZXcyaFAtOWZwR3lhbTgwd1N1UDRDd0JsNFBtSGZ5VWQwSEpTNVpuQS1naW1hbXl6VzJDT0JZZUNDRmx1QmNwNGZURk16NDJaWVlNem5tVENScXpMZFNUek5QVmtrbllIcnVPWUU1aUt5cDE3WXRoZVFOeWN4dDNJZG1LbmtaYVlKQkwxNlFIMWdPWVJNMFE?oc=5",
+   "norm": "jio airtel and vi eye 20 tariff hikes will unlimited 5g come to an end in 2027 what users should know",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Jio, Airtel and Vi eye 20% tariff hikes: Will unlimited 5G come to an end in 2027? What users should know - Livemint",
+   "topic": "Telecom tariff hikes",
+   "ts": "2026-12-19T18:22:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11162,13 +11164,6 @@
   }
  ],
  "seen": [
-  "514aebebb7039790",
-  "b83546bc9de73fbd",
-  "d31b74e6ca231c91",
-  "4a7c86f8e4a0d103",
-  "386256d8f2cafc4f",
-  "b1903feb56384485",
-  "4dcffdaf936f22d5",
   "efd0ab2ea59a1398",
   "36691067a3c48986",
   "d823cb94e9c3f9f2",
@@ -15161,6 +15156,13 @@
   "07dad324a63390d6",
   "052ad79181190363",
   "d97e170ca5e630fd",
-  "6487906803995f5c"
+  "6487906803995f5c",
+  "a51337766b2e9a9f",
+  "9e0e524025fbe01a",
+  "9c9c55c25e7c0480",
+  "2bd96f2973dde1bd",
+  "461da8ff74328892",
+  "d07714e4ffcbc726",
+  "50323529d7c0fa0f"
  ]
 }
