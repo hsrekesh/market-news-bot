@@ -1,83 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk5aTUs3cnB5aF9xUC1HRUFMWUtnU2pwUzV1SXVFckc0Q1JhQV9MeXFQODlLYzMzQ2drcmllT25odVBXWUg5OHRKbHN4elFzVUR5Q1dsQXA1eXY4Q1ZyT2k0M05POVA3bVAtZG1vMlFfb1psbEVGX0k2S0poWEkxVjhveTJVNTVjY01DcGJlTk03WjZKWV9R?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (tennews.in)",
+   "title": "SBI reports that no interest rate hike is likely until the Union Budget and estimates FY27 GDP growth at 7.7 percent.",
+   "ts": "2026-12-19T09:31:03.781475+00:00",
+   "verdict": "positive",
+   "why": "Markets care because steady interest rates and high growth projections encourage investments and support business confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmpRc2NEdW51M0pDWFNYaXNFLWVVM2NSRE5LbFV0Y1VvYm1TbkNKVjBGczJDTm1ET2VTa0ZFcV9tR2NPVU9BWHV5RUtPdDl2UG82bmFEZ2xOUk9saGhLdkcweC1qbkNEVVZzWVRxMDMtZXkyUENfVjhRWVJTMjdjbXh6dDNkVEJfcVIxY0lQbFphTDNYMW16dzNxMkZYM04zd1RNX1BkOTQybGo2T2xETVcwMklXZ3hBVGp5dzRYNFd5NElKd244aHhhbnJVUFR2NWxR0gHYAUFVX3lxTE9CWkFxQWF2QXVlSUVkS0J4NTB6RXBKMzV2cFVERGFaQUNMc2hacVM3cTFqU2xQTzRvTWJmN3VTUnRDZEhSZHZ3TWR1LVRlSHBwcDBkMHdJYjYtVnNGY0szczFqRkI1b0dSZi1uWTlBT3BRNDJUdUNtM1ZYRElmSVk5NWNOYXJzVHdDRmZSNk5nN05xanpsY3ByYXRUakNQUGw3ZW9NS0xRSXVDOTB1SjJ5eElKSm1sRDFCRXJnMFY0QlBCeFByVWtuaUpReGpiY0k1cTVIMXhUOA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "India saw record exports, rising imports, and tariff changes in 2026.",
+   "ts": "2026-12-19T09:31:03.781475+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about trade data because shifts in exports and imports affect the country's foreign exchange reserves and currency strength."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "85981e7a17341210",
-   "impact": 6,
-   "line": "India and the European Union have progressed on a trade deal involving tariff cuts.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEhjVjhzUjJNc2twSGw2RlFQbXl3ZGRzRFpXMUxtM2FRMklNc3ZQeGt5bkNad3N6TTIzWW9UN1k4dkRUMGJ6d2JTNFFHOVlYZWRLa1NFV1R3ZGpIR0M2MWZiTGQzdEdFbGtud0xUS3ZiRjkwMWQ5WDU5US12TlhvMVRPdkR5Y2tJMm9Sb1ZHc2tlUXNhNFNONEVVTmVIdjh4czltcG0xMzFBODRKcjZ3dWxvWHEySmxnNXBQYkJUOW05em1t0gHKAUFVX3lxTE1jWlhfbHh1QzhIcGlQXzZlbXpnVG5JOG5oQ3FqR3pGRnllTW9WeUtCdk9tUWRZZG13ZE03LWRzbXBWbENnOWZFTVdyUC0wUmJjMUt4YUpQVDBWUXBOdFkzT2VGazkwUzd3eWdfZUpybzNvLUZxa0ZHWnlGRVBwZUNaZHU3U1BtcEJxR2xHVXlNRHVRcXlFTUNRV1RJcXE3NDhsOUItWWJUQnRBTl9LVVJwdk53eVJvVkxCVDFzVEZfdlQ5aERxZEtKeUE?oc=5",
-   "norm": "3 deals in 4 days tariff cuts on 99 5 eu imports under fta",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "3 deals in 4 days: Tariff cuts on 99.5% EU imports under FTA - The Times of India",
-   "topic": "EU trade agreement",
-   "ts": "2026-12-16T21:16:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6204faaf8aa63b6a",
-   "impact": 6,
-   "line": "Brent crude oil prices stay above $86 a barrel following a 3 percent jump caused by tanker attacks.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmQ3amhxYnJZWlBvOEtvV0ZGd0xVTUp2bE1YN2VxdzhTS3BtUURZQmphSWp5cXJzN2JXOGpPd0ZneXJod29yZl93RjdDS3Q1Q1p2cUZjSmhCVVM2TlVZeHJmWHIwejNFVW53R3hjRnZReEN1eVdfSXl5aHFfSzNnVEJUNGdjdmthRmJkRDRXTnNDTGMtdmZRTGM0SHV3amNDTXZsOFp5N01CUVdwekxseElwVlpsZjdIVHlHQTFQOTJBaFAtWGhoRkFNRWREV3VpQXI2RHoxLXXSAeABQVVfeXFMUDFfUWNBNUx1cDFyQWpUTXh2VUVtRXFJeGVWWGJDTkZVLURieFRESE1uMzVvc3owdnlTRElGX2hxN2NiVENEUlRMM0dJRll2bzJJQm1BRWVPNGo5TlhjUkgxNVpMMzhzS21kZ3VwOEFwNzV3VDVPZlE2NzV6MjJTZm52SWlKdFd1M3p2S2tLaXg1bHlPcE8zTnpla05Kd2VKMGJ1b0hXeHFJcFVMNXYtYU9vSnFRWm5sUndFN3ZraHRvRmVBcXpEZ1dlZC1oTFBROVpOa0pWTHlsM0hRdWphc3I?oc=5",
-   "norm": "oil prices today brent crude holds above 86 after 3 rally as tanker attacks raise supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce vehicle demand and squeeze margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns - NDTV Profit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T00:51:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9e0c08cdd1a5a8f7",
-   "impact": 6,
-   "line": "Global crude oil prices rose sharply by about 3 to 4 percent in trading.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOanNFcTR2Q3IyMEJDcE0xbmxSZTNwQXNXQXk1RnZTMG40Ym8tOHQwdDZLdjJvbTlvUEI0NlhSYWpEUlNNVzl0MllFamdtTkZ4VldmWWdIRGVhbnNRMFc5NUFxZXRfSTZRaG9NQVNjU1h6MFFXV3hWR3VNcnBlZGpOTWN6YkQ4NE5nVU9ucU90Y1dJeFc2dVJQcEd2dWRUbE9fXy1mZVQ3Tnc1TjhNOXp4T0NraUZTN2tWY19BLXdXd0ZlQjhqbW05V1A1TmQwOWQ2NTFxRGw0ZHpFa1dVTGxR?oc=5",
-   "norm": "january wti crude oil contract closes up 2 26 or 3 settles at 78 34 per barrel february brent oil was last seen up 3 24 or 3 9 to 86 41",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global oil prices generally boost revenues for domestic oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "January WTI Crude Oil Contract Closes Up $2.26, or 3%, Settles at $78.34 per Barrel. February Brent Oil Was Last Seen Up $3.24, or 3.9%, to $86.41. - marketscreener.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-16T19:44:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -9426,7 +9370,8 @@
    "sources": [
     "Mathrubhumi English",
     "Deccan Chronicle",
-    "Rediff.com"
+    "Rediff.com",
+    "GK Today"
    ],
    "title": "US Sanctions Indian Firms Over Iran Oil Trade - Mathrubhumi English",
    "topic": "US sanctions on India",
@@ -10453,6 +10398,83 @@
    "ts": "2026-12-19T06:49:23+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "416f65cb62446e4a",
+   "impact": 6,
+   "line": "SBI reports that no interest rate hike is likely until the Union Budget and estimates FY27 GDP growth at 7.7 percent.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdk5aTUs3cnB5aF9xUC1HRUFMWUtnU2pwUzV1SXVFckc0Q1JhQV9MeXFQODlLYzMzQ2drcmllT25odVBXWUg5OHRKbHN4elFzVUR5Q1dsQXA1eXY4Q1ZyT2k0M05POVA3bVAtZG1vMlFfb1psbEVGX0k2S0poWEkxVjhveTJVNTVjY01DcGJlTk03WjZKWV9R?oc=5",
+   "norm": "no rate hike likely till union budget fy27 gdp growth may hit 7 7 pc sbi",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Stable interest rates and strong economic growth support credit demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "No immediate rate hikes help keep home loans steady, supporting property demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "tennews.in"
+   ],
+   "title": "No rate hike likely till Union Budget, FY27 GDP growth may hit 7.7 pc: SBI - tennews.in",
+   "topic": "SBI GDP growth forecast",
+   "ts": "2026-12-19T07:33:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "907b2b8dd4603540",
+   "impact": 3,
+   "line": "Egypt plans to use new technologies to increase its national crude oil and natural gas production.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnBjTDE4VVlQdF9EN3Z0azBUNGY5bUJQVkFNa0poVWpleldyemx3SXQ4QzNMaXp6MnpLRkExUTBseGZRMllzLXF3Q2RxMVk4VXZsbk9IR09PZTI1RDZoY2M1Y3FkbUdhdEJhRW05MFZzMEE4RVc4LVZLNHVMM3JETTV3X29UODBSS20zWERtOUJEdVlBM3NmSERWWTlpZDlSdWFZY3poQQ?oc=5",
+   "norm": "egypt new technologies to boost national crude oil and natural gas production",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New production technologies affect energy output and global supply trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Italpress"
+   ],
+   "title": "Egypt, new technologies to boost national crude oil and natural gas production - Italpress",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T09:16:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0682b8bc533a555d",
+   "impact": 5,
+   "line": "India saw record exports, rising imports, and tariff changes in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmpRc2NEdW51M0pDWFNYaXNFLWVVM2NSRE5LbFV0Y1VvYm1TbkNKVjBGczJDTm1ET2VTa0ZFcV9tR2NPVU9BWHV5RUtPdDl2UG82bmFEZ2xOUk9saGhLdkcweC1qbkNEVVZzWVRxMDMtZXkyUENfVjhRWVJTMjdjbXh6dDNkVEJfcVIxY0lQbFphTDNYMW16dzNxMkZYM04zd1RNX1BkOTQybGo2T2xETVcwMklXZ3hBVGp5dzRYNFd5NElKd244aHhhbnJVUFR2NWxR0gHYAUFVX3lxTE9CWkFxQWF2QXVlSUVkS0J4NTB6RXBKMzV2cFVERGFaQUNMc2hacVM3cTFqU2xQTzRvTWJmN3VTUnRDZEhSZHZ3TWR1LVRlSHBwcDBkMHdJYjYtVnNGY0szczFqRkI1b0dSZi1uWTlBT3BRNDJUdUNtM1ZYRElmSVk5NWNOYXJzVHdDRmZSNk5nN05xanpsY3ByYXRUakNQUGw3ZW9NS0xRSXVDOTB1SjJ5eElKSm1sRDFCRXJnMFY0QlBCeFByVWtuaUpReGpiY0k1cTVIMXhUOA?oc=5",
+   "norm": "india trade wrap 2026 record exports rising imports and tariff changes",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes - Business Standard",
+   "topic": "India trade wrap",
+   "ts": "2026-12-19T08:56:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10962,20 +10984,6 @@
   }
  ],
  "seen": [
-  "b00bbb6a124118b0",
-  "e2603f069a2df48b",
-  "d4ff8614276b610c",
-  "30fb165031ba2d5c",
-  "70ccb29495a18fb3",
-  "17967e56a0bfa514",
-  "a295ff37f6fc3ba5",
-  "3609f311723c0483",
-  "2a241ea82dd742e9",
-  "39b53c73d26870e9",
-  "a82ae81a1defd946",
-  "6e5212055580881f",
-  "ecb85af909436c96",
-  "2af66ad673fa6333",
   "f9502820629f2804",
   "f94c0898397d7568",
   "791baa6744101c63",
@@ -14961,6 +14969,20 @@
   "aa18f6945207e4f3",
   "95f9732f4c696ab0",
   "37c94ec1db634282",
-  "0f28a52ac5746afc"
+  "0f28a52ac5746afc",
+  "ad2a24302942c90b",
+  "1d3fa3fa8bc442cd",
+  "abd1f6e7f5216337",
+  "7aff433f04eeb8bf",
+  "b6ffa67c192b9bc6",
+  "321ca6540a3e59c8",
+  "9472d07e106bec97",
+  "4b1d3fa19472112e",
+  "2002ed44f416d4f9",
+  "416f65cb62446e4a",
+  "907b2b8dd4603540",
+  "ab411d6c6de5cf69",
+  "0682b8bc533a555d",
+  "0ca5c09c002f5927"
  ]
 }
