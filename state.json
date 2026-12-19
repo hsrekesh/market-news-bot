@@ -385,32 +385,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "81b5dace3bcaa389",
-   "impact": 6,
-   "line": "Crude oil prices have dropped to a four-month low despite tensions in West Asia.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZ0U1ZkNhR2VaLWFjMlV6U1pJOWkwTnZQU2lOejBaUTBGRXg1ZTBkT1hYaS14NmppcVVDQ2RncnRxQmNpb0UtcFh5RThQS3J5YmRDVUlfYnV2Zm15VHJrdkFRS3Y1UHRzMVFYTU5sVmlxdXppaDFXSFBoYlExU2JtNDltdlhWY1QyMk9VWkRKczRma1EyS3dfd0tmekJNTW83QllWSjRyX3BkdjMyOHZMaVBzYmpRclViaUUyMnNqV0x4c1pENUtSbk9NSFR6SmExTU1sdGwwSXNiQ0xXZ00ycGd6dGNVWWQzM2FjRFZ5d3VKSWlHY0hFYTZaYlNIWkdVeElfTNIBigJBVV95cUxNamZSTUJGWE9hQzlXVldZbE1JVTMxelRJdnJueGZENHRDbTU0dlppVVdjU09wWENuaWdMTFdOV01xbVQxcE91VlpkRUdFR3NYUTZacFlSUjgtNFRXY1l3ZGtpV3hRS0RSMGVyYUpMMWFvOXZJcm1ZZExPRXFUYU5iVklPTm9Xb3huS0t3Y0VlMElPaUN0b2tUb2FmSXN0c1loSGcyREtjakt4T3ZnX3ZwYkcwTHNvOThrdE9Vc3VKNGRLYUV2NzBfMDlLUEo5TWZLel93QVdJb0hIZk9hQktIUTBTWjBuNWN3c3pjTEYtOFBTZThnVXJua3ZmY1MtQlJSU1ZhY1V4bHZLZw?oc=5",
-   "norm": "crude oil hits 4 month low despite west asia tensions what falling prices mean for india s economy inflation and rupee",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices affect oil-related companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee - Livemint",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-16T18:49:16+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "42d8f5d7acb16d33",
    "impact": 5,
    "line": "Oil prices rallied due to fresh attacks in the Middle East.",
@@ -10804,17 +10778,32 @@
    "ts": "2026-12-19T01:38:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a852e6e857cac6fa",
+   "impact": 3,
+   "line": "Gold prices went up slightly because weak jobs data in the U.S. reduced fears of interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1scTVzZDFQNTVWcUZlR3NjX2w1RmVsbFRhbWRVNm1naHJHanBnbmhCeGN3X0JBVnRqWmRlUmtOWVp5WEtRWXBnWFpRS0toQnY0QWdUd1A2bGItWG9VTERKSWJ5Mmp0SW9LaktjeU9WMi10Zw?oc=5",
+   "norm": "gold prices edge higher as weak u s jobs data eases federal reserve rate hike concerns",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "topic": "Gold and US jobs",
+   "ts": "2026-12-18T23:26:41+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
- "last_brief": "2026-12-18",
+ "last_brief": "2026-12-19",
  "last_digest": "2026-12-18T15:01:21.865092+00:00",
  "last_risk_check": "2026-12-19T01:45:57.774924+00:00",
  "last_wrap": "2026-12-18",
@@ -11287,14 +11276,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T01:45:57.774924+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T02:01:21.566836+00:00"
   }
  ],
  "seen": [
-  "50e5ccb0c54021ad",
-  "3af680d0d4425e13",
-  "cc8a99defc253573",
-  "053d380692bc7319",
-  "e10acf1b03ccc555",
   "386846918ef6b16d",
   "e92ec84bc99f9354",
   "c0272694c09540b6",
@@ -15289,6 +15277,11 @@
   "8707031e2dcb50eb",
   "37178198f6a08283",
   "71294b200ada24c6",
-  "820bd1f3cd66e511"
+  "820bd1f3cd66e511",
+  "92d3b2dcdde58141",
+  "72b846a51371ba0d",
+  "6fcb31dc2bfde4a2",
+  "d4fab72a6124e4c6",
+  "a852e6e857cac6fa"
  ]
 }
