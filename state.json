@@ -59,35 +59,19 @@
    "ts": "2026-12-19T07:31:24.065982+00:00",
    "verdict": "negative",
    "why": "Markets care because higher interest rates increase borrowing costs for businesses and banks, which can slow down economic activity and corporate profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlVGVDRFdjJfSGdJb2U5NVYzcEtxMmM1Q0J0UVR4aVBCQ19BT0xNZmUzV2VnenU4X0lEYU9ZNGRGRUtaT09JZURPbkdHWENCc3pMRENGYXQ1c0lURFZMYVpjVzljQjNhQ19OWEc3eU1TRVhzS0NnVklzbGgtVlQyb25vZ3VobEdQTEgxMEQ2NEJZQm1aMXZWRzljODllX0QwbkN3bjVpd2g3ZVlnS1dMOC1yUWZWUQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (ChiniMandi)",
+   "title": "SBI Research expects the Reserve Bank of India to keep interest rates unchanged until the Union Budget.",
+   "ts": "2026-12-19T07:46:03.308878+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and banks closely track central bank decisions and policy stances to anticipate the direction of borrowing costs and market liquidity."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ab88b33ba85b5d28",
-   "impact": 5,
-   "line": "The Reserve Bank of India raised interest rates, but experts debate if it helps ordinary household budgets.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazJJeGMwbk5WbHRmN2ZSTUtuUFMxd0VtUlNnRlcyQjQ2d0docmdNZTRUSWNHZ0tlaHZTRkZGaUxnVzlqWEFEbi1tN2pEeVpiOHVpejhYTjhqYjBiamVKVEptTTVQYmJOeHdiT0haTlRNanhKMUpTNkdOUmlNXzIyUkxB?oc=5",
-   "norm": "strong macro numbers scorched micro plates why the rbi s rate hike isn t enough",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Rate hikes impact loan growth and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Counterview"
-   ],
-   "title": "Strong macro numbers, scorched micro plates: Why the RBI’s rate hike isn’t enough - Counterview",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-16T23:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10512,6 +10496,38 @@
    "ts": "2026-12-19T07:26:07+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "00c4c4f126ab50b8",
+   "impact": 5,
+   "line": "SBI Research expects the Reserve Bank of India to keep interest rates unchanged until the Union Budget.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlVGVDRFdjJfSGdJb2U5NVYzcEtxMmM1Q0J0UVR4aVBCQ19BT0xNZmUzV2VnenU4X0lEYU9ZNGRGRUtaT09JZURPbkdHWENCc3pMRENGYXQ1c0lURFZMYVpjVzljQjNhQ19OWEc3eU1TRVhzS0NnVklzbGgtVlQyb25vZ3VobEdQTEgxMEQ2NEJZQm1aMXZWRzljODllX0QwbkN3bjVpd2g3ZVlnS1dMOC1yUWZWUQ?oc=5",
+   "norm": "rbi likely to hold rates steady until union budget shift stance to neutral sbi research",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady interest rates mean borrowing and lending costs for banks remain stable for now.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "No immediate change in interest rates keeps home loan rates stable, affecting property demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "ChiniMandi",
+    "The Economic Times"
+   ],
+   "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research - ChiniMandi",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T07:22:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11017,17 +11033,6 @@
   }
  ],
  "seen": [
-  "fab133ffdc44604c",
-  "d0b469b32ef0ef3b",
-  "e017097afb99e47f",
-  "2ab195e11c422dba",
-  "efcd015f6729eea2",
-  "6c0a6f3544ae5f6b",
-  "dac1b220052a5c43",
-  "b66d53d41ebbba8f",
-  "3d9faef57ba73ad3",
-  "33992816be0885bd",
-  "fc7e882c5f626f61",
   "1696a85ae598fe81",
   "aaa2f8c1b1214aef",
   "b39bae10beee28da",
@@ -15016,6 +15021,17 @@
   "d854f3aa744f9661",
   "34d2b5074607a01f",
   "c89b5d0f99b49c07",
-  "a79f9f0c36ea536b"
+  "a79f9f0c36ea536b",
+  "dcfa9ee2107afb06",
+  "e7ce48cc2c7a44b8",
+  "a777158f30c712ea",
+  "f6f4dd6918cb94e6",
+  "af6da7f343006189",
+  "b91d37df75b28353",
+  "7296cd932662d0a7",
+  "c4974a9adc09b840",
+  "1d9b01a377578f80",
+  "00c4c4f126ab50b8",
+  "0ddcd7970016e86c"
  ]
 }
