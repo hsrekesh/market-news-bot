@@ -59,35 +59,19 @@
    "ts": "2026-12-19T17:31:20.114548+00:00",
    "verdict": "mixed",
    "why": "Oil price movements affect import costs, inflation, and economic stability in energy-importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUktCczFYVmdTNFliSENIZ2E4dDY5RnpLOUJicUdReFh2YUU1ZmtoVGxvN1RyZFh1MmFIYXcwc180bjFoZnFRbmxpM19fZUtpV05qNmlmWDRySEZzWHAzZVhTRUZyekR2RG9xOGlVcUhTX2Y3VDZ1bXdzei14VmFVRDdnMVhobjFLbHB0MGs2MUZtSGROTWNjWklqSkJva0ZiaExxeWdDTXZHSWhUTXlpVXZxS0dURDRXdEhVdXBxS0JqOGZId0hlak5rSzFHbkF1Rmdn0gHTAUFVX3lxTE1SS0JzMVhWZ1M0WWJIQ0hnYTh0NjlGeks5QmJxR1F4WHZhRTVma2hUbG83VHJkWHUyYUhhdzBzXzRuMWhmcVFubGkzX19lS2lXTmo2aWZYNHJIRnNYcDNlWFNFRnJ6RHZEb3E4aVVxSFNfZjdUNnVtd3N6LXhWYVVEN2cxWGhuMUtscHQwazYxRm1IZE5NY2NaSWpKQm9rRmJoTHF5Z0NNdkdJaFRNeWlVdnFLR1RENFd0SFV1cHFLQmo4Zkh3SGVqTmtLMUduQXVGZ2c?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (nenow.in)",
+   "title": "The RBI Governor has urged a firm and strong response to keep price rises under control.",
+   "ts": "2026-12-19T18:15:48.320274+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets care because strong actions to control inflation usually mean interest rates will stay higher for longer, affecting borrowing costs for companies and consumers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a77695b3c43faf13",
-   "impact": 5,
-   "line": "Crude oil prices went up because of attacks on cargo ships.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVU1zTDZYam90R2RhWC0xUlhSTkRKYk5XSmdicklndFd2WEotbWNvNmh6WDZ0dVNBZkRrUGoyN3pnZU55amM5SmtWMENrR1lLYW1ta3VGWS1udlBEZi1TODdkc0Rfa0FCdllaRUVEOVlDdjFuMnBDU205eUFDd0FneVVKYS00eE5ONG9JSEVPcDgyQ3cxTGNBOWphQUYtNUI3WTlNdjJnd3N0ZlRa?oc=5",
-   "norm": "morning briefing crude oil bounced back amid shipping attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Morning briefing: Crude Oil bounced back amid shipping attacks - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T04:49:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10606,15 +10590,41 @@
    "ts": "2026-12-19T17:35:06+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "07dad324a63390d6",
+   "impact": 6,
+   "line": "The RBI Governor has urged a firm and strong response to keep price rises under control.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUktCczFYVmdTNFliSENIZ2E4dDY5RnpLOUJicUdReFh2YUU1ZmtoVGxvN1RyZFh1MmFIYXcwc180bjFoZnFRbmxpM19fZUtpV05qNmlmWDRySEZzWHAzZVhTRUZyekR2RG9xOGlVcUhTX2Y3VDZ1bXdzei14VmFVRDdnMVhobjFLbHB0MGs2MUZtSGROTWNjWklqSkJva0ZiaExxeWdDTXZHSWhUTXlpVXZxS0dURDRXdEhVdXBxS0JqOGZId0hlak5rSzFHbkF1Rmdn0gHTAUFVX3lxTE1SS0JzMVhWZ1M0WWJIQ0hnYTh0NjlGeks5QmJxR1F4WHZhRTVma2hUbG83VHJkWHUyYUhhdzBzXzRuMWhmcVFubGkzX19lS2lXTmo2aWZYNHJIRnNYcDNlWFNFRnJ6RHZEb3E4aVVxSFNfZjdUNnVtd3N6LXhWYVVEN2cxWGhuMUtscHQwazYxRm1IZE5NY2NaSWpKQm9rRmJoTHF5Z0NNdkdJaFRNeWlVdnFLR1RENFd0SFV1cHFLQmo4Zkh3SGVqTmtLMUduQXVGZ2c?oc=5",
+   "norm": "rbi governor calls for firm and forceful response to contain inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates help bank margins but can slow down loan growth.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Stricter monetary conditions can make home loans costly and dampen property sales.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "nenow.in"
+   ],
+   "title": "RBI Governor calls for ‘firm and forceful’ response to contain inflation - nenow.in",
+   "topic": "RBI inflation control",
+   "ts": "2026-12-19T14:20:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
@@ -11152,16 +11162,6 @@
   }
  ],
  "seen": [
-  "98e7fa5cc2886a82",
-  "d12f304be9332c37",
-  "51736c2ba25665b7",
-  "efbff5e75227e227",
-  "2213c7cf2d722c66",
-  "630b73cd46114dec",
-  "111f0da0f9919bd8",
-  "7c780e0a7d336fe9",
-  "f006e96b5355968c",
-  "0f8b60fcfe5085d4",
   "514aebebb7039790",
   "b83546bc9de73fbd",
   "d31b74e6ca231c91",
@@ -15151,6 +15151,16 @@
   "5b56516e2f5159c0",
   "a5dfe45433acd80d",
   "a0cfb466af54c864",
-  "f7f5d45492bc64fe"
+  "f7f5d45492bc64fe",
+  "c885102b68522a37",
+  "91861fc7e544c309",
+  "93e59a5569967632",
+  "09ccefb8280bb0c6",
+  "88d06efb47015d0c",
+  "113d46b26bb74b3b",
+  "07dad324a63390d6",
+  "052ad79181190363",
+  "d97e170ca5e630fd",
+  "6487906803995f5c"
  ]
 }
