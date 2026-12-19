@@ -59,35 +59,19 @@
    "ts": "2026-12-19T11:01:21.193315+00:00",
    "verdict": "mixed",
    "why": "Markets care because higher US interest rates can pull foreign money out of India and impact global asset prices like gold."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFJpZi1Mb1FKQ3hldWgzekFQLThCU2Z2LW92X2gtUWdsbTduVU9wVzFqZkFoVUhyWnBDdm5qQ0dtckJmaWpVUXE1MFlfVUJGUXZ4SE5xdXdEUlhpbEpxdU4wYzZiVkNmQmJuaXk1RzZJTWlSYVFnblRIOFp3emdGOXpQUVExM1NkRE56UllrRlNYTklfUVNpcnJyWXFMaE91TVBBLTJab3d5UXRLRHg5aWF6czg4ZHlZemVYN2JaaTZMZjBOZTk0?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "A report says falling energy prices might stop the RBI from raising interest rates.",
+   "ts": "2026-12-19T11:15:53.166592+00:00",
+   "verdict": "positive",
+   "why": "Markets care because interest rates affect the cost of running businesses and borrowing money. Lower rate hike expectations are generally welcomed by stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a5a1b332194c9e18",
-   "impact": 5,
-   "line": "Indian stock markets are heading for a weak start as an early indicator drops.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVE1XS0pKRXhaUG90dVlZakZvSU1OUW9rVnNDWHVnSWZCTXhjenRxV2ZUWmg1Z0UyV1FEMHIzREJsdTdpbE1jdjRxNUdVLVNLRDVQWmlDTmwzVDFOZFRXUmZwYkhuRW9PazJDNVlVTTBFWThsN2MwU0J1empNVFYyRk1rSEJGTkItN1V5cm04a1F2X0RaVE1zRGxzSDRoUXFpelpuZk9uS3M3Ulh3TEhJdjl6ZENEM3dYWWFvTHdGVTFBWDhnbjFEOEM5NjJSRWZDOUhWcGJTZXVBdDRoMl9ETHFuSU40UFpBS2JWQTdJQ1RXNzBySlNYVHU5U2xtQdIBgwJBVV95cUxQNkZlaU1XSmFkNWRXazdqcDNaQllNWHAzVWJXTFN5bElUb3Q0QzNKNWQ1SGwxSmpMZ25EUEpMRkpDSkF5T3UzOWVmV3FzdzRSYjJqNkpMNENfNlhYSFRUVzZDaE1XUHNIX21keFFCNzc2MXQxRWlVcTgxUlF4b3ZZRGFWXzBtUDk3MzhJVElsZFR0cXFMQmRGT1g5MW44RnZDRDk0WnhPSHJNS0s3dEJWZDIzZERTaS1UcGhGV3ViLXdGNDc1MVlxbFNGZ3ZhZ3ZrWW1qRjFGNjR6SmJHMDJxSU0tTEd4Mkh3NXcxdy1iSEJlVDA3d2FmQVBPWGtheTNINk9V?oc=5",
-   "norm": "gift nifty falls 100 pts signals weak start for sensex nifty crude oil extends gains asian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are extending their gains.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets... - Moneycontrol.com",
-   "topic": "market opening decline",
-   "ts": "2026-12-17T02:07:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10541,6 +10525,32 @@
    "ts": "2026-12-19T07:29:07+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e4482ff90752d010",
+   "impact": 5,
+   "line": "A report says falling energy prices might stop the RBI from raising interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFJpZi1Mb1FKQ3hldWgzekFQLThCU2Z2LW92X2gtUWdsbTduVU9wVzFqZkFoVUhyWnBDdm5qQ0dtckJmaWpVUXE1MFlfVUJGUXZ4SE5xdXdEUlhpbEpxdU4wYzZiVkNmQmJuaXk1RzZJTWlSYVFnblRIOFp3emdGOXpQUVExM1NkRE56UllrRlNYTklfUVNpcnJyWXFMaE91TVBBLTJab3d5UXRLRHg5aWF6czg4ZHlZemVYN2JaaTZMZjBOZTk0?oc=5",
+   "norm": "falling energy prices could limit rbi rate hikes icici bank report says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower pressure on interest rates can be favorable for banking operations and credit growth.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says - TradingView",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T10:52:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11058,21 +11068,6 @@
   }
  ],
  "seen": [
-  "a1a90bcc31165b73",
-  "e2a02912d12e0b8d",
-  "030fc8eed86b27bf",
-  "021eaf282a5e83a8",
-  "4535307ec462867e",
-  "fc471cdc265fbf2d",
-  "1483772816ab4922",
-  "569ad85ac6244b41",
-  "d9a016fbaba3b2b1",
-  "0b388459c561be20",
-  "e3870b04d12d1294",
-  "fdd0cfc1d4a93454",
-  "f7b843069241be42",
-  "221c06bf4042344a",
-  "1dd2a837f01ef227",
   "2bbe37086ee8f271",
   "97e26c81ead052b5",
   "03049dd57c3b0238",
@@ -15057,6 +15052,21 @@
   "d4ca33e0a7b3d6bc",
   "bbd06aa379070428",
   "f1bcf832eeee8f75",
-  "f0be1733aa92da2e"
+  "f0be1733aa92da2e",
+  "2f4d44ab971a36c8",
+  "c4ed624b12c4d3a4",
+  "f0b81fe3fb43e2b3",
+  "e81c244c7f668d30",
+  "9e6eef4727d55c52",
+  "4a31a5eddd2ba64c",
+  "b72243abe0d4cf51",
+  "9d169ab4ceb5582d",
+  "debe588a3d190ec9",
+  "1128f56f0d1c0b8f",
+  "e74a24e78f380bde",
+  "baa472e8f2d95510",
+  "3ea6cd1d965dea1c",
+  "e4482ff90752d010",
+  "7169ef2a21b07d87"
  ]
 }
