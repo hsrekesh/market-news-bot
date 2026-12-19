@@ -109,35 +109,19 @@
    "ts": "2026-12-19T08:31:01.951257+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase costs for the country and businesses, reducing overall profits."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQjd6dW00M3NobGptcG9MMHNGTTd1c3RrOE9GNFhVajIwaXRBejhNQmI1UWR4dER5WUhPc1Jfd0xWN3pxUmFhRENjRG9XZVdZbDBiempFRHRZZE4yNlZfNjJIZjdGRkpzNWpIYTFYbnNGRmJJcF9GOUswZEJ5WDhtWDY1dnJiRTJUQlpObS1pcnFlZG9XUFBHX011UUl4UU1UUV9KaHQ5a2lzb1VPVExkRWdsYWQzeGt4Z3labEpndkxBNzZIRF9VSWJRczRPMmJMUDhsZUlsa1JzOTZGTkNIZmJncDRhd2s4QlF4Q0JGZEJFRkVrVEJkaUpTdkfSAfwBQVVfeXFMTkI3enVtNDNzaGxqbXBvTDBzRk03dXN0azhPRjRYVWoyMGl0QXo4TUJiNVFkeHREeVlIT3NSX3dMVjd6cVJhYURDY0RvV2VXWWwwYnpqRUR0WWROMjZWXzYySGY3RkZKczVqSGExWG5zRkZiSXBfRjlLMGRCeVg4bVg2NXZyYkUyVEJaTm0taXJxZWRvV1BQR19NdVFJeFFNVFFfSmh0OWtpc29VT1RMZEVnbGFkM3hreGd5WmxKZ3ZMQTc2SERfVUliUXM0TzJiTFA4bGVJbGtSczk2Rk5DSGZiZ3A0YXdrOEJReENCRmRCRUZFa1RCZGlKU3ZH?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Foreign investors poured Rs 13,941 crore into Indian shares.",
+   "ts": "2026-12-19T08:45:46.952177+00:00",
+   "verdict": "positive",
+   "why": "Markets care because heavy buying by foreign investors brings fresh money into the country, which often pushes stock market indices higher."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "238737435ac78110",
-   "impact": 4,
-   "line": "India signed a quiet technology agreement in Miami.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMnhGaGo0MTNvMGFHWXY5c0k2bkZieTBDdkpkc2ktbE5LV055cW1fRXR1M3d0S2lGUnZoMWk4TFZ2SXV6Tm9NOGh5dE5FbnZjam5wcGF2MTZYdG03RER0R1BRQW91WHZ2Ti1McEc4LWpmOGNtVEt3aE1CTFBEM1hCMmpQTWRrNENSX0dsdlM0U1VQT3lVMnNodzUwMENpR2dvYnRHaWlGOE1QeUJzUjREVWU3TzMzQU9CcU82TFVQb0NHZ0ZzMjVSSA?oc=5",
-   "norm": "india s quiet tech pact in miami could outlast today s tariff drama the business guardian newspaper",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Tech pacts support software and technology cooperation.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Magzter"
-   ],
-   "title": "India’s quiet tech pact in Miami could outlast today’s tariff drama | The Business Guardian - newspaper - Magzter",
-   "topic": "India tech pact",
-   "ts": "2026-12-16T22:34:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10444,7 +10428,8 @@
    "sources": [
     "ChiniMandi",
     "The Economic Times",
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "BusinessLine"
    ],
    "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research - ChiniMandi",
    "topic": "RBI interest rate",
@@ -10575,6 +10560,32 @@
    "ts": "2026-12-19T06:55:34+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e08f9e5d33e77b70",
+   "impact": 6,
+   "line": "Foreign investors poured Rs 13,941 crore into Indian shares.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQjd6dW00M3NobGptcG9MMHNGTTd1c3RrOE9GNFhVajIwaXRBejhNQmI1UWR4dER5WUhPc1Jfd0xWN3pxUmFhRENjRG9XZVdZbDBiempFRHRZZE4yNlZfNjJIZjdGRkpzNWpIYTFYbnNGRmJJcF9GOUswZEJ5WDhtWDY1dnJiRTJUQlpObS1pcnFlZG9XUFBHX011UUl4UU1UUV9KaHQ5a2lzb1VPVExkRWdsYWQzeGt4Z3labEpndkxBNzZIRF9VSWJRczRPMmJMUDhsZUlsa1JzOTZGTkNIZmJncDRhd2s4QlF4Q0JGZEJFRkVrVEJkaUpTdkfSAfwBQVVfeXFMTkI3enVtNDNzaGxqbXBvTDBzRk03dXN0azhPRjRYVWoyMGl0QXo4TUJiNVFkeHREeVlIT3NSX3dMVjd6cVJhYURDY0RvV2VXWWwwYnpqRUR0WWROMjZWXzYySGY3RkZKczVqSGExWG5zRkZiSXBfRjlLMGRCeVg4bVg2NXZyYkUyVEJaTm0taXJxZWRvV1BQR19NdVFJeFFNVFFfSmh0OWtpc29VT1RMZEVnbGFkM3hreGd5WmxKZ3ZMQTc2SERfVUliUXM0TzJiTFA4bGVJbGtSczk2Rk5DSGZiZ3A0YXdrOEJReENCRmRCRUZFa1RCZGlKU3ZH?oc=5",
+   "norm": "fiis pump rs 13 941 crore into equities will christmas cheer keep the buying momentum alive",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "General market inflow from foreign investors supports broad sectors including infrastructure.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "FIIs pump Rs 13,941 crore into equities: Will Christmas cheer keep the buying momentum alive? - The Economic Times",
+   "topic": "Foreign investor buying",
+   "ts": "2026-12-19T08:27:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10582,7 +10593,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T05:45:54.371128+00:00",
- "last_risk_check": "2026-12-19T07:31:24.065982+00:00",
+ "last_risk_check": "2026-12-19T08:45:46.952177+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11078,17 +11089,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T07:31:24.065982+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-19T08:45:46.952177+00:00"
   }
  ],
  "seen": [
-  "d3038bda783e5858",
-  "15c7ded5786f5fab",
-  "ce5aa55508a27a86",
-  "a46af9181e05b20e",
-  "fc079ea39aeb21e9",
-  "95675be2b5167bc0",
-  "30a1648f422b3bbf",
-  "2c9f23bb71838d5c",
   "385947abbb083063",
   "1fb8207487ce13dc",
   "be9f06969026a603",
@@ -15080,6 +15087,14 @@
   "b7587ee76ac715ff",
   "5531e9a902bcbc33",
   "379e89f036d2474d",
-  "bbcdf0c65a990b60"
+  "bbcdf0c65a990b60",
+  "d520ff9acaf6162f",
+  "456744310bffa053",
+  "18eb1e7e037e2e98",
+  "015964c74278dc54",
+  "6ea5b2fb4466505d",
+  "281a954abe47427e",
+  "cfd302c8b68d0842",
+  "e08f9e5d33e77b70"
  ]
 }
