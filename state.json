@@ -15,32 +15,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "386836f06d698347",
-   "impact": 5,
-   "line": "The Indian stock market fell as investors reacted to a trade deal and world news.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMS1kbzBCZmZOeklDMGU3cVBpeGFNR2RnOUJuN2xWSU0yRGd4blhRSmluMVVfejg4UDNnQzRBTVFBdl92QlVzalBRMHRjcHRhZi1PUVo2Wm16MXg1MzJjRWVocVUzend1dDRuWjFMNFdtZDQzREwwZmVXQzNUU2p1SGtVZXdhRGhwRWJqUVFHSkVUVTFJakpZVEFQalowcE9mRzhwdjk3UUhVZnpNYzNTWWhXX1dUeDYzMFVKS3BuaGZEZTJCbW5wWDR5MGhVZnVZSno5ZNIB2gFBVV95cUxPNVJfS0FxcVhqX1lxLTFjcFp4WEtIMmh6YzVOZFBoVWVhOTlsWHdyVWlWLXRBTU85dFREUy04OUtWWFJQdk8zQ3dVdUwwNUdWT2ZGSUZOWHJjZWk5S3prV21wei1WaDBMTk1JTmRld0YwR0xzamhTVk5ySUxWa1pDeVBNXzhqcm45WE5hUE5KN1p0Q0VfUVAyQU9ZSWpQajkxR2FWUC1ZLUxqZW5uNUttWUwyMDdiTFREcGpKMWFPUl9Gdm1nSHRqeFd6eUlqYkNMdFNYQjl2V1U4UQ?oc=5",
-   "norm": "sensex drops 410 points nifty in red as investors assess india eu trade deal global cues india news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market fall affects most sectors.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Hindustan Times"
-   ],
-   "title": "Sensex drops 410 points, Nifty in red as investors assess India-EU trade deal, global cues | India News - Hindustan Times",
-   "topic": "Stock market fall",
-   "ts": "2026-12-17T03:47:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "b12f16296d0b0567",
    "impact": 5,
    "line": "Indian stock markets opened lower due to rising oil prices and a weaker rupee.",
@@ -10546,6 +10520,37 @@
    "ts": "2026-12-19T16:08:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "c3df2ed52aba6dfc",
+   "impact": 4,
+   "line": "Bank of Maharashtra reported a cyber incident while the RBI Governor stressed the need for stronger banking security.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjd5T0tPY2d2U0tVenFqVTNhYy1LOV9yLXR6U2NNVlFzTWhBdGNlUW1SVmRvSG1WX3QzX2MyeDE2WnJnR2FRSnJFb2JLR3VncGJsWW40Q3RxRzZESDlNa1RuWGJuRW5ZS1gyVEZCYllBOXJEaEJsX3JxdlVQQUJOUkJ4SGRxLUQ3aTVIaFZGSnZHLWEya1VyLTF4dUtwV0pYb0lGYS1yLUZKM21qTE05dURBSEhtUWZSQ3NhSUlwQ1ZneloyZ2l6LUNIcnpSWWR0M1J4M0xWdFhZc1hJQm1PMmRxa9IB8AFBVV95cUxQbFAyQU9JRGhMM0hkdWg0cHkzVWYzZVhranpNWGdpc29US082b1hnLVJhdzFDdTNZXzFSeHhEc0V5YVFveTRZbjdQTzJDUUk5OHVnWlA2V1FQejFIa1BIaTJ3djl4WXRiYmZRWTAwTUlMREY1Vm9YRHh0LTVwRDMySHpiVHJVa1hJSHI4T3g4NUNWRktnZUdjR1BROGNHRHM0ZlNabVk3YmdwcUxxSmxrOFk5dnVQdGpRUU02WENXdkkzdk5XQkQ0QmFqaTJpRk51QjBIRk5wNFJMUGtXMFhXaTF0d2RkcUtaSDVNMWhEWHM?oc=5",
+   "norm": "bank of maharashtra reports cyber incident as rbi governor flags need for stronger banking security",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Cyber incidents and calls for tighter security can increase compliance and technology costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Bank of Maharashtra is a public sector bank facing a reported cyber incident.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Fortune India"
+   ],
+   "title": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security - Fortune India",
+   "topic": "Bank cyber security",
+   "ts": "2026-12-19T16:33:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11084,17 +11089,6 @@
   }
  ],
  "seen": [
-  "2b3404b2c0357b8e",
-  "2b78bd4a6048b330",
-  "3bf710492aa4639f",
-  "b4eed3a47e4d2a56",
-  "5b053af03b8a4329",
-  "d7cb7351df622787",
-  "4ba82c8e05aa177d",
-  "a9a00276ba123760",
-  "0b6ea9082a67940b",
-  "3149464b32d4b50a",
-  "5913ecad9284e570",
   "0da185536b8f9110",
   "edf1f489fc2c0c4c",
   "fd6795c357102517",
@@ -15083,6 +15077,17 @@
   "8762f32800bd063b",
   "3a8c63e9a2e5f27e",
   "cf5fbe9d440ecd0e",
-  "80cc34ca6215dcc6"
+  "80cc34ca6215dcc6",
+  "b99712764d32b3ea",
+  "6a727bbe3fe4e260",
+  "64a5fc6823d1e5e5",
+  "666f50cd370cac49",
+  "12f621a2c11eba7d",
+  "e2bb887de5d3d7fa",
+  "0e1622ccfe0ad579",
+  "53641b6793c0ff24",
+  "1a6c124d445870ad",
+  "c3df2ed52aba6dfc",
+  "ebbe317fe929cdc7"
  ]
 }
