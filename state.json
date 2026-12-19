@@ -1,72 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVh1Q3JETzJRQzd1NnJRTlRsSVlCZWlhc3VfdV8xRnZ2dnIwTC0wajZEcmJYVUJoTGpyT3dVcU9XWU1rSW9PSjNWZXQxVTd3b01LR0o0aVlSeVZDbkU3el9wYXI1MXdPczl3QlZQbXhLMU9Sc1hWeG56X0VfUllPV0dSWlNJSWtzZnMyeg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Hindusthan Samachar English)",
+   "title": "Global tensions pushed up crude oil prices on MCX while gold and silver fell.",
+   "ts": "2026-12-19T06:31:03.702888+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because rising crude oil prices increase import costs and can fuel inflation, affecting the country's economic health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXdsdnNYTzBHb0dtWWcyTkhNQTBFc014SGZSaHgtblRHbHYwYVdVVG9JMHZoOElSTVVIT01KbEJuWkJFenlfb2RXMmNXaVRmUmFtRUdOaFFfS0JXUFFmZ3puaFpuZzcya21YMThDYlU5dVZ2Q3NRX0pfQWF2N2dtRy1XcnRMT0NxQ0loRVE5R1VGdWozTVNtbEFWdlJZbG9EOHlZU3NRSFptUno5a0FSNlZWZWc0YXhhbVVRa2RrRmM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Global oil prices recorded their biggest weekly rise since September following attacks on oil tankers.",
+   "ts": "2026-12-19T06:31:03.702888+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks on oil tankers threaten the steady flow of crude oil around the world, leading to higher energy costs."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "13a0c232f2617398",
-   "impact": 6,
-   "line": "India secures major tariff cuts with 0% duty on textiles and leather under a trade deal with the EU.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQUhrVk1iLS1ZS3IzeVFxaXpvbWdVN0RHaXRSS0F4OURZeVVpQ2ZyVDV6d2hNN1JxbDRnWWRNemQ1T2lRTDl6Y0pWZDBURHFITjNlcUxOTEcwOGZXdGlDcEhZT2dEYUZFR0dtdHJXMzE4b0hfcHA1OTI5U3RzOURKRTRSQzEzVHYtMFlaZERDWnpJSFFmcEpWeTVKTUFRMkFDdzhrdzJNUDJYYm96dGR5bktBdUJiNXhoLUR0a1ZmMzNxQ2RYanFXU1AyZXFuRE5fV1hkS3phX0F1aUXSAeABQVVfeXFMTmRKY2E5d0JHZmdYMThGWGhYdFhJd1M2cTZaTmg3MGJPanMxR1h3S0pFLXJ4SnVtYjYzZ3pCLTZXbW5IUGpremphd2V6VU8yRUd4dWF4VHo1RFVtcnFnOGR5aWtuZG5LRUtsZ3Fxa2QwYWpXSnh1a0N3VDI1cTB5a21lV2ZlT3BWQXhnX0R4N0oyU1JWN3Y4UUJmYW9aQXFKMzNKNFlqRlVVamVTZmJCY2xlMVphWFVJZVFITWRvLXhfZy1ueHg5WU1DUUQwejRnczhoZVM0d1FEUEM5ZmRuazM?oc=5",
-   "norm": "0 on indian textiles leather big tariff cuts for india under trade deal with eu india news",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Hindustan Times"
-   ],
-   "title": "0% on Indian textiles, leather: Big tariff cuts for India under trade deal with EU | India News - Hindustan Times",
-   "topic": "EU India trade deal",
-   "ts": "2026-12-16T17:58:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "af46958c18bd8529",
-   "impact": 3,
-   "line": "A regulatory roundtable discussed the idea of 24-hour commodity trading, specifically focusing on expanding crude oil hours.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2bW9fS3Y0ZnFQeFVFRklsV0g3SXdNWUxUc2hMUEt6aHVRU1ExYXN1Skhva3ktMy1meHBsMkc5elFpbktRU0l5MlpGX2tMU29TWURubGluOEk0bjRrQkFSOERkN0t2V05nelJZM05NRFFSbWNYeWc?oc=5",
-   "norm": "cftc roundtable sparks debate over 24 hour commodity trading as industry clashes over expanding crude oil hours",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Debate over extending crude oil trading hours could alter price discovery and volatility.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "CFTC Roundtable Sparks Debate Over 24-Hour Commodity Trading as Industry Clashes Over Expanding Crude Oil Hours - BigGo Finance",
-   "topic": "Crude oil hours",
-   "ts": "2026-12-16T22:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "79e86cff589644da",
-   "impact": 3,
-   "line": "The Indian rupee gained 7 paise to reach 93.70 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUc0NzlfLXpHVFVQM2gzYkxoNGVkNjB4NUp6UncycXczX01Zb0hnQXFId01IcU5sakFaNmdZTDdrWFFKMnhiblRtaVk2U0c3M05zd0xETTFZaHRVLVZzQ0lXdUlpa3VsUmNycm1RbE5Fanp3ME5OQV9RQlNIQ2plcm1Vejh3OUJ2T250cWktbnhTT3pIeW04THpxVTNJYUppelpHelJyY1dSaENGLWhBS1NXTjVlSERmVmdORWFDUzdjLWxzdEV4S1JB?oc=5",
-   "norm": "rupee rises 7 paise to 93 70 against us dollar amid fii inflows mid day",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Mid-Day"
-   ],
-   "title": "Rupee rises 7 paise to 93.70 against US dollar amid FII inflows - Mid-Day",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-16T20:24:36+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10428,6 +10383,84 @@
    "ts": "2026-12-19T06:04:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "43e2c9bed11d9d3d",
+   "impact": 4,
+   "line": "The Indian rupee weakened slightly over the week due to a stronger US dollar and rising crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjg3WkVaaGtfTUo3WkNVc1VsQ19seEVHUVZtdmFsd1JyTUhsc2RHX2VWalE5Y210cGVyU2V4ODZ6bHBLMy1vUjBxeEdaQzdlWWlSVFhIUWdaN3ZGVzZfM2s5OUlrMXpQaTVNTENXa0pvT0ZpQldiNC1lZWN0TGIyd2xRd2k3ZzRNN3VuX19R?oc=5",
+   "norm": "dollar strength and rising crude oil prices weigh on rupee indian currency sheds 11 paise on weekly basis",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices increase costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "Dollar Strength and Rising Crude Oil Prices Weigh on Rupee; Indian Currency Sheds 11 Paise on Weekly Basis - Hindusthan Samachar English",
+   "topic": "Rupee value drop",
+   "ts": "2026-12-19T05:51:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e5f659bba400593c",
+   "impact": 5,
+   "line": "Global tensions pushed up crude oil prices on MCX while gold and silver fell.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVh1Q3JETzJRQzd1NnJRTlRsSVlCZWlhc3VfdV8xRnZ2dnIwTC0wajZEcmJYVUJoTGpyT3dVcU9XWU1rSW9PSjNWZXQxVTd3b01LR0o0aVlSeVZDbkU3el9wYXI1MXdPczl3QlZQbXhLMU9Sc1hWeG56X0VfUllPV0dSWlNJSWtzZnMyeg?oc=5",
+   "norm": "weekly review geopolitical tensions trigger sharp rally in mcx crude oil gold and silver prices decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices saw a sharp rally due to geopolitical tensions.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "Weekly Review: Geopolitical Tensions Trigger Sharp Rally in MCX Crude Oil; Gold and Silver Prices Decline - Hindusthan Samachar English",
+   "topic": "Crude oil rally",
+   "ts": "2026-12-19T05:51:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "81bb0b3b8afbad51",
+   "impact": 5,
+   "line": "Global oil prices recorded their biggest weekly rise since September following attacks on oil tankers.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXdsdnNYTzBHb0dtWWcyTkhNQTBFc014SGZSaHgtblRHbHYwYVdVVG9JMHZoOElSTVVIT01KbEJuWkJFenlfb2RXMmNXaVRmUmFtRUdOaFFfS0JXUFFmZ3puaFpuZzcya21YMThDYlU5dVZ2Q3NRX0pfQWF2N2dtRy1XcnRMT0NxQ0loRVE5R1VGdWozTVNtbEFWdlJZbG9EOHlZU3NRSFptUno5a0FSNlZWZWc0YXhhbVVRa2RrRmM?oc=5",
+   "norm": "brent posts best weekly advance since september after spate of tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration companies but increase costs for downstream users.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Brent posts best weekly advance since September after spate of tanker attacks - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T03:57:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10435,7 +10468,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T05:45:54.371128+00:00",
- "last_risk_check": "2026-12-19T05:15:48.348330+00:00",
+ "last_risk_check": "2026-12-19T06:31:03.702888+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10922,21 +10955,13 @@
   {
    "score": 42,
    "ts": "2026-12-19T05:15:48.348330+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-19T06:31:03.702888+00:00"
   }
  ],
  "seen": [
-  "fd28e0db1d96e7ec",
-  "8b984dbf3ac42338",
-  "3373df3280987fe9",
-  "b4f92861cd65f66b",
-  "728a5cb273b8efc5",
-  "58685d8064c53342",
-  "afc6eeb555b4fbb2",
-  "e3eb517242557170",
-  "2a2c4887c35469bd",
-  "906e52ccbd371029",
-  "9628e43b7b661542",
-  "65387e74349395ba",
   "8f6710a1ee3352c2",
   "b0c2d4ba2689d2cd",
   "2cb98ee7ab9c3790",
@@ -14924,6 +14949,18 @@
   "a887979f2af6c9d1",
   "89ee3b94495bfdcc",
   "51ebd1cc514b9fa0",
-  "96f96a7a8959efb1"
+  "96f96a7a8959efb1",
+  "700d5e78f2f6d430",
+  "9ba1dc2996d75adf",
+  "e82be10025dc0687",
+  "c6c97e247f6f853a",
+  "f8efe9a797f9730d",
+  "57cceadcfb50549e",
+  "4c6268cb59043302",
+  "43e2c9bed11d9d3d",
+  "bcbf31f2e13ba95f",
+  "e5f659bba400593c",
+  "81bb0b3b8afbad51",
+  "27b13b0089db5f62"
  ]
 }
