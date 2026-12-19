@@ -79,35 +79,19 @@
    "ts": "2026-12-19T18:31:07.363268+00:00",
    "verdict": "mixed",
    "why": "Markets care because higher tariffs can increase corporate revenues for telecom companies, but may also strain consumer wallets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU05kTEZsMXhsd1Uzb2lVT2tIZE9YRWlsbHNpbGR5S0x2TTFnSm1pNmlZRUVRNUR1VzRqOE1jVkltXzdSdi1PY0JJY0VCN1lMNTZYaDJGNkMwRVhTdm9MZHFJNXg1WHFxTjdwSEg1Q0JyTGdOTlRqV2VRZTkyWFlSeWJKMEZDVktTaUYtNWdUY0JWbE11UXR5RlVYZXJDTTRkTF9SdmtER0h0d0VTSW5uczFEejhNbGsxWVZMVFFzVHdMMXZabURZWGE3S1pwdjZoSWgydzgzRGJzX3JHeGhQak1B0gHnAUFVX3lxTFB4VkFud1VVc05BM29kbURiZmtMc3BtYTA2eC1qNVZyMDhTb1k2UjZDd3ZDN3VRN201bDNkU1U1OGU3Wjg5QTY3RGlRVXk3UEVIMC1UbUFncFMtMGpGTE5CeFFEN3pGVXBhUlFzM3l2Rm9TaWRtVHZSbFZmbkFrTGxfdWFsNzl2VFNLZ3hrU0lxWll0c2RZYW9yYkJDLUZyYUpQQzZGQm02Q3RQa1d5aGVaMkJtQUVYaWJpLTBXNmRVQlkyNFlzYXlmVG5zU2J6NmtETEx0VzdnejJENVpYay1laFJPckNhQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Hans India)",
+   "title": "An EU-India trade deal is discussed as succeeding through partnership rather than US tariff pressures.",
+   "ts": "2026-12-19T23:45:49.960633+00:00",
+   "verdict": "positive",
+   "why": "Markets care about international trade agreements because they can influence cross-border business and economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "53c16eabb5d9ad4c",
-   "impact": 5,
-   "line": "Crude oil prices rose by 1.7 percent due to rising tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VWa1F6SEQxblRkUzhSVWtSbVl2ejhKZHR4U2lWVHdzZ1p2Zy1HS0lBRk9paWlVUWNaWld0OXlVX1hzZ0JDN1oxRk1mTGQ2Z0VSUk93R0xFbFY0UnlwczRLdUVVY2xTUERseC1vRjNqQm9ocy1JcFV0LXZYVXpsQXdWQUxZdS1ud0x3WHUzNHpOOFJCd3QybWoxdGt3bUF3WEh3RlBzLWZDQW5fREFKSzNxLTA3SjM4Z1c1T29hZw?oc=5",
-   "norm": "crude oil prices rise 1 7 as middle east tensions escalate",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Crude Oil Prices Rise 1.7% as Middle East Tensions Escalate - HDFC Sky",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T04:36:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10624,15 +10608,30 @@
    "ts": "2026-12-19T18:22:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "03c28f52c870f63c",
+   "impact": 5,
+   "line": "An EU-India trade deal is discussed as succeeding through partnership rather than US tariff pressures.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU05kTEZsMXhsd1Uzb2lVT2tIZE9YRWlsbHNpbGR5S0x2TTFnSm1pNmlZRUVRNUR1VzRqOE1jVkltXzdSdi1PY0JJY0VCN1lMNTZYaDJGNkMwRVhTdm9MZHFJNXg1WHFxTjdwSEg1Q0JyTGdOTlRqV2VRZTkyWFlSeWJKMEZDVktTaUYtNWdUY0JWbE11UXR5RlVYZXJDTTRkTF9SdmtER0h0d0VTSW5uczFEejhNbGsxWVZMVFFzVHdMMXZabURZWGE3S1pwdjZoSWgydzgzRGJzX3JHeGhQak1B0gHnAUFVX3lxTFB4VkFud1VVc05BM29kbURiZmtMc3BtYTA2eC1qNVZyMDhTb1k2UjZDd3ZDN3VRN201bDNkU1U1OGU3Wjg5QTY3RGlRVXk3UEVIMC1UbUFncFMtMGpGTE5CeFFEN3pGVXBhUlFzM3l2Rm9TaWRtVHZSbFZmbkFrTGxfdWFsNzl2VFNLZ3hrU0lxWll0c2RZYW9yYkJDLUZyYUpQQzZGQm02Q3RQa1d5aGVaMkJtQUVYaWJpLTBXNmRVQlkyNFlzYXlmVG5zU2J6NmtETEx0VzdnejJENVpYay1laFJPckNhQQ?oc=5",
+   "norm": "partnership over pressure why the eu india trade deal succeeds where us tariffs fail",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Hans India"
+   ],
+   "title": "Partnership over pressure: Why the EU-India trade deal succeeds where US tariffs fail - The Hans India",
+   "topic": "EU India trade deal",
+   "ts": "2026-12-19T23:30:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
@@ -11170,9 +11169,6 @@
   }
  ],
  "seen": [
-  "3842bf6bcd1fed61",
-  "b08cc4468892edd2",
-  "8bd4ac974a15009a",
   "f4a90a679dafa22e",
   "48bf722f4f050f71",
   "2cfb4e85aef6120f",
@@ -15169,6 +15165,9 @@
   "48e77b4b15129d54",
   "2534b0038bdcdc3f",
   "c2d0bbb668cc29d9",
-  "33c9b9dce0cc320c"
+  "33c9b9dce0cc320c",
+  "8f76faf26e6d58c4",
+  "53c115edc6c7bf0b",
+  "03c28f52c870f63c"
  ]
 }
