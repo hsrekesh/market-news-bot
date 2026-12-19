@@ -1,135 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3pLZ1JvSE5aVEdmWDdhX2VBOTFsWmlFbGExc1pBTnJuWVVqWGVLUlpjaGVOVlBTMDZpdUNLWVlEZ05tODNObmZYNjBmbVFSRzFkb0xLaVBkZEFHSEdrWXlFNklXLWFZV0RDeVYyLTk5UENOOTN0VjZpT1liMnhSVl9BSElXcEphZGJrQnNLa3FKcHZkNGtRZWlhS2h6M2JCM2hfc0NLNkEtVjZIdkhfdllCX0VsUdIBqwFBVV95cUxNRlc2LW1uT1pRRXVKa0NjcEh3dE9tTFBfTVg2anA5b2E0UnJXV0lfYlRwalppNU1yU3lUVllKNVB0X2NPcmEwblgyYnNUQ1JkckNZN2cwYnFucUlvQjg1RUhrLXFYQlFfV2FLdjBwZENDOFdEN0ZFcDJNVWVnanBEZ2dKQzBzc1AxUkpERWdIenU5VzVaWXB6RHNuTHRKcl9BQmdQSG8zb1N6TnM?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "The Reserve Bank of India may consider lowering interest rates soon.",
+   "ts": "2026-12-19T15:45:49.701609+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower interest rates can reduce borrowing costs for companies and boost spending, which generally supports stock prices."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bbcb3892687eb586",
-   "impact": 5,
-   "line": "Global oil prices rose to over 86 dollars per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmxRZE1nS3VvTkJ5UXRBS3NyUmQzRGQ1STBwaUtwazlYMXhWd1pFcFQ4WVB2NWdvZm1tYVM4aWRYRDVwdWRYYzJoemQ0TWdRdy1lVDRoRTN2WmNDNGJ0TkZPbGFWbnJBeVlSZVlsQ0U3X2tNVlVzNHVuZTFaa0xVN0VRcEpoTmtZNHZGV2FB?oc=5",
-   "norm": "brent jumps to 86 18 what did a saudi barrel gain",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "houseofsaud.com"
-   ],
-   "title": "Brent Jumps to $86.18. What Did a Saudi Barrel Gain? - houseofsaud.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T00:06:13+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "cf6aa5f9b178474a",
-   "impact": 5,
-   "line": "An outlook report discusses future tariff hikes, satellite technology, and artificial intelligence in India's telecom sector for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQll4S1M4UTVmbmJSZkhzZFpYSkIwSENWSnhWWUlqWkVPMEtRcTl6MFF5RE10UDJPeE1MWVM1aHhyLVR6enZ1ZkgyN1FjazE5MXN5NlJJMUIzV1BjbWZ1MHkzYmxhdFdNZkRzdFl5Sko0VlV6ZHJuV1NoRHptUDkzbFhKV2haZmd2QmJJS2huMFZfWGs1Y0d0dTlicVJGb1Q2alZtNy1IbVdjMzZnMlJnS1JCSTRkd3o1QUs2TlF3RUZmS3hSUWRjeS1IUnlqNV81U2JYQXRjNNIB3AFBVV95cUxQQ0hHaXBDUkRtY1NSaEpaTGVFS3hEdnFYcTFaZlJpWWNIOWVtM2NfSThSbjljSjdxOHg5bDNqVVVaUmIwTkpZczZZazJpdVZpV2JYbmFtYVRmMEdTT0ZYM2JrUlJSeURkV0thVk50NGtKUDhXbWVZOUxvR2tvMVNEWXhUdERZTG1Va0tQZ0Q1SlY2NzBPZjdNWFhTcWEwSnZOU2M5TnNYRjk3UkNDTGFma2dvYmZvX0NSbGlNM0M0NDhUbWdsOG85WVdpd0lWTTZiNkdVMGNZRTFGOTAx?oc=5",
-   "norm": "india telecom in 2027 tariff hikes satellite disruption and the ai race",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Telecom infrastructure faces new tech investments and potential tariff changes.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "India telecom in 2027: tariff hikes, satellite disruption and the AI race - Livemint",
-   "topic": "Telecom outlook 2027",
-   "ts": "2026-12-17T03:00:31+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "29bfba347f5b1319",
-   "impact": 5,
-   "line": "India and the European Union are discussing a free trade agreement covering manufacturing and services.",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXFUcDBKWEtRM3FSSmJTZnRZd3ZfcW4teVBuNkJQd0gwbVhBRGF6bUdYSmtvQmRUYm9LSjlCeEJ3ZVFWX1RJbTlLZEIwb3FpX2RvbDFNTDhWUDhxS2h3MVRINWlJUHJzRVp4Z1VrWUkxUzR3TVNkc3dpc09xLXpMZ2tHSHJBX2U1eFg3OWx5Mk9lM3RtQWxmWGtXbmdlejluaVMwbzYyVi13M2pBWXZySmx3enRrcndyUHZiTWMwU3ByMlY5TE9PX214aWc5QnVNbEIwLWp2VHNOVjk5TE5lZ2Z2d0R4c3paMVpOcTk0QjY0dTNPczlv0gH8AUFVX3lxTE1uWU1WVkdYdnNTYVE4WEJpQzdvM09uLThnQmlQSTc1dUt3VGIxVmpSMDhpRmhROV9vUzNlaXhpQVZ1Z09mYTktOFBUc3Z6LU9pVzZNcHhlYlNWTEhKUl9MQ21YZmo2QTRodUZxU3VQV24yeDZ6RWQwOF9LejlKZDRzdUFvMnZjX3BqQ204TmE0bHlTZVpFX0ZMdkRwSlVrMmowSndJZ2Exa0xtOGcydFlFVUpDa0RaVDFDeG14cUJZN0g4VjhFOFRtY1JRdVl2a3BIdHhfb1hBYmtWb2ZZeVdBUWJLSV9FQjBBNy1yd3VpU2NMRmlEYldMZzBWXw?oc=5",
-   "norm": "india eu fta from tariff liberalisation to deeper integration of manufacturing and services",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Potential reduction in trade barriers could aid exports and business integration.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "up",
-     "reason": "Easier market access to Europe can help pharmaceutical exports.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "ET Government"
-   ],
-   "title": "India–EU FTA: From tariff liberalisation to deeper integration of manufacturing and services - ET Government",
-   "topic": "India EU FTA",
-   "ts": "2026-12-17T03:25:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3725bd63450646fb",
-   "impact": 5,
-   "line": "The US Federal Reserve interest rate decisions directly affect gold prices in Tamil Nadu.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2VFRrcU5ndDNMMG5GMHFQQjIwVE96dkVWeGY1TGhEYVFlWUJPb0oxcHBQajVrV3A2SFFJSEJ4ZlhLTlctWnFrNzNHZVU1ZmlmejhFR1M3aXB5cTdLVjlQSzFyZ2steUNKRXJtc1BkYWZEUQ?oc=5",
-   "norm": "how us federal reserve interest rate decisions affect gold prices in tamil nadu",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai",
-   "topic": "US Fed gold prices",
-   "ts": "2026-12-17T00:33:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4a67e57bc0ccba85",
-   "impact": 7,
-   "line": "The Sensex fell 538 points as rising oil prices weighed on Indian markets.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
-   "norm": "sensex falls 538 points as rising oil prices weigh on indian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Rising crude prices increase costs for the country, though some energy firms are securing alternative sources.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T02:02:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10500,7 +10382,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Eagle-Tribune"
+    "Eagle-Tribune",
+    "Forex Factory"
    ],
    "title": "Federal Reserve lifts key interest rate, signals more hikes to come - Eagle-Tribune",
    "topic": "US Federal Reserve",
@@ -10533,6 +10416,129 @@
    "ts": "2026-12-19T14:56:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "09319f14bbda4860",
+   "impact": 3,
+   "line": "SBI Research expects the Reserve Bank of India to keep interest rates unchanged before Budget 2027-28.",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tZjMzWG5xVERDLW9DUy1NaXQ2XzBSWWttcENQWHROS3dUOXFsY2x5VV9wTXoyeU9GeElJ?oc=5",
+   "norm": "rbi unlikely to change interest rates before budget 2027 28 sbi research",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Howl.link"
+   ],
+   "title": "RBI unlikely to change interest rates before Budget 2027-28: SBI Research - Howl.link",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T15:39:51+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a210d74a40c1c77d",
+   "impact": 4,
+   "line": "RBI Governor Sanjay Malhotra has urged a faster response to cyber fraud.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmZtYjYzaHZmZ2VGNDVSbzAzQS0yZmxQM1FNbFhobUVjb0FraVJwWWZRcUp2WHlOVFZYOGo2VG53bzRFY0U3UTB2dFhQNElwb3ctZlBlOU9TaUN4eEN0WFcwbk0yclBFVUp2Ri0yUmRSazNnOU5YcFE1YUljeWNGQmxoY2t0YWlDSG5XTUZTZThuV2FvdU5VSzJ0VTFiMEU0ZG8ta0taTWJCUlFpSGJZ?oc=5",
+   "norm": "rbi governor sanjay malhotra urges faster cyber fraud response",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks face pressure to upgrade fraud response systems which may raise costs, but safety improves.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "RBI Governor Sanjay Malhotra urges faster cyber fraud response - NewsBytes",
+   "topic": "RBI cyber fraud",
+   "ts": "2026-12-19T15:29:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "341df2a21d1fa21e",
+   "impact": 6,
+   "line": "The Reserve Bank of India may consider lowering interest rates soon.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3pLZ1JvSE5aVEdmWDdhX2VBOTFsWmlFbGExc1pBTnJuWVVqWGVLUlpjaGVOVlBTMDZpdUNLWVlEZ05tODNObmZYNjBmbVFSRzFkb0xLaVBkZEFHSEdrWXlFNklXLWFZV0RDeVYyLTk5UENOOTN0VjZpT1liMnhSVl9BSElXcEphZGJrQnNLa3FKcHZkNGtRZWlhS2h6M2JCM2hfc0NLNkEtVjZIdkhfdllCX0VsUdIBqwFBVV95cUxNRlc2LW1uT1pRRXVKa0NjcEh3dE9tTFBfTVg2anA5b2E0UnJXV0lfYlRwalppNU1yU3lUVllKNVB0X2NPcmEwblgyYnNUQ1JkckNZN2cwYnFucUlvQjg1RUhrLXFYQlFfV2FLdjBwZENDOFdEN0ZFcDJNVWVnanBEZ2dKQzBzc1AxUkpERWdIenU5VzVaWXB6RHNuTHRKcl9BQmdQSG8zb1N6TnM?oc=5",
+   "norm": "rbi policy preview next rate cut could be on the anvil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower rates can change lending margins and credit demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper home loans tend to increase property buying.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "RBI Policy Preview: Next Rate Cut Could Be On The Anvil - NDTV Profit",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-19T14:47:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c53fe285a860a54a",
+   "impact": 3,
+   "line": "The RBI governor emphasized the importance of bringing people into the formal financial system.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFVMampqX09GNnV0WUx3SUtrMXRVU2RCQTZpbGs3aE0tanZzTk5pWGhOdVRDY1dfaFMtbFB3c1pvMEpQcGdqRUE1THFtOGRjTmE5XzJiVXlYOURBdTNFV3lBTktUM1hEOWVWM0V4SmIxX1hWbEhZaDdlRUNrVHVFbWNuTV8wMm1KbkVKbm9WVFZjX3NKdTNKdnI3RVZUWkhzV2tJQThrWXJpMWRU?oc=5",
+   "norm": "rbi governor highlights need to include those outside the formal financial sector",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Bringing more people into the formal banking system expands the customer base for loans and deposits.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "RBI governor highlights need to include those outside the formal financial sector - FlipItMoney",
+   "topic": "Financial inclusion push",
+   "ts": "2026-12-19T15:29:34+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1a475028bba73b17",
+   "impact": 4,
+   "line": "Upcoming factors like US PCE inflation data and foreign investor flows will decide the stock market trend next week.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYU9PZGhFcWVlY2Z4b1FLT3BhOGQxVFA1clhraEtNZVR1TWllZlI0a281Si14cXdCMlppRC1KNmU0b21YSG9WYUVaNGJNdEY3V3BrYUlIal9SOGlfeTNLNl9vbzhXQm5RQkh2cHJ5VEpPVWVVdXctc2Y1ak5JSVpxNWd3ZlJMSWRaOWJkel9idDNhZU5yWmkyZmNXTFpwR0p1bjNzb2kweWU4VDJlUzV4WWlWNGJpR3M3RzlYemdLVUg5b3lfTUpreHEydGs2LWwzUS1LQXNmRmZNWGJaZUJIMm5qRVU2WFYwdS1qddIB8gFBVV95cUxQTTEzcFhtYzdkakJURmRhT2Z6ekxOcC1zSUVZZE1OTS02bW9RWDRwVnVMYTRZUzU1Wm5mdzlTRGZ6YlhQN1h2QmFWYzBRUW1VSzRnSkplQWtzWEdCVkk1Sml4SEJuNU9Kakpna29ITXEwMjFmQlljNTkwRlpiWXJxS1hRT0Q1ekRETkI2S1VoRzRsTUhMUVNtYUdPQ1lHaG10YVNhcERSSm5QN0RReUNRSUdSSWtNRnV5b01rWGdVaHFWcXk2QmFmSS1ZM3NER2NPQWRpUGpCSm9UUGhoM0l6LUNpczVTZjNFOWgzLW5BYVBxQQ?oc=5",
+   "norm": "stock market triggers for next week us pce fpis and other key factors that will dictate the market trend",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Stock market triggers for next week: US PCE, FPIs and other key factors that will dictate the market trend - ET Now",
+   "topic": "market triggers",
+   "ts": "2026-12-19T11:54:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10562,7 +10568,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c53fe285a860a54a": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11067,30 +11072,6 @@
   }
  ],
  "seen": [
-  "a8cef845c3190623",
-  "589ee16776d371cf",
-  "452eb2714d3e8527",
-  "2599f4be93721014",
-  "704f720347cba33d",
-  "2290f0f21d2d4b86",
-  "4783ff27482abd7b",
-  "353d2e2a94ffc252",
-  "741c7c67fadb02a7",
-  "bb3d790b52a70266",
-  "9d580fbb5502d80c",
-  "90273bfb9c481f1e",
-  "b0ef176a6e30f6c8",
-  "997cbe660fd816d3",
-  "bbf4f264b37e186c",
-  "cb0e64f7d2b875e4",
-  "504ffd8c91048384",
-  "a4dd9159536ffc7f",
-  "415b8112234dade9",
-  "1e9fb9b21cda6c45",
-  "c6a25bc46297b966",
-  "f5253ed66a5aa99c",
-  "b0a2ca43e748782e",
-  "2efcbd3d1544dbe8",
   "40a99ce2e1581aca",
   "9abf63db02d43025",
   "e26089faa01e5406",
@@ -15066,6 +15047,30 @@
   "3dc6e46ac4530096",
   "1cbd24d4155dde49",
   "0cccab7aea580217",
-  "123a9784c2957a3f"
+  "123a9784c2957a3f",
+  "1e6df14add98ed5e",
+  "3e2d999f231612ee",
+  "e1ca482b2a27a404",
+  "e9ab1e1aa3accbde",
+  "e6ba89ba9b36856f",
+  "127640692dd484fe",
+  "beec1310eabae5b1",
+  "0146e533280ac24a",
+  "dcf08a0c49aab752",
+  "d7712238d91a749e",
+  "c21cdc035255a7b0",
+  "f060e478290eb832",
+  "17ce15f423aac07a",
+  "54ff2d81a459764c",
+  "a4b97879be4988bb",
+  "5ef6a9452f3227dc",
+  "81e37b3d5ba64fa8",
+  "1d97535e6e562dd9",
+  "44eefcc2f85080bd",
+  "09319f14bbda4860",
+  "a210d74a40c1c77d",
+  "341df2a21d1fa21e",
+  "c53fe285a860a54a",
+  "1a475028bba73b17"
  ]
 }
