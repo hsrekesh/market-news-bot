@@ -79,35 +79,19 @@
    "ts": "2026-12-20T18:31:05.193805+00:00",
    "verdict": "mixed",
    "why": "Markets care because trade agreements change the business environment for companies exporting goods internationally. Unresolved taxes and purchase commitments mean the exact financial impact is still unclear."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkhjYkFRb2FFLTBwWjFJMzZKQW80TVRNR2xWeFBKQnhFclcwY3lpeGt0Z0FzMmFhVWU5VzV3dWV1U3JkekxZTEFWeEJucU0zYVUycHpyX0EzbWxyUFhTSWxxWXB2OG5ubGpOSDU3YVpZbDVoSlQ3cUVPOW5aLW1Ld0VqanoxVjlrVzZLNHZ0NnppeWNjZldib2gwc3hmVzBmTnJlNVladXE?oc=5",
+   "sec": "Realty, Banks",
+   "src": "UNCONFIRMED - single source (Value Research)",
+   "title": "The Reserve Bank of India raised interest rates, leading investors to question the future of their debt funds and SIP investments.",
+   "ts": "2026-12-20T18:45:50.159653+00:00",
+   "verdict": "negative",
+   "why": "Higher interest rates change borrowing costs and affect bond values, which directly impacts mutual funds and market sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0ed2959a40c12fff",
-   "impact": 4,
-   "line": "The RBI Governor met with small business owners in Shillong to discuss improving their access to loans.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEJwTmlvdkU0VGJpc2tMUVNHQnRfRUpZd01PTTJYTU04MHRaQjdBdTJiMUEzbnkxY3ZzNENsdTJRdC1Qd3pPN2ZGc3lDbkNlV2dEQm0xRHpRS0tub2hYV0J6RENvNkNScW5xRFByU0FodmE4bXZEZHZFSzBGMXNtd2E0dDZyeFlQdm1FVGZ1UXBENFY1OVU2N1JKdXQtN2xIMXZuYWY2ZWZjdjRwLUdN?oc=5",
-   "norm": "rbi governor holds talks with shillong msme entrepreneurs on boosting credit access",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Easier loan access for small businesses can increase lending business for banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "RBI Governor holds talks with Shillong MSME entrepreneurs on boosting credit access - FlipItMoney",
-   "topic": "MSME credit access",
-   "ts": "2026-12-17T14:59:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10619,6 +10603,37 @@
    "ts": "2026-12-20T15:02:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "aaf09a6de7ea3088",
+   "impact": 7,
+   "line": "The Reserve Bank of India raised interest rates, leading investors to question the future of their debt funds and SIP investments.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkhjYkFRb2FFLTBwWjFJMzZKQW80TVRNR2xWeFBKQnhFclcwY3lpeGt0Z0FzMmFhVWU5VzV3dWV1U3JkekxZTEFWeEJucU0zYVUycHpyX0EzbWxyUFhTSWxxWXB2OG5ubGpOSDU3YVpZbDVoSlQ3cUVPOW5aLW1Ld0VqanoxVjlrVzZLNHZ0NnppeWNjZldib2gwc3hmVzBmTnJlNVladXE?oc=5",
+   "norm": "rbi rate hike should you sell debt funds or pause your sip",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans more expensive, lowering housing demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Loan costs go up, but borrowing demand may slow down.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Value Research"
+   ],
+   "title": "RBI rate hike: Should you sell debt funds or pause your SIP? - Value Research",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T18:30:45+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11229,13 +11244,6 @@
   }
  ],
  "seen": [
-  "5123fc69b94f58d3",
-  "2ee2d8a9db81615c",
-  "10fed3acc0664ad5",
-  "7954cf779c6e860d",
-  "8bfcac9eb75371e0",
-  "182d1e1d8df2ad81",
-  "452b5891f39d27ea",
   "65d3047a1117ccf6",
   "3ef98c23aab5fef4",
   "5373c690602e9d4d",
@@ -15228,6 +15236,13 @@
   "865a2ab0cca0335f",
   "0e2989d08f0f8412",
   "2a61f452cb4be0ab",
-  "43d932453e5506ad"
+  "43d932453e5506ad",
+  "b2b9a5ccc1b3963b",
+  "4aa4397f36bb9285",
+  "8194571fd9afd2f2",
+  "6c13b6f002f59097",
+  "f466d29dd7546732",
+  "aaf09a6de7ea3088",
+  "6a6c8214b1c9e37c"
  ]
 }
