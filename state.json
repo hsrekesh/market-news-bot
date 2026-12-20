@@ -125,32 +125,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "c4bdc8d088daef33",
-   "impact": 4,
-   "line": "IndiGo shares dropped by two percent due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFdWeDZtUzZ0a0NZNDVra0p6WkJ6cjNYZEZLR2RUSXM2LWNDS1BwR2Q2RjlUaTJydC10Rk9WWkhaUmpENXlVbWVnOS1Gc2dmRWNaMVN3bU1ibjJQQldxa0RMZzhaRUMxczR5NDRjWmdIYlBEal9fbER2ZElMX3BORFAyX1dSNmVwSFI3TUotUC1CRFZITklIWWhKSmdKajhkWE9j?oc=5",
-   "norm": "indigo shares slip 2 to lead nifty losses as crude oil prices rise further",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Airline stocks like IndiGo fell due to rising crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "IndiGo shares slip 2% to lead Nifty losses as crude oil prices rise further - FlipItMoney",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T06:24:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "9c69812cb2bc2936",
    "impact": 7,
    "line": "Indian stock markets opened sharply lower as crude oil prices jumped due to supply issues.",
@@ -10627,12 +10601,38 @@
    "ts": "2026-12-20T00:46:17+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "afe412a8217c0bbc",
+   "impact": 3,
+   "line": "World oil prices experienced a volatile week according to reports on December 20.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFgwWFE3RWtja05xc0d0WVRZb1pzYmlfbDd3amVYa3VWTF85eGFrVmhfdWNMdldGSkYtSm0xOTZQNF9HckVwU3B2VFZmVTY2QUhXdUYtUHNMMUJMblJyamQzc2FmaEVCV3Zkb3lObW1Zd0RadlBBS0tscjE2b2JLOXJxaXhRTldCd3ItUEZIc3ZRZw?oc=5",
+   "norm": "today s fuel prices december 20 a volatile week for world oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil price volatility directly impacts energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Today's fuel prices (December 20): A volatile week for world oil prices. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T01:22:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-19",
+ "last_brief": "2026-12-20",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
  "last_risk_check": "2026-12-20T01:45:46.512173+00:00",
  "last_wrap": "2026-12-18",
@@ -11173,17 +11173,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T01:45:46.512173+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T02:01:21.554471+00:00"
   }
  ],
  "seen": [
-  "549e01eb0b373145",
-  "e7556f3753a48eb8",
-  "0234f6bf01b204e4",
-  "27e430ce8f89cff9",
-  "154412ec92a4f5af",
-  "ce8a74c420136dd1",
-  "b54aae79c73d9889",
-  "2c6996ff7ace5e16",
   "177ae445537321e4",
   "67bd30d03254a3a0",
   "e3d0f647e3f69087",
@@ -15175,6 +15171,14 @@
   "aa4facb9d40c8919",
   "a531235febb9a2dd",
   "055ba7ab454234f2",
-  "9e4d5a8e19af9f14"
+  "9e4d5a8e19af9f14",
+  "b33d087c85587808",
+  "e5716df1c3908f6b",
+  "d2b36895faf50d46",
+  "0822c6e7b8bfd0d4",
+  "5b4f2664ebcd4486",
+  "59997a1cc15a115f",
+  "f38660b502a049f5",
+  "afe412a8217c0bbc"
  ]
 }
