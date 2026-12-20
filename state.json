@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f3ad05e1571d09dc",
    "impact": 5,
-   "line": "Treasury yields went up while stock markets bounced back and Brent crude oil reached $87.84.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenlzWnBZdk1RVG4tbkRpMkNjVUlkMkVBRDR5eDRwS3c0X0poMEIxSzhESldDY2NESmpidEZ3QVQtRURvS3FsS3pYdkVGQml1VWs4aktaRTdSMmJKNkVOUG5qcjlyaHNnZjRxZVJSSFdkU1h5VjF2TE56M0loT1YzOHpsM3luSDlMZkJZZ0dHVDlDMHZX?oc=5",
-   "norm": "treasury yields rise as stocks rebound and brent crude reaches 87 84",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude reached $87.84.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "richtv.io"
-   ],
-   "title": "Treasury yields rise as stocks rebound and Brent crude reaches $87.84 - richtv.io",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T11:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEJPMUUxYUpZS3drZXJBMXY2WWJSbkJpMy1DMXVHVkdVczczR2N0a3FOc0xFMnBLcDA2SmdvNGlSeXNNRVpoQ2lrRzA0SXBVa3BCSVBXanYweUFmSWJOcXJhaU1lMUJrd0o4M1ViN3p6cUMwRVk3YWQzTUkxcG1NV2FqSWxvVGlYSzNNT3F4cWpwMWczZDNvYWZ4T21ZclJWVElVVEVXSWdMd9IBrwFBVV95cUxOUWQ5X1hvSWt2a0FMWjZOMV9jRXNDdGZkd1NoT0RmdUtaM2N0T0ZidWM0cTZRZkJDVzFWUmxSRmxWMnNaRzlrcDFLV2hmUXh2ZkhsTFVCWTgxVVNvQWI4MTk3alFIOFozQXd2UmR0b3lBWEdpdlpMVkRFV2pTWlhCWFNTV3gwb25wUkR1c2RMRmpfdXo1ZW9zUGxOM1lvZjhTOGJzd3B5anB0S1VqM3o4?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Rediff Money)",
+   "title": "Crude oil prices face volatility due to West Asia tensions and US inventories.",
+   "ts": "2026-12-20T12:16:03.340758+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because crude oil is a major cost for India, influencing inflation and the value of the rupee."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10540,6 +10525,37 @@
    "ts": "2026-12-20T10:09:36+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6c9a88e41edde765",
+   "impact": 5,
+   "line": "Crude oil prices face volatility due to West Asia tensions and US inventories.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEJPMUUxYUpZS3drZXJBMXY2WWJSbkJpMy1DMXVHVkdVczczR2N0a3FOc0xFMnBLcDA2SmdvNGlSeXNNRVpoQ2lrRzA0SXBVa3BCSVBXanYweUFmSWJOcXJhaU1lMUJrd0o4M1ViN3p6cUMwRVk3YWQzTUkxcG1NV2FqSWxvVGlYSzNNT3F4cWpwMWczZDNvYWZ4T21ZclJWVElVVEVXSWdMd9IBrwFBVV95cUxOUWQ5X1hvSWt2a0FMWjZOMV9jRXNDdGZkd1NoT0RmdUtaM2N0T0ZidWM0cTZRZkJDVzFWUmxSRmxWMnNaRzlrcDFLV2hmUXh2ZkhsTFVCWTgxVVNvQWI4MTk3alFIOFozQXd2UmR0b3lBWEdpdlpMVkRFV2pTWlhCWFNTV3gwb25wUkR1c2RMRmpfdXo1ZW9zUGxOM1lvZjhTOGJzd3B5anB0S1VqM3o4?oc=5",
+   "norm": "crude oil volatility west asia tensions us inventories",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price volatility directly impacts energy companies and oil refiners.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Changes in oil prices can affect fuel costs and vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Crude Oil Volatility: West Asia Tensions & US Inventories - Rediff Money",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T10:51:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11130,14 +11146,6 @@
   }
  ],
  "seen": [
-  "8d8b9dd09f7ffbe6",
-  "93898de0f08a1090",
-  "648a4d01a20574d0",
-  "572d726d4b8fb97b",
-  "fe68a73b55ac9420",
-  "d906532bbd6e1fcf",
-  "33bb91bfdbf279c8",
-  "4e9b47e1e14fe4e6",
   "1e5acae03572d6d0",
   "6f9f0b7de1ed6fc3",
   "2a624c88e2c94ebb",
@@ -15129,6 +15137,14 @@
   "999e61b32f10d861",
   "c7385aeab44c88b7",
   "2737120b2ccf5006",
-  "611617a520afc1a9"
+  "611617a520afc1a9",
+  "6693a99b6bde423f",
+  "b6b076883a3d4d63",
+  "df02af53efb41d9d",
+  "3b7fe0ddf9aae478",
+  "3146caf917359825",
+  "0571f91609abf306",
+  "6c9a88e41edde765",
+  "05241b9ed025e8f7"
  ]
 }
