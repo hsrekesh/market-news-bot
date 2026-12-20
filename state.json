@@ -89,87 +89,39 @@
    "ts": "2026-12-20T04:31:05.712155+00:00",
    "verdict": "positive",
    "why": "Markets care because heavy buying by foreign investors pushes share prices higher and brings foreign currency into the country, boosting overall market confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX0hnTG9kMnBZcWp1R0lVR1RsWVVLUlprd19OMWdtelR5OXFpVmE1SkNVWFlZaHpETlhYeWczLVRpSHUzRGNsdUdhbjBxNkxIb0VIcjZnN3U1M3otWVFueldDQ2w5WE5tQnpZSzZGQ1hCZERzQzFfUE9kSEJoaHVzZkg5UEhsUWh1M0lhb2FnUDFWNDFUU2gwYmxyR2FQSnRkNFZub0dQX1Z2dTlEVWs1SUNNb25JaExpU2k4SFUwS1hWekpFYk83UXRzVTNTU0p4TktWWHZLZ0RxVDRzMWVfU1pWcVVYN3hOVmpyVkNlVVVOTVpjQlN5cFFkOUdvN2RSNnBUQ1RiUTg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "Upcoming market triggers include US inflation, crude oil prices, NIFTY50 expiry, and foreign investor activity.",
+   "ts": "2026-12-20T04:46:05.270567+00:00",
+   "verdict": "mixed",
+   "why": "These triggers guide the overall direction of the stock market and investor sentiment. Knowing these factors helps people understand why markets move up or down."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmh1RlJTc0hIWFZNRlJUeHBNYjliUkZrMjBhR2xPN3JnX3ZsWk1BbVZkUUxKenBVaXFqUTdiSDF5RTlneWdXUkU4a29WSElwM0ZyalhoTE9hTENwR19RajFzWmRXLW1ZeEtmekloQVh0cUE5UlI4akI3aFBpMjdkTThEZWFuWUVqZ1lGVmd1YmJMclZDekU3dS10WF92SWR2UEh1ZE5nZFJlMG1TNHY5b3dUaTh1NUdNa3RCQjJ2OXZWNmNpZ1Bpdmtpbw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Crude oil prices saw a sharp jump with Brent Crude rising 5.57% and MCX Oil gaining 5.05%.",
+   "ts": "2026-12-20T04:46:05.270567+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for India and can lead to higher inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbHh6OEVMZDZKWlhybDQyVU1qQV84dVprVVA0azQ3VHYtMzJoVm9aemlhVHdwT1FzRFBHQnR5YUpTbzNxNENKNHhCU1BNMllaX0RpVU5rZDJ1dklhUV9lNkF4ZzJQelQ3eWpKYU5zQnVUcjZzRnhtSml3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "The United States central bank raised interest rates and signaled more hikes for next year.",
+   "ts": "2026-12-20T04:46:05.270567+00:00",
+   "verdict": "negative",
+   "why": "Higher US interest rates can cause foreign money to leave India, putting pressure on the Indian rupee and local stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c78b99a4151ac1f0",
-   "impact": 4,
-   "line": "Crude oil prices bounced up slightly from a four-month low following a drop in US oil inventories.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOUZGRzVhb3BVTDFOVWxHcHVPODA3SHdiVHVrSHJERzdJN2dKeFBiZmJuM1VJWDUyX0U0T01xeDdjWFh3ZTZ5XzVkMU1DTS1QcGRpellWODdzcEhDRUNWS0lZWnF6b3JQWjFGcHZ4d3c3YXpvSDBIV3BCd3dfQVBPYlVSWV9uQ0FSMl9UcHdZN0ZOUUd4RXhBM2FQZWdpZW96bDNnQjQ3UDJTbGJnblozWg?oc=5",
-   "norm": "wti crude oil futures bounce off 4 month lows after eia draw",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally support energy sector sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "CME Group"
-   ],
-   "title": "WTI Crude Oil futures bounce off 4-month lows after EIA draw. - CME Group",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T08:08:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b3cde8ec40c3d176",
-   "impact": 5,
-   "line": "Indian stock markets opened lower because crude oil prices went up.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0N5VmZvVEFPVUpQN1gxTG1YeGZWellOQTVSTzhEbUpZRlFPa1dKZ1BueHV2OThFNklQSkxaOUVZT0pIc19OdXpQZ0ZsUVVqUVdLd3FIczBmU2FsQTIteGY4dGYwRktLOEFwNGVyWGpCYS1icXpHbDd4WXl6TkVmOUlqQm9UbnlyOFduMXZubkRVVFRPNUM0THBudllqZ1RMY0pZOWFrTzJPUklxX2gzU2t4QXNqM3U4a0Q0RGZxaWN4RVZ4MWRv0gHUAUFVX3lxTFBwVG50U1k4WXpCNEpFVnJHVUZLalZFMV9CdC1xUERZVDE4N2hBak1pZ2lta21iOTdoWXVoUzBNZjBxVmdNR1hhTl9mSHpKdG8tTHhFMGc5dHFIM0lXSi1RNDhGdDVsa3pFR3YzQ2ZCQTFSNnh4MldGSzZfRlhPQmpzZURCdlNKeEQtT2g4LU5zMUNITlA3NEhRNVl4SXVra2ZmSmUzOEU3QURtR0ZPNFBZbC1PcUt5dEhkMF9Zb2QyQmxWazJvTzJKR3dHYjAxWEZJSEJp?oc=5",
-   "norm": "indian markets open lower as rising crude oil prices weigh on investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices weigh on market sentiment and energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Indian markets open lower as rising crude oil prices weigh on investor sentiment - PSU Watch",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T04:30:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "052a6c641516ddb5",
-   "impact": 7,
-   "line": "Attacks on oil tankers near Hormuz and Basra caused crude oil prices to rise.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IWURfQjcxalZJM04yVmdqQTRxaHFpc2o5ZGNBZXZFYVpQbTlZUEYxUWRSOWh4M01mTndGV0JYR2pyVnZIU0R0QWNtV2hpWVk4WVdwLW81NlM0UU43SUVMOTY5ZXlpSzNfSDdmaFNaeWRSUQ?oc=5",
-   "norm": "hormuz shipping attacks iran reports four tanker explosions as brent rises 2 8 to 85 52 about aed 314",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil exploration and refining companies react to rising crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Oil & Gas Middle East"
-   ],
-   "title": "Hormuz shipping attacks: Iran reports four tanker explosions as Brent rises 2.8% to $85.52 (about AED 314) - Oil & Gas Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T06:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10621,6 +10573,89 @@
    "ts": "2026-12-20T04:24:35+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "163fae85102143b6",
+   "impact": 5,
+   "line": "Upcoming market triggers include US inflation, crude oil prices, NIFTY50 expiry, and foreign investor activity.",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX0hnTG9kMnBZcWp1R0lVR1RsWVVLUlprd19OMWdtelR5OXFpVmE1SkNVWFlZaHpETlhYeWczLVRpSHUzRGNsdUdhbjBxNkxIb0VIcjZnN3U1M3otWVFueldDQ2w5WE5tQnpZSzZGQ1hCZERzQzFfUE9kSEJoaHVzZkg5UEhsUWh1M0lhb2FnUDFWNDFUU2gwYmxyR2FQSnRkNFZub0dQX1Z2dTlEVWs1SUNNb25JaExpU2k4SFUwS1hWekpFYk83UXRzVTNTU0p4TktWWHZLZ0RxVDRzMWVfU1pWcVVYN3hOVmpyVkNlVVVOTVpjQlN5cFFkOUdvN2RSNnBUQ1RiUTg?oc=5",
+   "norm": "week ahead us inflation crude oil prices nifty50 weekly expiry and fiis activity among key market triggers to watch",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are a key trigger influencing energy sector stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "Week ahead: US inflation, Crude oil prices, NIFTY50 weekly expiry and FIIs activity among key market triggers to watch - Upstox",
+   "topic": "Market triggers watch",
+   "ts": "2026-12-20T04:33:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e0c4c4727d25f81c",
+   "impact": 6,
+   "line": "Crude oil prices saw a sharp jump with Brent Crude rising 5.57% and MCX Oil gaining 5.05%.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmh1RlJTc0hIWFZNRlJUeHBNYjliUkZrMjBhR2xPN3JnX3ZsWk1BbVZkUUxKenBVaXFqUTdiSDF5RTlneWdXUkU4a29WSElwM0ZyalhoTE9hTENwR19RajFzWmRXLW1ZeEtmekloQVh0cUE5UlI4akI3aFBpMjdkTThEZWFuWUVqZ1lGVmd1YmJMclZDekU3dS10WF92SWR2UEh1ZE5nZFJlMG1TNHY5b3dUaTh1NUdNa3RCQjJ2OXZWNmNpZ1Bpdmtpbw?oc=5",
+   "norm": "brent crude rises 5 57 mcx oil gains 5 05",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce demand for vehicles and hurt margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Brent Crude Rises 5.57%, MCX Oil Gains 5.05% - HDFC Sky",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-20T04:13:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4db62a04281e1e9b",
+   "impact": 7,
+   "line": "The United States central bank raised interest rates and signaled more hikes for next year.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbHh6OEVMZDZKWlhybDQyVU1qQV84dVprVVA0azQ3VHYtMzJoVm9aemlhVHdwT1FzRFBHQnR5YUpTbzNxNENKNHhCU1BNMllaX0RpVU5rZDJ1dklhUV9lNkF4ZzJQelQ3eWpKYU5zQnVUcjZzRnhtSml3?oc=5",
+   "norm": "us fed raises interest rates by 25 basis points signals two more hikes in 2027 impact on indian markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global rate hikes can lead to tighter liquidity and pressure on financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
+   "topic": "US Fed interest rates",
+   "ts": "2026-12-20T02:19:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11182,18 +11217,6 @@
   }
  ],
  "seen": [
-  "18c5f7a304d69aa8",
-  "aa0a378f65b74f79",
-  "2a96e4b215276225",
-  "5dcc695a79c8212c",
-  "a26b4faf2aff50a5",
-  "66aa136ee3f7cf08",
-  "eb51c3fe7b0071b7",
-  "81b5dace3bcaa389",
-  "d29ac9315f9da5f7",
-  "a24ef81ce9af071a",
-  "6e4c66b21b26bb47",
-  "4f99c07cfb048b5e",
   "a3c8db26c84fb3ef",
   "a79a0358a246f19a",
   "2d1d9a6b4cdd755f",
@@ -15181,6 +15204,18 @@
   "3c5346ab66ba585a",
   "e5a61a084f38cf24",
   "c435e9a61912d766",
-  "d14bc32f2804e9a0"
+  "d14bc32f2804e9a0",
+  "6ca658bbc35cc474",
+  "17e741fa43eea066",
+  "d832b44fd5c2ebfd",
+  "754fda6967adb988",
+  "73116255949659c4",
+  "ad749390eb1bf1ae",
+  "5e810636bfa499e4",
+  "be05b578d95c3c40",
+  "163fae85102143b6",
+  "b88a57d235bc7b33",
+  "e0c4c4727d25f81c",
+  "4db62a04281e1e9b"
  ]
 }
