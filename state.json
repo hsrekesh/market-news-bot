@@ -99,35 +99,19 @@
    "ts": "2026-12-20T20:45:49.515463+00:00",
    "verdict": "mixed",
    "why": "Markets care because global inflation dictates foreign fund flows, while oil prices and domestic policies directly impact corporate earnings and inflation at home."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMFowdjFESFh2YTlFU3JkWGFxVVFlaGp4R0djU0N1cmFWdmF1UWtMeHRKNmlLWmR0RVp1clNra01kak5rUl8zMXRocTcwaTNIdVRMcXJ0UXJ0VVY1N2dTRkZSVlg4emtMU2c4NzJfZUZsa3VsajMwUWNRZGlMS2NrSHJSRF9DUG96Mm9uR1oxM05xMFlQaG43ZEdXeFhWQkYwZTliT3JvQWo4enlJZDY3Q216S3YtbGpsUFZIM25pUmExZF96Znc3YjZ1N0tNVGFXTWFkaTZCbzNqMFlHd3hmNlVDdjRFZlVZUWktVnRBeUE4VDdITFBvVURxMHUybTlsZnI0aTIzdXBJNHBELVZQMHRKZm5NY0JuM1VCMl9VaDRnbjFEYzhqVjNOZlVEYmRYNkRuYmtB?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Indian stock market indices Sensex and Nifty reached new record highs, while the rupee hit a five-week high.",
+   "ts": "2026-12-20T21:31:04.828570+00:00",
+   "verdict": "positive",
+   "why": "Markets care because record highs in major stock indexes and a stronger currency reflect strong investor confidence and capital inflows into the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9ec66a21e8fc15bd",
-   "impact": 5,
-   "line": "Oil prices have risen because shipping risks in the Gulf are disrupting supply routes.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWhYcGowNjByOFBjazFvRjE0N2xOUjVGcmM2TnliYmF6VFZ6YldOdENDTFpSR1VxdmZzR2VPa0xJa0cxdTlIWkU4WUFWQWdubEFyRmpCcE5fWTM3U2xPcTFqZEJ0TUFfSlFOZl9hcVU1SVFlcDRaOG5zRmF1VU1ScVdRWXNmeXBzVGJ0YlNGYi1GSTZzcHhMZjctQlJrdnMyYjBDcVZ0cGZ2dDFOSU8wSw?oc=5",
-   "norm": "oil prices rise as gulf shipping risks disrupt supply routes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Prices Rise as Gulf Shipping Risks Disrupt Supply Routes - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T14:02:51+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10643,6 +10627,32 @@
    "ts": "2026-12-20T20:39:22+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "176d9455ed3b94f8",
+   "impact": 7,
+   "line": "Indian stock market indices Sensex and Nifty reached new record highs, while the rupee hit a five-week high.",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMFowdjFESFh2YTlFU3JkWGFxVVFlaGp4R0djU0N1cmFWdmF1UWtMeHRKNmlLWmR0RVp1clNra01kak5rUl8zMXRocTcwaTNIdVRMcXJ0UXJ0VVY1N2dTRkZSVlg4emtMU2c4NzJfZUZsa3VsajMwUWNRZGlMS2NrSHJSRF9DUG96Mm9uR1oxM05xMFlQaG43ZEdXeFhWQkYwZTliT3JvQWo4enlJZDY3Q216S3YtbGpsUFZIM25pUmExZF96Znc3YjZ1N0tNVGFXTWFkaTZCbzNqMFlHd3hmNlVDdjRFZlVZUWktVnRBeUE4VDdITFBvVURxMHUybTlsZnI0aTIzdXBJNHBELVZQMHRKZm5NY0JuM1VCMl9VaDRnbjFEYzhqVjNOZlVEYmRYNkRuYmtB?oc=5",
+   "norm": "sensex nifty hit new record rupee at 5 week high",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "General market optimism and new record highs lift financial stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Sensex, Nifty Hit New Record; Rupee at 5-Week High - NDTV Profit",
+   "topic": "Market and Currency Records",
+   "ts": "2026-12-20T20:17:04+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11253,11 +11263,6 @@
   }
  ],
  "seen": [
-  "525d4a5e09d5fae9",
-  "bbe144305ca6135c",
-  "b741606d83da2ee2",
-  "e177dba54fa32720",
-  "b0831c33a8f960b1",
   "53229cd49d3655a1",
   "aa2fbc96a3f414a2",
   "b3195872b14da605",
@@ -15252,6 +15257,11 @@
   "213d0e116e1155cb",
   "d1f72bf670704e9a",
   "0978fb0faef63e9a",
-  "e56ad48db27a492b"
+  "e56ad48db27a492b",
+  "ef22ba0eaed5cd28",
+  "bc61b8d5fd91416a",
+  "425016caf89ce776",
+  "b85cd48d4bafadff",
+  "176d9455ed3b94f8"
  ]
 }
