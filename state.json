@@ -49,35 +49,19 @@
    "ts": "2026-12-20T11:01:22.305225+00:00",
    "verdict": "negative",
    "why": "Global investors watch US interest rates closely because higher rates in America can pull money out of emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNREhqTUdJNmtudnRodTNLcE04b1hBc1Y3aGdoZnhuSmQ3b3RJdV9DSFNyS2JzR0RaUjlSa2xGVVFXRHBnZnhqNHlld3VnLVBrY1doTUFmQXVsSXVDcE9xb3gyOFQwejFQVm96UjJMOXRyNjdjbGJhR3J6Yk9YVG9mWDNqQ2lUR3B2empRTi1IWG1YeG13T0tTbXdhWjl3NDR3VHpnZkpsWHlLLUNORlJVOEw1TmR1d0REaTQ4aW9YejNEZUExbXRGQ2s0WmxTQ0tuQWQ0YVVEcDdRYUdNeXZYQU44dGtzRWhQdkpVLUVHOWhNa0pHNHfSAfsBQVVfeXFMUFlaYlRscE5SLVJYWHRwa1JyR25pazdjYzB6cmlrZWkxTTE4UVU2RFhZYk9BZDRUSHJNb1luajJxVEpPeDZ3azNlYzllNmVfUno5ckw2YmtHNlpGSjl2bHJLRHlCcWlDSlRVZEFRcWZrQWdIeVF1SDZrbzVERzNhd2ZXeTRzZXc0eC1PUFJwUTEzcmMzeDlhWTFuSXJheXF5N0FWcjV1NGsyMkFQTkh5bktDVGdTc0t5cFoyakExbjdXQ09tdklZQk1pRzVTVUdZaWNoTTlLdEdzbnF0SDdONTNqeXRydVVHZC1OR2lrbmFxZXl4RWt5cGdxbWM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Crude oil prices are facing ups and downs due to the Iran conflict and shipping risks.",
+   "ts": "2026-12-20T11:31:03.857807+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in crude oil prices directly affect inflation and import bills. Higher energy costs can pressure company profits and the country's trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fd8ca56b11f87884",
-   "impact": 5,
-   "line": "China's crude oil imports surged in November even as its refinery activity declined.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RRHNDTTNtci1Hdi1kNG1oSk14QWNwY1ZjUWV0S0ktTFJRc1dzRENWS0VFbzBJWk1pXy1lVVhGREVsajVPZWdkVVR0TWZvWGdlZTl6b3U1dTVtX29tRUFZ?oc=5",
-   "norm": "china s crude oil import surges refinery run declines in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in Chinese crude imports and refinery runs directly impact global oil market dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Polymerupdate"
-   ],
-   "title": "China’s crude oil import surges, refinery run declines in November - Polymerupdate",
-   "topic": "China crude imports",
-   "ts": "2026-12-17T09:38:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10393,7 +10377,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Rediff Money"
+    "Rediff Money",
+    "Mathrubhumi English"
    ],
    "title": "Market Drivers Next Week: Oil, FIIs, US GDP & Inflation - Rediff Money",
    "topic": "Upcoming Market Triggers",
@@ -10601,47 +10586,36 @@
    "ts": "2026-12-20T08:24:02+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "57d0176e9801f6a5",
+   "impact": 5,
+   "line": "Crude oil prices are facing ups and downs due to the Iran conflict and shipping risks.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNREhqTUdJNmtudnRodTNLcE04b1hBc1Y3aGdoZnhuSmQ3b3RJdV9DSFNyS2JzR0RaUjlSa2xGVVFXRHBnZnhqNHlld3VnLVBrY1doTUFmQXVsSXVDcE9xb3gyOFQwejFQVm96UjJMOXRyNjdjbGJhR3J6Yk9YVG9mWDNqQ2lUR3B2empRTi1IWG1YeG13T0tTbXdhWjl3NDR3VHpnZkpsWHlLLUNORlJVOEw1TmR1d0REaTQ4aW9YejNEZUExbXRGQ2s0WmxTQ0tuQWQ0YVVEcDdRYUdNeXZYQU44dGtzRWhQdkpVLUVHOWhNa0pHNHfSAfsBQVVfeXFMUFlaYlRscE5SLVJYWHRwa1JyR25pazdjYzB6cmlrZWkxTTE4UVU2RFhZYk9BZDRUSHJNb1luajJxVEpPeDZ3azNlYzllNmVfUno5ckw2YmtHNlpGSjl2bHJLRHlCcWlDSlRVZEFRcWZrQWdIeVF1SDZrbzVERzNhd2ZXeTRzZXc0eC1PUFJwUTEzcmMzeDlhWTFuSXJheXF5N0FWcjV1NGsyMkFQTkh5bktDVGdTc0t5cFoyakExbjdXQ09tdklZQk1pRzVTVUdZaWNoTTlLdEdzbnF0SDdONTNqeXRydVVHZC1OR2lrbmFxZXl4RWt5cGdxbWM?oc=5",
+   "norm": "crude oil prices face volatility as iran conflict and shipping risks weigh on markets analysts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price volatility directly impacts energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts - Moneycontrol.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T11:14:31+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T09:01:19.610871+00:00",
@@ -11224,18 +11198,6 @@
   }
  ],
  "seen": [
-  "8bb28dd09fe40b18",
-  "20cf196e9cb11bdc",
-  "1d42b02b1cf52e8a",
-  "542d8ae4a071de99",
-  "229995e8b6659721",
-  "a7096208cba50953",
-  "f2e0ac6e0fa1fda8",
-  "8ae7aa65dcfa14c7",
-  "9671441d695bd22c",
-  "0b05f7de95daf3a3",
-  "160017f4d50aa3a7",
-  "d285ae8766f080d6",
   "e205d29e10ae164a",
   "a173643587431973",
   "deded307b4cfd476",
@@ -15223,6 +15185,18 @@
   "6df0d23a2c0948ae",
   "80d49b84b413e22f",
   "51741611b1de54f6",
-  "fffb41b716f4b1bf"
+  "fffb41b716f4b1bf",
+  "bd7bbec4c65e921f",
+  "8d5708ae8212a99e",
+  "62174823e1c02936",
+  "8ee9a020b4c2f314",
+  "4f99441362d1f28b",
+  "368ddad9d8bf7799",
+  "d9aa7ff065dca49d",
+  "09ff886011ed0ba2",
+  "ba67ed2f25578165",
+  "57d0176e9801f6a5",
+  "0c3bb5a977d164c6",
+  "1aa6b0e27d469966"
  ]
 }
