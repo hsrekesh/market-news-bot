@@ -124,32 +124,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "8583aed2ca5aab62",
-   "impact": 4,
-   "line": "The Reserve Bank of India announced an underwriting auction to sell government securities worth Rs 33,000 crore.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
-   "norm": "underwriting auction for sale of government securities for 33 000 crore on december 18 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks act as primary dealers in government bond auctions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
-   "topic": "Government Securities Auction",
-   "ts": "2026-12-17T06:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "c4bdc8d088daef33",
    "impact": 4,
@@ -10633,6 +10607,26 @@
    "ts": "2026-12-20T00:45:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "a531235febb9a2dd",
+   "impact": 3,
+   "line": "Central banks around the world are taking different paths with their interest rates looking ahead to 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWFRoTWRIR2lPaEtwU01sbEh1SFVrMEJpRktWcTg2WlItVGUwRFY0T000TVZnczg5WkU5b0sxRy0zbnZWb1lURmhBcVpsTWk1ZldzNlgzT29vWFdUX2JhdWlnVFVwRm9LWDZ2RkZsT1hTTEtqRktCSS1NcVl6WnpLZEtzN1N0RHVLVnc?oc=5",
+   "norm": "global monetary policy is diverging ahead of 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Global monetary policy is diverging ahead of 2027. - Vietnam.vn",
+   "topic": "Global monetary policy",
+   "ts": "2026-12-20T00:46:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10640,7 +10634,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
- "last_risk_check": "2026-12-20T00:31:21.692652+00:00",
+ "last_risk_check": "2026-12-20T01:45:46.512173+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11175,18 +11169,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T00:31:21.692652+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T01:45:46.512173+00:00"
   }
  ],
  "seen": [
-  "611c33fc1e3de64c",
-  "7a524261927501ea",
-  "b6a3e30a6e27b952",
-  "831f7e79ec51717a",
-  "4488a364f5154a34",
-  "c7a8fa4d24e73e96",
-  "d0e1a5a52c1c99ee",
-  "372d53e04150b7c3",
-  "a602b438aeaa9ac9",
   "549e01eb0b373145",
   "e7556f3753a48eb8",
   "0234f6bf01b204e4",
@@ -15177,6 +15166,15 @@
   "aaa567f2c01cafa0",
   "dea2ea9e0f09c876",
   "e2658978e55cc8f6",
-  "6d19fe93a732112e"
+  "6d19fe93a732112e",
+  "3a1259cc321e60d3",
+  "77e5d56084e6cf87",
+  "ff501a303a39b139",
+  "73c8552310bdc7ce",
+  "32afb724b30a5bb0",
+  "aa4facb9d40c8919",
+  "a531235febb9a2dd",
+  "055ba7ab454234f2",
+  "9e4d5a8e19af9f14"
  ]
 }
