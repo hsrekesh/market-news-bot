@@ -9,61 +9,19 @@
    "ts": "2026-12-20T09:15:48.874330+00:00",
    "verdict": "mixed",
    "why": "Markets care about these indicators because they dictate the flow of foreign money and affect domestic input costs like fuel. These factors collectively influence the overall direction of stock indices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNWl2UG1Jc3lHYkJaQmdqM1hob0RHb181X3RXdjk0dnVNLWpWR2RTWTlWVWFRWWxMX0tWUko5S29fNWtJbzhqaEtxbDR4VXk2ci1oTzN6Z3hVaGRkZGhGZjFxZXZJbHVJS3U3a1Vfd00wS0hYYnV2c25VWDROOE1YVkJpdmtTRDcyWnZkRHgyUmcyMXFkZnRSeTFTSFY4N0ppeUo3QldjVEhkcV9hOG9SUmdOcXQ0dndGc080MmVPR1VSZkxoRnp4QktGYlo3OE1NakUzclZOZkQwRkhxVmY1XzEycEvSAeoBQVVfeXFMTlJqTVVMNnllVGtTZDZ2cUtIN0dYSy05dDVOY0JGR2FoYTZCQzkyLVJMcWloRURQQkd5MExhdE11NFg1S1FvM3p5UF9aNkl3b3FCaVBrc2RzNk41eTVfeXB1a1djQmNVTGMxbXpyRXZUS2JGOHBPeEFqQ1Y3R29YbENENW1zaUpLdGVZeFFvNVY4c25naVJKaGw5d1YzNnQ3c093U3ZvTWtkMDdBdGRRUW9FYlN0X2JsVHpfMUV1aURpa2pycm1JUWxMT0MtUVBtNWg0eDdBaVZ3X3lsYUJmcmtuZ2VuZV9RWHZB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Indian stock market movement next week will depend on crude oil prices and reports coming from the US economy.",
+   "ts": "2026-12-20T09:31:11.009804+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about global cues like crude oil and US data because they dictate whether foreign investors pull money out or put money into Indian shares."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "092f76e30378816b",
-   "impact": 6,
-   "line": "The US central bank raised interest rates and signaled more hikes.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yRktCZm5WajFQMjBBR1YybmNhaVdIYmxwbWxiZnp0c1RFUV9fb2JOX010TWsxeUJ2bzQ3QzhUalVRY2NwTy1UcjV1UVgtaU5JM0ktajlIdnhHaVVONHBXRnBCT3JMOVhYZExucXU2c3ltZw?oc=5",
-   "norm": "us fed raises interest rates by 25 basis points signals two more hikes in 2027 impact on indian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global monetary tightening can lead to foreign capital outflows and tighter liquidity conditions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
-   "topic": "US Fed rate hike",
-   "ts": "2026-12-17T07:57:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "00dd9fde8f70198f",
-   "impact": 6,
-   "line": "Crude oil prices rose after attacks on ships carrying oil spread to new locations.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVEotdkZBR1RGRTZ2bWpocVIzSnJrWXlPUncyNmVvUjVPOGhiWDc4dEVJRFAxUk53cU1GVklfRktPN0NLSkxHVGNhcGtvdk02NFhuMWdyTWozSXlZUHNtdnMzZll1cmJSQl9pNnctOVdqWXp0WDBVUFgwU3d6cGFWU3JGVEFxX0ZTTklYS1E2R25sNnR2anJSRmhn?oc=5",
-   "norm": "brent jumps as tanker attacks spread to fujairah and basra",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global oil prices generally lift energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Brent jumps as tanker attacks spread to Fujairah and Basra - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T10:03:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -9239,7 +9197,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "OrissaPOST"
+    "OrissaPOST",
+    "Press Trust of India"
    ],
    "title": "Need efforts to reach people who do not yet have bank accounts: RBI governor - OrissaPOST",
    "topic": "Financial inclusion push",
@@ -10560,6 +10519,52 @@
    "ts": "2026-12-20T09:00:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7b12da779d6f6e56",
+   "impact": 5,
+   "line": "Indian stock market movement next week will depend on crude oil prices and reports coming from the US economy.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNWl2UG1Jc3lHYkJaQmdqM1hob0RHb181X3RXdjk0dnVNLWpWR2RTWTlWVWFRWWxMX0tWUko5S29fNWtJbzhqaEtxbDR4VXk2ci1oTzN6Z3hVaGRkZGhGZjFxZXZJbHVJS3U3a1Vfd00wS0hYYnV2c25VWDROOE1YVkJpdmtTRDcyWnZkRHgyUmcyMXFkZnRSeTFTSFY4N0ppeUo3QldjVEhkcV9hOG9SUmdOcXQ0dndGc080MmVPR1VSZkxoRnp4QktGYlo3OE1NakUzclZOZkQwRkhxVmY1XzEycEvSAeoBQVVfeXFMTlJqTVVMNnllVGtTZDZ2cUtIN0dYSy05dDVOY0JGR2FoYTZCQzkyLVJMcWloRURQQkd5MExhdE11NFg1S1FvM3p5UF9aNkl3b3FCaVBrc2RzNk41eTVfeXB1a1djQmNVTGMxbXpyRXZUS2JGOHBPeEFqQ1Y3R29YbENENW1zaUpLdGVZeFFvNVY4c25naVJKaGw5d1YzNnQ3c093U3ZvTWtkMDdBdGRRUW9FYlN0X2JsVHpfMUV1aURpa2pycm1JUWxMT0MtUVBtNWg0eDdBaVZ3X3lsYUJmcmtuZ2VuZV9RWHZB?oc=5",
+   "norm": "sensex nifty outlook crude oil prices and us economic data to guide markets next week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and overall import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Sensex, Nifty outlook: Crude oil prices and US economic data to guide markets next week - Moneycontrol.com",
+   "topic": "Market outlook tracking",
+   "ts": "2026-12-20T09:11:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2cd8fb25b55792f7",
+   "impact": 3,
+   "line": "Social media posts highlight an upcoming busy week of major global economic updates and central bank actions.",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5",
+   "norm": "social posts tout a packed week of fed liquidity boj us inflation and jobless claims data",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Digg"
+   ],
+   "title": "Social posts tout a packed week of Fed liquidity, BOJ, US inflation, and jobless claims data - Digg",
+   "topic": "Global Economic Data",
+   "ts": "2026-12-20T09:26:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10567,7 +10572,7 @@
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T09:01:19.610871+00:00",
- "last_risk_check": "2026-12-20T08:15:53.277983+00:00",
+ "last_risk_check": "2026-12-20T09:31:11.009804+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11134,21 +11139,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T08:15:53.277983+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T09:31:11.009804+00:00"
   }
  ],
  "seen": [
-  "ad7523e7ca3edc86",
-  "62f6f7511b93c4ac",
-  "831ecac87b0842c8",
-  "e2e4b795d0708b4c",
-  "2a45c3ef005f8be7",
-  "33dc46b622016a1a",
-  "3177c1f131985728",
-  "0ecf1e208a442e14",
-  "d0d3beecd0f05203",
-  "eb4779586e0af438",
-  "51a23822c2b2b176",
-  "630d510101c4556b",
   "ea5e37358ad5b4b6",
   "238737435ac78110",
   "342d6cb34c8d8fda",
@@ -15136,6 +15133,18 @@
   "48205f64795267c2",
   "42b2c86d67d9a420",
   "c5ae765d0dcbb429",
-  "bd9a13189f20f40d"
+  "bd9a13189f20f40d",
+  "d2ec4320f5f4a32b",
+  "795feb7f2b75f2a4",
+  "44525569fdcdaa11",
+  "c4dc81f8d1579faf",
+  "805b39cb9c95fd80",
+  "dec7299252e3f752",
+  "f72d5633f0dd6339",
+  "7b12da779d6f6e56",
+  "859126b902d009da",
+  "6f1b7f9ef604cdb7",
+  "315cfdd6463f8eef",
+  "2cd8fb25b55792f7"
  ]
 }
