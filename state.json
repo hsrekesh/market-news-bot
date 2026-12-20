@@ -119,35 +119,19 @@
    "ts": "2026-12-20T01:01:22.176311+00:00",
    "verdict": "mixed",
    "why": "Global markets care because any threat to the independence of the US central bank can create uncertainty for global interest rates and investments."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KRnIxNzRSemNMZmtVdU53ajVjYl9OdVJPS3Vob2Q5ZEx3cHp4N2FzRUY0ZS1hVG9HYzNSd1ZROXJaMDd3RUpiaGlNam5QMU9Sa1BmNkV2d196WTFPYjlrXzhldjZLR3RJa1A0elRZUzJTQ3BJTk1kVnJhWFU0SWM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Sada Elbalad English)",
+   "title": "Global crude oil prices increased, with Brent Crude rising to $90.02 per barrel.",
+   "ts": "2026-12-20T02:16:56.105507+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, which can lead to higher inflation and pressure on the national currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9c69812cb2bc2936",
-   "impact": 7,
-   "line": "Indian stock markets opened sharply lower as crude oil prices jumped due to supply issues.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUxEMHc4ZHNIN3JhTElzcWstUDdnRVNsaXA3OFVveVU0T2ZGWFZveWNzcW0wQVZJN1hpbHFjTnNnSkM5UVNhcXRLNWFNdmRKSGs5NVRHOFF3bHJ4QzVwT0ZyUTQwRGluLUwzRnl5MWtZdVdKdUZveHVRdVN1TkcyWmRBTlJxX1lEdDh4RXFacGFHVWRPZHdrclZtR2ZwbUNudkpDbnFxVzFld1lQNVBVYUNLb0JyTzJ5aDRmZnZDbTRIUlRwZFE?oc=5",
-   "norm": "india vix rises 1 03 to 14 71 as sensex nifty open sharply lower on crude oil spike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices gained globally due to inventory drops and supply issues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "India VIX Rises 1.03% to 14.71 as Sensex, Nifty Open Sharply Lower on Crude Oil Spike - HDFC Sky",
-   "topic": "Crude oil spike",
-   "ts": "2026-12-17T05:39:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10627,15 +10611,36 @@
    "ts": "2026-12-20T01:22:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b48ee0f9b42f31f2",
+   "impact": 5,
+   "line": "Global crude oil prices increased, with Brent Crude rising to $90.02 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KRnIxNzRSemNMZmtVdU53ajVjYl9OdVJPS3Vob2Q5ZEx3cHp4N2FzRUY0ZS1hVG9HYzNSd1ZROXJaMDd3RUpiaGlNam5QMU9Sa1BmNkV2d196WTFPYjlrXzhldjZLR3RJa1A0elRZUzJTQ3BJTk1kVnJhWFU0SWM?oc=5",
+   "norm": "brent crude rises 0 40 to 90 02 as murban gains more than 4",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly increase revenues for upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Sada Elbalad English"
+   ],
+   "title": "Brent Crude Rises 0.40% to $90.02 as Murban Gains More Than 4% - Sada Elbalad English",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T00:43:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
@@ -11185,7 +11190,6 @@
   }
  ],
  "seen": [
-  "80b02307641eff72",
   "84937110dd37cb58",
   "6ee8fe389a334def",
   "46e5747241e61db4",
@@ -15184,6 +15188,7 @@
   "b13e13aaba3f6d4e",
   "d6a0b80ebe20d5c5",
   "18f56e07ca25d4e4",
-  "9485e0f623fc9307"
+  "9485e0f623fc9307",
+  "b48ee0f9b42f31f2"
  ]
 }
