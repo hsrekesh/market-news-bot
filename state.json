@@ -49,63 +49,19 @@
    "ts": "2026-12-20T17:01:20.359650+00:00",
    "verdict": "negative",
    "why": "Markets care because higher interest rates increase borrowing costs for everyone and can slow down the real estate sector and bank loan growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjhEYWRzTGVIVEJjZU1YVUtFSWZwUElMaEZtaVhiQlYyb2tscTlwVmVuUTZaNjQ0MWhkQVNVdXNTaE1BUkxXTFB1eDJmR3pWcm1vaTVIVUM0cTV6cnBvcDA5TllqZDZZUmlVcUdReEduWlp5LU9hSmM0ek5temRVaEtaSlpaakNhY1FhY3RndFZtYnc5amNLdXRsekNGRjVzNHRWdzc4VHZ1bUdSUlhKMmFOcFVCYjZUS3ljTFJOZW55allFdUsxc1NteFk3T1pMdnQ5aTBTWGplQ3Fma3VhNV91c0l4ZnFhYlNV?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Crude oil prices rose after Iran widened its attacks, though major banks expect lower prices next year.",
+   "ts": "2026-12-20T17:45:49.460661+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil price movements directly influence inflation, currency exchange rates, and the operating costs of companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "791e21afc79f9865",
-   "impact": 5,
-   "line": "A military strike hit two crude oil distillation units at the Ryazan oil refinery.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGh1UzB4LVVaWkwtSUVTcHNsLW0tSUdzX1cyekFVQTgxOTNBNU41cklLX2hWczhHZFJRUEltX1N2SU9aMTdLdXBpdGVRY1RDN2hsdklnY05wdTQ5Ymc1SVF2LXduLWJwNEVlNnl1UUF2ZDdBcFNWOXNHQmVmTVBSSDBzdC10Qzd5X2MtUTYydTVzM0x1Nl9lSTY3SXB6Rk9uYzFoVW8xZVJmWWpxZHlIOFZBbTI?oc=5",
-   "norm": "strike at the heart of the ryazan oil refinery two crude oil distillation units hit",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Refinery disruptions can tighten fuel supplies and alter margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "zsu.gov.ua"
-   ],
-   "title": "Strike at the Heart of the Ryazan Oil Refinery — Two Crude Oil Distillation Units Hit - zsu.gov.ua",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T12:04:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7274406dd92838e1",
-   "impact": 3,
-   "line": "RBI Governor Sanjay Malhotra met small business owners in Shillong ahead of a central board meeting.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOenF6R2I2QmR5QUE0dVNlQlFuMWpTUFdrR0NrVzMzWl9mS1JNMGZZOTlVc2otM01ScGwzb29GYktqRGhOV08xbkZ2SUhuUl9wbkpyS2Q0bm1TdkV4VVlsT3hsN1VmRnBGY0lrSEFpY0VhWTBiYWhRb2RmMElydW44UEVSSmRrZ3hvc1dsdUN3VXhCdVI4dndrMnh0M09iVHY0VFQ4bU9uZ0hXeWhIM1Nza09uOWRtTXRnOTJWUEFpRHE5RU1sTDRGOWRVaXhzM2pROGVldkY4S1dvaERibFNvN1MwLUVFVnVxdnhkSmRzQjPSAfYBQVVfeXFMT0VPX1o5MlpDMFU5NkZjV1NDeUZ0VWV0b3VBd3VsOVNuNUNOY0c0Y08xbUpxOTJ0V25TWmxIVE5xMXdLLU9hdDhCdmpKalFOeG5qSDBtZ1NCSTZEMlJoU05kTlhmWDNDUVktblBtdEI3LVQxVW54SllZM3dCR1MwVU05dEhEQ0oyRHFZdW1yTGhTYVdKVTJVcFAwT2M0ODVPaXprdXlFRzRiMzdpemVONVpxTkx4WDBEdjQzOTFzYlEzX0pGT0FaNmhEUy15RXFkMlZ1aG9YTGxHVEI3eWU2bEtGZ1JfeDBZODUzalZ0M3N1bnY4Y3FB?oc=5",
-   "norm": "rbi governor sanjay malhotra meets msme entrepreneurs in shillong ahead of central board meeting",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Potential focus on credit growth for small businesses.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Moneycontrol.com",
-    "TradingView",
-    "Hub News"
-   ],
-   "title": "RBI Governor Sanjay Malhotra meets MSME entrepreneurs in Shillong ahead of Central Board meeting - Moneycontrol.com",
-   "topic": "RBI MSME outreach",
-   "ts": "2026-12-17T15:06:28+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10271,7 +10227,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Forex.com"
+    "Forex.com",
+    "www.stonex.com"
    ],
    "title": "Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance - Forex.com",
    "topic": "Crude oil supply",
@@ -10603,39 +10560,62 @@
    "ts": "2026-12-20T17:05:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5bd40a5eb835b98c",
+   "impact": 5,
+   "line": "Crude oil prices rose after Iran widened its attacks, though major banks expect lower prices next year.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjhEYWRzTGVIVEJjZU1YVUtFSWZwUElMaEZtaVhiQlYyb2tscTlwVmVuUTZaNjQ0MWhkQVNVdXNTaE1BUkxXTFB1eDJmR3pWcm1vaTVIVUM0cTV6cnBvcDA5TllqZDZZUmlVcUdReEduWlp5LU9hSmM0ek5temRVaEtaSlpaakNhY1FhY3RndFZtYnc5amNLdXRsekNGRjVzNHRWdzc4VHZ1bUdSUlhKMmFOcFVCYjZUS3ljTFJOZW55allFdUsxc1NteFk3T1pMdnQ5aTBTWGplQ3Fma3VhNV91c0l4ZnFhYlNV?oc=5",
+   "norm": "crude oil jumps as iran widens attacks but goldman jpmorgan and bofa see prices falling in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices jumped due to attacks, but major banks expect prices to fall later.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T17:30:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d33ca388fe8fbb2b",
+   "impact": 4,
+   "line": "Iraq is working on a plan to increase its crude oil and gas production.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEJnX09hYmhQVmtxbUN0a2VBS245N2MwMG1xMWNsVkNoV3JRaUU2VlBvUXRVLUVHaktsbW8yOTFJdXBNSjFFbDBUWXlLYS1kX0hJcUFIYzFoUk1tSU1FYU9yUFdyclBncXEzaV9XdjdpWFhTU3hNRlozZGtfdHEyN2g4UXo4dlBiNDVnT09kbHRKTUlMVGhLb1p1dldNWi0wZ0tjV1pVZ3pzS2lqbmtudUVTNWJ0OTUyYUgwN2ZJWjVBa3FxSDF1NUVaTFhfdGxYZTRfc0RCcHBpTHFncXdVdE5pRQ?oc=5",
+   "norm": "prime minister government implementing strategic plan to boost associated gas and crude oil production capacity",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in oil production capacity affect global crude trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "وكالة الانباء العراقية (واع)"
+   ],
+   "title": "Prime Minister: Government Implementing Strategic Plan to Boost Associated Gas and Crude Oil Production Capacity - وكالة الانباء العراقية (واع)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T17:38:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11243,16 +11223,6 @@
   }
  ],
  "seen": [
-  "54c3f72232c9f356",
-  "1e45a5cdff6f1b54",
-  "7d692e36f277b84f",
-  "f96f986e47a68c30",
-  "7eee8a88bea1822d",
-  "a55ebde2b0b40b0e",
-  "0c81e0adc60cde5d",
-  "5381f9bb57eeb55a",
-  "c9fdf13e537a735c",
-  "7ef34cfc4bc23adf",
   "0c6788329ffe8a06",
   "3d67058d2c332e35",
   "ddd4f1b973ba6f5b",
@@ -15242,6 +15212,16 @@
   "5013591b5b0f91ec",
   "9beffc06aa7b6dc2",
   "3432b40d28f1b1fe",
-  "066fd4089d449eec"
+  "066fd4089d449eec",
+  "c5a7dfc0a27e4c9a",
+  "4e6673674756098c",
+  "61fcb47cb27c6092",
+  "58e22b8f3d629e69",
+  "62a06f2c97834cf8",
+  "f760d7a9b97b4ff1",
+  "6cab965068bc53db",
+  "831fb599fca6b7a5",
+  "5bd40a5eb835b98c",
+  "d33ca388fe8fbb2b"
  ]
 }
