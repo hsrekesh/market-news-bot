@@ -95,32 +95,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "2e18b9c3d4130ec9",
-   "impact": 3,
-   "line": "Crude oil futures for February are trading slightly higher in small steps.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVdoTEowaHktM3h4bFZWWUZPNHdIenVOYzRzU0JQWnZ5NWdBV2VRZzZKWXItNC1jS0lvLVdWY0NGT25OZ0lTMjViUTFHYWNOQm9HQld5a2lKcGhtYkJxa250cnA3c1VOM2dFVXprX2xLeVUwb0p5dG1TcmFhXzh3WWgwLVA2c1VLNWJDSEFpM0dLa0d3VjJ6WTh4T0p2dlpQUHFaVVViTC12XzEyS3dFZTZJY0RSWEZ1Vmx1ZHhIT3VYOHA1WU4zcUVB?oc=5",
-   "norm": "crude oil futures february are trading higher and taking baby steps to the upside what next",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil futures are trading higher.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil futures (February) are trading higher and taking baby steps to the upside. What next? - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T14:31:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "18aa392d6a39d245",
    "impact": 5,
    "line": "Crude oil prices have reached $80 per barrel for WTI.",
@@ -10634,6 +10608,32 @@
    "ts": "2026-12-20T18:30:45+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "88cdb3210379c8d0",
+   "impact": 3,
+   "line": "The article shows price history data for Oman crude oil futures.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42OHhEUlVRWVFaNWRpTE5WbUFaUVB5cU9pbkYwV0xvM05uX1FLQ0EtR1NaXzFMajZZTjhzOTU4aVBSdEpoZzczRk8zRDRFT3RlM1dNZ1ByVG9CVkw5S1Fnek82QkNXQzZMQUxkYVZVOUlnMlpKSGtjbk0zYjM?oc=5",
+   "norm": "gme oman crude oil balmo future d10 nov 26 futures price history",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil futures data relates directly to the energy sector and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "GME Oman Crude Oil BALMO Future D10 Nov '26 Futures Price History - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T15:31:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11244,7 +11244,6 @@
   }
  ],
  "seen": [
-  "be6107dc72f41ec2",
   "fd9dcb6b3f082d41",
   "72e49825e03bdbd2",
   "ac8f0816aa9c83d1",
@@ -15243,6 +15242,7 @@
   "d067426eb5771b48",
   "1508bdb8b4af68ab",
   "51e02987bc657f0c",
-  "20a4477f2a7e2352"
+  "20a4477f2a7e2352",
+  "88cdb3210379c8d0"
  ]
 }
