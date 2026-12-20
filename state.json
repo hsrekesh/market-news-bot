@@ -10660,7 +10660,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T02:31:26.377910+00:00",
@@ -10683,11 +10688,9 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b3aa7d42bb733a38": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c835d29551cb4d08": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11224,17 +11227,6 @@
   }
  ],
  "seen": [
-  "1ad24b257146bb4a",
-  "d2dbc090a653aadf",
-  "a344951c984ed6c4",
-  "954efe4f7e388810",
-  "0a32bc68e9abdf23",
-  "aef1d2faf6463026",
-  "e0c2408030fbdbd5",
-  "72d002762a7093ca",
-  "2cab9e886d5af345",
-  "47af5bf43e468dd3",
-  "84f06f9496550751",
   "bf08717f57078d87",
   "7038f44cd9febade",
   "af8c1be9502df6bc",
@@ -15223,6 +15215,17 @@
   "04b32cc606d211cd",
   "eab7157b92dd5dc8",
   "ba2c21622b9f2079",
-  "7d6235283857a623"
+  "7d6235283857a623",
+  "7754a31a4bc40f62",
+  "7cfa3a061f2e9a2d",
+  "c7704db6fa11d438",
+  "07f4c8550375bdcb",
+  "35e2448953154ee1",
+  "767f8715b38d920c",
+  "eabb4529bb05d3d2",
+  "cca803a81c278805",
+  "b3aa7d42bb733a38",
+  "c835d29551cb4d08",
+  "f0d7624d468cbaa5"
  ]
 }
