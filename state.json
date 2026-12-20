@@ -105,37 +105,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "b741606d83da2ee2",
-   "impact": 5,
-   "line": "Crude oil prices went up because of lower US stockpiles and supply issues in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ0lKd3dUZGtBQlJQS0JuZHpYUGpYUGRYS1hPVGYtOUNYTDg4WFE4N1pzVlNSRWhnQjZFZGk5T0o3ZVRweUs3V05VOEF5MVJJMmtSRjBrV3Y2cnA5cXhhOXkyZ2pIT00xX2tibzh2LUQ0MUk0NUJDclBsSWg0Q1QtY0ctRlZiVk1jN2NOcHR5WU9FVmx4eXlOQTI2OHhzOHZUay1vZUJlTXpIMTJfaVdzVWtvSC0xaEs2YVltNk16VXFkOWZIWjdGRl9sQzV6Wk0?oc=5",
-   "norm": "crude oil gains as us inventory draw and middle east supply disruptions persist by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact the energy sector.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel and transport costs can hurt vehicle demand and profit margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Gains As US Inventory Draw And Middle East Supply Disruptions Persist By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T05:19:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "e177dba54fa32720",
    "impact": 5,
    "line": "US oil inventories fell, causing Brent and WTI oil prices to rise by 3 percent.",
@@ -10626,6 +10595,32 @@
    "ts": "2026-12-20T00:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "aa20f3405af9c958",
+   "impact": 4,
+   "line": "Iran urged BRICS nations at a Jaipur meeting to adopt a five-point plan against unilateral sanctions.",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVGhlWGo2enA2NGRqeDdRbTJXSEJIbjBGLVpwanhHTXdHTjdfWTU5NmNNa0o3dmd3LUVWZUltcUdjNjltZ29Fdk9jUG9uaW9wOE4ydkFWQXVkemMyVVh4ZVNFbE5WU2tnamdhb1dOdUh1bzJpTmJNUDBpZjZ6Q3h3ODZ5SVRYVTI5aGhQVDR3RHluQU5RVGtUQS1tcUprOUFvVE1KdE9XRVZQb09mbENoZ2pxX2l4T1dtcmR2bWt0OV9pTG15TTZzVTZDRUZ1MXhpYzg1a0Y3SWZQOEtyaTB3Ukx2NnBJMW1EWVcxLW9memNtdTVPS0s4QVVCZ2F6ODhXSlRR0gGDAkFVX3lxTE9UaGVYajZ6cDY0ZGp4N1FtMldIQkhuMEYtWnBqeEdNd0dON19ZNTk2Y01rSjd2Z3ctRVZlSW1xR2M2OW1nb0V2T2NQb25pb3A4TjJ2QVZBdWR6YzJVWHhlU0VsTlZTa2dqZ2FvV051SHVvMmlOYk1QMGlmNnpDeHc4NnlJVFhVMjloaFBUNHdEeW5BTlFUa1RBLW1xSms5QW9UTUp0T1dFVlBvT2ZsQ2hnanFfaXhPV21yZHZta3Q5X2lMbXlNNnNVNkNFRnUxeGljODVrRjdJZlA4S3JpMHdSTHY2cEkxbURZVzEtb2Z6Y211NU9LSzhBVUJnYXo4OFdKVFE?oc=5",
+   "norm": "iran urges brics to move beyond statements proposes 5 point plan against unilateral sanctions at jaipur meet",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Discussions involving Iran and sanctions can influence long-term sentiment around global energy supply.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Iran urges BRICS to move beyond statements, proposes 5-point plan against unilateral sanctions at Jaipur meet - The Tribune",
+   "topic": "BRICS sanctions discussion",
+   "ts": "2026-12-19T19:22:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10633,7 +10628,7 @@
  "initialized": true,
  "last_brief": "2026-12-19",
  "last_digest": "2026-12-19T15:15:49.876876+00:00",
- "last_risk_check": "2026-12-19T17:31:20.114548+00:00",
+ "last_risk_check": "2026-12-20T00:31:21.692652+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11164,16 +11159,13 @@
   {
    "score": 41,
    "ts": "2026-12-19T17:31:20.114548+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T00:31:21.692652+00:00"
   }
  ],
  "seen": [
-  "b25df5ca442dad94",
-  "333a1eee1f15e787",
-  "e3111c52fdbc87d4",
-  "fe6635c380a616da",
-  "ecd022e6167dfeb7",
-  "cba45f1cb3b194d7",
-  "af70e0e158d78ba0",
   "b777bd60e5b7b527",
   "0931da1ce9051f59",
   "fb145849b22849f4",
@@ -15166,6 +15158,13 @@
   "d828697504ec0b4d",
   "994af243dfd107e8",
   "fa0f7c216d3b38e2",
-  "d7f691b0d2166dff"
+  "d7f691b0d2166dff",
+  "393b12549c9e16a1",
+  "111b18ff065fc2b9",
+  "cb363989cfadfcfb",
+  "441e59c0f0d2c0ca",
+  "d1ba4d8ae9097f60",
+  "8cbacde5f4a1576b",
+  "aa20f3405af9c958"
  ]
 }
