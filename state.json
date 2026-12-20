@@ -95,32 +95,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "18aa392d6a39d245",
-   "impact": 5,
-   "line": "Crude oil prices have reached $80 per barrel for WTI.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUwwTGxNZ0cwNnJ0WkpFRThoeFEtVHBYQnI4eW5KNV9oaG5TQ185b01LWUlwR09yR3JScm9weTlVREhycjdmZnBRUUttRzBnOXlqLXoyR0hiSlZVcUQ0RG1KOG9iSjlzS1BuT01kblJnVXN2ZVdYMU5NdFpnTjEtRWI4eVNvQWoyejV6b1F4VU16ZWY2X1JuNERHdVUzWTd5bzEzVVZ2dnA5RTZxcDlkVDFzQ3h6bmFPM2k4cFM1dEgtVExsNm5hdEJYZlQ2azdL?oc=5",
-   "norm": "trading crude oil in a prop trading challenge these are the price levels to watch as wti hits 80",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and downstream costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Trading crude oil in a prop trading challenge? These are the price levels to watch as WTI hits $80 - investingLive",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-17T13:07:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "d34ea74b2f91a25d",
    "impact": 6,
    "line": "Crude oil prices rose because attacks continued against ships in the Strait of Hormuz and Arabian Gulf.",
@@ -10634,19 +10608,41 @@
    "ts": "2026-12-20T15:31:47+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "19b72f1bc53efcf0",
+   "impact": 3,
+   "line": "Indian stock markets ended largely unchanged as high crude oil prices and selling in bank shares offset each other.",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX25KWnltaUc2T19qVUJCT0ZQTVpaaTg1cXBWQmNueUtaYUNTMExJbDk5TWpiRHhYNllZYlNWd3hNT0ExbllHZFlCTi1wOGN0c05EVGx3OHNMUGl1cW9Kc3k0bzFiZDhLb2tLczR2aWctWUlPdV92NTJaMXUzeU91cS1OeGpYWXJuZHRnbFBJUEcwbzg1Rkw0cUJFMzVHYi1kbkNYa3RmUXJZQXYxMkh1TEpkVEJWMFlRUjZBY1dIRDB0bXRtLU9CSV8xZ3Nmdk9LZW1Hbk9GTkxOWDJXallmV0MybE9Ic0laeTF4TFRva0ZNTWRxMkZuNjh5SmE4UzJFTktGM00zQVE?oc=5",
+   "norm": "stock markets end largely unchanged amid elevated crude oil prices selling in bank stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Selling in bank stocks was noted during the session.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Elevated crude oil prices impact the energy landscape.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Stock markets end largely unchanged amid elevated crude oil prices, selling in bank stocks - Dailyhunt",
+   "topic": "market movement crude oil",
+   "ts": "2026-12-20T16:16:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11253,10 +11249,6 @@
   }
  ],
  "seen": [
-  "74b19abcf0e1bf4f",
-  "571aa8d8a19a4643",
-  "8c41f83a969515d4",
-  "6a7f750292cac71b",
   "89cafeb5068df4da",
   "b90b84c50b31d173",
   "1a506d9016535b65",
@@ -15252,6 +15244,10 @@
   "59e1ec12abbe7207",
   "6a8dfaf7e16f303b",
   "6f2d8b0c53c5ca3b",
-  "4ee2f6f1768a5e0b"
+  "4ee2f6f1768a5e0b",
+  "e76e1c6fde3632ee",
+  "19b72f1bc53efcf0",
+  "e2cdb36f6ed3ee58",
+  "7368211f9aac5245"
  ]
 }
