@@ -24,26 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "179376b531c3c534",
-   "impact": 4,
-   "line": "The European Central Bank raised its key interest rates by 0.25 percent in December.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDZEcW5yWlhvVk8tQlNhWmN6c3lQRE9vQVpPRTZPUEVLck1HMzJHSmhzNTA1QWUzb3poMlIxM2hILWJlRk8tVmxaNkdkaWRzVXpaaU5oMXFtOG1xbVVoU25uZldhN3Axbi1EMC1jeDRBdWJsRktUdHZQSmlRQjJJSjlSbkRzc1lnZkFHdG1UdXQyVC1yUHh2Y0M4aUZrM1JvU1J3NWRSZUw1TVVKSmZFS2dCbzZaclpZLUtlcVl5YVdrdUVsX2Vv?oc=5",
-   "norm": "ecb raises key interest rates by 25 bps in december monetary policy meeting as expected",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected - investingLive",
-   "topic": "ECB interest rate",
-   "ts": "2026-12-17T13:15:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "3a408f30094a2433",
    "impact": 6,
@@ -10566,6 +10546,32 @@
    "ts": "2026-12-20T16:06:21+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1c661c2de2c06e19",
+   "impact": 3,
+   "line": "Nigeria recorded 27.93 billion dollars in crude oil export earnings following a rise in third-quarter receipts.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmpaNzExd3NlQThLaWlnRWE1NGJsRTd3SkkzLTFyRWU3THBTZ0R6a0N4RnFuZy1YcmZ0WElPeTJYWTFOOWdzV0dibHlBODlKRFhsOE40aHQ1Zm1fRzMyYkxRNlhJSVJpbjEtclhRa2NadXFPZHVSM2ZKQU1DYVk4YWx2Q2VzYk13cVh4Z3JRZnJ5Z1ZQNTB2MzdR?oc=5",
+   "norm": "nigeria records 27 93bn in crude oil export earnings as q3 receipts rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil export updates from nations like Nigeria influence global petroleum pricing and supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "https://www.nigeriahousingmarket.com/"
+   ],
+   "title": "Nigeria Records $27.93bn in Crude Oil Export Earnings as Q3 Receipts Rise - https://www.nigeriahousingmarket.com/",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T16:16:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10573,7 +10579,7 @@
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
- "last_risk_check": "2026-12-20T15:31:07.833972+00:00",
+ "last_risk_check": "2026-12-20T16:31:10.484919+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11165,16 +11171,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T15:31:07.833972+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T16:31:10.484919+00:00"
   }
  ],
  "seen": [
-  "1bebc40c746f33f1",
-  "39e8ff6385774b49",
-  "4dd0bb1f427e6345",
-  "6170c4f788967b7f",
-  "dbbd2f2b62cf1b1e",
-  "a98672d2c0359540",
-  "a5d9b8b7843dfafd",
   "77eda0f4a7c15120",
   "0f3b7b8fdb12d11a",
   "b9d06dbbb9ce2c9f",
@@ -15167,6 +15170,13 @@
   "3ba3922dc272ebc8",
   "b749ebfbc77387c0",
   "0df706e45be0b92b",
-  "1cd94ef52295937e"
+  "1cd94ef52295937e",
+  "106c4cc62c165683",
+  "5b628b83bd04313a",
+  "4f4ab19bf998b861",
+  "75b1f3af94f0f385",
+  "43d28e8f56d82d13",
+  "2cc1399fd7485498",
+  "1c661c2de2c06e19"
  ]
 }
