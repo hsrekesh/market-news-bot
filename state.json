@@ -89,41 +89,19 @@
    "ts": "2026-12-20T18:45:50.159653+00:00",
    "verdict": "negative",
    "why": "Higher interest rates change borrowing costs and affect bond values, which directly impacts mutual funds and market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ2xiMWdWeUxkOUIxVUxjdHFDemJySkgwU0FYTlljZHVyUlFGdWxuYVdHS0w3aEdvTW5NTUhTWXZ3OEVlbE82d1AzbUtjamZVTlJ0djNIeHpHTlhSbVZaSjVWVERZUUN0MTRZVjVMMlRCZ2dVTXN4M1ZIQy04TXZuUF9aNVhaaEZkNVRKeVhnQkZMNklONzRWcEVKQlZxX0NlVXVHTzBON0oyNFJnN18wWldUUjhPeTd6ZFhpQ0xfVHgwbmsydkVyOVlrRW5jd0lIZjd6dmFMMDkxdUxvcVRkNm9fck9YLUxkd3Q3bWZralowbW9DYUtYYWtBeVhrSDQza09nMA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dailyhunt)",
+   "title": "Upcoming market trends will depend on US inflation data, crude oil prices, and the ongoing parliament session.",
+   "ts": "2026-12-20T20:45:49.515463+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because global inflation dictates foreign fund flows, while oil prices and domestic policies directly impact corporate earnings and inflation at home."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d34ea74b2f91a25d",
-   "impact": 6,
-   "line": "Crude oil prices rose because attacks continued against ships in the Strait of Hormuz and Arabian Gulf.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGIzOHE4NHBhS1N0OEgxeFhYQ0hEOXhtNVhDLU5zYWhiampVTDBVbVVGd1VxeXpqQmJmT2hsU3R6b0E2d09vSUxhXzQxZ29PWWtZRnFMU3FGQmFPbWk0RzVKUkJEODZSdlI3S25NT0Jtb3NxRXRHWlE5blV4RnFMY3VEQjVheXpHcTBZR3laNzM2LVY4TFZHb0dRVlg4cDc5bDFZMllPeV92RjVkUHN4VzlPUWhPb0RtSDF5eXY5SmwydE82TllBeUExTl9aMVR3ZHZmOWRzdkdIclgzanM1d0x3?oc=5",
-   "norm": "crude oil prices rally as attacks against tankers continue in the strait of hormuz arabian gulf",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher oil prices increase transport costs and can hurt vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.marketscreener.com",
-    "Moomoo"
-   ],
-   "title": "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T15:20:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10639,6 +10617,32 @@
    "ts": "2026-12-20T16:16:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "8ba940cc667d9c02",
+   "impact": 5,
+   "line": "Upcoming market trends will depend on US inflation data, crude oil prices, and the ongoing parliament session.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ2xiMWdWeUxkOUIxVUxjdHFDemJySkgwU0FYTlljZHVyUlFGdWxuYVdHS0w3aEdvTW5NTUhTWXZ3OEVlbE82d1AzbUtjamZVTlJ0djNIeHpHTlhSbVZaSjVWVERZUUN0MTRZVjVMMlRCZ2dVTXN4M1ZIQy04TXZuUF9aNVhaaEZkNVRKeVhnQkZMNklONzRWcEVKQlZxX0NlVXVHTzBON0oyNFJnN18wWldUUjhPeTd6ZFhpQ0xfVHgwbmsydkVyOVlrRW5jd0lIZjd6dmFMMDkxdUxvcVRkNm9fck9YLUxkd3Q3bWZralowbW9DYUtYYWtBeVhrSDQza09nMA?oc=5",
+   "norm": "market outlook us inflation data crude oil prices and parliament session in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price fluctuations directly impact energy companies and downstream costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Market Outlook: US Inflation Data, Crude Oil Prices and Parliament Session in Focus - Dailyhunt",
+   "topic": "Market outlook factors",
+   "ts": "2026-12-20T20:39:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11249,14 +11253,6 @@
   }
  ],
  "seen": [
-  "89cafeb5068df4da",
-  "b90b84c50b31d173",
-  "1a506d9016535b65",
-  "511f0228448c8764",
-  "eeac4705d7434ae3",
-  "12af3c84e8827983",
-  "39793160419ad295",
-  "3a55d471a573b4ca",
   "43e5b68d0019cc4f",
   "53c16eabb5d9ad4c",
   "021abb95a7d5123b",
@@ -15248,6 +15244,14 @@
   "e76e1c6fde3632ee",
   "19b72f1bc53efcf0",
   "e2cdb36f6ed3ee58",
-  "7368211f9aac5245"
+  "7368211f9aac5245",
+  "8818c87bb76f551a",
+  "273eacf2a291dbb7",
+  "41e2a1b85e03fda6",
+  "77dd7ab1fa928c81",
+  "8ba940cc667d9c02",
+  "4a80d64c0b440da6",
+  "ffff786da3aed29e",
+  "213d0e116e1155cb"
  ]
 }
