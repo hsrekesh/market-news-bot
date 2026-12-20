@@ -1,58 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVKbFBuMkxHMWVDMkdLbkxzWUwtTDdWN0hqT2xXdHBBR1dhb1Z3M3pUcThKdTBQN2kzS3NVWFF5QmUtVXozWERsQ0pnTlhpZXE3WUt3enhReWljNy1JbkR2Mm95Z3BIYk00Zk05Wlg5RUJ6elBGZ1Z3dWNDQUE3V2VBam8wYzlCOHUxdVd3MDF5dXVUcWV3MzFn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Indian stock markets fell as oil prices jumped sharply.",
+   "ts": "2026-12-20T06:15:52.682001+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so higher crude prices increase costs for the country and businesses, making the stock market nervous."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GR1lGdXpfT3ZhQTktMXVpNkRLeEVSV2xrQkRUYkZ3RjhXSmtKUkoydW9ENXRBc0pIMXhuYTB2VXBjVkFCVmRhdEY1SEdEYW5aWnc1SFBqZUM0SjRHWnJTRlB4N28xZ01oTUctQzVocmhxUQ?oc=5",
+   "sec": "Banks, Realty, Auto",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "The Reserve Bank of India raised the repo rate to 6 percent, which will likely increase loan EMIs.",
+   "ts": "2026-12-20T06:15:52.682001+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for businesses and consumers, which can slow down spending and economic growth."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bde81c99e83ebda6",
-   "impact": 6,
-   "line": "Brent crude oil prices rose to US$88.05 following attacks on oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUng2MXJRR19yV0M3QUtQd1VKT3R3clBvYWw0eUpXQVFTT1V2TEVsR25uY0hNR2pSd1F2MVp3LTJFYU1qUTdENU5iS2toaXlfSC1jYUEwd01uWW9KdVFTOGMzVGJJYXdubzFBMFhBTUhoZTF2ZW0wUGw0ajR1LWFwMFBVejd4Y3JaM3c?oc=5",
-   "norm": "brent crude hits us 88 05 amid tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil companies may benefit from higher crude prices.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can impact vehicle demand and operating expenses.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "grafa.com"
-   ],
-   "title": "Brent crude hits US$88.05 amid tanker attacks - grafa.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T08:16:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "90ddb8305dec57bd",
-   "impact": 5,
-   "line": "India has secured a 12 percent weighted average US tariff under a trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnNaWE90MGxjMkN3TTNkT0F2aFZqUXBNcVNmUGYxajBGQTIyb1UwcnBCUXJPMTJyM1dqOFQtWTlfbHlSeEhzYkFHMkI0c3lNMVlYcEtBZXVBam5oWFZMMmM3a1ctSXExRGg1VGFXc3ZYRWJaOVhRZFJXVlNmbHg3VlFuTEYteFN4b0RlM0RNNTJYRlZJWXlyOGZUUEZrTkhGc2Rla2lTWEVEemtCSkM3U1I0SG4zbldoZmZUWDRLYTMxVFFoTGtfZg?oc=5",
-   "norm": "india gets 12 weighted average us tariff under trade deal competitive edge over regional peers report",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "ChiniMandi",
-    "Magzter"
-   ],
-   "title": "India gets 12% weighted average US tariff under trade deal, competitive edge over regional peers: Report - ChiniMandi",
-   "topic": "US trade deal",
-   "ts": "2026-12-17T06:30:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10525,6 +10494,68 @@
    "ts": "2026-12-20T04:30:21+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "84019913be328232",
+   "impact": 7,
+   "line": "Indian stock markets fell as oil prices jumped sharply.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVKbFBuMkxHMWVDMkdLbkxzWUwtTDdWN0hqT2xXdHBBR1dhb1Z3M3pUcThKdTBQN2kzS3NVWFF5QmUtVXozWERsQ0pnTlhpZXE3WUt3enhReWljNy1JbkR2Mm95Z3BIYk00Zk05Wlg5RUJ6elBGZ1Z3dWNDQUE3V2VBam8wYzlCOHUxdVd3MDF5dXVUcWV3MzFn?oc=5",
+   "norm": "sensex closes in red nifty settles below 23 100 on spike in crude oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices jumped sharply.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News",
+   "topic": "Crude oil spike",
+   "ts": "2026-12-20T04:11:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "bf38862c0285ad26",
+   "impact": 8,
+   "line": "The Reserve Bank of India raised the repo rate to 6 percent, which will likely increase loan EMIs.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GR1lGdXpfT3ZhQTktMXVpNkRLeEVSV2xrQkRUYkZ3RjhXSmtKUkoydW9ENXRBc0pIMXhuYTB2VXBjVkFCVmRhdEY1SEdEYW5aWnc1SFBqZUM0SjRHWnJTRlB4N28xZ01oTUctQzVocmhxUQ?oc=5",
+   "norm": "rbi repo rate hiked to 6 after three years home car and personal loan emis may increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher lending rates can impact loan demand and borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher home loan interest rates can reduce property buying demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher car loan EMIs can slow down vehicle sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "RBI Repo Rate Hiked to 6% After Three Years: Home, Car and Personal Loan EMIs May Increase - LiveChennai",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T01:04:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10547,7 +10578,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "84019913be328232": 1,
+  "72e33399f69f3139": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11095,14 +11126,6 @@
   }
  ],
  "seen": [
-  "0f7f5ea5a51f480e",
-  "b776034d9f74e86b",
-  "2e2673aad90c74df",
-  "b58a56ade8acfd8d",
-  "eea3cecdf6b83788",
-  "d5d64ade0851e1ee",
-  "ad6830d286b9c47e",
-  "67efb375699687c9",
   "fadcbaf17dde2d5f",
   "05c68f10be3422aa",
   "cb1645e46c702533",
@@ -15094,6 +15117,14 @@
   "dfbba57b374c0af8",
   "497e9856f64c23db",
   "063e3dccef0c7b92",
-  "5bcefd5660c05d56"
+  "5bcefd5660c05d56",
+  "ae036e3a4b4b7846",
+  "7ca4e1fb5a2be9d6",
+  "7ccd55531c7f181c",
+  "c6ddf3d690e0e201",
+  "02fa6a525ef45f75",
+  "84019913be328232",
+  "bf38862c0285ad26",
+  "9b1f81d731b4f984"
  ]
 }
