@@ -10661,7 +10661,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11268,7 +11273,6 @@
   }
  ],
  "seen": [
-  "6beeeeabff54e708",
   "7da6fc273d298f1c",
   "3fe5608c45d67b0c",
   "df91cfa96daace2f",
@@ -15267,6 +15271,7 @@
   "815135143221eaee",
   "58a9e16dc5f829a1",
   "8388481cd55a900d",
-  "c10eb3eabdd3496f"
+  "c10eb3eabdd3496f",
+  "0d060256c2701738"
  ]
 }
