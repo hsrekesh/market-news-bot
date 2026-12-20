@@ -109,35 +109,19 @@
    "ts": "2026-12-20T21:31:04.828570+00:00",
    "verdict": "positive",
    "why": "Markets care because record highs in major stock indexes and a stronger currency reflect strong investor confidence and capital inflows into the country."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzBRa1FoblZYczBLbUJycmdJX0hCZHg2MmJDajEwOW5GTllMa1YyeUw3MURfNGpWUE9lWnBra2VKSS1fbDcxck1jRktLcmZZODYtWmVVZzg4b1otSlRBWTc4OHZ5VUI0a2J2bnk2cHdjRzQyV0drVFl5RlNWN041ZnB3UzZGaGdPenQyMC04c2ZxbWs?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Magzter)",
+   "title": "A newspaper report discusses expectations for monetary policy and the rupee in 2027.",
+   "ts": "2026-12-20T22:44:24.724189+00:00",
+   "verdict": "mixed",
+   "why": "Changes in monetary policy and the rupee affect the broader economy, including loan rates and import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "076f16517cd02aa7",
-   "impact": 3,
-   "line": "A crude oil leak has hit the Barmer fields for the third time this year.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQi1OMy1Vd2tNSWpObWNaVEV2STNOdGh6aG52V3RIZEdHci1seWVqcmZ1czhaQThoM2lUaHN5ZU9hY011S0Vwc3JadFk2TDN2SXZfT19xc1dUNGExdXdiOGRiU2x2eklWXzNyZDdiY2RkUzNJemFqOHVueVE3bmc3aGNNX2o0c25ybUZpUzJCMkZ2Q0tIY0tWajlxV1FOYVpsaHZvUjF3VzhQYkhzZVJoYks3ZDgxZGpRTVFXdF9na2fSAcYBQVVfeXFMTTVIaFZXZzFPb0FKN2FCbmwxVjN6QjA5eEkzNzE3bUhaUDduSkI2Q1pETEl0VjJZazQ2dGMxcU5SVGlrNmtRWFZRR0dIZGd5TVM0SWJQdEJVbGlfRXZmY2xJbF9sa09USlVZZzFxVlFXTlZOSUlUTjNFTkVvTk1TN0dBMVpmY1U5MHlRazdJMHJneHFidUstTjhFNnM2dUpIak43NXVOUzFZWmNtS0NzM2VHa3VXRFQ1UEdlZk9XUGxTVkRyQi1B?oc=5",
-   "norm": "third crude oil leak this year hits barmer fields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Repeated oil leaks point to operational or safety issues at the fields.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Third crude oil leak this year hits Barmer fields - The Times of India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T16:06:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10654,6 +10638,26 @@
    "ts": "2026-12-20T20:17:04+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "8c88c68234886072",
+   "impact": 5,
+   "line": "A newspaper report discusses expectations for monetary policy and the rupee in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzBRa1FoblZYczBLbUJycmdJX0hCZHg2MmJDajEwOW5GTllMa1YyeUw3MURfNGpWUE9lWnBra2VKSS1fbDcxck1jRktLcmZZODYtWmVVZzg4b1otSlRBWTc4OHZ5VUI0a2J2bnk2cHdjRzQyV0drVFl5RlNWN041ZnB3UzZGaGdPenQyMC04c2ZxbWs?oc=5",
+   "norm": "monetary policy rupee in 2027 business standard newspaper",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Magzter"
+   ],
+   "title": "Monetary policy & rupee in 2027 | Business Standard - newspaper - Magzter",
+   "topic": "monetary policy rupee",
+   "ts": "2026-12-20T21:24:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11264,17 +11268,6 @@
   }
  ],
  "seen": [
-  "ffc8b1448c96fb05",
-  "cbb3e1d820b586b8",
-  "e193cb5f785059e0",
-  "aa9469a30b4350cb",
-  "26c1ca42e93c8afa",
-  "f1d348456d5d0845",
-  "b5110478c6627dd0",
-  "ae32c6e7116b9fc1",
-  "d665ce6fedec49ce",
-  "8790b476a3d24e1a",
-  "df8b61494f3eba0a",
   "f9815831117dceb0",
   "1ef9eb4634bce509",
   "58ee63125d882d83",
@@ -15263,6 +15256,17 @@
   "696e9818f6396d1a",
   "3b7a393245c55757",
   "8e7fb596a8a19709",
-  "4d556e3f70a4dfac"
+  "4d556e3f70a4dfac",
+  "d3b9827ef2eacbcc",
+  "4a4bce1ecbc0ef69",
+  "09a45aee9591347c",
+  "c856ed297ac5e8cf",
+  "ab569d24ff361af9",
+  "37e76a719ce747cb",
+  "5e0ecc2cf0763a8c",
+  "76d38744b747c77f",
+  "4675700ca0beaa95",
+  "8c88c68234886072",
+  "8075514dfc2a5174"
  ]
 }
