@@ -44,58 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "54f5770dd79a1bb9",
-   "impact": 6,
-   "line": "Crude oil prices rose to nearly $88 for Brent and $80 for WTI due to tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1FvcmVORFhublVTeHlwRnllRUk0d2NOWlUtcllPT3FtSUZIQnFUYjExSk4xWkVES0VYTWZZZ0VxVVBmaXlUdFFNYklQbHFxX1FTdXR4NEhNSVRyeENsdnA0V01FNnNBQmpfZlQtRmNSdG1YbjFoVzF4RHd0aGx4cjNEQ19DV2VaMi1YQzVNSEZydHh6bEJBeE1Lbm5hdklPR0E?oc=5",
-   "norm": "crude oil prices jump amid middle east tensions brent nears 88 wti 80",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Pune Mirror"
-   ],
-   "title": "Crude Oil Prices Jump Amid Middle East Tensions; Brent Nears $88, WTI $80 - Pune Mirror",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T10:43:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f083f06ca5306c76",
-   "impact": 6,
-   "line": "Crude oil prices rose after Iran increased attacks in the Strait of Hormuz, raising supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjZXT1ZfMm1sN0swLUl4aUVlTWl5MnFRS2EwX2R1S29QR3pyTmswRXdjVE1iekxaVFFHZ1g0MG1FcmNIN3hJdGFaU0U2UFpwdk1QcDZmOWl5aF9PdmVSMDh1TEViUnJRQXZLeTNKMzh6NXgyOW5qUHFTN25XdHFhREE1MDY4R3ExZzlaTlAtSFBlRGdZeU93Tkd5THVXc09ZaTl1OFlBdkNNWVk5SkJwekhPVDVWcFFkRWJ0RjhibzlNUWtoQ2xzUTZBa0NMU1ZrQ25LMGZ2a2k?oc=5",
-   "norm": "crude oil rebounds amid supply disruption concerns as iran intensifies attacks in the strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for domestic oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T10:18:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "bb632c4e28fb241c",
    "impact": 6,
@@ -8164,7 +8112,8 @@
    "sentiment": 3,
    "sources": [
     "ANI News",
-    "The Tribune"
+    "The Tribune",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank - ANI News",
    "topic": "RBI interest rate",
@@ -10585,6 +10534,58 @@
    "ts": "2026-12-20T09:21:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2448784425b07ebb",
+   "impact": 3,
+   "line": "Crude oil prices, foreign investor activity, and US economic data will guide Indian stock market trends this week.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln?oc=5",
+   "norm": "stock market outlook crude oil fii activity and us data to drive trade this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India",
+   "topic": "Stock market outlook",
+   "ts": "2026-12-20T10:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "91626e98dd20ca35",
+   "impact": 4,
+   "line": "Crude oil prices, foreign investor activity, and US economic data will guide the markets this week.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yNFk2Ynh5Z1Z1ZDJIdG5uNC1aa3BBRXh3YUJCNHRxdG10eGJnWEQ0YXpwZVhvOXhuNGxtNktySVNQVVNwa1NpNk9IZ0I2SG9PQm1BTFJaaHFsbGl3NXRnUnJUdVA?oc=5",
+   "norm": "crude oil fii activity and us economic data to guide markets this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly influence energy sector stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Daijiworld"
+   ],
+   "title": "Crude oil, FII activity and US economic data to guide markets this week - Daijiworld",
+   "topic": "Market guiding factors",
+   "ts": "2026-12-20T09:32:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10592,7 +10593,7 @@
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T09:01:19.610871+00:00",
- "last_risk_check": "2026-12-20T09:31:11.009804+00:00",
+ "last_risk_check": "2026-12-20T10:45:48.816431+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11164,22 +11165,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T09:31:11.009804+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T10:45:48.816431+00:00"
   }
  ],
  "seen": [
-  "d26a232e9c6ca703",
-  "355bb331b5653d4c",
-  "aac1ae601e3de52f",
-  "90d1e3cef2a2331e",
-  "8dd436d6b831afcb",
-  "8db286ab31e74786",
-  "58fd612d5d2c0249",
-  "50bbd76348a14934",
-  "30e3e7265b49924a",
-  "deabffb5d447e02a",
-  "3d9a56542dee9158",
-  "5de43695ee180d43",
-  "3525300717c2d124",
   "944efe57e5166644",
   "6f3873faa7f41ea8",
   "dbfa68b4b7cedf2a",
@@ -15166,6 +15158,19 @@
   "1e3168512fca544d",
   "576be03861a1bea3",
   "0ebbc1e464ab7922",
-  "276cab6f97b4ef7a"
+  "276cab6f97b4ef7a",
+  "5a43731c920cd667",
+  "41bf445f8dbb10ef",
+  "b3d8946d1dfca072",
+  "17cb5715a8686f2f",
+  "0851a711582b9399",
+  "61d8a86a7e380a01",
+  "df2ab68ba2e07638",
+  "467450c00b4d2f06",
+  "a8b3141464c80cd2",
+  "2448784425b07ebb",
+  "91626e98dd20ca35",
+  "1b43816fc038a35c",
+  "d4e0cf7b495d802a"
  ]
 }
