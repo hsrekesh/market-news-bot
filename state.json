@@ -39,35 +39,19 @@
    "ts": "2026-12-20T10:31:08.174976+00:00",
    "verdict": "negative",
    "why": "Markets care because a change in US interest rates alters global money flows and impacts commodity prices like gold worldwide."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (ABC News - Breaking News, Latest News and Videos)",
+   "title": "The US central bank raised interest rates again and expects two more hikes in 2027.",
+   "ts": "2026-12-20T11:01:22.305225+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America can pull money out of emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "bb632c4e28fb241c",
-   "impact": 6,
-   "line": "Axis Bank predicts the Indian rupee could fall to 100 against the US dollar by 2027.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlZ6RHdQRkVXVnY3QWE4SlBVM0wtT2FNNjVjc1JYM1YwM0NjbnZDVFpJcHhab1lEUHlzN1c4RVp5ZjJkQUtrSGxUTHlmMnlEYkxvRDh5RDdiQi1MWnBvM3VrUW5BcUh3bXFtZ2ZJM3phZnlQMnlmMGRmb0NhcjVwQWY3VUwxRGtmYmhpLUZJQnlLNWlQR3hDRlNRRndBZ2g1UWhXSDhBRdIBrAFBVV95cUxNMm9JZHUzN2VNZkV0TUlQWm5jZjJ0a1ZodS1tTnNnZ3I5M3lpdWMwTFhfcGt3YTBBazFLUHowcFBVVWQ5aG5yek4zRjFkRlhoaXNVQThjbE9FS3cyVGp4eDJmQ0pkYTFvamNjSjNrV1FKYUdFdHVfYng3Rjl2czFZOWpqNzFmbXotSXkzVTc4Q05GTER3UHQzQklPd25WNEk2SjI2ZTJ6WnFpU2tp?oc=5",
-   "norm": "axis bank rupee to 100 by 2027 rbi rate hike in fy28",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Expected future interest rate hikes can change borrowing and lending dynamics.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Axis Bank: Rupee to 100 by 2027, RBI Rate Hike in FY28 - Rediff MoneyWiz",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-17T10:59:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10586,10 +10570,46 @@
    "ts": "2026-12-20T09:32:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "fffb41b716f4b1bf",
+   "impact": 6,
+   "line": "The US central bank raised interest rates again and expects two more hikes in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "norm": "federal reserve raises rates again with 2 more hikes expected in 2027 abc news",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten liquidity conditions.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "US rate changes affect spending appetite of American clients.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "ABC News - Breaking News, Latest News and Videos"
+   ],
+   "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-20T08:24:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Rupee and economy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T09:01:19.610871+00:00",
@@ -11172,13 +11192,6 @@
   }
  ],
  "seen": [
-  "944efe57e5166644",
-  "6f3873faa7f41ea8",
-  "dbfa68b4b7cedf2a",
-  "a5a1b332194c9e18",
-  "43a4971bd12f1644",
-  "6054346ac194717b",
-  "a49a18e073958d1a",
   "8bb28dd09fe40b18",
   "20cf196e9cb11bdc",
   "1d42b02b1cf52e8a",
@@ -15171,6 +15184,13 @@
   "2448784425b07ebb",
   "91626e98dd20ca35",
   "1b43816fc038a35c",
-  "d4e0cf7b495d802a"
+  "d4e0cf7b495d802a",
+  "7ba8179c8f1c3a70",
+  "ff4bf62cd99aadfc",
+  "539258a43cb19ad8",
+  "6df0d23a2c0948ae",
+  "80d49b84b413e22f",
+  "51741611b1de54f6",
+  "fffb41b716f4b1bf"
  ]
 }
