@@ -125,32 +125,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "e51945d5697b77fe",
-   "impact": 7,
-   "line": "Brent crude oil prices crossed 88 dollars as attacks on oil tankers in the Middle East widened.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVTBiaWJDNDVOWUxYOE4yd1NZd005N3ZXakIzb2ZxMURNSURRTW9YbFFsSER6M0tMQXJEVFlJRzhpekZQRV9JUDJvWHRDNUdVdm9fU0NsNy1sd09kRkxRamFWQmhuSVBBcGo2WGdBaS13bnd2M3c?oc=5",
-   "norm": "brent tops 88 as iran widens tanker attacks u s crude stocks shrink",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Brent Tops $88 as Iran Widens Tanker Attacks, U.S. Crude Stocks Shrink - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T16:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "712de57ca7c08788",
    "impact": 7,
    "line": "Drone attacks on oil tankers in the Emirates pushed crude oil prices higher due to shipping threats.",
@@ -10658,6 +10632,32 @@
    "ts": "2026-12-20T21:24:24+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "58a9e16dc5f829a1",
+   "impact": 3,
+   "line": "Nigeria increased its crude oil output by 1.72 percent, extending its quota streak to seven months.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tOYWlMd1RSTnZVZGxTbXRTc2E3cmp4SFFvdEg3OGNVY2NtRHVLdkh4dGc0YklPaFBKbWg4cE9hVmhpbGVXbFdxdncwNktxWTdzWlVKb00xMkhvUEtjRDdEUG45VEItQkx5N3luVEZndERvVU0tbzFuY0d3WUc4alNpV3lyOVR0eGxYZ29kbU0tNHRmUktoNU1Jc29ndWNX?oc=5",
+   "norm": "nigeria extends opec quota streak to seven months as crude output rises 1 72",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global crude output affect overall oil supply and market prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "LEADERSHIP Newspapers"
+   ],
+   "title": "Nigeria Extends OPEC Quota Streak To Seven Months As Crude Output Rises 1.72% - LEADERSHIP Newspapers",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T22:14:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11268,14 +11268,6 @@
   }
  ],
  "seen": [
-  "f9815831117dceb0",
-  "1ef9eb4634bce509",
-  "58ee63125d882d83",
-  "2431eaff282a5900",
-  "f0f2b99f8460be31",
-  "d6d86b828b023ef5",
-  "1801802be0f1ec74",
-  "d3bcf2774b478397",
   "6beeeeabff54e708",
   "7da6fc273d298f1c",
   "3fe5608c45d67b0c",
@@ -15267,6 +15259,14 @@
   "76d38744b747c77f",
   "4675700ca0beaa95",
   "8c88c68234886072",
-  "8075514dfc2a5174"
+  "8075514dfc2a5174",
+  "828f4de253b54450",
+  "8e2c33c162e12ec4",
+  "3d14d6c80b06791f",
+  "91db46beeac8dd11",
+  "815135143221eaee",
+  "58a9e16dc5f829a1",
+  "8388481cd55a900d",
+  "c10eb3eabdd3496f"
  ]
 }
