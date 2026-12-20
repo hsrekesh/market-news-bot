@@ -119,66 +119,19 @@
    "ts": "2026-12-20T22:44:24.724189+00:00",
    "verdict": "mixed",
    "why": "Changes in monetary policy and the rupee affect the broader economy, including loan rates and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbkRLYTA3ZGcyai1EUXJFSmZ6am5vYTFjdnp6OGkzZURmM1ZhS1VCZkpoblJIMVZsYXV4X3Fvak5IZ1ZzSzU2c0xvbVFpM2c1Q0pzLWtmMHl6MlJxV251Y0N4M0J1a0lONHd0S1B5QU1ndUZhRk41ejNwREVuOW1Qd3MwdXRUVUxfVEhqVEozRGZpUFBFTXpsMEdLbkdEWkNIQUFzd3l6ZHFEdVdFY0l1dmR2U2VKNXY3c3IzWTZB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXLeaders)",
+   "title": "Brent and WTI crude oil prices fell back on Monday due to global supply factors and US inflation data.",
+   "ts": "2026-12-20T23:45:48.838893+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because crude oil prices directly affect the import bills and inflation levels of countries like India. Changes in oil prices can ripple through the entire economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "712de57ca7c08788",
-   "impact": 7,
-   "line": "Drone attacks on oil tankers in the Emirates pushed crude oil prices higher due to shipping threats.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdkRDbWlWZXZ3YUlVVVJMRDlUdFlhS0NKVjQ0clZweDVkNmMzTFA0TW96cUhoM2xJVkF0N0NhdHprODVWbXlRamdyZExubHE2QXFQS3RHUEpJcW1nYlNObDJoeWtLb21CSW1KUkRtV0IxWXdrajBHYzhjZ2k2bVZ2MkhnSWkybWVKM09oQWhVTVZiRWFwY081MXRrYmg5a1NKZzNCaU05S3B4OVJoVW55a2x5RQ?oc=5",
-   "norm": "drones targeting oil tankers in the emirates crude oil prices rise attack on alternative routes to hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising fuel prices can hurt vehicle demand and increase operational costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Il Sole 24 ORE"
-   ],
-   "title": "Drones targeting oil tankers in the Emirates: crude oil prices rise. Attack on alternative routes to Hormuz - Il Sole 24 ORE",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T14:55:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "def29ebb78e6384f",
-   "impact": 5,
-   "line": "Indian stock markets ended the day in a mixed state due to interest rate worries and higher oil costs.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejVJU05ldmRJQk84TFY0RWFrd0dSM0ZKQmM3eTFnZ1RCWWIwN25GQzFPc1ZDNkNzNzVDU2RnbG9PVURLWE5McUpWVmVrSFZUVWVENUZpbFJNTDRyRVpfRVBCXy1aSXZ5Mnp1WTdWVWIxSW93NEIzYVZPY2F0aG4yMk9ZNE5tMk9SSllEeVVKSGpJQ2FkQTRIT1RjOS1mRVVyaHJhNUNR?oc=5",
-   "norm": "indian markets end mixed amid interest rate concerns and rising oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Impacted by rising oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Indian Markets End Mixed Amid Interest Rate Concerns and Rising Oil Prices - INDIA New England News",
-   "topic": "Indian market mixed",
-   "ts": "2026-12-17T16:59:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10658,15 +10611,62 @@
    "ts": "2026-12-20T22:14:46+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0739b1ff78557a14",
+   "impact": 5,
+   "line": "Brent and WTI crude oil prices fell back on Monday due to global supply factors and US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbkRLYTA3ZGcyai1EUXJFSmZ6am5vYTFjdnp6OGkzZURmM1ZhS1VCZkpoblJIMVZsYXV4X3Fvak5IZ1ZzSzU2c0xvbVFpM2c1Q0pzLWtmMHl6MlJxV251Y0N4M0J1a0lONHd0S1B5QU1ndUZhRk41ejNwREVuOW1Qd3MwdXRUVUxfVEhqVEozRGZpUFBFTXpsMEdLbkdEWkNIQUFzd3l6ZHFEdVdFY0l1dmR2U2VKNXY3c3IzWTZB?oc=5",
+   "norm": "brent and wti crude oil reverse gains monday as global supply and us pce weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact oil company revenues and overall sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "FXLeaders"
+   ],
+   "title": "Brent and WTI Crude Oil Reverse Gains Monday as Global Supply and US PCE Weigh - FXLeaders",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T23:31:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1abe687a6e8d3a2d",
+   "impact": 3,
+   "line": "World oil prices are expected to rise on December 21.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU1DUU5Vd0FZa3M1MnVZMWpsQUVBMEp3V3djaUMwZ0c5dXZrSFIxMUF1cDRZeWh1ZkNHbTVVWU1JWXpDaXg0WmdOcW1YWDhIWEloZVRvMVpvNG04UmRFQ3NUNmJfc1BMWGZKMFFVY2xwVUEwX3Jad0ZrMzA2NHcwTVdLSFJlV2g1WW1uUXJ3OA?oc=5",
+   "norm": "today s fuel prices december 21 world oil prices are likely to rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher global oil prices generally impact energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Today's fuel prices (December 21): World oil prices are likely to rise. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T23:36:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11273,12 +11273,6 @@
   }
  ],
  "seen": [
-  "7da6fc273d298f1c",
-  "3fe5608c45d67b0c",
-  "df91cfa96daace2f",
-  "4b7b6865ae5d8378",
-  "bf9049a7e11eed65",
-  "6e9b6a540a93f7ed",
   "0973f824a3dd1a99",
   "b9367604c2943551",
   "70f1e30670f47be1",
@@ -15272,6 +15266,12 @@
   "58a9e16dc5f829a1",
   "8388481cd55a900d",
   "c10eb3eabdd3496f",
-  "0d060256c2701738"
+  "0d060256c2701738",
+  "9ac06c3adbecbe46",
+  "585ac0384ed676c4",
+  "b30b946f471cdbe9",
+  "0739b1ff78557a14",
+  "1abe687a6e8d3a2d",
+  "80732f82cfae6897"
  ]
 }
