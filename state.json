@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9917a799523ca77e",
    "impact": 5,
-   "line": "Brent crude oil prices rose above 86.70 dollars following tanker strikes in Basra.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFhWbUlCNlFNbkp0ZVZzQ0V4Z0w4Y1RkV3RfUVRnZ2lVRFNVQXduYzdTalJNSnBHbXBUVHhkcWgtcmtVUkYxSmNDNGVPcHhXMVNGRDZlcnp0emdUMWs0cHBaMDFXcG02a1gyeE5uVHlhT1pzdkpuS3AtUmFDRDk3Y0xsMmdSRHJ1WHFza0NFX2piYWZWdW9NWFFidDR2ekk5MnpOQUt4U3lPMFpjNi1lWm9RT0hYOFAwb0NMbkpuVWxnQ2EyUXJacg?oc=5",
-   "norm": "natural gas and oil forecast basra tanker strikes lift brent above 86 70 pivot",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas and Oil Forecast: Basra Tanker Strikes Lift Brent Above $86.70 Pivot - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T06:32:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFJEQnJGMHRJNGR6cUpRcjNzVnNiNm9od09qMWNzd1BjakM4d1RnaVRNWWpkUnBscTgxWVhVTmZuWEE1azY1SHBadVZKUEZseFV6UWN3NHZTQ01DM240UTBOMkQ3VW0wZnYyeGhCY01pakxBZ2w4ampWd2VyUWl0YUt4UEN6TGlzekwyWktMbTk3TmF4YUQyUk4xbU5xZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dosya Haber)",
+   "title": "The number of active oil rigs in the U.S. increased to 476 as the price of Brent crude oil went above $90.",
+   "ts": "2026-12-20T03:01:24.593006+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import costs for countries like India, which can lead to higher domestic inflation and pressure on the rupee."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "global_macro",
@@ -10088,7 +10073,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Coinpaper"
+    "Coinpaper",
+    "CryptoRank"
    ],
    "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027 - Coinpaper",
    "topic": "Crude oil supply",
@@ -10504,6 +10490,32 @@
    "title": "Brent Crude Rises 0.40% to $90.02 as Murban Gains More Than 4% - Sada Elbalad English",
    "topic": "Crude oil supply",
    "ts": "2026-12-20T00:43:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ac0ab181d9bee9b9",
+   "impact": 5,
+   "line": "The number of active oil rigs in the U.S. increased to 476 as the price of Brent crude oil went above $90.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSFJEQnJGMHRJNGR6cUpRcjNzVnNiNm9od09qMWNzd1BjakM4d1RnaVRNWWpkUnBscTgxWVhVTmZuWEE1azY1SHBadVZKUEZseFV6UWN3NHZTQ01DM240UTBOMkQ3VW0wZnYyeGhCY01pakxBZ2w4ampWd2VyUWl0YUt4UEN6TGlzekwyWktMbTk3TmF4YUQyUk4xbU5xZw?oc=5",
+   "norm": "u s active oil rig count rises to 476 as brent tops 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Dosya Haber"
+   ],
+   "title": "U.S. Active Oil Rig Count Rises to 476 as Brent Tops $90 - Dosya Haber",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-19T21:48:01+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11063,25 +11075,6 @@
   }
  ],
  "seen": [
-  "1f2476ca920346d4",
-  "8e3764abf3b6cc85",
-  "41b0a1499ed126dd",
-  "53bb2d42bc01ec49",
-  "069e62f84eefd14c",
-  "8251a548ae4a9b2b",
-  "6be52e264b794245",
-  "82f6eb2df75be85f",
-  "6cda6b3052ded42d",
-  "3faf1281f877c976",
-  "474cdea45d07b02b",
-  "02b667b8c49c496d",
-  "22069cfa331d0d19",
-  "241d43d7301620eb",
-  "6313e01daba2fe30",
-  "05e30e8296142db0",
-  "ecfe15e18eb154eb",
-  "b8041bccaf45c956",
-  "87eb135a341b5116",
   "1db146cf74d2ccdf",
   "a96787e0a0c464db",
   "da0548a087d45f4e",
@@ -15062,6 +15055,25 @@
   "d6a12fb5435037b0",
   "9834c995bf7b9974",
   "59eb8160a2776047",
-  "d2338339c46ef5ff"
+  "d2338339c46ef5ff",
+  "8d6571135666e1e5",
+  "ed94b623dc3a62d1",
+  "cda47b0f0ff21d1b",
+  "e005bb26dcf8c633",
+  "5a39374d88084b29",
+  "a5d97d79874b9302",
+  "af5fd31ea7a4cb77",
+  "17738319382611d5",
+  "dc03f1adbb8c2d68",
+  "1014295c122c0030",
+  "1f88ebf41c458ed5",
+  "a72c683ab94e586b",
+  "6193b9f2c074a418",
+  "5594e7580254f775",
+  "593ee985e5fb9b19",
+  "3a4142c350cfcf19",
+  "3aef558cba150826",
+  "dd88b2fff300ee68",
+  "ac0ab181d9bee9b9"
  ]
 }
