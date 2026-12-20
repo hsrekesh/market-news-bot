@@ -19,40 +19,19 @@
    "ts": "2026-12-20T16:01:22.510445+00:00",
    "verdict": "positive",
    "why": "Markets care about trade relations because changes in tariffs can affect the profits of companies that export goods."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmhLQVp0aTRUaVN2dzU5N0FJa3kxVWt1eVFBdU40VDIxMjdOYkc4LS1qRWFua0UyVzVfcnJ6ejJ6Q0ZrZUVoSkhGZEhjaFdHdnQxMWJWZUhkR3RjWmVEck5TN1I1WWp4LW52S2JmTDBoakQ5UG9LUEQxMVRsRXB0OFM0aTJaemxhdmpRUjUyeEprQ3cyT1FxcFphb0Z1WUsxX19aUDRPNHh2N3dXYlpvejFudnJ6UQ?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (AL Circle)",
+   "title": "Indian aluminium exporters are asking for lower carbon tax defaults following the India-EU free trade agreement signing.",
+   "ts": "2026-12-20T16:46:02.487215+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade barriers and taxes directly support the profit margins of metal exporters selling to Europe."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "3a408f30094a2433",
-   "impact": 6,
-   "line": "India's economic growth is expected to stay strong at 7.2 percent in the financial year 2028.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSnlkSlVxdk5LUFRjcnNsR1Z5cTI3aV9RZ1dEU3llSE8tNzdvOUR3MDd3RTZiTUdoTGhYWEEySkJKMFAybU8yRV9Pa1g0VE5IbEJQd2dHV2xqdFQ4YUsxV0pPSUplZkN1Qk55OC15WUw4UzZyQ3JnMXFrZjAyVWhrdDFuS00yNllrOF9JU2x4WVBhSXZhaW1NZ0d6cUV0NXhCSm82aUVXUUlsYWFLaXEwSFExMm9LeWgyc0d5Rkh6YWtkTzY5cjFpTm5rNU9YbGE5dnJJZ2JRV0cwNXdJNGdtRmZR0gHnAUFVX3lxTE1ZRzVtbjByaXNkS1BDaHZscXFfUWxkZXFkd2RONERJaGJPSlIyQ0poNFV5MnRSdlY5eHJZbjl3OHI1RVI5NUJiRUVyaEZTcUNTSUViTkFrV0JuX3JueTdqUHhFdTF2dEowTzdleDNkQUZqdTNzdFRfOTRXbXFYX0k2MFhqTThTRTNpbEZKdE9xYUpCVlU0VjVuTlZFUkxvOTNtZ21mWkZJbjhkRWtkX1VpWmwyMzVPdzRnMnVQQmtoQkRsTG1BWEVGQUk5N3ZGSVJ4bDF6aFdWM2xKZkl1REF0cGU5RktZRQ?oc=5",
-   "norm": "indias gdp growth to remain strong at 7 2 in fy28 despite inflation pressures as further rbi rate hike looms",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can affect loan demand and borrowing costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Potential interest rate hikes make home loans more expensive, which can slow down property sales.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Indias GDP Growth To Remain Strong At 7.2% In FY28 Despite Inflation Pressures As Further RBI Rate Hike Looms - Free Press Journal",
-   "topic": "GDP growth and RBI",
-   "ts": "2026-12-17T09:54:12+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -6292,7 +6271,8 @@
     "Mathrubhumi English",
     "Deccan Chronicle",
     "Rediff.com",
-    "GK Today"
+    "GK Today",
+    "Global Governance News"
    ],
    "title": "US Sanctions Indian Firms Over Iran Oil Trade - Mathrubhumi English",
    "topic": "US sanctions on India",
@@ -10572,10 +10552,41 @@
    "ts": "2026-12-20T16:16:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9640ab277bba7c2d",
+   "impact": 5,
+   "line": "Indian aluminium exporters are asking for lower carbon tax defaults following the India-EU free trade agreement signing.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmhLQVp0aTRUaVN2dzU5N0FJa3kxVWt1eVFBdU40VDIxMjdOYkc4LS1qRWFua0UyVzVfcnJ6ejJ6Q0ZrZUVoSkhGZEhjaFdHdnQxMWJWZUhkR3RjWmVEck5TN1I1WWp4LW52S2JmTDBoakQ5UG9LUEQxMVRsRXB0OFM0aTJaemxhdmpRUjUyeEprQ3cyT1FxcFphb0Z1WUsxX19aUDRPNHh2N3dXYlpvejFudnJ6UQ?oc=5",
+   "norm": "indian aluminium exporters seek lower cbam defaults after india eu fta signing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower carbon tax defaults could help aluminium exporters improve margins in Europe.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "AL Circle"
+   ],
+   "title": "Indian aluminium exporters seek lower CBAM defaults after India-EU FTA signing - AL Circle",
+   "topic": "India-EU FTA aluminium",
+   "ts": "2026-12-20T11:10:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -10598,6 +10609,7 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b8e3b5c7268e5464": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11178,10 +11190,6 @@
   }
  ],
  "seen": [
-  "77eda0f4a7c15120",
-  "0f3b7b8fdb12d11a",
-  "b9d06dbbb9ce2c9f",
-  "f1ed36f3ef90fe28",
   "348134c1781d59d5",
   "fe00ba5acba50b00",
   "aa824d9b40a12312",
@@ -15177,6 +15185,10 @@
   "75b1f3af94f0f385",
   "43d28e8f56d82d13",
   "2cc1399fd7485498",
-  "1c661c2de2c06e19"
+  "1c661c2de2c06e19",
+  "78d739d95cb7c289",
+  "d0d2365a1c6ed8d2",
+  "9640ab277bba7c2d",
+  "5e7bc6e6f2bbe7da"
  ]
 }
