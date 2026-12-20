@@ -9,76 +9,29 @@
    "ts": "2026-12-20T12:16:03.340758+00:00",
    "verdict": "mixed",
    "why": "Markets care because crude oil is a major cost for India, influencing inflation and the value of the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFNfRnEwUGJReGhOYjRoWmp3ajROU1NzREJ6dVZZNWdBRWRLTjBrTlNYdHB1NzNPV25hMEVQZ0t0elVqQmxLclNHb2FlSWFkT0NRVG4ycXJXSkF4YlkySGthS1pmU0k3SmFjSFlHczFwWW9jalUxWHJqQ1ZxeW44a1NEWUtjYUNBQWcyYWdsY0NsNlBmcmJGUW1zdl91ck03V1Z0TXNpWFMySWxJWm9CS19KalJIQmhoTEg1YVlkU2hFVlXSAcgBQVVfeXFMTmhEazRBWERmbS1pUFh0NnM5WHo0U3Q3U2ttaUVDZkFBT29XNjRoTU1mbnRpUjVrVll4bWJWckpMQjVnMERsZU9BSTYwNVg2LUpnU3o4dUpETDk0ZkMzZkJSQ2M0Z0pjblhnMjVnZ3lFRF9FRGhJcDViWmFiV1d4VDlfeW1laHpxN0hTdVVHLTU2QWdmVFZ5Rm5GOF9sZXVvY0hlbUxDV3ZhYldhMGdBMmRtR1BhT3h0NlVhR0xPWl9xOWxJaE14aEo?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Firstpost)",
+   "title": "Crude oil prices are expected to stay unstable due to tensions in West Asia and risks around the Hormuz region.",
+   "ts": "2026-12-20T12:31:08.229187+00:00",
+   "verdict": "negative",
+   "why": "Markets care because fluctuating oil prices directly impact inflation and import bills for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "Indian stock market indices fell as investors waited for the central bank's policy decision.",
+   "ts": "2026-12-20T12:31:08.229187+00:00",
+   "verdict": "negative",
+   "why": "Markets care because central bank decisions dictate the cost of money, which directly influences corporate profits and stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d77cda32c40de5f4",
-   "impact": 6,
-   "line": "Brent crude oil prices are nearing $88 per barrel due to Gulf shipping problems and lower US stockpiles.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkE2NHNYSVY0NWNYYlNVRmdwTDJsNlpDLVdUQTI4N1Z4MkVpTUMwNk5yX2hLVklhNFczMkEtbG1xOXVsWUhrUUh4RWlrdUE3TzFIRmFNd3NYNndrbkpSS1J0dXFMZGR1aC1TRDdYdVc5S2N0cVZ5X01QNUx4Sk1zbjhhX2FyZw?oc=5",
-   "norm": "brent crude approaches 88 as gulf shipping disruptions and falling us inventories support oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "title": "Brent Crude Approaches $88 as Gulf Shipping Disruptions and Falling US Inventories Support Oil Prices - Yahoo Finance UK",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T10:15:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d9ddce9ca4fb33d3",
-   "impact": 5,
-   "line": "The US central bank raised its interest rates, affecting gold prices and global markets.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tX3lUR0JMb3VMNUI3cFNodHhPSDZDUkhiR0E0bU9tb3hzUlA3dTFNN0RmWmlnRHQ4c0xodld4NTMtclc4d095R3g1M0EyVVpIQjJldFpiUk11dGpYaWczSVpMUU5VUm9jQnlzY1RFRFhvUQ?oc=5",
-   "norm": "us fed raises interest rates what it means for gold prices and global markets",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
-   "topic": "US interest rates",
-   "ts": "2026-12-17T09:18:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ee3253035d07e60c",
-   "impact": 5,
-   "line": "The bank rate was kept unchanged at 4% in December 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXp5SS05UmU4RjRQY3BJY1UyVE9GVF9lUWVSaUUtS0RIa3FHNmlHYzRJU2tDa01GV2FETVltYWRXVGRwbGZXVGZnSnlfMVdhNWdCUjBJWUwwVHNMVVJuMlVRWDZoYmMzbVRDMEIteFljd3l6OW9BOGZTY1NZa2dlemxVMnNtRGg5RllOSnNMc0VBbXRwT3k4bkFybXZkNm5aSlBTRk1CdExQWVlWV3RTTGJjczIxNUZq?oc=5",
-   "norm": "bank rate maintained at 4 december 2026 monetary policy summary and minutes",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "EIN News",
-    "Forex Factory"
-   ],
-   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes - EIN News",
-   "topic": "Central bank rates",
-   "ts": "2026-12-17T12:09:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10556,6 +10509,84 @@
    "ts": "2026-12-20T10:51:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "97705f9984e9d98a",
+   "impact": 4,
+   "line": "The stock market is watching US inflation, foreign investor money movements, and crude oil prices this week.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeU1HM1VuUVNTSTdMdG1wN2x0QUhELXF6QUVNWkFmRlBDQzI4ZGFCM3FRT3NZbjdCc0dzYXR3NnlWT1ozck1xQ1NVbTdGaDVucGY5NzRNMC0tZ3FRTk1rcmJhdmdvUkVmb1lfUUlodzNjelNpajMxalA4WUJrV1lIdm8zUXEwRWxLVFpaaFpBVW5XY2s3bmZxNVJCQjhLTFlhTzNyUjVYakgzQWt3VEotT2EwbG55U19YUUtiLUlQOVhUakJmOW9fZUNhWVBCVjVmOFEwTdIB4gFBVV95cUxPTEg0ZjN0eGg0S0RuLUV6SmlLdUNQMWxHazZFUUR2Q3A2Qkc3YVI5WXVRQXloZjlOVl9ZUTFLc0NCcTlJVVdkRDk4b1F2bkpnWm9VMGZTNEp4N0cwRkoyTjJFRFloR04zallDVmllbi1jZTZlYVlEbVlENURteDBpUjV4WFRGRWhRamNKaFQ1V2NsbXM0cFVZX0NQNWZQSmE3dkw3T1RUaGlETFotWG8tcTMyZFk5RGc0eW02eThKcEtvQjhBSDRZbzQ5Sms2M0dQQXNDd3VYNXNHUGJSa0p1RTd3?oc=5",
+   "norm": "stock market cues this week us inflation fii flows crude oil prices and other factors to watch out for",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements affect energy companies and overall import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Outlook Money"
+   ],
+   "title": "Stock Market Cues This Week: US Inflation, FII Flows, Crude Oil Prices And Other Factors To Watch Out For - Outlook Money",
+   "topic": "market cues watchlist",
+   "ts": "2026-12-20T09:26:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e7f8365c8ab94bb0",
+   "impact": 5,
+   "line": "Crude oil prices are expected to stay unstable due to tensions in West Asia and risks around the Hormuz region.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFNfRnEwUGJReGhOYjRoWmp3ajROU1NzREJ6dVZZNWdBRWRLTjBrTlNYdHB1NzNPV25hMEVQZ0t0elVqQmxLclNHb2FlSWFkT0NRVG4ycXJXSkF4YlkySGthS1pmU0k3SmFjSFlHczFwWW9jalUxWHJqQ1ZxeW44a1NEWUtjYUNBQWcyYWdsY0NsNlBmcmJGUW1zdl91ck03V1Z0TXNpWFMySWxJWm9CS19KalJIQmhoTEg1YVlkU2hFVlXSAcgBQVVfeXFMTmhEazRBWERmbS1pUFh0NnM5WHo0U3Q3U2ttaUVDZkFBT29XNjRoTU1mbnRpUjVrVll4bWJWckpMQjVnMERsZU9BSTYwNVg2LUpnU3o4dUpETDk0ZkMzZkJSQ2M0Z0pjblhnMjVnZ3lFRF9FRGhJcDViWmFiV1d4VDlfeW1laHpxN0hTdVVHLTU2QWdmVFZ5Rm5GOF9sZXVvY0hlbUxDV3ZhYldhMGdBMmRtR1BhT3h0NlVhR0xPWl9xOWxJaE14aEo?oc=5",
+   "norm": "crude oil prices likely to remain volatile amid west asia tensions hormuz risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price volatility directly impacts energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Firstpost"
+   ],
+   "title": "Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks - Firstpost",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T12:17:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "93898de0f08a1090",
+   "impact": 5,
+   "line": "Indian stock market indices fell as investors waited for the central bank's policy decision.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+   "norm": "sensex nifty extend losing streak ahead of rbi policy decision",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Uncertainty ahead of central bank policy decisions usually weighs on financial stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex, Nifty Extend Losing Streak Ahead of RBI Policy Decision - INDIA New England News",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T10:25:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11146,16 +11177,6 @@
   }
  ],
  "seen": [
-  "1e5acae03572d6d0",
-  "6f9f0b7de1ed6fc3",
-  "2a624c88e2c94ebb",
-  "184125f0bc1e87d1",
-  "3ca1fc910684ebba",
-  "ee652e2cc29d89b5",
-  "8abb1f453172a103",
-  "a78049ca535f463e",
-  "33052953370f67f3",
-  "9869c41c6cd9e09d",
   "eb750d007bc3f83f",
   "4ce65a4073871b2b",
   "186ca0704dd09b4d",
@@ -15145,6 +15166,16 @@
   "3146caf917359825",
   "0571f91609abf306",
   "6c9a88e41edde765",
-  "05241b9ed025e8f7"
+  "05241b9ed025e8f7",
+  "f2feaae8e3509b99",
+  "f75d228fc312c01c",
+  "6402a7dc95b2cdc4",
+  "a3ff4f9ec6c4c98f",
+  "e2eca5256aa0a412",
+  "d18e2f31241e6648",
+  "97705f9984e9d98a",
+  "e7f8365c8ab94bb0",
+  "93898de0f08a1090",
+  "c3c0995b86bc309f"
  ]
 }
