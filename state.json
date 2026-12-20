@@ -129,35 +129,19 @@
    "ts": "2026-12-20T08:31:06.173234+00:00",
    "verdict": "mixed",
    "why": "Markets care because large movements of money by foreign investors can change stock prices in major sectors like power and finance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJjaTk0WjZNb1RmNURLRkg2WUdfbkZlc0FtYWp2WDJvNWxMX0xJLWtJcndZRExOX0hINVEyYXlIRnRCYUhySzdGbmZLMmowUG1BNVkzVXItZkI5UUR4a1BQOVVxeHVGUEhtdFR1WGJ3ck13WHlzNTVDU2tFOEFDQlc2TGNCTnFmRTdWQjF3WDdNY3MxdjhxU09GZEFRWGp0dDBEME5qMWhKbnktZE1zaVhPZ1Fjb0kwWUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "Brent crude oil prices rose because Iran increased attacks on ships.",
+   "ts": "2026-12-20T08:45:49.132653+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and stoke inflation fears for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "116c44c4ede9a39f",
-   "impact": 5,
-   "line": "Global crude oil prices, including Brent and WTI, rose by 2 percent due to worries about potential disruptions in supply.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHlSVkhvT0xrRy1hMXNJMWk3elRkZUdSUkRSWFFITTV6V0Y1V19weG9PeWowU3FRNlNtOUtYWEJ0YmF6bmhubzV2bi1PSThxS0NkUkpUeFVfLUptU2Z2NE1EdXlsalc4aHZKTi1aSm5FbGlwUll0S2NpeDhHdnFxNHBiYkhrdF80V0pOQmVB?oc=5",
-   "norm": "brent wti climb 2 on renewed supply disruption fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Post Nigeria"
-   ],
-   "title": "Brent, WTI Climb 2% on Renewed Supply Disruption Fears - Business Post Nigeria",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T06:23:23+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10667,6 +10651,32 @@
    "ts": "2026-12-20T08:22:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "917eb07236b1ce3e",
+   "impact": 5,
+   "line": "Brent crude oil prices rose because Iran increased attacks on ships.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJjaTk0WjZNb1RmNURLRkg2WUdfbkZlc0FtYWp2WDJvNWxMX0xJLWtJcndZRExOX0hINVEyYXlIRnRCYUhySzdGbmZLMmowUG1BNVkzVXItZkI5UUR4a1BQOVVxeHVGUEhtdFR1WGJ3ck13WHlzNTVDU2tFOEFDQlc2TGNCTnFmRTdWQjF3WDdNY3MxdjhxU09GZEFRWGp0dDBEME5qMWhKbnktZE1zaVhPZ1Fjb0kwWUE?oc=5",
+   "norm": "brent crude climbs as iran escalates ship attacks but a crash is still possible",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Brent crude climbs as Iran escalates ship attacks, but a crash is still possible - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T08:44:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11244,10 +11254,6 @@
   }
  ],
  "seen": [
-  "3318cd561adc79b5",
-  "654950d5dbf27c2e",
-  "e19ae6594e23c4a8",
-  "fc5bf2c5cb2775c2",
   "ab88b33ba85b5d28",
   "902e1832b6f9391d",
   "4af0a6f5f7174115",
@@ -15243,6 +15249,10 @@
   "953011de1417008f",
   "31d53d279d47dfcd",
   "5f7186a77e4112b1",
-  "8a4e3a48f7b6da8c"
+  "8a4e3a48f7b6da8c",
+  "3624ced67c923909",
+  "0863e0b85e56f42a",
+  "823249cbcdb5e86b",
+  "917eb07236b1ce3e"
  ]
 }
