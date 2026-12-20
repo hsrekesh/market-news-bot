@@ -19,87 +19,29 @@
    "ts": "2026-12-20T06:15:52.682001+00:00",
    "verdict": "negative",
    "why": "Markets care because higher interest rates increase borrowing costs for businesses and consumers, which can slow down spending and economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTEyNGl6aG1xVEpHYnkwdG5RTm51YUg0SlY3RFdMZnNLNTZaOTB4ZENiYzNRRGEwdWs4TTljUUR3VElra0Y2WVk1eFY3dU5GSnQ5RFI4VkFwcGk0VEVuZU1sazl3TjdDTTlSRS1vSEF6TTNjNFloYVV5aEFxNGx5R3BQRVdYSmVzekhrZmh6ZGM2c0xuSEZYODVBbGJVR1pVQWdPTjVsVnZCb0VFSTltNXFYaVdjUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Forex.com)",
+   "title": "Renewed strikes in Iran could push crude oil prices toward $90.",
+   "ts": "2026-12-20T06:31:03.342025+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase inflation and import costs for oil-importing nations like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSG96Q1ZDaHZHU0ZHWnJTRjFBejM0Rl9FV3NWcjF5VXd6OWJUMmQxZmVmUFZCYzYyZ1Y5UEpldFhKaHhwMzJkc25BUmdVWmpfZ2VtZUtBY3J1c1hJU2laUms5OG53Tl83azlMNVpLMGk2R2hLT2xNTmlsVFlyY1ZhYw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (WE News English)",
+   "title": "Oil prices jumped 6.2 percent over the week because tanker attacks disrupted supply.",
+   "ts": "2026-12-20T06:31:03.342025+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for importing nations like India, raising inflation worries and hurting company profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "74cbe59c3ca722aa",
-   "impact": 3,
-   "line": "Crude oil prices rose due to a condition known as futures curve contango on December 17, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHJOYldNejFxMGNILWF0YU9BNEhQSEliTkR4b25PWVBwWHVMS1ViTTQwal92WW4tSjNTTmI5emcyeHlHeEVULXgyT1F3eEtaRjJzNWo1R1FDZk9VS1hjLXRSbXpEYU1kaW9Vb215NFZWbEhxZXZkSlZ5VnBjb2hOVW1OZE9KUko4SkxNX0ktdnVxYmMyZmp6dmQ5cw?oc=5",
-   "norm": "crude oil prices rise on futures curve contango 17 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise on Futures Curve Contango, 17 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T07:51:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "46df1aa9d27582a8",
-   "impact": 5,
-   "line": "Energy experts say actual exports from West Asia will dictate oil prices in 2027 rather than official production limits.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTU9ZaHZUSUtxZGZac3JHS2ZvZzlaNUMwN0g3TGtFSTd4dF91YV9NZFBfNnBBdlJTcXNQd3l2aThTQ3dTZjBOYk9MUDdxdk10YWhMajRJRjBEelo2d2FwRjE5S05vVU9BMGNEZjFNeEJrSGs0eTBUQUNzYVVrMHVQOFpzQ1dLUnhvR2IzSzZGNlhibnNOVmtsV1VVX1RZQlBWTTVnYVhqQk5DcUd0Z3UtWExZeXdwQ0FiM1pBUVBpcHJBbTNDVmFMVW1RdWVnMFRMU25BRlBB0gHbAUFVX3lxTE0weWhKbkNzRERsVDlQanhCT2NscTFrSHNjMkRQTFJkNUdWWjVWUkRWQmxsUTZxd1RPZHg2QW0wMG5fQlVtMVdwbFVTZlh4Zjl4OFIwOTZTUUJKT2pwaC01ZUQtSkNTbXIxZTFQTjdKS2c4eTFBNjQxSEtPSVdhb2NXY3J3ZzVUYTBYLTRkWEl0VmJGcWp6Q0k4ZWg3LTVxV3VrRzNudXpHVHZXd29ac3ZJRVFKc1BzbzlsYUo5Z1JETXRTNUpHbUFCaGVxdFN6MW5nc3NmNGdQYjFFbw?oc=5",
-   "norm": "west asia exports not opec quotas will drive oil prices in 2027 energy aspects",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in oil supply dynamics affect energy companies and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "West Asia exports, not OPEC quotas, will drive oil prices in 2027: Energy Aspects - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T08:46:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c6e326a19c1b5bac",
-   "impact": 5,
-   "line": "A report forecasts that Brent crude oil prices will rise to $96.59 per barrel in the first quarter of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWYtWWZQMEx6Z3BFc3RReFJJT0V4SF9lYnE2dS1ZRFA4bGRGN1FYUElzb2lqTVh0YUFjNXFydlYydVdCX3I5MFExRWNtQ0laT0RLUDdGaXYtQXIxcTFEOWFmT2drOFIxSGVCY3p3X3JzUnQxZDVZelRMaE04U0JzSnVjLU5GM3luQTNOZmFpLWVSOFpUNEIwRUhkQzcwTmF2dGxoTzZmVkVldUdK?oc=5",
-   "norm": "brent oil to climb to 96 59 in q1 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Brent oil to climb to $96.59 in Q1 2027 - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T07:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10556,6 +10498,84 @@
    "ts": "2026-12-20T01:04:43+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "72e33399f69f3139",
+   "impact": 3,
+   "line": "The RBI Governor told banks to solve cyber fraud complaints within set time limits.",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43OVpSTUN5Tm5jMXNleDcwTDdrOHMteGFSU084cUsxZHBMekZzbFZJZ1NsUzc2bkVJelJKYzRhU0puSGoyUjNOQmdCNW15a2J5VDBMSzNHcEg1eDl2eGoxZnIxRUMtZw?oc=5",
+   "norm": "rbi governor asks banks to resolve cyber fraud complaints within set timelines",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks face pressure to resolve cyber fraud complaints faster, which may increase operational costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The 420.in"
+   ],
+   "title": "RBI Governor Asks Banks to Resolve Cyber Fraud Complaints Within Set Timelines - The 420.in",
+   "topic": "Bank Cyber Fraud",
+   "ts": "2026-12-20T06:12:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0b5f890cc5330769",
+   "impact": 5,
+   "line": "Renewed strikes in Iran could push crude oil prices toward $90.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTEyNGl6aG1xVEpHYnkwdG5RTm51YUg0SlY3RFdMZnNLNTZaOTB4ZENiYzNRRGEwdWs4TTljUUR3VElra0Y2WVk1eFY3dU5GSnQ5RFI4VkFwcGk0VEVuZU1sazl3TjdDTTlSRS1vSEF6TTNjNFloYVV5aEFxNGx5R3BQRVdYSmVzekhrZmh6ZGM2c0xuSEZYODVBbGJVR1pVQWdPTjVsVnZCb0VFSTltNXFYaVdjUQ?oc=5",
+   "norm": "crude oil forecast could renewed strikes in iran take wti back to 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Forex.com"
+   ],
+   "title": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - Forex.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T04:25:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ee5e417981b4167c",
+   "impact": 6,
+   "line": "Oil prices jumped 6.2 percent over the week because tanker attacks disrupted supply.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSG96Q1ZDaHZHU0ZHWnJTRjFBejM0Rl9FV3NWcjF5VXd6OWJUMmQxZmVmUFZCYzYyZ1Y5UEpldFhKaHhwMzJkc25BUmdVWmpfZ2VtZUtBY3J1c1hJU2laUms5OG53Tl83azlMNVpLMGk2R2hLT2xNTmlsVFlyY1ZhYw?oc=5",
+   "norm": "oil prices rise 6 2pc weekly after tanker attacks disrupt supply",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift energy company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "WE News English"
+   ],
+   "title": "Oil Prices Rise 6.2pc Weekly After Tanker Attacks Disrupt Supply - WE News English",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T06:24:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10578,7 +10598,6 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "72e33399f69f3139": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11126,19 +11145,6 @@
   }
  ],
  "seen": [
-  "fadcbaf17dde2d5f",
-  "05c68f10be3422aa",
-  "cb1645e46c702533",
-  "cd8f04a88ccedf84",
-  "bbbeac76ccb09bdf",
-  "7ef97c5a147d4599",
-  "03cd8ad5cfd0f0be",
-  "7d5f1ba44548c977",
-  "ee67cdd45c72c085",
-  "b201374208563fd3",
-  "959cd69f31045bc2",
-  "246c7051d95704a6",
-  "cdd57bfd3da27e9b",
   "544861bc81d26ef6",
   "bb702fab8080ec2e",
   "56365fce8cbe4150",
@@ -15125,6 +15131,19 @@
   "02fa6a525ef45f75",
   "84019913be328232",
   "bf38862c0285ad26",
-  "9b1f81d731b4f984"
+  "9b1f81d731b4f984",
+  "53174c18491cb224",
+  "2248433633ab5c3c",
+  "0fe2b10f30fe60bb",
+  "c1b4c1e924091706",
+  "a31f32c77ae1f765",
+  "5a2e088af9203385",
+  "3a80c6cfe09ba0f4",
+  "6f9f464ea641e133",
+  "34dcb66f975c6b2a",
+  "72e33399f69f3139",
+  "0b5f890cc5330769",
+  "ee5e417981b4167c",
+  "d6ff724e1a911d3f"
  ]
 }
