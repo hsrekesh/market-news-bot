@@ -79,61 +79,29 @@
    "ts": "2026-12-20T07:45:58.870084+00:00",
    "verdict": "negative",
    "why": "Markets care about tariffs because they can affect trade costs and business revenues between countries."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEtRSXppM01yeVlfdV82NHAwVUs5Zmd6MFNaYWRBY3R0WjNYWk9HNU0tNDlPVDJDRVoySUJRNWx6WlNEejR3d09MWDlnQVhNN28tZDlpcW5VR2tpZXkwZ2lGYmNmUWZxNm1KWjFTSUVqWE1LVjFhQTBuR3JqZjNLVUlUUVRrSWE0YTREUWUxeGRCMDF5ZVM2dktpdEhXOVZHLUFybzF4bEx0RjZQZTlYZURBemc0TFlpNS11ckFB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Türkiye Today)",
+   "title": "Iraq has offered new oil deals to major energy companies as tensions grow within OPEC.",
+   "ts": "2026-12-20T08:01:30.083702+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in oil supplies and producer group tensions can alter global crude prices, which heavily affect India's import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DVS1uS21XemdpbnZXVm1NUUtqSEM5VXp1NE1JRVhWVFlJR056aVhaZ285UVRyRW5uQ3RFbzIzWDhaaUhPdXdsM19kcXhqZXVUM0tOc2lR?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (وكالة صدى نيوز)",
+   "title": "Brent crude oil prices reached $90.50 per barrel due to worries about future supplies.",
+   "ts": "2026-12-20T08:01:30.083702+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and can fuel inflation in oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f911ba9d32d08e8d",
-   "impact": 4,
-   "line": "Energy experts predict that Brent crude oil will average $81 per barrel in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWVRDMDBVSzhZMkFHcnZTQUFFdGZhZ3RXcUdDT3JCOFlTSEhvbjFhOXJTZ2k3akJ3dUlSRUNNRGM1LXNIQWZpcGk1S0ZEUVFuVC1RcG1aX0dweXNueWhqNDZsYVdRNGM5MWNLQ1BaeWl3RXdPTFU1UExWOU5UMXlFT19COWk0VU1lYzZqYmVQVHlwZ3hvVjUxRlhFUHZkNnpjM1VVWWFneF8yX21Ra1JGM3VBWnNpUk5BRE5nTHdWd3lDQ2hua0JPenRVTlZDQ0dYcjdLYTJ5QmpFM2xSbkVDWEgtdGYxX2x2RW9zTmFwWlZWbG56TktiWmRmUzhzdkVMQ3NPSm1jOGl3WF9ocEZfY250YzJkcWdMQzBVUERSQdIBpAJBVV95cUxPZjI3Y3B6czF1SmJzaGxGeUg4U3NZTU5ZNDdQaENFanhEVnlSbVo3LUlMNjJSLVpKMng2REdjY3JkYVNlbnFuSEZvc3pxdzdHS2d6MTYwVnRBMEluVjRLY2EtMEZyUTNMMnpKUy1kWjRUakg1TEllVEx4Wm9XbWJlb3g3SjNvYnZYeER0YjZMTVZFbFFjc2Q3VG5wVVBvbTY3RUllaFgxN2Z1QzRNa1RnMWVGNGxGUmNJRmFkaGJBbm9oNS1WZWVLem1Id1JBekxqYjl2bGhVOGY0dGFFNUNnb19vdzhMLV9iNGJuUWp4SmhqOVA2dkJQYVZhVnhLMXhGbnJkcjYzM1VVa3JMVTlIQzZrLTBjQXdvTzBWMjJJczRvNl9n?oc=5",
-   "norm": "brent crude may average 81 barrel in 2027 as low inventories offset supply surplus energy aspects",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude price forecasts directly impact oil marketing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent crude may average $81/barrel in 2027 as low inventories offset supply surplus: Energy Aspects - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T08:59:24+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fb6a3715cdae4a05",
-   "impact": 5,
-   "line": "Brent crude oil prices rose by 4.8 percent on December 17 due to worries about supply.",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Gb0tIU3ZLc2tpMWJwOUNPMXRFakowMEt6VHRjdFNTbXJqd3JjLXRzb2pKaHpwV2pMMFNRYVJGVHU4QjNPMmRxeklJY0dENjEzTWV0X2VTMTZvd2FqRkNPOENDV1FSeTRIZEtCMGtjVkRyem8waXZVQw?oc=5",
-   "norm": "brent crude rises 4 8 as supply concerns push prices higher on december 17",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift energy company valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Brent crude rises 4.8% as supply concerns push prices higher on December 17 - UkrMedia News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T06:38:24+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10589,6 +10557,63 @@
    "ts": "2026-12-20T07:29:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6eceffecdd6060dd",
+   "impact": 5,
+   "line": "Iraq has offered new oil deals to major energy companies as tensions grow within OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEtRSXppM01yeVlfdV82NHAwVUs5Zmd6MFNaYWRBY3R0WjNYWk9HNU0tNDlPVDJDRVoySUJRNWx6WlNEejR3d09MWDlnQVhNN28tZDlpcW5VR2tpZXkwZ2lGYmNmUWZxNm1KWjFTSUVqWE1LVjFhQTBuR3JqZjNLVUlUUVRrSWE0YTREUWUxeGRCMDF5ZVM2dktpdEhXOVZHLUFybzF4bEx0RjZQZTlYZURBemc0TFlpNS11ckFB?oc=5",
+   "norm": "iraq offers lucrative oil deals to exxonmobil chevron as opec tensions grow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in oil deals and producer group tensions can impact global energy supplies and company prospects.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Türkiye Today"
+   ],
+   "title": "Iraq offers lucrative oil deals to ExxonMobil, Chevron as OPEC tensions grow - Türkiye Today",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T07:48:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2b48eef0127e7ed3",
+   "impact": 5,
+   "line": "Brent crude oil prices reached $90.50 per barrel due to worries about future supplies.",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DVS1uS21XemdpbnZXVm1NUUtqSEM5VXp1NE1JRVhWVFlJR056aVhaZ285UVRyRW5uQ3RFbzIzWDhaaUhPdXdsM19kcXhqZXVUM0tOc2lR?oc=5",
+   "norm": "brent crude at 90 50 per barrel amid ongoing supply concerns sadanews economy",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "وكالة صدى نيوز"
+   ],
+   "title": "Brent crude at $90.50 per barrel amid ongoing supply concerns.. SadaNews Economy - وكالة صدى نيوز",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T06:37:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11162,14 +11187,6 @@
   }
  ],
  "seen": [
-  "378ae2601df78657",
-  "9aebaa8cba4aeb3b",
-  "a00c869619c86787",
-  "1ed8a03fc3e2e9b5",
-  "8fe925862bc2d0f1",
-  "2cf1357a56277d84",
-  "c3c1612964becd6d",
-  "3002409f5f926d41",
   "13943dfabd2f978a",
   "fc3cdfd35a4ac7f3",
   "f52eea0bd7f6fe58",
@@ -15161,6 +15178,14 @@
   "75b6461e18795d20",
   "e95441f45e5ea7dc",
   "5c3ac6d74eaaa6d5",
-  "f6eabd62d7ac7dc4"
+  "f6eabd62d7ac7dc4",
+  "cd728d3cd68d16e7",
+  "801eb74390789eb9",
+  "158911bbbbfc1a26",
+  "296e7aacf44f4d77",
+  "1216b2f9e758519f",
+  "53643f1f80bfdd91",
+  "6eceffecdd6060dd",
+  "2b48eef0127e7ed3"
  ]
 }
