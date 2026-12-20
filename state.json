@@ -109,61 +109,19 @@
    "ts": "2026-12-20T00:45:51.867167+00:00",
    "verdict": "mixed",
    "why": "Markets care because crossing key milestones like the 26,000 Nifty level and tracking oil prices determine investor sentiment and portfolio returns."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmVCRk54bGtsMW5yY2pMRzlGdDBrTEp2dEJzVUswVDN4cGpDcWFTVzRQQVFEVWpPR2pRNTFieHFDS2lOMEkxTHhGM3QzTFRDa1A3djJuT19UQkxjOUxpZmNzRWJXZUhmZWlmU2NUYnBWeGoyRkZ6VzRoeExfSmlzcGJoZHp5ZDVicUx1VU9ma1Njc2M?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Azat TV)",
+   "title": "Donald Trump is trying to remove a Federal Reserve governor, testing the limits of central bank independence.",
+   "ts": "2026-12-20T01:01:22.176311+00:00",
+   "verdict": "mixed",
+   "why": "Global markets care because any threat to the independence of the US central bank can create uncertainty for global interest rates and investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "aa9469a30b4350cb",
-   "impact": 5,
-   "line": "The Indian rupee fell by 28 paise to 92.41 against the US dollar because crude oil prices went up.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2ZzU3duYTU3RXh3WG9pLUJMUFN0UUw1c0ZyVmgwNUJiZVR1Q3VERkpvZ3F6NFJGd3BCdFctaXlnQjhXVFZHVktsdXNUbGhLYmFKQUJfY0hzdXJIMk1DRDUxQzhka0pSdkJGTHdzLW9MX3ZTeGFhUHlhZDRzc1F5eUg3bzBoaU45QXFXZjY0YXdwcTAtMlJ6d1prOFBuNFcxX0drWm1YY3JZSUFUVXkyYVgwN3lVY0ZZNEpEdjdSOA?oc=5",
-   "norm": "rupee today indian currency falls 28 paise to 92 41 against us dollar as crude oil prices surge",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are surging.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "IBTimes India"
-   ],
-   "title": "Rupee today: Indian currency falls 28 paise to 92.41 against US dollar as crude oil prices surge - IBTimes India",
-   "topic": "Rupee and crude",
-   "ts": "2026-12-17T05:54:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "26c1ca42e93c8afa",
-   "impact": 3,
-   "line": "Brent crude oil is facing an important market test to determine its next price direction.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT2dXMVFiUE12REVGNkdpb2JHeDBZT2dWSk1rYnFqVUtDb0h5TXl6Uzh0azN3aVBFSnB1UkdWY2dGQk92ZGFnZ3J5RVJNMjRRVmRkanJzcWJiLVZaUFc1S1dDSzA0RzBKcWMwNnZ2ZGFCMjZZWlRJQUJsVXY5SGlEVGRJcnhjMUtzU3YzS1JacGM4cW5fR2V2TWlvWUF3eFBzbU5QMmRXSHppZUp3TkN6eEF4am1IVWh0YzBqRXZlY2UtNl9VMGUxTWhLQURRRm04S1JrSUo1WEdnN3lJQ3NkNGxyOEI0aDRNSFJxNjZtSmQtajdqSURjbTJDcWFsYXFkU3ZHcA?oc=5",
-   "norm": "brent crude oil faces an important test to determine its next direction analysis 17 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price direction tests affect energy sector sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Faces an Important Test to Determine Its Next Direction – Analysis –17-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T03:22:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10629,6 +10587,52 @@
    "ts": "2026-12-19T23:36:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9f1e9dbbe3865494",
+   "impact": 3,
+   "line": "Domestic fuel prices decreased while global Brent crude headed for a weekly increase.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaTRRTV9HT2dLck43YVhPd3BpV0tmYUlaaHQxNHJ4WGlCbkN1cHBYMGR6WGVES3hkTjN3VUs3ZUZtak1zaTJINnBLTDRxOXM4dnkyM0duZnllMHdKQnJhdi1kY1Y5Ym1keEIwbVM1TDVoLTM2SXNGb2NRd2t2dGRrNnJuM3JkV3hSOC16cXBmT2h2eUxnN09obnBkd09vMm1WMDhLcGhSVmt6TnlucE1UR3dYUWxmejhwQm1td29xWjhIcHVlaDU1b0p3?oc=5",
+   "norm": "fuel prices on december 20th domestic gasoline and diesel prices decrease simultaneously brent crude heads towards a more than 6 increase this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Domestic fuel prices decreased while global crude oil headed for a weekly increase.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Fuel prices on December 20th: Domestic gasoline and diesel prices decrease simultaneously, Brent crude heads towards a more than 6% increase this week. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T00:51:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7420f02db0097d02",
+   "impact": 5,
+   "line": "Donald Trump is trying to remove a Federal Reserve governor, testing the limits of central bank independence.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmVCRk54bGtsMW5yY2pMRzlGdDBrTEp2dEJzVUswVDN4cGpDcWFTVzRQQVFEVWpPR2pRNTFieHFDS2lOMEkxTHhGM3QzTFRDa1A3djJuT19UQkxjOUxpZmNzRWJXZUhmZWlmU2NUYnBWeGoyRkZ6VzRoeExfSmlzcGJoZHp5ZDVicUx1VU9ma1Njc2M?oc=5",
+   "norm": "trump s push to oust federal reserve governor tests judicial limits on independence",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Azat TV"
+   ],
+   "title": "Trump’s Push to Oust Federal Reserve Governor Tests Judicial Limits on Independence - Azat TV",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-20T00:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11174,20 +11178,6 @@
   }
  ],
  "seen": [
-  "e143a8a58f5a3041",
-  "53835aeb3b15196e",
-  "b4f0b7da16f1fea0",
-  "a39ff9e5ecb44c96",
-  "03974ce16e441419",
-  "049fc052604b4d96",
-  "353dd12013ed1a53",
-  "db5ebe564a0c4f99",
-  "28a79176c3c87e61",
-  "3c80f9ac7d65cb72",
-  "1581a34671224ae3",
-  "21a6b7a2c78dc2d4",
-  "8ba148feb8c4a586",
-  "158cc10144162549",
   "c7de76f9560d0732",
   "680beefe098b07b3",
   "20b2fbf732a65132",
@@ -15173,6 +15163,20 @@
   "e8b021c97b537982",
   "db055ee4556b793e",
   "d94a969a2af22a64",
-  "42a42e527f823292"
+  "42a42e527f823292",
+  "f95406a136d3b3cb",
+  "4ae3a63f3c238be0",
+  "e0a04d529a123c07",
+  "b82f8767c7a556ce",
+  "85fec5470d6b2aab",
+  "a9f371738cc2312c",
+  "fbd0073eddafd790",
+  "4d6fe78a12567f05",
+  "de1b8f4f7620bcd7",
+  "370bab52ffa4cf50",
+  "308aa6a61358929a",
+  "6a249f3fffb1455c",
+  "9f1e9dbbe3865494",
+  "7420f02db0097d02"
  ]
 }
