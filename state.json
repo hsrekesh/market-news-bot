@@ -29,55 +29,29 @@
    "ts": "2026-12-20T16:46:02.487215+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade barriers and taxes directly support the profit margins of metal exporters selling to Europe."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmFwY0tCUk5qYU9MV1JzZHpzZ0F2TWllQ2g0YWZ5bEdSb3FJR0l5V0c2NXhzY2JRZXJ1N05HemVlcnE3UnF2UUtwelB1d1BrSnMyX1p2WUVJS1djRUJJNk9XZFF3R0FHSUQ5dWhsWjl6c3hsaDlBU3FESVZxVDhTS1YzRHk5b3Y0eXM5YVZBakhtTEhYNnc4X1hVSF9oTWJlb3FsVVNPaU1CM3lPWS1ZSzdkTFYzdXAyQ2NfU044UjM4ZDZ0blIyZG5tY2c?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "India's monetary policy is facing a difficult choice between managing inflation and protecting the currency.",
+   "ts": "2026-12-20T17:01:20.359650+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets care because a conflict in policy goals can create uncertainty around future interest rates and currency values. This directly affects borrowing costs and investment flows in the country."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnZJcFF4VmpRWWUyM18wdG16Q2tsV3VWRnFqb250cEphRlpXXzdiNFZwald4aGJ0aFRJcXRTeFdoOXNtanM2N3J2ZGFkODBxQVRwb1FSSTQ3YlM5TjZuQ0hJUC1TWTdRWEU3ZXZqbzBfLTc2RHZtVUN1dlQyLXZVUmkwaVZ0ejdqM2JyRUoyWHZWRjVITGlTZjNZeW9rSElBTVlxcm9OOVozTFVJWkQw?oc=5",
+   "sec": "Realty, Banks",
+   "src": "UNCONFIRMED - single source (PropNewsTime)",
+   "title": "The Reserve Bank of India raised interest rates, making it harder for people to buy homes.",
+   "ts": "2026-12-20T17:01:20.359650+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates increase borrowing costs for everyone and can slow down the real estate sector and bank loan growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0f678b536e325f30",
-   "impact": 5,
-   "line": "Gold buyers in India and globally are on alert ahead of the US Federal Reserve's interest rate decision.",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80cEkzT0YzWFA0X19fQXgxQWFhT0ktUnJRRlpldGtSNDlJSVVrMy02aXg0ZzNTNWlnUkNWdF9tZXpIa2hlamVOQ2VtYkV4S2ZxeFZ4UEExd2ZvZFg2MnpDZHpZN2JKZEZUclpLdHNGc08?oc=5",
-   "norm": "will gold prices rise or fall us federal reserve s interest rate decision puts gold buyers on alert",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
-   "topic": "US interest rates",
-   "ts": "2026-12-17T13:29:56+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9da7a97197624f2f",
-   "impact": 5,
-   "line": "A report forecasts a crude oil supply surplus for the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUZBUkJUNDlKdGVyTTEtaVpCeGM0QnNMYWQ3bEJWMGFDSllOeVFjbEN1VFJIVklCTm9ZQWRwdkNfTlY4emU0Y2VyU1hWMnJSbmFMYXdnMnJuTWVuaHhGM29yXzRycl8tRW80OUV4REVhQ0ZyajZIeWNNOHF5SXlMUVZodHRFRmVkdXpBVE5MU08yOER6QzZraFdMOERva0U?oc=5",
-   "norm": "crude oil price forecast 2027 supply surplus wti",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Forecasted supply surplus impacts crude oil pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.equiti.com"
-   ],
-   "title": "Crude Oil Price Forecast: 2027 Supply Surplus & WTI - www.equiti.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T15:21:43+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10578,15 +10552,67 @@
    "ts": "2026-12-20T11:10:03+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "6981bee194b941d5",
+   "impact": 5,
+   "line": "India's monetary policy is facing a difficult choice between managing inflation and protecting the currency.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZfVGw4aFhGSkhSS1VabzRmTmFwY0tCUk5qYU9MV1JzZHpzZ0F2TWllQ2g0YWZ5bEdSb3FJR0l5V0c2NXhzY2JRZXJ1N05HemVlcnE3UnF2UUtwelB1d1BrSnMyX1p2WUVJS1djRUJJNk9XZFF3R0FHSUQ5dWhsWjl6c3hsaDlBU3FESVZxVDhTS1YzRHk5b3Y0eXM5YVZBakhtTEhYNnc4X1hVSF9oTWJlb3FsVVNPaU1CM3lPWS1ZSzdkTFYzdXAyQ2NfU044UjM4ZDZ0blIyZG5tY2c?oc=5",
+   "norm": "india s monetary policy faces conflict between inflation and currency goals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Uncertainty in monetary policy goals affects lending rates and borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "India's monetary policy faces conflict between inflation and currency goals - Business Standard",
+   "topic": "RBI policy conflict",
+   "ts": "2026-12-20T16:37:08+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2e0e70a7d183cd8c",
+   "impact": 6,
+   "line": "The Reserve Bank of India raised interest rates, making it harder for people to buy homes.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnZJcFF4VmpRWWUyM18wdG16Q2tsV3VWRnFqb250cEphRlpXXzdiNFZwald4aGJ0aFRJcXRTeFdoOXNtanM2N3J2ZGFkODBxQVRwb1FSSTQ3YlM5TjZuQ0hJUC1TWTdRWEU3ZXZqbzBfLTc2RHZtVUN1dlQyLXZVUmkwaVZ0ejdqM2JyRUoyWHZWRjVITGlTZjNZeW9rSElBTVlxcm9OOVozTFVJWkQw?oc=5",
+   "norm": "rbi rate hike raises affordability concerns for homebuyers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates reduce home affordability, lowering property demand.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Loans become more expensive, which can slow down new borrowing.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "PropNewsTime"
+   ],
+   "title": "RBI rate hike raises affordability concerns for homebuyers - PropNewsTime",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T16:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11190,14 +11216,6 @@
   }
  ],
  "seen": [
-  "348134c1781d59d5",
-  "fe00ba5acba50b00",
-  "aa824d9b40a12312",
-  "5ce92cff8e1e56a5",
-  "c9c9f0a3d4d94c6c",
-  "a1b9f403ad8fd5e1",
-  "c6b4ad00685df111",
-  "cac8afaabc5bf990",
   "d0f283cd16204fd3",
   "932e415425f7902e",
   "87a6b756872d3c1d",
@@ -15189,6 +15207,14 @@
   "78d739d95cb7c289",
   "d0d2365a1c6ed8d2",
   "9640ab277bba7c2d",
-  "5e7bc6e6f2bbe7da"
+  "5e7bc6e6f2bbe7da",
+  "e0dbb2bca5a2a6ed",
+  "5a5e1a7e578abb38",
+  "1e657b825c0fa26e",
+  "230fbfe5f12b82a4",
+  "1bf8e3eabe66e111",
+  "ff1dfd38bc8f91cf",
+  "6981bee194b941d5",
+  "2e0e70a7d183cd8c"
  ]
 }
