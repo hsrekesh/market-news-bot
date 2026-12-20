@@ -39,29 +39,19 @@
    "ts": "2026-12-20T04:01:18.750276+00:00",
    "verdict": "positive",
    "why": "Oil prices influence inflation, manufacturing costs, and import bills, which ultimately affect the entire economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0ZVZMT2haWTNhRGU2azBsUjJDdnpTaGhiM2FVY3V0MzhsdG1YX1dseUJrclFUY0gxVHNDb196V2NDdlBJcEF3RkQ3TEc1UW40dmd3bUdnNHg3cTdxNTBvZzNNcGxZakxqdmZEM056NUlIZw?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "An explanation of how RBI repo rate changes affect home loans and monthly installments.",
+   "ts": "2026-12-20T04:15:46.091456+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets and borrowers closely track central bank lending rates because they dictate the cost of money and impact consumer spending. Changes in these rates can slow down or speed up economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "0ba6c579a24ec3ff",
-   "impact": 5,
-   "line": "Gold prices dropped below one lakh rupees, with markets watching the US central bank's interest rate decision.",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12b09TbjZYdE4ySlRHdG5LeVE2QW5nOFNST21Hdk0wTkhldkE4UE0ySE5IR3pxOUM3Q09aZjZGYnFPRTZGM3NETUM4RlVaXzdhcm16dVA1VmJURkxKY2VDUmJDcWJFODV2RlJWUURINm15V0E?oc=5",
-   "norm": "gold prices fall below 1 lakh will us fed interest rate decision trigger a further decline",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai",
-   "topic": "Gold price fall",
-   "ts": "2026-12-17T01:48:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10553,6 +10543,37 @@
    "ts": "2026-12-20T03:37:57+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "80098d3522de1d7d",
+   "impact": 5,
+   "line": "An explanation of how RBI repo rate changes affect home loans and monthly installments.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0ZVZMT2haWTNhRGU2azBsUjJDdnpTaGhiM2FVY3V0MzhsdG1YX1dseUJrclFUY0gxVHNDb196V2NDdlBJcEF3RkQ3TEc1UW40dmd3bUdnNHg3cTdxNTBvZzNNcGxZakxqdmZEM056NUlIZw?oc=5",
+   "norm": "what is repo rate how rbi interest rate changes affect home loans and emis",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in central bank lending rates affect lending margins and loan demand for banks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Housing demand fluctuates depending on whether home loan EMIs become cheaper or costlier.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "What Is Repo Rate? How RBI Interest Rate Changes Affect Home Loans and EMIs - LiveChennai",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T01:52:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11114,22 +11135,6 @@
   }
  ],
  "seen": [
-  "c9178ecfd15dde3e",
-  "8e71ce7713707f0e",
-  "28d9106db6b07129",
-  "7f2f098c0f764dd1",
-  "0eb4037469639054",
-  "5136621e9f746d00",
-  "7e9567686ef3a87f",
-  "7022219eb0b67682",
-  "32c61f94b5d7f09d",
-  "c42390d6439a7b13",
-  "33f5bfaa3a682849",
-  "34a116907dba2cdf",
-  "76e0d8c65fdc6570",
-  "aa6e124f09f7a6d5",
-  "d4479df7ca224a12",
-  "b84e0f2bc29cea2a",
   "04b8d5a843db38f5",
   "57516e0987df6e2f",
   "31747d16a84dcc7b",
@@ -15113,6 +15118,22 @@
   "622ac3ef9f592053",
   "5806004b9cfcb8e3",
   "cb8bf62c4afffb52",
-  "028fa5f864943ff1"
+  "028fa5f864943ff1",
+  "b85949a395e82b2f",
+  "7e42a642dd4ba935",
+  "cac86290b825d90f",
+  "56a77e127f89d087",
+  "da0548a087d45f4e",
+  "0494caf9b6a06b8e",
+  "dcaa54fa28743d5a",
+  "3b9c3dcb94130134",
+  "3dd20b9a1e490b42",
+  "c2d6e2053ef4d049",
+  "3fc9f66a44323ae5",
+  "ec1777f47719be97",
+  "bce0f4601be486b8",
+  "adbd878d052f7502",
+  "80098d3522de1d7d",
+  "85fdc4a35354af19"
  ]
 }
