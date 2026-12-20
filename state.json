@@ -9,36 +9,19 @@
    "ts": "2026-12-20T15:45:51.254127+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in US interest rates shift global money flows and immediately alter precious metal prices worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelRxZG5QdnAydUlCOHFJa3NUSXFHblpXV1Fac2R0MHdJdEpFR3NPV2JnT0FDbkVobnlVVTFfVGhjTVhnOHhPWDRPc3VPRFdNYk53QUxYSTlSMVBEanp5dDdHY2E3ZEZneHFMcTNDdkVBZWtYRElLc241VGpEMkViY09PWkJDWW10cXZGelhTNzc2eWZwMU9wWDhteF9Oa1dxcE1MRlhaTXdwZXdHakV0VDJTMXZLSHM?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (StratNews Global)",
+   "title": "A former US trade official mentions tariff relief for India and protection of sensitive sectors.",
+   "ts": "2026-12-20T16:01:22.510445+00:00",
+   "verdict": "positive",
+   "why": "Markets care about trade relations because changes in tariffs can affect the profits of companies that export goods."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "258f7a2c8b4ef17a",
-   "impact": 5,
-   "line": "A US central bank official stated that more interest rate increases will likely be needed in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
-   "norm": "fed s hammack says a few more rate hikes needed in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten liquidity and increase borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Bloomberg.com",
-    "Forextraders.com"
-   ],
-   "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027 - Bloomberg.com",
-   "topic": "US interest rates",
-   "ts": "2026-12-17T12:48:36+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10563,6 +10546,26 @@
    "ts": "2026-12-20T09:53:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "5d6708934224a407",
+   "impact": 5,
+   "line": "A former US trade official mentions tariff relief for India and protection of sensitive sectors.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelRxZG5QdnAydUlCOHFJa3NUSXFHblpXV1Fac2R0MHdJdEpFR3NPV2JnT0FDbkVobnlVVTFfVGhjTVhnOHhPWDRPc3VPRFdNYk53QUxYSTlSMVBEanp5dDdHY2E3ZEZneHFMcTNDdkVBZWtYRElLc241VGpEMkViY09PWkJDWW10cXZGelhTNzc2eWZwMU9wWDhteF9Oa1dxcE1MRlhaTXdwZXdHakV0VDJTMXZLSHM?oc=5",
+   "norm": "tariff relief for india sensitive sectors protected mark linscott ex ustr",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "StratNews Global"
+   ],
+   "title": "Tariff Relief For India, Sensitive Sectors Protected: Mark Linscott, Ex-USTR - StratNews Global",
+   "topic": "US India Tariffs",
+   "ts": "2026-12-20T15:44:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11165,11 +11168,6 @@
   }
  ],
  "seen": [
-  "3a84913b7153aeb6",
-  "386836f06d698347",
-  "9ad2dc21b4877715",
-  "b12f16296d0b0567",
-  "38b6088c16a40068",
   "9879a89a07351100",
   "a5420f1b0459e256",
   "7d099ff50d895efa",
@@ -15164,6 +15162,11 @@
   "ccac1cf6a3a6d1dc",
   "99a89f3a5b2d0874",
   "8379cbde76928474",
-  "1278b1ffc1affc21"
+  "1278b1ffc1affc21",
+  "32e21ff8deee3d98",
+  "ba78899c7587b3a2",
+  "b0727f0f70c3117e",
+  "ddc0362e3e721c80",
+  "5d6708934224a407"
  ]
 }
