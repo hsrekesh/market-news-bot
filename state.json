@@ -19,55 +19,29 @@
    "ts": "2026-12-20T09:31:11.009804+00:00",
    "verdict": "mixed",
    "why": "Markets care about global cues like crude oil and US data because they dictate whether foreign investors pull money out or put money into Indian shares."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG9sQkw5LVR6N3dnX1VvbFl6VzM1RVUycHp2VEtyS3JhM21xTWRKUHRzUTZoa2lfbnNsWDE0MF9UeWVnOU00d0N5Y0JLNlROMUFhc090NG1zWjJjalR4Zko5OWRic28ybnA1b1dvb25ITExZNGhuZFZwck9aX1U1VnZMcW1iZi1wNnlVMlZoekFpOEtacFE3NlZINmFmQTd4RXV5bmtvYmtnQ2I1bGIxN0VMY2VzQk02ODdVemxsMHBjcHo1X3hiVnhR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Exchange Rates UK)",
+   "title": "Financial firm Goldman released oil price forecasts for the year 2027.",
+   "ts": "2026-12-20T10:31:08.174976+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil benchmarks dictate global energy costs, which directly influence inflation and import bills for countries like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (ABC News - Breaking News, Latest News and Videos)",
+   "title": "The US central bank has raised interest rates for the first time since 2023.",
+   "ts": "2026-12-20T10:31:08.174976+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a change in US interest rates alters global money flows and impacts commodity prices like gold worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "682b83a1aa92fc88",
-   "impact": 6,
-   "line": "India and the European Union are expected to lower import taxes under a trade deal by mid-2027.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQW5zbnFickNzZjczNGxIU1puNUcxel9EQmdHOTktODNjajQ3cmVmNXlkWFB4MzRkVjFYbGFTQURXbkdIbF96WkRYTV9QY3VLMkpnZWo0ZC1zSXpaME9VWC15UzBQNlJTWmd3Qy0yb0lHaTZXTjdjX244RFVjVUdxcU9kc255TTV5WlZfcEo2U0pYZ2tfUmJsNVRUbm9jdkxZUk9jM1M0UExYRmRIN181aHU2Ym1yeEs2NWttT1BtOU9WdGJoOERuWGFWd9IB0AFBVV95cUxOZlhrOGhPMkhKak1LVF9nZWVSd3JGck5FRUVURGVManh1Vy1FQWtQUVp0QWUyMUZwZGoxS2RkbEU5ZjVlTUZJT2g5ZU5tUUVrSkFMRTVIODBIZlJkYjNzcDROdEJ2V1V3Z3c1YVNLX3NseV81Yy1CVjBfSWFvQWJlN0JsVk44YnBobkZHTXFuamZZTVhjZWZEaDBiYW4zVzJpZ1p4VXJ2Q29KdEdyTUNFc0ZiOURWZ0dNcXVUQVJoUE9jVUhrY0pGb0pESkpScHAz?oc=5",
-   "norm": "india eu fta tariff cuts likely by mid 2027 industry body sees 75 billion export boost 20 lakh new jobs",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "The Statesman"
-   ],
-   "title": "India-EU FTA tariff cuts likely by mid-2027; industry body sees $75 billion export boost, 20 lakh new jobs - The Statesman",
-   "topic": "India EU FTA",
-   "ts": "2026-12-17T04:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "84590b6178d1aa81",
-   "impact": 5,
-   "line": "Brent crude oil prices rose to $87.63 as prices rebounded.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3lOZ2pHelJ2SEdIQkppUkliRU5sa2JYUHgzYlZka2oyaDdubmRZbHFWRk00aDMzdFFaaUtuVmNrRGd5eUFDVlJmZDNMUkxkeV9sa3o4cHpnN1kxMDlLdHNLX1V3Ty1QTEc1UENvbWpQRUk3VFM1Rk5lMkROTFFJUTFZcnItaDJ0YVp3QndsMC0?oc=5",
-   "norm": "oil prices today brent crude rises to 87 63 as oil prices rebound",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Arbiterz"
-   ],
-   "title": "Oil Prices Today: Brent Crude Rises to $87.63 as Oil Prices Rebound - Arbiterz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T10:42:20+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10559,6 +10533,58 @@
    "ts": "2026-12-20T09:58:08+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0ebbc1e464ab7922",
+   "impact": 5,
+   "line": "Financial firm Goldman released oil price forecasts for the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG9sQkw5LVR6N3dnX1VvbFl6VzM1RVUycHp2VEtyS3JhM21xTWRKUHRzUTZoa2lfbnNsWDE0MF9UeWVnOU00d0N5Y0JLNlROMUFhc090NG1zWjJjalR4Zko5OWRic28ybnA1b1dvb25ITExZNGhuZFZwck9aX1U1VnZMcW1iZi1wNnlVMlZoekFpOEtacFE3NlZINmFmQTd4RXV5bmtvYmtnQ2I1bGIxN0VMY2VzQk02ODdVemxsMHBjcHo1X3hiVnhR?oc=5",
+   "norm": "brent and wti crude oil price forecast 7 oil price gap in 2027 goldman",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price forecasts affect energy companies and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Exchange Rates UK"
+   ],
+   "title": "Brent And WTI Crude Oil Price Forecast: $7 Oil Price Gap In 2027 - Goldman - Exchange Rates UK",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T10:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "276cab6f97b4ef7a",
+   "impact": 7,
+   "line": "The US central bank has raised interest rates for the first time since 2023.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+   "norm": "federal reserve raises interest rates for the 1st time since 2023 abc news",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten financial conditions and affect capital flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "ABC News - Breaking News, Latest News and Videos"
+   ],
+   "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-20T09:21:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11141,15 +11167,6 @@
   }
  ],
  "seen": [
-  "003ecbb2ec440520",
-  "0d81530e93aa5046",
-  "bb4f4abfbc7411ae",
-  "eebb88aee09e1455",
-  "0bc64c12555e1106",
-  "f78c6aff52785c7c",
-  "bc6e85d0a9e827e7",
-  "b0b995aa15bab10f",
-  "93d67af4c9e408a9",
   "d26a232e9c6ca703",
   "355bb331b5653d4c",
   "aac1ae601e3de52f",
@@ -15140,6 +15157,15 @@
   "2b92e33102d881f5",
   "3071b1ca07734e83",
   "c3317beb12848350",
-  "41ed650a9b537be7"
+  "41ed650a9b537be7",
+  "27100344f068d844",
+  "8e326158816eaaff",
+  "4e95721cdbceea44",
+  "5641c0239a9d54d6",
+  "6d9b77716b12a282",
+  "1e3168512fca544d",
+  "576be03861a1bea3",
+  "0ebbc1e464ab7922",
+  "276cab6f97b4ef7a"
  ]
 }
