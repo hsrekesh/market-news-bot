@@ -1,72 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f031a4e547b00123",
    "impact": 5,
-   "line": "An India-EU trade agreement is set to boost shrimp and textile exports despite tax hurdles.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUtJNVJMYmpFUTY5cmdtUEF2bjZBd3A2T2lvRzl1S01TdmllMk1pczFjbkhhYkI5ZWt5V084UnVZVDlqa3FpU1VpYU94UXc2VWNWYWRFSUtXSjdZMnFqSlVaVG5NdG9zMHBKMW1lVDI0SUdJWFNTUWFuemVIaVVEZHhjaS1JTnpiOS1VWHpDSW1QcjVkQU04X2ZWLVEzM2NqdW9wUXRkRlJfeUNBaENQR3pSV290T0VsdmFLZGdtUDhRSknSAcYBQVVfeXFMUE5HWlpqbkZtNG9JaktITUcxdXlDSGJSUXlYTzVMMXBvMlZxMV9fYTdrX04wRl9UbzNRejBSaXVmaGZ5Z2dQRE9tbVBGSHk1NkdpdDlWSVhMdnV0ampVXzlSaTRnSG9SM0hLVlNBcjFhNlpTLWhVYXFENVdIQnlWc21ROHZwNTZ5dDF4X21YVW13UEVOcWltazJHVnVFbTIxaHpUSFZtZGZJbzF4OGwxQnJHZnMzMXN1QVV1TUZUSi1UdFJMTmFR?oc=5",
-   "norm": "india eu fta set to boost shrimp and textile exports despite tariff hurdles",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "India-EU FTA set to boost shrimp and textile exports despite tariff hurdles - Rediff.com",
-   "topic": "India EU FTA",
-   "ts": "2026-12-17T08:50:05+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4b51444b51421e6a",
-   "impact": 6,
-   "line": "Indian stock markets dropped sharply as crude oil prices went up and the rupee lost value.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc1VYbVc2YUpyT25QRFNlTzhoYWFTcHVHS25qNVZlaXJ1c25NSjItUWtNMTBLTWdlSGc1MWdiTURGQ3RYMzgta3NBZnY4R3hqX0gxYUJHeXNzR3k5VzA4V0p2eTZBazkybmhmdU4xWHk2enJHNXJiMjg4ekFvaEMwNERadktsTzE3TUhSSHhvV2NBc2tWZ05Qd0MwTlppcHEtUWg5cnJ3R3l1U2hCZXlsYXl3eHJYbllNeFpLN2dLVGRqY0NjR1dyZVpzSmnSAdIBQVVfeXFMTlo4UWtudjNhdXF5Z0R1X3ZfdnR1OVhidndfYi1OVmhON19ZODlDendSRmg1Z0Y0Q0pmWkJmblAxX1RZNnVMSzZxMVFnMVJEUmxGdVhRRmRVU2sxbFd6SWFuYUc2RnZsSXpncnJFMHJ0VURINHJ6UTliTjlGbkxfeGt4Ymc2MndZaUN3aWlsZW4xN0VLRVhQM1hkMkJ4ZGlwSlN3Sm9hOHYyZFZVLVRJMzJzcUhjclI0OXBLLUR2ZEZFX0d0dHh5Tkh4RUh3bk9xWE9B?oc=5",
-   "norm": "sensex nifty plunge as crude rises and rupee falls see major gainers and laggards",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "News9live"
-   ],
-   "title": "Sensex, Nifty plunge as crude rises and rupee falls: See major gainers and laggards - News9live",
-   "topic": "Crude Rupee Pressure",
-   "ts": "2026-12-17T03:53:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d2012e27d6741eb9",
-   "impact": 6,
-   "line": "Brent crude oil prices rose by 2.16 percent to 88.04 following attacks on oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjFrYnNpMzFRWXFwTlZwOEpaamtvR3NKSTFWR1NJZ29vdm8yN3dyZ3NQdHdhdUxXM0MtZktvWlBIN3pCLVdTOGRaakxERVZCLTZiNXJUU0tvSzlWdGtVcl9RUFpqUXExLWVNZ2hFYnVoOXdzYnUyMkhiaTFONk9WeUxKWU9zMFQ1NXZRTjZqdjFFWnBSME11b1pia3ZHcFU2VDdPVzVMdGJTTkpYLWFB?oc=5",
-   "norm": "brent crude rises 2 16 to 88 04 on tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "UCapital"
-   ],
-   "title": "Brent crude rises 2.16% to 88.04 on tanker attacks - UCapital",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T09:44:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRldNcFdEcGxzQXRMQjd3TjhzQ2t2Rl8tSTRfR0k3V3JKZ0g4OXFueW9vekJlTmpKM1ZBUW1sYllmNGVyU3pIejhZTkhFV2lmSW1kajhFcnhuVDgyaE5fUnJtNlVBSi13aTBQY1FmZTlhM28zWDBkT1NWdlNTaGZERF8yUnludnd6LUdzd1dzd3FaNFZEaWVsVThSUC1LUzViSE0yNkN1TmhmTDh0V3I5bllhWkg1cE5lb1ZYSUNOTGI0SnZfcmxDUGtvcl82Rm12TVJWSk1TNnQ5ZnNHdnlHUFI5MzjSAeoBQVVfeXFMTmFhYm15c3ExeE8wbWlud1FfREZTMHVQdFV3UTgxOWhXT3RMZEJhMkoyU0treUlDVXNyQ1ZWcnFNQ1ltYk1TX1pnSTBTb2JucFdsN3FOT3lSdzR2SGxGd2dSZVJTWmo5QVdSckZ1dERGY2lVNGxaSFVzX0ZnY3RDVDFzR0RiWmlxTzhIaWhWQXNNZnpPdDd0NkpSNGZOSEZCZWp2andiTEE4UmRnU0d5U2NBT1JSUWdJQzE0ZVVUbDlhUnNWRDlCUXFrSEFlVUw0RnBQSHY2TGdQTTNSd05WamJ4d0tDWmE2MU5B?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Upcoming reports on oil prices, foreign investor trades, US economic growth, and inflation are expected to guide the markets this week.",
+   "ts": "2026-12-20T09:15:48.874330+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about these indicators because they dictate the flow of foreign money and affect domestic input costs like fuel. These factors collectively influence the overall direction of stock indices."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9241,7 +9186,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "tennews.in"
+    "tennews.in",
+    "IBTimes India"
    ],
    "title": "Banks should ensure uniformity in schemes’ implementation: RBI Governor (Lead) - tennews.in",
    "topic": "RBI banking uniformity",
@@ -10536,6 +10482,84 @@
    "ts": "2026-12-20T08:50:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "28dad97b7b19b984",
+   "impact": 4,
+   "line": "The National Stock Exchange is launching dated Brent Crude oil futures with S&P Global.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVFKejNpQm9QblN2OWNnSkpLVEpneURDM0dWb3d0VU5Ta3VfRjUzUXlvNG8ydm5HaUJmX05GdERRQVNNVlp1aHJVdnFTVkhCR3psSUVIcENQdy11UUVSWlBRNHRfVk9zUzVobkItX2JtRGxnd2huTEdyRWFQZ0twckxaTEFKUkZIem1kTWV5ZmVVZ25MZ0ZxM1JaaDBBaEtDS0RJ?oc=5",
+   "norm": "nse to launch dated brent crude oil futures in collaboration with s p global",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New crude futures contracts offer better risk management tools for energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "DD News"
+   ],
+   "title": "NSE to launch dated Brent Crude oil futures in collaboration with S&P Global - DD News",
+   "topic": "Brent crude futures",
+   "ts": "2026-12-20T04:11:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "48205f64795267c2",
+   "impact": 5,
+   "line": "Upcoming reports on oil prices, foreign investor trades, US economic growth, and inflation are expected to guide the markets this week.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRldNcFdEcGxzQXRMQjd3TjhzQ2t2Rl8tSTRfR0k3V3JKZ0g4OXFueW9vekJlTmpKM1ZBUW1sYllmNGVyU3pIejhZTkhFV2lmSW1kajhFcnhuVDgyaE5fUnJtNlVBSi13aTBQY1FmZTlhM28zWDBkT1NWdlNTaGZERF8yUnludnd6LUdzd1dzd3FaNFZEaWVsVThSUC1LUzViSE0yNkN1TmhmTDh0V3I5bllhWkg1cE5lb1ZYSUNOTGI0SnZfcmxDUGtvcl82Rm12TVJWSk1TNnQ5ZnNHdnlHUFI5MzjSAeoBQVVfeXFMTmFhYm15c3ExeE8wbWlud1FfREZTMHVQdFV3UTgxOWhXT3RMZEJhMkoyU0treUlDVXNyQ1ZWcnFNQ1ltYk1TX1pnSTBTb2JucFdsN3FOT3lSdzR2SGxGd2dSZVJTWmo5QVdSckZ1dERGY2lVNGxaSFVzX0ZnY3RDVDFzR0RiWmlxTzhIaWhWQXNNZnpPdDd0NkpSNGZOSEZCZWp2andiTEE4UmRnU0d5U2NBT1JSUWdJQzE0ZVVUbDlhUnNWRDlCUXFrSEFlVUw0RnBQSHY2TGdQTTNSd05WamJ4d0tDWmE2MU5B?oc=5",
+   "norm": "oil fii trading us gdp inflation data likely to drive market this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy sector companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week - Business Standard",
+   "topic": "market driving factors",
+   "ts": "2026-12-20T09:06:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "42b2c86d67d9a420",
+   "impact": 3,
+   "line": "Upcoming market drivers next week include oil prices, foreign investors, US GDP, and inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1hkcHpSVnB3WmdmWUdhUWF2UF9fYWlBclMzNjNCMW8xS1p3SEFILU95OTBSM2laME5hQ1JQM1VtWHNzbFZWQnNwSkhpQ3lKbU5aMzcxR1FWTnJGYmtnV3ZQTGh2NFpHdXpkbG1TUmk2RnRwdk5IWU8tNU83dFZLLUtFOW9WSjBSNC1UeTl5c3ZidG55UlFZbjVZMU9KRC1qYkVpMtIBqgFBVV95cUxQZWREaHVIbDlpZ2hJbWdHdHZQelk1em5LbGdsemFWV2tfWkZtRDlTLUplbFE5ajRCbUhUVzc2MlFwYlJUZ2tLcEdjSFVibDRTa0pTVkZsaWFxdjdLdXdsTXJNamswRmhNdkJBd2JRNXAtTXYyU1U5aEtyNVVTQnZ4N1oyYkJuVElWVF80TGp3U00zellOa0t1Q2taOFlsc3NRMnRYY0RSQnA5Zw?oc=5",
+   "norm": "market drivers next week oil fiis us gdp inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Market Drivers Next Week: Oil, FIIs, US GDP & Inflation - Rediff Money",
+   "topic": "Upcoming Market Triggers",
+   "ts": "2026-12-20T09:00:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11113,19 +11137,6 @@
   }
  ],
  "seen": [
-  "6a430d4c5ff4af3b",
-  "512e845720201b27",
-  "4aafb401df0ebe5a",
-  "78ca85a9cb4a284b",
-  "22e5f5cf7c61a77a",
-  "aa11734a3477333b",
-  "b9a7e022e41b9822",
-  "81cbaa897694249e",
-  "dac0ebda98bc6516",
-  "7202fa3432c2aed6",
-  "d7da5f42e57c18f7",
-  "8b797edd463aa427",
-  "c30fe1cf39c4b9a5",
   "ad7523e7ca3edc86",
   "62f6f7511b93c4ac",
   "831ecac87b0842c8",
@@ -15112,6 +15123,19 @@
   "c8a0e5515c6dcc36",
   "56907242cde17844",
   "f8987f5a94ec544d",
-  "e2f513cb25004416"
+  "e2f513cb25004416",
+  "739ebc16f969075a",
+  "e9dc05f0e8dbc845",
+  "53d5d18340609765",
+  "60bf2c4ff4c230c7",
+  "d81dd43f3e596b05",
+  "fcb2b770cb4d9481",
+  "5681d7f844f36ead",
+  "0a3c6ecbac26e2c9",
+  "28dad97b7b19b984",
+  "48205f64795267c2",
+  "42b2c86d67d9a420",
+  "c5ae765d0dcbb429",
+  "bd9a13189f20f40d"
  ]
 }
