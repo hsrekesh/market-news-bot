@@ -79,35 +79,19 @@
    "ts": "2026-12-20T13:31:08.333798+00:00",
    "verdict": "mixed",
    "why": "Markets closely watch these indicators because foreign money flows and global economic health directly sway share prices and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWU1mb2RuUzdVRV81T2J1UnFkcUNwVlpVT1Y2YzJma2RueGZxbHowQmJJSWg2a2ItWC1IUUpxUEMzNW5xS0RiWlZGMklDVUotczE2RmFrUUZIRE1PMDRuTVI5eHlRRkZNQlY3TFM3cXYzM3FleGk5cW1ZbF9NbHFEbmlfTEt6R0lmOU5hYmlscGpzYW9oUkRIT290MjVidzc1?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Global oil prices rose by over three percent due to worries about a long disruption in the Strait of Hormuz.",
+   "ts": "2026-12-20T14:45:48.539074+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so higher global crude prices increase import bills and threaten domestic inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "62ef89c0506ab192",
-   "impact": 5,
-   "line": "The India-EU trade deal covers huge trade, but carbon costs might wipe out tax savings.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaFFjNjhRcTBYZGtnQ0xFcFR4cnVpa1FIVkNlMG1hQV9oRF9rOFBncFFoOF9Bb0kyNF9CR0ozMVpKV1FLcjlmeGVTT0tlckN1cGZmUF9MamUyU1VEUnZ4NVZMa29UanpVQi1YanBtLUNZS0ZRRDZ4Vms3WlpVUVg1Wk9wTFJySHF6b3NXbGdvSUVQamdELU5zNGctUmVOeWlNaEFQOVlhcXcyOGRiSkp5bVVJdU9uVi1jZVBxS1RMQmc2dTBtYXFaQzF0VWNzQWpl0gHeAUFVX3lxTE1EOVlyeEVvcWhLbkpHanRURF8wV1Zyck1CVWhTazFUYURFZnZnR3hUeWh5bXNNYVZJNzFseEpBSVgzR2ljdGg0MTZrVFktVElKclpTRHpjb09jMy1NaG1ldzZDdXFBZ201XzlJdEJvcnI3MHhaNkVjQ0RLVXRLOVRoQmJOcDVJcW5sNExqZjdiTjBvdWJEUEdaZHZQd2RUeWxWWWlJeWVCOVBrN1VxdXlQSGhmaVJsTUVNbnBLRHYwZHYyVW53MmJSSTlRVkZNVWxlaGFwWlYycTRBTkxndw?oc=5",
-   "norm": "india eu fta covers 180 billion in annual trade but carbon costs could erode tariff gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Carbon costs heavily impact heavy industries like metals exporting to Europe.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Down To Earth"
-   ],
-   "title": "India-EU FTA covers €180 billion in annual trade, but carbon costs could erode tariff gains - Down To Earth",
-   "topic": "India-EU Trade Pact",
-   "ts": "2026-12-17T11:32:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10398,7 +10382,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Firstpost"
+    "Firstpost",
+    "ABP Live English"
    ],
    "title": "Crude oil prices likely to remain volatile amid West Asia tensions, Hormuz risks - Firstpost",
    "topic": "Crude oil supply",
@@ -10638,6 +10623,32 @@
    "ts": "2026-12-20T12:55:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d18480568e2cecad",
+   "impact": 5,
+   "line": "Global oil prices rose by over three percent due to worries about a long disruption in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWU1mb2RuUzdVRV81T2J1UnFkcUNwVlpVT1Y2YzJma2RueGZxbHowQmJJSWg2a2ItWC1IUUpxUEMzNW5xS0RiWlZGMklDVUotczE2RmFrUUZIRE1PMDRuTVI5eHlRRkZNQlY3TFM3cXYzM3FleGk5cW1ZbF9NbHFEbmlfTEt6R0lmOU5hYmlscGpzYW9oUkRIT290MjVidzc1?oc=5",
+   "norm": "oil prices up over 3 over concerns about prolonged hormuz disruption",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift sentiment for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Up Over 3% Over Concerns About Prolonged Hormuz Disruption - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T09:15:48+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11236,14 +11247,6 @@
   }
  ],
  "seen": [
-  "59fe4c5d72b16e47",
-  "997fa519efbf57cc",
-  "cb252157da65801f",
-  "25a798bafb817983",
-  "59d144916701e8cf",
-  "377c3e1af4e0a453",
-  "8d452e05f50427f4",
-  "093cd0fa75b2fa0a",
   "6e5de93f3368fdf7",
   "353a0c136c9eb3aa",
   "cfdd0d8a453815dc",
@@ -15235,6 +15238,14 @@
   "24134445164c4391",
   "d3d1079049204d56",
   "c05d8f98ebe1e044",
-  "63facb7ef87281b6"
+  "63facb7ef87281b6",
+  "24ec09fa8280b301",
+  "7d60729fa0789475",
+  "dd68e5872e8b965e",
+  "ce26565773678d79",
+  "58f65b3e23f60f50",
+  "ea10ad9d3ddbf831",
+  "c088de02ff37a30b",
+  "d18480568e2cecad"
  ]
 }
