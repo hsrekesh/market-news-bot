@@ -24,32 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "aa853cbd8d805e46",
-   "impact": 7,
-   "line": "Brent crude oil prices rose to $88.83 after attacks on oil tankers near Fujairah and Basra.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXZnRlkzMUJPX2hzSUdaM0RYYzRFc292cUoyLXBxLUdZQno3V1g5YmhRbnk0TG1vX2hqZDA1NVc2RDRIWDc4YXlTa21xTlBuY1d4WDdrVzl5VkhKTUtQcmpMZUY1MEVSRXk5OE1jOXdLUXNOc3RvTS0wTG9jV3dqMEMyb3A3cUVsMUVjRDdqaXBhWEo2QTR3OC1MNWxicHBmYjNqSHF3cGd5V3M?oc=5",
-   "norm": "oil price today brent 88 83 after tanker attacks near fujairah and basra",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FinanceFeeds"
-   ],
-   "title": "Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra - FinanceFeeds",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T13:26:57+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "179376b531c3c534",
    "impact": 4,
@@ -10566,6 +10540,32 @@
    "ts": "2026-12-20T15:44:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0df706e45be0b92b",
+   "impact": 3,
+   "line": "Global oil benchmarks WTI and Brent moved in different directions as tanker attacks met steady exports.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2Z3eGlERm8xZVJfbDdzMWJ3OXpmd3ROdzYxRHFSdUpaVEl0a2ZEWDBRQVpndjZpbE83WmktTXZHeThXZEV0ZFBkakVCbmREQVZHenJtd0RTZkRsMmtIbW1JUlhVX2ZEeVc3ZzkySTlmektQNlUzRXdNOVg5YmF3MXVBWll0X2p6MUVUUkNIYk1TTnotalNUTHhldTN0ZWJWZ2k3bWF2SHVmcnd5bGF2OG42VDlTS1ZobWVJ?oc=5",
+   "norm": "oil news wti and brent diverge as tanker attacks meet steady exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Diverging global oil benchmarks create mixed signals for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil News: WTI and Brent Diverge as Tanker Attacks Meet Steady Exports - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-20T16:06:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11168,13 +11168,6 @@
   }
  ],
  "seen": [
-  "9879a89a07351100",
-  "a5420f1b0459e256",
-  "7d099ff50d895efa",
-  "000131e41fb4b612",
-  "9351d9c6a073818a",
-  "c1c39b98fe123487",
-  "67d920f872a5d6fe",
   "1bebc40c746f33f1",
   "39e8ff6385774b49",
   "4dd0bb1f427e6345",
@@ -15167,6 +15160,13 @@
   "ba78899c7587b3a2",
   "b0727f0f70c3117e",
   "ddc0362e3e721c80",
-  "5d6708934224a407"
+  "5d6708934224a407",
+  "db948564e4e7ddb5",
+  "278d6fa7c06a10d5",
+  "5a25063753d380c2",
+  "3ba3922dc272ebc8",
+  "b749ebfbc77387c0",
+  "0df706e45be0b92b",
+  "1cd94ef52295937e"
  ]
 }
