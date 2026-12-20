@@ -4,32 +4,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "6f4f9d4940a898c3",
-   "impact": 3,
-   "line": "American crude oil stockpiles decreased by 0.5% during the week ending December 11.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1JmaTgwV0wzZ0NVN1ItWHpPMlRSVW9BYmVUc25nbzVpbVg5UjlnTjZuUnVLQlE3VW81M1pRbTZqYVp5X215LTNzcnR5SE1nUldUZC1zOXNvZ0tERm9vQmpxb2VkQWctY2hxZ042ak94Wk9TOXhLeG51S1dVTkZvVWpHX0x1R0lGTWVmYS1hbkxBZ2p0Vm1pMUJORnM?oc=5",
-   "norm": "us crude oil inventories down 0 5 in week ending dec 11",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US oil inventory levels influence global oil prices which affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "US crude oil inventories down 0.5% in week ending Dec. 11 - Anadolu Ajansı",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T08:38:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "bde81c99e83ebda6",
    "impact": 6,
    "line": "Brent crude oil prices rose to US$88.05 following attacks on oil tankers.",
@@ -10531,6 +10505,26 @@
    "ts": "2026-12-20T03:55:28+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "5bcefd5660c05d56",
+   "impact": 3,
+   "line": "An article discussed what the India-EU trade agreement means for German small and medium businesses.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbjdzQzdjNkVJZXdOMXpfVFIwMWRJWGpsRjFrbUVZUExJR1EyVThUanpfcUJMRVl3bGFORjhudWdmT293QTk0RjJCZl96X0tMUm5lRWc5TnhxRmNMWmNWdUI3dzZ4VWZhYjl1cm04NmRuZVNaNFpDQUduSjViU1NMMk5ZWnU1dDk4WFA1d1oxOVRYUE5ySmdpYzg4aXo0OGJzY25OMWljQ2RJb1VNWTJIMVBGZHNNVXNaVHhZYUc2RHNXc1JzRGQzSFY3dEVHSmJwNDVJOGtCb0dPMGhlOXdEQ0FzSjVLZkNPRmQ5MTBQb09uVEk?oc=5",
+   "norm": "beyond the tariff line what the india eu trade deal really means for germany s mittelstand",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "ET Edge Insights"
+   ],
+   "title": "Beyond the tariff line: What the India–EU Trade deal really means for Germany’s Mittelstand - ET Edge Insights",
+   "topic": "India-EU Trade deal",
+   "ts": "2026-12-20T04:30:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10538,7 +10532,7 @@
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T05:45:49.719098+00:00",
- "last_risk_check": "2026-12-20T05:01:20.095113+00:00",
+ "last_risk_check": "2026-12-20T06:01:21.690084+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10553,6 +10547,7 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "84019913be328232": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11093,19 +11088,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T05:01:20.095113+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T06:01:21.690084+00:00"
   }
  ],
  "seen": [
-  "e85256e2d66ddf67",
-  "776cae6e335ca8c7",
-  "7b5c64f2fbfe9f59",
-  "0bd217fa17a09982",
-  "3446601e847d8876",
-  "2066213d283a8126",
-  "ba9fb8f1f4d98804",
-  "4983204a0223dcb5",
-  "35cf200560a23443",
-  "c9801086ddf42ac7",
   "0f7f5ea5a51f480e",
   "b776034d9f74e86b",
   "2e2673aad90c74df",
@@ -15095,6 +15084,16 @@
   "fe544b2e745c147e",
   "536b86b5a5fdba25",
   "0cac3addee5ecad7",
-  "7436efd85f4c38fe"
+  "7436efd85f4c38fe",
+  "b02048d4ed684414",
+  "5e7221d7a9fc848d",
+  "f682e2e4f7a73e54",
+  "4ed99281ffc8a0e3",
+  "13f1235f02664eae",
+  "1bbb5d7822a75cd6",
+  "dfbba57b374c0af8",
+  "497e9856f64c23db",
+  "063e3dccef0c7b92",
+  "5bcefd5660c05d56"
  ]
 }
