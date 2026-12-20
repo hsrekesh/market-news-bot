@@ -39,35 +39,19 @@
    "ts": "2026-12-20T12:45:51.391469+00:00",
    "verdict": "mixed",
    "why": "Markets care because crude oil is a vital raw material that influences inflation, manufacturing costs, and the value of the rupee."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekt2T2lKU21tbkdpUXloTWp5VWNRRkhIZUstbFFRWU9tX1l4QVpDSUkyUTRzSk1SWTJ4UUxDWUN3T0xPbUlGWk16c1U1OF96Sk5VOV9qblVxX0dXeVptd05TQjNySEp2dmYtNUJsbm8zVWpBYURxOGFwc0pHYXYxLQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (alivenews.co.in)",
+   "title": "The Reserve Bank of India has signaled a delay in lowering interest rates because risks of rising prices remain.",
+   "ts": "2026-12-20T13:01:18.511114+00:00",
+   "verdict": "negative",
+   "why": "Markets care because delayed interest rate cuts mean the cost of borrowing stays high for companies and consumers, which can slow down business spending and stock values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "426b36fab7c300b1",
-   "impact": 5,
-   "line": "Global oil prices and bond yields rose, pushing South Korean government bond yields higher.",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQ3FxVjIwbDdLbnRCT0JyOU9wckQ4NThTa25lRTI3a09SUXgyQVE0MXdLdWRIZ3RrM2ZWRVNyTVlwMkoxSTQ4am40T3VsSlZOY3hEeUJJSzZSSGx0dVpMWWlR?oc=5",
-   "norm": "oil prices rise 2 and u s treasury yields climb south korean government bond yields also jump",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices rose by 2%.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "재경일보"
-   ],
-   "title": "Oil prices rise 2% and U.S. Treasury yields climb... South Korean government bond yields also jump - 재경일보",
-   "topic": "Oil and Bond Yields",
-   "ts": "2026-12-17T12:35:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10591,6 +10575,37 @@
    "ts": "2026-12-20T12:23:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "cc2857b563fda8a2",
+   "impact": 7,
+   "line": "The Reserve Bank of India has signaled a delay in lowering interest rates because risks of rising prices remain.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekt2T2lKU21tbkdpUXloTWp5VWNRRkhIZUstbFFRWU9tX1l4QVpDSUkyUTRzSk1SWTJ4UUxDWUN3T0xPbUlGWk16c1U1OF96Sk5VOV9qblVxX0dXeVptd05TQjNySEp2dmYtNUJsbm8zVWpBYURxOGFwc0pHYXYxLQ?oc=5",
+   "norm": "rbi signals delay in interest rate cuts as inflation risks persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates maintained for longer can slow credit growth and impact margins.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Delayed rate cuts keep home loans expensive, slowing down property sales.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "alivenews.co.in"
+   ],
+   "title": "RBI Signals Delay in Interest Rate Cuts as Inflation Risks Persist - alivenews.co.in",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-20T12:46:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10598,7 +10613,7 @@
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T12:01:26.262629+00:00",
- "last_risk_check": "2026-12-20T11:46:02.137308+00:00",
+ "last_risk_check": "2026-12-20T13:01:18.511114+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11178,17 +11193,13 @@
   {
    "score": 41,
    "ts": "2026-12-20T11:46:02.137308+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-20T13:01:18.511114+00:00"
   }
  ],
  "seen": [
-  "52cbc157c1d90db0",
-  "244053c1ae7f9cb5",
-  "014ee7a7f1e2a670",
-  "a88a52e43342fdd5",
-  "2d0c02a62afedbea",
-  "3bc5bf40697b79c1",
-  "03e04ba53362e764",
-  "0fa65024d7cbe215",
   "7eeb16e14507c84d",
   "041b98c1dfd6f504",
   "21bd5fbcb683a432",
@@ -15180,6 +15191,14 @@
   "7b7faf120a062819",
   "94451e50955791af",
   "dbea603c7df84bc9",
-  "961121826a88372f"
+  "961121826a88372f",
+  "562000853c7228f7",
+  "b6cee9f69235a501",
+  "874f193162c2905b",
+  "8a31e5b377826c62",
+  "b4d535a0679a2ed0",
+  "cc2857b563fda8a2",
+  "3830002f8cc09e70",
+  "b37629ae8c9c8388"
  ]
 }
