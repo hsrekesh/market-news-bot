@@ -29,118 +29,29 @@
    "ts": "2026-12-21T06:15:49.668616+00:00",
    "verdict": "negative",
    "why": "India imports most of its oil, so expensive crude increases import bills, stokes inflation, and hurts stock markets."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHBHLXZzZUgtOUR3R0pRbnhqR1Zac1M4YURVa3FTNzV4YXJsOXczeUNFRFV4dVZfOURDcUhZVWhnV1NuQVpZZ3UzVEdfU3JpWFFja1ZweGpYSmx0ZHdoNFduR0xhcG5aY1lqMUozTTM4bHdvcVJOalZhenpOT3pxV2ljWExlTHhSSm1zeUdTVEZ5bFBLb20zSC0yMW4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Goa Chronicle)",
+   "title": "Brent crude oil prices crossed ninety dollars due to supply worries caused by troubles in the Middle East.",
+   "ts": "2026-12-21T06:31:10.158698+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import bills for oil-importing countries like India. This can push up inflation and hurt economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2hyVXE0dHZnZ21YYk5pTE16a0p2bDhmT1RGTmNTS0dRMHhVMTJIS2lSSEFXRzJnbTFyRDg5ZXBiUEg5WUFobVZNSWV3Ni1ZS3ZUSjNpMHRiSUNOQUJ5dlM0bjFnaHF1cEZtSm1pTTJJWnI2TUJDTDJyci1DTjYzSFdWdWJRVXBIdE1XTzRPeWxScGYtaVF2UmNuUUVlczBySklxSDd4cVA4d1p2eHEzS18ya0lCVzNr?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (India News Network)",
+   "title": "Upcoming US Federal Reserve decisions, crude oil prices, and US inflation will guide the Indian stock market.",
+   "ts": "2026-12-21T06:31:10.158698+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because global economic cues heavily influence foreign investment flows and domestic cost pressures in India. Major decisions abroad often trigger buying or selling in Indian stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c80968e361a50567",
-   "impact": 5,
-   "line": "The Indian stock market fell as high oil prices worried investors.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR2ZreGNsUmFFbzVNQW9neVRxNEFDaHQzaTZTQ3dUTzkxWnpjXzFlWmY2eE5adTQ5MnRtaGhEQlJyZ2pZNzUzbmYydXFGYnBjSFZRNlRMNkt3dXg0cTRtWFpING5qMEVLU0VoSkpCM1JwNGM2QllzYlViSHd3cWNJYm5GSV95Wm5USHAtWkNBTVhXUk1tcUx4VDczQkcxZVhPZTVTdjgzRGItR0tfSjBwOVA5cUtqb3VXaHJDdXhFY2wxNWdVbm9remhPMjZCTEUz0gHeAUFVX3lxTFBVMXI1R0NRazI2OF8tdDNybFRrZ1lseldfX0p6Qnp5ekRnM0RJcjZuWGNlR1dZR3R4c3Rwb3dzSThNT2VtX0NBMS1sSzVxbFY1b2NkUjNOWXNLNEtLMzlKakdGQ21zaTc2Tzh5T3V6Q25MSll1MjEwZFktT2xjanVENDBXeVNLZ1h0OUZONUY1ek1TU2VsSDQ1aVAwWU9pcGJMSVZrYkRXRkFINjVlSmFVOGU5Rmc1dmcza0stRHFJM1VUanJqUmV3RW4yMUFkT1NiN0c1WTFUWEQyZ3gzZw?oc=5",
-   "norm": "sensex falls 285 points nifty dlips below 25 600 as oil prices weigh on market sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Weighed down by unfavorable oil price sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex falls 285 points, Nifty dlips below 25,600 as oil prices weigh on market sentiment - PSU Watch",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:36:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "50f5aba03328af59",
-   "impact": 7,
-   "line": "The stock market index Nifty held its ground above 25,800 due to a new trade deal and foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUZ2bHdSdTkyWTlhTEhadlQ1TklCekZjRG9PM3VBSzNJV0FLbzRXTHd5Wk1EblZfaVFCcTRVeHBUVnN5aFg4VXd2Q2lqYWFZTmNVdUk3bmQtcjdTWWloUTlqR1ZObGdZbmpWeG9wZml0N1NBQjc0dW5yVk1STHJYTzlDTzNuTFZiMUIzUG1mOVRKSWlzTElZSW50VUZZNWJmSk85OVhNcWZpdjgzNm9Hb0JTRjlIYnNSb29UWFdwcVZwYUV6NlBTM2RwQjNHRHZ2dVJhWEhjZzFvNWZlUDl3d2t2bUxHaEk?oc=5",
-   "norm": "nifty defends 25 800 as india eu trade deal and fii inflows support market sentiment icici direct",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Boosted by positive trade sentiment and foreign capital inflows.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Investment Guru India"
-   ],
-   "title": "Nifty Defends 25,800 as India-EU Trade Deal and FII Inflows Support Market Sentiment - ICICI Direct - Investment Guru India",
-   "topic": "India-EU Trade Deal",
-   "ts": "2026-12-18T04:25:54+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ce52eba3b2c78f1d",
-   "impact": 5,
-   "line": "Crude oil prices slipped despite fresh tanker attacks in the seas.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUg3cTk4ODNYaktHeG9tTm95ZFl0SklBUEptenJWcGVOaTV6RHc5a1MybWdnTjN4dnpmUVhWc0wteWtmeEZDRFI4SnJMbElBdFFjMjZjdEwyLUtPU2RDRFZaV2dsVGN4bXFacWprSTNWTWQtczFKT2VzOUgtVDdVRV9ienoxUHM2YkpRRkdwX29WZ1hCVXVuN0NFQlhKd1Fhek1KcnhZdF81eFZrb1NVSVUtOVlfSnVRYXfSAcABQVVfeXFMT0wwSG1KaUIycmpPSk9NdHBkOC1PLTc2LVJlTHVGaWdTRnNITnQxY3cxdUl1TGFrUVpLR3Q5a3c3ZDUxT0NhcWl3NW9RbU9QTEZ5b2phLTBkbnpRSGo3QUpiYVRucmwxZ2c0VzNsSUdyd3RRM0d2bVY4eTAtTEpHZlZMWUxWQ3YwMHIyT1dHcnU1QWNCS3k5azhvMHRRdjczWG50aGl3SEExd2dUQ1MwYTNLalhLMlEzU1ZWWlpTdHQy?oc=5",
-   "norm": "oil slips amid fresh tanker attacks will brent push past 90 again",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices are facing pressure from supply route attacks and market speculation.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "Oil slips amid fresh tanker attacks – Will Brent push past $90 again? - The Financial Express",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:57:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "efde8feba5e3af90",
-   "impact": 5,
-   "line": "Crude oil prices went up because of attacks on oil tankers in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVcybDNad0thbTNDVWhuRHZaY2lHMjFRY094WjBYam5YcUp4TWM3RzE0LUZMSDhEX2lBeWtNMXBsZGtBSkpHaGpxRlV3MXhkVGNJWmxEQUIxNDczREtXTkhqWGNDTnp5QWJXaUdQbjVsS1BwVjhIaDZkLTNNc25MY1RLRXhEaW0zaGNTLVptWW5wZEFBNTl1MVNpU0p4cDVOQkNpWjA0NDZmVjQyVlM0NHlaWHF6ZjVqSFljak51bWxXWUJnRjhtY3dDUDVVdw?oc=5",
-   "norm": "crude oil rises as middle east tanker attacks renew fears of supply disruption by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel can reduce vehicle demand and increase operational costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Rises As Middle East Tanker Attacks Renew Fears Of Supply Disruption By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:45:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10609,6 +10520,104 @@
    "ts": "2026-12-21T06:08:12+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1d39420907c824a8",
+   "impact": 4,
+   "line": "Crude oil futures fell due to weak demand.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHp0S3U2cGhTckRMeWtLejJmZHFGVTNIYlYwR2lCYVBTaVFRUGRucGFkcVoyNk5URDZHcXJOcFpxT2FmSE9PSE4tY1pRLU01WHBhanFhcXlTc0Z5bnRTb19tLTJXV3B2LVFINGxsbGRFbV9sZ0k3cHp0OWdpRGstTkowcUhxcFNNTHBaS0tGeFZ3NGc20gGaAUFVX3lxTE9EbDZTYzEwRVZfQ2VlQTZGNG1RVFpGTGlOQmxkbjNrenRXZFVESVcwcC1ITW8yd0VRQTZIRFh4czlMb0tBM09GN1gyamRNdGpCNkN0YUcyZC1FeDlHOHY4ZjFMZm5vZWVRTzFhdTJKRUxEUkFCMnNUOVlWUnhHc3Jiemhob1dMb0tYLWw4LWRNM2R1ZXk1b1AtdXc?oc=5",
+   "norm": "crude oil futures fall on muted demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling crude oil futures can impact energy sector revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Crude Oil Futures Fall on Muted Demand - Rediff Money",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-21T06:29:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6a4055116e1d40df",
+   "impact": 6,
+   "line": "Brent crude oil prices crossed ninety dollars due to supply worries caused by troubles in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHBHLXZzZUgtOUR3R0pRbnhqR1Zac1M4YURVa3FTNzV4YXJsOXczeUNFRFV4dVZfOURDcUhZVWhnV1NuQVpZZ3UzVEdfU3JpWFFja1ZweGpYSmx0ZHdoNFduR0xhcG5aY1lqMUozTTM4bHdvcVJOalZhenpOT3pxV2ljWExlTHhSSm1zeUdTVEZ5bFBLb20zSC0yMW4?oc=5",
+   "norm": "brent trades above 90 as middle east disruptions renew supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices can benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Brent trades above $90 as Middle East disruptions renew supply concerns - Goa Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:23:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c42e0445f7e08fa5",
+   "impact": 5,
+   "line": "Upcoming US Federal Reserve decisions, crude oil prices, and US inflation will guide the Indian stock market.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2hyVXE0dHZnZ21YYk5pTE16a0p2bDhmT1RGTmNTS0dRMHhVMTJIS2lSSEFXRzJnbTFyRDg5ZXBiUEg5WUFobVZNSWV3Ni1ZS3ZUSjNpMHRiSUNOQUJ5dlM0bjFnaHF1cEZtSm1pTTJJWnI2TUJDTDJyci1DTjYzSFdWdWJRVXBIdE1XTzRPeWxScGYtaVF2UmNuUUVlczBySklxSDd4cVA4d1p2eHEzS18ya0lCVzNr?oc=5",
+   "norm": "indian stock market outlook fed decisions oil and us inflation to guide markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price trends directly impact energy companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "India News Network"
+   ],
+   "title": "Indian Stock Market Outlook: Fed Decisions, Oil and US Inflation to Guide Markets - India News Network",
+   "topic": "Indian market outlook",
+   "ts": "2026-12-21T06:01:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "b6e7fda7c04c33e2",
+   "impact": 3,
+   "line": "The US bond market is currently disagreeing with the US central bank.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTJ1VlhDVTBXcnNKenhBU2hIcUpVUUtReHN1MVRnSTlGejhQc3FTSU1qYXpmLUxVWU9mdktEZDlUalg1X2kya1NCSWZCMHNSMmRKUktnWGthS2Y4Rm5TTUUzU0pqdjhlVE02OU5TUzdMTi15YTNXcnNjRW1rbzREU2RiZTdUUDUxak1ReG9GSG5Ld2VxWUxreQ?oc=5",
+   "norm": "the us bond market is at odds with the federal reserve",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Telegraph"
+   ],
+   "title": "The US bond market is at odds with the Federal Reserve - The Telegraph",
+   "topic": "US bond market",
+   "ts": "2026-12-21T06:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11246,22 +11255,6 @@
   }
  ],
  "seen": [
-  "f74aa393d1df8291",
-  "ea767dfaeac5eb98",
-  "05debd40abc701d7",
-  "b0553c7ed9bf52f2",
-  "3430aa9e46d5c7be",
-  "29d1d277aea4b241",
-  "5356e8d6a9942396",
-  "92546f58a2132ea7",
-  "e4e3937495455a4f",
-  "232c835d3d39d003",
-  "6bd876a13b59e41a",
-  "717f1bcd1826d97e",
-  "a03358aeabe4f7f4",
-  "7805d5e0263d45fc",
-  "3abc757ae107c1e9",
-  "141351cebcc6af98",
   "b362d73264975a81",
   "36211a12164a4eff",
   "910bcb522e549d39",
@@ -15245,6 +15238,22 @@
   "cbf33e75d237fa79",
   "f53317fa3471ff50",
   "8c334dca9a842c60",
-  "f02709c0788440b4"
+  "f02709c0788440b4",
+  "fb7d83491f7600ac",
+  "5861b224b3053be9",
+  "5254f31281731d20",
+  "25858076540135e4",
+  "94ba65e04440df4b",
+  "1a5937693084b4da",
+  "4d342c6f12ec73dc",
+  "18c99907ab1beb7e",
+  "54f19c7122a16069",
+  "1387d93a74ed7ba5",
+  "7bd6355afc51ffde",
+  "1d39420907c824a8",
+  "6a4055116e1d40df",
+  "c42e0445f7e08fa5",
+  "b6e7fda7c04c33e2",
+  "ffe04f225c4a6a04"
  ]
 }
