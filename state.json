@@ -135,32 +135,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "7f9073473be976c6",
-   "impact": 7,
-   "line": "Crude oil prices crossed 87 dollars after fresh attacks near a key shipping route in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHBvT2x4amVma0NCRU1HOFRuQlI5ZDNaelFxeG9jSkY3RHlqSVpVbk5mUDRCYmo5R20zUWZyNm1UeHYtRUJPSE8zMWV4MU91cXEzTzRBd0FKQ0szWXlSajczdFFsQjRIYXQ2aHhxXzdaQmdyV3RpRzNweU4zU05NdjR2U3Z1U0hwaVUtTFVkMlFFU0hKaEE?oc=5",
-   "norm": "brent tops 87 dollars after fresh attacks around strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for domestic oil explorers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "energynews.pro"
-   ],
-   "title": "Brent tops 87 dollars after fresh attacks around Strait of Hormuz - energynews.pro",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T13:31:49+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "76809d437ef66bf3",
    "impact": 3,
    "line": "The article discusses how Brent crude oil nearing USD 87.45 could affect United States Oil Fund investors.",
@@ -10663,6 +10637,26 @@
    "ts": "2026-12-20T21:45:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0b49e3aa71b080e2",
+   "impact": 4,
+   "line": "The government is closely watching the jumping of tariff lines amid free trade agreements.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWVUN2tXNENEMl9tOHhqcnZEOTlpdHdVVHo0MkZmdmxRbWVrZGQtbFFqT2lCSmxzTjdkU3BmNVFQS01ZSkg0Nmx1Yld2VV9tN0Nmc3Q5Z0sxYWRnNDFXeTI3MERTTlQ5SVZHZGwxc0RGOHFQUXBvd25oOGxUcFNJbmdRQWtPUGY2eU8zY0FlTGJhOFlvSVJyZTlwX0xlM0tFUGNVZzZLSDFFMldUWkFxeC15Zk9NYS1zX2lxWWRhNmlnU1JFR0dveGZxYmRYVjjSAdQBQVVfeXFMUEZaTU5NeVVPTFd2WHFBY3dlWkNGUnFSbGlILTNMX0gxLTFqNGVieTNpaS1EeDdHOEJxVFVfQnZIeGdGM05LXzlnbGo1eENQbmt5UXJZckRmUk1nTVctcFdYVi0wQ0NoT0Q5M0xLaE1PUzVQZG1PNDlqQXFhZ1ZrbGhhUkpLMHUzaW5pYXJHcURrbEdsYTh0Vk1BMHpVcWc5RlVVS1pwSjMyZXdQemo1QXpaN3EtY0FOajY0ZTB6RTY1cnhrR19fbjdJUms4UkV3Mmktc3o?oc=5",
+   "norm": "amid fta traffic govt lens on jumping of tariff lines",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Amid FTA traffic, govt lens on jumping of tariff lines - The Economic Times",
+   "topic": "FTA tariff lines",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11273,12 +11267,6 @@
   }
  ],
  "seen": [
-  "8583aed2ca5aab62",
-  "9eb4beac7d402750",
-  "cc7b69861badaefd",
-  "8e0959496860178c",
-  "4b9bbde9a69f99f1",
-  "8cb5626630ef62e1",
   "57a0dd786ca05acf",
   "332150d5d64b9535",
   "b9f3e418367cbbba",
@@ -15272,6 +15260,12 @@
   "ef2a3d1ae1d5826c",
   "02c2e8d4a29903d4",
   "bbfd4bacb825e43a",
-  "abd521052b160dc2"
+  "abd521052b160dc2",
+  "70f1e30670f47be1",
+  "79028e15708a0832",
+  "df02b25584853938",
+  "c24869f1e396d3bb",
+  "cc779d7c12cc2aab",
+  "0b49e3aa71b080e2"
  ]
 }
