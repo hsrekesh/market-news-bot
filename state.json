@@ -19,61 +19,19 @@
    "ts": "2026-12-21T06:01:24.554765+00:00",
    "verdict": "positive",
    "why": "Markets track oil imports closely because they affect the country's total import bill and the foreign exchange reserves used to pay for them."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oYl8zcXB0Mm5tcl9lUnJMN0JSRDNZS2trRThOSHBJN1hTZFUzMXVEQU01QjEzbE5tTi0zR0diOGVuZWlEdFhteTJDa3FFTDBLWnRQXzBsVHlObzc5b09GWkROXzFRb0k?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (3News)",
+   "title": "Two ships were hit by projectiles in the Strait of Hormuz, pushing global crude oil prices above $90 a barrel.",
+   "ts": "2026-12-21T06:15:49.668616+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so expensive crude increases import bills, stokes inflation, and hurts stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "fa9323d2a0727708",
-   "impact": 3,
-   "line": "The Reserve Bank of India conducted an underwriting auction for government securities totaling 33,000 crore rupees.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
-   "norm": "result of underwriting auction conducted on december 18 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Primary Dealers who buy and underwrite these government securities are often major banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Underwriting Auction conducted on December 18, 2026",
-   "topic": "Government Securities Auction",
-   "ts": "2026-12-18T05:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "384a6d62a29b89e0",
-   "impact": 5,
-   "line": "Brent crude oil prices have extended their gains according to market analysis.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTy0yaWpPLTR0cnpmeDBMZTQ3V21RMGpsZFo3d1ZVUXJBTWoxd2RQVU5kSE5MdnIyZVA2dmg1d2ZyVVI2Z1U1Vm1zMjNlWU5DTGN4V1FiejFteF9YcEZwVFY3Q1UzMklWcElhd1gtYkkxcU9jQVpLR2Z4Vm9PQmhLSHo2UTJzWkxSRnlrZWc5VlpxakxudldEeEh6c3VRTUdDNDUwZDc5dDdpNlVseEl0MGhRajEwcW9yRFRLWFhKUnVwZDdoR1BJZ2hfOTlTT3FfMXc?oc=5",
-   "norm": "brent crude oil extends its gains analysis 18 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Extends Its Gains – Analysis –18-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:13:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10348,7 +10306,8 @@
    "sentiment": -2,
    "sources": [
     "The State",
-    "Fresno Bee"
+    "Fresno Bee",
+    "Reuters"
    ],
    "title": "Oil prices up as Middle East attacks stoke supply uncertainty - The State",
    "topic": "Crude oil supply",
@@ -10593,19 +10552,71 @@
    "ts": "2026-12-21T05:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f53317fa3471ff50",
+   "impact": 3,
+   "line": "Iran plans to launch crude oil deposit certificates and trade 5 percent of its oil on an exchange.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWDA4MlZxUnpmS2JaaFFVQVBYMlhrOWNMcUJzdU1zZFl0VmlWcWp0QWp0RFlubnR3djd0YTNBVmJISXhFYnVKSXZ5T21BU3dIR2t2cjlUQWVtSzBzcmVTWUFmM21yWGxwbEduNzFoUzd6YU4yU2ZJb0FKN1RrNmgzR3R1V05rQzRxaTBZMXNBcmRfSzJuMmUzdGZLNnBfb19MNDlCNTFlMWY4dW9PbTVOZGxBWFdseEFtRnYwQUhGWWJVM3JHRnpuV2hfeE84Rnd5ZkV0Z1dHbF9WNzlxYUxVVGIzYmZkeWExOEoyak1FanZJRE9kdnpz?oc=5",
+   "norm": "irenex to launch crude oil deposit certificates allocate 5 of oil production for exchange trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New exchange trading mechanisms for oil affect global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "IranOilGas"
+   ],
+   "title": "IRENEX to launch crude oil deposit certificates, allocate 5% of oil production for exchange trading - IranOilGas",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:03:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8c334dca9a842c60",
+   "impact": 7,
+   "line": "Two ships were hit by projectiles in the Strait of Hormuz, pushing global crude oil prices above $90 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oYl8zcXB0Mm5tcl9lUnJMN0JSRDNZS2trRThOSHBJN1hTZFUzMXVEQU01QjEzbE5tTi0zR0diOGVuZWlEdFhteTJDa3FFTDBLWnRQXzBsVHlObzc5b09GWkROXzFRb0k?oc=5",
+   "norm": "projectiles hit two ships in strait of hormuz as brent oil climbs past us 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "3News"
+   ],
+   "title": "Projectiles hit two ships in Strait of Hormuz as Brent oil climbs past US$90 - 3News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:08:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T05:31:07.429467+00:00",
- "last_risk_check": "2026-12-21T05:15:47.550788+00:00",
+ "last_risk_check": "2026-12-21T06:15:49.668616+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10627,7 +10638,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "cbf33e75d237fa79": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11229,28 +11239,13 @@
   {
    "score": 51,
    "ts": "2026-12-21T05:15:47.550788+00:00"
+  },
+  {
+   "score": 52,
+   "ts": "2026-12-21T06:15:49.668616+00:00"
   }
  ],
  "seen": [
-  "bef75223f52a9d96",
-  "7c9485648ef190b1",
-  "1fefc9551c0ba1bc",
-  "ba549785f48a4ee4",
-  "cc68d02c403b96f8",
-  "37c9afae45ed98ba",
-  "bb0566b38bee8196",
-  "7f3fa22dfb9790dc",
-  "7e9e32b35a3ddc1c",
-  "75228e0b2d555227",
-  "a3b92187f37fd80a",
-  "5846d64de1c4db89",
-  "8669717d2a5ea95f",
-  "715ed827b6b65c8d",
-  "e2f31e645b810501",
-  "051216e09b0d6a39",
-  "884efff910493576",
-  "925f2600fbc3728c",
-  "4d7247e8a9c7d27c",
   "f74aa393d1df8291",
   "ea767dfaeac5eb98",
   "05debd40abc701d7",
@@ -15231,6 +15226,25 @@
   "a4734f481b896f4c",
   "8b4c5587b88e0d2e",
   "faa943c61f309220",
-  "1b5ad9b546bcb9b5"
+  "1b5ad9b546bcb9b5",
+  "4297ec529cfe3b90",
+  "9f1c84d4a4b6a4aa",
+  "7df4f906e67db079",
+  "555b4fc6dc770b88",
+  "71b0d1220dfd55f9",
+  "21c25c23a089dfd3",
+  "1ece3a2ade44479e",
+  "f6e8d9c203b76dda",
+  "57512e0f650ebd06",
+  "3721b141a0481116",
+  "95ffaa3933025fcf",
+  "893f7e2c627180f5",
+  "88682ae4296c5189",
+  "f58a8c7b5854677e",
+  "8592471df0801153",
+  "cbf33e75d237fa79",
+  "f53317fa3471ff50",
+  "8c334dca9a842c60",
+  "f02709c0788440b4"
  ]
 }
