@@ -39,112 +39,29 @@
    "ts": "2026-12-21T16:31:11.630905+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for India and stoke inflation fears, while heavy selling by foreign investors reduces liquidity in local stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN21jUU9nekZPWEZ2ckVydHFfY1FpSXVaUEYyZXJtNGFQZTBJWno4LXhHRWJ6Qm5yWnhoUGJncXlDRzd5RzQzZ3BfZmZSdzN0WUlaVUxXMmFYU3dOdXQ0MHZlYVNwS0pnZnRrR3VsSkY2aVNXd0RoNXJSdkxBWWZhVlJibjFQb1RoZ1RUSkdGOExFWnRrenNQdG1OYk4zLXJDdWJTd3doRTYyU3BZaVEwcHFRd2wzcDNPalJDVnNWUWNPT3pkVUNqN3p2eUIyVFlWamRGZ3pLekRIZDBrXzNGbnlQQ1RsWlhxZDlj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "Global oil prices stay near ninety dollars a barrel due to Middle East shipping risks.",
+   "ts": "2026-12-21T16:45:53.806476+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices near ninety dollars affect how much countries pay for energy, which directly impacts inflation and import costs in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3lrZ3lOZlROWGNEdTJBYU9EMUk0WWJxeGZLMXhzeTVTNE92XzFrdjJRc3NGRnNERm1SNDNhQUJIMFFSZkVadVZIOS1OdHhoaFd3dUdaR0kwRmN4Ujc2SDg1VV9wUVVtTXNDX0MxeDllQmlXczY0X0k3QTF1TUl1RTdDcFotNUVMMDg4NlpNamJHRU13WjJaZkhDYWlRYUFscWJzczJwQmo?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Marine Link)",
+   "title": "OPEC oil production is expected to drop to 21% of the global market due to war and quota changes.",
+   "ts": "2026-12-21T16:45:53.806476+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in oil supplies can alter global energy prices, which directly impact import costs for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "83fe268704b76ed7",
-   "impact": 5,
-   "line": "Global oil prices are heading for weekly gains of over 5 percent due to shipping risks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN0h4SlBReTJ6cEhsWE1qOFY3WnU0aXB3WGxlMnBoTFNxRW9jTHdvZC02MFB4NjhFS0NYbkZtS0M0UmtzTDFhN2ZBYVZJLW95NTh2VlUzcVR3UkF3bGtucm1YcURqU2VqZWtnRk1icDZVdlpEZHhweURoLTFfOWZyZlhsM04?oc=5",
-   "norm": "brent and wti set for weekly advances above 5 as markets assess middle east shipping risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are rising due to shipping risks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Yahoo Finance UK"
-   ],
-   "title": "Brent and WTI Set for Weekly Advances Above 5% as Markets Assess Middle East Shipping Risks - Yahoo Finance UK",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T10:07:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d248a111d1e89562",
-   "impact": 3,
-   "line": "The Reserve Bank of India announced regular auctions for short-term government loans known as Treasury Bills.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-   "norm": "auction of 91 day 182 day and 364 day treasury bills",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks invest heavily in government Treasury bills to manage their short-term funds.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-   "topic": "Government debt auction",
-   "ts": "2026-12-18T12:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "cfb98e972aea20b8",
-   "impact": 7,
-   "line": "Reserve Bank of India members highlight inflation risks and justify further interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlFWZEt5cXNYNHpPVHIyWkd6RFY2UVltQTFmZjJmU09UaGRvMnZjcV9DNW9nS09ueU1ZaE9MenpsR1hDMlJ5R3JsVl9XU3BqckhNQlZ5RXNMa2lmejhuTER0YWs0d1RnNC1jNDdZUnRZNnV1Q3dxcDZ6SXZxSFpJRzBvbXczVUJuTEdvOFFJQ1JYOGlCQkw2SnpyMmRZSjZ0OUxtS1M3cWFmZw?oc=5",
-   "norm": "rbi mpc members signal widespread inflation risks and justify further rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher interest rates and inflation concerns can increase borrowing costs and slow loan growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher loan interest rates usually reduce home buying demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Sahi"
-   ],
-   "title": "RBI MPC Members Signal Widespread Inflation Risks And Justify Further Rate Hikes - Sahi",
-   "topic": "RBI interest rates",
-   "ts": "2026-12-18T12:04:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c4f0097f9c0cddfd",
-   "impact": 4,
-   "line": "Trump has renewed pressure on the U.S. central bank to cut borrowing costs.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2JDbVNiSDNlN2I0c2N4dVY0bmltcUYtVm9ISER2U0Y3RURibjluMHVNalgtTWplSUc1Wk9kOUFJdDJ0Wm9pU2ttTkhPM1JiS0pkLU9pd05qRnRRMDRyRVhXMFlxaXNoNWZnc01iY2lfb3o5OVZVR29lRFM1TURXNVVySXNEZ0lSNzVCd0FteTJXdw?oc=5",
-   "norm": "trump renews pressure on the federal reserve lowering interest rates is key to paying down u s debt",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "صحيفة مال"
-   ],
-   "title": "Trump Renews Pressure on the Federal Reserve: Lowering Interest Rates Is Key to Paying Down U.S. Debt - صحيفة مال",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-18T12:09:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10719,6 +10636,104 @@
    "ts": "2026-12-21T16:28:30+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0aca511f0971efef",
+   "impact": 5,
+   "line": "Global oil prices stay near ninety dollars a barrel due to Middle East shipping risks.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN21jUU9nekZPWEZ2ckVydHFfY1FpSXVaUEYyZXJtNGFQZTBJWno4LXhHRWJ6Qm5yWnhoUGJncXlDRzd5RzQzZ3BfZmZSdzN0WUlaVUxXMmFYU3dOdXQ0MHZlYVNwS0pnZnRrR3VsSkY2aVNXd0RoNXJSdkxBWWZhVlJibjFQb1RoZ1RUSkdGOExFWnRrenNQdG1OYk4zLXJDdWJTd3doRTYyU3BZaVEwcHFRd2wzcDNPalJDVnNWUWNPT3pkVUNqN3p2eUIyVFlWamRGZ3pLekRIZDBrXzNGbnlQQ1RsWlhxZDlj?oc=5",
+   "norm": "oil prices hold near 90 as middle east shipping risks offset oversupply concerns treasury yields steady ahead of us inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices holding near $90 impact fuel import costs and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "Oil Prices Hold Near $90 as Middle East Shipping Risks Offset Oversupply Concerns; Treasury Yields Steady Ahead of US Inflation Data - Tekedia",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T11:37:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "12713a0ebf252d56",
+   "impact": 4,
+   "line": "The RBI Governor urged banks to act faster on cyber fraud complaints and work closely with the police.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTndoUUMwN2VQTUV2djJubzVWbEtvRzYtU0ltM29fUnhBZDNOMjh2MUxaUEJ2bjRKeVdJVi1pR3BGbWFuTXFQOEY4bmYzS2xpWTR6SUI4NmFUZWNZVGhvV1BmYXZ0b2NQM0Jmd1NrSjNXWThla3dzcjV1SzdDZG8wV3pNbFUyYjJrMVVkN1ZYdXduYi1PeTh3d09KbmFtM05wWnFUVmhuSGRoRDhMVFQ3OWFJejFwSDdWS19ZODd30gHLAUFVX3lxTE5KWGFqN2xWZVZucG5BOXo4ZmZtTEVFc2hHMmx1Nm02STlnOTBwbnRlUW5BNFpuNFl1MDFablhUV2l0TGJTSWtULXhjWVF0YnMzSy1RZlFWd2dsY1c5SHNoSlRfSjZuNFQwMkdEU2dzOG0wOFVBNnNnYlJUdU9aVlBVX2tZckJkMzA4VWNrTTRYZHRYR1NTMlN6SEZrNTZFLXg1U0I0ZWlfTUZydENxM1BEOHZIeUVxRU1MVk5QNW5JRHZYc1RkSElzNE1F?oc=5",
+   "norm": "cyber fraud complaints rbi governor wants banks to act faster coordinate with police",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Faster fraud response improves safety but may increase compliance and operational costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Outlook Money"
+   ],
+   "title": "Cyber Fraud Complaints: RBI Governor Wants Banks To Act Faster, Coordinate With Police - Outlook Money",
+   "topic": "Cyber Fraud Complaints",
+   "ts": "2026-12-21T12:03:33+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3cbac2290f96b4c4",
+   "impact": 5,
+   "line": "OPEC oil production is expected to drop to 21% of the global market due to war and quota changes.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3lrZ3lOZlROWGNEdTJBYU9EMUk0WWJxeGZLMXhzeTVTNE92XzFrdjJRc3NGRnNERm1SNDNhQUJIMFFSZkVadVZIOS1OdHhoaFd3dUdaR0kwRmN4Ujc2SDg1VV9wUVVtTXNDX0MxeDllQmlXczY0X0k3QTF1TUl1RTdDcFotNUVMMDg4NlpNamJHRU13WjJaZkhDYWlRYUFscWJzczJwQmo?oc=5",
+   "norm": "opec output seen falling to 21 of oil market as war reshapes quotas",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in OPEC production quotas and market share directly affect oil-related businesses and energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Marine Link"
+   ],
+   "title": "OPEC output seen falling to 21% of oil market as war reshapes quotas - Marine Link",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T15:44:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c4b822e238ad9880",
+   "impact": 4,
+   "line": "The RBI Governor has proposed new steps to make it easier for foreign investors to invest in India.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnZzX3FJc2dyVUJrcmJaTlhmQ2NIM1c0dHhHdjBxcE8tang1ZHQtOE1XSUl0bm12SUhBSzdRdlpXa2xCS1RWZm9Qblo0SFZTczRmVUlDNm84eXBBM1RyOEhNNmdMUmFDcjI2MkhjOUtKaGdNU0NDX2l0UkdOa2dZVVR2R0liMC1zNEpna1hlRkRjSVNHb3U3VjM0V3lhMzl5WFZuUTRyWnEwUE5GUnc?oc=5",
+   "norm": "rbi governor proposes new measures to enhance ease of foreign investments",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Cityairnews"
+   ],
+   "title": "RBI Governor proposes new measures to enhance ease of foreign investments - Cityairnews",
+   "topic": "Foreign Investment Rules",
+   "ts": "2026-12-21T11:21:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10731,12 +10746,10 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "12713a0ebf252d56": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 2,
   "3b9908ccf12cb036": 2,
-  "3cbac2290f96b4c4": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10752,12 +10765,11 @@
   "8f033a5ecfd42c75": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a73241053fd47102": 1,
+  "a73241053fd47102": 2,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c4b822e238ad9880": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
@@ -11408,19 +11420,6 @@
   }
  ],
  "seen": [
-  "a99c24511e9eb8e2",
-  "8283b05c57886e68",
-  "9effb5ea7f2e0030",
-  "ccad8aecc72fb14c",
-  "e139025fdd6d0ca1",
-  "e9b8cb190ab8f003",
-  "d81a8bcf330d8d45",
-  "525493ca26b58ec1",
-  "9e18b76a8aad9066",
-  "7416cfac27998d10",
-  "8e0e5b31b6494b9b",
-  "a486144fca99e3aa",
-  "0d22e5d24cdc4562",
   "bb53631fbf95bfe5",
   "cc6e89f730a20c60",
   "b22434d93241a58a",
@@ -15407,6 +15406,19 @@
   "e760f7561171c557",
   "d57183e36561df3a",
   "c305ca246332c48c",
-  "6b78ce3277e069ca"
+  "6b78ce3277e069ca",
+  "c46b36d367068a34",
+  "ebfecba7bbc089f7",
+  "4f61e959a62c8aef",
+  "e27c47108939e77d",
+  "b187fa9914aefdec",
+  "8533475ecc76a801",
+  "2cd4ef7cc9a41ee2",
+  "b7828f23ea93c446",
+  "ffe8b1c7146c42f5",
+  "0aca511f0971efef",
+  "12713a0ebf252d56",
+  "3cbac2290f96b4c4",
+  "c4b822e238ad9880"
  ]
 }
