@@ -1,58 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7e60dc45a57bf4bb",
-   "impact": 3,
-   "line": "Brent crude oil prices are facing a strong resistance level during their recovery.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1VrZDJaaTlaUGphYmhZRnVHc1dSQWhOUWphWFdLSDJ4MXJyMnRzV0JJVHB4M2ZsVkVfOGQwWE83R0xnRGE5Zi11NTdsMWhleTJSMHc0LVhFbTBTWmluMW5wb0lYcXcxY3A0b3RtcHlJaEMtZUwwLTk5M2lnR1Q4ZzdQNXRvdDN6N215MlJiZnRqYmdib2dqUm1lQQ?oc=5",
-   "norm": "brent recovery faces key resistance societe generale",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Brent: Recovery faces key resistance - Societe Generale - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T11:22:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e59a65624c358ec0",
    "impact": 5,
-   "line": "The Reserve Bank of India released the official minutes from its early December monetary policy meeting.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-   "norm": "minutes of the monetary policy committee meeting december 2 to 4 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Central bank policy discussions directly impact bank lending rates and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0t5ZUF1cjNnRTdORmE3TmlINUoxb0l2Q3EzNW5rZVJuSzJULTBraTcwQVVZbDVXMEtjRHlfalVMRGFDRkdRNmpNY0dBMFNKRzdIMUlpanVabk4yYWF6UHN2WEpnbmJXa3c3SGhlWGpuazZNS20xZXFGOHNVdEt3RTdlWFhxNi1pS0Q3VEVES1VqM3NyX3NWS2Y0SU9JYkRPdE9PR0c5TDhhRFJWMFBSbGxFTGd5Q1E4NnRPM2N3MDlvcE9UdXhsb2FSSTZqWXJhNS1zNjVKYkJHd0FnWWVkd2syb2o5MU52UGpF0gHvAUFVX3lxTFAxYXBQVFd3QVYzMWI1cTBrNV9leHFScmJadndieTJxeENKaEQxRnVtaWtQYWgxaXVvcFY5aUJidE1ud1BSdjRuaDhvaXl1UnpfUGJ4bGxRczQzVDJ2eFBSc0RLVEE5dkcyNzV1T0xaeXMtaFVpUTRUSW9LNmpWZW05NVZydFJualliVkl3cWxqajZVNHVUbjdwazBaM2JPZlRPZTB5QUhyTzd6SHVIN3JyR2ZDcktUR0ZPVnpVSVJEaWlZd3FXU3pKa1lTTjNIVVdFbVd5Vko1TzBTRFktdG9YR0x3OGVTc1RISllrekdR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "Gold prices fell and rising crude oil costs pressured Indian stock markets, according to Aetram Group.",
+   "ts": "2026-12-21T15:15:52.946032+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a strict US central bank outlook affects global money flows, and rising oil prices hurt India's import costs."
   },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTRZVklMRXF1dlVIRWsyS2dzYWNVenNFSmtjWFBHWjRMTTR6VVQ2MU1veFg4YjFRdmRlRFduMTk5dUhPQmFjenBJcmZhVTd5eDNwM1EtSEhkcHZYSVJzZTJKbTJjZENZamhFVGl5WGh1YnIwa1Rxak0zNDNUaTNyMllZSjNnUWhyWlpwZ3p4NWpiMkk1S1FXeGVaN3RPSS1HcGtFcFVTd3hCNXZGTmhCbHdLSzJvRUF5U20xX2pDblB4OG9odDNZSHU0M3pCc0RrUmhGOHZBOHdVdlBFR3Nqdms2ZTMxY043czJpcmVn0gHwAUFVX3lxTE1naG45bkhhTXRNb2EwdFRnVmNLcko0SDRrUzc4Qmd2Tm1pWDFZYy1QZXJPcDZtM0Y0QUZpczBPMlNXeTl2T3V0czhSNUp0M0pldnVIMnRMMm9lVVVtWWJqX3RwMjdZVHJObVhhZ1h4OTNFX01TMm1pSVFmXzR6b1dGRTNmaUVVVTRsMWdkdDhxZnJ1cUczNFdEX3dpQ2x3QmhIaExwd3ZlRjVxSUIzN0ZIYkc0bm92SEVtdzU1UUkxMEtLYlRxc3RpV1lLbWl3NnVYRDU4cFRKMm5BeXQ2REIwZGkxeU1ielJXSExkMXMzdw?oc=5",
+   "sec": "PSU Banks, Energy",
+   "src": "UNCONFIRMED - single source (Rediff.com)",
+   "title": "Indian stock markets fell due to high crude oil prices, with SBI among the top losers.",
+   "ts": "2026-12-21T15:15:52.946032+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases costs for the country, and a fall in major stocks like SBI pulls down overall investor wealth."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10657,6 +10626,63 @@
    "ts": "2026-12-21T14:03:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2fe31561bec8189a",
+   "impact": 5,
+   "line": "Gold prices fell and rising crude oil costs pressured Indian stock markets, according to Aetram Group.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0t5ZUF1cjNnRTdORmE3TmlINUoxb0l2Q3EzNW5rZVJuSzJULTBraTcwQVVZbDVXMEtjRHlfalVMRGFDRkdRNmpNY0dBMFNKRzdIMUlpanVabk4yYWF6UHN2WEpnbmJXa3c3SGhlWGpuazZNS20xZXFGOHNVdEt3RTdlWFhxNi1pS0Q3VEVES1VqM3NyX3NWS2Y0SU9JYkRPdE9PR0c5TDhhRFJWMFBSbGxFTGd5Q1E4NnRPM2N3MDlvcE9UdXhsb2FSSTZqWXJhNS1zNjVKYkJHd0FnWWVkd2syb2o5MU52UGpF0gHvAUFVX3lxTFAxYXBQVFd3QVYzMWI1cTBrNV9leHFScmJadndieTJxeENKaEQxRnVtaWtQYWgxaXVvcFY5aUJidE1ud1BSdjRuaDhvaXl1UnpfUGJ4bGxRczQzVDJ2eFBSc0RLVEE5dkcyNzV1T0xaeXMtaFVpUTRUSW9LNmpWZW05NVZydFJualliVkl3cWxqajZVNHVUbjdwazBaM2JPZlRPZTB5QUhyTzd6SHVIN3JyR2ZDcktUR0ZPVnpVSVJEaWlZd3FXU3pKa1lTTjNIVVdFbVd5Vko1TzBTRFktdG9YR0x3OGVTc1RISllrekdR?oc=5",
+   "norm": "gold extends weekly losses on hawkish fed outlook rising crude oil prices weigh on indian equities aetram group",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices and broader market pressure weigh on the sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Gold Extends Weekly Losses on Hawkish Fed Outlook; Rising Crude Oil Prices Weigh on Indian Equities: Aetram Group - The Tribune",
+   "topic": "Gold and crude oil",
+   "ts": "2026-12-21T12:04:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "314839b3b4b331c0",
+   "impact": 5,
+   "line": "Indian stock markets fell due to high crude oil prices, with SBI among the top losers.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTRZVklMRXF1dlVIRWsyS2dzYWNVenNFSmtjWFBHWjRMTTR6VVQ2MU1veFg4YjFRdmRlRFduMTk5dUhPQmFjenBJcmZhVTd5eDNwM1EtSEhkcHZYSVJzZTJKbTJjZENZamhFVGl5WGh1YnIwa1Rxak0zNDNUaTNyMllZSjNnUWhyWlpwZ3p4NWpiMkk1S1FXeGVaN3RPSS1HcGtFcFVTd3hCNXZGTmhCbHdLSzJvRUF5U20xX2pDblB4OG9odDNZSHU0M3pCc0RrUmhGOHZBOHdVdlBFR3Nqdms2ZTMxY043czJpcmVn0gHwAUFVX3lxTE1naG45bkhhTXRNb2EwdFRnVmNLcko0SDRrUzc4Qmd2Tm1pWDFZYy1QZXJPcDZtM0Y0QUZpczBPMlNXeTl2T3V0czhSNUp0M0pldnVIMnRMMm9lVVVtWWJqX3RwMjdZVHJObVhhZ1h4OTNFX01TMm1pSVFmXzR6b1dGRTNmaUVVVTRsMWdkdDhxZnJ1cUczNFdEX3dpQ2x3QmhIaExwd3ZlRjVxSUIzN0ZIYkc0bm92SEVtdzU1UUkxMEtLYlRxc3RpV1lLbWl3NnVYRDU4cFRKMm5BeXQ2REIwZGkxeU1ielJXSExkMXMzdw?oc=5",
+   "norm": "stock markets decline amid elevated crude oil prices sbi among top losers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "SBI was among the top losers in the market decline.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Elevated crude oil prices weighed on the market.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Stock markets decline amid elevated crude oil prices; SBI among top losers - Rediff.com",
+   "topic": "Stock market decline",
+   "ts": "2026-12-21T14:32:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10673,7 +10699,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 2,
-  "2fe31561bec8189a": 2,
   "3b9908ccf12cb036": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -10697,6 +10722,7 @@
   "c4b822e238ad9880": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
+  "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11339,11 +11365,6 @@
   }
  ],
  "seen": [
-  "833b405c6aeb8a0d",
-  "eee37836f72e3de1",
-  "95b6a2514bd5ec74",
-  "d01e14815be9b056",
-  "3cfb19986d4fbc60",
   "b581c6e18bf52d21",
   "ea2366aa5cce3fde",
   "b5882a61bd96cd5c",
@@ -15338,6 +15359,11 @@
   "c075ac7e021ca735",
   "b27e02c1ec0c93e5",
   "25adc9584f2ed450",
-  "dd6bb09751891640"
+  "dd6bb09751891640",
+  "d85624c349c1db3e",
+  "482f79d6062cb83e",
+  "12f23d01d1d9c376",
+  "2fe31561bec8189a",
+  "314839b3b4b331c0"
  ]
 }
