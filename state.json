@@ -49,49 +49,29 @@
    "ts": "2026-12-21T06:31:10.158698+00:00",
    "verdict": "mixed",
    "why": "Markets care because global economic cues heavily influence foreign investment flows and domestic cost pressures in India. Major decisions abroad often trigger buying or selling in Indian stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Brent crude held steady at $88.68 while Goldman tied WTI oil gaps to freight costs.",
+   "ts": "2026-12-21T07:01:42.363851+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil prices and freight costs dictate how much it costs to import fuel, which affects trade deficits and domestic energy prices."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOanl1NzRWY2NXZVdvd0RXV1NSenFOaXZwRVpJc004Y3E5TUxpOUJRSzRnaVNwalpiUDdkWmpvc1VtTkQwQTRFSjhacWZ3aWhpUERteEV1T2J5OGxOaklMQWM5WVQ3NkhRRC1Zc1JUZGwxa0pfemExS0NkaW5JdGRYblA5TjAwWHExRmVKRzFuc1hUWk9JT0dSb0VVVElTTllScFdWOHl3cWswOVNBeUVWcG5ST2dUOTl2SEVEVVJjSmxicXk2SFBIaWJaTDZfWE5QcWNLWlFB0gHjAUFVX3lxTFBOb2MzeWg1R1U0UVk5MDNySDV2OWZzZkt4Y3lPblljYWpDVVU1VkVLWnpmUXozdGZ0ZUJoN0g4M1A1NHcyV295Zl9uT1lkSjZMS3k5WDVGNG1haVEwQ1l5M21DeGE0OWdDVnJWQ0liYWZOVk1FN09kXzJwMk9xWTVwNWtwY2k1LVl2SlV6N3h0amg1TjdhZWlUbV80bEtrdEl6Q2dUelBSckJrWUVxUkxPOUgwbUQwSDVSZS1ZbGRTQjQ0TkIwT3hFSzRoS3Z2WlNsTHpBTUpoZ2FxSU5CdFlicW5j?oc=5",
+   "sec": "PSU Banks, Banks",
+   "src": "UNCONFIRMED - single source (Outlook Money)",
+   "title": "The Bank Nifty index fell by over 700 points after a cyber fraud at Bank of Maharashtra caused selling in government-owned banks.",
+   "ts": "2026-12-21T07:01:42.363851+00:00",
+   "verdict": "negative",
+   "why": "Markets care because banking stocks carry heavy weight in Indian indexes, and cyber incidents raise safety concerns for financial institutions."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "bcedc8e2b1ed2238",
-   "impact": 5,
-   "line": "India's market watchdog is reviewing rules for stock exchange bosses, foreign investors, and small company share sales.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWZjRXpyNkotallJNDhmR0dLc1JWTFhzY1hrUXliZGtOemZIbVk4X1VNbzd0Ym0zNWVneklIM1J5eFNhOXQ5Y2tfNkpSZWJQWE1GQkU3REpidks3T1ZKbDFPTHVXTHZtZW5ucW45RUlZT3VZRnB1X1NYXzVIaEdaeWFBLVNmTExlVGpySlF5NU9IeDhzZWFMbWdTWkJNOVVCZE5mRXVubGlIU1g3VFp3Rzh4R1F3eTV0SFRoRQ?oc=5",
-   "norm": "sebi board to consider exchange ceo tenure limits fpi disclosure relief sme ipo reforms moneycontrol com",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "LinkedIn"
-   ],
-   "title": "SEBI board to consider exchange CEO tenure limits, FPI disclosure relief, SME IPO reforms- Moneycontrol.com - LinkedIn",
-   "topic": "SEBI board reforms",
-   "ts": "2026-12-18T05:18:44+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "3c090175268cd64b",
-   "impact": 5,
-   "line": "The market regulator SEBI is set to review rules for exchange chiefs, foreign investors, and small company share sales.",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdWpQQVB6blJwNFFwa1gtM3hTc01RQ2VXbFBsVW56RWhzbFNYZXE2U1g4SjVqeV9ZeDJGRUJMbDJOSXU2akNnVk5ULXBzMk96OHhxcy1vaEF1ajhFeS1UMHB2N2VrQkFCVlBDNmR2elZpY0tzOWF0UW1SYTFWSTJnZ2NxT2lzUnp4MEw0ZWZrVTg1bFY1dk5qR2FqcGFTQ3I2OEdWNUdpSXcxcFNTNWMzMGhpVHVjMTI0U1ZGOGo0bjR1TjFkMkExQnAwX0FZVjE1S1gyTV9rQnYzczZ3d09WSWN4YTlBQjlDQWt5eXNGbGN4YzBYazBxQjVlMWh5V0VCbU930gGIAkFVX3lxTE1mUXZxTzhFTHZ6WUk1T2lTTVV4b2cxZEdDay1uWkVqdnBhc3FxYkk0Vm5WUi1qNUpOSGNNYlZHVW90MFdFMkhqVzVfLUhPV1YySnpxX0ZreWxCRHpfbF85aG1mZ05YQnJ4NnJXNGsySnBPWmFqbmtWQmtKeDAtQ0pLelRUZE10OW03N1lDT0N6NEpnUXhGYjEzQlBMSWUxZXRWdUJxdkpLX1ZVdl96cEZKaFR0SWx5MFZGcVBxS2UwekFqdVVaMVQ5WS1QdDl6YjE2LUpxdDhlOXVrVElWUXhiMGpsT1RmdFRaRTB4Z3J5YzJPQ1NrSUhRUVpyaEhEVjFoaXJyS2JfbQ?oc=5",
-   "norm": "sebi board to take up exchange ceo tenure fpi disclosure relief sme ipo framework review among key",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "SEBI board to take up exchange CEO tenure, FPI disclosure relief, SME IPO framework review among key... - Moneycontrol.com",
-   "topic": "SEBI board meeting",
-   "ts": "2026-12-18T04:35:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -9884,7 +9864,8 @@
    "sources": [
     "The New Indian Express",
     "bfsi.economictimes.indiatimes.com",
-    "The Hindu"
+    "The Hindu",
+    "cfo.economictimes.indiatimes.com"
    ],
    "title": "Stock markets decline in early trade on rising crude oil prices - The New Indian Express",
    "topic": "Crude oil prices",
@@ -10619,6 +10600,63 @@
    "ts": "2026-12-21T06:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5fe8a46156a5d6f6",
+   "impact": 5,
+   "line": "Brent crude held steady at $88.68 while Goldman tied WTI oil gaps to freight costs.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5",
+   "norm": "natural gas and oil forecast brent holds 88 68 as goldman ties wti gap to freight",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements and freight costs directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:46:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "6424c44e33fcf1bf",
+   "impact": 6,
+   "line": "The Bank Nifty index fell by over 700 points after a cyber fraud at Bank of Maharashtra caused selling in government-owned banks.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOanl1NzRWY2NXZVdvd0RXV1NSenFOaXZwRVpJc004Y3E5TUxpOUJRSzRnaVNwalpiUDdkWmpvc1VtTkQwQTRFSjhacWZ3aWhpUERteEV1T2J5OGxOaklMQWM5WVQ3NkhRRC1Zc1JUZGwxa0pfemExS0NkaW5JdGRYblA5TjAwWHExRmVKRzFuc1hUWk9JT0dSb0VVVElTTllScFdWOHl3cWswOVNBeUVWcG5ST2dUOTl2SEVEVVJjSmxicXk2SFBIaWJaTDZfWE5QcWNLWlFB0gHjAUFVX3lxTFBOb2MzeWg1R1U0UVk5MDNySDV2OWZzZkt4Y3lPblljYWpDVVU1VkVLWnpmUXozdGZ0ZUJoN0g4M1A1NHcyV295Zl9uT1lkSjZMS3k5WDVGNG1haVEwQ1l5M21DeGE0OWdDVnJWQ0liYWZOVk1FN09kXzJwMk9xWTVwNWtwY2k1LVl2SlV6N3h0amg1TjdhZWlUbV80bEtrdEl6Q2dUelBSckJrWUVxUkxPOUgwbUQwSDVSZS1ZbGRTQjQ0TkIwT3hFSzRoS3Z2WlNsTHpBTUpoZ2FxSU5CdFlicW5j?oc=5",
+   "norm": "bank nifty index falls over 700 points as bank of maharashtra cyber fraud triggers selling in psu banks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Cyber fraud at Bank of Maharashtra triggered selling across government-owned banks.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "The overall Bank Nifty index fell over 700 points due to the banking sector sell-off.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Outlook Money"
+   ],
+   "title": "Bank Nifty Index Falls Over 700 Points As Bank of Maharashtra Cyber Fraud Triggers Selling In PSU Banks - Outlook Money",
+   "topic": "Bank cyber fraud",
+   "ts": "2026-12-21T06:31:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11256,27 +11294,6 @@
   }
  ],
  "seen": [
-  "39f4cc9d4cffba55",
-  "5af29eefbc393405",
-  "4ac82b1ade810c75",
-  "64a9c6a5056dff50",
-  "aeeaf6941e83ffe0",
-  "bd50d94f2ba719f0",
-  "35b0fc4026d2fc39",
-  "06ea5ae9d3afd9cc",
-  "024d511d4ffd7f72",
-  "79c4f8e83e614137",
-  "d4803c6c060eeb6d",
-  "d77cda32c40de5f4",
-  "5b2945e8877f0576",
-  "3e2d300a4f26ab18",
-  "d9ddce9ca4fb33d3",
-  "cc7614300a272076",
-  "d068347e4102842a",
-  "cf9472f485802995",
-  "d7b70e06ba447abf",
-  "889c1b25a4994177",
-  "90b224e60431c413",
   "3b4909b6ec6d67d5",
   "40c1b827f35143ba",
   "91f8fbf4fd66ec6d",
@@ -15255,6 +15272,27 @@
   "9760c5a05694468c",
   "e9e8544718df2dbe",
   "0478667c545505da",
-  "dfacc14faa86f0aa"
+  "dfacc14faa86f0aa",
+  "c32e3df4fedb00dd",
+  "ccc4847c3394d82c",
+  "17a16307e787cf31",
+  "25dc4200e90b23b0",
+  "fce0bae82dd45fc1",
+  "70eabec0c0edf935",
+  "54326064c1b5e44d",
+  "d425fca134fb8c10",
+  "7eaff5c9d1a15eca",
+  "f9110a4b53cda0e8",
+  "b5a49e15aaaf338c",
+  "7f5a7a6e5248fff7",
+  "4a29109156bcb6fa",
+  "2c355955bbcdeff0",
+  "5d1350cefa797232",
+  "fd215ad708d3063f",
+  "0c20738830f6baac",
+  "94ca85347acf71ec",
+  "eb8baa78d04594c2",
+  "5fe8a46156a5d6f6",
+  "6424c44e33fcf1bf"
  ]
 }
