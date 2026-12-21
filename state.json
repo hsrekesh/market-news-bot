@@ -19,35 +19,19 @@
    "ts": "2026-12-21T15:15:52.946032+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases costs for the country, and a fall in major stocks like SBI pulls down overall investor wealth."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JQTh2U3Z4b1gtRXltQnZ1YnZ0UU92R1dqUFQwNzZmbm1LMlZFb3FSZ0c5QVVFX21hT3oxU3I3R3drRTBKc2RwLXlxaWx3d09fUjdNYW05S2g0MTFSQ0RBd0dJV01jdlJ0UU81QUpyNkV4cUpiZkk0Z3hxdjk?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (alivenews.co.in)",
+   "title": "Indian stock markets fell as global crude oil prices crossed 90 dollars.",
+   "ts": "2026-12-21T16:01:29.634235+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, and expensive oil hurts corporate profits and pushes up inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "228a6c4ec2671f4e",
-   "impact": 5,
-   "line": "Keki Mistry explained why the 49 percent FPI limit matters for potential foreign investments in public sector banks.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzB2R216TTkwX0JsSTlDOHRSd0FMNkM3QWFnbEU5U2haSE9CLU9tTVlkYjlENUhGMkNNNkJvSFdRXzlsS042ZWpzeDl0enJ2VVlrV3NPQ01uakg3eGliQmpBVi1pTENqc19SSWZMSG11Y05ncmJoYzQxbVlKX0xHQS10S3F3QnVONmZWUUF1ZmZzVUtQVjl6enVRbGIxdGV1N3p6bWxGbw?oc=5",
-   "norm": "psu banks set for fii inflows keki mistry explains why 49 fpi limit matters business news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Discussions around foreign investment limits could increase investor interest in public sector banks.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "ET Now"
-   ],
-   "title": "PSU Banks Set For FII Inflows? Keki Mistry Explains Why 49% FPI Limit Matters | Business News - ET Now",
-   "topic": "PSU Bank FPI Limit",
-   "ts": "2026-12-18T08:48:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10683,6 +10667,37 @@
    "ts": "2026-12-21T14:32:10+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e0efa1410fb45512",
+   "impact": 7,
+   "line": "Indian stock markets fell as global crude oil prices crossed 90 dollars.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JQTh2U3Z4b1gtRXltQnZ1YnZ0UU92R1dqUFQwNzZmbm1LMlZFb3FSZ0c5QVVFX21hT3oxU3I3R3drRTBKc2RwLXlxaWx3d09fUjdNYW05S2g0MTFSQ0RBd0dJV01jdlJ0UU81QUpyNkV4cUpiZkk0Z3hxdjk?oc=5",
+   "norm": "sensex falls 377 points nifty drops 166 as crude oil tops 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil costs create cost pressures.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce consumer vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "alivenews.co.in"
+   ],
+   "title": "Sensex Falls 377 Points, Nifty Drops 166 as Crude Oil Tops $90 - alivenews.co.in",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T15:09:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10690,15 +10705,17 @@
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
- "last_risk_check": "2026-12-21T14:46:05.604836+00:00",
+ "last_risk_check": "2026-12-21T16:01:29.634235+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "12713a0ebf252d56": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 2,
   "3b9908ccf12cb036": 2,
+  "3cbac2290f96b4c4": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10720,7 +10737,6 @@
   "bf75acd4b05020e4": 2,
   "c4b822e238ad9880": 2,
   "d5a74427ca9602e0": 2,
-  "e0efa1410fb45512": 2,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11362,17 +11378,13 @@
   {
    "score": 53,
    "ts": "2026-12-21T14:46:05.604836+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2026-12-21T16:01:29.634235+00:00"
   }
  ],
  "seen": [
-  "c7ff001054e7bc79",
-  "0c6f04201413b9c4",
-  "c26d8d9561b8815f",
-  "6ae973d7263bc692",
-  "19b64b5569b07837",
-  "a78ebe3d521e8bac",
-  "d3a3de1902b5fcc2",
-  "96b08a1cbd8de9f9",
   "cd1d968ba03c885b",
   "f70531026fb68f28",
   "1bdec31acfaeddca",
@@ -15364,6 +15376,14 @@
   "9b019a6da342d374",
   "d89cd23627b05f16",
   "09f343c4a2cab2e0",
-  "9c8d1b2442b007ab"
+  "9c8d1b2442b007ab",
+  "92869a0061cafc21",
+  "8e0f09afb52b9eae",
+  "d8a38707ded8c490",
+  "259e71cd336e6c2d",
+  "1221602a46496db6",
+  "230b5913eac85815",
+  "364e4cd297df7c0a",
+  "e0efa1410fb45512"
  ]
 }
