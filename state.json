@@ -109,102 +109,19 @@
    "ts": "2026-12-21T04:15:49.765999+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase the cost of imported fuel for India, which can push up inflation and hurt company profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSC12RzJDWW94Sm5FcHVQV3NLN08tdkhHRzBqanlCX2RheDBEdk9FU2tEcC14c2NER1VKUm5rYnplT2NacDNobEE5NWNCYXMyaGU4a192QTVndXNjUGxkVmFNdWdRU2M3clZ4dGppUDg5RkRkZktsUF9Fa09tc0ZVaEZQMU03U05XMHNfdWRxTXl3M3BlaEJfQzMtaDk4eDBnaEYyT1ItRFZDWXVQQ2hOV1d1Vm9IQ1daemNrV0NaM290Z2ljNHphVTMxWUVXUDZkTHBPekdidE00NE5QQWhOcXcwRXJVbGdaWERWR2hZVnFrcGVQWjhHWtIB_wFBVV95cUxPZmhxRVJkT0tQRVVwcDlJbGhRbXBzOVFqOHgzYzVaT1c3M2JlbmNzM2NBS3FsVFlFWHFSNmI4RVpvS1dDQndCSjJQV201U0RnamlQRW5ab0dfNTlQNl9ITWwtdkVjczFhUWZ6bm9jWU5FMWpva3BVX3A5cEp0bDBiNFJhTUwyLXBLNW93WXVkZDdqWFJEYlNsemhRVHVsNTNKRXFHak5kRkxDSFU4cEpvTDZiWmpYVXozekV0VTFUbjJhZHBldzlvRTYycXk4QzMzQkpCb3JLOUh3cGVGQURySm1tQ1ZIR1BOaC1yUjA4WkJDbUVTN3NOc08zTzJiRmM?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "Crude oil prices went up because of rising security threats in the Strait of Hormuz.",
+   "ts": "2026-12-21T04:36:58.991501+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and stoke inflation in oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "53c714a030b147da",
-   "impact": 3,
-   "line": "A proposed trade deal between the E.U. and India could lower import taxes on certain European wines.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNHVtZFdqVVg3ZUM4cXl2QTFndDMtaW5xam1odjlscjB0TVlVLVJLZTF5Z3YwWWk0MGZ1UTJwcy14bTBzWVBPUVJYZ0hKazNEbE5OVHBydVh5MHhqSnJPcjZTejlvVkdMdzZ2YWphWnlkeDZNckxVYlhKREZycnVGejY0ZkNYeDJzTktuQVdqd2ZTSGQtSkljWnJKdkVOTk5hU2Q5MFI1TUx3YVZFZVNKQUwyWjZVUDZ6cHN6aHNqVXAyakF2OExDd2RsQlQ2aUFMc1V6eXpaY9IB3AFBVV95cUxNMElDbGt2WVBqM2g4NXRMNDRjZThzeEplNDNQNlRKcHdXaXNzSU5vNDNVU1JpS0NWQllqRXZhOUVNb0Fxd1Q0d3ZoM053UlVydzZEQ0E4NHhLdFBOTG4ycHNQREFsY2RCT3FRN2laRVdFUGZhSU5PVmJFYjBzT29qNXlPckRheHUzb2pPcTlPWVlRZ214b1N1WHlfczg3ZVN3MVhNYVJEU2oxMzdVUjlWVmNKQzFEMmw5VUJPcXBpbndOY2xqdllTWks2NkdaSlNuVzRRNnVfUEIxMGsx?oc=5",
-   "norm": "e u india trade deal would cut indian tariffs on some european wines from 150 to 20 30",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Imported beverage costs and domestic competition could shift.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vinetur"
-   ],
-   "title": "E.U.-India Trade Deal Would Cut Indian Tariffs on Some European Wines From 150% to 20%–30% - Vinetur",
-   "topic": "EU-India trade deal",
-   "ts": "2026-12-17T18:39:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "90d1907c1178dd42",
-   "impact": 5,
-   "line": "Donald Trump spoke about upcoming economic pacts and mentioned tariff-free business involving India.",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS2NWOC1JM05PRlFOZFhqWkZJaXNPTWxQX1cxM2RLdHgwMEtxb29Eam9qVGFLNlk1R2p6T2lEZjFvNVo5a3d0bGdZd3A0elpyQTZvSjdEVWJfUDZ1Rm9MOGo2Z1hiOG9pXzVWMEZGbWdRc3UzUHZ0aE9ZYWpVcy1qLVZnYU5taU9OOGExSWlrS1QtUTNSRGgyR2Q3TlA1bDhVYzBwa1hGbUVRT0NxREdMa1FnMzlwZ3hXOUxkTV9td0drNWJVcVFtN3dLZDdQSmZBd1BZV0NmcXdvdG9yTDAwRGZJNFRCYWk2SXlsN1BIOG9XY3FCUF8w?oc=5",
-   "norm": "a lot of deals are in the wings donald trump touts major economic pacts highlights tariff free business in india",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "ANI News"
-   ],
-   "title": "\"A lot of deals are in the wings\": Donald Trump touts major economic pacts, highlights \"tariff-free\" business in India - ANI News",
-   "topic": "US India trade",
-   "ts": "2026-12-17T22:28:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "77f3314f32179827",
-   "impact": 3,
-   "line": "The US is holding early talks to send crude oil to China for refining.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOHNNWmhFdXZsMHBqLTVMWnNuSi00WDFIUFhlMkdWbHQ5d3VBYUM2RE95bWNkX01YbVg3Q1MzR0swNkxUdGxpTGxjWGtiaTIwZHB5OC0tT0xEaEpMRnMwTXhTZ3FYeHFiTkE0MGMtajdNQjM4c0V6M0dfQ3NybVVfYjBoZHB6VzVQaWI3ejdOdWVFM0NjT3djR0N2Vl9VMFoxWWRyVkQxWnY3QQ?oc=5",
-   "norm": "us in early talks to send crude oil to china for refining energy secretary says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Potential changes in global oil refining and trade routes.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "PrimeXBT",
-    "Serrari Group"
-   ],
-   "title": "US in early talks to send crude oil to China for refining, energy secretary says - PrimeXBT",
-   "topic": "US China oil",
-   "ts": "2026-12-17T21:02:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "a47a9b17cfcf1e0e",
-   "impact": 6,
-   "line": "US leader Trump stated that India and Vietnam will receive tariff-free trade.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVd6LWFnNGlycmpLNk5XRHpzOWhzM1FlVWJqS19KOUQ3aVBNQTd1S2xvT0thRkNkQlk4V0QxQ2NTb1dDZFRESkJoODV2WXNxU0hrOW5QYWtBdnN2ZU5LRjhMX182cVBadDk1Rjd5SGYyR0lKU2hHMkpsUFd4YWlzOWhDWWt2NDktTjFTRmFSTEdIY1JYdzhVMDRmWVZVS2g2NGNv0gGoAUFVX3lxTE9mTGx5c2NVVkpYZW00WkxQcERJTTV0RFJVRG0zQ1Bnd2dwbUo1NFVSTE5VcXVjNjFyWXFHcGZsOEhIQUlvY0hSQmQzZjZ2SGFxcDJxdk1tODJsS0UyRnM1aGZ3WV9VTXZRYmRrSFBlWlZ2aWxuOUFldU8yMjdnVUhsZUpQSnVrVlBUYTdTWFV4b29HYjlSUnU5Xy1vczFHUlJZUFk1UXczZQ?oc=5",
-   "norm": "trump says india vietnam to get tariff free trade",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "Al Arabiya English"
-   ],
-   "title": "Trump Says India, Vietnam to Get Tariff-Free Trade - Al Arabiya English",
-   "topic": "Tariff-free trade",
-   "ts": "2026-12-17T22:42:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10664,6 +10581,103 @@
    "ts": "2026-12-21T04:05:40+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bd841c7463c9b1af",
+   "impact": 5,
+   "line": "Crude oil prices went up because of rising security threats in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSC12RzJDWW94Sm5FcHVQV3NLN08tdkhHRzBqanlCX2RheDBEdk9FU2tEcC14c2NER1VKUm5rYnplT2NacDNobEE5NWNCYXMyaGU4a192QTVndXNjUGxkVmFNdWdRU2M3clZ4dGppUDg5RkRkZktsUF9Fa09tc0ZVaEZQMU03U05XMHNfdWRxTXl3M3BlaEJfQzMtaDk4eDBnaEYyT1ItRFZDWXVQQ2hOV1d1Vm9IQ1daemNrV0NaM290Z2ljNHphVTMxWUVXUDZkTHBPekdidE00NE5QQWhOcXcwRXJVbGdaWERWR2hZVnFrcGVQWjhHWtIB_wFBVV95cUxPZmhxRVJkT0tQRVVwcDlJbGhRbXBzOVFqOHgzYzVaT1c3M2JlbmNzM2NBS3FsVFlFWHFSNmI4RVpvS1dDQndCSjJQV201U0RnamlQRW5ab0dfNTlQNl9ITWwtdkVjczFhUWZ6bm9jWU5FMWpva3BVX3A5cEp0bDBiNFJhTUwyLXBLNW93WXVkZDdqWFJEYlNsemhRVHVsNTNKRXFHak5kRkxDSFU4cEpvTDZiWmpYVXozekV0VTFUbjJhZHBldzlvRTYycXk4QzMzQkpCb3JLOUh3cGVGQURySm1tQ1ZIR1BOaC1yUjA4WkJDbUVTN3NOc08zTzJiRmM?oc=5",
+   "norm": "crude oil prices gain amid rising security threat in strait of hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can hurt vehicle demand and margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T04:14:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b6e68a8280d9d34f",
+   "impact": 3,
+   "line": "Brent crude oil prices continue to find support from positive market momentum.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZl9qU0lnSTN6bkExeDFLbTdnNWRaWjRRSFh1MFl5a0xKWG1HUFdxcnJSeUxxSzFwVWctQURfclZSbzB0TjlNZEVxR3dvYmNRTXkzSjNBR0YyOGZyZ3FfblJIXzJTV05Bb0hxVXE3ZkdHV2xwOEd3U1N1anpTZEF3bF9SeVRwaGpFU1Bub1ZlNUp3U2I1b0RzRGVEWjZvR0MwU3RVTXQ1a2RXY3lPN0ZpSUNMN0k1SVRBU0NiLXFKUDE1VUc2R2RIVXZmN3JTbXVqX0U4NEdjNTFhcXhfUDFuWElnVHEtNVhSWlBtXzRB?oc=5",
+   "norm": "brent crude oil remains supported by positive momentum analysis 21 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Supported by positive momentum in oil markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Brent Crude Oil Remains Supported by Positive Momentum – Analysis –21-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T02:52:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "7886b3a0f8a358c9",
+   "impact": 3,
+   "line": "The Indian rupee opened 4 paise lower at 92.35 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVVU5VzEwQnlSdm9hNzg3bXFjdnFMb2Rxd2xuMlRPTnAxc2M3Ui0xbzYwOWUwR0tKQkJzeUhXNkVuNkFsU3lMZG92ZkVldlFwNXFuZVNuZjBzZHJZYzY0V0dnanVOV3h6WGdQQV9BcnFITDNWSnJVaFVMTENRY01JMjNjMlVoVVY3OEFZWWJZbjVqWHJGM2g3clZDUVFKNTUxOURaTTRGdklNS0hES3lSbHRoLVV4OTBhTWtwaTVzWmJTTUVyX3l0SnJwZ3hjbm4wS3J6NGVfMUh4eWgzbWp2SmlzcHFGVFUzV1pB0gHwAUFVX3lxTE5JYkVmNG1YM3RUY2hNQTZFY2N1cE51aWN1RDZFWXlhWHIyaXNvTHgyOTZyWTBTeHp4b2hkeURVRnJYSXhZbGhDOWJJVE9ON2d3dGt6N3BKY05heE5mWUVRVkhwemg4Z1pLbjlmeTNVd05XTUNPNnJqMGVycXNSaW81MFUtaXBZeG4yZFhyRFZTekx1eERtTF9tNV9sYU9jRjZNQmQ1Mzc2c1FZeXE3b1hUOTVZd0VZSVNLa0xvYXZvaGY0RHliOWxGSXo1dTFreHRSRF9KRXA3TmdjMldwS2p0S3dqY3hfUkJIYUN2VGhvZA?oc=5",
+   "norm": "rupee opens 4 paise lower at 92 35 per dollar brent crude stronger us dollar remain in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Rupee opens 4 paise lower at 92.35 per dollar; Brent crude, stronger US dollar remain in focus - Moneycontrol.com",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-21T04:18:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "b4e9d060394771fb",
+   "impact": 3,
+   "line": "The Indian rupee gained 14 paise against the US dollar supported by foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWNJZVloS2QtUjI3YlJfTU1Bemd2U3NEM0pDUmlkX2ppc3hvd0djMDZUTHZFX3BMM0RNRjFIQU5QTEJOSlRuUDRjWWd0bEoyQkZadDhtSE1jazlReXJXWjdBVTl3N1VrbXhNdV9tTTVEWjBfeGJrSU1MWWZGS1daVGlLc3RWLTlfVUtTdmlydk9rV1dicTkxeTVhMDRqbm5Bc1dOcDdnb0xiRTjSAbABQVVfeXFMTzBueEFsUEJjYjVOd2Rrb1BKeVozdFVqSFhyREpmS29BcFJOZWZPMnAzNzVqbVc2YXJUN19UdnVPeDk5Qk9PTkJTQ1luZGZGTGFtM1VjVzRZbWdVRERycV9YR185Y2ZWR1Iyd0NoUy1MSW1rckJ0MUVXbmtBSVJ2RmRNcmVZSndJMmtFUU9YN0gtVUlMTUJqVVppVVhsU2UyRW9zenJyX2lUUzJURExCOGo?oc=5",
+   "norm": "rupee gains 14 paise against us dollar amid fii inflows",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Rupee Gains 14 Paise Against US Dollar Amid FII Inflows - Rediff Money",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-21T04:30:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11293,36 +11307,6 @@
   }
  ],
  "seen": [
-  "f031a4e547b00123",
-  "4b51444b51421e6a",
-  "982de3c486e5474b",
-  "f9fd3b2bc97f3a57",
-  "b787b8002b7a9a08",
-  "f10eda03784dc4fd",
-  "e859ab92358f38b3",
-  "05e06d946554cd04",
-  "7584857afea42a68",
-  "d9f53c88ad8e2196",
-  "8d8f60ebead45e7c",
-  "61c7e4ee52a1af8e",
-  "678baaf261fc6707",
-  "3f8670c5f3377e91",
-  "957c1143b377db04",
-  "61a0886ab8136761",
-  "b8b1ba548098c885",
-  "6156891093110a36",
-  "8262cb101132a4db",
-  "356b8cde0884daa4",
-  "d3fa1836aab5c24e",
-  "b7aacfdbd1281373",
-  "899d78a474c0fc0d",
-  "33fdba084231133c",
-  "85d873e9a8ee63f8",
-  "2110f3a47be114bd",
-  "d2012e27d6741eb9",
-  "092f76e30378816b",
-  "1741b7de6d495f5c",
-  "e0f0d9eaeff2e75c",
   "3d782d66cfae8d87",
   "90e7948e026ff5a8",
   "bb3f62e425ca8f63",
@@ -15292,6 +15276,36 @@
   "ca8dc25be66f9b6e",
   "bf2ad70cf8787f21",
   "4152dde7b9357a92",
-  "84299e4239e25078"
+  "84299e4239e25078",
+  "c2e756f24e1dd445",
+  "a4006c738f63521e",
+  "6cea15fa624cfede",
+  "3713e6a40c2166e7",
+  "03ae9aad640179be",
+  "8a04a15b527632af",
+  "d45a6b3e44bd7ad6",
+  "226217a98c3e2e95",
+  "30bd7368df7d7a75",
+  "84cd1917dbebc941",
+  "f9cf9da76c2713e6",
+  "0c1ead0fa02941c7",
+  "6c333582d255c95c",
+  "ffa18609fc502d2a",
+  "025f61a0a39cdb63",
+  "d7e69f8af04a82aa",
+  "7ca666b4e911e194",
+  "f08ddb1e92b8a71b",
+  "7787de58d201edf2",
+  "a601b73fc336d431",
+  "fe5454afa25bd3df",
+  "37f377c0326ba20d",
+  "166bb85628761c5e",
+  "7693bec4657637e5",
+  "9cf6efff44190dab",
+  "bd841c7463c9b1af",
+  "b6e68a8280d9d34f",
+  "7886b3a0f8a358c9",
+  "b4e9d060394771fb",
+  "6f4098ff94e9e255"
  ]
 }
