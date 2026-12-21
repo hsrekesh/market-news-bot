@@ -99,88 +99,29 @@
    "ts": "2026-12-21T12:45:50.225907+00:00",
    "verdict": "positive",
    "why": "Markets care because oil prices directly influence inflation and the import costs for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGNMS2tCV2JTaHlnb19YVE5IcGNTRDdfblczRGZfUU80NlpYT1I5NE93bE1hZnFyaC1lSDRrS0ZnN2w3ZTRCRzQzQnhZanp5Vk80d3E2RlhIY2c4aHZEcEZEVHdVY1lNU1pWRTVlQmxOVDhNdnhkUElJRy0taDVJa2E5ZWd1RlUwMDh0a0ZjV3RtbXowOXk2amhENlNOcHQzNnM2ZlV1b2Jhb1BLS1U3cUx30gG3AUFVX3lxTE5hVWJHMnBQQ3A5R1Jja24tTXdqeXgzeE9BU0o4WGI2N3hvQkhrc1BoejBBNjhZR2FNd1owemZVVEZ2QXdJUEdDbFlYek9NT2lEQnhTYWFYcEpORVdTRk43OG9GOTlyNC1hV0gzYU5tZVg2N0hvWWZZWmI0Ynhud3BFbnhPbEZUU2k3eUFCUmg0bDJvQU5jbTY5NWpwZnROTlhqVnpKdUlBT3lGZnRCWnljVXM4UUs0Yw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Coinpedia)",
+   "title": "Goldman Sachs says crude oil prices are currently undervalued, raising the risk of a price rebound.",
+   "ts": "2026-12-21T13:15:53.885222+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import bills for net-importers like India, stoking inflation and putting pressure on the currency."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RVY1RoQkhFU00zWGszUDJ2aWJOa3dTdjBPNEU2TGdtZEJZWEVoZ2U0YktVbkdDVjJXUlR2SlVlTGI4amFvcGtUcnVXNHh5UEJxS3dpZXZ6c2gtQ2kycjNpNnNkbWNzQzgxSVNHTGV1WTlBLWR0bnhycWVfbS1uNkc5Q0JvVUlTUkhLS2x3ZHJNOThfWnNBNlhBYTl0QQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (APAC Media)",
+   "title": "The Indian rupee fell to 92.99 against the US dollar due to higher oil prices and strong demand for the dollar.",
+   "ts": "2026-12-21T13:15:53.885222+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imported goods and fuel more expensive, which can increase overall inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "675f88aaf0012885",
-   "impact": 3,
-   "line": "India widened its crude oil purchases to 41 countries in 2026.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkljTU9yOEEwZnlGV3pHU2RQQ2dLQ2NFS1dSbDRIemx1RTVVTC1XS0JBVjV1MEE0QnZvY0NJaVhNLWhTQ2hQWHhrTnlRZXNwdV95aFhjd1B4enFHamdPMW9xdmFmMVpwM2VIZElLc3dSU0VDSFo1VGYyZGQwSTBpSlE3a2w1WkZMUVpIUlJybE1YRVFuS3N4dHVwMllFczVNWVBhc2tIUQ?oc=5",
-   "norm": "india expands crude oil imports across 41 countries in 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Broader crude sourcing gives refiners more supply options, but details are missing",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsBytes",
-    "GK Today"
-   ],
-   "title": "India expands crude oil imports across 41 countries in 2026 - NewsBytes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T10:41:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "1bec63386943447f",
-   "impact": 4,
-   "line": "Gold prices are heading for a second straight weekly drop as expectations grow that the US Federal Reserve will raise interest rates further.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXdPVWFSS0NqUkZPWm9lLTJEZENnTXU0SlNzcU91OE42NVZwRmxuZ0NYVUdBeXhlWUF4UVNsZkdDOS1vVUp4aFdPWG5Nd0Q5YnpNb3lKLUo3d0pFb0Z4RndIQmVDUElZNlRudjVkblY1LU5UUkQwM1RyRFZPOTU4czFNQ2V2QklvWHJmaUNDblNMbjRLbmI4Y0RMMEV3T3QzWHc?oc=5",
-   "norm": "gold prices head for second weekly decline as expectations of further federal reserve rate increases strengthen",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling gold prices dampen sentiment for precious metals traders and companies.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen - Yahoo Finance",
-   "topic": "Gold price decline",
-   "ts": "2026-12-18T10:03:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "15bb57c08296cfff",
-   "impact": 5,
-   "line": "Global oil prices fell back after rising due to tanker attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "norm": "oil prices pull back after gains on middle east tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T10:10:01+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10766,6 +10707,89 @@
    "ts": "2026-12-21T09:19:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ab64fe96a7113389",
+   "impact": 5,
+   "line": "Goldman Sachs says crude oil prices are currently undervalued, raising the risk of a price rebound.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGNMS2tCV2JTaHlnb19YVE5IcGNTRDdfblczRGZfUU80NlpYT1I5NE93bE1hZnFyaC1lSDRrS0ZnN2w3ZTRCRzQzQnhZanp5Vk80d3E2RlhIY2c4aHZEcEZEVHdVY1lNU1pWRTVlQmxOVDhNdnhkUElJRy0taDVJa2E5ZWd1RlUwMDh0a0ZjV3RtbXowOXk2amhENlNOcHQzNnM2ZlV1b2Jhb1BLS1U3cUx30gG3AUFVX3lxTE5hVWJHMnBQQ3A5R1Jja24tTXdqeXgzeE9BU0o4WGI2N3hvQkhrc1BoejBBNjhZR2FNd1owemZVVEZ2QXdJUEdDbFlYek9NT2lEQnhTYWFYcEpORVdTRk43OG9GOTlyNC1hV0gzYU5tZVg2N0hvWWZZWmI0Ynhud3BFbnhPbEZUU2k3eUFCUmg0bDJvQU5jbTY5NWpwZnROTlhqVnpKdUlBT3lGZnRCWnljVXM4UUs0Yw?oc=5",
+   "norm": "oil price rebound risk rises as goldman sachs flags brent undervaluation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can impact vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Coinpedia"
+   ],
+   "title": "Oil Price Rebound Risk Rises as Goldman Sachs Flags Brent Undervaluation - Coinpedia",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T12:41:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "eec107b8cca7f25e",
+   "impact": 6,
+   "line": "The Indian rupee fell to 92.99 against the US dollar due to higher oil prices and strong demand for the dollar.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RVY1RoQkhFU00zWGszUDJ2aWJOa3dTdjBPNEU2TGdtZEJZWEVoZ2U0YktVbkdDVjJXUlR2SlVlTGI4amFvcGtUcnVXNHh5UEJxS3dpZXZ6c2gtQ2kycjNpNnNkbWNzQzgxSVNHTGV1WTlBLWR0bnhycWVfbS1uNkc5Q0JvVUlTUkhLS2x3ZHJNOThfWnNBNlhBYTl0QQ?oc=5",
+   "norm": "rupee falls to 92 99 against us dollar on higher oil prices strong dollar demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher oil prices and a weaker rupee increase import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "APAC Media"
+   ],
+   "title": "Rupee Falls to 92.99 Against US Dollar on Higher Oil Prices, Strong Dollar Demand - APAC Media",
+   "topic": "Rupee depreciation",
+   "ts": "2026-12-21T11:56:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "990dfe291b22c80d",
+   "impact": 4,
+   "line": "Gulf countries announced their crude oil reserves exceed 518 billion barrels.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclBSQXZTQ1FKd0xBeXNKT0tWSFdNQk8wOTk4OXpGUl9PdUJSZ0VvYkEyVklEaWFFdWgzQjZ4UmkwMXlIY1FjcmNZVGhGMzJ2YndUbGRsOE90NXpVelEtbTFhYjNEdGFpcUNfdnYzMTF0LThjcERZbXh3VTNTZU9tQldtRXNtenJ2YkRRWUJfNlFrd1ozcko0QWxMRWEyYThGbG15a3F4YWJHbVNTZk1KVGZVdTkySGRSZEhHLQ?oc=5",
+   "norm": "gulf countries crude oil reserves exceed 518 billion barrels gcc head says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Massive long-term reserves assure supply, but prices depend on immediate global demand and production limits.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "وكالة الانباء الاردنية"
+   ],
+   "title": "Gulf countries' crude oil reserves exceed 518 billion barrels, GCC head says - وكالة الانباء الاردنية",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T10:07:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10780,7 +10804,8 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "32dd6f8305d56a9a": 1,
+  "1fdc560d3a71cd38": 1,
+  "32dd6f8305d56a9a": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11433,37 +11458,6 @@
   }
  ],
  "seen": [
-  "3cc70fb077a525c5",
-  "cdf77facbfa917c0",
-  "7158586ae4fa3a9a",
-  "734ffd83960b79b1",
-  "c72eebb540a83f53",
-  "332b8281e98b4fc9",
-  "4651cbd91e6fc3b0",
-  "aa45bcf425fbff0f",
-  "e91e7271edb00bd8",
-  "1cbf952f9e72b59a",
-  "2f16fb49f2f6122b",
-  "e806c77ee9819feb",
-  "e62c5341d5448e12",
-  "f971b58ed41ee2db",
-  "2292c025a8870abb",
-  "21af78314dae69d6",
-  "c28a6791babe1609",
-  "14bd17834ccbd78f",
-  "3b7aaa91f0fda125",
-  "cdb61b5fda8d8221",
-  "c56639fa71763abe",
-  "53c714a030b147da",
-  "0b566574d67384a2",
-  "411038701422e74b",
-  "633347cb859d020b",
-  "17776f659e28e9a5",
-  "6a88730cbb65e2fa",
-  "90d1907c1178dd42",
-  "611071d89b48d1dd",
-  "0cd3a5311a60fe7e",
-  "6ccf9aa501cc3946",
   "86f12a12dfb5b85f",
   "83f922e132711c92",
   "752797f5ec2c5dc2",
@@ -15432,6 +15426,37 @@
   "0b80581aa46893a2",
   "a3fb6c43d24bcf2a",
   "4a1cbc591f2767af",
-  "1b6f20c594b5d4c3"
+  "1b6f20c594b5d4c3",
+  "2071f7dae8173542",
+  "66b772bea866898a",
+  "ed4fbb8ebce29a89",
+  "9dcc8e3453bb8511",
+  "872026d625904471",
+  "52c3912c7b8d5a7b",
+  "2f28425e9ef2e1b3",
+  "f656035010738b83",
+  "481551d1ede51976",
+  "f2fe09418524eff0",
+  "10928b3e1d812fea",
+  "d7a725434070943c",
+  "8d11ce47bb5da957",
+  "2b6839e207fd383c",
+  "d092f86236263b4d",
+  "8c560878997c126e",
+  "e9904c47e1504893",
+  "a3e2ab5d7be59032",
+  "a9f0a37ad1ede067",
+  "73e6060883c79eaf",
+  "26e18a55425baa36",
+  "339521155c6fff0c",
+  "e8ca2c6e079937cd",
+  "ca5c5abb0ad50364",
+  "dc32dfb513e604a1",
+  "6acbce178a069d07",
+  "b930eee7ff9da9df",
+  "ab64fe96a7113389",
+  "eec107b8cca7f25e",
+  "990dfe291b22c80d",
+  "53b181e090573048"
  ]
 }
