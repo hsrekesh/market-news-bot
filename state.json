@@ -125,64 +125,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "9b9773981657d405",
-   "impact": 6,
-   "line": "Reserve Bank of India committee members warned about rising inflation and weather threats while disagreeing on how fast to raise interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGV5WFI0N3oxUE93bV9DVVVFWkhMLXd4SFNNMllJUnd6cUhFc01SNEs0ZGlWRFloeHFIZEtyNzNSTzlna1lZM3VfOHhvWURLY1lvNk9jandtQTFxS1JlTlFWUkJCQXZ3Y1djanRFYnBCSmw5RWRyT0FsS2VPWTJRNDBUc3RoT29zTzRWcVZEb1kwcmdNclU0UG8tY1ZROWZSYzFiQ21iM2RtMS1udUptXzBBYzk1WVYwZmxVZjB3cmNFZlEtbkw4Y1hIRjB4NGlDZFJnTEZuTzlIY3Rfd3VZMVhqVFEzZVRQNkxRb0pScWpZeF9w0gH6AUFVX3lxTE5fbloySUhKTjZHTTB0Ymc4dEJ2enJLNHNGdV93SkpJWmwxa3BiOTNEMWlqTm85UWNzaWpzSjUwWm92WWU2aGlQX0Rxbl9UTlZ4OHFMRllUVHE1TmJrNmhXOWVoajF3c3VXSmdTVzFrQ3VVS2dyeEVZc0JtTzhvelZzWEY5bUFxZExNTHJ1ZV9pME5ubkh4bS1acE8xSzJNdl9EQnRnTUh4NDRNV2piZVVoNERldS1aUnYzbUE1azVrRmpNWl9xckdVeWpjdzloLUI1SVdDTUJtSDBXSklKN2lfS1AwVlVsdGMxdGpVbTAwaTlHb2lkUmVjZ0E?oc=5",
-   "norm": "rbi mpc minutes members flag broadening inflation risks el ni o threat differ on pace of rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Uncertainty over rate hikes affects borrowing costs and loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Weather threats like El Nino can hurt farm output and raise food inflation.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moneycontrol.com",
-    "TradingView"
-   ],
-   "title": "RBI MPC minutes: Members flag broadening inflation risks, El Niño threat; differ on pace of rate hikes - Moneycontrol.com",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T12:31:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "16eeeacd58c5c99a",
-   "impact": 5,
-   "line": "Financial firm JPMorgan forecasts that Brent crude oil prices will drop below $70 in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUUzT2s3LTI0Nm9FcFFoeFYwWlc1bUJpX1p0SlhzYlF4WXhVVUhUbVJFRUxJNF9LZUlLQUhiT1BaTE5IZlRlYkc5U29RVWhGZ2FlQmlIOUYzQldTRkRtYXl3cWJhX1VDNkhuZU1ad0d1bnQ5TFQ2VGdZTjZnd3J1TkQ4YVhmOThjc1FYN3llZTVzcEJFOXo0?oc=5",
-   "norm": "oil price forecast 2027 jpmorgan expects brent to fall below 70",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices generally reduce revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Coinpaper"
-   ],
-   "title": "Oil Price Forecast 2027: JPMorgan Expects Brent to Fall Below $70 - Coinpaper",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T12:58:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "246d1931a5ed9853",
    "impact": 6,
    "line": "RBI Governor Malhotra stated that interest rate cuts are currently off the table.",
@@ -10755,6 +10697,58 @@
    "ts": "2026-12-21T15:03:11+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7f857d8f0cf7beed",
+   "impact": 3,
+   "line": "Saudi Arabia's crude oil stocks increased in October even though their exports went up.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGZWY3NVNWVCU1F2bUNmcUhGeVlNeFBnVENTN0NmeGVMUFVuaTRYQVlCYTdMaURDZjd3bTFGVWpiNlRWMWNycTMtYVA1RmYxa1NPTklPNU5tMVNSQ0E2cXlWN2JtLWpyTTJ5c3JxbUJBXzNYa0NqczJ2ajdlQXozTkthdE5jdDE5b1J2RVFtdzNwRkY5czhpVDRGcGw1M0VrUWg2ZHlkMmQ?oc=5",
+   "norm": "saudi crude oil stocks swell in october despite rising exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Saudi inventory levels affect global crude oil supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "Saudi crude oil stocks swell in October despite rising exports - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T13:43:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8f1c761dc85b869f",
+   "impact": 3,
+   "line": "Crude oil prices have fallen, affecting oil-related financial products.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BmT3hER2thWFRQTFNLdmh1b3FiY1VERTdXcGozZ2d4VUFSb0VvZng4MGVVVWdFRWt3Zkpxbk82ODAyX2llVmJDVXM0dnZta0RQNEJ2R3hrLVR0cWFjMmhVWDhRTHRPWGYtbGU3aFZCRzhlTzZoZDJhVmhtdzhUam83eTllbHBR?oc=5",
+   "norm": "update on the sco etf as crude oil falls nysearca sco",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices affect energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "title": "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T18:18:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10770,7 +10764,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 2,
-  "3b9908ccf12cb036": 2,
+  "3b9908ccf12cb036": 3,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10780,7 +10774,6 @@
   "68c1e5b711708c16": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7f857d8f0cf7beed": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11441,11 +11434,6 @@
   }
  ],
  "seen": [
-  "50f027dc6d5c0219",
-  "726d8be585603ca5",
-  "ebd978d071c379c2",
-  "87b4ffbc47793494",
-  "9ac5740fbe5fa801",
   "ff4c3b0d90795c6d",
   "44aa6f928f057167",
   "858e2b5f88599a69",
@@ -15440,6 +15428,11 @@
   "9239dd84a8c0c912",
   "fc4f9961597612db",
   "4789b90c87a7a4c6",
-  "e801deff7c889446"
+  "e801deff7c889446",
+  "fb33dfa1945b4415",
+  "52c9e009bf834d16",
+  "7f857d8f0cf7beed",
+  "a262ebc680e59bc1",
+  "8f1c761dc85b869f"
  ]
 }
