@@ -139,66 +139,29 @@
    "ts": "2026-12-21T00:45:49.205261+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases import bills and stokes inflation. This can hurt corporate profit margins and pressure currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUVwZ2oyM3BiQV9rR1NGQU5ib2FzTVJvYkl5LWljWThjVTJJYVZpSXlxZWoyaXZURnFiSVJ0Ym9JNnRWUkxROG5PT1FFYm9fYXUybmdRM3VFbEdsZnlRS1JpYzFSQzR4cmtHVjdRM1pFWWg2TjZxLVhrUWpuNUVXa2d2eGpaMW5mNkgtS0wwV3k5WGtMakRSanNUVU11cm1aMkJIWGw2S29kQVFCUm1tbGVyRHZpbVUtRHFB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Brent oil prices may rise further to the range of $91.89 to $92.78.",
+   "ts": "2026-12-21T01:01:20.603112+00:00",
+   "verdict": "negative",
+   "why": "Higher global crude oil prices increase import costs for countries like India. This can put pressure on the domestic economy and inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlRjTFQ0eDNGWklBNEZNZmpYcFNVRVFMRVYzY0JFcHBjckhnblZOa2c2VHV4cFltS1lpd2JQbDQ4VmhuT0FQSTJ6Yng1Nm9rVkdkM3FzS1MxRnVNa01DZ1o3S1lEZlJxMzR2Zmc0UjRQTldIbEp6MTVDZ2x3S182blJjSVJYcFNyRmxIRDNVakc3ZFV2dkZXZTZhVXhEQmNGMC1kVjl1by00bFVNM1U1N3NuZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moomoo)",
+   "title": "Middle East attacks push crude oil prices above $90 per barrel.",
+   "ts": "2026-12-21T01:01:20.603112+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India is heavily dependent on imported oil, and higher global crude prices increase import bills and stoke domestic inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "66dcc49655237ef3",
-   "impact": 5,
-   "line": "An analyst suggests that credit risk might push the US central bank to lower interest rates by spring.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzeXhBaGxDY2VNa3cyX1VvaWRLa3Z6ZnZDcVJpdlNtVjFHb3VXcmo2V1NUdDE2VGRHNmNwcFpRLXAybmtzMVA5UXRGaDVXTTBaTEkzbHFNR3E?oc=5",
-   "norm": "credit risk could force fed rate cuts by spring mcdonald says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower interest rates affect lending margins and credit demand.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "Credit risk could force Fed rate cuts by spring, McDonald says - www.tokenpost.com",
-   "topic": "Fed interest rate",
-   "ts": "2026-12-17T15:40:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9a1c11ce020484c0",
-   "impact": 5,
-   "line": "Crude oil prices went up because of risks around the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdHVmRud19HT2U4dC1nQktLRnBXNzdoQ2Z4c2pERlBMMTRaR2txZHNHTXhGb25DZ18wOTlUN0N2N295Y19HbEJqR2tuR2ZlTXNvN3BSYVFMZjlLbmxoMHVha1E1a1NiS1ZfOUJwS0tlQzZ3bUpoT0N2aDBYYmZhSGR2TzFuV2FHdXNwaWJlblByRU15SEdSUXZpMUVCOEk?oc=5",
-   "norm": "crude oil prices rise on hormuz risk 17 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher oil prices can hurt auto sector margins and consumer demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise on Hormuz Risk, 17 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T18:11:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10659,17 +10622,75 @@
    "sectors": [],
    "sentiment": 1,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "TradingView"
    ],
    "title": "Gold rises as markets await US inflation data for Fed rate clues - marketscreener.com",
    "topic": "Gold price rise",
    "ts": "2026-12-21T00:39:38+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bff2ac7d7930b159",
+   "impact": 5,
+   "line": "Brent oil prices may rise further to the range of $91.89 to $92.78.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUVwZ2oyM3BiQV9rR1NGQU5ib2FzTVJvYkl5LWljWThjVTJJYVZpSXlxZWoyaXZURnFiSVJ0Ym9JNnRWUkxROG5PT1FFYm9fYXUybmdRM3VFbEdsZnlRS1JpYzFSQzR4cmtHVjdRM1pFWWg2TjZxLVhrUWpuNUVXa2d2eGpaMW5mNkgtS0wwV3k5WGtMakRSanNUVU11cm1aMkJIWGw2S29kQVFCUm1tbGVyRHZpbVUtRHFB?oc=5",
+   "norm": "brent oil may extend gains into 91 89 92 78 range",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Brent oil may extend gains into $91.89-$92.78 range - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T00:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b235ef271ed73256",
+   "impact": 7,
+   "line": "Middle East attacks push crude oil prices above $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlRjTFQ0eDNGWklBNEZNZmpYcFNVRVFMRVYzY0JFcHBjckhnblZOa2c2VHV4cFltS1lpd2JQbDQ4VmhuT0FQSTJ6Yng1Nm9rVkdkM3FzS1MxRnVNa01DZ1o3S1lEZlJxMzR2Zmc0UjRQTldIbEp6MTVDZ2x3S182blJjSVJYcFNyRmxIRDNVakc3ZFV2dkZXZTZhVXhEQmNGMC1kVjl1by00bFVNM1U1N3NuZw?oc=5",
+   "norm": "middle eastern shipping faces a crisis iran escalates attacks pushing brent crude above 90 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Moomoo"
+   ],
+   "title": "Middle Eastern shipping faces a crisis! Iran escalates attacks, pushing Brent crude above $90 per barrel. - Moomoo",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T00:51:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11280,16 +11301,6 @@
   }
  ],
  "seen": [
-  "8544b6b19f914417",
-  "2f01c23f6d3917c1",
-  "77ceea67ade9849c",
-  "80137512eb2b94e1",
-  "8a7f51f8871a4d8a",
-  "00fb15a8e3768de9",
-  "24cce760efa074f3",
-  "a146c04fc3f5a5ea",
-  "e5c1fbbe2eb70b0a",
-  "aa32fcc51373031e",
   "4ac84ce14dc5257f",
   "351d122cb764d3cf",
   "dc11326b5bcacb16",
@@ -15279,6 +15290,16 @@
   "d39ec9c25e1d5417",
   "d2f03f29cc1d0eaa",
   "0a36c146e20b9e7c",
-  "36634d8789194a67"
+  "36634d8789194a67",
+  "0f8572781b393bf7",
+  "ae2a2bb227fdeef4",
+  "c826bd63acc6b808",
+  "b84db3a052205a93",
+  "f58f93bead394f42",
+  "bff2ac7d7930b159",
+  "b235ef271ed73256",
+  "a3c1fa801566c2a0",
+  "d566db1d3a9b0b9f",
+  "fc03ae6e422abb39"
  ]
 }
