@@ -69,62 +69,29 @@
    "ts": "2026-12-21T07:01:42.363851+00:00",
    "verdict": "negative",
    "why": "Markets care because banking stocks carry heavy weight in Indian indexes, and cyber incidents raise safety concerns for financial institutions."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV1I2SDdZR3drZ2RNT2pRVXFVQ2Fpc0VqNUYwQjd0eHYtTk1YMGVtZU5TTXFReVo4c0hfX20ySDJHSGtHSVhZT1Mtb0RfNEM1azlSU1U0alVRVnlpdWZUeGx1cHpLNDhRZmljYXFCdC1wRW5mbllsQm9lYkZEcUtja1JyTWF2bXZiN1lxQmV5OERZeGx6RmRIVXhhaGlZakNJak5DRlVCRUFyOHJXVGVHcW9kUHo2M2x0NXlYQW9qRlh6VWNScmxTN215X1FlUmlibTlGUkdBNUdVYjU4dHBqOTFzaw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "Indian stock market indices Sensex and Nifty 50 traded in the red due to high oil prices and bond yields.",
+   "ts": "2026-12-21T07:16:00.230757+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil and rising bond yields increase costs for companies and pull money away from stocks."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclVCbjNuVHlwb2NRNHpwV2pTMm5rN2RpY2kxakpCSmFGVFc2ZzJ2X1BZaG9mcVRpUEpLcUZ5ZzNYUlRGc2ZjYjYtNFh2UmxiRWJseGJDMTJqTXlLaTZmSUFQWURqOFYtd01uVm5KeGR6aW9DTU9idllhVFZMSlQwZzF6TVpMOGR2bTh1VGtBT0pUUDNGOXBSdQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February after a total rise of 75 basis points.",
+   "ts": "2026-12-21T07:16:00.230757+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a pause in interest rate hikes means relief for borrowing costs and stability for loans."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "940137ac3156b353",
-   "impact": 4,
-   "line": "The Indian rupee opened slightly higher against the US dollar at 92.22.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX0JqRFB6T0oyVXNaRjJYUGZyV2JCM09FTFRWMGg1ZEQ4Vl9QRS1qU2t1RGdTS3l3bmN4c0dfLXY1cWNJN1hGYlpQMDFNZFZiemVmaVBZSU0zNXk2UWFfcF9aM1Fhd01mQ29HQUQxSkkxbVlIVmVJbDg4UTRhV2VybHpwRWpORVdma1I2SWFGZlJfd3V5NWJpSkd0MHNhdUlaMTJZTE0xd0U3T01qbjFWVkh2OXlET2gzOVg0UXN1UTNUUlNlWVNWeDg5Q0hITWhQMzE0TjNfS1FTS0FHclQ0?oc=5",
-   "norm": "rupee opens 8 paise higher at 92 22 against dollar oil prices remain a key headwind",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High oil prices act as a headwind for the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "Moneycontrol.com"
-   ],
-   "title": "Rupee opens 8 paise higher at 92.22 against dollar; oil prices remain a key headwind - TradingView",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-18T04:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "97f13b0134cd86fa",
-   "impact": 6,
-   "line": "The Indian rupee traded at 92.20 against the US dollar as oil prices recovered.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1gyUHBVaVctSnIxUWpJVWJ1Z2Y0ZzlDNEQ1TWM2cnhTMG5XdVRwUkJYRVpWTGVhbV84QjVIdk1Ud0RYZ0lrUWRaVi01ZU12di1mYUYzRjRTZTBHcXY3OG9ENlZyTmowUklud2Z4X1V0TkpfLThvRVNKbzltR0dxcjRXZmZ3M0pLaVdjUjhTU3N2NEZIdFhtRjllM3d4Qks5SUJQTlM1QXZ2UmxpQm5wcy1nZVR1OFNjbHZuc2p1ONIBxAFBVV95cUxQZXdpcTY5THZsZ2Q1YTJuaGpOcEpBNXJBUHN2NzZuNWZzQkI0RVhaajlqYi1nc3dtOEs3QlhhTk9pTFRNNUh4c2dHb1hBbV8yZkNPb2p4eURaY3pLaEZZOTY0bHZrY2c0ZTNZR0dTQXRZQ0VBcklpMS11ckFFY0hUNEI5WkRZSlF6d2h1Nk9CdlM2clhuUFp2WHRxVi1zUWFrUTlHMVFqWjE0d2NBWC1vQ0EtZko4UlM4UExBV2VOZkc0dDNx?oc=5",
-   "norm": "rupee at 92 20 against dollar key factors to watch as oil prices recover",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are recovering.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Rupee at 92.20 against dollar: Key factors to watch as oil prices recover - CNBC TV18",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-18T03:55:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10200,7 +10167,8 @@
     "The State",
     "Fresno Bee",
     "Reuters",
-    "Charlotte Observer"
+    "Charlotte Observer",
+    "The Straits Times"
    ],
    "title": "Oil prices up as Middle East attacks stoke supply uncertainty - The State",
    "topic": "Crude oil supply",
@@ -10657,14 +10625,80 @@
    "ts": "2026-12-21T06:31:29+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e64bcf92af24c2fe",
+   "impact": 7,
+   "line": "Indian stock market indices Sensex and Nifty 50 traded in the red due to high oil prices and bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV1I2SDdZR3drZ2RNT2pRVXFVQ2Fpc0VqNUYwQjd0eHYtTk1YMGVtZU5TTXFReVo4c0hfX20ySDJHSGtHSVhZT1Mtb0RfNEM1azlSU1U0alVRVnlpdWZUeGx1cHpLNDhRZmljYXFCdC1wRW5mbllsQm9lYkZEcUtja1JyTWF2bXZiN1lxQmV5OERZeGx6RmRIVXhhaGlZakNJak5DRlVCRUFyOHJXVGVHcW9kUHo2M2x0NXlYQW9qRlh6VWNScmxTN215X1FlUmlibTlGUkdBNUdVYjU4dHBqOTFzaw?oc=5",
+   "norm": "market midday 21 december 2026 sensex and nifty 50 in red as high oil prices and bond yields hurt sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "High oil prices and negative market sentiment weighed down the sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Market Midday, 21 December 2026: Sensex and Nifty 50 in Red as High Oil Prices and Bond Yields Hurt Sentiment - Kotak Neo",
+   "topic": "Market Midday Fall",
+   "ts": "2026-12-21T06:55:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "bc599fe5773bb2fc",
+   "impact": 6,
+   "line": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February after a total rise of 75 basis points.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclVCbjNuVHlwb2NRNHpwV2pTMm5rN2RpY2kxakpCSmFGVFc2ZzJ2X1BZaG9mcVRpUEpLcUZ5ZzNYUlRGc2ZjYjYtNFh2UmxiRWJseGJDMTJqTXlLaTZmSUFQWURqOFYtd01uVm5KeGR6aW9DTU9idllhVFZMSlQwZzF6TVpMOGR2bTh1VGtBT0pUUDNGOXBSdQ?oc=5",
+   "norm": "rbi may pause rate hikes in february after 75 bps rise says nomura",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "A pause in rate hikes stabilizes borrowing costs and reduces pressure on loan books.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable interest rates can encourage home buyers to take loans and buy property.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "RBI may pause rate hikes in February after 75 bps rise, says Nomura - FlipItMoney",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-21T07:06:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T05:31:07.429467+00:00",
- "last_risk_check": "2026-12-21T06:15:49.668616+00:00",
+ "last_risk_check": "2026-12-21T07:16:00.230757+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11291,37 +11325,13 @@
   {
    "score": 52,
    "ts": "2026-12-21T06:15:49.668616+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-21T07:16:00.230757+00:00"
   }
  ],
  "seen": [
-  "3b4909b6ec6d67d5",
-  "40c1b827f35143ba",
-  "91f8fbf4fd66ec6d",
-  "7492735386d914a6",
-  "3950db8d647e7357",
-  "9deef8b95b4c3509",
-  "f5876a3b51178860",
-  "96b0d718b72c0db4",
-  "30ca4b716f73b2f4",
-  "593c371e73b0e433",
-  "4e0decbac76aef93",
-  "aafd2ce9bc740e3d",
-  "173ccd5c8d4232de",
-  "857722474ad01b6e",
-  "4174896a57c6868d",
-  "7c1003f1eac20640",
-  "ffeb18b7aee881f5",
-  "01f6c4cc9af8f7ce",
-  "26683c6e7bb38e5b",
-  "e8f43145a56f592e",
-  "43020df5ab3001fa",
-  "e86a4026e6517508",
-  "78cd005554a9dc18",
-  "aeb48cbe2103e0bd",
-  "cc81ce2bf29ba0c5",
-  "ee3253035d07e60c",
-  "3a4f53e5067227ab",
-  "aede48c7956fa2e2",
   "28a359d39d77d220",
   "6fed1aa13e9c6c6a",
   "0269a6ddcca11e88",
@@ -15293,6 +15303,34 @@
   "94ca85347acf71ec",
   "eb8baa78d04594c2",
   "5fe8a46156a5d6f6",
-  "6424c44e33fcf1bf"
+  "6424c44e33fcf1bf",
+  "cc7614300a272076",
+  "d068347e4102842a",
+  "cf9472f485802995",
+  "d7b70e06ba447abf",
+  "889c1b25a4994177",
+  "90b224e60431c413",
+  "03a4b3062996e846",
+  "3f11d89b96cdbf70",
+  "53aea3af1c827753",
+  "48b0e554d5208b28",
+  "b914a42494177426",
+  "e2330513ebd9ff07",
+  "48857912877aa6d8",
+  "b011ece2eb5110a5",
+  "c40391958220afa7",
+  "93ad8959324595bc",
+  "c2d12d308ce84e8d",
+  "aec2483003bbeb70",
+  "45a20e28de6176ff",
+  "d6bf3d353440b309",
+  "cb9d6a20dda04ef8",
+  "9949d61888cd8b1c",
+  "d2bdde8c89198587",
+  "e64bcf92af24c2fe",
+  "ee5fb3f649c38511",
+  "581762b33c8520fc",
+  "e9d17c558a500155",
+  "bc599fe5773bb2fc"
  ]
 }
