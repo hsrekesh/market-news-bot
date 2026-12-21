@@ -239,55 +239,19 @@
    "ts": "2026-12-21T02:01:21.366359+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase costs for businesses and push up inflation, which can slow down economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWVoTXRXZnJyMGhkei1RM3dobFZ5Zng1b05TWnJ5cnlaWFNGWk1haTFPTkc2cXNSN0IwMHdMcE9iTHFuZ3k1MnNLQzUxNWhWWlNVY3p3QVE5cHVpYWt2cktrNXluYUJULUhhQ1RwWnk5VW5URm5HRHBQdEt6emdLVDNUSUtGT2hUNkQyRU5JVS16bmxPZXFRWTFvRmhqLWxLNVZXSTA2VUNTdw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Moomoo)",
+   "title": "Trump pressured the US central bank to significantly lower interest rates.",
+   "ts": "2026-12-21T02:15:50.953614+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because major shifts in US borrowing costs affect global fund flows and currency values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "a0d2d6f258d0c288",
-   "impact": 3,
-   "line": "The British Pound dropped sharply against the US Dollar after the Bank of England announced its interest rate decision.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZVA4Yl9iVVYwS2FjbHJZRm1KdEVNTTJpaXRuZjFIV1FtVVBnWFk5T21EU00xSkdfa1h1R2lMak5IYnc1TXZaTmlOVGtXbnhSUnNiUEdYckZiSFplZXZkaW9CUHlyOVNkZ3BYVTZkR0o1RzhJMXhPUHZ4Skc0ZkdJMWI4VW1hdTNjR0RSYmJCLVU0M1gwQXBMR0VHTTdRclhjNXUzMnc4WDNQZHo0dS1zcXRiakpKY05mQVFKTnVwb045M1dpUE02cFFnRmh0VjgzaUFr?oc=5",
-   "norm": "pound sterling price news forecast gbp usd spikes down after the boe s monetary policy decision",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Pound Sterling Price News & Forecast: GBP/USD spikes down after the BoE's monetary policy decision - FXStreet",
-   "topic": "Bank of England policy",
-   "ts": "2026-12-17T17:54:03+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "3b238ab66ca719a9",
-   "impact": 6,
-   "line": "The 8th Pay Commission may support economic growth but could also lead to higher interest rates due to inflation.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaTlkR050QXhYcEJtcTRHYzNsVGdtdmZESDYwcXlwbkplM1BvYzhnU0RvTHc0ZFg3aWRmTzFZOWhla3BLUGlQUWEzbVZmaTlqb1A2MlE3UXB4VmlMSXJTTnRZOU9wb0diRkNaWmY5U0RrY3lpTGg1U2VhS18tMXdLOVdZeVhOSTNrNmUyVEpqSTJqQlhRdEVfNGlQMXFKLXFYd2dPd2NnMHRHNUFXbjhVOEhvNnFKODVRQjg4ZTh5cVVPM1JRUkUwblZwR2JNZTRlb2o4OXNwVUNrQU5xdjAxdTZOR2Z6UQ?oc=5",
-   "norm": "8th pay commission poised to support 7 2 gdp growth in fy28 but inflation may force rate hike here s why",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates impact loan growth and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Zee Business"
-   ],
-   "title": "8th Pay Commission poised to support 7.2% GDP growth in FY28, but inflation may force rate hike. Here's why - Zee Business",
-   "topic": "8th Pay Commission",
-   "ts": "2026-12-17T13:52:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10476,7 +10440,8 @@
     "marketscreener.com",
     "TradingView",
     "KLSE Screener",
-    "NST Online"
+    "NST Online",
+    "The Economic Times"
    ],
    "title": "Gold rises as markets await US inflation data for Fed rate clues - marketscreener.com",
    "topic": "Gold price rise",
@@ -10739,7 +10704,8 @@
    ],
    "sentiment": -4,
    "sources": [
-    "BusinessLine"
+    "BusinessLine",
+    "The Economic Times"
    ],
    "title": "Crude oil prices rise above $90 on supply worries stoked by Middle East attacks - BusinessLine",
    "topic": "Crude oil supply",
@@ -10772,6 +10738,53 @@
    "ts": "2026-12-21T01:50:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "86f5c92130a1d548",
+   "impact": 3,
+   "line": "Crude oil prices rose while gold remained steady as everyone waited for important US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNekxIZ2tTbHhiTlJjaFNBWUtUNldLLTBBeGd3NUF4d0wzanE1LTU0VmFucmJxQ1NETTNIcjV6QUtWejg5d0pGR0lIUzlEY2g2UUlrUzNpYUJUekx6d1Bvc0NjQjJxUzlINXNXYXVCNmJ5MkZuYUJYR3Q2aDFxZmUzNU8wNHAtRUthOEhmS2hPOGFsUDFTRUVnMGMwVHRaOE1IT0tGRUFzQjNBNUZoMU9QUnR5MERYNXZnamltUUJUTHp1Y0xmT0Zpc05CNnQ1YlBxWHRXcm5XZw?oc=5",
+   "norm": "commodity corner crude oil rises gold steadies ahead of key us inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices rose.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView",
+    "Moneycontrol.com"
+   ],
+   "title": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data - TradingView",
+   "topic": "Crude oil gold",
+   "ts": "2026-12-21T01:59:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b43aa9511793c133",
+   "impact": 5,
+   "line": "Trump pressured the US central bank to significantly lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWVoTXRXZnJyMGhkei1RM3dobFZ5Zng1b05TWnJ5cnlaWFNGWk1haTFPTkc2cXNSN0IwMHdMcE9iTHFuZ3k1MnNLQzUxNWhWWlNVY3p3QVE5cHVpYWt2cktrNXluYUJULUhhQ1RwWnk5VW5URm5HRHBQdEt6emdLVDNUSUtGT2hUNkQyRU5JVS16bmxPZXFRWTFvRmhqLWxLNVZXSTA2VUNTdw?oc=5",
+   "norm": "trump has renewed pressure on warsh urging the federal reserve to cut interest rates by 300 basis points and boldly claiming that the u s could reap 20 trillion in economic benefits over ten years",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Moomoo"
+   ],
+   "title": "Trump has renewed pressure on Warsh, urging the Federal Reserve to cut interest rates by 300 basis points and boldly claiming that the U.S. could reap $20 trillion in economic benefits over ten years. - Moomoo",
+   "topic": "US interest rates",
+   "ts": "2026-12-21T00:52:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11394,22 +11407,6 @@
   }
  ],
  "seen": [
-  "d05bbb8315c24474",
-  "1fc18d308155ce27",
-  "80147ce1dacb9414",
-  "152908d92c5482bb",
-  "58f2d2e10b43a1c1",
-  "df749c8b7d82e023",
-  "1da8038982fb2140",
-  "9b0318f3256f48f3",
-  "2363f95a0a4bc172",
-  "76150a49a922ba5b",
-  "0645ba0c4fedfe22",
-  "ab59f77de55e2c0a",
-  "40a6b42920c81d5e",
-  "6d2c0fa1303d7b95",
-  "e86f47d46de934bd",
-  "c78b99a4151ac1f0",
   "f73444a1736641a6",
   "bf8e29ae32107077",
   "32e409b6a65eb4db",
@@ -15393,6 +15390,22 @@
   "3fe8c8004e4e932b",
   "696d9d38c919784f",
   "fcff7e45a600aac3",
-  "c51075d3a6dc6522"
+  "c51075d3a6dc6522",
+  "89c5904840750d68",
+  "ea43bce5e2153d24",
+  "3d1afbb85dc0bf25",
+  "0ab0e92aeac06e70",
+  "f1d79cdaa8a80dcf",
+  "64cf678eddedfaad",
+  "603db2c18d5f9ae2",
+  "6b5b30feab107881",
+  "7188b8e6857ed2c8",
+  "02a4876f8b8e0266",
+  "24a2819874cfcb19",
+  "86f5c92130a1d548",
+  "4b30ef6ff57d123f",
+  "b43aa9511793c133",
+  "5fa36f5bb0e54e98",
+  "45dd1ea5fad1817d"
  ]
 }
