@@ -189,45 +189,19 @@
    "ts": "2026-12-21T01:15:47.411123+00:00",
    "verdict": "negative",
    "why": "Markets care because disruptions to oil shipping routes can quickly push up global energy costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQmZNSng2VDJWTk9XNFN4dTBQUEc2TWVTdHZwOFdKbEVVTWpONkIwWHJWS2U1NVJRUEJnbWdfbTktNmtmTUdZR3BhY2JBdFVTNHJFT2xCY2lFVjJrSkZLWTFkMkhPVWtoYmpFLVEzQUpiTWdJT1I3bDJmZWR2dWFHZkp0a2ljVDMzOFZHLU03a1lQQmVUTXdGbk9NbHl1RVkweUpyVF9xQnZjMmtSdkMtekRQRmgwdTRIcTg3ZEFJXzJVcHBSZHNmSVNXMmU1em96TWhLN0VMbEN0Q1ZnWGNiVkJiNFZqZkpEN0phVVRrY1Nwc0hk0gH8AUFVX3lxTFBsb0RvU0ZqUmFMQndJU3Y0d0tfSTF0cUUxMVdueFJETEhXb0VXNTFXQzJDajZmem5HRlRaLVNXbW5lOW15c3p2TkxmVVBUeDVYYnRQUklzQy1mbTA2VUlLRGJaMXB0S2ZqTEprSHlfSnQzYWd4TUxDQWpvbHN0ajFWT1BVVVd0dEQ5RVpSdGxqMDRlODlGUkJtSUlWdzluZElLbXdwakVwcEExTU9sYnBhNm9ueEp0RXNKRkEzblZlY0plM1o2aU50OUZCZHA5V2V3YXlRcnZ4MlV0c2F0ZS13WHJSNEp5NGZzZ3pub29HSmJuNGdLbXZQSmNtLQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Market analysts are looking at factors like Gift Nifty, foreign investments, and gold rates to guide the Indian stock market.",
+   "ts": "2026-12-21T01:31:02.301259+00:00",
+   "verdict": "mixed",
+   "why": "Investors track daily market drivers to understand the mood of the stock market and anticipate short-term price movements."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d11a9b2024be801a",
-   "impact": 7,
-   "line": "Oil prices are rising toward higher targets due to tanker attacks near the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0pJbVY5dEZGUXBHVmhzTFlZellPeW1YRUpTWk1aVE51b2hkRFR4cjgzYjd5Q1RIWlNsc1JqUWNCX1RjS2U1X2F3SGU4cmdOakgycElJMWFsSjNzTVhjTndUZG5iTGEyb1VjNDkyekJzVThzUE1sNzBpT1hmUjhKVkNmZmdZRS05MW80ZkFKMlNNWlI4NmJYNFJRZ3NvcHFNcDE5aDBLU0tybnRoNWZlMkwybS1yR2VEWS1UY2c0VVUyMDBq?oc=5",
-   "norm": "oil price forecast wti 79 85 82 30 and brent 87 75 92 upside targets on hormuz tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil companies see higher valuations when crude prices rise.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and increase transport costs.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher transport and packaging costs squeeze profit margins.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast — WTI ($79.85) $82.30 and Brent ($87.75) $92 Upside Targets on Hormuz Tanker Attacks - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T17:43:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10570,7 +10544,8 @@
    "sources": [
     "marketscreener.com",
     "TradingView",
-    "KLSE Screener"
+    "KLSE Screener",
+    "NST Online"
    ],
    "title": "Gold rises as markets await US inflation data for Fed rate clues - marketscreener.com",
    "topic": "Gold price rise",
@@ -10722,6 +10697,26 @@
    "ts": "2026-12-21T00:50:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1f5d648b38738eb0",
+   "impact": 5,
+   "line": "Market analysts are looking at factors like Gift Nifty, foreign investments, and gold rates to guide the Indian stock market.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQmZNSng2VDJWTk9XNFN4dTBQUEc2TWVTdHZwOFdKbEVVTWpONkIwWHJWS2U1NVJRUEJnbWdfbTktNmtmTUdZR3BhY2JBdFVTNHJFT2xCY2lFVjJrSkZLWTFkMkhPVWtoYmpFLVEzQUpiTWdJT1I3bDJmZWR2dWFHZkp0a2ljVDMzOFZHLU03a1lQQmVUTXdGbk9NbHl1RVkweUpyVF9xQnZjMmtSdkMtekRQRmgwdTRIcTg3ZEFJXzJVcHBSZHNmSVNXMmU1em96TWhLN0VMbEN0Q1ZnWGNiVkJiNFZqZkpEN0phVVRrY1Nwc0hk0gH8AUFVX3lxTFBsb0RvU0ZqUmFMQndJU3Y0d0tfSTF0cUUxMVdueFJETEhXb0VXNTFXQzJDajZmem5HRlRaLVNXbW5lOW15c3p2TkxmVVBUeDVYYnRQUklzQy1mbTA2VUlLRGJaMXB0S2ZqTEprSHlfSnQzYWd4TUxDQWpvbHN0ajFWT1BVVVd0dEQ5RVpSdGxqMDRlODlGUkJtSUlWdzluZElLbXdwakVwcEExTU9sYnBhNm9ueEp0RXNKRkEzblZlY0plM1o2aU50OUZCZHA5V2V3YXlRcnZ4MlV0c2F0ZS13WHJSNEp5NGZzZ3pub29HSmJuNGdLbXZQSmNtLQ?oc=5",
+   "norm": "stock market today gift nifty fpi inflows to gold rates five key factors that may drive sensex nifty 50 on dec 21",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 21 - NDTV Profit",
+   "topic": "Daily Market Drivers",
+   "ts": "2026-12-21T01:16:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11336,16 +11331,6 @@
   }
  ],
  "seen": [
-  "1b430e39f52cbf42",
-  "db67fbcef2749c64",
-  "8b53ca7b834018fc",
-  "b18126d5f16d6101",
-  "d22757e9754114bc",
-  "67a4327e57321af2",
-  "780bffc36266471d",
-  "6d9131d37cf852b3",
-  "c0a6a235337171ce",
-  "f5bfa7019cb5f8c6",
   "528da9bfc762310a",
   "6d657ada396dc834",
   "e41adcf6839b0d0d",
@@ -15335,6 +15320,16 @@
   "63ff889f07eac495",
   "a9857365f6aeffde",
   "46b699dbeb770c11",
-  "6ce6786d70ed703b"
+  "6ce6786d70ed703b",
+  "6015fda69113f0e9",
+  "936e150b3502b66f",
+  "12b724b8d2ce8afa",
+  "618958d0bc8f1c70",
+  "b9f03af4c50bcca7",
+  "7dbf2888e63121c2",
+  "1f5d648b38738eb0",
+  "e8aefc84e87339f3",
+  "db9bfa44090256c2",
+  "758815af4da3c2c2"
  ]
 }
