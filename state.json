@@ -219,92 +219,19 @@
    "ts": "2026-12-21T10:31:08.182145+00:00",
    "verdict": "negative",
    "why": "Higher crude oil prices increase import bills and stoke inflation pressures for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdkNC0tR3UtbWU5V2FHVlZzNlNWbVI2SjNQOXJfM0tKZHFaWFRMNm53TXZHSGJNMVpYblZtSXIxdmJ4aE1zWGlYOG5QZlVzN2g5ZGNVbEVJWXd2WTlobzBGM1JyYnJUWXpiU2NNYzU0d29tOHFFYWFyaW0wczNJQk9XX1B0a0VCRE4yS3R4Zkt0STVIdnY0VzF2dnYwTnE0S2ZVVmcwU3hjNWYtRUc1RGJEMFRLZk5leGhIVg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "Brent oil prices fall below $90 per barrel despite ongoing shipping risks in the Middle East.",
+   "ts": "2026-12-21T10:45:54.269000+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence fuel costs, inflation, and manufacturing expenses in India. Markets closely watch crude movements because they affect the country's import bill and economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a828d4510d8e72a4",
-   "impact": 4,
-   "line": "The government successfully sold bonds worth 33,000 crore rupees to raise money.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
-   "norm": "government stock auction results cut off",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks are major buyers and holders of government bonds, affecting their investment portfolios.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Government borrowing helps fund public infrastructure development.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Government Stock - Auction Results: Cut-off",
-   "topic": "Government Bond Auction",
-   "ts": "2026-12-18T08:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2020192138a1eb35",
-   "impact": 3,
-   "line": "Gold prices are heading for their second weekly drop because of worries that the US central bank might raise interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUtlbEFMN09wdDBYaVBZVkt0MTg3X2stMnh2eDdQdWs2SHhaSEhGRjhkVU4xUGtibUhDX2tLUVdqZjNwLUYyUnAzM1Q2RXRlcjlwU2RBQ21Pa2JWX19vdTZWQnh1RWltNXllNmVSVlAwX21ySnVfNUNfUE1tMnZ4WlVvcnVXYV9zN3kxdUVRTU9Da0JfcmwyX2lKZ0xqVDlSaFlWRDNpQWFrRXF4d2hHaENVS0wtRDkyMTJCSmRaVk83WC1hdlVV?oc=5",
-   "norm": "gold heads for second weekly loss on fed rate hike fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global gold prices are falling due to rate hike fears.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Profit by Pakistan Today"
-   ],
-   "title": "Gold heads for second weekly loss on Fed rate hike fears - Profit by Pakistan Today",
-   "topic": "Gold price fall",
-   "ts": "2026-12-18T07:49:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d44ed1d7c3f0f444",
-   "impact": 5,
-   "line": "Crude oil prices are heading for weekly gains due to rising risk premiums.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDViWW9qQ25hLURTbVlQU3JqcFdkVjdzTWhjcmlJblZJLUtQVmxDQWRKLVhsOG1XdmFXclhoSlBkUUNtSWQzQmtNWE5HZTlnMTVwdVdWdGl1dmJnaGdodnV3UW9Sekh0Y21fYnp2YUJLV1FySUc2Q3RCU2EyZTdQd1pzQ0Zia2V1OTE1RnFTNVk4blNnTHNxQldwZEdEaTFjMF9lcl9tRERnVGZuTlhXc2Nvc0s?oc=5",
-   "norm": "oil news risk premium returns as wti and brent eye weekly gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Rising global crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil News: Risk Premium Returns as WTI and Brent Eye Weekly Gains - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T08:31:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10847,6 +10774,84 @@
    "ts": "2026-12-21T09:29:25+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "06e6e7326a5debf3",
+   "impact": 4,
+   "line": "The Indian rupee gained 14 paise against the US dollar, reaching 92.24.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQjMzbFpjaXVsTnNWSHA0d1JGaDNzQ1RfeVJrVzVoRFZNNDFmOERPNnE5VTExYlhUV2ZMaFg5YWNJMHVpcnJXd3lQTXgwcUYxRExkb0NMWlIyVC1yNGVxZDNLanF2QmhvUml3bzh2VUVPTS1SY3NnQVU3N0FHbkZJZXBzNlV4ZTgydkhyN3pNSXVoZTF5dDdsUGg2azdLYzlqcG9aQnFXS1FNd0g4a3NLalFuZ1lkZw?oc=5",
+   "norm": "rupee rises 14 paise to 92 24 against us dollar as fii inflows offset crude oil concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil concerns offset currency gains.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "IBTimes India"
+   ],
+   "title": "Rupee Rises 14 Paise To 92.24 Against US Dollar As FII Inflows Offset Crude Oil Concerns - IBTimes India",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-21T10:33:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "277bbfd89f029294",
+   "impact": 5,
+   "line": "Brent oil prices fall below $90 per barrel despite ongoing shipping risks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdkNC0tR3UtbWU5V2FHVlZzNlNWbVI2SjNQOXJfM0tKZHFaWFRMNm53TXZHSGJNMVpYblZtSXIxdmJ4aE1zWGlYOG5QZlVzN2g5ZGNVbEVJWXd2WTlobzBGM1JyYnJUWXpiU2NNYzU0d29tOHFFYWFyaW0wczNJQk9XX1B0a0VCRE4yS3R4Zkt0STVIdnY0VzF2dnYwTnE0S2ZVVmcwU3hjNWYtRUc1RGJEMFRLZk5leGhIVg?oc=5",
+   "norm": "oil price today brent retreats below 90 as middle east shipping risks mount",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Oil price today: Brent retreats below $90 as Middle East shipping risks mount - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T10:25:11+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8c6e75ed9bd02b2a",
+   "impact": 3,
+   "line": "Traders are watching if WTI crude oil prices can hold their $79.03 support level amid heavy selling.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkdKTk45YkduYjdGSkFQMUs3YjRLekVkSjBUTVdiZHNCWFdFRndON1RmUXl3S0ZTRmx1Rm8zb3R2TTU0NktaZHFyam5qR2h3d3FpTXpZMmtTcW5ENF90TmF1dXcxRkdzUG0za3R5VkQ0T0JZUEQ4bmRFSUdlTDdUa050ZUYycXJLYnhQekxnMGw?oc=5",
+   "norm": "will wti crude oil hold 79 03 support amid ongoing seller dominance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Will wTI crude oil hold $79.03 support amid ongoing seller dominance? - Traders Union",
+   "topic": "Crude oil support",
+   "ts": "2026-12-21T09:31:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10855,14 +10860,13 @@
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T08:31:07.553728+00:00",
  "last_risk_check": "2026-12-21T10:31:08.182145+00:00",
- "last_wrap": "2026-12-18",
+ "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "277bbfd89f029294": 1,
-  "350c7215de3edb20": 2,
+  "350c7215de3edb20": 3,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11499,29 +11503,13 @@
   {
    "score": 50,
    "ts": "2026-12-21T10:31:08.182145+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-21T10:45:54.269000+00:00"
   }
  ],
  "seen": [
-  "d46eb164a40f944f",
-  "933e694656df63a1",
-  "762cd7b873909ef8",
-  "712de57ca7c08788",
-  "def29ebb78e6384f",
-  "b6218d1eba8e5ebf",
-  "4e523d19388272ba",
-  "a608ef8a14517f3b",
-  "89c948b81421673f",
-  "abf4162c5d839068",
-  "1f75f913f70ca135",
-  "8d0bd9ca12472f6e",
-  "b1d73698572f42e6",
-  "ebbdf1694d0db5fe",
-  "7d78643d36cdd93c",
-  "1cca1385c0367593",
-  "4461e3d5906b7e52",
-  "18a763428235495e",
-  "94248fd5f56579dd",
-  "41bdd2d218baa4f0",
   "0f58ccbd9c2adcad",
   "6ebbfb485ef688c0",
   "00f3706bfc2ff933",
@@ -15501,6 +15489,26 @@
   "51e9a2cea4928207",
   "a545cd33c8d01b8f",
   "0af70785625f9b96",
-  "da6f78a2e6539513"
+  "da6f78a2e6539513",
+  "8d9014142562192c",
+  "09afe5647a52d8fd",
+  "9cc9135253473ca3",
+  "fd91a23efbb8a5f4",
+  "5f71cc93ad053019",
+  "22495bda9bcab39e",
+  "653c0dd03759665d",
+  "ac4c7f8a1c728d9a",
+  "6109db41b2137097",
+  "c1bd884ce4cc1f09",
+  "8251ca628890443b",
+  "0c959e2d9bce29c4",
+  "93b58f730d0e4226",
+  "1c673103670819ec",
+  "e215bbbb02b4a1f2",
+  "3c58a40655f6bb09",
+  "7c7390f67eecaac7",
+  "06e6e7326a5debf3",
+  "277bbfd89f029294",
+  "8c6e75ed9bd02b2a"
  ]
 }
