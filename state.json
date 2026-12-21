@@ -1,85 +1,37 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d85ff6ed0917dc1e",
-   "impact": 7,
-   "line": "Indian stock markets fell as rising US bond yields spoiled investor mood.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdnlTT1UtU3o2YzFvcWE1RGR2ZGVuMDJvaXRMdHZEZXFYTGJieVppTFpQdnNTdDA2bWNnaW9TeDNuN2JCamttWHhQMFlEUW95RFUxQzBDMzNDUWJkSG1vMFNzQlJ1RmxfTV85ckdub2tlcW05QUQtcDZGaXA5OXFEaXN4emR0UnktcEdNUmpCalRYZXBpcGFncS1xT0hPV05sVXlxdmtLYWE3X2w3SVhXZms0WUpMWUdYUkpMVFBR?oc=5",
-   "norm": "sensex slides over 350 points nifty breaks 25 600 rising us bond yields spoil market mood",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market sell-off affects overall sentiment.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "IBTimes India"
-   ],
-   "title": "Sensex slides over 350 points & Nifty breaks 25,600, rising US bond yields spoil market mood - IBTimes India",
-   "topic": "US bond yields",
-   "ts": "2026-12-18T06:06:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2b0440240efba2be",
-   "impact": 3,
-   "line": "Goldman Sachs predicts the price difference between two major global crude oils will average $7 per barrel in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbF9LRnJHUjBNTXRHRG85MjZZRlJhVnFZOTl6Y29CWGR4VDhCbUphTERhVUV1UXEyZ2R1QUhta0stWXNPNXJ6T25raEVfNk9iaVpWUGtreEJvR3pBVXNoRjBab2VRZGdQcG1fWjJSeTlsSERWVnI4OVd6V2lQUmZ3anpmNnVLdGM3c0Nkdl9tMTJGOE5EZ3hXS1Y3a1VpM2NpOEdqWGZDekxyUHV3Z01WcDRKVlFvb1N3eE9MdWI0X3Q4c20tdExKdTRrX0doWVp6Y0RrWExBLTJ1aDM1?oc=5",
-   "norm": "goldman sachs sees brent wti spread averaging 7 bbl in 2027 above forwards",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price benchmarks and spreads affect energy trading and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Goldman Sachs Sees Brent-WTI Spread Averaging $7/bbl in 2027, Above Forwards - TradingView",
-   "topic": "Crude oil spread",
-   "ts": "2026-12-18T03:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b0cec8c3231d005d",
    "impact": 5,
-   "line": "A report says global crude oil prices may stay high between $80 and $90 a barrel through most of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcW9FcFNWSU04UkhneXdPbGJ5Y0JQaWNlWGtkRWNXQ2ZDUV83T3p3VmZhTEx2S2RZQlFZbHhFb0pOMjJEdzE4bW5UcEwwSzRyZENyZkRYZHZSTDYyQ2JmTHdkR3NYVGFQODJ6YmVaWVNjN1ZzNUhNMW5fYXRPZXJFek9ZQWxTaC01RTN2Y2VfYkFuQXNKVHB3VnFxc0Q1MHIzRmVFeDB2cjNwb3ZpUFh2Z0lMQVNIZXBIOUJ1STJZR04xSWU3UWstcHdUdGFiWGR1Y29mSVFXRzlUNGxiV2p5LUxZNzVSczFLX1RBa0FQQTBCVFEyM0p6VTVPbUvSAYMCQVVfeXFMUFg4MURxZmpvQUFSXzBQN3RUbUpsU29BaGNRd1ZPYjFXSF9SQ3B2NVM4MDJnMmdtRS0zQnNFdWE1cDZTcHFEY0RTMlFjOE9NSXN1cVRMU19kTGhuczgzRldfQTJQajZHRWdSSjNiTDkxSm50X2dla1FOaVl4dWxYdnh2QXFVNmozVmNGMXZqM1ZNTkV0TjFXU1ZZcWNGSDBBSlZHRmRqRDJkRHNzeGFTcFpjZGpnVmZBT0Q2RVNKT1lvbmZ5Z3pSWDlJNFlYeVdQZE1pamJ0bU1NR0VLWF8yUWtxNjdlRXlpOWJzOU9qbXFuTlMya09SYnd5a0RGcTJfTjRidw?oc=5",
-   "norm": "brent crude may remain at 80 90 a barrel through 2027 fall below 80 only in q4 icici report",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Sustained oil prices affect oil companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BusinessLine",
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:15:50+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEo1LTRoRVhmXzVXc0JXSGlyUENTU2FDS0Q3SHoyRE5CWWpjdFBkYUhnamI2THJfS0E1RG5OQVdSdklVcmtPTUwxUERPRGh4VnQ0dVBGVGNVSXc2T1pOR0NrUlRqdllKd01qZGJ6S0Z3T09OUzQ1cUtyczY0X0JXaS1kN1BITm1pUUdkWl8wTm5WWDZHWmVndWJEaHFJMFNkRUxubVJaam9Obm9Gb3ZWSUFUbFVUY0diYW8tLVQwUlNYeUxfdndjVXF0ekxHaldieUhXbG93?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Kalkine India)",
+   "title": "Indian stock indices traded lower as the central bank warned about gold-loan default risks following a drop in gold prices.",
+   "ts": "2026-12-21T08:44:25.653533+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a warning from the central bank about rising loan defaults can worry investors about the health of lenders. When stock indices trade lower alongside regulatory warnings, it shows cautious sentiment."
   },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDlUeEY4OEFhdjV5aHlmSXJicDVHYlpuVi1BWEdHVDdQWDg1UXlkSmZNUXhKN2tNRDJaMjQ2UDdxSEFLRkhpM1ItOTNrcU5iUjJ4S1RLR1FYUmdfX1RWdjBCUGd4ejJjcXhBanlUVnE3QmFkdnJNU0ZRNzM5bGRnajI0OGlidWl2RHp3SEFiSERSTjR0R1JxNGJOY2dGbVpsOTlnTGNsQmoweEFaVHc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (VT Markets)",
+   "title": "Global crude oil prices have crossed $90 per barrel due to growing fears of supply disruptions.",
+   "ts": "2026-12-21T08:44:25.653533+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India is heavily dependent on imported oil, and higher crude prices increase import bills and stoke inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWxma1Uzd1docjZ5bDdlejVhY1ZKU0tBX1BCN3NVVjFWWThLSjNDNEdMQUMwelB0U0l2WUxCMlFETnlKZDlYRHp3Y0N3MkEwVGlHWnlSYlNXaUhkZTdaSkpXaHB2NUJwWjlWcTVaYkhmbklaem4yanZ1TS1KLW9qMjlKZHJXNWRQNm96RWRGcFQ3VXRnbHVkaUJEUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (grafa.com)",
+   "title": "Global oil prices crossed $90 a barrel because of supply worries in the Middle East.",
+   "ts": "2026-12-21T08:44:25.653533+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India, which can push up inflation and hurt company profits."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10630,6 +10582,89 @@
    "ts": "2026-12-21T07:42:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "36dad93d317c7181",
+   "impact": 5,
+   "line": "Indian stock indices traded lower as the central bank warned about gold-loan default risks following a drop in gold prices.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEo1LTRoRVhmXzVXc0JXSGlyUENTU2FDS0Q3SHoyRE5CWWpjdFBkYUhnamI2THJfS0E1RG5OQVdSdklVcmtPTUwxUERPRGh4VnQ0dVBGVGNVSXc2T1pOR0NrUlRqdllKd01qZGJ6S0Z3T09OUzQ1cUtyczY0X0JXaS1kN1BITm1pUUdkWl8wTm5WWDZHWmVndWJEaHFJMFNkRUxubVJaam9Obm9Gb3ZWSUFUbFVUY0diYW8tLVQwUlNYeUxfdndjVXF0ekxHaldieUhXbG93?oc=5",
+   "norm": "mid day nifty sensex trade lower rbi flags gold loan default risks amid price correction",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Central bank warning on loan default risks can pressure lending institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Kalkine India"
+   ],
+   "title": "Mid-Day Nifty, Sensex Trade Lower; RBI Flags Gold-Loan Default Risks Amid Price Correction - Kalkine India",
+   "topic": "gold loan defaults",
+   "ts": "2026-12-21T07:12:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7d0cf0b232220dd0",
+   "impact": 7,
+   "line": "Global crude oil prices have crossed $90 per barrel due to growing fears of supply disruptions.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDlUeEY4OEFhdjV5aHlmSXJicDVHYlpuVi1BWEdHVDdQWDg1UXlkSmZNUXhKN2tNRDJaMjQ2UDdxSEFLRkhpM1ItOTNrcU5iUjJ4S1RLR1FYUmdfX1RWdjBCUGd4ejJjcXhBanlUVnE3QmFkdnJNU0ZRNzM5bGRnajI0OGlidWl2RHp3SEFiSERSTjR0R1JxNGJOY2dGbVpsOTlnTGNsQmoweEFaVHc?oc=5",
+   "norm": "brent crude oil surpasses 90 as supply disruption fears intensify",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce vehicle demand and squeeze profit margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "VT Markets"
+   ],
+   "title": "Brent Crude Oil Surpasses $90 as Supply Disruption Fears Intensify - VT Markets",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T07:22:09+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "de3692390ac02561",
+   "impact": 6,
+   "line": "Global oil prices crossed $90 a barrel because of supply worries in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWxma1Uzd1docjZ5bDdlejVhY1ZKU0tBX1BCN3NVVjFWWThLSjNDNEdMQUMwelB0U0l2WUxCMlFETnlKZDlYRHp3Y0N3MkEwVGlHWnlSYlNXaUhkZTdaSkpXaHB2NUJwWjlWcTVaYkhmbklaem4yanZ1TS1KLW9qMjlKZHJXNWRQNm96RWRGcFQ3VXRnbHVkaUJEUQ?oc=5",
+   "norm": "brent crude tops 90 amid middle east supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "grafa.com"
+   ],
+   "title": "Brent crude tops $90 amid Middle East supply concerns - grafa.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T08:28:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10644,7 +10679,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "36dad93d317c7181": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10662,7 +10696,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
-  "de3692390ac02561": 1,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
@@ -11278,26 +11311,6 @@
   }
  ],
  "seen": [
-  "5f2a713fa2ee879d",
-  "053bcd142708539c",
-  "6af9d0f939b9b01c",
-  "3cbff1f1885710b8",
-  "b0599ca0fdcacaa1",
-  "6acd5f2976992825",
-  "700eaa1cd7965c3b",
-  "6448fdfd88bf2160",
-  "0eff6e48474498a6",
-  "5e835566ff4aaf46",
-  "aa853cbd8d805e46",
-  "179376b531c3c534",
-  "df35208f7f8a5a52",
-  "da97217e3c50c1fa",
-  "b54a90b46ecd7355",
-  "f3ad0ee69285a358",
-  "f5826d0c8e70507e",
-  "dedcdc478e3f00bf",
-  "ae3b3f119e681671",
-  "950d8f23e2fc5584",
   "7bc5447370ac2b48",
   "621ffe58ac30d6bb",
   "f41f87bbac056de6",
@@ -15277,6 +15290,26 @@
   "4311fb84c09f81a9",
   "7825e8dcf67d3a7d",
   "cca3d5e9b79df96a",
-  "652c2c7169036f26"
+  "652c2c7169036f26",
+  "0618450a8a718aa7",
+  "5ae8f87f93b02490",
+  "9d963dd3d26a8ad9",
+  "8935b31fb0a13a07",
+  "1fb7a4d76791bece",
+  "6035753426a092f6",
+  "d39194fe33474ef7",
+  "09ee6fd7b2e5c700",
+  "e934961554028e9c",
+  "cc8dd84db1934881",
+  "c1466f4c5c2d0d8e",
+  "2c741af1dcaf4162",
+  "c97fb23baea75e8a",
+  "397d8778e6c2571d",
+  "0b4e49c6c0e0da5b",
+  "36dad93d317c7181",
+  "7d0cf0b232220dd0",
+  "7e676871cf32c100",
+  "de3692390ac02561",
+  "14b647c65b12f5fb"
  ]
 }
