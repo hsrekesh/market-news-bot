@@ -119,41 +119,19 @@
    "ts": "2026-12-21T18:45:51.697063+00:00",
    "verdict": "mixed",
    "why": "Changes in the repo rate affect the cost of borrowing money in the economy. Markets care about interest rate decisions because they influence loan costs and business investments."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Gold prices dropped because crude oil prices rose and the US Federal Reserve kept a strict stance on interest rates.",
+   "ts": "2026-12-21T19:01:40.887496+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a strict US central bank and rising oil prices change where global investors put their money, affecting currencies and commodities."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "246d1931a5ed9853",
-   "impact": 6,
-   "line": "RBI Governor Malhotra stated that interest rate cuts are currently off the table.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzhqdW5PZktheWpLWW9yZWJwLWhLU21ETllsVEI5ZEZMLWEtN3ZmMFllRTU4NzdBaEdmZWd4SUFEZ0taTFZhaFpPb2VmQVZtM0ZMMmx1c3FhMU12T2FMUUZ0NGlBQUV2OEI2VGJQYlplcmRjbDdnMW9BRnY2Sl91RGIzREpIVGphcElBalF2blhEWGF6R2kwRXd2Tk54ekktRVlWT043MXlkanlXYThsdFVBbEtldHdXM1JmOG5aSWRBT0YzX2g5dHNqSnVmUEw0aVHSAdcBQVVfeXFMTnhzT0xpTDU3b2xnOHJIRWV0UWZBTnpjdEgtaGN2SEVzdHVLWWQydFFfaFZKUG9uWEZ0Y2p2NkwtZ3Ayai1reVJJQnV5YW1iUXUyT05fOHFZekxzYXZYeThnRHI2N19wVi1sajZtNUJrOU9RV2dIVXdTQVlOSmFBY2xlcHZiN0kxZ1VVRHU2Y1hOUVc1aFVGV056REhNR2ZkUnlyMjFjVm16VGJXbGw5bklEZF95Qk9fSFVkYUhRNWM0YmZTRGVDSlcxVXZXZE9PRHdBSXRBb0U?oc=5",
-   "norm": "rate cut off the table for now but no preset path rbi governor malhotra",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady interest rates affect lending margins and loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Delay in rate cuts keeps home loan costs unchanged, affecting property demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Business Standard",
-    "Business Today"
-   ],
-   "title": "Rate cut off the table for now but no 'preset path': RBI Governor Malhotra - Business Standard",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T12:39:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10749,6 +10727,32 @@
    "ts": "2026-12-21T18:18:06+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3cea2a3cb0a4048d",
+   "impact": 5,
+   "line": "Gold prices dropped because crude oil prices rose and the US Federal Reserve kept a strict stance on interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5",
+   "norm": "gold tumbles amid advancing crude oil prices hawkish fed outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are advancing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook - Nasdaq",
+   "topic": "Gold and oil prices",
+   "ts": "2026-12-21T18:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10763,8 +10767,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "1fdc560d3a71cd38": 2,
-  "3b9908ccf12cb036": 3,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10772,6 +10774,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "68c1e5b711708c16": 1,
+  "6d58d39f10b0f52a": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11434,12 +11437,6 @@
   }
  ],
  "seen": [
-  "ff4c3b0d90795c6d",
-  "44aa6f928f057167",
-  "858e2b5f88599a69",
-  "0c0d1706e5b7a370",
-  "03e0f3e68f8d5f4a",
-  "0c078b5b9604e930",
   "a5667141e76b187b",
   "f1ca48497f8589e4",
   "26bba263cb0075c5",
@@ -15433,6 +15430,12 @@
   "52c9e009bf834d16",
   "7f857d8f0cf7beed",
   "a262ebc680e59bc1",
-  "8f1c761dc85b869f"
+  "8f1c761dc85b869f",
+  "1fdc560d3a71cd38",
+  "3b9908ccf12cb036",
+  "4dfb0d489db064ab",
+  "95f82ce931d476dc",
+  "a1e2fdaf54fbd556",
+  "3cea2a3cb0a4048d"
  ]
 }
