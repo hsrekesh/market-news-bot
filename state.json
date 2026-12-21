@@ -79,61 +79,29 @@
    "ts": "2026-12-21T12:31:12.595646+00:00",
    "verdict": "mixed",
    "why": "Oil prices dictate import bills and energy costs for countries like India that buy oil from abroad."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTk0c2JScktTMkwwelVCVFVienczS0F0bEwxTTdJT0N1aWlRazFzanpDQnMwb3c1eWtodWs1UUhOdU1HQ3lNWEVjS0xCNDh4YlBnRWJIbkQ3c3QyTzI4aDVnNDA1TlI4RUdyQTd0Q3ZqZUJIMGUwTGtyUG1VMGVqR3J3X1MxT1RYTk5PT3FmZjJQOW5xRmdWNDRzSWFFbk0?oc=5",
+   "sec": "FMCG",
+   "src": "UNCONFIRMED - single source (FoodBev Media)",
+   "title": "India and the European Union have agreed to a trade deal lowering taxes on imported European food and drinks.",
+   "ts": "2026-12-21T12:45:50.225907+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in import taxes alter the competitive landscape for consumer goods companies and international trade."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVF9tUEhZX1hCR1Rmd0VfbVVSM0ZRSVRpUzE3aGdVYlBLMEM0QnFrS3pFd3ZlaDlaaFJGb1lzWFBfd09Wa0R5RTRSZUtYQnlRVkppa0paTi04RmhpeWxMaEFjUk4tcmVEaURmTDdfOTlMTHJQcUxCUjFWX01xNjV5MW9ZendTVlFucjlzSlo0Q3phV00?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices fell due to continuous selling pressure.",
+   "ts": "2026-12-21T12:45:50.225907+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil prices directly influence inflation and the import costs for oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4c10d2ce93f12562",
-   "impact": 6,
-   "line": "Crude oil prices went up further after a record number of attacks on oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSU1vejBOcEhlX19nZDhaZ3FWaHdZZm5GWGxoV0RsVWlmemlLaUQ1NGRfLWMwRUVGM3hDb0FQUmhBVmxSbVctR3N5TC01T21oeUVHbkZ1S0hZUmZ0VG8tMGNKM013R1JKSHVDcnQ5cERvY0FTY0h5TlI2R1FPQkZsM20yWTBsZU1pM0RQOW1fQi1qS010?oc=5",
-   "norm": "brent extends gains after record day of tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices generally lift energy company values.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "https://www.engine.online/"
-   ],
-   "title": "Brent extends gains after record day of tanker attacks - https://www.engine.online/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T10:33:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2f67305d9cefb016",
-   "impact": 3,
-   "line": "Indian stock benchmarks Sensex and Nifty moved up, supported by state-owned banks and foreign institutional investors.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanlJY21ySkhwUzhZMkI4UmRPM1BfaFRWamd5dEVKbzRWT2p5WkJjRU9KOW14ZTFRSU5FTk9keFVxU242VHZmRjgzdW0wbml3Mnd0ZUJfZWNHNE1XUEVsdkk1Nzl5eld4SVJxaGFTc1oyRDhMM1ZNcXN2WVhscER6dVpYRmtSZTdGVkJnWWhYeVF1ODlqcjZkaE5YNWlOQ2pwR2Nmd01wbDjSAa4BQVVfeXFMUHRYRDM3NjJXejJ3dy1zVE9RbjVfNTZBcDlnTVcwQnZaNWlCTlJ4dlo4b2p5UlZjWElwcWJWWm94NG9wa1lOUE9FYl9jMmcwTTZhZVV6N2VnTzlqYkQyM2JaR3R6Y3hYZWhhWXppbGhUdEhsYzMwcW9wSDZFSjQ5RnlKUG5oVXpoeW1BMV8tbGxUWEZyX2tQUjhTWGJwVEVycUMwblpfanpiMTNqOU1n?oc=5",
-   "norm": "indian markets rise sensex nifty up on psu banks fiis",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Explicitly cited alongside foreign investors for driving market gains",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs - Rediff Money",
-   "topic": "Stock Market Movement",
-   "ts": "2026-12-18T10:51:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10746,6 +10714,58 @@
    "ts": "2026-12-21T11:44:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "cdf5fca93392cd85",
+   "impact": 5,
+   "line": "India and the European Union have agreed to a trade deal lowering taxes on imported European food and drinks.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTk0c2JScktTMkwwelVCVFVienczS0F0bEwxTTdJT0N1aWlRazFzanpDQnMwb3c1eWtodWs1UUhOdU1HQ3lNWEVjS0xCNDh4YlBnRWJIbkQ3c3QyTzI4aDVnNDA1TlI4RUdyQTd0Q3ZqZUJIMGUwTGtyUG1VMGVqR3J3X1MxT1RYTk5PT3FmZjJQOW5xRmdWNDRzSWFFbk0?oc=5",
+   "norm": "eu india trade deal to cut tariffs on european food and drink exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on European food and drink bring more foreign competition to local consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FoodBev Media"
+   ],
+   "title": "EU-India trade deal to cut tariffs on European food and drink exports - FoodBev Media",
+   "topic": "EU-India trade deal",
+   "ts": "2026-12-21T11:22:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b4cf044ab66bdd5f",
+   "impact": 5,
+   "line": "Brent crude oil prices fell due to continuous selling pressure.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVF9tUEhZX1hCR1Rmd0VfbVVSM0ZRSVRpUzE3aGdVYlBLMEM0QnFrS3pFd3ZlaDlaaFJGb1lzWFBfd09Wa0R5RTRSZUtYQnlRVkppa0paTi04RmhpeWxMaEFjUk4tcmVEaURmTDdfOTlMTHJQcUxCUjFWX01xNjV5MW9ZendTVlFucjlzSlo0Q3phV00?oc=5",
+   "norm": "brent crude falls amid persistent short term selling pressure and confirmed oversold technical readings",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude falls amid persistent short-term selling pressure and confirmed oversold technical readings - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-21T09:19:31+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10753,12 +10773,11 @@
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T11:31:24.406181+00:00",
- "last_risk_check": "2026-12-21T11:31:24.406181+00:00",
+ "last_risk_check": "2026-12-21T12:45:50.225907+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "1698bc430be9fd6e": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10770,6 +10789,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8f033a5ecfd42c75": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11405,31 +11425,13 @@
   {
    "score": 50,
    "ts": "2026-12-21T11:31:24.406181+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-21T12:45:50.225907+00:00"
   }
  ],
  "seen": [
-  "0fa360d44e9bd178",
-  "4ef2d9577ebb3935",
-  "67e9637ddd1b1232",
-  "658a2c265c46165e",
-  "526320027ca97a3a",
-  "8d0c579f5c1cdef9",
-  "47ad78dd73ccb5d5",
-  "ec7ed121faf95c64",
-  "41e432f92f606af3",
-  "e7341da8f20e245f",
-  "43e0f728d86955a7",
-  "eb13d6ff13c53969",
-  "caef5469b67f2c0e",
-  "a4147d64d3f57871",
-  "8aea7b5545d205ff",
-  "faf67043b386b79f",
-  "571c76af67e98a57",
-  "dffd072e8d2274bf",
-  "507c2be74aa31b1f",
-  "ecc1ed2732cf581b",
-  "bd7caeecfdaa423a",
-  "0b67bb0b2a7636d9",
   "c6c9cff935989317",
   "e76b0c5b96d838b8",
   "847500614cf5e841",
@@ -15407,6 +15409,28 @@
   "f61cadc3ea367fae",
   "fe5330623de72083",
   "98ee5ec476df6a09",
-  "2c330436707a7af0"
+  "2c330436707a7af0",
+  "06a1d04f6fe51c46",
+  "acefa52a64feda75",
+  "6650016032e44c72",
+  "faccf172e70dcfcd",
+  "223df603d695e618",
+  "726e6ac62209b67e",
+  "53c0c21d58d6c049",
+  "15bda017fbd2dc13",
+  "9f80af3cdba846fd",
+  "be4380ae7780b66b",
+  "4dca276d12f91739",
+  "c83d0c77a88656d8",
+  "579af38a90684ba0",
+  "cb3048b79a7abe2c",
+  "b488084cdee7a6b1",
+  "f7694c8ca9e2f82e",
+  "b7e396c03e218233",
+  "1698bc430be9fd6e",
+  "731d339d074a0717",
+  "cdf5fca93392cd85",
+  "4b768563cf0323f8",
+  "b4cf044ab66bdd5f"
  ]
 }
