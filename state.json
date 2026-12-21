@@ -1,110 +1,47 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2NTZXNpdHdVMmVWdDJSS3E0SzJ4MU5wbDJFWUJsTGl6TFZ3cGl6M0NtWFlxdS16R3Q0N0hnYWtwN1NXXy11N1g3TmExQnZrUUx1QlQxZDhDVWMwZFZCVmo3TDhvVWl1ZEo4M2dWTGgtYjFBQXFOMXdKdUJUcUYwaDQyUkFhekJIUkhMeE8yby1VMzFFLUd1Unh2RkNpN1Buc21jbV80UlJvd01NRmNCY1ZIWFUwb0czbEVUeTRQWU1kS0tueGw1NEJmdU03SGY3MzA2R1hnSWx4c0dpRkE5RFpGR0pfOEd3UmZWNlhoLWZmS0lpd1FjWFFKTHhoUXhXcURrQ0hGeGNIYXo1SjYzdm44WHFOSkpDeXNBTUY2Z2lScG1hZ3fSAasCQVVfeXFMTU9JVEtOUHlzVzJTbFBMUExEV2tFNDd3ZmhJbXVMcFdyQkRDRzhKMTdYNWFRTEZVd29Zb2haaWtYLVJzdUpHR29JYm5VdmNac3QwSklHak5TMkp1UVhzMmdxbmkydlhJWWVFamtnYWVBeDJVUlZVd3ljX3Vvb0x5MVNwMWNfM3l1a29uT0FIMUpZSTdVaW5fTVg0X3BvdFFiZjBtdEZET29BSzVrSWQtWlE5VEhFZnNUVTU1dmR5OFBFT3JBYUE1MHQ4MTAwNTg4Yi00OXhpSkpLYlVsOWhSSmNsVUFfRjNCTXBLQ1NMYWVoYzd4RWJERDYzX2VKbnIyS1lkZWd4XzYzMkhiUGRXb2xXZkFtVEd5T0taMzlHeFE3Rkk0TGN1NHBzSlk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Brent crude oil prices rose to $91 per barrel due to fresh strikes raising supply worries.",
+   "ts": "2026-12-21T02:45:56.805818+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs and stoke inflation fears in oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTFlQ1dNMDQ2aS1wM2NYTW82b18tdWkwem90XzRIeDlmQ3d1SmVsUkRpNmhwOEsxekRWaDBWZDhXbWdDQnViM2puMXZMc3pqeTdqUGhucFlqSlhrZWpmbHR0WnRsMWdNUVcyamtqYzdPUm02UlFNRkFEbnlseXlORU1ERmJWTDFsWG1FY1UxdXdiTTdqbUtyNk9ZNTZKbHpYc2h4RklNMFV1MDBGS0czVi1uUWEwVlNjaV9Kc2hhR1BQVXFFSlo0bFh0eHNkV1cyOU1sVA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dalal Street Investment Journal)",
+   "title": "Indian stock markets are set for a positive start while watching central bank stances, foreign rate hikes, and rising oil prices.",
+   "ts": "2026-12-21T02:45:56.805818+00:00",
+   "verdict": "positive",
+   "why": "Markets care because global oil prices and central bank decisions affect inflation and borrowing costs for everyone."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YQV9Yb3gyV0x3YWI1YnJsTE0wVXo2T3l0WDllLXcxMXVDc3ZZSUkzLUVtYjM2ZXdyNGhYM0hjdG5BOGtZdm5yVFRfOFVXcm1Va2VFYThEa0w3clZXRkFma0hsbW80VEdUTGlQNE9Sc0tmMlpVT0E?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Brent crude oil prices crossed $90 per barrel due to Iran expanding attacks on Middle East shipping.",
+   "ts": "2026-12-21T02:45:56.805818+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher global crude oil prices increase import costs for countries like India, stoking inflation and putting pressure on the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVVMWmdyYzlqUUJxT1hYWUNIcm95aGoxTTJfU2NwLUFmVTc3aUVIMjNLNkhMLWF5c0tJakJ3ODJHeGRta1pBQWtmQWx1N21mUzJuMV9saWVnUGxPdm9NTmF4T1FJdDVuZnlnRjBrdkdLUXkyMWdIR0EzaUp6dVpGNFd1NGlwNm9SRkE?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Finimize)",
+   "title": "India's bond yields face pressure from oil and the Reserve Bank of India.",
+   "ts": "2026-12-21T02:45:56.805818+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in bond yields can influence borrowing costs across the economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c430e682debc66f1",
-   "impact": 5,
-   "line": "Major global banks have raised their price prediction for Brent crude oil to $90.40 a barrel for the year 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMm5aM3M3M0pUOGRFR3QyV0xSeXdWUG9vWTVyZ3hUeGdwemVvLTFtUEo5ZTZWMmwyMmN4RVFfN0hBdXhIN0hIN3M2MlhUQ3RLa2NSeERCRU9MQQ?oc=5",
-   "norm": "major banks raise 2026 brent forecast to 90 40 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "Major Banks Raise 2026 Brent Forecast to $90.40 a Barrel - www.tokenpost.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T14:09:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "4b4386de94cf5dbc",
-   "impact": 4,
-   "line": "The number of sovereign wealth funds registered as foreign portfolio investors has decreased, but their assets remain resilient.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTWtuUmFtSXpMbnNHaG5RQkZjYVFVWFpwczFCcGdTRTlHRmNnZE96SENrdGZpTzBmZWpJRnVsRjZyclBLdXMxT2VVWWU3c3g2Y1NlRThfODF4b0k3RUg3NG1Ed2NGTkcwWndQQU1SdjhoRUJwcWhidjdYejVGdmltbXl1aGQ2akdFa01VSDhGVmxTZ0RvakpqTnRWUUxhaHZJcHotd09tMDU4cFk1NUtvTjBGM3ZZT25YRlZyOGkwZU5EUHZGaXJKZHRnMUNVdmvSAdQBQVVfeXFMUFhWZEpUaGFsRmJXRURWaFdOQndrQkJNMFItX1ktbnA5cVphYWZTa3N0V1BfS2N2VmpiOHZ5R0tjZEpDc3RxT3lZcHhVQjhRWldMdkhPOGFnd1lUcUt6WktTUWxlcWpLZnVzUWlPLVpGUDFQRVVfNnc5MTh5LUFJUmVBQnczWF9KZ25XckpsQWdlS2xkUmZuZTdDc0JKTjdqYy1Zbk1vYUFIT0tFVXQtUkYyTXRiNXlianBJZmNrU01aMjBYSWF4ZEd1MnBNQ1A0emU1NFM?oc=5",
-   "norm": "fewer sovereign funds among registered fpis though assets resilient",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Foreign investment flows impact overall stock market liquidity and banking sector valuations.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Fewer sovereign funds among registered FPIs, though assets resilient - Business Standard",
-   "topic": "Foreign Portfolio Investors",
-   "ts": "2026-12-17T17:04:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "88fc424b639e7a57",
-   "impact": 5,
-   "line": "Foreign and local investors continued to buy more Indian shares than they sold on December 17.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGRMampTbXZucTNjUVNYLXZYQThubms5UnRJZHlPTnZydExMV0RZanJUeUQtRzlBQi1mVHZfeEQwWEs4aGpLU1dnSzhHMUt0bEtJajlPSDROQ0x2VUZGUHRyZWdOMjJMN3M5Z3FjUi14dkl6OGRITEpuZzBBbjZNLVlPSHctRHdJZjlybkZPUXJmclptcnVmYjhMYmlhNUZwcGJqNThhWElwWXU3Rk45dmJTZ3NOalNLQVAxVU1IVmxlb2NiYkljR3QwejZLZk1rWGU00gHaAUFVX3lxTE5RUmY3MEtHZldwem1CMVdzd2pKenNDV1A2VXNYN09IYkRMSEl2UnRLWlhKNmNkVXN5bDA3NlJ2VzdYODlaQldkeEhIaFFHOFdlanJfZElOQWc3bnlLWU4wMjVvVUtYaW04aV9Ma0thM1RaS253MThWb1FhMUgtT1VfWUxGRmFBdVp4ZUEyRDRTa1NUTkVtLVN3b2gxa25SZGlnZkJNWjZ5WHptbHZjRXBqbDNpQkpBc3BNMHBvU29JNHRlQWFmLTh2UHVhSEsxVWRzSUJmeHllZ29n?oc=5",
-   "norm": "fiis extend buying streak net buy rs 1 472 cr on dec 17 diis infuse rs 1 350 cr",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Institutional buying generally supports heavy-weight banking stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "FIIs extend buying streak, net buy Rs 1,472 cr on Dec 17; DIIs infuse Rs 1,350 cr - The Financial Express",
-   "topic": "Foreign investor buying",
-   "ts": "2026-12-17T14:28:30+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "039939dfb9ea79d5",
-   "impact": 4,
-   "line": "Non-tariff barriers might slow down Indian basmati rice exports to the European Union.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM1VnQTc4X1VaaGFRTkRSUnBQMWhNendhbXZzOURyRVNvU0lmVjhwa1ZNMHNKRTRaMXdhMXVobHZQUnlkemFFRkNYMWc2MHk5M1ZWZ1BVTW9TWk10VWR3ZFp5Unh0ZU9HR3BDY0hRSnIwTXdoUWJyWDdRVC1zRG5Ub3BqaklxeTVhaGhUMDUta0xJVDlVSFY2VlI2ekI1N0FmRm9VQzZNV0JlSG5zVmVpLWhEdGtHUVNHNXFKZXVQUFI3c19GWUFHV2x0akh1a0xuMlJEWtIB2gFBVV95cUxOVFhFZ0lwbEtTQW83TncyYV9CYjhUZXIwU3B5VjlzcXRQZk5abzJZR1RUTjVOWkI1R3BRUzBiNk5FcWpjS1EwQjFURTJzTTUyRGlXYzZFTk5mQ3UtTGo5b2F0bG83aU5yN04wWEF6NmJlZ2EtVXJsUURjMzNmaUVEUXF4S1RTc0NGVC01M1VDczNxSXlKcUJGYXZCcGoxNl9rOTdhWkRGbldfTjd0WnVyVHdPN00wUjFCZi05UTBIcEN5U0tzaUlmWmtNWDdOMkU3bzNGSnZuZ1dHdw?oc=5",
-   "norm": "non tariff barriers may weigh on india s basmati rice exports to the eu",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Exporters of food products may face hurdles selling to the EU.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Non-tariff barriers may weigh on India's basmati rice exports to the EU - Business Standard",
-   "topic": "Basmati rice exports",
-   "ts": "2026-12-17T14:48:52+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10534,14 +10471,128 @@
    "ts": "2026-12-21T02:11:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d52586dce2d73a92",
+   "impact": 6,
+   "line": "Brent crude oil prices rose to $91 per barrel due to fresh strikes raising supply worries.",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2NTZXNpdHdVMmVWdDJSS3E0SzJ4MU5wbDJFWUJsTGl6TFZ3cGl6M0NtWFlxdS16R3Q0N0hnYWtwN1NXXy11N1g3TmExQnZrUUx1QlQxZDhDVWMwZFZCVmo3TDhvVWl1ZEo4M2dWTGgtYjFBQXFOMXdKdUJUcUYwaDQyUkFhekJIUkhMeE8yby1VMzFFLUd1Unh2RkNpN1Buc21jbV80UlJvd01NRmNCY1ZIWFUwb0czbEVUeTRQWU1kS0tueGw1NEJmdU03SGY3MzA2R1hnSWx4c0dpRkE5RFpGR0pfOEd3UmZWNlhoLWZmS0lpd1FjWFFKTHhoUXhXcURrQ0hGeGNIYXo1SjYzdm44WHFOSkpDeXNBTUY2Z2lScG1hZ3fSAasCQVVfeXFMTU9JVEtOUHlzVzJTbFBMUExEV2tFNDd3ZmhJbXVMcFdyQkRDRzhKMTdYNWFRTEZVd29Zb2haaWtYLVJzdUpHR29JYm5VdmNac3QwSklHak5TMkp1UVhzMmdxbmkydlhJWWVFamtnYWVBeDJVUlZVd3ljX3Vvb0x5MVNwMWNfM3l1a29uT0FIMUpZSTdVaW5fTVg0X3BvdFFiZjBtdEZET29BSzVrSWQtWlE5VEhFZnNUVTU1dmR5OFBFT3JBYUE1MHQ4MTAwNTg4Yi00OXhpSkpLYlVsOWhSSmNsVUFfRjNCTXBLQ1NMYWVoYzd4RWJERDYzX2VKbnIyS1lkZWd4XzYzMkhiUGRXb2xXZkFtVEd5T0taMzlHeFE3Rkk0TGN1NHBzSlk?oc=5",
+   "norm": "oil price today december 21 brent crude rises to 91 as fresh strikes raises supply worries again wher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher - The Economic Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T02:33:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6220eace6ef88fc7",
+   "impact": 5,
+   "line": "Indian stock markets are set for a positive start while watching central bank stances, foreign rate hikes, and rising oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTFlQ1dNMDQ2aS1wM2NYTW82b18tdWkwem90XzRIeDlmQ3d1SmVsUkRpNmhwOEsxekRWaDBWZDhXbWdDQnViM2puMXZMc3pqeTdqUGhucFlqSlhrZWpmbHR0WnRsMWdNUVcyamtqYzdPUm02UlFNRkFEbnlseXlORU1ERmJWTDFsWG1FY1UxdXdiTTdqbUtyNk9ZNTZKbHpYc2h4RklNMFV1MDBGS0czVi1uUWEwVlNjaV9Kc2hhR1BQVXFFSlo0bFh0eHNkV1cyOU1sVA?oc=5",
+   "norm": "markets poised for positive start rbi stance boj rate hike and crude near usd 90 in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil is trading near USD 90 per barrel.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Markets Poised for Positive Start; RBI Stance, BoJ Rate Hike and Crude Near USD 90 in Focus - Dalal Street Investment Journal",
+   "topic": "market opening cues",
+   "ts": "2026-12-21T02:44:13+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c8d0296564f28e44",
+   "impact": 7,
+   "line": "Brent crude oil prices crossed $90 per barrel due to Iran expanding attacks on Middle East shipping.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YQV9Yb3gyV0x3YWI1YnJsTE0wVXo2T3l0WDllLXcxMXVDc3ZZSUkzLUVtYjM2ZXdyNGhYM0hjdG5BOGtZdm5yVFRfOFVXcm1Va2VFYThEa0w3clZXRkFma0hsbW80VEdUTGlQNE9Sc0tmMlpVT0E?oc=5",
+   "norm": "iran expands attacks on middle east shipping brent crude tops 90 up 49 this year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly boost energy sector metrics.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising fuel and oil-linked costs hurt vehicle demand and margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Iran Expands Attacks on Middle East Shipping; Brent Crude Tops $90, Up 49% This Year - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T01:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "79c1198a3694285b",
+   "impact": 5,
+   "line": "India's bond yields face pressure from oil and the Reserve Bank of India.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVVMWmdyYzlqUUJxT1hYWUNIcm95aGoxTTJfU2NwLUFmVTc3aUVIMjNLNkhMLWF5c0tJakJ3ODJHeGRta1pBQWtmQWx1N21mUzJuMV9saWVnUGxPdm9NTmF4T1FJdDVuZnlnRjBrdkdLUXkyMWdIR0EzaUp6dVpGNFd1NGlwNm9SRkE?oc=5",
+   "norm": "india s bond yields face pressure from oil and the rbi",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Bond yield movements directly impact bank portfolios and borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Finimize"
+   ],
+   "title": "India’s Bond Yields Face Pressure From Oil And The RBI - Finimize",
+   "topic": "Bond Yields Pressure",
+   "ts": "2026-12-21T02:02:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T02:31:05.138011+00:00",
- "last_risk_check": "2026-12-21T01:45:49.250167+00:00",
+ "last_risk_check": "2026-12-21T02:45:56.805818+00:00",
  "last_wrap": "2026-12-18",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11153,23 +11204,13 @@
   {
    "score": 41,
    "ts": "2026-12-21T02:01:21.366359+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-21T02:45:56.805818+00:00"
   }
  ],
  "seen": [
-  "9ca66840b0edd6f2",
-  "6294fbc7deaea0f4",
-  "8a0fb6c84d8c8ae5",
-  "bbf17ace1ff7954e",
-  "1148cf2ba7a48734",
-  "bc8b21fc5c65e9fa",
-  "c1ce878b19d7d7ef",
-  "b94d3a2cd02ef140",
-  "8ea119ef5aee0ebc",
-  "2295436b6279b14a",
-  "7b0d9d905e9b3398",
-  "f3ddae17198d12e3",
-  "f4cff650f7b110e7",
-  "454310a8cb0cd814",
   "6f4f9d4940a898c3",
   "bde81c99e83ebda6",
   "4847c7623fd81758",
@@ -15155,6 +15196,20 @@
   "0a923b8cc29bda6c",
   "c972ad004a0ac7c1",
   "b4b49abfd55efcb2",
-  "4c05fe61b9b4a287"
+  "4c05fe61b9b4a287",
+  "1c252161eb4cb6e7",
+  "e19e8a3ff3aa3a4c",
+  "b90acd1d8535c05b",
+  "bfa06537f285e8eb",
+  "678922eb5ee2f674",
+  "bc1542bb7cb3fe2b",
+  "fcf624358b66baed",
+  "a0426057783b9e47",
+  "b41a5208736c4a7c",
+  "d52586dce2d73a92",
+  "e4458e73b5bdda02",
+  "6220eace6ef88fc7",
+  "c8d0296564f28e44",
+  "79c1198a3694285b"
  ]
 }
