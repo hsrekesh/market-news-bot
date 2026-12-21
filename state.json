@@ -49,107 +49,39 @@
    "ts": "2026-12-21T12:15:52.088652+00:00",
    "verdict": "mixed",
    "why": "Oil prices directly influence import costs and inflation pressures for importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India announced an auction of Government of India Dated Securities.",
+   "ts": "2026-12-21T12:31:12.595646+00:00",
+   "verdict": "mixed",
+   "why": "Bond auctions influence government borrowing costs and overall liquidity in the banking system. Markets watch these sales to understand how easily the government is raising funds."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1pabUdnQnBmUGVLTk1XMEpGQjZzSm1wWDRRdFM2RmxsOGZsbXIwMEgxZ242VFZONi1fdTVxWEdQbUdUblVWX3ZMUkZtcVplb19wVVZvbDdtdFpmV0FFSkdpMVZJUmpqR1FiQm9pVVM3UWNpRHNrV0R0QTRWWXVGUHZqR1p2WWxsa0E1LVNad05hZ1BSM0Z6OTdyRQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "The Q3 FY27 earnings season is approaching, with investors watching how interest rates, crude oil prices, and the rupee affect companies.",
+   "ts": "2026-12-21T12:31:12.595646+00:00",
+   "verdict": "mixed",
+   "why": "Corporate earnings reports dictate stock market trends and investor confidence in Indian companies. External factors like crude oil and interest rates directly alter corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXNWY3Ffa29qWUNGZDZKWVk3MWFNcnZLUkx6dlFqUzFQS0tzcFJiU252eTNIZ3hmU0lldjlhR0dXYURBek4yR2VuMnJlZ1dBYkc3allOSE1nVVQweFhMRXZtcWVOTTZMLVNqUmU0UXphUS1iUjhDWGtRMnpOc0hPSUY2aHEzZjVWVkhJTXVBWTlFcEFDVE5paFFtLThiM29GQjhQQ3Jqd0pUTmIzXzlRNm9renl5QXFzZ2hhUXk3TkpwbVVxRzY5cmtGVQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Global oil prices stayed stable as supply worries in the Middle East balanced out extra oil supplies worldwide.",
+   "ts": "2026-12-21T12:31:12.595646+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices dictate import bills and energy costs for countries like India that buy oil from abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6f1582392ea23efb",
-   "impact": 5,
-   "line": "Global oil prices stayed close to $90 a barrel following a 4 percent jump caused by shipping worries.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGtJdmVMY1NaenM2Q2RQRFVFVThweVNPeFQ1TmlhYld0QmVPNFNJU3AwM1BkUUs5WGlsb1R0bm9CY2g4d3hxbmllam9adkt1MVN2eTFDYm9zMEJoYzJFMWlQaDRuZklySUFRN1hSbFJjNmJOQl9lZld3N0lqRFp1enJWYUtuWWZt?oc=5",
-   "norm": "brent holds near 90 after oil futures jump 4 on shipping fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices directly affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "houseofsaud.com"
-   ],
-   "title": "Brent holds near $90 after oil futures jump 4% on shipping fears - houseofsaud.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T07:10:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "947db102a52b4a11",
-   "impact": 5,
-   "line": "Crude oil prices face potential rally risks due to rising tensions at the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXZ6eWlPVk5aVE0tVXNVMTV6ZVh5cTg1UjhXeEZVVkpEWWZJOTlrdHhfRWM0aWZBTnZVaDFhTDhTVDlNWlBVMklidmZRZVFSY1NZMDlkZmRHN2JyeVhWeVJlVEFIS0I3MUJHM2g1TUpTQ2JDcWVfMU0xTUZPdXQyeXBMX2RtdTFlTUdZdzVOWDRJenZrUktWTFVOdVdCRV9tbDQ1LW9wNHZwNWI0anB3cFlXZlVoR0ZHQncw?oc=5",
-   "norm": "crude oil forecast is a new rally ahead as strait of hormuz risks escalate",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Crude Oil Forecast: Is a New Rally Ahead as Strait of Hormuz Risks Escalate? - Investing.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T10:27:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "560532964e82b257",
-   "impact": 3,
-   "line": "The US is holding early talks with China regarding crude oil refining shipments.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDVtLUZLcmlSTmtiSkhyZHlDOVdRc2pmb1h3aU1IdEFya05IWE40NEtPU0hZZ24yRjhhaF80NlRoNXJSakxfSVVxSFRaLWdlNDZBU1l4NWRreV95bjVBMENwRi1sZTFXSTJlQ3BVTXQ2QmIwb2FabXlFZTl2TllqUm5ySWxYMWw5QnUzY2pSWdIBjwFBVV95cUxPVDVtLUZLcmlSTmtiSkhyZHlDOVdRc2pmb1h3aU1IdEFya05IWE40NEtPU0hZZ24yRjhhaF80NlRoNXJSakxfSVVxSFRaLWdlNDZBU1l4NWRreV95bjVBMENwRi1sZTFXSTJlQ3BVTXQ2QmIwb2FabXlFZTl2TllqUm5ySWxYMWw5QnUzY2pSWQ?oc=5",
-   "norm": "us in early talks with china on crude oil refining shipments",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Early talks on oil shipments could affect global energy supply trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Harici"
-   ],
-   "title": "US in early talks with China on crude oil refining shipments - Harici",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T09:19:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "65179cdbaf6a2bca",
-   "impact": 3,
-   "line": "Iran used a 5.8 billion dollar gold trade to bypass United States sanctions.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd3FKcjdJQzh1aW5oWDZ1TjNrZzloNnBtM3BHRVpmVENtbDFFREtrWGdFdnAyRmhjcnRfY3JacVQ1bjBLZFhkaWFVeTlVUkpDWWprZjlxczVkZTNNTkQ2VkRIUUtLSkRRVEZVaGtDWmJwVFFwT2JXd0lUNGFZNXNrSFN2UDFIZmw5cnNsV2VMdXZ3VENNNzUtQjVWdFBFZTFJU1ZHRFhJYmMzREY3RUY2OEFZSUNFMkV6UWhrenFxX3hHQUZIZG5lc0ZZa2xrUEY3VVhxbVg4VzFRVkJZX3dHelJyOGp6bk9yQ2RzbzY5ZWxlUdIB9wFBVV95cUxOa2RRRUEwUkpEME1VTVpOdWVxbG1VWG1Dc2RvOGVlN0tqb184YlplSk9Pa2hJeVViVnd1NVRnMjVZaTBZT0c5MWFpN0dXOHl0MEkzOWVvVl9hN0ZMOF9nU0hQbkdfak9uU19uTThLVDJ1MVpDazlSWm9zSmZqcDViWWgwTDNOTVJOOTgzelR3TlJDWmpiVmJHamd4SDBZNFk3RjlkQjNPV1FMaXdfeGk1b3hOZE1GTmwtX3Ffb1QxSEJZQ1ZyZUFUUGpPeFBxVUgyS01MYnRQWG5tOGlLbEtaRk43WGU5bGtValYyVHZRYWpITWhacHhz?oc=5",
-   "norm": "iran s 5 8 billion gold trade how tehran worked around us sanctions",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Iran's $5.8 billion 'gold trade': How Tehran worked around US sanctions - The Times of India",
-   "topic": "Iran gold trade",
-   "ts": "2026-12-18T10:11:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10722,6 +10654,98 @@
    "ts": "2026-12-21T10:25:32+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "272f33c23d7aaaf0",
+   "impact": 5,
+   "line": "The Reserve Bank of India announced an auction of Government of India Dated Securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231",
+   "norm": "auction of government of india dated securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks are primary buyers of government securities.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of Government of India Dated Securities",
+   "topic": "Government securities auction",
+   "ts": "2026-12-21T12:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f61cadc3ea367fae",
+   "impact": 5,
+   "line": "The Q3 FY27 earnings season is approaching, with investors watching how interest rates, crude oil prices, and the rupee affect companies.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT1pabUdnQnBmUGVLTk1XMEpGQjZzSm1wWDRRdFM2RmxsOGZsbXIwMEgxZ242VFZONi1fdTVxWEdQbUdUblVWX3ZMUkZtcVplb19wVVZvbDdtdFpmV0FFSkdpMVZJUmpqR1FiQm9pVVM3UWNpRHNrV0R0QTRWWXVGUHZqR1p2WWxsa0E1LVNad05hZ1BSM0Z6OTdyRQ?oc=5",
+   "norm": "q3 fy27 results season explained what to watch in the december quarter as rates crude oil and the rupee shift",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Q3 FY27 Results Season Explained: What to Watch in the December Quarter as Rates, Crude Oil and the Rupee Shift - Univest",
+   "topic": "Q3 FY27 Results",
+   "ts": "2026-12-21T06:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "98ee5ec476df6a09",
+   "impact": 5,
+   "line": "Global oil prices stayed stable as supply worries in the Middle East balanced out extra oil supplies worldwide.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXNWY3Ffa29qWUNGZDZKWVk3MWFNcnZLUkx6dlFqUzFQS0tzcFJiU252eTNIZ3hmU0lldjlhR0dXYURBek4yR2VuMnJlZ1dBYkc3allOSE1nVVQweFhMRXZtcWVOTTZMLVNqUmU0UXphUS1iUjhDWGtRMnpOc0hPSUY2aHEzZjVWVkhJTXVBWTlFcEFDVE5paFFtLThiM29GQjhQQ3Jqd0pUTmIzXzlRNm9renl5QXFzZ2hhUXk3TkpwbVVxRzY5cmtGVQ?oc=5",
+   "norm": "oil prices hold steady as middle east supply risks offset global oversupply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Balanced forces of supply risks and oversupply keep energy prices stable.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Hold Steady as Middle East Supply Risks Offset Global Oversupply Concerns - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T12:29:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2c330436707a7af0",
+   "impact": 3,
+   "line": "Markets are watching upcoming events including a major index reshuffle, US price rise reports, and Asian central bank decisions.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmVLSTZqOFZPcWZaTUMxTjFlRXlfUWFiQTVQYldTRTdWTzFCcGFrbmRFckxhRzFxLU5vR0NQYnZxbl9iMHFFd1l3R0FOa09TU3hqSzhNRVNab1VQcU9OYTJRY0VuRVItTjJFbEtJakVtM3lnSDBDMVZUUTgtbXFVcXJSSmo3aENHOEd5X0o5TU5FeXZUM0pzQk1B?oc=5",
+   "norm": "five market events to watch this week nasdaq 100 rebalancing us inflation and asian monetary policy",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "Five Market Events to Watch This Week: Nasdaq-100 Rebalancing, US Inflation and Asian Monetary Policy - Yahoo Finance",
+   "topic": "Global Market Events",
+   "ts": "2026-12-21T11:44:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10734,6 +10758,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "1698bc430be9fd6e": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11383,32 +11408,6 @@
   }
  ],
  "seen": [
-  "6c41a65bca4790bb",
-  "039939dfb9ea79d5",
-  "aed412a50ad0a808",
-  "e4b6e59822d32075",
-  "e9c9430ea8fb2815",
-  "82f3a6b5e996ff82",
-  "979884b38dc196cf",
-  "ccd0ff4f32b20baf",
-  "5d4c6750569b1982",
-  "60380ff66596e0b5",
-  "0c7b078bbe870e72",
-  "fab3559457b17169",
-  "dd480bf72a75fe09",
-  "4855276b80a27d6b",
-  "8034acf9c8bfdaa3",
-  "bd22988de4d476d9",
-  "84a53decb123704c",
-  "cea0333fcfd3e9f1",
-  "b30fd90cfb1ecad0",
-  "51ce4f4c2419bb52",
-  "2d560509d49dd055",
-  "046aef01ef8c3c6b",
-  "9597e854e808cc58",
-  "48d06e2df4db2905",
-  "9f900a511c01337f",
-  "23d0712ac7c9414a",
   "0fa360d44e9bd178",
   "4ef2d9577ebb3935",
   "67e9637ddd1b1232",
@@ -15382,6 +15381,32 @@
   "6778fe4da15671f4",
   "9318573b00fca02e",
   "a2eb463e88779a65",
-  "165a01710b9a4c80"
+  "165a01710b9a4c80",
+  "0c0f23236389c59c",
+  "7e3317241e2b4a1f",
+  "a5803b8bcb1aaf12",
+  "cac4621a8f8c3b72",
+  "47365b1d664ccd24",
+  "70ada13824b4ed8c",
+  "0bd6b94435224cb0",
+  "75eac87f92951ee7",
+  "17627b1596fb33cf",
+  "9e0fb4d23bf2ea75",
+  "5a0ddf003ba0e753",
+  "6a2e54856b14a1e3",
+  "ea1f6a51cc10a4d2",
+  "4f8fd309ac6b3079",
+  "173eb47ffc0f1445",
+  "959d331845ef1ca7",
+  "88e7fe12527feff7",
+  "8eac4c2e3dce660b",
+  "268d95e8e9972fd7",
+  "9f5b39f993de9780",
+  "bd8fe27ac07bc977",
+  "272f33c23d7aaaf0",
+  "f61cadc3ea367fae",
+  "fe5330623de72083",
+  "98ee5ec476df6a09",
+  "2c330436707a7af0"
  ]
 }
