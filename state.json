@@ -9,127 +9,49 @@
    "ts": "2026-12-21T12:01:26.932087+00:00",
    "verdict": "negative",
    "why": "Markets care because a drop in major indices like Sensex and Nifty reflects a decline in the overall value of listed companies and investor wealth. Selling in public sector banks and pressure from crude oil prices signal caution among investors."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India has issued new directions for secondary market transactions in government securities.",
+   "ts": "2026-12-21T12:15:52.088652+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in trading rules for government bonds can affect how easily financial institutions buy and sell them."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVdZY214Q3RxMzdhcVhaVk5QbzFIc2phaWdpcF9Nd0pUUWJLOXRPVUc0b3huSTd1aVlsRi16MVAtSjdob3pjOFRoeGE0VTh1MkdGdEtoU0Z6aDNCQ3pTVFBWalU5cFNQTWtaaEt4WHZsakFLY1ZlQ1BmQkJpT25HaXlpT19HejdKUkVQc01fUGpsY1hiQW1xUEppbVM1QXphTmVSM3ZTR1dici1ydjEzVWV1eWdMNGNqSW41dDhOU3g1Y25xTmNMbNIBzgFBVV95cUxQeHdIZnNnd244TWVQRE1hdzRiOTNGVVBIQ1ZUeDcwdmRjMUtEWW5ZNXYzTTZQektNR3MtLWRuTUVIVHJjUFBSbTVOOXJoR0lkc0wyUk5CdmFhN29rODNkYno2bExaWWpmZzR0YzJ1VlRqaUplQlg1bWJUTmVJQlhoV0pJZ1BMek8tYlNEQUJUUmJ5ZGh1VVgtUHNwYS1CdzVyTEVZUklvT1hGNjVoV096MkNaakF0QTF5QVJIZlp3TEh0bjd5R2R3LWxrSi1WZw?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (Telegraph India)",
+   "title": "Indian stock market indices Sensex and Nifty fell due to concerns regarding crude oil and cybersecurity.",
+   "ts": "2026-12-21T12:15:52.088652+00:00",
+   "verdict": "negative",
+   "why": "Markets care because drops in major indices reflect falling investor wealth and growing anxiety about external risks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDd6MFU3UGtUbmRuTDY3SndFNEpoTnBQVjdVX0JOWWhremdGdVFtUVY0LWdIWkVIV0xZUV81MEdvSWFpcEVUR3RfWHlxSlhrQTc4MUNGWkxOYWxOVXZLamlZVk9pZ2hEc1dRREkxa0pOVTBybXpzOTZHM0p5NjRLTVZLc2ZUM0h3ckZnSjg0TnpHdFRWdkFaNEdwYVlEQ00yaFpwd191dnJKQ0hjLWVB0gG0AUFVX3lxTE5FUTFRbVJPVk5Lb0tMM205dTRnbDRhd2IwODNiYVpHSDRLVUJPdnhtRUxyTk9rRFdpY09ydmI1VUZRMVJ5dUNIU2dDSDVIa2RfZVE3NjZkUUo3MGU5b3lQMl9DYUFMT0xfeTZKMTZraDZvcFZQcFoza0lXRjN1M210dXNFMGMwY0NZd01MYm11NVdMZ0lWSXBwbkVpZHMxQ3hfNWZiRnFqaHNZd0ctMGdZdnFWYg?oc=5",
+   "sec": "PSU Banks, Energy",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Indian stock markets fell due to high crude oil prices and selling of public sector bank shares.",
+   "ts": "2026-12-21T12:15:52.088652+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil hurts the country's import bill and inflation, while heavy selling in public sector banks pulls down key market indexes."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvUHhvenhvSUI2SHo2Y1pzcTFQVHFFSzZlR1FDZXNmRkFONkpHb2h6UTV4N29vSnFVblItQVZBaEhyOThFekJjU2NpUEdaQWJwb2lINzFWakhNY2pRUGNhOGtFa01OVUt1bzRtT1lIdVpDUHRjc3E4a2pyX3NNMTQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Yahoo Finance UK)",
+   "title": "Brent crude oil prices stay around $90 per barrel due to Middle East shipping risks.",
+   "ts": "2026-12-21T12:15:52.088652+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices directly influence import costs and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "19ebcfa763f35db3",
-   "impact": 7,
-   "line": "Eight oil tankers were attacked in one day, pushing Brent crude prices close to $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Z2cXNqQU5teWpZaWNOek03MHo1VHJFWGpvbnA1Zm1zWTJmWnVRbWRxWXBHOGZfWWE2UHpjbV9XSThSUXFFbXNqeGRxM0VjQ0ZYWWpYc3RITHUtZEtVak5OZnptVVhESDhJcjlpM2YwckR5VDB0Y2xlcWF3b0Vneld6V0t6MXE2Mi1aTm1CSzhfYmZxRzNjOTZWUTZJQQ?oc=5",
-   "norm": "eight oil tankers attacked in a single day brent crude nears 90 goldman sachs warns of renewed right tail risks for oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "Eight oil tankers attacked in a single day, Brent crude nears $90! Goldman Sachs warns of renewed right-tail risks for oil prices - 富途牛牛",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T09:31:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7b92f1b9153e4309",
-   "impact": 4,
-   "line": "China and the US are reportedly discussing an agreement for China to refine US crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlZHeVRLSUljTGNEdS1QMEF4VFFkVmpXQ3FzOTlibXlwX2JuTDY2VXNKWW4wSWdMeDhWekNONmpHYnp2MjdvbV9ZQjBFbnFRczZoWWFXTGRWdjIxdGhmam56WjRQTHNlWFZYZnYzS0xYdThTZ00xNTBJMTdONVM5UTZBSnRsUQ?oc=5",
-   "norm": "cn us reportedly discuss agreement on refining us crude oil in cn cn fm mutually beneficial co op serves common interests of both countries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil processing discussions can influence international crude benchmarks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "AAstocks"
-   ],
-   "title": "CN, US Reportedly Discuss Agreement on Refining US Crude Oil in CN; CN FM: Mutually Beneficial Co-op Serves Common Interests of Both Countries - AAstocks",
-   "topic": "US China oil",
-   "ts": "2026-12-18T07:51:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b45f6bab42e1e525",
-   "impact": 5,
-   "line": "Chinese refiners delay supply contracts because Middle East conflicts disrupt crude oil trade.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX21HNG1vWlZJLTBYVm45WGIyY2ZXN05HdXZwdnJ3cUR2RzZVbTFvT3dMYnhPSFBPTDFmUFU0MGtWVGR2cHRFLXRCeE9jNDBuSm82eWdoXzN6d0E2eGRIR3ZBTTNZWGxsUlRFX0JuanFFVTZfd0FXS3RlTHdxN0E3dzAzeFgxNWZpRVBkaUw4MWwtN081VkJtV2tCdXN6Q0VnOVV0dTdMa1JPenRoLVpyZEEzNzhVT2cwOTN3LU14MXQzWnE3NHFQcjBRdTZUdw?oc=5",
-   "norm": "chinese refiners delay signing supply contracts as middle east conflict disrupts crude oil trade",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Middle East conflict and delayed contracts disrupt global crude oil trade flows.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "联合早报"
-   ],
-   "title": "Chinese refiners delay signing supply contracts as Middle East conflict disrupts crude oil trade - 联合早报",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T09:20:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "1cb907de2ea02f98",
-   "impact": 5,
-   "line": "India's starting 5G mobile plans are 17 percent more expensive than older 4G plans.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQ9IB7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQw?oc=5",
-   "norm": "india s entry level 5g tariffs 17 pricier than 4g tariff hikes to boost arpus report",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "ET Telecom"
-   ],
-   "title": "India’s entry-level 5G tariffs 17% pricier than 4G; tariff hikes to boost ARPUs: Report - ET Telecom",
-   "topic": "Telecom 5G tariffs",
-   "ts": "2026-12-18T07:54:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "d294213bb8703e91",
-   "impact": 5,
-   "line": "Questions have been raised regarding claims about an India-US trade deal involving zero tariffs and large purchases.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnJfZFpXQmdHakd5X3J1OGpmbzRxalBEWjRjYnZ1d1gyeTlvcjhUalVzX3RKTVd1TzN0emotX1NoMjdBNFA0dFFrR1AtdGtoMVZJWFVSeDdVUGhta1RhdVRLZ0p4UTFlWk9mSzhFMHlEaE1YT1A1cU9WUGNYa0dsSVlOX3FwNnlaYTdua3pfYU5rV2tPMVBwY2w0TnhMb2pXbjUtOFF1R3F1c0lyMnk3U2J1QlM4eFJCYkZpNk8tcWNIZ1cySW5Z0gHMAUFVX3lxTFAtVmVmYlF1aVVjQi1MdGpFamM2NlpZaGhlRHFUTnBscTlmNVdFNUpKSGQ1Vk5OQm5KWURnMmlpRWp2VnpwXzdFdGR4bkZQNTJzTE14T3BmZENOVHh1NnlWc2tFWGc5bzd3Sm95dW45S1ZhVWkwS1JFejZtS0drLW5jeExzVkFSYlVfblFaVF9TVkE1NHJTLUZuWGtNbTlkWmhPNmdFSVFjX3NCUFB3Y19CelQ3SzJpWHRpNUQ4ejVkN1lHNEdTUmV6cXFBQw?oc=5",
-   "norm": "is trump telling lies on india us trade deal has delhi really agreed to zero tariffs and 600 billion in purchases",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "DNA India"
-   ],
-   "title": "Is Trump telling lies on India-US trade deal? Has Delhi really agreed to zero tariffs and $600 billion in purchases? - DNA India",
-   "topic": "India US trade",
-   "ts": "2026-12-18T09:39:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10666,6 +10588,140 @@
    "ts": "2026-12-21T11:43:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "f385ce4714d2de5e",
+   "impact": 5,
+   "line": "The Reserve Bank of India has issued new directions for secondary market transactions in government securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+   "norm": "rbi issues reserve bank of india secondary market transactions in government securities directions 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New rules for government securities trading directly affect bank treasury operations.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "topic": "Government Securities Rules",
+   "ts": "2026-12-21T12:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6778fe4da15671f4",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty fell due to concerns regarding crude oil and cybersecurity.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVdZY214Q3RxMzdhcVhaVk5QbzFIc2phaWdpcF9Nd0pUUWJLOXRPVUc0b3huSTd1aVlsRi16MVAtSjdob3pjOFRoeGE0VTh1MkdGdEtoU0Z6aDNCQ3pTVFBWalU5cFNQTWtaaEt4WHZsakFLY1ZlQ1BmQkJpT25HaXlpT19HejdKUkVQc01fUGpsY1hiQW1xUEppbVM1QXphTmVSM3ZTR1dici1ydjEzVWV1eWdMNGNqSW41dDhOU3g1Y25xTmNMbNIBzgFBVV95cUxQeHdIZnNnd244TWVQRE1hdzRiOTNGVVBIQ1ZUeDcwdmRjMUtEWW5ZNXYzTTZQektNR3MtLWRuTUVIVHJjUFBSbTVOOXJoR0lkc0wyUk5CdmFhN29rODNkYno2bExaWWpmZzR0YzJ1VlRqaUplQlg1bWJUTmVJQlhoV0pJZ1BMek8tYlNEQUJUUmJ5ZGh1VVgtUHNwYS1CdzVyTEVZUklvT1hGNjVoV096MkNaakF0QTF5QVJIZlp3TEh0bjd5R2R3LWxrSi1WZw?oc=5",
+   "norm": "sensex falls 377 points nifty slips 166 amid crude oil cybersecurity concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil concerns",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Cybersecurity concerns",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns - Telegraph India",
+   "topic": "market fall",
+   "ts": "2026-12-21T11:59:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9318573b00fca02e",
+   "impact": 4,
+   "line": "A Trump economic adviser is blaming the US central bank in advance for a possible economic slowdown next year.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDVRVF9KN0ZRWmdWeTZtZUJ5TFJXMTRuc0xjaDhPQmk1dDE1WFVUVm1QZXc3NkVZY2FHMmV4ajg2QlhVdDNaSU15Yy13VjZVVUlneUdHRE56ZUxPN2RsMVpRM3phRFFlRC1vcHN2bXlWU0pHNllrSzBuX2UxUDlHZHF6Q1h0SVRKZFpRRWF2akgxdw?oc=5",
+   "norm": "trump economic adviser is pre blaming the federal reserve for a possible recession next year",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "moneywise.com"
+   ],
+   "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year - moneywise.com",
+   "topic": "US economic growth",
+   "ts": "2026-12-21T12:04:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a2eb463e88779a65",
+   "impact": 5,
+   "line": "Indian stock markets fell due to high crude oil prices and selling of public sector bank shares.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDd6MFU3UGtUbmRuTDY3SndFNEpoTnBQVjdVX0JOWWhremdGdVFtUVY0LWdIWkVIV0xZUV81MEdvSWFpcEVUR3RfWHlxSlhrQTc4MUNGWkxOYWxOVXZLamlZVk9pZ2hEc1dRREkxa0pOVTBybXpzOTZHM0p5NjRLTVZLc2ZUM0h3ckZnSjg0TnpHdFRWdkFaNEdwYVlEQ00yaFpwd191dnJKQ0hjLWVB0gG0AUFVX3lxTE5FUTFRbVJPVk5Lb0tMM205dTRnbDRhd2IwODNiYVpHSDRLVUJPdnhtRUxyTk9rRFdpY09ydmI1VUZRMVJ5dUNIU2dDSDVIa2RfZVE3NjZkUUo3MGU5b3lQMl9DYUFMT0xfeTZKMTZraDZvcFZQcFoza0lXRjN1M210dXNFMGMwY0NZd01MYm11NVdMZ0lWSXBwbkVpZHMxQ3hfNWZiRnFqaHNZd0ctMGdZdnFWYg?oc=5",
+   "norm": "indian stocks decline amid high crude oil psu bank selling",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Heavy selling of public sector bank shares.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Impacted by high crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Indian Stocks Decline Amid High Crude Oil, PSU Bank Selling - Rediff MoneyWiz",
+   "topic": "Indian stock decline",
+   "ts": "2026-12-21T10:52:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "165a01710b9a4c80",
+   "impact": 5,
+   "line": "Brent crude oil prices stay around $90 per barrel due to Middle East shipping risks.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvUHhvenhvSUI2SHo2Y1pzcTFQVHFFSzZlR1FDZXNmRkFONkpHb2h6UTV4N29vSnFVblItQVZBaEhyOThFekJjU2NpUEdaQWJwb2lINzFWakhNY2pRUGNhOGtFa01OVUt1bzRtT1lIdVpDUHRjc3E4a2pyX3NNMTQ?oc=5",
+   "norm": "brent crude holds near 90 as middle east shipping risks offset expectations of oil oversupply in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude prices affect oil refining and marketing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Yahoo Finance UK"
+   ],
+   "title": "Brent Crude Holds Near $90 as Middle East Shipping Risks Offset Expectations of Oil Oversupply in 2027 - Yahoo Finance UK",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T10:25:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11327,25 +11383,6 @@
   }
  ],
  "seen": [
-  "f656a7a9a0bf7304",
-  "b7828f23ea93c446",
-  "8732e746b36b76ad",
-  "5617bd22f9ffbb46",
-  "3b238ab66ca719a9",
-  "b9621b69b555fbbb",
-  "6420102041f3521c",
-  "72c301e1602535e4",
-  "0c3307d27a85871d",
-  "bf0e884df6ed7934",
-  "10e6c3084b55314c",
-  "263b5c7bd01bb053",
-  "58187b51dc6985e2",
-  "1b6c59bdced095a2",
-  "aa89802b2797e027",
-  "c430e682debc66f1",
-  "a148d89d504f5dd1",
-  "4b4386de94cf5dbc",
-  "88fc424b639e7a57",
   "6c41a65bca4790bb",
   "039939dfb9ea79d5",
   "aed412a50ad0a808",
@@ -15326,6 +15363,25 @@
   "0bf5cc4d6e31c4ea",
   "4d7667242e349b0f",
   "91391b5148b917a5",
-  "91d13993d9b5c5b8"
+  "91d13993d9b5c5b8",
+  "60ccf4ad0029beec",
+  "605c5dbd6d84c411",
+  "fa4f00e5803cf4f9",
+  "7f21171716b37573",
+  "62e6f2a4daaef10f",
+  "dfb29fed9d3885b5",
+  "388d6fb5c86bf5ee",
+  "bb59618ad9cd237a",
+  "0c4040b9152fc192",
+  "61c55845c2a0265f",
+  "86632c960241e4ea",
+  "dab9a07a04878313",
+  "e4c8b0795b3426e6",
+  "a2c66b9cf760715c",
+  "f385ce4714d2de5e",
+  "6778fe4da15671f4",
+  "9318573b00fca02e",
+  "a2eb463e88779a65",
+  "165a01710b9a4c80"
  ]
 }
