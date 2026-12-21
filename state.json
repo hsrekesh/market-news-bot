@@ -229,29 +229,19 @@
    "ts": "2026-12-21T01:58:04.804045+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import costs and inflation pressures, which can hurt economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlk5TzlSeUVTQmEzald5b0w1X3d0U1Y3WFBqZEpnNVptRzZIalhoRm5nZmZqSkNUUWZVeTY3cGg5SEtzOHpuY1J4R1dPeWFZcFBkLW1lQmxwQW9wTGQ2Si1qNkV3UzBCdGhBTWhuNDNhSkdNVTZraXBFdVE1YjJ4M1k3TThKbXBELUVzYzBBVFJxZVJBcWtSWmNZLW44VzlZMmM5by1veUFnSDdxdGg1U1hqdUhaWmF3bTNra0t0b0pqSGpaTlplaUF2TVpLS01kRUluT1FqVm84QUE0SXlqQjhLMWx2ZmphR1E0QVc4amlWUUNHb0hzWlcwOG1xbkpnQ1BsS0JaMFDSAY4CQVVfeXFMTWtkREI0bTA2a0pWZWpmSnAwRmhmUy1VZnE0bjA1ZHBIOGZsd1FpdWxteXJkbWgwTGE0dnVIbjhzNjM5cDJWNkdxaDhKZG1QV3hoeUs1SGZIQ3dfOUhGSlpHd1EtWDF1N0tmWEVwSktGeFdjcjJEVTlHY1M1WGx2OUNIcFFiQk8zV19CYklqTkJiT0V0RE1GZlBEak5zYmJnOG53SWZFdm51OGRsb2ZhLTFDYWg0UjhlY05yVl8td2ExSWJ3UVR5WEtWUFVpcXF5UThTMGhWZmNVcGY1YS16MFJUWFFzTEl0SjBiOVM4RmJkT0FiMTZCdWdxdGZLelprSTFvYVk2MmR1cUZPcEpn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "Crude oil prices are rising because attacks on tankers are causing supply worries.",
+   "ts": "2026-12-21T02:01:21.366359+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for businesses and push up inflation, which can slow down economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "848f127bfe4eccd8",
-   "impact": 5,
-   "line": "The European Central Bank announced its monetary policy decisions.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RUVV2aU03dW9MMnVCbFM2LXdTTEl1TE9WdVR4NWFRcmFpOEhBa2p5SksydVdqUHJKcGUzY09QTDByUmt6TFpPemVtMGczNWVzTHJNSmRKUVFZZ2tpN0lUOC1VYWdTdGxjTVlleXlISmp4elJONHVzRDlyZ9IBgAFBVV95cUxNMmhWU3I5TmVvNUVTRE1ERlh0UTVETHRFRFVyck95MmRtMm94cUxnVlRvdVRMQk9zc3YwcDlzbUpYaGo3VUthNFRxVmFDZTFQTGw3ZUlkQ1J6VWJOV214Sl9nQXEyZXlVWHNpZFlZMW9tRGdpY2pMZlJNdTFKSTlMWg?oc=5",
-   "norm": "ecb monetary policy decisions",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Forex Factory"
-   ],
-   "title": "ECB monetary policy decisions - Forex Factory",
-   "topic": "ECB monetary policy",
-   "ts": "2026-12-17T13:23:59+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10756,12 +10746,38 @@
    "ts": "2026-12-21T01:29:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fcff7e45a600aac3",
+   "impact": 6,
+   "line": "Crude oil prices are rising because attacks on tankers are causing supply worries.",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlk5TzlSeUVTQmEzald5b0w1X3d0U1Y3WFBqZEpnNVptRzZIalhoRm5nZmZqSkNUUWZVeTY3cGg5SEtzOHpuY1J4R1dPeWFZcFBkLW1lQmxwQW9wTGQ2Si1qNkV3UzBCdGhBTWhuNDNhSkdNVTZraXBFdVE1YjJ4M1k3TThKbXBELUVzYzBBVFJxZVJBcWtSWmNZLW44VzlZMmM5by1veUFnSDdxdGg1U1hqdUhaWmF3bTNra0t0b0pqSGpaTlplaUF2TVpLS01kRUluT1FqVm84QUE0SXlqQjhLMWx2ZmphR1E0QVc4amlWUUNHb0hzWlcwOG1xbkpnQ1BsS0JaMFDSAY4CQVVfeXFMTWtkREI0bTA2a0pWZWpmSnAwRmhmUy1VZnE0bjA1ZHBIOGZsd1FpdWxteXJkbWgwTGE0dnVIbjhzNjM5cDJWNkdxaDhKZG1QV3hoeUs1SGZIQ3dfOUhGSlpHd1EtWDF1N0tmWEVwSktGeFdjcjJEVTlHY1M1WGx2OUNIcFFiQk8zV19CYklqTkJiT0V0RE1GZlBEak5zYmJnOG53SWZFdm51OGRsb2ZhLTFDYWg0UjhlY05yVl8td2ExSWJ3UVR5WEtWUFVpcXF5UThTMGhWZmNVcGY1YS16MFJUWFFzTEl0SjBiOVM4RmJkT0FiMTZCdWdxdGZLelprSTFvYVk2MmR1cUZPcEpn?oc=5",
+   "norm": "crude oil continues to rally as attacks on tankers raise supply disruption concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T01:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-20",
+ "last_brief": "2026-12-21",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
  "last_risk_check": "2026-12-21T01:45:49.250167+00:00",
  "last_wrap": "2026-12-18",
@@ -11371,15 +11387,13 @@
   {
    "score": 41,
    "ts": "2026-12-21T01:45:49.250167+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-21T02:01:21.366359+00:00"
   }
  ],
  "seen": [
-  "dd01ff4750f34da8",
-  "32720deac68cad59",
-  "c272c59b435f967d",
-  "1554a644bfa0b0ee",
-  "55f59530fe2376c3",
-  "06a42beb28495dce",
   "d05bbb8315c24474",
   "1fc18d308155ce27",
   "80147ce1dacb9414",
@@ -15373,6 +15387,12 @@
   "88bfc3f161b9946f",
   "d14b822046b7c5ff",
   "e5d9ffa8817ae2b6",
-  "11c929ad30fc9d44"
+  "11c929ad30fc9d44",
+  "3b8027f910bbf977",
+  "7198e313af265517",
+  "3fe8c8004e4e932b",
+  "696d9d38c919784f",
+  "fcff7e45a600aac3",
+  "c51075d3a6dc6522"
  ]
 }
