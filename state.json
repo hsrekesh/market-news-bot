@@ -89,118 +89,39 @@
    "ts": "2026-12-21T07:16:00.230757+00:00",
    "verdict": "positive",
    "why": "Markets care because a pause in interest rate hikes means relief for borrowing costs and stability for loans."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U0hfQ2lBVTdOWjUxOE9FdWczeUd3djRfQkF3ckpkdEJmN1NjQnMzSUU3eXE1WkJIOXNRQXo5amx4MzZTbjVVOUZWLUM3aXo0RjctVG9ZdXNvSUxCZzZMT3dIbEhzN0M5NHV3T0V2Z05TTF9fQnc?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Asian stocks went up due to AI optimism, while crude oil prices crossed ninety dollars due to Middle East attacks.",
+   "ts": "2026-12-21T07:31:11.617228+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because rising oil prices can increase import costs and inflation pressures for oil-importing countries like India, even as tech optimism supports stocks."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTNwNXd3VUwwdkY2OUNheHFhVHg5UG5TNFNUaXVCSGI1YjUwdU8xUm95bkFHYmhMRDdtbmotSlVvNGM0Z1hzMzBHenJWTWpuSF94aF9aOUhlS3RkNUdaUVBtM25ZMVVrMXpWRFZUNXhqWXo5UkprMXkzbEVOSmh6dnRZalZQdGhVbkZ3MnV4QQ?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (صحيفة سبق الإلكترونية)",
+   "title": "Global oil prices crossed $90 per barrel due to rising supply risks and Middle East disruptions.",
+   "ts": "2026-12-21T07:31:11.617228+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase the cost of importing fuel for India, which can spark inflation and hurt company profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlY2X0trMmpnZTI0OG1LQVpFUHRnYVVMV1E0OVNCdU5DT0FnVF8xcmtZUEtUbXJkZUdtdGNvWGFQaHZzS1AyUHl1SWFDTjV6YmY4bnhSMG93UkN3MldGck4wR1BOZlctOGZ5bS1fVzJEVkFHMGtOQ2lud2tGVTZQeWpHVWJ1LWwxSm9FT2FiOTYxM1RnSFF5eU9jcS14R3I5TC1QVWtpZGg5X29wQ1lLSU9FM0Zjdw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "India VIX rose 5 percent to 14.08 as major stock indices Sensex and Nifty declined.",
+   "ts": "2026-12-21T07:31:11.617228+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a rising VIX signals higher fear and potential turbulence in stock prices. It shows that investors are getting more nervous about short-term market directions."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "75f37c660780e25b",
-   "impact": 3,
-   "line": "The Indian rupee gained 8 paise against the US dollar to reach 92.22.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlBkUi14TmdSMW5iMVZzUGVjcUE2RkVpWnROTHdxQ2FzWEJteUJLNEl3ZEdrTXRPTUJQUmpWam9GY29faGJkbW9JSFJoUnZsLU1YSDFta0JOSHRVekxVWFlPdGRGSzVnNHdWdzBhQkwzTHVsYTVyNTdoVjBVUjZyU0g1dzFiTnRJWjRSYm9kMlFGWDNDLVR5R3EtWGk?oc=5",
-   "norm": "rupee rises 8 paise to 92 22 vs dollar as oil prices continue to weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices continue to weigh on the currency and energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "Rupee rises 8 paise to 92.22 vs dollar as oil prices continue to weigh - FlipItMoney",
-   "topic": "Rupee vs Dollar",
-   "ts": "2026-12-18T04:58:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "630fe4d7cca0d5c3",
-   "impact": 7,
-   "line": "Indian stock markets fell as crude oil prices neared ninety dollars a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5M25iZ1BXajZId0t2ZjRsdjhqWE1la2NZXzU2aTFIU0d1SW84dXZmWnA0c2RicEo2dHl1MEtvTE5WcTNpdVlsSDdXLTV3ekZBR3k2eEtPZGpqblg3bFpYR2taUDkwUzgzSWNrRmtrNkJ0LXRWeUE?oc=5",
-   "norm": "sensex slides 358 points as brent crude nears 90 a barrel ai linked shares rebound",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices and supply disruption fears impact the energy sector.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "AI-linked shares rebounded.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Sensex Slides 358 Points as Brent Crude Nears $90 a Barrel, AI-Linked Shares Rebound - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "61a8e59eed29c1e6",
-   "impact": 4,
-   "line": "Crude oil prices saw a slight recovery due to oversold signals despite weak market fundamentals.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTmZCRUI1bWxsaDNHNmUtNmtPYjV2YzA0RnNQeWl6TFZISzV1a1UyTlFhdk4zejdpYldZYmdNV0JNV0lGdG14WEh5M09kSk0yRFBCU3ZYc0JqdUZCV0ZRUHkyUDBvOFU4QjlwbnB5SDVBRWhMd3NDUjlTNWd3RU1lVjRiOFhmQm85Mk9lTEVfQkM5YWlMTGZVMXBPWG5KLXVCX2pHUmZyd1pMbTVGZlpQNERQREh2VWdmNW5uSTB3dFk1VlpGWDR0SFE4QTQtamhHeWMycF9QeEk3WXFibmZUd9IB5gFBVV95cUxPSjc4TEwxZmVEakJqVHlSdzQtYlE5VEN0bU9jVVdaRFFyVVF1WXVYbDFMblJQeW40TWdWV2c5SldabW5oRE9RSEdIMEtmeXg2X3JKRXVaMFZubUFwWFFPMWprbHZvR0xLS2FReXozOWpRLXNwZk9FeUJUZnd6aUdSQXF1Mlcwcm5Ca1J5eUVyNE1kR0RVZWh4OXU4bkh3YnB6X2RMMW5oTmp4MjVxNVVNWE5Ybk5pZW5PQmtfZVNrZEF5T3RQR3N4ZENnT2lPbFVBVXVzXzFuOEgzYmxkZUtDSktiX0hQdw?oc=5",
-   "norm": "crude oil oversold signals trigger recovery despite bearish fundamentals",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Crude Oil: Oversold signals trigger recovery; despite bearish fundamentals - Business Standard",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T05:22:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "67e0e3faed9c1433",
-   "impact": 5,
-   "line": "Crude oil futures fell due to weak demand.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVo5dnFKdEtPQ0NPaHFpemkyNkRJcG1DTnZxSGgxNG5KZG9KMGg3aHBMdnVaekhXeU4xRkdINVlBRjdlVW1lY0FYQ092MFJrbjZtRkZGQnpZNURldF9tYm9BTmxCbmRZYUo3UjFsY2pFdkZ2QnZOaFFFT2c4YlNxdV9YbDFCbFd6MXdSNWtueXYyOUtTUGtr0gGcAUFVX3lxTE1vNU1uSEpCdkI3a0VDZ3cxckI4MktLMHFrYWpWR2wzNnY2alJtUXg2YTRPTlBKeVM5VUU3UUlsODBYVHd1S1Z0V3ZYbDVKUVViMzkwMWtfXzFvY2toN2xnZ1dac3VsNDlWRVVCa2QzY3BWLU9NYmR1ckN2S2E4bVFLblJsVkt2SGVmVzBuTk5ranR0SEtmeTlsV1dGRQ?oc=5",
-   "norm": "crude oil futures drop amid muted demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil futures suggest reduced pricing power or lower valuations for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Crude Oil Futures Drop Amid Muted Demand - Rediff Money",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-18T05:37:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -8981,7 +8902,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Nation Thailand"
+    "Nation Thailand",
+    "jiji press"
    ],
    "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks - Nation Thailand",
    "topic": "Crude oil supply",
@@ -10682,19 +10604,123 @@
    "ts": "2026-12-21T07:06:57+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e7c6240519e86456",
+   "impact": 6,
+   "line": "Asian stocks went up due to AI optimism, while crude oil prices crossed ninety dollars due to Middle East attacks.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U0hfQ2lBVTdOWjUxOE9FdWczeUd3djRfQkF3ckpkdEJmN1NjQnMzSUU3eXE1WkJIOXNRQXo5amx4MzZTbjVVOUZWLUM3aXo0RjctVG9ZdXNvSUxCZzZMT3dIbEhzN0M5NHV3T0V2Z05TTF9fQnc?oc=5",
+   "norm": "asian stocks rally as ai optimism returns brent tops 90 on middle east attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices topped $90 following Middle East attacks.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Asian stocks rallied as optimism around artificial intelligence returned.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Asian Stocks Rally as AI Optimism Returns; Brent Tops $90 on Middle East Attacks - BigGo Finance",
+   "topic": "Oil and Asian Stocks",
+   "ts": "2026-12-21T07:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "81905389bf869ca8",
+   "impact": 7,
+   "line": "Global oil prices crossed $90 per barrel due to rising supply risks and Middle East disruptions.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTNwNXd3VUwwdkY2OUNheHFhVHg5UG5TNFNUaXVCSGI1YjUwdU8xUm95bkFHYmhMRDdtbmotSlVvNGM0Z1hzMzBHenJWTWpuSF94aF9aOUhlS3RkNUdaUVBtM25ZMVVrMXpWRFZUNXhqWXo5UkprMXkzbEVOSmh6dnRZalZQdGhVbkZ3MnV4QQ?oc=5",
+   "norm": "oil continues to rise as supply risks mount brent at 90 50",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices boost revenues for upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase transport costs.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher transport and packaging costs squeeze company profit margins.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "صحيفة سبق الإلكترونية"
+   ],
+   "title": "Oil continues to rise as supply risks mount; Brent at $90.50 - صحيفة سبق الإلكترونية",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T07:05:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ed7ba651b0cddf68",
+   "impact": 5,
+   "line": "India VIX rose 5 percent to 14.08 as major stock indices Sensex and Nifty declined.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlY2X0trMmpnZTI0OG1LQVpFUHRnYVVMV1E0OVNCdU5DT0FnVF8xcmtZUEtUbXJkZUdtdGNvWGFQaHZzS1AyUHl1SWFDTjV6YmY4bnhSMG93UkN3MldGck4wR1BOZlctOGZ5bS1fVzJEVkFHMGtOQ2lud2tGVTZQeWpHVWJ1LWwxSm9FT2FiOTYxM1RnSFF5eU9jcS14R3I5TC1QVWtpZGg5X29wQ1lLSU9FM0Zjdw?oc=5",
+   "norm": "india vix rises 5 to 14 08 as sensex nifty fall",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "India VIX Rises 5% to 14.08 as Sensex, Nifty Fall - HDFC Sky",
+   "topic": "market volatility rise",
+   "ts": "2026-12-21T06:55:56+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ff5fde4b62d27d16",
+   "impact": 3,
+   "line": "A commentary discusses the role and status of OPEC in the year 2026.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "norm": "commentary opec was down in 2026 but the world shouldn t want it out",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil discussions directly relate to energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T07:06:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T05:31:07.429467+00:00",
@@ -10706,6 +10732,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
+  "40294837393f755c": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11332,30 +11359,6 @@
   }
  ],
  "seen": [
-  "28a359d39d77d220",
-  "6fed1aa13e9c6c6a",
-  "0269a6ddcca11e88",
-  "895f58c69b612e4c",
-  "329e4985c1c3626e",
-  "9c47f469a56cb9b1",
-  "fcc27c43870ebc36",
-  "420ea01ae7064992",
-  "300a1b251ccfa8d9",
-  "809664ff6e73dbf6",
-  "8d0c5a4676a7a721",
-  "c2a91515a20f8f3e",
-  "704373d64a692a43",
-  "d0bf4ee26a4ebe76",
-  "50248b4d9746e97d",
-  "f117aee85e20c8f5",
-  "09a89a52345b03f0",
-  "426b36fab7c300b1",
-  "e4c7bec15c40b30e",
-  "ea6d3188df962878",
-  "f22935a69658d1c6",
-  "e4637c46d0386049",
-  "edcc74a13f2af914",
-  "377ad31a897fcb90",
   "673b731a5dfd280f",
   "a1f2c496bc3c5606",
   "6175022d9d694546",
@@ -15331,6 +15334,30 @@
   "ee5fb3f649c38511",
   "581762b33c8520fc",
   "e9d17c558a500155",
-  "bc599fe5773bb2fc"
+  "bc599fe5773bb2fc",
+  "3b4909b6ec6d67d5",
+  "40c1b827f35143ba",
+  "91f8fbf4fd66ec6d",
+  "7492735386d914a6",
+  "3950db8d647e7357",
+  "938df2607489b804",
+  "eeec543dbe3ff012",
+  "4838609d210bdb7f",
+  "ac0716cf5949282c",
+  "7724ced51f117d35",
+  "e15e76609c5db457",
+  "93054e6630cef469",
+  "742872b6deda28df",
+  "108feb2c910856f5",
+  "c4967f02b93339c5",
+  "11d9b3da1bba8d2c",
+  "b5cbc5483e693fc6",
+  "58c3d2c6ed0d6278",
+  "d666d96249aa215f",
+  "e7c6240519e86456",
+  "b717091380124a21",
+  "81905389bf869ca8",
+  "ed7ba651b0cddf68",
+  "ff5fde4b62d27d16"
  ]
 }
