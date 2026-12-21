@@ -10746,7 +10746,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Rupee and economy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
@@ -10778,7 +10783,7 @@
   "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "fc4b754a89c12689": 2
+  "fc4b754a89c12689": 3
  },
  "risk_history": [
   {
@@ -11427,10 +11432,6 @@
   }
  ],
  "seen": [
-  "8e2c6c23b169afd0",
-  "e6130ff24d21f2d5",
-  "50f5aba03328af59",
-  "ce52eba3b2c78f1d",
   "efde8feba5e3af90",
   "bcedc8e2b1ed2238",
   "0261a77dc1f95dee",
@@ -15426,6 +15427,10 @@
   "a8600342df5380df",
   "ae8c9aa4e2256139",
   "da68a3b2b038be5a",
-  "5349dc926aeefd86"
+  "5349dc926aeefd86",
+  "c8521f6886e6bef8",
+  "2661cf5d086c7f15",
+  "dda0c7c83e13e3e3",
+  "f7e497ebbaf8c94e"
  ]
 }
