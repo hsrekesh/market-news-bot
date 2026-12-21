@@ -149,55 +149,29 @@
    "ts": "2026-12-21T04:47:00.085458+00:00",
    "verdict": "negative",
    "why": "India imports a large share of its crude oil, so higher prices strain the national economy and can trigger a fall in stock markets like the Sensex and Nifty."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNekkydk45SXQxMXRseFRvZkhWbXo2UjJJY3h1eTA0TlhvcVl6c0lpTC1sY2ZKRVpfYl9ZSlpuakdwV3c4Wk1PZFNnUGFyWEh1d2p5bFc1YVdjUUxhaUJHRldPTHdQMjhOYzIzNHVCYy1fZGRCbWxQTW5XQ0VLUVdfTXB5Smo2eXh3cmJnUHdGV3JlSzFjUUxNanpRUTZMallYMlNLcDNRMU50Si1jWVhfd05ma01GUXg2M1NYRUJQRzZDNGp1bWVZckZ5UldfQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices slipped due to profit-taking following earlier increases caused by attacks in the Persian Gulf.",
+   "ts": "2026-12-21T05:01:20.863418+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil price swings directly influence energy costs, inflation, and company expenses across various industries."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzc3TVdVcl96MWdUMTJ4Nmh5ZmNvT3gtdnVSazhtb242WGNQTk5xWGxNUk1oc192aFhiRzlPUk54V0lFLU0xcjA5R243SWlva1RCVnVfUm11c0ZVU2NMRW84OEFjaHdBZ3hXckVQcGhJQzd2eDlSQzR1bDM4UTVDS3lpemVkbW0xSnZVRGZGaGFRRzVHb0pTal9ReURaSFFpakVKcTFmdzRfN1d4NnNyazlVYW1pNWw0Njl2amVVblhVQ0ZfRnd0MjR2c0NITFh1LVJTMi1vcjZ3QUR1OXNQVmJtYVUyMDExcUxj0gHvAUFVX3lxTE5tb0VhX2tiQ3pZQ1Q1VlBHUGtBQmVDRUFXc1dybV9WODl1MjFVUnlLZExjaXNfUGdKck5JcWV3R2taMldwVWlGblY3VlJFVFpYMFVISVFUOTZ1UGlBZE5uU3QzcDl6X3pYaXJuLURoWmc1dXQyRFRuTzhaV3p5b1JPRkFDUGtIRVJNV2F6dmNEN3d4bFF2QXBwWGdNMnVNSU16ZVBPQklxakY3bUx4ZnJxaWVEYjlyNFVZQWoyM2U3UUR1UDFHZGhQRG4ybnM3YVpzM2dmVFJVMnh3bjBrdElVU1FQU3JzZG1URkNha2FB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (News24Online)",
+   "title": "Indian stock markets opened lower as crude oil prices crossed $90 per barrel and worries over inflation and the rupee returned.",
+   "ts": "2026-12-21T05:01:20.863418+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase the country's import costs, fueling inflation and weakening the rupee, which hurts overall market sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8e1d3d5dbf99ec4c",
-   "impact": 6,
-   "line": "Crude oil prices had their biggest two-day jump in three months due to attacks on shipping.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckdUbXpkSGNFNlNDWUdlWEI2bnIzLWcxd2dHdElUOTBtamwzRS1KZkd3X1NoRVhURlZMakZaMEJMOGRpbmVJMkJnTUt4UWV6LUpiNUZESUQwcXltaURzcGMtYTdwMXRrRDZmUERmbVd5aVRTNFF3OUJZQjVfVkowdlRLWXdxZnZjRmNPNGF5aWhQcVhFMGNGT2o3T01FYkQ3bWZxQUhobkVMa2E4WmtJVWFlR0pQY2luOFM4WlREaUVaS0hF?oc=5",
-   "norm": "crude oil caps biggest two day gain in three months as iran ramps up attacks on shipping",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Seeking Alpha"
-   ],
-   "title": "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping - Seeking Alpha",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T00:40:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "3d5952e5376f4fa6",
-   "impact": 5,
-   "line": "Market regulator Sebi is considering moving the responsibility of making certain disclosures from foreign portfolio investors to Indian companies.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQem83Y2MwNlQ1VXcxX1hVRGpFTkxKRHI3cUQ4VHJDNld3NzAzZi1ZMTQzbDI2N1kwT3p3Z18tcmdORWlNdEk5U1Bua3NvQ0Jtbkw4ZUVfSDBDbW1NUkQ2TWpuZzZmY2NuY1JqYVpJMC1zR2R4akVTemc4bmloeGtZWFhGeTdKQkNQdmRHMkNvcE43b1poZmQzZU5NQTZxR2w4VndEWS1CR0JDN2hfQ05SUWQwOFhVMkpRXzl6RENwcUlCV1V0MXlqTUxB0gHPAUFVX3lxTE0zSnVHVDk3VGV0N0QtTl9EYS1wQkU3enNDZ1FhdFllT20ycHJxSXN1dEltbUVmLXJHYktxVEtDSC05SVVjaFM1ZEtyOFpsUHc3WEN1STZSZXVROXBfTk9zaVZkcUxmSk5jeFlMMmJjNHBWM3U1YTh6VUxHVUZfUk9MRjRMaFd3YVZzZ0NVZ0EyWnk1Z2NuamJkX0JIbVhrczhNckJubG5KZmllTGkwb3QtNjBhalZRcDlwNjVzdjBIT1VPR2YwN1cyYmpOQklXYw?oc=5",
-   "norm": "sebi may shift onus of disclosure from fpis to india inc",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Sebi may shift onus of disclosure from FPIs to India Inc - The Economic Times",
-   "topic": "FPI disclosure rules",
-   "ts": "2026-12-18T00:53:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10630,7 +10604,9 @@
    ],
    "sentiment": -2,
    "sources": [
-    "The New Indian Express"
+    "The New Indian Express",
+    "bfsi.economictimes.indiatimes.com",
+    "The Hindu"
    ],
    "title": "Stock markets decline in early trade on rising crude oil prices - The New Indian Express",
    "topic": "Crude oil prices",
@@ -10723,6 +10699,58 @@
    "title": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns - Gulf News",
    "topic": "Crude oil supply",
    "ts": "2026-12-21T04:33:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "584dc39dc30411cd",
+   "impact": 5,
+   "line": "Crude oil prices slipped due to profit-taking following earlier increases caused by attacks in the Persian Gulf.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNekkydk45SXQxMXRseFRvZkhWbXo2UjJJY3h1eTA0TlhvcVl6c0lpTC1sY2ZKRVpfYl9ZSlpuakdwV3c4Wk1PZFNnUGFyWEh1d2p5bFc1YVdjUUxhaUJHRldPTHdQMjhOYzIzNHVCYy1fZGRCbWxQTW5XQ0VLUVdfTXB5Smo2eXh3cmJnUHdGV3JlSzFjUUxNanpRUTZMallYMlNLcDNRMU50Si1jWVhfd05ma01GUXg2M1NYRUJQRzZDNGp1bWVZckZ5UldfQQ?oc=5",
+   "norm": "crude oil slips on profit booking after persian gulf attacks lifted oil prices by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices saw increases followed by profit-taking.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Slips On Profit Booking After Persian Gulf Attacks Lifted Oil Prices By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T04:48:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "be049b50c7fb906b",
+   "impact": 7,
+   "line": "Indian stock markets opened lower as crude oil prices crossed $90 per barrel and worries over inflation and the rupee returned.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzc3TVdVcl96MWdUMTJ4Nmh5ZmNvT3gtdnVSazhtb242WGNQTk5xWGxNUk1oc192aFhiRzlPUk54V0lFLU0xcjA5R243SWlva1RCVnVfUm11c0ZVU2NMRW84OEFjaHdBZ3hXckVQcGhJQzd2eDlSQzR1bDM4UTVDS3lpemVkbW0xSnZVRGZGaGFRRzVHb0pTal9ReURaSFFpakVKcTFmdzRfN1d4NnNyazlVYW1pNWw0Njl2amVVblhVQ0ZfRnd0MjR2c0NITFh1LVJTMi1vcjZ3QUR1OXNQVmJtYVUyMDExcUxj0gHvAUFVX3lxTE5tb0VhX2tiQ3pZQ1Q1VlBHUGtBQmVDRUFXc1dybV9WODl1MjFVUnlLZExjaXNfUGdKck5JcWV3R2taMldwVWlGblY3VlJFVFpYMFVISVFUOTZ1UGlBZE5uU3QzcDl6X3pYaXJuLURoWmc1dXQyRFRuTzhaV3p5b1JPRkFDUGtIRVJNV2F6dmNEN3d4bFF2QXBwWGdNMnVNSU16ZVBPQklxakY3bUx4ZnJxaWVEYjlyNFVZQWoyM2U3UUR1UDFHZGhQRG4ybnM3YVpzM2dmVFJVMnh3bjBrdElVU1FQU3JzZG1URkNha2FB?oc=5",
+   "norm": "stock market today sensex nifty open lower as crude oil crosses 90 per barrel rupee and inflation concerns return",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil costs and market negativity impact sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "News24Online"
+   ],
+   "title": "Stock market today: Sensex, Nifty open lower as crude oil crosses $90 per barrel, rupee and inflation concerns return - News24Online",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-21T04:24:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11354,21 +11382,6 @@
   }
  ],
  "seen": [
-  "796d1b5411a69e6e",
-  "beabd97ebfefd67e",
-  "b169033c17c1a686",
-  "bc602f0a54ff1b66",
-  "82f3523bc4983fc4",
-  "ba063403f4fa6d5c",
-  "1a646250a12a5595",
-  "5477cfc2b2a79404",
-  "a5e7748d5de782ce",
-  "05295c8e6665aaef",
-  "4e83d5a242292d22",
-  "821b22a3576fab55",
-  "9ce648f8ad4abf48",
-  "f39e52f18492ae85",
-  "d326fbca84730fea",
   "332be33227176f87",
   "ee8746359866b788",
   "57f91f0fde5b2857",
@@ -15353,6 +15366,21 @@
   "d5c9007e213b3e89",
   "13fef186884203a8",
   "c9b9dce1a35b44f4",
-  "5373747f3a1b329f"
+  "5373747f3a1b329f",
+  "d474abb27b74b630",
+  "776a371668bcfd80",
+  "e8e50ae1b927e699",
+  "b10daec6d86b52ce",
+  "6a03d89f0c0cb2ae",
+  "79970463ea6f87bb",
+  "5978c6161bfd57ef",
+  "77d07c9f89a228f1",
+  "9856c6110f2619f9",
+  "d23d677a7717c41f",
+  "2b26ff564ffc2bba",
+  "584dc39dc30411cd",
+  "be049b50c7fb906b",
+  "fa952233bab280ba",
+  "26194879b351f633"
  ]
 }
