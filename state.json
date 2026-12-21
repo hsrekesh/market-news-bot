@@ -219,113 +219,39 @@
    "ts": "2026-12-21T23:01:42.294334+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade barriers can help companies that export goods grow their revenues."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkxrZDFMbjdVeU9iUTZGMEdnZW9hNlJ0Z0dlel9hSi1mNmZaTWh1cVlXMkJSc2YwYkF3Wk1UZ1hlVUx5M2pQVFBtX1VLTlh5SWFRWWFoX3dqTi0wMEN3QmgxWkdqaGJBMmYxY3hDblM4Y3VBdjAyQTFIeEdjdi0zOGxlbzBNMVBjcEQ3Q1hzZkVxdFRWNTRFRDllOHdDREVRNWFvenpDZE1yZ3JTZVl2RUVLZ084Mm1vaFE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Barclays questioned predictions of an oil surplus in 2027 and warned that oil prices might rise above its $88 forecast.",
+   "ts": "2026-12-21T23:31:11.677403+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because unexpected changes in oil prices affect inflation, country import bills, and corporate costs globally and in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNVmRVTm8zVkhlRmRoZFF2ZDZBTEg5VEE5Wlcwc1c5bnFLRzA1aGJnSzl3NlhXdWFJNDFqZ1c5cFp6YnpEaXdnRXdvSS1wLS04X0lhUEJTUVNPVklzaUZTM2R0T3JybFJ0bWpCY3lid1B2VGc2TFFzZXNEc0NMNGhBNVB6NlVpWUtiZS11X3pBaUtVejJBSUFsOFVlOUM1VmwwXzUwNV9lcWg2NmJscGQ3ZmNJRVdPc0gtZF9la0tiUEdmazRfRkhDYWNyQ19TREZwaHNQWmpLUDE1SFA4aUl0SU1XTC1qWDJpS3ROTVpIUnkxWG41RlZxMFpRSmRub0JMUkx4UV8xR3RYUDg2cEVCNTIwbm5KS010U1Z2aWw4RU5fX1BO?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.marketscreener.com)",
+   "title": "WTI crude oil futures went up by 8.23% from their mid-December low.",
+   "ts": "2026-12-21T23:31:11.677403+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase production and transport costs, which can fuel inflation and squeeze company profits."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVhadk9oa1NxaXZfTGN6RnZkS3VNdUVOeXpUMVhFR2RfeWRIempTVi1fckJ3Q1RuNm0tR3JBT2dVV3hLb0FVZ25GZ3YwOFFTUTJjMXZlbHV6eGxmazJfb0ZQT2JQVE1ZSzJOaVgtelZSVTVIMmJsdWlZQ2ZkbFFkdGhzUEZYZW96MF9rZkpIMUw0NzM4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Brent crude oil closed at $90.61 after a tanker was hit off Oman, reviving supply fears.",
+   "ts": "2026-12-21T23:31:11.677403+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs and inflation risks for energy-dependent economies like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "06d3baf3a40106ab",
-   "impact": 6,
-   "line": "Crude oil prices stayed above $80 per barrel because of attacks on oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXh6UVpLUzFMSGpFWDVJamEtbHpWRXZrM3FvSHpIOF9rR09aZVQyOTlucnpkcmUyWHNOSkRHMTlKQnMtNXlZV3h5NjlLamFta19SRHQ0S2l0SXZLcXJPQl9FTTQ2Y3ZhNHNHRjYtS0hKYnN1SXpIXzUzc3ZwOXlvR1RxdDNjSjk5ODg0VnB3Y3NfQjNNUnZUaktvNW42MUdqQkhZ?oc=5",
-   "norm": "crude oil holds above 80 as tanker attacks feed a recovery",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXStreet",
-    "Howl.link"
-   ],
-   "title": "Crude Oil holds above $80 as tanker attacks feed a recovery - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T16:51:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e19cc56c9338bfe8",
-   "impact": 7,
-   "line": "Oil prices hit new highs after attacks on tankers by Iran raised supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkNhYUJVSFFjVHhKSEc4VjAxaFdYVEZDaE9LUFE2OVBVLXR4Smt2TlZVM0JNT1p0VmN6SE9nME4tQXA3cXNoNW14X29QVDRnby1GelF1TmZkQ1NNZUJiZEZSR2NYdmM3Z1VOcl9kRGVXenROVGwyRVFBTnp3U2g1TW1oS2Flbl84RmpCMERqZW5zR2xSYkxfdDFaZlZmbWxwX05iWkNfc0FiaUd4dXd4QjZkb2U5NmJQZEptNFBBUzBrS280eU15STFfZEk2OHM?oc=5",
-   "norm": "natural gas wti oil brent oil forecasts oil tests new highs as iran attacks tankers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Tests New Highs As Iran Attacks Tankers - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T19:14:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "40bfa65bb4670987",
-   "impact": 5,
-   "line": "A US central bank official stated that rising demand inflation needs stricter monetary policies.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5",
-   "norm": "fed s williams says demand driven inflation calls for tighter monetary policy cnbc",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tightening can lead to tighter liquidity and foreign fund outflows from emerging markets.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Global economic conditions directly dictate tech spending budgets in the US.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters",
-   "topic": "US interest rates",
-   "ts": "2026-12-18T16:22:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "bf67f3b2483df49a",
-   "impact": 5,
-   "line": "Gold prices face pressure as the US dollar strengthens and fears grow over US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWMwMXFRWldWSWROc1N1WVY1a2lCQ1BNX0plVEtSMTd4TVpYSEJCSkdtaTNzR0hKdFBRN042WlVPcDhBMkFxalQ2ay1EUjNPZDd5MzROR2N1YjR4Y2gtNG04dXpVbmVvbXdMOFRCenhNc0ktWnVQT0tkWmNjb1BqelRQUVVPdlhwUFNOaFdEME9Ncm1tYU96YTVBcm9hb2xLRlFHMEhJNXpMWWRacllVWGR0OXIwV1lWWVR2WnVKbFZqOHFJYXhiZkZfamxPZU0yZ1phYjMtblZ0MlEwMmlRWl93ZktvX2dfeUp6UUkwZU1URHV2OWdRendnWXN4M2xHLXdyYy0zYjFPdUhK0gGSAkFVX3lxTE1Ud3Q1OTNIR3NtY0JRYnlBdldXLU9DOXpMc2k2SThiT0xxMGREeUlrLW54Y3E0Q0dwcWZrTm5ubm1kZ202UUFXeVc2OVBqNVNRejlnQzFOOGlVT2JhZHcyVzBlZFlDQUNNRF9oUkFNQkVzYno0RFFySmd1ZUFjU19SVDdzTEU2aDdBNGxoMkh6bTdpalIwTld5bC1RR01fcTVndGRFd0xDWlZONjJaaE1uTzNKNlphQTYxT210OGF4Y194NEhnN2RYaDBiZnJ6dG5tX28xUUo3NVo1NEY4ZF9kNnFqZndqMi1NYXl2c3RLdHFOT2ZrSmliTUd5Q2x3Z2QxSEZPck9xMXpZVXY3UHhpUVE?oc=5",
-   "norm": "gold price today will precious metal prices fall further as us dollar strengthens and fed rate hike fears",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Gold price today: Will precious metal prices fall further as US dollar strengthens and Fed rate hike fears - The Economic Times",
-   "topic": "Gold price trends",
-   "ts": "2026-12-18T14:52:12+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10761,6 +10687,104 @@
    "ts": "2026-12-21T17:34:04+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8658f8c80a02709b",
+   "impact": 5,
+   "line": "Barclays questioned predictions of an oil surplus in 2027 and warned that oil prices might rise above its $88 forecast.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkxrZDFMbjdVeU9iUTZGMEdnZW9hNlJ0Z0dlel9hSi1mNmZaTWh1cVlXMkJSc2YwYkF3Wk1UZ1hlVUx5M2pQVFBtX1VLTlh5SWFRWWFoX3dqTi0wMEN3QmgxWkdqaGJBMmYxY3hDblM4Y3VBdjAyQTFIeEdjdi0zOGxlbzBNMVBjcEQ3Q1hzZkVxdFRWNTRFRDllOHdDREVRNWFvenpDZE1yZ3JTZVl2RUVLZ084Mm1vaFE?oc=5",
+   "norm": "barclays doubts the 2027 oil glut and sees upside risk to its 88 brent forecast",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil price expectations can affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Barclays doubts the 2027 oil glut and sees upside risk to its $88 Brent forecast - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T22:52:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9ac2b7274ca8788a",
+   "impact": 5,
+   "line": "WTI crude oil futures went up by 8.23% from their mid-December low.",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNVmRVTm8zVkhlRmRoZFF2ZDZBTEg5VEE5Wlcwc1c5bnFLRzA1aGJnSzl3NlhXdWFJNDFqZ1c5cFp6YnpEaXdnRXdvSS1wLS04X0lhUEJTUVNPVklzaUZTM2R0T3JybFJ0bWpCY3lid1B2VGc2TFFzZXNEc0NMNGhBNVB6NlVpWUtiZS11X3pBaUtVejJBSUFsOFVlOUM1VmwwXzUwNV9lcWg2NmJscGQ3ZmNJRVdPc0gtZF9la0tiUEdmazRfRkhDYWNyQ19TREZwaHNQWmpLUDE1SFA4aUl0SU1XTC1qWDJpS3ROTVpIUnkxWG41RlZxMFpRSmRub0JMUkx4UV8xR3RYUDg2cEVCNTIwbm5KS010U1Z2aWw4RU5fX1BO?oc=5",
+   "norm": "cme wti crude oil futures climbed 8 23 from mid december low",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift the revenue prospects of energy and oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "CME : WTI Crude Oil futures climbed 8.23% from mid-December low. - www.marketscreener.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-21T22:56:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2064d4455f3951c1",
+   "impact": 7,
+   "line": "Brent crude oil closed at $90.61 after a tanker was hit off Oman, reviving supply fears.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVhadk9oa1NxaXZfTGN6RnZkS3VNdUVOeXpUMVhFR2RfeWRIempTVi1fckJ3Q1RuNm0tR3JBT2dVV3hLb0FVZ25GZ3YwOFFTUTJjMXZlbHV6eGxmazJfb0ZQT2JQVE1ZSzJOaVgtelZSVTVIMmJsdWlZQ2ZkbFFkdGhzUEZYZW96MF9rZkpIMUw0NzM4?oc=5",
+   "norm": "brent crude price 90 61 close tanker hit off oman",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Brent Crude Price: $90.61 Close, Tanker Hit Off Oman - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T20:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "fdea83f9efc7d6ea",
+   "impact": 3,
+   "line": "Tariff relief may be coming for the Indian jewellery trade.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2JCRERGNnV5a1I2aS1NSUozYXFMTnpsdVdwQnUyTUcwWHFSYkJQSnJmYnU4OWNNaHlGNktka2VxM3NFTzMzUGpNdmd6TDVkRm0zQWMyZmJmdElUTDVYT1FYWnpaalNReUNnRWdDSlpwMnkxUnVkNUFiUHV2WmkwRE9WT2NWM3FNa3NteE9RdTRLZThkLXZDclJKWnM?oc=5",
+   "norm": "tariff relief in sight for indian jewellery trade",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Jeweller Magazine"
+   ],
+   "title": "Tariff relief in sight for Indian jewellery trade - Jeweller Magazine",
+   "topic": "Jewellery trade tariff",
+   "ts": "2026-12-21T23:20:51+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10783,7 +10807,6 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "8658f8c80a02709b": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11444,13 +11467,6 @@
   }
  ],
  "seen": [
-  "7a5a0cf2b1d498f1",
-  "0d7f36727ad644c9",
-  "bf8dc469ddf97e78",
-  "f854c8a1bd8eb23d",
-  "caaec762399359ab",
-  "20198ba9e5af5a34",
-  "a1613846f77e28b0",
   "fda6447f7dad6085",
   "e36333def4d8cba9",
   "ca3d72f8da414f0f",
@@ -15443,6 +15459,13 @@
   "b09231c779e66d1e",
   "851ced4ddbd8bebd",
   "4e82ffb687b7ae03",
-  "ccd04d466d92c65a"
+  "ccd04d466d92c65a",
+  "863515f6f2265b6e",
+  "159b274806771056",
+  "527fb8d24887d7a4",
+  "8658f8c80a02709b",
+  "9ac2b7274ca8788a",
+  "2064d4455f3951c1",
+  "fdea83f9efc7d6ea"
  ]
 }
