@@ -119,135 +119,39 @@
    "ts": "2026-12-21T07:31:11.617228+00:00",
    "verdict": "negative",
    "why": "Markets care because a rising VIX signals higher fear and potential turbulence in stock prices. It shows that investors are getting more nervous about short-term market directions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlZ4Z3BGTVY1NGhsVERTMUJ1RFJobWcwNno0dENLckpEd0R5UlM0WGhqX0U4N2NVYnVrMlFXUFNPWlZReTVTSU4tZFBkdzkydlJEY3NNUkx2TDdJb1FsLThMc1NRQnlvSGVKVlBoM3VBNEpPenc1V0o0Nkp2UGw5cmpnb0I5NE83eWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Report.az)",
+   "title": "Global oil prices are going up because of troubles in the Middle East.",
+   "ts": "2026-12-21T07:45:49.634544+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import bills and stoke inflation pressures for net-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHFOTm43Mk9qZ0szWDhrS0c5VXJmZ3RmcmZvMzJiQWhkaFN4Uzl3Tm1oWEVQSGpMOE5BWWhtVUFyd0FVMmV1cG92dklDekh6Vm9va05sc3kyMEVfc3NwbnE3YktoMmI3c0wtd1BwVmhMeXVmNTFOUVRiNzYtb2ZsbkVIVXJzMkhnckg2czE0SHRxQmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "Brent oil prices stayed above $88.68 per barrel following commentary linking it to Goldman.",
+   "ts": "2026-12-21T07:45:49.634544+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices influence the cost of energy and goods in importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hOHVXMkljOXZZTDJQb3ZEZlZ3RHY1QnJXVUk1QTNWM2FmX3AwN2FDLWI4Q0w0dVRpMDYza2hFS0tJRUtMbVc5eDBKc09qUUphLXE3LXpIRGV4aWJELWtjcno2V1Z4RW5va29kb0FGZHpNZTFZRDd3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Crisis Monitor)",
+   "title": "Crude oil prices stay above $90 per barrel due to ongoing risks near the Strait of Hormuz.",
+   "ts": "2026-12-21T07:45:49.634544+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import costs for India, which can drive up inflation and pressure the rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "b22c83fd8c06e723",
-   "impact": 5,
-   "line": "IndiGo's share price dropped over four percent after crude oil crossed eighty-nine dollars and airline talks occurred.",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXF6anZFLWRCbEh0WVUwejVEdGlwSi00SmZfYV9BWGloOWlZbGxLOU9XNnpkdXdkU1o0SWpaVXljMVRiUDgzZEQ3UkVESWNCSUZkUE1zYUJoR0dsMm9vcHg1dkdweGRxcVFVVVFPc3FPbE9rWlJHT1hPVGNyOFRYWU1URWFUZ2ZqZS0tZmF5by1ja0JGRkxoRG40eWdXcjMyMXhOVFFOY082UUJ2TzhoUEtIN1FqYVlOS2VyV3U2VWxKbk1YOVRIZDY5dGM3em1oX3k5U2lIUUs0cHUxUmN3RW5LSEFBeV9GMnRIWGFkRjBlbC1JaXRNRDBZMVJWN2JWcmlxRHFzeEJwdHPSAZACQVVfeXFMTkY4UFRJWFJ2bG5XM0VxcF8wbXY3eHFKYnk2X21NaWV5Rm1CMU1zb1RQWHVTY2NDMXltbkE1TDMxT2FuTGxIcjFBSlNLTzE3TkpPbVoyNEtoR1RFZmhacWN1aUZCeEVtWFFieHo3ZzRMQmlLWmtLd0YtLUsyRzY2RXdTbVdpWFFoWEJhQmtLYUw5cTRsSGFCd2lEc2Z4M1luckUzVnlfUUh4cnBreTl4U2VDZDduWG05N1JoYjhUZVlhQXc5MVhQUXl6a3pDV2NNNXRvVG1QRnNDWm1WOXp0VXdmV2t3RnZOX1lPaVdTX3lzb2Q3S3Q4SEpZdHNKM09JMDR3cV82cEtjVHFmMTA5Mlc?oc=5",
-   "norm": "indigo share price falls over 4 as crude oil tops 89 amid gautam adani rahul gangwal airline talks what s next",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose, topping eighty-nine dollars.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next? - Livemint",
-   "topic": "IndiGo airline share",
-   "ts": "2026-12-18T05:08:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e861108636a63c34",
-   "impact": 5,
-   "line": "Analysts suggest that Brent crude oil prices might increase further to reach a range between $90.78 and $91.89.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXpIYlRYdkFMS1BjbWxfeUlIQ2s2cnQ3UDhKYmsyNDNVRzhmQ21DeWhKNE9FY0VETGZBanNXTWtaT3lzaXBYVTJLMHgwY01kdnZ6Ul9pNzl0R2RnLTgyMWRDOUVCcFZUNzExQnZpX2JEU0YybS1CX1VxR1ZZTDlhWTlDSWlvWEZ3d2Y1LTdCaHVHcnRoNUI2dXlTdEc3enI3MWtyOFI0MFhGTmlnNWNocDZ3dGhfOEFOeTA4?oc=5",
-   "norm": "brent oil may rise further into 90 78 91 89 range",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil price forecasts generally benefit energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Brent oil may rise further into $90.78-$91.89 range - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T00:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "96c1a4e5f385f2de",
-   "impact": 4,
-   "line": "Goldman expects Brent oil to average $7 more than US oil in 2027 due to shipping costs.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVNvVmdOU2gycndYS2ttS1VTXzQ5OThId09OdjdVX01EOWZfT2xVVDVxdWNFNkU1Y3VhWFdWbG15QTdrbXpRNGJ3R1oxLS10Ym96dDl5M0NGdFluRk83ZUpqWDgwOFFVdVJaN20zUlo4UDdSZDBZaF9yNEJ4cW0tMy12bkJ1MnpxQWFlMHJfcUliMFYyQWpISzRtYTNReS1RSEFkNDRmUHJ5MDFuU1Roc09KamJUcUhmVHc?oc=5",
-   "norm": "goldman sees brent averaging 7 above us oil in 2027 as shipping costs stay high",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher shipping costs and benchmark spreads affect oil and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T04:03:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "85c23408a20101ce",
-   "impact": 3,
-   "line": "Crude oil prices are trying to cool down after recent high buying.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb24wbEF2NGpKNXg1R2dWbTNLSWxEaXVDNjNNS2xBNGFyc0ZwelRlY051cFV1d19hZFdON0FqN2htaXBsMzlubGUyOFlTeWVNMjZlaGhMME95amQtMjJJU1MwbjMtUnQ0c0JvVlhTbVBrcDdrNUFFYVgwS1Y3Wk1PdE0zYTVmX1RYZGtWN1VwalRPd3JyXzBFR1d1WlpKS0VxRmcxZWl0ZU1zR0Q3OWYwQWtPNjk5TUdaV0JXV2tEN3JhVDE2emQzWllfaVU0REtCYnVpa05qX2xjbWJybmc?oc=5",
-   "norm": "crude oil attempts to ease overbought conditions analysis 18 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price adjustments directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Attempts to Ease Overbought Conditions – Analysis –18-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T03:00:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7ba8347621bd7b36",
-   "impact": 5,
-   "line": "Trump made inflated claims about a trade deal with India involving no tariffs and a massive pledge.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9FT0NTUmFacDBUdnQ4elkyR09JWmxWU3lYS0wxNXpLekh3Y204dFlOQjNteG1Zb0ZTdGh6cGxHSklwMFg3UHl3SUxKQ2ZmZUp4eTNnRWhidGp6MTBxd0tsSzBlYVA0al9OcnVJaVRGeHJ4QVZoZWowa24tMVhPb0tKNlpneVlnVXBGU3ZHYzBvTjdLNGNPdjFtczFTaWdTX3R4RFRoc3NsMTNObWVfUjNR0gG6AUFVX3lxTFBqdE00bkREUVBEVGY0bURGT2Z1OVhvbktuY2QtTnBYakF2VzVjbjdpdzBSSTFIeDNuMmZUckI3RnpFdk9TOUpSZWxzRUpfX0FfYjBRc1BuTk84eG5aSV9waTZEeXVEZmU4d016SGpBNUk4SkFsaGVmN3lRRGFZM29qVHZWT0JCU09jdTJicUlpUGc5azRqSXFqWmFZbFgzYzAxQy1hRDM3Wkpvamh1aXhXUVJ1dWpYV3hXZw?oc=5",
-   "norm": "no tariff 600 billion pledge trump s inflated claims on india trade deal",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "NDTV",
-    "India Today",
-    "Business Today"
-   ],
-   "title": "'No Tariff, $600 Billion Pledge': Trump's Inflated Claims On India Trade Deal - NDTV",
-   "topic": "India US trade",
-   "ts": "2026-12-18T02:54:52+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10710,13 +10614,138 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Reuters"
+    "Reuters",
+    "marketscreener.com"
    ],
    "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters",
    "topic": "Crude oil supply",
    "ts": "2026-12-21T07:06:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "40294837393f755c",
+   "impact": 3,
+   "line": "India and the US have released a short 140-word joint statement regarding an interim trade deal that sets no taxes on imports.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVlkWXdxRC1vZ1kwd09GYUNrTGFINnplRU5sSUZiSEpiU1c4ck5jdlRGWU9LWVBFVHJxRjhmWml6S1JKbHBjRjVpT3NlY2dlYXZTVERGaUxVWWRzbF9fSmFHRHdlUGYxTVdaWlUzZlFPS0NvdnNPWDRaN1BGcTg3WXRvR1UwSGluLW9ncEwwbE9qajk0cFRCOGVLQzRUOGV0SGdNMUtoN211UGpfbmt0WC1GcEQwZms?oc=5",
+   "norm": "india us interim trade deal the joint statement runs 140 words and sets no tariff",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Business Upturn"
+   ],
+   "title": "India-US interim trade deal: the joint statement runs 140 words and sets no tariff - Business Upturn",
+   "topic": "India US trade deal",
+   "ts": "2026-12-21T07:00:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5edc59c1bb7251b7",
+   "impact": 3,
+   "line": "Indian government bonds remained steady while Brent crude prices stayed above $90.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFlid2gtZ1Radnpyck10akwxZWR6cUJUYzFzbW5FcmtZcWRsWHlxZ2JWUEd1bFMzc3dBTTNZS1I3akw1cllWdUpQMWRYN0ZUOXBxNktHZlI1YXlCeHpBbzRxSVo4cklWX29HbjZFdzBfaWFSbnNuQmxVNG11cHJ1c0VScXpWVjJEdEhmS295cjZDWFhKdlMwLVdYRzlyZVM1VlhYeVQ0eDFiWExQ?oc=5",
+   "norm": "indian government bonds steady as brent crude holds above 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "High crude prices impact energy companies and overall import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Indian government bonds steady as Brent crude holds above $90 - NewsBytes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:51:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "55b31a79e382ca12",
+   "impact": 5,
+   "line": "Global oil prices are going up because of troubles in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlZ4Z3BGTVY1NGhsVERTMUJ1RFJobWcwNno0dENLckpEd0R5UlM0WGhqX0U4N2NVYnVrMlFXUFNPWlZReTVTSU4tZFBkdzkydlJEY3NNUkx2TDdJb1FsLThMc1NRQnlvSGVKVlBoM3VBNEpPenc1V0o0Nkp2UGw5cmpnb0I5NE83eWc?oc=5",
+   "norm": "brent wti prices rising due to tensions in middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Report.az"
+   ],
+   "title": "Brent, WTI prices rising due to tensions in Middle East - Report.az",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:55:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "68c8fead80ee7928",
+   "impact": 5,
+   "line": "Brent oil prices stayed above $88.68 per barrel following commentary linking it to Goldman.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHFOTm43Mk9qZ0szWDhrS0c5VXJmZ3RmcmZvMzJiQWhkaFN4Uzl3Tm1oWEVQSGpMOE5BWWhtVUFyd0FVMmV1cG92dklDekh6Vm9va05sc3kyMEVfc3NwbnE3YktoMmI3c0wtd1BwVmhMeXVmNTFOUVRiNzYtb2ZsbkVIVXJzMkhnckg2czE0SHRxQmc?oc=5",
+   "norm": "brent held above 88 68 as goldman linked its g",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "Brent held above $88.68 as Goldman linked its g... - Pluang",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T07:07:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e82830c4640297b5",
+   "impact": 6,
+   "line": "Crude oil prices stay above $90 per barrel due to ongoing risks near the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hOHVXMkljOXZZTDJQb3ZEZlZ3RHY1QnJXVUk1QTNWM2FmX3AwN2FDLWI4Q0w0dVRpMDYza2hFS0tJRUtMbVc5eDBKc09qUUphLXE3LXpIRGV4aWJELWtjcno2V1Z4RW5va29kb0FGZHpNZTFZRDd3?oc=5",
+   "norm": "brent extends gains above 90 as hormuz risk persists",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Crisis Monitor"
+   ],
+   "title": "Brent extends gains above $90 as Hormuz risk persists - Crisis Monitor",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T06:28:31+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10732,7 +10761,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
-  "40294837393f755c": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11359,27 +11387,6 @@
   }
  ],
  "seen": [
-  "673b731a5dfd280f",
-  "a1f2c496bc3c5606",
-  "6175022d9d694546",
-  "71b7831fe946e958",
-  "117a98388c018536",
-  "21f3efa513db79d6",
-  "c227ce6825fd85db",
-  "9f41c3b35315d53f",
-  "3b00d84839a8d350",
-  "9f76244939c89fc4",
-  "f28e36466be84d16",
-  "dbe525abe8880edd",
-  "65b4d7a369d3cf78",
-  "c1551bfd1d9cc86d",
-  "b5289aff1ddb3786",
-  "3a41b0c5e86113ee",
-  "b9a5d43e4f67ab61",
-  "6c6263261f3a83a6",
-  "276716f3630e8eab",
-  "202cd1171f4d1def",
-  "9118b3e9239ef4a7",
   "192c04270ccf277d",
   "0bbbcbd6deb0379b",
   "5808d862118aa9c0",
@@ -15358,6 +15365,27 @@
   "b717091380124a21",
   "81905389bf869ca8",
   "ed7ba651b0cddf68",
-  "ff5fde4b62d27d16"
+  "ff5fde4b62d27d16",
+  "c9fb82a51b2a7fdf",
+  "3d66afaac772a74b",
+  "0ed168d4f8c4b7c0",
+  "9ec539a768061417",
+  "c0c4a861d9e36d55",
+  "2f21c6770f0748d7",
+  "48919adbaacfa55c",
+  "6d0c04d9b05418f1",
+  "789a4d2d9f5d7cd1",
+  "1ed8029e3df832b8",
+  "893d0170dc8eeb75",
+  "0b8b2727af4fdf4e",
+  "9dcd613aaca5e182",
+  "319fe27aa2655541",
+  "ad5739dfa954b316",
+  "40294837393f755c",
+  "5edc59c1bb7251b7",
+  "0a1fcbe11e8b9e3d",
+  "55b31a79e382ca12",
+  "68c8fead80ee7928",
+  "e82830c4640297b5"
  ]
 }
