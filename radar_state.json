@@ -8,7 +8,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1797821155.1326919,
+ "last_results_check": 1797823173.0908298,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -25,36 +25,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25660.25,
-   "ma50": 24444.97,
-   "ma200": 24011.16,
+   "nifty": 25728.55,
+   "ma50": 24504.02,
+   "ma200": 24012.68,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.37,
-   "vix": 14.58,
-   "vix_5d_chg": 0.9,
+   "swing5": 0.27,
+   "vix": 13.39,
+   "vix_5d_chg": -9.83,
    "breadth": 78
   }
  },
  "watchlist": [
-  "INFY.NS",
-  "SHRIRAMFIN.NS",
-  "ICICIBANK.NS",
-  "BAJAJ-AUTO.NS",
   "SUNPHARMA.NS",
-  "HCLTECH.NS",
-  "TCS.NS",
-  "ADANIENT.NS",
   "TRENT.NS",
-  "APOLLOHOSP.NS",
-  "EICHERMOT.NS",
-  "ITC.NS",
-  "DRREDDY.NS",
-  "WIPRO.NS",
-  "HDFCLIFE.NS"
+  "BHARTIARTL.NS",
+  "CIPLA.NS",
+  "INDUSINDBK.NS",
+  "TECHM.NS",
+  "SHRIRAMFIN.NS",
+  "SBIN.NS",
+  "ADANIENT.NS",
+  "TCS.NS",
+  "BAJFINANCE.NS",
+  "AXISBANK.NS",
+  "HINDALCO.NS",
+  "TATACONSUM.NS",
+  "LT.NS"
  ],
- "last_morning": "2026-12-18",
+ "last_morning": "2026-12-21",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1374,13 +1374,377 @@
      }
     ]
    }
+  },
+  "TRENT.NS": {
+   "ts": 1797823050.1586497,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 11.27,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 11.27,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 27.34,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 8.57,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.3,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 50.58,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 16.87,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.12,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.26,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Trent",
+    "industry": "Retail (Apparel)",
+    "percentChange": "-1.19",
+    "yearHigh": "3487.60",
+    "yearLow": "2184.07",
+    "news": [
+     {
+      "title": "IPL 2027 mini-auction Top 3 purses: These teams have some big names to bid for; Ben Stokes, Trent Boult and more",
+      "link": "/sports/cricket-news/ipl-2027-mini-auction-top-3-purses-these-teams-have-some-big-names-to-bid-for-ben-stokes-trent-boult-and-more-11797391110378.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Retailers have an appetite for cafes. But profits remain elusive",
+      "link": "/industry/retailers-bet-on-food-to-drive-footfall-but-monetising-the-appetite-remains-a-challenge-11796717138611.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Who is Vineet Jain? Meet Shapoorji Pallonji Real Estate’s new senior vice president of development management",
+      "link": "/companies/people/who-is-vineet-jain-meet-shapoorji-pallonji-real-estate-s-new-senior-vice-president-of-development-management-11796663408895.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "RBI MPC meeting: Market expects up to 50 bps rate hike — experts unveil this investment strategy; 15 stocks to buy",
+      "link": "/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stock recommendations for 3 December from MarketSmith India",
+      "link": "/market/stock-market-news/stock-recommendations-for-3-december-from-marketsmith-india-11796230150722.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13% - Gainers list",
+      "link": "/market/stock-market-news/tata-sons-ipo-plans-listing-approval-impact-big-jump-tata-investment-tata-chemicals-surge-up-to-13-gainers-list-11796098154410.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Nifty surges over 12% in November, eyes biggest monthly gain in six years; BSE, Eternal, Trent among top gainers",
+      "link": "/market/stock-market-news/nifty-surges-over-12-in-november-eyes-biggest-monthly-gain-in-six-years-bse-eternal-trent-among-top-gainers-11795694066553.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "BSE, Eternal, Titan, SBI among 18 Nifty 50 stocks that rallied 10–43% in 2026; what's driving gains?",
+      "link": "/market/stock-market-news/bse-eternal-titan-sbi-among-18-nifty-50-stocks-that-rallied-10-43-in-2026-whats-driving-gains-11795607425766.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 37.01,
+    "promoter_pct_change": 0.0
+   }
+  },
+  "BHARTIARTL.NS": {
+   "ts": 1797823056.7914584,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 11.2,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 11.2,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 22.48,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 16.03,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 1.26,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 15.96,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -20.87,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.18,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 0.52,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Bharti Airtel",
+    "industry": "Communications Services",
+    "percentChange": "-1.59",
+    "yearHigh": "2172.95",
+    "yearLow": "1726.05",
+    "news": [
+     {
+      "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
+      "link": "/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Will satellite internet and AI disrupt India’s telecom sector in 2027?",
+      "link": "/industry/telecom/india-telecom-tariff-hikes-satellite-internet-ai-jio-airtel-vodafone-idea-2027-11797325358802.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Delhi HC asks Airtel to preserve call records of Sunjay Kapur, Priya Kapur in will dispute",
+      "link": "/companies/news/delhi-hc-asks-airtel-to-preserve-call-records-of-sunjay-kapur-priya-kapur-in-will-dispute-11797339290230.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": " <span class='webrupee'>₹</span>122 lakh crore wealth created over 2021-26! HDFC Bank, TCS, Nestle — Check top 10 most attractive stocks for investors",
+      "link": "/market/stock-market-news/wealth-creation-122-lakh-crore-2021-26-hdfc-bank-tcs-nestle-check-top-10-most-attractive-stocks-investors-motilal-oswal-11797155682994.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
+      "link": "/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Telcos push back against Trai’s AI rule plan, seek non-binding norms",
+      "link": "/news/traiaiguidelinesjioairtelvodafoneideacoaipushbackmeityframework-11796891112599.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Telcos eye gains as WhatsApp to get tied to SIMs to curb cyber fraud",
+      "link": "/news/telcos-whatsapp-sims-cyber-fraud-airtel-jio-vi-11796368201913.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
+      "link": "/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 50.07,
+    "promoter_pct_change": 1.2
+   }
+  },
+  "CIPLA.NS": {
+   "ts": 1797823090.8644197,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 5.49,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 5.49,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 8.48,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 13.74,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.02,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 8.01,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -46.78,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.85,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 3.44,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Cipla",
+    "industry": "Biotechnology & Drugs",
+    "percentChange": "4.46",
+    "yearHigh": "1594.30",
+    "yearLow": "1165.55",
+    "news": [
+     {
+      "title": "Getting an abortion pill from the local chemist is going to get harder than ever",
+      "link": "/industry/india-may-restrict-over-the-counter-abortion-kit-sales-11797411838285.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India-Canada trade deal impact on Indian stock market: Sparks up to 15% rally in a dozen stocks from these sectors",
+      "link": "/market/stock-market-news/indiacanada-trade-deal-impact-on-indian-stock-market-sparks-up-to-15-rally-in-a-dozen-stocks-from-these-sectors-11797226815688.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
+      "link": "/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+      "link": "/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Can Trump's tariffs fast-track India-US trade deal? Jefferies decodes — KEI, Welspun, Cipla, SRF, other stocks to watch",
+      "link": "/market/stock-market-news/can-trumps-tariffs-fast-track-india-us-trade-deal-jefferies-decodes-kei-welspun-cipla-srf-other-stocks-to-watch-11795689679046.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Why Indian drugmakers are losing pricing power in the US",
+      "link": "/news/indian-pharmaceutical-companies-us-generics-market-drug-exports-pricing-pressure-generic-revlimid-lenalidomide-11794858396268.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Senco Gold, Adani Enterprises, BSE, Cipla shares in focus on Tuesday, 17 November | Full list",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-senco-gold-adani-enterprises-bse-cipla-shares-in-focus-on-tuesday-17-november-full-list-11794879685406.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "FIIs and DIIs are piling into these four pharma stocks. Should you follow?",
+      "link": "/market/stock-market-news/fiis-and-diis-are-piling-into-these-four-pharma-stocks-should-you-follow-11793276132883.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 29.21,
+    "promoter_pct_change": 0.0
+   }
+  },
+  "INDUSINDBK.NS": {
+   "ts": 1797823097.0531206,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 2.28,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 2.28,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 4.51,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 3.53,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.79,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 9.79,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 494.43,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.15,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     }
+    },
+    "companyName": "Indusind Bank",
+    "industry": "Regional Banks",
+    "percentChange": "3.56",
+    "yearHigh": "1077.80",
+    "yearLow": "750.45",
+    "news": [
+     {
+      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+      "link": "/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "link": "/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Credit card alert: Check revised fees, user rewards and benefits across banks from January 2027; here's what changes",
+      "link": "/money/credit-card-users-alert-check-revised-fees-rewards-and-benefits-across-banks-from-january-2027-heres-what-changes-11797600297516.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "IndusInd shifts from firefighting to growth, but execution will be key",
+      "link": "/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
+      "link": "/market/stock-market-news/indusind-bank-can-motilal-oswals-buy-call-and-30-upside-target-help-the-stock-recover-as-bank-eyes-1-5-roa-by-fy30-11797419905770.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy today for up to 27%: Jefferies picks IndusInd Bank, Siemens Energy, Manipal Hospital | Check targets",
+      "link": "/market/stock-market-news/stocks-to-buy-today-for-up-to-27-jefferies-picks-indusind-bank-siemens-energy-manipal-hospital-check-targets-11797403714090.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details",
+      "link": "/market/stock-market-news/rbi-mpc-meeting-50-bps-decision-sparks-market-rally-heres-how-banking-financial-and-home-loan-stocks-reacted-details-11796361821562.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Which Loan Apps Offer Personal Loans Without a Processing Fee?",
+      "link": "/focus/which-loan-apps-offer-personal-loans-without-a-processing-fee-11796042215723.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 15.82,
+    "promoter_pct_change": 0.0
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 16,
-  "today": "2026-12-18",
-  "today_used": 2
+  "used": 20,
+  "today": "2026-12-21",
+  "today_used": 4
  },
  "plans": [],
  "card_log": [
@@ -1747,6 +2111,66 @@
    "regime": "uptrend",
    "r1": 4.62,
    "nr1": 0.27
+  },
+  {
+   "sym": "SUNPHARMA.NS",
+   "name": "Sun Pharma",
+   "date": "2026-12-18",
+   "close": 2170.800048828125,
+   "overall": 84,
+   "tech": 85,
+   "sent": null,
+   "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "TRENT.NS",
+   "name": "Trent",
+   "date": "2026-12-18",
+   "close": 3195.89990234375,
+   "overall": 70,
+   "tech": 62,
+   "sent": null,
+   "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BHARTIARTL.NS",
+   "name": "Bharti Airtel",
+   "date": "2026-12-18",
+   "close": 2002.4000244140625,
+   "overall": 44,
+   "tech": 37,
+   "sent": 50.0,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "CIPLA.NS",
+   "name": "Cipla",
+   "date": "2026-12-18",
+   "close": 1589.5,
+   "overall": 78,
+   "tech": 85,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INDUSINDBK.NS",
+   "name": "IndusInd Bank",
+   "date": "2026-12-18",
+   "close": 1015.4500122070312,
+   "overall": 79,
+   "tech": 93,
+   "sent": 75.0,
+   "fund": 60,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
   }
  ],
  "alerts_sent": {
