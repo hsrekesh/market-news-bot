@@ -149,36 +149,19 @@
    "ts": "2026-12-21T19:31:12.009589+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase import costs and inflation pressures for importing countries like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xUUTdaNDItSDBIeThjZHRWNEYxMndNcjVEV1NhYUdFQXk2T0dtVG5uRlIxblcycTlqOFFfTzk0N2ZBYjItX1dTNE4wNjh1VmlwNF9meHNTaVpIU2lxVkVKMTJ4Q1c4Z2prVVlOX2Mtc0pES25EV21rLUU2eGlKSzNCSFgybU82dFRvLXlSTjFnbHJnUlBjLWJreHYwbFJtV1ZISzlDbUkwRHFLMDVyYUhucGxvUFV0Rmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "The Indian rupee weakened and major stock indices hit one-month lows as expensive oil offset foreign investments.",
+   "ts": "2026-12-21T21:01:29.862428+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import costs for the country, which hurts the local currency and puts pressure on company profits, dragging stock prices down."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "edaf51cd74e2b6dc",
-   "impact": 5,
-   "line": "The Reserve Bank of India noted that strong money and credit growth is changing the balance between economic growth and inflation.",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUzI3NnZsZTBwelFfVmtRc2lTNHdiWFZ0UlhJanEycWdKOHJzNERsdnFwNjJJOUdzbFk3R285aG9Nb05UUjdFdmQ4VVFnU3B3ZVl0Y2l3SXUtQjFuZHNUQS1HdTY1cG9VSDVKb3BYbDVPYWM0VUIxTFZpYTNqUlJDNnJqd2NDcWwxV3QzaHhkcHNPN21QLUpVUFIxYkNMb2tyaDkybzM4T0k5YmhQZnMwUHZxWENDT2ZOTktuaUs1ekhaN1VES0xiZ3ZNUENrT3YxVWxReTQ1OWdIZ1E3RzY1WTJLOFhGaklvZzNSU0MyaEgza1RJM0wxTTMtbFNla1VxVnJuUnN2SEdoVFdfYjVVcGVmQ01Odw?oc=5",
-   "norm": "rbi mpc minutes strong monetary credit growth alters growth inflation balance warrants attention says indranil bhattacharyya",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Strong credit growth drives loan business, but changing policy stance brings monitoring.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "Moneycontrol.com"
-   ],
-   "title": "RBI MPC minutes: Strong monetary, credit growth alters growth-inflation balance, warrants attention, says Indranil Bhattacharyya - TradingView",
-   "topic": "RBI monetary policy",
-   "ts": "2026-12-18T13:39:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10743,10 +10726,41 @@
    "ts": "2026-12-21T18:20:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "c491946f05495415",
+   "impact": 7,
+   "line": "The Indian rupee weakened and major stock indices hit one-month lows as expensive oil offset foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xUUTdaNDItSDBIeThjZHRWNEYxMndNcjVEV1NhYUdFQXk2T0dtVG5uRlIxblcycTlqOFFfTzk0N2ZBYjItX1dTNE4wNjh1VmlwNF9meHNTaVpIU2lxVkVKMTJ4Q1c4Z2prVVlOX2Mtc0pES25EV21rLUU2eGlKSzNCSFgybU82dFRvLXlSTjFnbHJnUlBjLWJreHYwbFJtV1ZISzlDbUkwRHFLMDVyYUhucGxvUFV0Rmc?oc=5",
+   "norm": "indian rupee weakens as 90 oil offsets foreign equity inflows sensex nifty hit one month lows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "High crude oil prices at $90 increase import costs and pressure margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "Indian Rupee Weakens as $90 Oil Offsets Foreign Equity Inflows, Sensex, Nifty Hit One-Month Lows - Tekedia",
+   "topic": "Rupee and oil pressure",
+   "ts": "2026-12-21T15:16:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
@@ -10763,7 +10777,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "68c1e5b711708c16": 2,
+  "68c1e5b711708c16": 3,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10773,7 +10787,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "c491946f05495415": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
@@ -11427,15 +11440,6 @@
   }
  ],
  "seen": [
-  "93926f7b83799041",
-  "011a5b5559a37dd1",
-  "dd6b9a22ca6ef2a5",
-  "7e02679db188bb96",
-  "f92252b131aa6616",
-  "22ba082308d09d5a",
-  "3c090175268cd64b",
-  "940137ac3156b353",
-  "97f13b0134cd86fa",
   "4e642d31883cce3e",
   "75f37c660780e25b",
   "630fe4d7cca0d5c3",
@@ -15426,6 +15430,15 @@
   "555c4004006ffe38",
   "b3c9302b682c21e5",
   "f98793f3d8a3e01d",
-  "245a1add33eccc2a"
+  "245a1add33eccc2a",
+  "cb94803878d96f80",
+  "1abff4be32850945",
+  "bda3e1a9231a890f",
+  "18d7e4545ec7ccb2",
+  "2495d0bea50fd6c7",
+  "dad01e24bc6a4b5a",
+  "a18cfa69ab1419f7",
+  "6722dad5b91d41b9",
+  "c491946f05495415"
  ]
 }
