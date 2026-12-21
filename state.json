@@ -139,40 +139,19 @@
    "ts": "2026-12-21T13:45:54.945211+00:00",
    "verdict": "negative",
    "why": "Markets care because heavy selling by foreign investors reduces stock prices and reflects a loss of confidence in the short term. It also impacts the overall wealth of local investors and pension funds."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3FMb1VxUS1lNERHd1pCT2JfVzFmd0piN0pZZ2l0WFVsMVN4SUFueVhrX2VJbXZ0SVRkdjJKWUhrZGRPMXJIUERBN2pEX0pDaFl0emNxNzc0VzZwVHJwM3ZQMTVnUGhwbWczNGlGNnRCdlVTcGtKellXUEZJMmprWXNWNHR3dktFbGpMTVlTVm55eW9DUVhCM3l1b1JMdEZQSHJvaFVmWkxud2pzdUMxWF84LTBpV28z?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Friday Times)",
+   "title": "Trump used tariffs to pull India away from Russian oil through a US-India interim trade deal.",
+   "ts": "2026-12-21T14:15:49.060584+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in trade terms and oil supply routes can affect national import costs and energy security."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2df71375c2fb711c",
-   "impact": 4,
-   "line": "Indian stock markets edged slightly higher, supported by state-run banks, healthcare stocks, and foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkotamF0NjQzZ25tSm1hY3ByaFFQSHBFeGxId2ZteGVRbUhmeEhucFF5OXgwRzFDQ0s2cHByM0ROVGRLNkZSUWpHT29RUlE1ZU1EZEl4MFp4SDh1VXRoT2xTckQ3OW5hOExmbWI1Rk92S0lJVW4zeGlwc1FsZ0VQY204OFRjU2M5aEVwX1AwdTBxOEtMc3ZsTk91a3lvRVdVUEhsYWdmWWxsenJ0RzRhVk56NNIBuAFBVV95cUxPNGZFc1NQT1dvVTJ1WHRXOVFMSWk1cEplQmpEUDJXSU1KcU56U29VUXpWN1JwTm9lekZ2RjBueWdaQXUtNTY4d3lNc3M1cldNNjVBOUJjc2RLbE5mTURSUkc3R1UwNnczSWF3Z29WZjVrdnpBLVhpZjFNYTZFUTFJU1VFUU85Q0NWVmlPb1Q0TG41azZKMFZic01DTlFTS2llcm5ZUTVLeC1UTFNiLVItMHg2eUJ6aHlv?oc=5",
-   "norm": "indian stock markets edge higher on psu banks healthcare fiis",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Mentioned as driving the market higher.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Healthcare sector supported the market edge.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs - Rediff Money",
-   "topic": "Indian stock markets",
-   "ts": "2026-12-18T11:21:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10803,15 +10782,36 @@
    "ts": "2026-12-21T13:18:29+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "73f761f1443a6bfa",
+   "impact": 5,
+   "line": "Trump used tariffs to pull India away from Russian oil through a US-India interim trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3FMb1VxUS1lNERHd1pCT2JfVzFmd0piN0pZZ2l0WFVsMVN4SUFueVhrX2VJbXZ0SVRkdjJKWUhrZGRPMXJIUERBN2pEX0pDaFl0emNxNzc0VzZwVHJwM3ZQMTVnUGhwbWczNGlGNnRCdlVTcGtKellXUEZJMmprWXNWNHR3dktFbGpMTVlTVm55eW9DUVhCM3l1b1JMdEZQSHJvaFVmWkxud2pzdUMxWF84LTBpV28z?oc=5",
+   "norm": "how trump used tariffs to pull india away from russian oil us india interim trade deal",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifting away from Russian oil affects oil procurement strategies and costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Friday Times"
+   ],
+   "title": "How Trump Used Tariffs to Pull India Away from Russian Oil | US–India Interim Trade Deal - The Friday Times",
+   "topic": "US India trade deal",
+   "ts": "2026-12-21T14:03:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T11:31:24.406181+00:00",
@@ -10832,7 +10832,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "68c1e5b711708c16": 1,
-  "69215c08a524a85b": 2,
+  "69215c08a524a85b": 3,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "7f857d8f0cf7beed": 1,
@@ -10844,6 +10844,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "c4b822e238ad9880": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11484,25 +11485,6 @@
   }
  ],
  "seen": [
-  "3c3a59ec3582b941",
-  "0151169bbd4a4fbb",
-  "ec1ed6688973e829",
-  "baca468b3ec23ae8",
-  "46293a5f36edcb55",
-  "51df6df104f671ac",
-  "dd748ca4a4f198f3",
-  "1dd5d5da6a272f61",
-  "15ab1bf33f7ec99e",
-  "c9efce860e83ac27",
-  "57e2fee0e8bec862",
-  "0621db5306316e12",
-  "2f3dd4f9a752ed25",
-  "05355450a23e847d",
-  "eb6c9c788082a94f",
-  "660146ea2a13fc8b",
-  "de67fa2c5b5c16a4",
-  "e585c7aed5529ea9",
-  "2c6b63abc548f944",
   "1dbfb2c586331678",
   "a776a60d12f8429b",
   "37dbcd9f7d6f422e",
@@ -15483,6 +15465,25 @@
   "da07eda8ab1020d4",
   "c2a3215a757af5a8",
   "84d0653bfb870df9",
-  "b29829f9f851ab2f"
+  "b29829f9f851ab2f",
+  "49f1f42acb57e74d",
+  "58cecda072d817e0",
+  "02e4ba3088860f02",
+  "1656bfb239da56d6",
+  "d7c3c42c9cedd9a7",
+  "46080c73c1f517d3",
+  "f7e4a40a79229ba9",
+  "c53b531a2eec8171",
+  "1cf13658e872ee18",
+  "236fa9bdd9176cac",
+  "a024c8a740dd9dce",
+  "f12d6e0e517f7864",
+  "79adb5cecbbe4940",
+  "cf7874b929c990ac",
+  "d001b606e55cad01",
+  "3a170c18f7cbd717",
+  "56a6e6782f14928b",
+  "6e5b2dc8e909a98f",
+  "73f761f1443a6bfa"
  ]
 }
