@@ -44,32 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "0c7b078bbe870e72",
-   "impact": 3,
-   "line": "The price of Oman crude oil went down by 0.81 US dollars.",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52TzV2N1EyQVV3SWpLTW1NZXhDRkNwNXV4VXRwMkp5SXVjUk1ZNFJQWXFHWS1PQXhJQzFzTFBOUTB1c25aUkU2N3hGc1NCajVDMEpzR3dOZFYybUtSLV9PZkdnMA?oc=5",
-   "norm": "oman crude oil price drops by usd 0 81",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices generally reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "وكالة الأنباء العمانية (العمانية)"
-   ],
-   "title": "Oman Crude Oil Price Drops by USD 0.81 - وكالة الأنباء العمانية (العمانية)",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T17:01:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "fab3559457b17169",
    "impact": 3,
@@ -10580,15 +10554,36 @@
    "ts": "2026-12-21T02:02:08+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dc5786d080c6befe",
+   "impact": 3,
+   "line": "World oil prices await fluctuations at the beginning of the week on December 21, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSi10OFJwVFVRX2pJUUI4WWZKS2dWa1hPMnE4WEIwYU1tM09NTGgwc2lVLXEtcThzaVktZTVBbm1adEp2VTVidU85QVlucHZoTnh0VVY5SHdFamY3RlRQMDJGOUo2TWlEREVLWkwwTUZPNW84YzJZUUs5RTBlSWljeEtvN3p0d01iSlRqY3owZmM4dFp0MS1icw?oc=5",
+   "norm": "gasoline and diesel prices today december 21 2026 world oil prices await fluctuations at the beginning of the week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil price movements affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Gasoline and diesel prices today, December 21, 2026: World oil prices await fluctuations at the beginning of the week. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T00:48:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T02:31:05.138011+00:00",
@@ -11211,9 +11206,6 @@
   }
  ],
  "seen": [
-  "6f4f9d4940a898c3",
-  "bde81c99e83ebda6",
-  "4847c7623fd81758",
   "90ddb8305dec57bd",
   "7470d07a476b2333",
   "1a152167bacec58d",
@@ -15210,6 +15202,9 @@
   "e4458e73b5bdda02",
   "6220eace6ef88fc7",
   "c8d0296564f28e44",
-  "79c1198a3694285b"
+  "79c1198a3694285b",
+  "966193efd0c95c19",
+  "d6ca33c34a3811f5",
+  "dc5786d080c6befe"
  ]
 }
