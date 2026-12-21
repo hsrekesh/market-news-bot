@@ -3,58 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "5c454f2a1fd72f38",
-   "impact": 3,
-   "line": "Oil prices were mixed as Brent and WTI slipped while Murban crude jumped.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnhCbUs1MUpQZjBlVVJ1X1YwY2VqRGJCSkNHUVhlcDVhbXZ3SlJRaE8wUkRKWnJkdTlncFlzeUNqUVRpemVzVU5IaXBGQjhWemxYVTExNVAyUXcwNnBONjNiV2d3ei1vdjUwODBSQUVDSHNtRVp0WTV2RU1GT25xTnBKRFN1aVhfSlRLMzRhbDdCa2xXVU03SWdWT2ZxTzBVLVM1bGlqVy16ZE9ZZm1rX2ZNLXg1U1RrOW40SlI2b2s1UG4za0RPZNIB2wFBVV95cUxQSTF0cHYwS1lyam5YWnVkNkY0SWNvQTcwV2dobzNQUnhJdlB4UVpHRVNISDE2V3Y5aDJDMVh3NjM1MEVrX09PT1hwQWJ6elktZ0lWOVlic0FPS1BFaGoxdWJIQnM1bUxvM1dSbXlCSjhhdEsta0tSSkxTZkVzbXBZY1JDNlFGaHVGdWRPZncyTG5KeTJiM3dvTGljY0d6Wk5IbEN3V3pIQ21UdElzbkxIMXJGTnprcm5PUVJZQmk5cFhYeXhreG9hWTV2bVlISDN1UVI0ZU5yTnN0M1k?oc=5",
-   "norm": "oil prices mixed as brent and wti slip as murban crude jumps 4 2 outlook for 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Different types of crude oil showed mixed price movements.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Gulf News"
-   ],
-   "title": "Oil prices mixed as Brent and WTI slip as Murban crude jumps 4.2%: Outlook for 2027 - Gulf News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T07:38:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "dbdb425c9b95c9ce",
-   "impact": 5,
-   "line": "An oil tanker carrying 15 Indian crew members was targeted in the Strait of Hormuz, but everyone is safe.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2dseGVBd3U4OGRuVUZ4WVBPWDFPcENnMHRCWi1tUFQ0dVFXbVdyM2YtLWl1Q1d1X2VtbEhPOFg3eUZMN0NEUG9JdmZrS2JCc25WSXlDaDJwNGRfRy1rTHdfR08yTVozX09jaFlrb3pSNXVMVTNONnVIWmhIeVI4b2dWSXhpNE1ZOFU0TWFDQTlMak5OQ3I0a3MxcXhqSjZmQThtcGFsUENKU2lIWk1pUkZuTkN5NFF6RExkYWd4S2ZVSFFVV1pFOVR30gHPAUFVX3lxTE1ZaHlnSkxPRndZZm02VzN3LWk3WnlwVkxpZ1h1Mm5penJhRDBBUVN0UFZmWkRzTHFlX21URmZFck5ENW1EZUdIa3BGckpPZEtuNERHc3ozV3FNejJ2cVI4dVUtbHpsRVI4XzdhbXItTVdGYnlCeGlpcXhtQURLM3BKRFBNYVVDcWlnaVd1eFRNT1FNclI3Q1JETmtZYU5WZkJZa0NXekIwMk93MGhOOWJlaE51bnFzTTBMX29VcnBiM2p1SGo4VURwUlJwWHUxYw?oc=5",
-   "norm": "crude oil tanker with 15 indians targeted in hormuz all crew members safe sonowal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Attacks on tankers in key oil routes create supply worries affecting oil companies and transport.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Crude oil tanker with 15 Indians targeted in Hormuz, all crew members safe: Sonowal - Telegraph India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T09:20:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "23187e0394829f9d",
    "impact": 5,
@@ -7217,7 +7165,9 @@
    "sources": [
     "Dailyhunt",
     "OrissaPOST",
-    "DD News"
+    "DD News",
+    "Revoi.in",
+    "DT Next"
    ],
    "title": "Stock markets end largely unchanged amid elevated crude oil prices, selling in bank stocks - Dailyhunt",
    "topic": "market movement crude oil",
@@ -10637,39 +10587,72 @@
    "ts": "2026-12-21T11:11:19+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "cc155525a7f8db82",
+   "impact": 4,
+   "line": "Indian stock market indices Sensex and Nifty fell due to concerns over crude oil and selling in public sector banks.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVRmTGNySXJSZHRFTTI5TzJuMDlFXzBFWFJ0QkdrWGVRN2lIUHJHQjFKaENkclYtc2ViMzBxWWNnclFxT3NpRGIxRnQyeGtRcU92NHhYWEl6QkpEY21mWTEtNWh1bkxVVWIwc2VvUjlISURLRzh3LXJHenNSQWtQeGRWcXBjMXpHaU9Yc2Z6cEVHYndJXzN5eG56eDJQWlVVZlhoUDFaVjFuSlBnVjBWNmxwZG42UdIBuAFBVV95cUxNZWNiUTJFWmFNRHJiZ2otdmpVRlZMbmVfMTlfdHFEOVFYdnI2UG5GSmRuQkxzb2JWWHdLZlVIYjluRGo1SHRDcjV6QkhyblNYYUFMS201Zm9mVEs3dEhtZU5XMUN5M1NFMDlvYnJLTlFxbWdVbV9EZWFMajF4em9Dc0RrX2IxMG10SWxfbm93dHAxZmQxaWxlQUdEUnZadzE3YlpISXVsd005R0JyaWdFR0hSRGRqVjBQ?oc=5",
+   "norm": "sensex nifty slip on crude oil worries and psu bank selling",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Selling pressure in public sector banks",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Crude oil worries",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Sensex, Nifty slip on crude oil worries and PSU bank selling - Rediff.com",
+   "topic": "Stock market slip",
+   "ts": "2026-12-21T11:05:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b77ec2f663d337a4",
+   "impact": 4,
+   "line": "Goldman Sachs warns that oil prices could rise after Brent crude fell by 30 dollars.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWNqWV9YR2prZDY1MkVuRG1uSWlLdUN3WWlMSzNSQk1EYWk5elJqSWgwVjNFSzN1bjRjMHF2MWs2Q0FzbGN0NVV3alpkOWVET0ViclFHcEpKVGxEQ25MN1dzeHdDdEMzTDVpZHhTQUdTeHZrS3JMbFFUQlQxNWppT1pmdThYdU5nOHFzalc5cw?oc=5",
+   "norm": "goldman sachs sees upside risk for oil after brent falls 30",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Upstream oil producers benefit from rising oil prices, while fuel retailers may face margin pressure.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Expectations of rising fuel costs can dampen demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Goldman Sachs Sees Upside Risk for Oil After Brent Falls $30 - PrimeXBT",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-21T11:02:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T11:31:24.406181+00:00",
@@ -10691,7 +10674,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a4becae65db17e0a": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11328,37 +11310,6 @@
   }
  ],
  "seen": [
-  "9a1c11ce020484c0",
-  "c2988ba5a44f2152",
-  "9b3ceaff47808d42",
-  "ebc3d521ce5923c3",
-  "69eaa6d502530db7",
-  "a2c7282ffcb1674c",
-  "48902d7b457f7e01",
-  "21649f4ed523b84b",
-  "3b7f4b6d2e57b829",
-  "5e5ae30a85eae3c2",
-  "645a6887c5126606",
-  "9df6cee81d20bfd6",
-  "bf15351fc17cacf2",
-  "fad4967007ce9a4f",
-  "66bd5456b3b6ffec",
-  "82548b2accb35979",
-  "fa857941f5185684",
-  "dd63165afe0a4a58",
-  "e7de2ff455d545ea",
-  "d11a9b2024be801a",
-  "8203133f21df7f31",
-  "cffeb73a16c18007",
-  "084b122810012f1e",
-  "1d3e57ed929928b8",
-  "2082f25812007ba2",
-  "2961a42dc36572b3",
-  "68911bdf95729301",
-  "af2884d8ece3b6b9",
-  "e728b276dfc7744c",
-  "8f7be9a42bcbbe96",
-  "806548b508b9d4a7",
   "1638346a437274af",
   "dd41099a4f1bb372",
   "69d75b0a8f1051c5",
@@ -15327,6 +15278,37 @@
   "f61ab70e3a550f73",
   "e44ebb4a815ba3b4",
   "6682c1155c97085b",
-  "8bb5a8a386c06788"
+  "8bb5a8a386c06788",
+  "3df020b48c6d336b",
+  "189c2e4baf8708fe",
+  "060dc98baefbe6d0",
+  "caaa9531e1d0881d",
+  "c493d96ae10dd183",
+  "365f19eda7b2d9e4",
+  "f47dd068354ecc9e",
+  "2fab04cbd0cc2b8a",
+  "a9c57cf90f415660",
+  "2a9935f6a2ee7875",
+  "d09a4dffce1c2627",
+  "15a336832ef34d23",
+  "35e531a5eba061d7",
+  "9ebc467dc393815b",
+  "d57892f089716b13",
+  "8a8b291cf89dc315",
+  "8aaafaa8853e136e",
+  "590be1c60dcd7002",
+  "97fe89a672935f7b",
+  "88115911afbed093",
+  "069c9b58233b355d",
+  "dd30e56b7965285c",
+  "3aa9f192ea18b552",
+  "b1694473f0f8e8eb",
+  "70946b161a64c5e7",
+  "c9801086ddf42ac7",
+  "a4becae65db17e0a",
+  "1af2cc5e1d865f71",
+  "3c08f794529c2a99",
+  "cc155525a7f8db82",
+  "b77ec2f663d337a4"
  ]
 }
