@@ -1,167 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbXVwRk9BWVIzMGVQb3R2cVA1LTY3NTR6aTV4M2l3X2IzZ3hLUjdEQXN4cVhRX0FlcDkxZmdFdVBpYlV0WHB3ZW80TzlDNWY5NVdOVUZxS2F2LW5XckZ5bHJ3ZWhUeVh0V05PUkRaZVU3NzNPRUZMOHZCR1RmVHJEQTdkQVJNUDhHU0dBM0ljSFZ0ZFc1NDZXZ0JmT0ctMWtUNzh6OFJJb2VVb3pEdXllTmx2bGQyTTRWQ2g4MUJWOTJHMXQ4R0lCc1BCd3F5S2hFTEU5S21mdEExSTl5dGxJTHAzTnhkOWMzMEQxRlk3UFhYWE1JLWZvRVR1TlBJUQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February.",
+   "ts": "2026-12-21T05:45:52.524374+00:00",
+   "verdict": "positive",
+   "why": "Markets care because pausing interest rate hikes brings relief to borrowing costs and stabilizes financial planning for companies and consumers."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a99c24511e9eb8e2",
-   "impact": 4,
-   "line": "The United States is in early talks about exporting crude oil to China alongside trade discussions.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HQVdSLVYxZklLM2tCYXdRUkxGby02Z1pMQk5STGlFU2stRXZjRUtSYUQtdE1uS1FtZnRwUVVxQzB5eDZBdGZreUFXWnJJbGs0aGNiVWFnT1hkc0dnczN6ek9pRmtCdDBrbXUxaFpCcGx6bExkVWc?oc=5",
-   "norm": "us in early talks on crude oil exports to china energy secretary stresses commercial deal in parallel with trade truce extension",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil flows and trade talks can shift energy sentiment and supply expectations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "US in Early Talks on Crude Oil Exports to China; Energy Secretary Stresses \"Commercial Deal,\" in Parallel with Trade Truce Extension - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T02:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7ae386b8b541de84",
-   "impact": 5,
-   "line": "Goldman Sachs says the US central bank will not step in to rescue markets before spring 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1JYTHBGT2RvSDBlVHhSaGhYdlJUa0JxT296ZlpXZ1NwU3VGMUlaS2NmWjVtdzZYR1UxTWtKNEJBQ0g2Q3pMcktLS0twOEw3NXJKaFZuWi1IUnphYmVMSmUwWHN6UVBVMTBFOUl5aU00cU9XVGR4d0VIUWRCZXZsd1dXeXdNanBxUUlkdnBneE5CWnphN01fYTlVUHBfT0MtdnMxQ1dza0o?oc=5",
-   "norm": "will the federal reserve intervene to support the market again goldman sachs states that such action would not occur before spring 2027 at the earliest and short term reliance on rate cut buffers in the event of an ai reversal is unwarranted",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Warning over artificial intelligence stocks and lack of US central bank support can hurt technology sentiment.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such action would not occur before spring 2027 at the earliest, and short-term reliance on rate cut buffers in the event of an AI reversal is unwarranted. - 富途牛牛",
-   "topic": "US interest rates",
-   "ts": "2026-12-18T03:37:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "5a18e0fa4f83aef9",
-   "impact": 5,
-   "line": "SBI Research expects the Reserve Bank of India to keep the repo rate unchanged through fiscal year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdl9naF9BZHNCQkFkSmJtcno0cDdjY1VURm1KRFdnb2hVZEFHb2tSR2t4LXZYRUtDeXptc2I5QmZ4b1F5VDNleDJFaURpb29ob3FTYlJpeDNiLXlLZ3pEcGxwUjVYbjhkclpMT3ZsNGRRTmxmcFBTRjFJRi1PdWN0RGdHRkppeVl3TzgzdzlPWl9OOEtZYlJoM2liSGtKOUFpQUxidkNsZGpYZXJvbGVJMQ?oc=5",
-   "norm": "rbi likely to hold repo rate through fy27 sbi research",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Stable interest rates keep borrowing and lending dynamics steady for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Steady home loan interest rates support consistent property buying decisions.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "RBI Likely To Hold Repo Rate Through FY27: SBI Research - TradingView",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T03:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cdc2afce16481a42",
-   "impact": 5,
-   "line": "Eight oil tankers were hit in a single day, raising concerns about energy supplies and crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHZRTGppLUdtWk5ZdENXV295R3B1RWxmeUo3T1h0ZnpPVlg3eU5iQnVzSlk1Qmp5aFRFLTZMQ2U2LWVMZktXT3dfd2RleXBYM19oMGhsV292cFB4RUoxd0FsRGZVdkxZQWhCNmhOcFJ4LTBwVml3RXI4RkhXSE5xU3Yxc21PRDhLazBxVERqTUpmV1ItQ0VrOUM4S2pJNUQ5RDg1bEwzTzZxc1BSTGhMeUY0NlloWlZQeGZpb2JRY19BbkNPd0pn?oc=5",
-   "norm": "natural gas and oil forecast eight tankers hit in a day can brent clear 89 56",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Supply disruptions can push oil and gas prices higher.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas and Oil Forecast: Eight Tankers Hit in a Day, Can Brent Clear $89.56? - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T03:22:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "329b071b6f3fa105",
-   "impact": 3,
-   "line": "The United States is having early talks about sending crude oil to China for processing.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTklDbWxzaFBkbUJkSlI5OWNpSWJ0WElxaEc0QkE5eWc3UVhjdnlPZHJYRmNwUXU2OFZoT3VDeUdtOFZIVlM5MHBhTmZBaEdwRkVad1lTeUxCWlByd3JaQWt3MldlaGo1MHY0cHlyUHpXby1DUzZCSGJOMVo4ZXhBblVWbw?oc=5",
-   "norm": "us energy sec us in prelim talks on crude oil exports to cn for refining",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global crude oil flows and refining talks can affect energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "AAstocks"
-   ],
-   "title": "US Energy Sec.: US In Prelim Talks on Crude Oil Exports to CN for Refining - AAstocks",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T02:06:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "ab3f179589718c61",
-   "impact": 5,
-   "line": "IndiGo shares dropped 4% due to higher crude oil prices and news about the Adani Group entering the airline business.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON281MDlQdE9yMlROT1RpeDdzTkE5X3paSHFJNFJTN0J0ODA0U094b0pEMF9zNVdWQk1JN3YzNlhfNHlPcHpEZVZWNmRudXNyRk1tQXFoXzhyalVkWnZPeUZ1WTRjMVdOcHYwMkNRMmNFV1UxcFZJWEEwVGNXNV9SZzAtNUh1d1VLZUJuMXFPWVZaU0Ffc1ozLS1OdlpvbFg4UGo4WnVRYUZMNV9OSW5icktCOXNWeFFsbzRYLXg3RmRrWGtFampWc3FsWFZJQ2VSa25GWlpTQXlGX2Y3cjFvTUhLTUtyVGdibS1YMzln?oc=5",
-   "norm": "indigo shares fall 4 as crude oil prices jump reports of adani group s airline plans add to focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and increased competitive pressure.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "IndiGo shares fall 4% as crude oil prices jump; reports of Adani Group's airline plans add to focus - Upstox",
-   "topic": "airline market competition",
-   "ts": "2026-12-18T04:05:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10577,6 +10427,166 @@
    "ts": "2026-12-21T01:31:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "24ba0fb38860d730",
+   "impact": 3,
+   "line": "The MXV-Index increased by nearly 1.5 percent, driven mainly by higher prices for cocoa and crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTR0V3dhWlR4Mzd2QTRHTnNqdzJLOHJUWnI2UlRtNXgwczJfcGMyelVYNllWRHRub3BJcm5yX3JqTlJ0NGJXTHliRFJMaDZBbGFyVDhuNGdPTjNXemgxNWJ1Y200UDRzM0hGWjl3VU82NGl5M0hJYXpDdkRIVm5iM0RLSExvZmlwX3JvWlEwTmtOUDdM?oc=5",
+   "norm": "mxv index rose nearly 1 5 with cocoa and crude oil prices leading the rally",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are leading the commodity market rally.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Cocoa prices are rising, affecting raw material costs for food and consumer goods.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "MXV-Index rose nearly 1.5%, with cocoa and crude oil prices leading the rally. - Vietnam.vn",
+   "topic": "Commodity price rally",
+   "ts": "2026-12-21T04:59:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "56635491ee529f39",
+   "impact": 4,
+   "line": "The Indian rupee rose slightly against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEZ6WTB4YkVGTmJJb0kzandJbjZGczBtWHpXdUdqdEdRbHpCdk5rOHV2WDNxcUdsRkRaMTlrbGx5QWdzQWhJdFJlZlVEUVhmNGlHMnUxNzNJa21WVjFDVGVpWEdLeDQ5eWhsYlJFZkVWQTlxMVJaaUNyZS1CR3lSSkJPaUlNRUxwaWpodlNvaXpJaS1XNS1qcG9xOVlIUEhzQmh1S3oxczFZWkZGek11eDJGZGc5R2xYRnRSYktoTTRpenY5ejMybko2bjl2UdIB0wFBVV95cUxNQUU0Ykt3SFA1blFMd1R3cElQU1hweE9GQVBBSW1XcDhCYUR4LW9ZYmN6ZnB3VjZvSFF4ZHpJblI0bExDRmZhUkFlR3dKTUJIZThGcE1Kb0thQnRtbWJDN2JwQWNpdHVvRGx5NkhTQjlHbVRYWDVFazNIRDYtX21iaWt4MFYwN2hrX3gxN256N051Q3V5VFBXY2lxLVNHMk1uWXpkNmNGTHJZVkdXNWE5c2ppOWd3WVVHQVBWVjNNVk9qSjZBV2pjWDlWZEhkSWlJV0xj?oc=5",
+   "norm": "rupee climbs 14 paise to 92 24 against us dollar foreign fund inflows cushion crude oil shock",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil shocks impact energy companies while currency shifts balance costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "Rupee Climbs 14 Paise To 92.24 Against US Dollar, Foreign Fund Inflows Cushion Crude Oil Shock - Free Press Journal",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-21T05:12:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "13e50353e638c148",
+   "impact": 6,
+   "line": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbXVwRk9BWVIzMGVQb3R2cVA1LTY3NTR6aTV4M2l3X2IzZ3hLUjdEQXN4cVhRX0FlcDkxZmdFdVBpYlV0WHB3ZW80TzlDNWY5NVdOVUZxS2F2LW5XckZ5bHJ3ZWhUeVh0V05PUkRaZVU3NzNPRUZMOHZCR1RmVHJEQTdkQVJNUDhHU0dBM0ljSFZ0ZFc1NDZXZ0JmT0ctMWtUNzh6OFJJb2VVb3pEdXllTmx2bGQyTTRWQ2g4MUJWOTJHMXQ4R0lCc1BCd3F5S2hFTEU5S21mdEExSTl5dGxJTHAzTnhkOWMzMEQxRlk3UFhYWE1JLWZvRVR1TlBJUQ?oc=5",
+   "norm": "rbi likely to pause rate hikes in february after 75 bps tightening since october nomura sees extended hold",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "A pause in rate hikes can stabilize loan demand and reduce pressure on funding costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable interest rates encourage property buyers and improve housing demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "RBI likely to pause rate hikes in February after 75 bps tightening since October, Nomura sees extended hold - TradingView",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-21T04:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "121ba589491bdeac",
+   "impact": 3,
+   "line": "Crude oil prices are staying close to an important price ceiling.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYThmOWljUnRXVWNXanFPSU93TE5xLTk5ZWp4cFlSVUlkWllEM09pTWhoXy12eVZlTmRVRmlMdFNOQ3NUMkJWa1k3ek9oTm9HRU5zTHVVclZjUzNpN2d4SVJfTE11dDJWbVc2NFgwRHFIOVBFVFZMdnI3bDR4T2dINUJ3NndnOGhXZVI1OHI2bXBOdk5mc21tdG9DVlVRYVd6OXJn?oc=5",
+   "norm": "morning briefing crude oil remains near key resistance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Morning briefing: Crude Oil remains near key resistance - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T05:09:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ed96b767ef98f02c",
+   "impact": 3,
+   "line": "The East African Crude Oil Pipeline has reached 97 percent completion as pumping begins from Uganda to Tanzania.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWVMcnNaVXFLc3BSR0tIY282aDQzemExMFNNVGhyUm50SWo4ODhIc2xHZ1dZOERZY0RtSzB4Y0ZjSmVsWXdOZmNCZ3g2Q1VUVVFZcHA5SDNqcHJ6OUxKSFlYUEl4eFRoZW9udEZNY3VfSHVxQTFDVjluZThnazdYYmRGclIxX2gyVlNvM3NtTVVGd1pQbW9xWjRoeUNfLVBCNUZpTjlIbDd6ZDU4OUYzNVZmN1J5bkxQbEJORFBNSTFZTkg4cldMYUVQT3hpTnQ4VU1nTQ?oc=5",
+   "norm": "east african crude oil pipeline reaches 97 percent completion as pumping begins from uganda to tanzania",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New pipeline brings more crude oil supply to the global market.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Daily Scrum News"
+   ],
+   "title": "East African Crude Oil Pipeline Reaches 97 Percent Completion as Pumping Begins From Uganda to Tanzania - The Daily Scrum News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T05:17:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "33b8f578d61293eb",
+   "impact": 3,
+   "line": "A news report discusses whether Welspun Living has more room to grow following tax or duty relief.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb0hxcWs3WXFkazFqSFdoR29ESWZfWVF2VVVnSnBUTlFEaTB0ZUdkU1MzbXM5dVBucmUwN0huZ3JMaE0zUHh4dVhxQm9oZHNxX18tZzV0MUFKWmU0MHpzNjd2cGpweU1DeElTblpuYmcxcVBqUUxxWHBlUWtGRDB6YmZPMHF5bmk1SU93bXdDeVFPT3YwbTF1WUR3SlBVYjZGVHpucC1TbV9lVmFHRTluR3ZCaEMzcndBalZBUGlNeThUbUNIN3RpVWJ0Q1RHdkV30gHWAUFVX3lxTE9BMHg3Z1NCMDEzTWNLdDlRQWpDamh1cmxaTFRraHFKa2NrS0E4RWNRdlhkMjlyOWcwRWw1VFpaSTF3Q1VXMTRMTGwyUDdPWWtDa3hDOU1zWHVLWmhEalZtaGNHY1dReWlmWGtERlR1X1p1NlV6c0pjdFZmUXlLUzZNN0I2SWxmeFh3VVgxSjYyUnd1NWZQMTNSQ0hlTzg3VUJpMGdTRnd1dk90Q3B1NHZ1RnpBRzRTRUdfMWxqYjVaR1Rja1RjRXVkLTlqQmR2UEszZFUwdUE?oc=5",
+   "norm": "welspun living is there more upside beyond tariff relief",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Welspun Living: Is there more upside beyond tariff relief? - Moneycontrol.com",
+   "topic": "Welspun Living tariff relief",
+   "ts": "2026-12-21T04:14:56+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11210,28 +11220,6 @@
   }
  ],
  "seen": [
-  "fe6db7a41b0e53f2",
-  "259db1350af7a937",
-  "2e633fd8d0c250e2",
-  "fa15890205f82dae",
-  "7f703fa10e43083d",
-  "b1e8f5f852ef6dc4",
-  "d7f73bbb76762958",
-  "4151d183eaa294ba",
-  "b25c1771e56d2b6a",
-  "0050e63b3672227b",
-  "4c838073279fa839",
-  "a8c33dcfca5eba0a",
-  "80f276b9b3d8e092",
-  "44a355e635c27a9c",
-  "6fe30949c7c145f8",
-  "5a0dbd7d24676f65",
-  "24fb2feb7c81f3fb",
-  "8dc106a8ba30be4c",
-  "ee85a99fc89361ac",
-  "835cd34854e78b5f",
-  "48f8cbf04029a4b6",
-  "10c02d96b7e62a85",
   "7a1a6c38a684b098",
   "e5335f116c3d619d",
   "bb743cbdd8fc27cd",
@@ -15209,6 +15197,28 @@
   "3de9d658c4e76ada",
   "6390f99ddf9684e9",
   "21812220163d3d32",
-  "96660b0ec798de47"
+  "96660b0ec798de47",
+  "c8caf05fcbd99ed3",
+  "000a18566cfa00c5",
+  "097fbbdd57377a55",
+  "37d576590e1d0f40",
+  "ae403e6d7e834bec",
+  "2864a362a9bd09b8",
+  "a9c3b74d676823ed",
+  "b5103e98f29e0386",
+  "3e04cc4cc98c269c",
+  "d20ea0892386d66d",
+  "da4e6d9abbef62b4",
+  "af07de37471d1121",
+  "4b111221f91ac4c3",
+  "6156891093110a36",
+  "e0470ab76f5db58d",
+  "08778e2f6d71e65e",
+  "24ba0fb38860d730",
+  "56635491ee529f39",
+  "13e50353e638c148",
+  "121ba589491bdeac",
+  "ed96b767ef98f02c",
+  "33b8f578d61293eb"
  ]
 }
