@@ -169,98 +169,19 @@
    "ts": "2026-12-21T21:31:13.576987+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase inflation and put pressure on the country's import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzlyUENfZmQxNFVuR2Z5QVBrMWdPYmhVeGdiR25HckdTWEpudUNUS2xsREUxako4T01ZOE9rQS0zTWFqVU54aUdrRHpnN1Y1MExDdTV4SEdnN1MzWVVNTmFjbWpXR2xhVWNhMW5GcnZCYkY5eHpwWUp1RVU2MUdWUmpIdUdHaDhrNWJOYWVxSVNIMlpnNG0tTlhaXy1Wd1pHV2hvNkktVGI1T1NLRnlweWxR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Crude oil prices settled higher at $81.67 per barrel.",
+   "ts": "2026-12-21T21:46:08.916458+00:00",
+   "verdict": "negative",
+   "why": "India imports a vast majority of its crude oil, so higher prices can increase costs for the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9fb82d487f4e1342",
-   "impact": 5,
-   "line": "Brent crude oil prices saw a five percent weekly jump, nearing ninety dollars.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVRlcENyNnVJMV82WV8zbW9fTHFQZmVYRExla3ZETWh2aWZMNlktenlqY0cyWENtdlp0ZTlqS1V0NTdlOVd6a1BaYnZGamdVa1VZTi1Oa1dNWkszYTZ1bUF0Wk5GU1dTd2ZMQkFIYkRmZ25Lem40bTBEVUwzcmppdXZMMjJ4STBEMzNxck0zUHo1RWlXMm9DbzVYdWtRNkpqX2g3dm1tX1lfcFZ3TFpxdk04V2hrOFBnZjRvQU9HaDh0YW9FaU81OWhJVDZhNU3SAdcBQVVfeXFMTlNtS3BJVV94Z0pBMzRRNW1VRWJMZFlVTWc4MTVMdlRnMFIxcUp1RTNTemFXWWljUmZLcDBmLVB1OW56TENIeDRudHNCNlV5cVJzal9OT01zcmlLTURHaGdXTThnR2ppNXhuOWlvRGdLUzZjWUxhZGpaTGNvMWJjTzZ0cm9BWjEyOGVjZjJkRUtlNHB2WVh0LWhvTGJwM2QxQU11dkJPM3M4cDQ1UzZ5V091dGxJd0tJZkQ3dnliMUtBQWxlM052RFJsbGFPZ3Rrdkx3TEUwOHc?oc=5",
-   "norm": "brent is suddenly eyeing 90 again what drove crude oil s 5 weekly jump from four month low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Brent Is Suddenly Eyeing $90 Again: What Drove Crude Oil’s 5% Weekly Jump From Four-Month Low? - NDTV Profit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T13:57:27+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7acfc7950b4774a8",
-   "impact": 7,
-   "line": "The Reserve Bank of India Governor favours keeping borrowing costs tight because price pressures remain high.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWFub1BkXzEwOU9aS1B1OENEQ2dQQko0WThiWUpNbU5TNTZyVmttQVoySUR3bHc1am40MllpS1BrM3RZQnJGN09wTExveXZ6MllFUUtUcl83eXlXV0RjY19iR1QwQzd0LUhlc01SX3hfcnRLU255RjMzbHpZUlhxUTBLRTNqQmcydVJIMFA4Uko2N1A0NGRjV0FYanpLa2RMV2V0dU95Z3I3dm44Vm9IZEI2TnhMR0RzbHFJNUszNFVrUzTSAcoBQVVfeXFMTmhYUzF3ekhDdkFvY25Qd0xscWQxdE9jLWJtSHdCZXhPZzMybkpWWGxjR2tsTjhmb1Bjdi15eDZpLTFLclU4NVVUbkZGSnFjMEtnOExJajZuWjVrcEJweDlOa2FCNVBRanBGTFBKU1IwYlVqdE9LcXlBdDdUcGtiMWhqOXdUNVZjT2k4dXNQS3d1VXlVRmE3emRjbUhoNTdPdHMxd2V6TEhDb1k3WTVlSnlSNUlqR0F1eFg1blF1YjdVOFduRXFPTVVhdw?oc=5",
-   "norm": "rbi governor favours continued tightening as inflation risks persist mpc minutes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates for longer affect loan growth and borrowing demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Expensive loans can slow down home purchases and real estate sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs make vehicle loans costlier for buyers.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Indian Express"
-   ],
-   "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes - The Indian Express",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T14:27:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "45d390a47b1f1514",
-   "impact": 4,
-   "line": "Crude oil prices are supported by worries about supplies from the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnB5VHpKYVBhTS00TEdzWThxcFlObmJ5MXQ5MU5Lcjl1Z1U2dl9SQmxLNVVkbHJ3ZkdCNnRjODZhSVp5S292cEZWcmxBT2FDUV9FcVAyRHNRakJnck1hb29VLVdFck16YWpxbTlzbjRfV2o5VnFOTFNTaWQyR0k5ajJ0NXRBU2dRYzY5dTJxeXVNRV9qSzNPQ3RWSG93UQ?oc=5",
-   "norm": "middle east supply concerns underpin crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally support energy sector sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Barchart.com",
-    "Nasdaq"
-   ],
-   "title": "Middle East Supply Concerns Underpin Crude Oil Prices - Barchart.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T16:39:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8241,7 +8162,8 @@
    "sources": [
     "Reuters",
     "marketscreener.com",
-    "middle-east-online.com"
+    "middle-east-online.com",
+    "Kuwait Times"
    ],
    "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters",
    "topic": "Crude oil supply",
@@ -10573,7 +10495,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Canadian Cattlemen"
+    "Canadian Cattlemen",
+    "Manitoba Co-operator"
    ],
    "title": "Diesel prices respond to falling crude oil values - Canadian Cattlemen",
    "topic": "Crude oil supply",
@@ -10756,6 +10679,84 @@
    "ts": "2026-12-21T21:07:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ba5d91bb38dc1e07",
+   "impact": 5,
+   "line": "Crude oil prices settled higher at $81.67 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzlyUENfZmQxNFVuR2Z5QVBrMWdPYmhVeGdiR25HckdTWEpudUNUS2xsREUxako4T01ZOE9rQS0zTWFqVU54aUdrRHpnN1Y1MExDdTV4SEdnN1MzWVVNTmFjbWpXR2xhVWNhMW5GcnZCYkY5eHpwWUp1RVU2MUdWUmpIdUdHaDhrNWJOYWVxSVNIMlpnNG0tTlhaXy1Wd1pHV2hvNkktVGI1T1NLRnlweWxR?oc=5",
+   "norm": "crude oil settles higher at 81 67 buyers maintain the technical advantage",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage. - investingLive",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-21T20:24:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "68c1e5b711708c16",
+   "impact": 3,
+   "line": "Trading in ICE Brent crude oil options reached a record 95.8 million contracts in the year 2026.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1AycTZpakxqb3BUQW5FbmNveXpVWnZnZXVsYzRzRjY2REZHd0lHMXdzZkNvb053OC1jTHV6enVhRGF5azJJdm9fLUh1cVlVbVpvUWRnU3IwbjZFLWw5cmJ4MjN6U1hsNVVHamQzdGk5YnVpTHBQU1hoQkhCNl85M2x6UkEtSnJlbGJLdHdaZTRESl96eFlIaUZRckszZVJPX1FZRFplS2ZVNzZaWC1BT05n?oc=5",
+   "norm": "ice brent options hit record 95 8m contracts in 2026 by investing com",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher trading volume in oil options reflects increased activity in managing crude price risks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "ICE Brent options hit record 95.8M contracts in 2026 By Investing.com - Investing.com India",
+   "topic": "Crude oil options",
+   "ts": "2026-12-21T15:49:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2b5d6dd8e37bca96",
+   "impact": 3,
+   "line": "Gold prices dropped as traders waited for US inflation data and thought about future interest rate cuts.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZllFR0dYZmNSMDVENlhoeGl3VHFmVGZYc0RoQzVHckdNZ0xmMzZzSkZITWRMVU1yN3NCM1ZzZXlYTHRqNV9FV01sams0LVBDZ0w5d1d6VlN0RWdfMmNGTzZoR0ZBSEd1cmtsci1qTlNjV2VfQjc0SGI0N2M5c01PYTZsV1ZQYkhDZlR4VTF3aTRFb1Zfb2tNYmxROEFKdWdGZmZZQ2xuUF90Zjhmam81ZVo2TmdqazdhVlk1MFI2SmwySE1ZUENTc3FSd3ZPMzdUd1BCSUZSMllib2g10gHiAUFVX3lxTE9aVEtLUlVHV0p3cC1CbDVjVDI5bzFiVWdxOFVSaE54cnFna2N5RF9FX3dFcTVvbE1iZ081Znl3ZTVEYkxhX2NiOC1YLWlGSHdUazJMOTdDc0h6VDFFWXF3dUlMYW1jTl9mclJHR0JEVUM3djVBaVZXQ0V6a3ZVNm0xX1pkOTRyTHBjVU5MeHlrVlk0eUpxTmdJazd1UE9GLXZraDZQQnF4MGFVc180LS1NbVJsMl9KaFpSeldjdVlFczd5RlNrNWdXN19QQllmWmZzenA1QVk3ZGQ1R252NXNjckE?oc=5",
+   "norm": "gold falls ahead of us inflation data as traders assess fed s 2027 rate outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global gold prices have dropped.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Gold falls ahead of US inflation data as traders assess Fed's 2027 rate outlook - Moneycontrol.com",
+   "topic": "Gold price movement",
+   "ts": "2026-12-21T19:39:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10776,7 +10777,6 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "68c1e5b711708c16": 3,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10784,7 +10784,6 @@
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
-  "ba5d91bb38dc1e07": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
@@ -11440,16 +11439,6 @@
   }
  ],
  "seen": [
-  "cb9a180b6a2597bc",
-  "61a8e59eed29c1e6",
-  "67e0e3faed9c1433",
-  "b22c83fd8c06e723",
-  "e861108636a63c34",
-  "96c1a4e5f385f2de",
-  "66822cdd151aa8b1",
-  "432369dcc1114503",
-  "975df1b5db896671",
-  "ec4cf493ec1e1c15",
   "cd3e542c8936a721",
   "4779e9c37e485317",
   "31b998678d714d18",
@@ -15439,6 +15428,16 @@
   "f098efc675f736fc",
   "5e4c66dc6e383955",
   "86b482b5c4f5766e",
-  "7920206cbe91e92b"
+  "7920206cbe91e92b",
+  "9e8889679d3c95ca",
+  "91b4de7e798e205b",
+  "5b827ff898bce5fd",
+  "008174583d285a3b",
+  "ba5d91bb38dc1e07",
+  "5d284a0cea10dc64",
+  "68c1e5b711708c16",
+  "a1a7f1ce90456f6d",
+  "a0d119f4f1150860",
+  "2b5d6dd8e37bca96"
  ]
 }
