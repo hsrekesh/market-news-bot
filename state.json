@@ -179,97 +179,19 @@
    "ts": "2026-12-21T21:46:08.916458+00:00",
    "verdict": "negative",
    "why": "India imports a vast majority of its crude oil, so higher prices can increase costs for the country."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXM5OEZpeElYUHpQdGo2VjNzcXNIUGNzMWxhN2M1TTI2U2lzeDAxTHdUcFN1bW1EcWJhUWZFeXJ3clNwZklic0tZSTJUdnVidktnZThYYm04MHVuNEdDQzdabWpzZWVNVXpnazRYbm5wWmtGUmlJd2VyTXNGWDE4RDIxV0ppM3VXVUpsZzlNcGoxY3ZURjFJdlZyb1dqVFNqdUp3M1gtZjFwMWNNaGU3MXh3MHg?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Kitco)",
+   "title": "Financial markets and economic data might force the US central bank to raise interest rates in January.",
+   "ts": "2026-12-21T22:31:12.554715+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates affect global money flows, the value of the Indian rupee, and borrowing costs worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a67833c8e7c9e48d",
-   "impact": 6,
-   "line": "Crude oil prices face upside targets following eight Iranian tanker strikes.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHN6aHVBUHkzSGlPMFNvY3VMb2EyVTBGSVg1aGxFSUU5aFdjREhuQzVPdmppZ01DOEtVczlmVVVDOFNqUk5EM2YzcEwzYVdoN3N2d3V4TlhSQmlZM2ZXNGh2MkRhcjEwUlhfRVZ2WDFWdkI4Ukw5MUJOSXFod2wwQno3Y0oyaVdJbzJheEo1QmhqUV9COXpYRmtGRmNYWEZXZ1pUOFBOR2RtRFkxU0c1Si1IdTR4N0prWHNlcmxTRzAxTzQ?oc=5",
-   "norm": "oil price forecast wti 80 36 85 and brent 88 47 93 upside targets on 8 iranian tanker strikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast — WTI ($80.36) $85 and Brent ($88.47) $93 Upside Targets on 8 Iranian Tanker Strikes - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T17:56:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "77e947f7bca8775f",
-   "impact": 7,
-   "line": "The Reserve Bank of India raised interest rates by a large margin to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTNSdXFFcjVpWnhEMWxXdFg4X05WbHNFLXl1UUxleGo5VklhQTZmM0ppVy1oVEZYWnZlU1gtQ3JPS2drd194NDhqLWc3RDBQNExyblhDTERnQVozcUU5bDNSNS1veEhvQTlIUjc0MnZRZ0VGN1h2YmtCSXRhNVgzZW5UVGhuRThyNkZDLXpIS2tYMzFGeG1WM1o1WXBQMmhxajFyOV9aU3dZeFBYeFNZNWJYUWliLWtmVG5sN21kX19TUGNuMGdmZnZqelNTSVpNTDU00gHYAUFVX3lxTE9rclZEWHYxVENhVEt5TVg3cXFuWFdQY3lqbUZfQjZTS2FOdVp3WnlPTjNOTk0wSVgxUjg0d294bEVXTlV0TVUzZWFyb1FWTkNnYjRDUlNGZDJydnlPNm9mRkdub3VtM2hSNzZMNGNsWld2VHh4c2FzVVNjblIwODVCSmk1NmNNY01Ea2F5dFFHLU9QTTJGbHFkdEg2Z1hfbFBIX2NmeUpRWlpiWmFLMHJpUmFlTmdOZV9IN0d5cFFKOHpZUmFtbmNnVER2VWwtYkUxbUVzMzZyMg?oc=5",
-   "norm": "rbi minutes show inflation concerns drove majority support for 50 bps rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher interest rates can support net interest margins.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan rates typically slow down property sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle loans can reduce consumer demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "RBI minutes show inflation concerns drove majority support for 50-bps rate hike - Telegraph India",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T16:00:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "da21b2d6ab7ed1fc",
-   "impact": 5,
-   "line": "Global oil prices showed mixed movements as WTI crude fell while Brent crude saw a slight increase.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNHRKQTZrWGVKWlpUalFIUWZfZ09fOGN4NHNNOGc2ZEs3UXBvYzNpS3BCOWJvNWlzanYxanpLQnZQOFZQa2xWckcwRGVlX1I1NkNmT3RPSDRzYUxvNnFQNTc4QmV6ZkhWbXhqSGhILXFyRXBLTXVYT2hTQ0ZUOENoZEdJUzJUVlZwLWQyRnpsSEFSZTc0NmhjdzZSRWY0VS1ONHFrQXdNY2ZoUHZfb29DenNBWkYyZlh6Uy1OSnc1Yzl3T3luQnJrbktzVHZtSWtXYm9BdzVLSmxFMm1HZjZPeA?oc=5",
-   "norm": "january wti crude oil contract closes down 0 26 or 0 3 settles at 81 25 per barrel february brent oil was last seen up 0 48 or 0 5 to 90 14",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil benchmark prices moved in opposite directions, affecting energy companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "January WTI Crude Oil Contract Closes Down $0.26, or 0.3%; Settles at $81.25 per Barrel. February Brent Oil Was Last Seen Up $0.48, or 0.5%, to $90.14. - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T19:38:08+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10752,6 +10674,84 @@
    "ts": "2026-12-21T22:08:13+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f3426e1abfbcf445",
+   "impact": 5,
+   "line": "Financial markets and economic data might force the US central bank to raise interest rates in January.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXM5OEZpeElYUHpQdGo2VjNzcXNIUGNzMWxhN2M1TTI2U2lzeDAxTHdUcFN1bW1EcWJhUWZFeXJ3clNwZklic0tZSTJUdnVidktnZThYYm04MHVuNEdDQzdabWpzZWVNVXpnazRYbm5wWmtGUmlJd2VyTXNGWDE4RDIxV0ppM3VXVUpsZzlNcGoxY3ZURjFJdlZyb1dqVFNqdUp3M1gtZjFwMWNNaGU3MXh3MHg?oc=5",
+   "norm": "federal reserve wants to wait but markets and data could force january hike natixis hodge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate shifts can impact foreign fund flows and domestic borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Kitco"
+   ],
+   "title": "Federal Reserve wants to wait, but markets and data could force January hike – Natixis’ Hodge - Kitco",
+   "topic": "US interest rates",
+   "ts": "2026-12-21T19:16:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "160bbf609c5433e9",
+   "impact": 3,
+   "line": "The US Federal Reserve gave capital relief to large Wall Street banks.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPendDaHZmazlXbXc2bVJaSV90b2NvMXBFT2xEWmRGRFZDLXZkbDJ1X2ZEaUFucGlwemNmdXBKd2FFRDJmUVJzR0phVHVPckU5NUlYVU1YdEs1NzFLS0hwcUZNUlNWMFNLTkE5anlEZHRlSElCQTJXaXl4bWpWSjVaOW1HRzFHa3M2SHJuV1MxZG1PLVZCUU0yMndmZEVhVzVmZlJEX0VzUnZLd2VTb0VDTQ?oc=5",
+   "norm": "federal reserve gifts more capital relief to the riskiest wall street banks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US banking rule changes affect global financial sentiment.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Better Markets"
+   ],
+   "title": "Federal Reserve Gifts More Capital Relief to the Riskiest Wall Street Banks - Better Markets",
+   "topic": "US Bank Capital",
+   "ts": "2026-12-21T22:07:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "e9c03463000156af",
+   "impact": 3,
+   "line": "Gold prices dropped by one percent because oil prices and bond yields went up.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbGRnRXh3T29tZGhURG5zRmxUVmpsbTlmUXdwLWZ4UW5SOVZsQy11RXl0VmZkU192X01hNVlJSllabFBGWDEyTUdfVzlWUUhXVWZ6MUZqZVg3aDVoRUxocTdfSkFaZDBMNmFpNDhRczA?oc=5",
+   "norm": "gold price falls 1 as rising oil yields weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Gold prices dropped globally by 1%.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Mining.com.au"
+   ],
+   "title": "Gold price falls 1% as rising oil, yields weigh - Mining.com.au",
+   "topic": "Gold price movement",
+   "ts": "2026-12-21T21:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10784,7 +10784,6 @@
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
-  "f3426e1abfbcf445": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11435,15 +11434,6 @@
   }
  ],
  "seen": [
-  "8abf59fbc3b165a4",
-  "3168298e7ae3a5e3",
-  "d4412f75b770cff2",
-  "120bb36260ef8889",
-  "85c23408a20101ce",
-  "25539d69ca230d66",
-  "218d5cea2322dbef",
-  "541c29fa6a1d7ab4",
-  "7ba8347621bd7b36",
   "07cabeab250a7129",
   "a859039ecc4a0768",
   "be41aaaede9e50e8",
@@ -15434,6 +15424,15 @@
   "88af4ce4c96b2888",
   "b8fc91df92329926",
   "b000a712a8e6177f",
-  "6eafeae10c1e638b"
+  "6eafeae10c1e638b",
+  "b7e0727d5e10edf4",
+  "9f6db41e3d2469cd",
+  "91cfe2f302280fb5",
+  "57575ba746dc9c50",
+  "02b89bff33e41576",
+  "f3426e1abfbcf445",
+  "160bbf609c5433e9",
+  "da33c807c85d7de7",
+  "e9c03463000156af"
  ]
 }
