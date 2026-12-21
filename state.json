@@ -139,45 +139,19 @@
    "ts": "2026-12-21T19:15:53.609978+00:00",
    "verdict": "positive",
    "why": "Markets care because crude oil prices directly influence inflation, manufacturing costs, and the country's import bill."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wM1FqZWtaZzMtNXN3X3RORVFGclNFOWlIcFE2c1RjWE9OTzd4ZUJHNDQyOEZsbE1XUUY0Z2lHNVI0X2tVeVBseUxfMnlsRUNseGFlRWZ1OW56a09SUTRtQVJ0T1BGWHdGNjBkRVVtMHVyZHV4VlIwWmFqWQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Inspenet)",
+   "title": "Oil prices have increased due to ongoing tensions in the Middle East.",
+   "ts": "2026-12-21T19:31:12.009589+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase import costs and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "77289f243bb9cf43",
-   "impact": 6,
-   "line": "The Reserve Bank of India Governor said interest rate cuts are not being considered for now.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0NIMHFudDR1aHNJV3M1YzczcFZZT193VlJuT1Zhai1OQ01ieHhPaWJ3S0RueV9NVVZHNHZ1N21nN29CcjZrcE5lX3UyU3NWY2V2VmpLNG16WkpDbFh3cGRmRzFKbzJzZjRfbDhFYmRqcHZsQURneXNXcklRa0kyeWRRalo4ZkJIRjIyZi1IeXg4THZUbFJabUtjZW94SWxBRTBjOU9xc1diS01fQTdKWFljWWXSAboBQVVfeXFMTmxaNDM1SzM0NmpSZk9uVTdIN3VITkx3d3loQ0pOcUdDeGdXRjR1U1VqX3VFZlY1YWNZMHJ3UkgyamR6TXhGSEExREcwdlRBUExuSzdZZnc0NVNFNUpUNWpvemdrN29BT0JhZDBBU1k3dDg1RmJuZ2ZSbHpNSllvbGEzMWZpaWY5bGN4Q05tay0yZW1aM3lNYzVUVVA4R2lfM2dnbUhWYkZ5LWF2Y1B0a1pMaFR1RUFnWFRB?oc=5",
-   "norm": "monetary policy rate cut off table for now says rbi guv",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Home buyers will not get cheaper home loan interest rates for now.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Vehicle purchases often rely on loans, which will stay relatively costly.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Lending margins remain intact, but overall credit demand may not get a rate-cut boost.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Mathrubhumi English"
-   ],
-   "title": "Monetary policy rate cut off table for now, says RBI Guv - Mathrubhumi English",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T13:29:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10559,7 +10533,9 @@
    "sentiment": 0,
    "sources": [
     "TradingView",
-    "Reuters"
+    "Reuters",
+    "Business Recorder",
+    "Forbes Middle East"
    ],
    "title": "Saudi crude oil exports hit eight-month high in October, data shows - TradingView",
    "topic": "Crude oil supply",
@@ -10758,6 +10734,32 @@
    "ts": "2026-12-21T17:22:52+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0e8fca13de04989c",
+   "impact": 5,
+   "line": "Oil prices have increased due to ongoing tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wM1FqZWtaZzMtNXN3X3RORVFGclNFOWlIcFE2c1RjWE9OTzd4ZUJHNDQyOEZsbE1XUUY0Z2lHNVI0X2tVeVBseUxfMnlsRUNseGFlRWZ1OW56a09SUTRtQVJ0T1BGWHdGNjBkRVVtMHVyZHV4VlIwWmFqWQ?oc=5",
+   "norm": "oil prices rise amid tensions in the middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Inspenet"
+   ],
+   "title": "Oil prices rise amid tensions in the Middle East - Inspenet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T15:29:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10770,7 +10772,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0e8fca13de04989c": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10780,7 +10781,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "68c1e5b711708c16": 1,
-  "6d58d39f10b0f52a": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10791,6 +10791,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
+  "dc97a0f7c80fd2d3": 1,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11443,16 +11444,6 @@
   }
  ],
  "seen": [
-  "4fb6b94b1e4226c3",
-  "b3455af0dc98f4cc",
-  "c1c13c85c70c48dc",
-  "eb839bd1544a4920",
-  "dd975726e7fb0167",
-  "8b7d96a3be405960",
-  "a5041ff86fb86181",
-  "d76440c0171e43de",
-  "5379ad51f3f1a70c",
-  "27def3be568247ec",
   "fa9323d2a0727708",
   "384a6d62a29b89e0",
   "c80968e361a50567",
@@ -15442,6 +15433,16 @@
   "212ef499ab3249da",
   "0bc5f142609a3c04",
   "0f2b60ee6f68b072",
-  "f989c3338fb93f09"
+  "f989c3338fb93f09",
+  "1464848dd1d53469",
+  "74d213a44b1e0b08",
+  "24ccdcf86ce6a809",
+  "d0a5a938c7ef5a0b",
+  "fbb9b47961c9b086",
+  "d75852094786654a",
+  "6d58d39f10b0f52a",
+  "0e8fca13de04989c",
+  "e9c882c7e82ad4a1",
+  "963c337da4757bf4"
  ]
 }
