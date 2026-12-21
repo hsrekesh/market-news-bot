@@ -159,93 +159,39 @@
    "ts": "2026-12-21T01:01:20.603112+00:00",
    "verdict": "negative",
    "why": "Markets care because India is heavily dependent on imported oil, and higher global crude prices increase import bills and stoke domestic inflation."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNm5TdFJFSTJUcGFlVUY4a0Y1aEZkaVBiamJHSF9qOHZNMDBYVHk1LUUtRXYzX01RQVhieFgxT1NFakZzRDEzUkJIaXRDNU9ud0VZRUdOTGkzSmJuX2tneFBvZFJObDRmYWI4TDhyX0lGNUdQX0lhazlLR3RaUVNXblFQVVMxd3gxMkVocXZUQkc2S0N3NVZhT0dDUkhqU1NvaXhJNmxxYmI4S3dGcjhHaDY2cGZFQzVNTjVrNWRETUVoTndoLTlCZWlleFJHZWNLVkRtMVBIdEVFSzNld0hNQWlXanA2T25jeEFrNjJMekM1RDYyaC1MTWl30gH_AUFVX3lxTE9mNzZ1TTQ3Q2dVVng1NXRhV0hkVnVPcHAyczJwZVlrSzhSU05DYXhxSEZvWGtSSi1EUGpwMkluMXRCUmZucTRjdHJpSnlYa3VVdEhDOUxlNmFRNnpzVU9hS0R3MmhhZUlTUV9TUWl2Szlyc3piUkF2aWhHTXZSM2sxNUNjVzM3cFozS0pITHFiX1BCd1BNTGRnYWxmQWotUWR0NlhNSERsRllMajJNOG1TVG82d0ZVcVh4WXYxdWh6b24wRFBFcGpZV3lPa3Z4WVY5UHRwSXc2OURVWkZhUWFEXzY3VlVDN0dQZzhreG9TRXp5dFhtNDdmckdvbkcxOA?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Crude oil prices have surged to $91 per barrel due to intensified attacks on tankers and Saudi targets.",
+   "ts": "2026-12-21T01:15:47.411123+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import costs, fuels inflation, and hurts corporate profit margins in net-importing countries like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU2tiZ3g2N0NZTU5rTWxQNHNFR3pxWkJMc3A4QWE5UnpoVGhDLVFYdEVRUmVaQ2hvSlhvNVdyaWw5SEtCQ255eTRmSUVtVUF1SjU2TQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (bloomingbit)",
+   "title": "Brent crude oil nears $91 per barrel as attacks escalate on Middle East shipping and Saudi ports.",
+   "ts": "2026-12-21T01:15:47.411123+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its crude oil, and higher global prices increase the country's import bill and stoke inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95QWwxSlM1S1JsRUpSU2JFWTczRFRJbEZ5T21aYXpqOElnU3NkdWdXY3JhVmh3Xy1kZTIyNVlOM3kwMHlKSUU4UDg2dVVNS2RTMklhQkkxNDZiT2lwQTZv?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Global oil prices rose after reported tanker attacks involving Iran.",
+   "ts": "2026-12-21T01:15:47.411123+00:00",
+   "verdict": "negative",
+   "why": "Markets care because disruptions to oil shipping routes can quickly push up global energy costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c2988ba5a44f2152",
-   "impact": 4,
-   "line": "Crude oil prices rose sharply while Accenture shares dropped following its first-quarter results.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVlDbnhYLUNTaEdDdVB5WmxmUkxwNy1mQVlrelpjaC0yX1h3bzZtY2dreFo3XzlSeEE3N21MZ2FQenJmLUN6clowdGpKalZZd0FtbWRrTkpzQ29uNHVXMjFQUldwR0V3REpZQk9PWWI0RF9tT1ctMk1mNUhuWkNDYTRCTTUybmpHUnRWS08xak9kZ0hja3VNRzNUSWVUOVBMdlFma3lVcGREeFRaU2xUZEFQbVROSHhVY2hlREM2Sk1wVUk?oc=5",
-   "norm": "crude oil rises sharply accenture shares fall after q1 results",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose sharply.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Accenture shares fell after Q1 results.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Benzinga"
-   ],
-   "title": "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results - Benzinga",
-   "topic": "Crude oil rise",
-   "ts": "2026-12-17T18:13:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "9b3ceaff47808d42",
-   "impact": 4,
-   "line": "The RBI governor met with small business leaders and top bank officials to discuss easier loans.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRVkyNEYwMllBR0lscXFVMlVzU0pPLVoyNVVoSENEQUZDTXZLUXZmYnVuMHU3YnowRkl0Nno0alFiUHhLM0E4cTEzbjNfSzRqTVRWaTRBc1hBYVphZ1MwNWlnOGxhakZtVnpoTDNjTktKejA5RXhvQ1lTd2IybERURi1hRWMwVkU4NjhMS04zeC13SXZpWEUyOW5jVTROUklMZUNWUDFGUWk1UdIBrwFBVV95cUxNSk5GekVOMkZhMHB0cHBsYk45R1BKZzBzWDNoUm9wUnE2ZHFXb0FLRjlqWDRjVTkxMHpiRDZXUUtHMHVkMG1JR1BHcW94RzByOFBacHNqd05ubFJ1SzZrYWcxOGh4eEQ5NVV3WVA4RjVLX25KNVI1czl6b3FlNVFZSVZua3l6aHhZekstcWd5M3N0MGtKWDkwZWxXX3pnSjZGOVJxSGZIQkEyMlJDcVNZ?oc=5",
-   "norm": "rbi governor meets msmes top bank officials on credit access",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Potential increase in business lending opportunities.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "MillenniumPost",
-    "The Economic Times"
-   ],
-   "title": "RBI governor meets MSMEs, top bank officials on credit access - MillenniumPost",
-   "topic": "MSME credit access",
-   "ts": "2026-12-17T18:22:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ebc3d521ce5923c3",
-   "impact": 7,
-   "line": "Oil prices extended their rally following attacks near the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5",
-   "norm": "west of suez brent lsgo cracks extend rally on hormuz attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices and refining margins boost energy sector metrics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T18:24:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10623,7 +10569,8 @@
    "sentiment": 1,
    "sources": [
     "marketscreener.com",
-    "TradingView"
+    "TradingView",
+    "KLSE Screener"
    ],
    "title": "Gold rises as markets await US inflation data for Fed rate clues - marketscreener.com",
    "topic": "Gold price rise",
@@ -10682,15 +10629,103 @@
    "ts": "2026-12-21T00:51:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a81fbcd1ca34c567",
+   "impact": 8,
+   "line": "Crude oil prices have surged to $91 per barrel due to intensified attacks on tankers and Saudi targets.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNm5TdFJFSTJUcGFlVUY4a0Y1aEZkaVBiamJHSF9qOHZNMDBYVHk1LUUtRXYzX01RQVhieFgxT1NFakZzRDEzUkJIaXRDNU9ud0VZRUdOTGkzSmJuX2tneFBvZFJObDRmYWI4TDhyX0lGNUdQX0lhazlLR3RaUVNXblFQVVMxd3gxMkVocXZUQkc2S0N3NVZhT0dDUkhqU1NvaXhJNmxxYmI4S3dGcjhHaDY2cGZFQzVNTjVrNWRETUVoTndoLTlCZWlleFJHZWNLVkRtMVBIdEVFSzNld0hNQWlXanA2T25jeEFrNjJMekM1RDYyaC1MTWl30gH_AUFVX3lxTE9mNzZ1TTQ3Q2dVVng1NXRhV0hkVnVPcHAyczJwZVlrSzhSU05DYXhxSEZvWGtSSi1EUGpwMkluMXRCUmZucTRjdHJpSnlYa3VVdEhDOUxlNmFRNnpzVU9hS0R3MmhhZUlTUV9TUWl2Szlyc3piUkF2aWhHTXZSM2sxNUNjVzM3cFozS0pITHFiX1BCd1BNTGRnYWxmQWotUWR0NlhNSERsRllMajJNOG1TVG82d0ZVcVh4WXYxdWh6b24wRFBFcGpZV3lPa3Z4WVY5UHRwSXc2OURVWkZhUWFEXzY3VlVDN0dQZzhreG9TRXp5dFhtNDdmckdvbkcxOA?oc=5",
+   "norm": "brent rises to 91 oil surges as iran steps up tanker attacks houthis strike saudi targets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher transport and packaging costs squeeze company profit margins.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets - CNBC TV18",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T01:08:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "63ff889f07eac495",
+   "impact": 7,
+   "line": "Brent crude oil nears $91 per barrel as attacks escalate on Middle East shipping and Saudi ports.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU2tiZ3g2N0NZTU5rTWxQNHNFR3pxWkJMc3A4QWE5UnpoVGhDLVFYdEVRUmVaQ2hvSlhvNVdyaWw5SEtCQ255eTRmSUVtVUF1SjU2TQ?oc=5",
+   "norm": "brent nears 91 as iran expands middle east ship attacks houthis strike saudi port",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "bloomingbit"
+   ],
+   "title": "Brent Nears $91 as Iran Expands Middle East Ship Attacks, Houthis Strike Saudi Port - bloomingbit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T01:05:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a9857365f6aeffde",
+   "impact": 5,
+   "line": "Global oil prices rose after reported tanker attacks involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95QWwxSlM1S1JsRUpSU2JFWTczRFRJbEZ5T21aYXpqOElnU3NkdWdXY3JhVmh3Xy1kZTIyNVlOM3kwMHlKSUU4UDg2dVVNS2RTMklhQkkxNDZiT2lwQTZv?oc=5",
+   "norm": "brent rises 0 6 on dec 21 as iran steps up tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T00:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-20",
  "last_digest": "2026-12-20T15:11:38.229797+00:00",
@@ -11301,29 +11336,6 @@
   }
  ],
  "seen": [
-  "4ac84ce14dc5257f",
-  "351d122cb764d3cf",
-  "dc11326b5bcacb16",
-  "765aac7669a558ab",
-  "f92fe6f160a54866",
-  "99ff168082a6aba1",
-  "66080ee1e4117bb5",
-  "c4bdc8d088daef33",
-  "dc385a091b2a58fc",
-  "f1d1359f63a99b57",
-  "363801dec7df9502",
-  "dfd793e4e641c061",
-  "e26ec6f84d0173f5",
-  "ca2ffd2fcd3953be",
-  "569e33c1fe1ca844",
-  "61d8b14f6978bd50",
-  "9f4e5a4c4972d35c",
-  "94d7d6c098a41122",
-  "9c69812cb2bc2936",
-  "9917a799523ca77e",
-  "e1572dc6a4d48488",
-  "1afeef3876f3e420",
-  "a262ab0dab96d2b0",
   "1b430e39f52cbf42",
   "db67fbcef2749c64",
   "8b53ca7b834018fc",
@@ -15300,6 +15312,29 @@
   "b235ef271ed73256",
   "a3c1fa801566c2a0",
   "d566db1d3a9b0b9f",
-  "fc03ae6e422abb39"
+  "fc03ae6e422abb39",
+  "85e9ef9e6b36e164",
+  "816b808f23c98f06",
+  "02921a9057da2b8c",
+  "7ae1cc62ee870519",
+  "5500da7b4a1208e0",
+  "1d97fef6148ccd9e",
+  "b15c0eac8af2ce90",
+  "83e90eb64c8a4e8d",
+  "a54dd8cf390711fe",
+  "6b6f9e83c0def96a",
+  "72b0c2571904694f",
+  "910ba3a32cd84ddd",
+  "799e95a32de8a8d2",
+  "0eccf647d14dfc7f",
+  "3be2fb78f59be808",
+  "b36daeaea91621b3",
+  "98dfd9b1bd257865",
+  "a81fbcd1ca34c567",
+  "e98b1d652780e1da",
+  "63ff889f07eac495",
+  "a9857365f6aeffde",
+  "46b699dbeb770c11",
+  "6ce6786d70ed703b"
  ]
 }
