@@ -249,66 +249,29 @@
    "ts": "2026-12-21T23:31:11.677403+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs and inflation risks for energy-dependent economies like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZremF0NnBmcVVUcjdCSW9qcE1haVZXMjhQMlFCQV92NVJFQUxxR1hKRlFFcEx3eDh2WmJQNE9KMlJaUEFXdEExWnEtcDVpcy1EOGJxUmZCcUZpd2lIQUtoazcyRXVQU2lYbjVLVlNONnZvNUR3cnJxN2dTczgxdE9Lcm5vT3NGUlE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Traders discuss whether Brent crude oil prices can hold their gains amid ongoing geopolitical tensions affecting global supplies.",
+   "ts": "2026-12-21T23:45:57.486585+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices influence the cost of importing energy for India, which affects domestic inflation and trade balances. Markets watch oil supply risks closely because they can quickly change fuel and transportation costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTFB3ZG5fci1OUGRrYUFVVGFWMm5XVkVfX01kQ2x1Y0p5T1NIN3FZSkV4Ml8zeXJiUUpDRDFfZzFfWTFrSXMyTWJ5YjdEQkRFb1FXa0pmLV9ud19ELVR5STBuZzU4RVpnVzFoUFRuMDFheVNXM3hj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Inderes)",
+   "title": "OPEC is shrinking amid the shadow of war.",
+   "ts": "2026-12-21T23:45:57.486585+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about OPEC because any changes in the group can influence global crude oil supplies and prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6f1709564fe3b6f5",
-   "impact": 7,
-   "line": "Oil prices surged after reports that Iran struck eight oil transport tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2RiejRhZVBiZ091RkpGaXJUYTZ2TGY0Uk9WWk1FX3p6Z2lvOC1uZkZZSHpKaGRfUHNLRkRRVXY4TjFsQXFsMDI1UERCMVJaRUY0anRSc2ZqRFZkWGVZTlZWZW51Q3NFSlExcWRyTFA1SHVmWFJKcW5hU0ZtUlkwcVAxaHhLZ201NDhLN2RoTUZuY1RTbHRmY202XzVnb015MWNBTUJyd3YwMG94WnM2X2VqZw?oc=5",
-   "norm": "oil prices surge after reports of iranian strikes on 8 tankers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally boost the values associated with energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Prices Surge After Reports of Iranian Strikes on 8 Tankers - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T14:37:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ce0cc503954cb210",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key interest rate by 0.50 percent with a 5-1 majority to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUDhsRXJnTV9SY250OU9mUHlUR1ZUUXVmT3ItT0Vac2VyUHc1UURsME1tSWJUYWl4c0ppUTRUdEh6WTVHd0FMa2FxOEtReEFXQngyUnFzSFFVSE9ibzUwWTVLYWJuU3J5cEVPaS1obEhLTWZ1QzFZSl9YQXlSUlo3cFROV1hCU1VvcVJVWnc4NkRLZlk2SkpYZjUtdDg4c3Bfdk0ySUpobnltMWVocGlHdlIxdE8xcHZlRE5Hekp2WkxGeFNEQ1E40gHMAUFVX3lxTE9LVDlXTUhyc3VIY0tTZWljVlRyX0ZTWHF2ZXp0YjBHb3ctME9SVEFOOUR0Tl9NZC0yX3BtN2RWRlY5Z1gyY19nR1owZWp0RFJwVE05TmI3aTRFbnpzOXFtMnVFZjVIa1lTUGVzNEZxaUNXQjRuQjhCcEdxbG1HampxeUhaX3FvTTFIQldDcVpadFlZem1WanhvX2dmLVc2cEp5T0Q4U0F3YVNQbnRLbXRvRzUtcWVUMEo0aU9TYnQ4RkZkM1M3bEtDRmI1Zw?oc=5",
-   "norm": "rbi s 50 bps repo hike gets 5 1 backing mpc divided on policy stance",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can boost deposit growth but increase loan costs for borrowers.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates typically reduce property buying demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "RBI's 50 bps repo hike gets 5-1 backing; MPC divided on policy stance - bfsi.economictimes.indiatimes.com",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T14:54:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10785,6 +10748,58 @@
    "ts": "2026-12-21T23:20:51+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4329e91268007b69",
+   "impact": 5,
+   "line": "Traders discuss whether Brent crude oil prices can hold their gains amid ongoing geopolitical tensions affecting global supplies.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZremF0NnBmcVVUcjdCSW9qcE1haVZXMjhQMlFCQV92NVJFQUxxR1hKRlFFcEx3eDh2WmJQNE9KMlJaUEFXdEExWnEtcDVpcy1EOGJxUmZCcUZpd2lIQUtoazcyRXVQU2lYbjVLVlNONnZvNUR3cnJxN2dTczgxdE9Lcm5vT3NGUlE?oc=5",
+   "norm": "can brent crude oil maintain gains as geopolitical tensions challenge global oil supply",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil supply tensions directly affect energy companies and fuel pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Can Brent crude oil maintain gains as geopolitical tensions challenge global oil supply? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T23:32:33+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9df04683f2a71f0d",
+   "impact": 5,
+   "line": "OPEC is shrinking amid the shadow of war.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTFB3ZG5fci1OUGRrYUFVVGFWMm5XVkVfX01kQ2x1Y0p5T1NIN3FZSkV4Ml8zeXJiUUpDRDFfZzFfWTFrSXMyTWJ5YjdEQkRFb1FXa0pmLV9ud19ELVR5STBuZzU4RVpnVzFoUFRuMDFheVNXM3hj?oc=5",
+   "norm": "opec shrinks in the shadow of war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "OPEC updates directly relate to oil and energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Inderes"
+   ],
+   "title": "OPEC shrinks in the shadow of war - Inderes",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T18:50:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11467,11 +11482,6 @@
   }
  ],
  "seen": [
-  "fda6447f7dad6085",
-  "e36333def4d8cba9",
-  "ca3d72f8da414f0f",
-  "5b468dd84a3e3543",
-  "16de0fc3d383b9fd",
   "ee82fe6bd4e7157b",
   "1e866d4ecdb005cd",
   "49a83b2db1c228c8",
@@ -15466,6 +15476,11 @@
   "8658f8c80a02709b",
   "9ac2b7274ca8788a",
   "2064d4455f3951c1",
-  "fdea83f9efc7d6ea"
+  "fdea83f9efc7d6ea",
+  "62d2065175d2de69",
+  "564d445161eca752",
+  "4a1dee702c54d089",
+  "4329e91268007b69",
+  "9df04683f2a71f0d"
  ]
 }
