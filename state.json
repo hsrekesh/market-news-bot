@@ -185,37 +185,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "6b35508146ac15ba",
-   "impact": 5,
-   "line": "Global oil prices rose with Brent reaching $90.56 and WTI climbing to $82.05.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamR0ZjJZVTBDR0lYa2VhR1NncDA3Q0VHQWxhWlB0SGxadFJkZ3R1eU96aGNiRXpCNjhJdU03U0ZHQVcxMFVCWDRmSWdreTBXNl9JeFhHS21qdThfMzhpRlFTa3NZWmpBblIxbGdSeW5ET1NFNXZYWjZYbUNIU29FVWxyWmw?oc=5",
-   "norm": "oil prices today brent reaches 90 56 wti climbs to 82 05",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact the energy sector.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce vehicle demand and squeeze margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Arbiterz"
-   ],
-   "title": "Oil Prices Today: Brent Reaches $90.56, WTI Climbs to $82.05 - Arbiterz",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-18T16:01:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "a67833c8e7c9e48d",
    "impact": 6,
    "line": "Crude oil prices face upside targets following eight Iranian tanker strikes.",
@@ -10757,6 +10726,32 @@
    "ts": "2026-12-21T19:39:54+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b000a712a8e6177f",
+   "impact": 4,
+   "line": "The US Federal Reserve has frozen capital requirements for major banks through 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel95azlYQktsV3JzNjZWSHl0ZzhiNTZjUkJHTFNpVmRiNXc2dVR3eVJmUjBGVEkwRVhidE8tM0Q4aGxjTTZmNXQ2bzlCTFFxVHliYzkyd1UwSk9JcjlPTnllZlRRNVM2Um51QXg1UklpSDZ1emxUUEhxVHg5ZVFwRkRXVmx4SjdGUllORUpCekNMc2FTRDJOMFVkRzVNVEtUWGxRNTJlR3A5ZlVIeUZmWnh5bw?oc=5",
+   "norm": "federal reserve freezes capital requirements for major banks through 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Relief from stricter savings rules can help large financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "FF News"
+   ],
+   "title": "Federal Reserve Freezes Capital Requirements for Major Banks Through 2027 - FF News",
+   "topic": "US bank capital",
+   "ts": "2026-12-21T22:08:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10777,7 +10772,6 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "6eafeae10c1e638b": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -10790,6 +10784,7 @@
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
+  "f3426e1abfbcf445": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11440,13 +11435,6 @@
   }
  ],
  "seen": [
-  "4779e9c37e485317",
-  "31b998678d714d18",
-  "2bb1a4721a7d8422",
-  "ac47de4cc2a08110",
-  "5fc6bde316e46b17",
-  "afa29d8f7f57aa80",
-  "ad3092dc5038384c",
   "8abf59fbc3b165a4",
   "3168298e7ae3a5e3",
   "d4412f75b770cff2",
@@ -15439,6 +15427,13 @@
   "a1a7f1ce90456f6d",
   "a0d119f4f1150860",
   "2b5d6dd8e37bca96",
-  "6c14433a7ca4f7ca"
+  "6c14433a7ca4f7ca",
+  "cef017e9a6a4a1cb",
+  "8fc1d45ad8d76b56",
+  "98ed1bbfb17f6e30",
+  "88af4ce4c96b2888",
+  "b8fc91df92329926",
+  "b000a712a8e6177f",
+  "6eafeae10c1e638b"
  ]
 }
