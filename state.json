@@ -129,72 +129,19 @@
    "ts": "2026-12-21T19:01:40.887496+00:00",
    "verdict": "negative",
    "why": "Markets care because a strict US central bank and rising oil prices change where global investors put their money, affecting currencies and commodities."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2NlRWp0b2RYc3Z0RWNpb0lZaXpFQ1kyeE5KTzVaM0F4ZTBiX19hTHdod01jWXA2WHFlLV9QeVBqZkRCLVE2eWFOR0xqZHBkdUtEai1JSlRpRTBuUTVsVVJ2TUZ6SGhvT192WlpIOFV3ZzF6czVXam1FUUMzWUFWMmFoaXJtVTFoWWc5SmozR21PbE9kWUp3S0xGVVVXRW9KZy1lODFqdy1rQ29lR19ibjVDWWpxVVlYeEFTUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (APAC Media)",
+   "title": "Crude oil prices fell due to fears of an oversupply, despite tensions in the Middle East.",
+   "ts": "2026-12-21T19:15:53.609978+00:00",
+   "verdict": "positive",
+   "why": "Markets care because crude oil prices directly influence inflation, manufacturing costs, and the country's import bill."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "aba2e2f8267f252b",
-   "impact": 7,
-   "line": "Reserve Bank of India raised the repo rate by 50 basis points in December.",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdm44SlF3VWNmdldaRXdqdTFUdTBsLV9tYzhaMU55UlB3ZVJ3S0pRaDBmZzBUQUVHR0hUU1N1dnBLNlhZZXNCR2dCZUVvaXAyeHVaanRmNGE3TW9MZ01kRGFrc3gtdzdBRk8yVGdkVGtPY2hTa0Z2bnByMndMb3hHN0lvakZ0amQzSUpHVkxTbEEydDRDTkt6Z3FsNFo0WTdlX2JwUWtZMzRuQlBya0N6ZzZHRkhSdzlpTnd0TnRZSG1ZMGJ2VFV4d1I1T2RNMEJrMjNtUWdRYmM0VHNqUmFGaGwwTkxOdkZlZEdmZ183eGZ1SEFiZkF2QldfQlVRdGtvTVMycER6YW50anRScVFOSl84RFXSAZQCQVVfeXFMT3ZuOEpRd1VjZnZXWkV3anUxVHUwbC1fbWM4WjFOeVJQd2VSd0tKUWgwZmcwVEFFR0dIVFNTdXZwSzZYWWVzQkdnQmVFb2lwMnh1Wmp0ZjRhN01vTGdNZERha3N4LXc3QUZPMlRnZFRrT2NoU2tGdm5wcjJ3TG94RzdJb2pGdGpkM0lKR1ZMU2xBMnQ0Q05LemdxbDRaNFk3ZV9icFFrWTM0bkJQcmtDemc2R0ZIUnc5aU53dE50WUhtWTBidlRVeHdSNU9kTTBCazIzbVFnUWJjNFRzalJhRmhsME5MTnZGZWRHZmdfN3hmdUhBYmZBdkJXX0JVUXRrb01TMnBEemFudGp0UnFRTkpfOERV?oc=5",
-   "norm": "rbis december repo rate hike of 50 bps could reduce need for further sharp rate increases deputy governor poonam gupta",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher repo rates increase borrowing costs for banks but can affect loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans expensive, which can reduce property buying.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "The Tribune",
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "RBIs December repo rate hike of 50 bps could reduce need for further sharp rate increases: Deputy Governor Poonam Gupta - The Tribune",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T13:07:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "938af6127597342f",
-   "impact": 6,
-   "line": "The Reserve Bank of India minutes show no quick interest rate cuts are coming due to high inflation.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWNweDg5MDdhRy12bjAyb3EyQ19QOGg5Qkt6LVJiVW9mZmNOT0ZFVHV6ZmxTODdPRndiSUphbUR6bDlWSFdHWWMzM2ZpZDZxbWZMZmI2ZnNraEFCcTFtOWxNd3B3U0d6OXFvY1UwV2llV2tLRWpjOEh3d3NFZURyaUJobmVOVWdxdGxyc29QUWY1b2RhU1E?oc=5",
-   "norm": "rbi minutes signal no immediate rate cuts amid elevated inflation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "High interest rates affect loan demand and deposit costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs can slow down home sales.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "RBI minutes signal no immediate rate cuts amid elevated inflation - News On AIR",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T13:24:06+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10611,7 +10558,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "TradingView"
+    "TradingView",
+    "Reuters"
    ],
    "title": "Saudi crude oil exports hit eight-month high in October, data shows - TradingView",
    "topic": "Crude oil supply",
@@ -10753,6 +10701,63 @@
    "ts": "2026-12-21T18:40:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0f2b60ee6f68b072",
+   "impact": 3,
+   "line": "Diesel prices dropped because crude oil values fell.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWVOdFA1cldBR1B0emg2Y0FYSGdnUWY5U1lSb09ab2pocmdUdF9BUjAtSFBxMHpUb1NVeWJacGpQRFVXSTVQd2ZuTjRib255UXVKc09VeE56cHgydnRZNy00Yk45emtiRTF0SjJmRldyMkhxVWxuM29DT2tiOVctNXQ1bVREVklsVW8xZC1JX2ZrX2s?oc=5",
+   "norm": "diesel prices respond to falling crude oil values",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil values reduce fuel prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can benefit transport and vehicle usage.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Canadian Cattlemen"
+   ],
+   "title": "Diesel prices respond to falling crude oil values - Canadian Cattlemen",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T17:00:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f989c3338fb93f09",
+   "impact": 5,
+   "line": "Crude oil prices fell due to fears of an oversupply, despite tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2NlRWp0b2RYc3Z0RWNpb0lZaXpFQ1kyeE5KTzVaM0F4ZTBiX19hTHdod01jWXA2WHFlLV9QeVBqZkRCLVE2eWFOR0xqZHBkdUtEai1JSlRpRTBuUTVsVVJ2TUZ6SGhvT192WlpIOFV3ZzF6czVXam1FUUMzWUFWMmFoaXJtVTFoWWc5SmozR21PbE9kWUp3S0xGVVVXRW9KZy1lODFqdy1rQ29lR19ibjVDWWpxVVlYeEFTUQ?oc=5",
+   "norm": "crude oil slips as supply glut fears outweigh middle east tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "APAC Media"
+   ],
+   "title": "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T17:22:52+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10765,6 +10770,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "0e8fca13de04989c": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11437,13 +11443,6 @@
   }
  ],
  "seen": [
-  "a5667141e76b187b",
-  "f1ca48497f8589e4",
-  "26bba263cb0075c5",
-  "63414ab24de3d1f6",
-  "c9da9e91124c53f7",
-  "88f682a31d1e30d5",
-  "735070cb4eaea06d",
   "4fb6b94b1e4226c3",
   "b3455af0dc98f4cc",
   "c1c13c85c70c48dc",
@@ -15436,6 +15435,13 @@
   "4dfb0d489db064ab",
   "95f82ce931d476dc",
   "a1e2fdaf54fbd556",
-  "3cea2a3cb0a4048d"
+  "3cea2a3cb0a4048d",
+  "64fdbf34273ce168",
+  "49872f34604a7e3f",
+  "e84af8d9b024f75f",
+  "212ef499ab3249da",
+  "0bc5f142609a3c04",
+  "0f2b60ee6f68b072",
+  "f989c3338fb93f09"
  ]
 }
