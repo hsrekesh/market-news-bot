@@ -159,68 +159,19 @@
    "ts": "2026-12-21T21:01:29.862428+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive oil increases import costs for the country, which hurts the local currency and puts pressure on company profits, dragging stock prices down."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uQjBqQk1hbVZNRGlwOEE2S1VUQnlJUTd5UVJJQXNHZ1RzUmk3RlZOQ0RnZFktc1hCRTZ5d2tpTGVKQ0RyMUNfVWM4Y1VacklhMnFwTnpydDBON1ZzeE9BM3VmdTU3RnFtaEJmc1kxV3l1RjQ3YUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Crude oil prices went up because of attacks in the Middle East.",
+   "ts": "2026-12-21T21:31:13.576987+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation and put pressure on the country's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2f7797df5507139b",
-   "impact": 5,
-   "line": "Crude oil prices and global tensions drove a rally in the shares of energy company Chevron Corp.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5",
-   "norm": "rising crude oil prices and geopolitical uncertainty fuel rally in chevron corp cvx",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Rising crude oil prices support energy sector companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) - Yahoo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T14:06:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9bf0c1213af4e90f",
-   "impact": 6,
-   "line": "The Reserve Bank of India says inflation has not peaked yet and may only slow down by early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVFnNDlILUZqdUJDZVpLTzFTb3JVUWdjY09pQWZrMHcwbkI5eE5BOFhqTjBzd0ZFdnhuc2tmTk1fbWFPNEN2aFRma0FRNURmZTlIRVVYa1JHY0lRZ3g4V3hTSThHWjZVb1J3MUxQLUdzeVBKTjRFVzZJWU82X0NmSnJNbEhQNFhOQ2VqSTB3TG9uQmFlWFVBU1BQYXFaR1BhSll5dkdZMXdCMHFSMEYtYkcwUF9jZ0NNcUFz?oc=5",
-   "norm": "rbi mpc minutes inflation yet to peak may moderate only from january february 2027 says poonam gupta moneycontrol com",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher inflation and delayed rate cuts could keep borrowing costs elevated, affecting credit growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Persistent inflation strains household budgets, reducing spending on consumer goods.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "LinkedIn",
-    "Moneycontrol.com",
-    "TradingView"
-   ],
-   "title": "RBI MPC minutes: Inflation yet to peak, may moderate only from January-February 2027, says Poonam Gupta- Moneycontrol.com - LinkedIn",
-   "topic": "RBI inflation outlook",
-   "ts": "2026-12-18T14:06:51+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10400,7 +10351,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Nasdaq"
+    "Nasdaq",
+    "Barchart.com"
    ],
    "title": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Nasdaq",
    "topic": "Crude oil supply",
@@ -10752,6 +10704,58 @@
    "ts": "2026-12-21T15:16:10+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "86b482b5c4f5766e",
+   "impact": 6,
+   "line": "Crude oil prices went up because of attacks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uQjBqQk1hbVZNRGlwOEE2S1VUQnlJUTd5UVJJQXNHZ1RzUmk3RlZOQ0RnZFktc1hCRTZ5d2tpTGVKQ0RyMUNfVWM4Y1VacklhMnFwTnpydDBON1ZzeE9BM3VmdTU3RnFtaEJmc1kxV3l1RjQ3YUE?oc=5",
+   "norm": "crude oil rebounds as escalating middle east attacks revive supply concerns wti in the 81 range gold extends decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for energy and oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Crude Oil Rebounds as Escalating Middle East Attacks Revive Supply Concerns; WTI in the $81 Range, Gold Extends Decline - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T20:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7920206cbe91e92b",
+   "impact": 3,
+   "line": "Silver prices dropped slightly because of changes in interest rate policies by the US Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXY5Sm9ZQjlReE51OXR6T3hyN0xIYjVvZmUxdERjM1ZNQUpILU5yNWpJZ3pDODJBdHZZczNWVWRWQjFIa1dPNF9idFpRcE1MMHVOVElPYXExTC0xLTBfYzJEcVZDbGViS3NSMERHd2syTWxnb0w1RUIzazNHSXRRWmhoZHR4U3hzQWN6Uk83V3JRQQ?oc=5",
+   "norm": "silver edges lower amid federal reserve policy tightening and shifting interest rate outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global silver prices edged lower due to shifting US interest rate policies.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook - Traders Union",
+   "topic": "Silver price movement",
+   "ts": "2026-12-21T21:07:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10775,12 +10779,12 @@
   "68c1e5b711708c16": 3,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7920206cbe91e92b": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
+  "ba5d91bb38dc1e07": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
@@ -11436,14 +11440,6 @@
   }
  ],
  "seen": [
-  "a1556d4d555ed09f",
-  "cbfaa2e1a1e960a2",
-  "27360c6da85a9e77",
-  "e7e2e9efac8a5bbe",
-  "87c9e8b442d40175",
-  "4c73806d354981e0",
-  "b89fbafd6deed1a3",
-  "41ba35df58711c31",
   "cb9a180b6a2597bc",
   "61a8e59eed29c1e6",
   "67e0e3faed9c1433",
@@ -15435,6 +15431,14 @@
   "acbccbf233736e60",
   "0776e48406657fbd",
   "765375473dcd5700",
-  "e58ca7b5f625921d"
+  "e58ca7b5f625921d",
+  "839402b378644ffd",
+  "01c8dbc1df655dbf",
+  "46bbffa28a5a93f3",
+  "1ccf6f2a69a89d81",
+  "f098efc675f736fc",
+  "5e4c66dc6e383955",
+  "86b482b5c4f5766e",
+  "7920206cbe91e92b"
  ]
 }
