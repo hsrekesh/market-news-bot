@@ -99,55 +99,19 @@
    "ts": "2026-12-21T03:45:49.946410+00:00",
    "verdict": "positive",
    "why": "Markets care about interest rate changes because they influence global borrowing costs, currency values, and investment flows."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWlJpMGVMM1FxblFfNHQyZjVuYW1YNzZ0RmZidHJqR1B1TmY2ZWgtb29ZUGlIeV8tUDd3X2Y5MTVMTXE1dzlwNUJ4QTFjUjJGVWhaVXdNRFRwa0VTLWNwYWFWeVBFTHpxRDQ2ZkVLZTNlaFdIcS1XUHNlc0JMMlZkNmRpUHMtOUVCU1cxWVNfd3QxT293cHI0UncyQkpkZ3VHbGx3STY1MEQ2UkFNRFFXVWFzVlhNUUFRaHdXRlFYbXNoUUs0ZG8zb2pqYjNMbXBDcllXRU9YMkNiWm82QjJsa2JIeE5CVzdFY3U4T2h3enV5ZDU3NWfSAfsBQVVfeXFMTzlGVHFMTURCVkV0cS1xVDhKMl9qNTFkYUJLTVd2RXRaTmo3QUg5RUpHN0NPLXhzR2FUR2lISzlrMUhUZWxOUDM0U2pfc2hsbWMyR1duaGNXYll6RzBOeXpXS0RUMUlLRW9sd2hsc3VTOEgzc2NfREd3c0RjdlZOMnZ0V1ZyUTNDQVR6ajlLOE5mbHQwXy1WMkp2eXQ5OHJick1kMzV0cklBYVhXbXg1LXBiV19YS3B3Y3lNNkNEOGx6TDU2RkVBLWdlYjVxZ1NsOVpma08zYWhILWhFV003Y2dJSEtQN0w3c3pkMDhGcW1wV2ROSGFMQVo4VjQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Indian stock markets fell as crude oil prices crossed $90 per barrel.",
+   "ts": "2026-12-21T04:15:49.765999+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase the cost of imported fuel for India, which can push up inflation and hurt company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "e91e7271edb00bd8",
-   "impact": 4,
-   "line": "The Chief Economic Advisor explained why a small one percent tariff advantage in a US trade deal matters for India.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzlXSUZxYVVaT3VGamMwbnZOTWtkcUlkeHgwN3Qwa1NqTC1teG95enBYOXZMRDNydXpkTmYyV0drTU1OM29XTG1EMzVlYTN0dlE1eW16Ukc5ckU3eTV1eFhrYnEySTZkY2c5SVRoQWlJWU41YmxJWjFSY1NqY0c1MV9peU93NkJFdmdRdXlLZGtmQjUzOTFTTUllYlZQXzg4SWU4b1RpVlVVVGlOUkdtU2pSemhqMzF1QmxCLVVkQ21SZUJXYWVOUDNRNkQzZ0NWZExXNk42aGFfWUNhdDd5T0NhUzJMVkxaV1pfaEFDTUNNYWx40gH0AUFVX3lxTE1DOVdJRnFhVVpPdUZqYzBudk5Na2RxSWR4eDA3dDBrU2pMLW14b3l6cFg5dkxEM3J1emROZjJXR2tNTU4zb1dMbUQzNWVhM3R2UTV5bXpSRzlyRTd5NXV4WGticTJJNmRjZzlJVGhBaUlZTjVibElaMVJjU2pjRzUxX2l5T3c2QkV2Z1F1eUtka2ZCNTM5MVNNSWViVlBfODhJZThvVGlWVVVUaU5SR21TalJ6aGozMXVCbEItVWRDbVJlQldhZU5QM1E2RDNnQ1ZkTFc2TjZoYV9ZQ2F0N3lPQ2FTMkxWTFpXWl9oQUNNQ01hbHg?oc=5",
-   "norm": "india at 17 bangladesh at 18 cea explains why even a 1 tariff advantage in us deal matters",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "India at 17%, Bangladesh at 18%: CEA explains why even a 1% tariff advantage in US deal matters - Business Today",
-   "topic": "US trade tariffs",
-   "ts": "2026-12-17T16:24:58+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c56639fa71763abe",
-   "impact": 5,
-   "line": "Financial firm Natixis predicts Brent crude oil will average $85 in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNzlQcWJ5Q09wSlJOd0ZBU1ViRWstRk9rTTVnT2dJTEZJeEFtVWtWekdkMFFOR2FlTi15dlJvbU5jdWpBZTZpR3pMcUdnVE1RS1pjNTBOZnZqTl9kUEhYaWpmMS1XSUJySWQzT3BXQW0wamlMTW91TC0xTllRMzVLNnpXY01saF96ZDFyQ1dlYVlsMS0yajVBYlhISTlOdUxRTGxRT0w5MDRjS2ZpZEFQSTRkU3BFRG5XYXlmRVgyV2RSMnMzVXJGUTdqUTRNdVNSQWc?oc=5",
-   "norm": "wti and brent crude oil price forecast natixis sees 85 brent average in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price forecasts impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Exchange Rates UK"
-   ],
-   "title": "WTI And Brent Crude Oil Price Forecast: Natixis Sees $85 Brent Average In 2027 - Exchange Rates UK",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-17T22:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10654,6 +10618,52 @@
    "ts": "2026-12-20T23:05:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bf2ad70cf8787f21",
+   "impact": 7,
+   "line": "Indian stock markets fell as crude oil prices crossed $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWlJpMGVMM1FxblFfNHQyZjVuYW1YNzZ0RmZidHJqR1B1TmY2ZWgtb29ZUGlIeV8tUDd3X2Y5MTVMTXE1dzlwNUJ4QTFjUjJGVWhaVXdNRFRwa0VTLWNwYWFWeVBFTHpxRDQ2ZkVLZTNlaFdIcS1XUHNlc0JMMlZkNmRpUHMtOUVCU1cxWVNfd3QxT293cHI0UncyQkpkZ3VHbGx3STY1MEQ2UkFNRFFXVWFzVlhNUUFRaHdXRlFYbXNoUUs0ZG8zb2pqYjNMbXBDcllXRU9YMkNiWm82QjJsa2JIeE5CVzdFY3U4T2h3enV5ZDU3NWfSAfsBQVVfeXFMTzlGVHFMTURCVkV0cS1xVDhKMl9qNTFkYUJLTVd2RXRaTmo3QUg5RUpHN0NPLXhzR2FUR2lISzlrMUhUZWxOUDM0U2pfc2hsbWMyR1duaGNXYll6RzBOeXpXS0RUMUlLRW9sd2hsc3VTOEgzc2NfREd3c0RjdlZOMnZ0V1ZyUTNDQVR6ajlLOE5mbHQwXy1WMkp2eXQ5OHJick1kMzV0cklBYVhXbXg1LXBiV19YS3B3Y3lNNkNEOGx6TDU2RkVBLWdlYjVxZ1NsOVpma08zYWhILWhFV003Y2dJSEtQN0w3c3pkMDhGcW1wV2ROSGFMQVo4VjQ?oc=5",
+   "norm": "sensex falls over 300 points nifty below 25 600 as oil jumps back above 90 what lies ahead",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Sensex falls over 300 points, Nifty below 25,600 as oil jumps back above $90. What lies ahead? - The Economic Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T04:05:13+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "84299e4239e25078",
+   "impact": 3,
+   "line": "Hopes of tax relief from the US are lifting India's gemstone export sector.",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdXpQM3Z5ZUpDSlktamp1aDBrdFdaTE52aFlRT3BPTlZuekVJbUNlaDdaaVRYY24taUd5SlJsSlgwUFpJc1V6aVZlbF9Jc1lFV3d5dEFWTnk5cEp4YlVQeVhqRzh3Q1RLWmVCWGtpMVpucnNXWUpLMnNyUnF2TTlyRUpUMGlEVFB2RW8yZDBTRGxzOHQtaW9aczdEQmNHdVUtcGV2UXU2R0IzMjVWMG5yTHVXRkwxLVViTjdtX1hxZW55elZLaEh2US1pelhBMFhpWDhJYW9ldHVicFFDZDZwR1FsZ3dQY0I4bExacDllZ0R4MnlLbWR4Yzd3M0k1ajJqbl9UUTQ5NjNpVTZsWlRXaWEwMDJUZ9IBmwJBVV95cUxOUTFsU1JtVUFTbDUtc2VKTEJGN3VDSnBPSnUzTzFTMXJ0bWk4Ulo1RWNudUdFcVhjM0N2ZDhkeUZSMTcycHVXUjJ6Z1ZjSjZFb1N0UmxmTV9SRmZ1c2drTFg5aTNYM2VDMEwwN05VZE1aQVVFd2syTWxuVGhWRllVbkFpS0tuMmhhNWFRYVJLQU1uSG9lTkNtdTQ0cklGUF83bDlnMDk5Sll6dmdHWGxfSkNjVjEtQ3VYWlJUUFM3S0k5Q3lWWE9wNEtXUHZ6aG41S2tRMm1kQ2hEajJIakZPaDEyTFhaNnBQOTZhX3ZBRlR5YzBLZjhiNFZzalQ0a3Y2N0NQZ2ZvSkVpUmNUdDFQNFNOaUpZRnBpdmpv?oc=5",
+   "norm": "jaipur s centuries old jewellery legacy shines globally as hopes of us tariff relief lift india s gemstone export sector",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Jaipur’s centuries-old jewellery legacy shines globally as hopes of US tariff relief lift India’s gemstone export sector - Livemint",
+   "topic": "Gemstone export relief",
+   "ts": "2026-12-21T04:05:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11283,22 +11293,6 @@
   }
  ],
  "seen": [
-  "9e1af83883de108f",
-  "4eb84250caa4c779",
-  "cf3f64c4a41a4ee6",
-  "c2b59e86e8ff9c52",
-  "9f733ef5573a7f14",
-  "e438f6449df0189a",
-  "47c8595591709dc7",
-  "ca05986d24cdbd91",
-  "166bb85628761c5e",
-  "aa5f01fb2ef0d89d",
-  "a4cce334d464c5a1",
-  "4e52ace1d1e55761",
-  "44ad335a1d3f9359",
-  "3eb2368c00c4d50e",
-  "116c44c4ede9a39f",
-  "88ba9f505e090d38",
   "f031a4e547b00123",
   "4b51444b51421e6a",
   "982de3c486e5474b",
@@ -15282,6 +15276,22 @@
   "8252b9c91f069a57",
   "7b134633c89fc489",
   "2076bbdb364c1099",
-  "d262f81ff9721465"
+  "d262f81ff9721465",
+  "05b0b6dfe5b7b3de",
+  "3ba94ce19230c562",
+  "a3bc71e2749ba654",
+  "6cd0b2602759377f",
+  "d1161de4090f4390",
+  "f7ee8e0d50bf4d44",
+  "b9c8b6913081e125",
+  "4ddfb9cf4bed6746",
+  "ffa6afbd072b7366",
+  "79a0416d5d8248e6",
+  "d5ca72b9c00e962a",
+  "9fff18e22a181e82",
+  "ca8dc25be66f9b6e",
+  "bf2ad70cf8787f21",
+  "4152dde7b9357a92",
+  "84299e4239e25078"
  ]
 }
