@@ -79,112 +79,29 @@
    "ts": "2026-12-21T17:15:54.287635+00:00",
    "verdict": "negative",
    "why": "Markets care because a drop in emergency oil reserves can signal tight future supplies and potentially higher energy costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnlIRGpvTk0zdVMyNDBQUVcyUFFrSmZqTnAxaGloMGJFekIzMFdCUUhKR0c2QUhjTUtaWFVKWlRoSGtENTNCSS1nRkVSMmJrRkFCazczeXRfQU1xODJNUDcxQ0xXNFFDdFZBcnRkV1BQTDJZb0xjT2k4QTF2eGhXNl81TndhcEEzUlEwNXhlUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Attacks on Middle East shipping support crude oil prices.",
+   "ts": "2026-12-21T18:31:10.156173+00:00",
+   "verdict": "negative",
+   "why": "Markets care because disruptions to shipping routes can push up oil prices, affecting overall inflation and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUE5TWElkM0dOdl9CTkpTS09YOVRRZ3N1b1NZc2VVVm10azQzNHFCSWgzVGZmZVJuTWY2MFNGbDJzTWdsRVZfUUN0YzE2QjU1T0M1VWE3dkRWVW1vQ0pkWlZWMl9VTDVuYjdjemQxUFA2SGlVTDJNa2JuNldvZDh4bldlMDZiWFFxY0pfRi0tYkc2UmtONFhnQ3ZBd2ZFaHZ1WjBmSWpPM1BmUEdxWkV0QUptTFUtTlNTeUZYTzdZekh5Y1FqM1dYaUZKanRBZnRlZlE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Saudi Arabia's crude oil exports reached an eight-month high in October.",
+   "ts": "2026-12-21T18:31:10.156173+00:00",
+   "verdict": "mixed",
+   "why": "Global crude oil supply levels directly dictate international energy prices, which heavily influence India's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "acbdadc1166ed065",
-   "impact": 6,
-   "line": "Reserve Bank of India Governor Sanjay Malhotra says interest rate cuts are ruled out for now.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjRJU3IxRGd2eWl6ekpUcnlGdDdyWDJEZnNuUXpVRExkUEFhSWc1U2Rid1N2VVlNM2JUY2RYVF9lQlUzTGJJUThMLTBmUkFJUDRGRlhHSzJ0LXQ4bXJBc2dDWmhWa1F5QmdQZHJ1aU9sZ045NmNsbVUyTVI4Z240bkZTSEtfR2xHRGg1TERpWTdOWnFxaTBtMVRLYVlUX290RHVsNHEzQnNyNk9fT1hKNEJlQ3ZUM0M0TEpSeHFXRTJrRmxVMXEzbDBYSnhSTDB5QlFJWHlWd0szTUVNUzlFb3ljZ1BsQlhhblU5QUxiSmZ2eERGaXUxYjQ2ZTNnMm_SAYQCQVVfeXFMTjBWVkZOY3BTSEtpSGxrekQycnNhd0xFOWpXSFZsLUlZQVFZRmZVaU51WWNveV9FNmJhM1V1N3ZSSUgtMVktcjA4MVRKc0U1ajVBdW1HZkptZmNxZTFRMDE1R05uZEFuRGRic3NIWnk2ejZLQUwwdFU0aFBaN2JlNHlXQnI1eEVRUV9ROF9Bb25HdWJEV3l5LVdsQjhGSEJKQmVpWUZGeEd1djFpUUJPVHN3Y0pST0Zaelo5V2hfaVByY3E3cnk4NWw3eXA2Ymd6Yl9uR0loaTRBVGM0YTVlWEZqak1SMFQ3UVcxb2loTG1GQjVPMjZuclJtMGJ3NFZROVJoci0?oc=5",
-   "norm": "rbi governor sanjay malhotra rules out rate cuts for now says inflation to remain above 4 target",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Interest rates staying higher for longer affects credit demand and cost of funds.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Delay in rate cuts keeps home loan interest rates high, which can slow down property buying.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs can dampen consumer demand for vehicle loans.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "RBI Governor Sanjay Malhotra rules out rate cuts for now, says inflation to remain above 4% target - The Economic Times",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T12:38:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e70cc7cfc31e3a86",
-   "impact": 6,
-   "line": "The Reserve Bank of India has taken interest rate cuts off the table due to inflation concerns.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjJtcW1pTFdxbHJjM0dwUGN3VGdxMm9nVlhTQXRZWm5XNkFRcHNVYmFRUDNsVERvc3M4ZU9KNUg3NnFWYndoT3BJMVVsMkJZRk5iN1RuaXNPeGNKamZpNjdUV05hWlRZdzNuOFlaMXFCcEVvejhtTDFPSEx5RUwxVE1UYTRGNkZxeWRpRkFkOTRvM241U3BqanZFYzFjcjBCWVREU055dTnSAa4BQVVfeXFMUFJ2ZWtHMGhqZ3RBNVdTN2FZMDVncjIyY3A5NkJLdHRkVXIwRk54TF96NlNfQVRrUUFSbVlaekNPUWZMRWJvajJzLWNWT1hfTlpxTVBZUXNWUm5SWE5BRlZnYWM0OFlVNkg5TnRSV1Q1YWFrWTFXX250T1hrMDMyazFFNlNZUEhlaTgyZE82QkdSN1pBQWd3QTBTbXgyWlJxblp1XzRyaUh2bU5fNzlR?oc=5",
-   "norm": "rbi rate cuts off table no preset path amid inflation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher for longer interest rates can slow down credit growth and put pressure on margins.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Delayed rate cuts keep home loan interest rates high, which can slow down property sales.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "RBI: Rate Cuts Off Table, No Preset Path Amid Inflation - Rediff Money",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T12:31:52+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "53f8248f9bd3c3b9",
-   "impact": 8,
-   "line": "The Reserve Bank of India has raised its key lending rate to 6 percent.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOE9tZDNHV1ZOOVFxRVNkY1daYjRGZFlxdU10RWxuR2xJZHBueWVnV1BHYXZkUVczWWY1MVlnTGVmRHVtb1FZdXcycjZXME9WMVZEbjVnQlh0Y3JBTHVEZnBWa0NqNnhGMi1kLWZJaXdzZDZCMlhxeXlNT0NoTGxYVlV3Z2ZveThncFFMQmM2Yw?oc=5",
-   "norm": "rbi committee raises the repo rate to 6",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher rates can improve margins over time but may slow down credit demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier home loans can reduce property sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher vehicle loan costs may dampen vehicle purchases.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "RBI committee raises the repo rate to 6% - Traders Union",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T12:21:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6433,7 +6350,8 @@
     "DD News",
     "Revoi.in",
     "DT Next",
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "MillenniumPost"
    ],
    "title": "Stock markets end largely unchanged amid elevated crude oil prices, selling in bank stocks - Dailyhunt",
    "topic": "market movement crude oil",
@@ -10734,6 +10652,84 @@
    "ts": "2026-12-21T16:53:31+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b73d775cc43d7ce9",
+   "impact": 5,
+   "line": "Attacks on Middle East shipping support crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnlIRGpvTk0zdVMyNDBQUVcyUFFrSmZqTnAxaGloMGJFekIzMFdCUUhKR0c2QUhjTUtaWFVKWlRoSGtENTNCSS1nRkVSMmJrRkFCazczeXRfQU1xODJNUDcxQ0xXNFFDdFZBcnRkV1BQTDJZb0xjT2k4QTF2eGhXNl81TndhcEEzUlEwNXhlUQ?oc=5",
+   "norm": "attacks on middle east shipping underpin crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Supported crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T18:07:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "603ba05602b8e470",
+   "impact": 4,
+   "line": "The Reserve Bank of India's sub-committee reviewed risks to the financial system, focusing on weather and world tensions.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbGFhZlJ4SHdMRkkyV3I4QWxQLVVjWVU4c2drVFU3aG04SDFSWGhiYWpjdS1hSGdLU1B0dHlNamFWaTQxLUdLdWU4S1BRODhoeHFvYmtrUnNreEVTTy1iOGZBRHk5TnFISWtLcDZLMXVlY1ZjU29ZN293ZWdrdURLc1N4aUpscUxGTmpRNm85dWstVGNJaTNMZHRWYm1QNERBOGNHX25oTXJtTWwxMVVXN3cxZGRyT3cxRnZ0QVVteWxWVXBEYWZDZkluV2hFNTh5OTFTWTZTc2pUZUpTUl9IaVl6OTVtQ3k0ckVpZjF3SlB4WkwzMFJxMW5VcHBUQ3lPUGI2UnlSSXlRUdIBjgJBVV95cUxPTTdlcjVRXy0zT0JKV2l0U2pCYTVUd2JfUmNJTXpYSldjQ2I2QVRoRHBKeFQ4U1QxVzY5OF94TFlVbUkzU2ZkandWeVBhemt3V0VZRy05OE4teWkzYUpISG1pR2F5UnFhbk9aeVpSU21mVThKdlg3dUV4T19sY3JicWRzZVhjTGlRS0ZjeVM4azhaSGdvN2F0Rmh0TE0xWE9WN2w3ZWs0X2sycHZ1SEwwQmFiQnVvTVlzOWRmNHpfWklETFhfNDFHS3h1ZHZTbW9MYUNYZ1MzM3lvbGRLMHFOY2JaMGo5SGlqcmhDeWhHclpkTFk4M1ctX0JJWERHdXVmOWU3YkNMQXBTbHRBR2c?oc=5",
+   "norm": "rbi governor led fsdc sub committee reviews financial stability risks stresses monitoring of weather uncertainty geopolitical tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "General financial stability monitoring affects overall banking health.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "RBI Governor-led FSDC Sub-Committee reviews financial stability risks, stresses monitoring of weather uncertainty, geopolitical tensions - The Tribune",
+   "topic": "Financial Stability Risks",
+   "ts": "2026-12-21T14:58:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5e288db3a5932782",
+   "impact": 5,
+   "line": "Saudi Arabia's crude oil exports reached an eight-month high in October.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUE5TWElkM0dOdl9CTkpTS09YOVRRZ3N1b1NZc2VVVm10azQzNHFCSWgzVGZmZVJuTWY2MFNGbDJzTWdsRVZfUUN0YzE2QjU1T0M1VWE3dkRWVW1vQ0pkWlZWMl9VTDVuYjdjemQxUFA2SGlVTDJNa2JuNldvZDh4bldlMDZiWFFxY0pfRi0tYkc2UmtONFhnQ3ZBd2ZFaHZ1WjBmSWpPM1BmUEdxWkV0QUptTFUtTlNTeUZYTzdZekh5Y1FqM1dYaUZKanRBZnRlZlE?oc=5",
+   "norm": "saudi crude oil exports hit eight month high in october data shows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher Saudi crude exports affect global petroleum supply and energy market dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Saudi crude oil exports hit eight-month high in October, data shows - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T15:02:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10752,11 +10748,10 @@
   "3b9908ccf12cb036": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
-  "4789b90c87a7a4c6": 1,
+  "4789b90c87a7a4c6": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "603ba05602b8e470": 3,
   "63121390eab5080e": 1,
   "68c1e5b711708c16": 1,
   "6fc88b75c2f58060": 1,
@@ -10766,7 +10761,6 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b73d775cc43d7ce9": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11423,14 +11417,6 @@
   }
  ],
  "seen": [
-  "2b7cbe1c7df54abc",
-  "7d832e2417d0ab47",
-  "c803e4b5685b59fe",
-  "ba8ccb3229cbfa5e",
-  "8ae2bc3b7f5dc427",
-  "d5c637ed1f40407e",
-  "aab1df70e1bb43dd",
-  "db5ebc9aba810bb8",
   "41e040c60ff607f7",
   "c05693b1567d3948",
   "8c6e7a8921d9a775",
@@ -15422,6 +15408,14 @@
   "654c0e5a7ef6ae77",
   "02b4351352dcf0e9",
   "91156e2319887fb3",
-  "9a7deed36fb8a48b"
+  "9a7deed36fb8a48b",
+  "64d5539c1e33ed35",
+  "3f577cec969be220",
+  "36b15b4624498a25",
+  "b73d775cc43d7ce9",
+  "0846a07f976d86f5",
+  "24b2634d7912e6ad",
+  "603ba05602b8e470",
+  "5e288db3a5932782"
  ]
 }
