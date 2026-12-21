@@ -10769,7 +10769,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "FXStreet"
+    "FXStreet",
+    "www.tmgm.com"
    ],
    "title": "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
    "topic": "US interest rates",
@@ -10805,7 +10806,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T11:31:24.406181+00:00",
@@ -10817,17 +10823,19 @@
   "09f343c4a2cab2e0": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "1fdc560d3a71cd38": 1,
-  "3b9908ccf12cb036": 1,
+  "1fdc560d3a71cd38": 2,
+  "3b9908ccf12cb036": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "69215c08a524a85b": 1,
+  "68c1e5b711708c16": 1,
+  "69215c08a524a85b": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "7f857d8f0cf7beed": 1,
   "8770d6c3026de17f": 1,
   "8f033a5ecfd42c75": 1,
   "9aba62657bac4ddf": 1,
@@ -11476,15 +11484,6 @@
   }
  ],
  "seen": [
-  "a1f5bd8b7b451774",
-  "7affb16e0c772a7e",
-  "a323c780d72c6a44",
-  "a44237c6513c8ef5",
-  "69e1ecccdc9b66d3",
-  "54031b30a0a5a79a",
-  "8783c0624a94f7b9",
-  "fcb623dfc9c2e129",
-  "16a8ccfe902dad8f",
   "3c3a59ec3582b941",
   "0151169bbd4a4fbb",
   "ec1ed6688973e829",
@@ -15475,6 +15474,15 @@
   "3b1376ab4f0416a4",
   "e26bda236ea49cdb",
   "a470a5af754ea87c",
-  "09d72ecc0a51be7d"
+  "09d72ecc0a51be7d",
+  "6daf5bb27b47bee2",
+  "b21ee2c2850677cb",
+  "9304c830ce99b52c",
+  "830df74aab202afc",
+  "2d3e8f787a395919",
+  "da07eda8ab1020d4",
+  "c2a3215a757af5a8",
+  "84d0653bfb870df9",
+  "b29829f9f851ab2f"
  ]
 }
