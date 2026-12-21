@@ -99,61 +99,29 @@
    "ts": "2026-12-21T18:31:10.156173+00:00",
    "verdict": "mixed",
    "why": "Global crude oil supply levels directly dictate international energy prices, which heavily influence India's import costs."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXpzUEptZ21zdTR5SXYyQW5UbUE5Vm9OM2lMcGZmY2VuWklRelZLQ19Ea2lfamtPeXVzZklTeWJfNGxKVjFLekdEeGViLTQ5YkFYblplMmJ4UTlHMzZOak1mVUY3dEQtV19KVjJIeEhBY1VoVi1XcFdTVXlCX3pRX0hZbjJpZExhT2xGRzFVMVVNY3JkV0hZVThlcVVvNFVqRDc4VmFnc0ZoQm1DVjRkTnpIdU1yQ0dLV3U5dHljOE1MZw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Global oil prices rose after strikes in the Strait of Hormuz.",
+   "ts": "2026-12-21T18:45:51.697063+00:00",
+   "verdict": "negative",
+   "why": "Markets worry that Middle East conflict and lower emergency reserves will restrict oil supply and raise costs globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "The Reserve Bank of India is preparing to announce its repo rate decision while global tensions continue.",
+   "ts": "2026-12-21T18:45:51.697063+00:00",
+   "verdict": "mixed",
+   "why": "Changes in the repo rate affect the cost of borrowing money in the economy. Markets care about interest rate decisions because they influence loan costs and business investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d7bf2f12b73c3cff",
-   "impact": 5,
-   "line": "Global oil prices dipped slightly after a two-day rise, but are still heading for weekly gains due to Middle East supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGFnSW9ldDBzZkRIbHlHaFRKbWhTQTV5TEJaRTF3enBLN2dQWFFzenRPeXplZHRwUHlSRnk1UzlLM1lEWHlMeFNCQncyek9uU0RPcXJGUzFpekl0aThscjIwYnJ2OFBSYTl2YXNKNU93N2ZKZkZBYXBkTkFYNDl3T1hWcDZXNkJOdTgyTDRjYlBDbWlUS2tTUGNlZnRtUWdGZmNhczliTHZBTklrd3Nxdm1sZHhUOTRXRnR3cS1rUEVYeDZSWXg5b01qTERjMGhCUDRaRQ?oc=5",
-   "norm": "oil prices pull back after two day rally but remain on track for weekly gains amid middle east supply risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T11:32:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "521f263f594f73bc",
-   "impact": 3,
-   "line": "A forecast update for crude oil was published without specific price details.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWpIVE5hUFRQbnBaQmxpa0hhVnlCZnE3a2l2bTYxWDd6QzdUOGxQMk9FeXdRNmdrM3p1cWktcTNJMmJVTXFuUkN2bU1kM2lRYUMzRVFKaEQzMjh5SGc4dXFtSkJCdjRUWXczOHNoS3dXamxmQjdHZUhBRTViak5RMW9URnVVZmE5YXNSRnhQcV9vdENtZWxpRUFjWVVYdzds?oc=5",
-   "norm": "forecast update for crude oil 18 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil updates generally affect energy companies, though this text lacks specific data.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Forecast update for crude oil -18-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T11:50:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10730,6 +10698,63 @@
    "ts": "2026-12-21T15:02:57+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4789b90c87a7a4c6",
+   "impact": 7,
+   "line": "Global oil prices rose after strikes in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXpzUEptZ21zdTR5SXYyQW5UbUE5Vm9OM2lMcGZmY2VuWklRelZLQ19Ea2lfamtPeXVzZklTeWJfNGxKVjFLekdEeGViLTQ5YkFYblplMmJ4UTlHMzZOak1mVUY3dEQtV19KVjJIeEhBY1VoVi1XcFdTVXlCX3pRX0hZbjJpZExhT2xGRzFVMVVNY3JkV0hZVThlcVVvNFVqRDc4VmFnc0ZoQm1DVjRkTnpIdU1yQ0dLV3U5dHljOE1MZw?oc=5",
+   "norm": "oil price forecast brent tops 90 53 wti 81 74 on hormuz strikes 94 90 and 85 16 in play",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can hurt vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast: Brent Tops $90.53, WTI $81.74 on Hormuz Strikes; $94.90 and $85.16 in Play - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T17:50:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e801deff7c889446",
+   "impact": 5,
+   "line": "The Reserve Bank of India is preparing to announce its repo rate decision while global tensions continue.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5",
+   "norm": "rbi set to announce repo rate decision amid geopolitical tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate decisions directly impact bank lending and borrowing rates.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "DD News"
+   ],
+   "title": "RBI set to announce repo rate decision amid geopolitical tensions - DD News",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-21T15:03:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10748,7 +10773,6 @@
   "3b9908ccf12cb036": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
-  "4789b90c87a7a4c6": 2,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10756,7 +10780,7 @@
   "68c1e5b711708c16": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7f857d8f0cf7beed": 1,
+  "7f857d8f0cf7beed": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11417,13 +11441,6 @@
   }
  ],
  "seen": [
-  "41e040c60ff607f7",
-  "c05693b1567d3948",
-  "8c6e7a8921d9a775",
-  "ab1fab9211557fe8",
-  "b7b304a9edbaee2d",
-  "cecbc4d1e6a3da12",
-  "66aa16bb519a689c",
   "50f027dc6d5c0219",
   "726d8be585603ca5",
   "ebd978d071c379c2",
@@ -15416,6 +15433,13 @@
   "0846a07f976d86f5",
   "24b2634d7912e6ad",
   "603ba05602b8e470",
-  "5e288db3a5932782"
+  "5e288db3a5932782",
+  "5c03a05ac47f5321",
+  "ce6f2f60d5f9a67d",
+  "a666b63c152f517c",
+  "9239dd84a8c0c912",
+  "fc4f9961597612db",
+  "4789b90c87a7a4c6",
+  "e801deff7c889446"
  ]
 }
