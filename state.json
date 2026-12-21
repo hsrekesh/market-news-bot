@@ -29,29 +29,19 @@
    "ts": "2026-12-21T16:01:29.634235+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports most of its oil, and expensive oil hurts corporate profits and pushes up inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNay1uek9kdS1hYV96OC1kX3phWThrMjBmS3BsaUw0ZFo1ejIwOUNRMkNhZS0zSW55SWJMTnZtcFM2R1E3TjhLbnBHZE1hTDNPb2hvalljRzJaZmJVMjFnemdfdGZKa19IcmgwQThvOGplLUhlcTN6NVBSSWRmb29pZDAydFpBOUlkYmtOR25JZUhObGJ3Wmp2THRFT01VUmZaZVlzMDN2QzFGbjdndElGQTNQLVM1NDZ5MEtmcQ?oc=5",
+   "sec": "PSU Banks, Energy",
+   "src": "UNCONFIRMED - single source (The Indian Awaaz)",
+   "title": "Indian stock markets fell as high crude oil prices and foreign investor selling dragged indices down.",
+   "ts": "2026-12-21T16:31:11.630905+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India and stoke inflation fears, while heavy selling by foreign investors reduces liquidity in local stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "86f2dbb7604942f1",
-   "impact": 4,
-   "line": "Unclear retirement rules at the US Federal Reserve might force the New York Fed President to leave a year early.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcFkzbG5EWmQ3X1dua1EtMExGQW9oVXI2SDRyMFVhdktXOUtadElHSVU4YjJrV29kWVgxZlFVTFlObHVIWGpocngwZTdpalR0Zy1RY3YzRnBDcnU0MG1fcnJYdWgtVFZZRURmU3FIVUVZM2k1Z1E?oc=5",
-   "norm": "ambiguity in federal reserve retirement rules could push new york fed president out a year early opening a window for warsh s reforms",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Ambiguity in Federal Reserve Retirement Rules Could Push New York Fed President Out a Year Early, Opening a Window for Warsh's Reforms - BigGo Finance",
-   "topic": "US Federal Reserve leadership",
-   "ts": "2026-12-18T11:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10698,6 +10688,37 @@
    "ts": "2026-12-21T15:09:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6b78ce3277e069ca",
+   "impact": 7,
+   "line": "Indian stock markets fell as high crude oil prices and foreign investor selling dragged indices down.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNay1uek9kdS1hYV96OC1kX3phWThrMjBmS3BsaUw0ZFo1ejIwOUNRMkNhZS0zSW55SWJMTnZtcFM2R1E3TjhLbnBHZE1hTDNPb2hvalljRzJaZmJVMjFnemdfdGZKa19IcmgwQThvOGplLUhlcTN6NVBSSWRmb29pZDAydFpBOUlkYmtOR25JZUhObGJ3Wmp2THRFT01VUmZaZVlzMDN2QzFGbjdndElGQTNQLVM1NDZ5MEtmcQ?oc=5",
+   "norm": "dec 21 sensex falls 377 pts nifty slips below 25 600 as crude oil near 90 weighs on sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "SBI was among the top losers as markets declined.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Elevated crude oil prices create cost pressures.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Indian Awaaz"
+   ],
+   "title": "Dec 21: Sensex Falls 377 Pts, Nifty Slips Below 25,600 as Crude Oil Near $90 Weighs on Sentiment - The Indian Awaaz",
+   "topic": "Stock market decline",
+   "ts": "2026-12-21T16:28:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10715,7 +10736,7 @@
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 2,
   "3b9908ccf12cb036": 2,
-  "3cbac2290f96b4c4": 1,
+  "3cbac2290f96b4c4": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10731,6 +10752,7 @@
   "8f033a5ecfd42c75": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a73241053fd47102": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10740,7 +10762,8 @@
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
-  "f8f66f2935ba8533": 1
+  "f8f66f2935ba8533": 1,
+  "ff0065b2bc5e8b62": 1
  },
  "risk_history": [
   {
@@ -11385,16 +11408,6 @@
   }
  ],
  "seen": [
-  "fb8128d45c6578fc",
-  "336149a6c809ae89",
-  "93ff2f7736a136fc",
-  "840df4942e0af5e6",
-  "6cc6d994b32b4b32",
-  "d9d93b19c60c9d05",
-  "d9112cb88dba3449",
-  "6c4549846519b6c3",
-  "da89f34a41d9656a",
-  "0386955241203b27",
   "a99c24511e9eb8e2",
   "8283b05c57886e68",
   "9effb5ea7f2e0030",
@@ -15384,6 +15397,16 @@
   "e0efa1410fb45512",
   "ae025605d22038b7",
   "b35f084ecac95f7c",
-  "0308138aee06db7a"
+  "0308138aee06db7a",
+  "713b3e2075cc69d0",
+  "9f6883389a77132a",
+  "706602d0c0fc6881",
+  "d6c9ec492cc173f7",
+  "75e09706cd298c9b",
+  "4a59c75f9139d195",
+  "e760f7561171c557",
+  "d57183e36561df3a",
+  "c305ca246332c48c",
+  "6b78ce3277e069ca"
  ]
 }
