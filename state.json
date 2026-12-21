@@ -124,40 +124,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "3dc7ec684f987737",
-   "impact": 5,
-   "line": "Indian stock markets closed higher due to buying in government-owned banks and healthcare shares.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0NMTmxOYzdIbm5uVk5vY3ozY0hEcnpwTm5GQ2dfUmtrNFV0aEt1RWlCOXY3T1BzZjVzZm4wcVRWRzk0U2hVQ2tnNlpMOHVsOG1jYTc0VFhMWHhGMkYzcmJSVzU0QmV0bWs1eUUxWTRieUpkeHExZ1pqWGpmSlMyYldsMlh0elpWNmR2N2UxNGlIV1ByMU05ekd1N3pYNHN2N0pLalFTQzU0X1U0cWw1Z1NBX0xfSk9JRDhGSWtzek00QdIBxAFBVV95cUxPcENCV0ZEZTVnZkFtNXhtN2JGNVZxaEpvSDBIaFRxWGluNnAyLUxiVHhsVXdGNjBOX1BCcmZRRGxqNWtwOVRPRWFDMWJ3V0RkVm45TGFHQWlNQ0JMZ0V2NU0zM0diY29FSHV1SEZwb1FJSXJ6U21NNS1UN0ZuaFhxbmt1dW9lR1ZtdkswQ3JKOUN3Z2xNWXdfdldhR2R3RDdkZW56UmlJcFhEdVJlWlZqNHItdzRHcWFDOFhTeUdaX0FnS0xw?oc=5",
-   "norm": "markets end higher on buying in psu banks healthcare stocks fii inflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Increased buying in public sector banks.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Buying in healthcare stocks.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Rediff.com",
-    "Deccan Herald",
-    "The Hindu",
-    "The Hans India"
-   ],
-   "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows - Rediff.com",
-   "topic": "Stock market rally",
-   "ts": "2026-12-18T11:05:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "corporate",
    "id": "f323ba11a83be972",
    "impact": 4,
@@ -10499,7 +10465,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "moneywise.com"
+    "moneywise.com",
+    "AOL.com"
    ],
    "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year - moneywise.com",
    "topic": "US economic growth",
@@ -10790,6 +10757,32 @@
    "ts": "2026-12-21T10:07:27+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3b19e7b91402d80a",
+   "impact": 4,
+   "line": "India and the European Union reached a trade deal affecting apple and mango trade.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHh2UThjYVRGQzd0WjdubTM1TUFsNms2WHhjeFg1VW5GVF9mRnBHR1lMQnV1NTMyQmo5QkR3Q3ZCYkg3TUE1SVFzdE1nMjEyR1dnQk5wV09Kbl9yU3g1MF9vUnEzZkFNTmplY0wwZnpTcnJIVHlrbXpucjkyVlQzVlBYckc4emJmVFBGZWpOVEMtbW9pd1I5M1NqLXE2VTlEeHA5S1o2UmEtdnhUendoSHdiSVVyU2JJQ2gwWlNSNA?oc=5",
+   "norm": "india eu trade deal caps apple imports and removes mango tariffs",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Fruit trade rules change for apples and mangoes.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FreshPlaza"
+   ],
+   "title": "India-EU trade deal caps apple imports and removes mango tariffs - FreshPlaza",
+   "topic": "India EU trade",
+   "ts": "2026-12-21T13:25:04+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10802,10 +10795,12 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "09d72ecc0a51be7d": 1,
+  "09f343c4a2cab2e0": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1fdc560d3a71cd38": 1,
-  "32dd6f8305d56a9a": 2,
+  "3b9908ccf12cb036": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11458,20 +11453,6 @@
   }
  ],
  "seen": [
-  "86f12a12dfb5b85f",
-  "83f922e132711c92",
-  "752797f5ec2c5dc2",
-  "2fa16ad092697a85",
-  "3e6b39b35d4fb73c",
-  "c969e4297536b12c",
-  "1db886ad9ba4459a",
-  "1c413cd816620d18",
-  "6d46be6b6ff15d42",
-  "45fbf4940ff81af8",
-  "1ff1899e03c6678e",
-  "498dfdb3a1c81e51",
-  "fae48ab34e2b31b4",
-  "6e08f14378285587",
   "578e2dd110f6a83c",
   "32d2822392083901",
   "64ac310080927bdf",
@@ -15457,6 +15438,20 @@
   "ab64fe96a7113389",
   "eec107b8cca7f25e",
   "990dfe291b22c80d",
-  "53b181e090573048"
+  "53b181e090573048",
+  "0bfff2c2ec780ad5",
+  "5deb7d4f47e81d17",
+  "e1687893e77168ea",
+  "0364618696e5e39d",
+  "153440a5916bb139",
+  "31ef349608e6fc57",
+  "70383e67674cacac",
+  "c3887bc6d740055a",
+  "7f44c1494137190c",
+  "2979ee9acd58e9b9",
+  "4edbc5a75bd6585b",
+  "e008b9a99abc0750",
+  "32dd6f8305d56a9a",
+  "3b19e7b91402d80a"
  ]
 }
