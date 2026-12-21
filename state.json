@@ -59,107 +59,29 @@
    "ts": "2026-12-21T16:45:53.806476+00:00",
    "verdict": "negative",
    "why": "Markets care because changes in oil supplies can alter global energy prices, which directly impact import costs for countries like India."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1hCaGJGQTFqNEk2ckdCSXVBdnBsSUJMWDM0VGtoRkRGbzhFMjRSQklPQXFJRUhyQW91OWZ6ZVNPeVRyWHpGX2lQMVpaRl8tUTFGby1ISU1fekM4NTY2TUJtNUNjSThtd3lLaVNnYnRqa1A4TnNMclpMVXJzcjlTZlkyNWhWZkwyN3JyQmdKUE93RnVCcnp4ZV8xYWlIRnNwYTR3azE5T1NlNzFtU2Y3dQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Brent crude oil prices have climbed above $90 per barrel due to supply risks around Hormuz.",
+   "ts": "2026-12-21T17:15:54.287635+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, so expensive crude raises costs for businesses and the country."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZU5kb3E0dWZXeGs1eE5ja2tWRVU4UHdQUlpfWUJVaWcwak1JdXhMejRCRzRTNklqRXJacnpDUy0wU1lLeGh5X2RlS1pTalR0UDZTTXI1OUJ1SDVoWVFQNnFydEVyejlKcTVmSHhRS2tNYVgxM0ZsaDRFX1BOTFZzZ1RPZ1IzazFxcVdZdnVXOWQ2T3FfZHhqbVBfeW1FY0NxN0NSQkF1OFhNd00?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Crude oil prices hold their gains as emergency oil reserves drop to a new record low.",
+   "ts": "2026-12-21T17:15:54.287635+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a drop in emergency oil reserves can signal tight future supplies and potentially higher energy costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "6f66062380a3f841",
-   "impact": 7,
-   "line": "The RBI Governor stated that stronger action is needed to control price rises, believing economic growth can handle higher interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWpqSkJWcEhEeU96R0gwUGcwUGNvTnNLMXdMWmpULXl2OGpTaXRla3dJMVdNT0VZT19uY0tRYk1mSDhpOEpucXV5Z0pRVWpYbERxbHY0bklXT1BDUGJFNEF1b0ZEUkp3dW1hd01DSkJhMDBWTy00eElrRjZfZUxmVVJoSlVJM19YVU5rbUhJU1JRT0JidG9iZUxEMUotVzlkRVdoUk5KVlJUdV9IQ0Ffcm9LRTV6dm5IR0htb19KZDRCZnpZYUtMNmNQUdIB0AFBVV95cUxNMHJhYXAwSU9uNVMzaVc4eUNEN1JzbDdxTXR1dG5HcjBHU05ZZkYtZ0ZQMy1GRnpwWERpU0RUczNwT184ekZ4SWxMd3ZndnJIOU1VTkg3Y3F5bzhLNl82X3hHT1JDQUhTRVN1RElOeWNmRVZzRU9nVGxyd0xJb0JfeGhxd09MQ3pzTWdqUFZ0MXpXeThNd092MlE1ZUkwRmMtbndOeWZJdTNRdmVtdS1ENHBXUVhLY1Mwa0FDdEV5RlctbWI5ZHowOG5hNmhKVkJn?oc=5",
-   "norm": "rbi governor wants stronger action to tame inflation says growth can withstand higher rates",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher rates can improve profit margins on loans but may also slow down credit growth if borrowing becomes too costly.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans expensive, which often reduces home buying and hurts real estate sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle loans can make ordinary people delay buying cars and two-wheelers.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "RBI Governor wants stronger action to tame inflation, says growth can withstand higher rates - CNBC TV18",
-   "topic": "RBI interest rates",
-   "ts": "2026-12-18T12:12:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "94c20fe4e8044ff5",
-   "impact": 6,
-   "line": "The Reserve Bank of India raised interest rates quickly early on to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmxVblRsZ0t0TlhKdnpudVA4UTZJenZ2alpKVm5KYkVodEZpdmFGYXkzZnh3Y3hFb1p5YzhQZkVVMTA3cjlhQUhqRFpmdE5uMENub1ItejZsZ2k5ZDdJVWFnZkhLZGVlbGF2T1NDM3hueDZmQkRpRG9vcGJ0cjhadVFaV21YdnFZVXR0RUFiQ0JZNTczcExzcV9rUTUzRVV6aGFmOGZHSWI4VkZRMDU5anhvRQ?oc=5",
-   "norm": "india s rbi frontloaded rate hikes to cool prices minutes show",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher rates can squeeze credit growth but improve deposit mobilization.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs tend to slow down property sales and home loans.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Bloomberg"
-   ],
-   "title": "India’s RBI Frontloaded Rate Hikes to Cool Prices, Minutes Show - Bloomberg",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T11:55:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c811f3aa935fc9bd",
-   "impact": 5,
-   "line": "Crude oil prices rose because worries about economic growth reduced and political tensions increased.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc0tsSmtOT05ib09LZW0tSjNDODgyb1JtLW9xWUZNOXg1Z0tlX0lqVXdDaTZfS1RXNHRfb0dFM3JGWnh6MzRyM21TUXliVzZOZmY4amItNDZ2Rms1NU4zeUN3VnJCdnhTYmZuX21TNlVmakVfaUliZDZUMFlhTzFYUTlYcGg0S2NhN3p6cTZReC1iOHNrOGRnc3A5Vl9oMlAzaDl0aktYd1AxUGlMQW03ZGhZTUNIRk1qd1YteFoyMTNsOTk3REtqUXZ0a192bE9YNE9tX3p3?oc=5",
-   "norm": "crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can hurt vehicle demand and company margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up - investingLive",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-18T11:02:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10734,6 +10656,84 @@
    "ts": "2026-12-21T11:21:27+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a73241053fd47102",
+   "impact": 4,
+   "line": "RBI Governor Sanjay Malhotra-led FSDC panel met to flag global risks and push for KYC simplification.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOHVBQ1o2ekc4YkhsRjJLMmo0VUZ4Wlp3dUFIWEdOaTgzMEdtVHR5SWxWcE95Z2lYdERXZHZoM2djMjNsZ2NJVG00TGxvLUx3aTRaVzRWWS1nVkVyWWNGTzJMUEhqd05HQ000R0F4UDdoWFA1eWxUeHo5NVZjRkpsQkQyOEw2VHpvRVVlaEZ6MXdWUmpUV1dlYnVTMGozWkVaS2pwVHRPcHRCRDdKTkZyVzB1VjhSZ1NjQmFld0pITHRBNXdpSWE1THJuXzVHMGRZRGluZy1iaDN6V1cwMnIyUEpTMFl5TEs0bEVVZGkyY0txODNr?oc=5",
+   "norm": "rbi governor sanjay malhotra led fsdc panel flags global risks pushes kyc simplification",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Simpler identity checks could lower paperwork costs, while global risk warnings keep lenders cautious.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "RBI Governor Sanjay Malhotra-led FSDC panel flags global risks, pushes KYC simplification - The Economic Times",
+   "topic": "FSDC panel meeting",
+   "ts": "2026-12-21T15:35:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "69215c08a524a85b",
+   "impact": 8,
+   "line": "Brent crude oil prices have climbed above $90 per barrel due to supply risks around Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1hCaGJGQTFqNEk2ckdCSXVBdnBsSUJMWDM0VGtoRkRGbzhFMjRSQklPQXFJRUhyQW91OWZ6ZVNPeVRyWHpGX2lQMVpaRl8tUTFGby1ISU1fekM4NTY2TUJtNUNjSThtd3lLaVNnYnRqa1A4TnNMclpMVXJzcjlTZlkyNWhWZkwyN3JyQmdKUE93RnVCcnp4ZV8xYWlIRnNwYTR3azE5T1NlNzFtU2Y3dQ?oc=5",
+   "norm": "brent climbs above 90 as hormuz risks keep oil markets tight",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Brent Climbs Above $90 as Hormuz Risks Keep Oil Markets Tight - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T13:37:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f9f58d4c43fc039c",
+   "impact": 5,
+   "line": "Crude oil prices hold their gains as emergency oil reserves drop to a new record low.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZU5kb3E0dWZXeGs1eE5ja2tWRVU4UHdQUlpfWUJVaWcwak1JdXhMejRCRzRTNklqRXJacnpDUy0wU1lLeGh5X2RlS1pTalR0UDZTTXI1OUJ1SDVoWVFQNnFydEVyejlKcTVmSHhRS2tNYVgxM0ZsaDRFX1BOTFZzZ1RPZ1IzazFxcVdZdnVXOWQ2T3FfZHhqbVBfeW1FY0NxN0NSQkF1OFhNd00?oc=5",
+   "norm": "crude oil holds its gains as the spr falls to another record low",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are holding gains, which affects energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Crude Oil holds its gains as the SPR falls to another record low - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-21T16:53:31+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10741,7 +10741,7 @@
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
- "last_risk_check": "2026-12-21T16:01:29.634235+00:00",
+ "last_risk_check": "2026-12-21T17:15:54.287635+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10755,9 +10755,9 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "603ba05602b8e470": 1,
   "63121390eab5080e": 1,
   "68c1e5b711708c16": 1,
-  "69215c08a524a85b": 3,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "7f857d8f0cf7beed": 1,
@@ -10765,7 +10765,6 @@
   "8f033a5ecfd42c75": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a73241053fd47102": 3,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10774,8 +10773,7 @@
   "ee73408efaa7668b": 1,
   "f2aa17d8da9b8eaa": 1,
   "f8e8e4ab41fcc2c5": 1,
-  "f8f66f2935ba8533": 1,
-  "ff0065b2bc5e8b62": 1
+  "f8f66f2935ba8533": 1
  },
  "risk_history": [
   {
@@ -11417,21 +11415,13 @@
   {
    "score": 53,
    "ts": "2026-12-21T16:01:29.634235+00:00"
+  },
+  {
+   "score": 54,
+   "ts": "2026-12-21T17:15:54.287635+00:00"
   }
  ],
  "seen": [
-  "a253e2d0259f6ed1",
-  "8b4539ffe62bb21c",
-  "43d63c02be3c5977",
-  "4cc9d67760b54880",
-  "9225d167bd456272",
-  "7ae386b8b541de84",
-  "5a18e0fa4f83aef9",
-  "cdc2afce16481a42",
-  "329b071b6f3fa105",
-  "24a08c819891d209",
-  "d44bbc17c21fe2f7",
-  "1b2e5e649fc03900",
   "0d9e1b3674135229",
   "6b0dfc77bbd4d5ae",
   "bd6a3b60fbcbdcd9",
@@ -15419,6 +15409,18 @@
   "0aa9d5ef2eb3feb3",
   "b8967f70e72e7364",
   "4e57b519bcd65582",
-  "074a0939d8eb3a33"
+  "074a0939d8eb3a33",
+  "432333a935b5f26a",
+  "2656fa3896f5bb40",
+  "c13a063929774efd",
+  "bdb305c271199989",
+  "6a977d7449687921",
+  "3d418ecb51e094cf",
+  "9a316c90b2d7e49c",
+  "ff0065b2bc5e8b62",
+  "a73241053fd47102",
+  "69215c08a524a85b",
+  "f9f58d4c43fc039c",
+  "c62d441e5ce2162e"
  ]
 }
