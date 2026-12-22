@@ -29,76 +29,29 @@
    "ts": "2026-12-22T13:01:31.693948+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices and bond yields increase costs for companies and reduce the appeal of stocks compared to safer investments."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTZta1FWa1FDZGl0UzllczB5M2g3UFNuVVhXSTBtQTlCa0s2c0UzYzYtZHNDOGhyZ2dybVc2ZGIwdi04RmJYakFPMkt1VVY5VjVEeHlaeW9aTnlzNGF2c0VCd0o0OXBNdHlTcW9OcVBGalhHc25PSmVoRHBaT3BfejRJY245LVIxNWxnTU1LaUdHVjJYSkdIeFln?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rigzone)",
+   "title": "The article discusses potential oil price movements if OPEC+ did not exist.",
+   "ts": "2026-12-22T13:15:55.356481+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil supply groups because changes in oil production directly affect global crude prices."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmlLVE8tVktqRTFZRDJ6VmpwSDNDSGNyeDg5Y1FrZ1BiNVBQMDBoa2o1cTMycjNsM2JnVGI5Q3c1QW9OYU5vSEdzVDZ6dFZfRkN3UGNNVTlld29fdmFXUm1BdW45RWdPbjQ1MDAxdUpHdkxNN0VvamlzU3lyQWN5OUQ1cWRsbEI0eVJtNzlsZlFzbmptdnpMR3Fld1JBMHBXeFhYZl9UbFd5NTlFbHQ3bEdDVGZGS2I0VXJ1Yjk2bEhIZV9pUno2azRlZE_SAdIBQVVfeXFMTTQxampNUUpqMTg1eFNkQnFacUdSd1pjUnFjMGNEcDRwNjZNY0JoRTM1cU5wM2FlS1d1MjdkckJVb1JiLVhrcktPSXZicDlDaDZLOTE1VjFRVHJVRG1Iekx3YzJNdFlVX0xsMjdaYW9WYXJOOHV6dUZENWVKMDZqelJWMWxZcEg1a3kyb1B3YkdCN3BJcXBGQWVYYjBTRDZYSDBVb0NNMHRNdTRnUllxUHZLVFJHbTVhb1JwR19EQnRHMGhkT25SbkJmekRvaW4zX2lB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ThePrint)",
+   "title": "Indian stock markets fell for the second consecutive day as crude oil prices crossed USD 90 per barrel.",
+   "ts": "2026-12-22T13:15:55.356481+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases costs for the country and businesses, leading to lower stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "c3df2ed52aba6dfc",
-   "impact": 4,
-   "line": "Bank of Maharashtra reported a cyber incident while the RBI Governor stressed the need for stronger banking security.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjd5T0tPY2d2U0tVenFqVTNhYy1LOV9yLXR6U2NNVlFzTWhBdGNlUW1SVmRvSG1WX3QzX2MyeDE2WnJnR2FRSnJFb2JLR3VncGJsWW40Q3RxRzZESDlNa1RuWGJuRW5ZS1gyVEZCYllBOXJEaEJsX3JxdlVQQUJOUkJ4SGRxLUQ3aTVIaFZGSnZHLWEya1VyLTF4dUtwV0pYb0lGYS1yLUZKM21qTE05dURBSEhtUWZSQ3NhSUlwQ1ZneloyZ2l6LUNIcnpSWWR0M1J4M0xWdFhZc1hJQm1PMmRxa9IB8AFBVV95cUxQbFAyQU9JRGhMM0hkdWg0cHkzVWYzZVhranpNWGdpc29US082b1hnLVJhdzFDdTNZXzFSeHhEc0V5YVFveTRZbjdQTzJDUUk5OHVnWlA2V1FQejFIa1BIaTJ3djl4WXRiYmZRWTAwTUlMREY1Vm9YRHh0LTVwRDMySHpiVHJVa1hJSHI4T3g4NUNWRktnZUdjR1BROGNHRHM0ZlNabVk3YmdwcUxxSmxrOFk5dnVQdGpRUU02WENXdkkzdk5XQkQ0QmFqaTJpRk51QjBIRk5wNFJMUGtXMFhXaTF0d2RkcUtaSDVNMWhEWHM?oc=5",
-   "norm": "bank of maharashtra reports cyber incident as rbi governor flags need for stronger banking security",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Cyber incidents and calls for tighter security can increase compliance and technology costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Bank of Maharashtra is a public sector bank facing a reported cyber incident.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Fortune India"
-   ],
-   "title": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security - Fortune India",
-   "topic": "Bank cyber security",
-   "ts": "2026-12-19T16:33:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "585d7a734e324415",
-   "impact": 7,
-   "line": "The RBI raised its key lending rate by 50 basis points to fight stubborn inflation.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTJNRGlQeU9rcUIydnZDeU91Sy1uT29oZm1NY1FxaDJpNWdvQTVxSElPd0NhTFNNNkxSanQzUThSVm5YNlVPcTVQbkpqeThQWXRua1RIaE5wam5jZlo4UHlLZm9FUFFVQ2xuRFgxUTNlaElOR3VEVmxnV0lGbmZqQlRoajZZdEpzX1QtZjJqMWhob1k0ejhMNE5fclRJZnlwT1VrZlcxWS1TTkJrZ0Q5aE5rd2N3Q1JHY1BIcV8zN0s4am5nTjFfLXJR0gHMAUFVX3lxTE52YXd2RDZIbFdCZTQ1T1RWVmNhMnZfUUxfSEYxTkpKcFdtWm93QUFSODc2eHo3T01ZekdPN0t1NDZ2UG5mdDVjQkh5VWlmSW82R1lFU2pjQkVFVkU2azdocDNvUzlETDZSVzNBT0w5aDJwbHRrd09acl95MXRpUURBamFMTVlpLWM5LVZvZVR6cE5rVUJQUTdXdm1Rck1DbFJFTFAxakhfN05GZUJyQVZLMjNpaTdEMGtLWWM5TmVfcXNMOTE5N01FTHFLRA?oc=5",
-   "norm": "why rbi mpc went for a aggressive 50 bps rate hike to tame stubborn inflation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates increase monthly EMIs and can dent housing demand.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle financing can slow down retail purchases of cars and two-wheelers.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Lending yields increase, but loan demand could slow down as borrowing gets costlier.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "Why RBI MPC went for a aggressive 50 bps rate hike to tame stubborn inflation - Rediff.com",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T16:32:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -10536,19 +10489,62 @@
    "ts": "2026-12-22T12:36:13+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f7e9f04d7cd424c7",
+   "impact": 5,
+   "line": "The article discusses potential oil price movements if OPEC+ did not exist.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTZta1FWa1FDZGl0UzllczB5M2g3UFNuVVhXSTBtQTlCa0s2c0UzYzYtZHNDOGhyZ2dybVc2ZGIwdi04RmJYakFPMkt1VVY5VjVEeHlaeW9aTnlzNGF2c0VCd0o0OXBNdHlTcW9OcVBGalhHc25PSmVoRHBaT3BfejRJY245LVIxNWxnTU1LaUdHVjJYSkdIeFln?oc=5",
+   "norm": "where could oil price go without opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Hypothetical discussions on oil supply affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Rigzone"
+   ],
+   "title": "Where Could Oil Price Go Without OPEC+? - Rigzone",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T12:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5b4f651a290f6819",
+   "impact": 7,
+   "line": "Indian stock markets fell for the second consecutive day as crude oil prices crossed USD 90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmlLVE8tVktqRTFZRDJ6VmpwSDNDSGNyeDg5Y1FrZ1BiNVBQMDBoa2o1cTMycjNsM2JnVGI5Q3c1QW9OYU5vSEdzVDZ6dFZfRkN3UGNNVTlld29fdmFXUm1BdW45RWdPbjQ1MDAxdUpHdkxNN0VvamlzU3lyQWN5OUQ1cWRsbEI0eVJtNzlsZlFzbmptdnpMR3Fld1JBMHBXeFhYZl9UbFd5NTlFbHQ3bEdDVGZGS2I0VXJ1Yjk2bEhIZV9pUno2azRlZE_SAdIBQVVfeXFMTTQxampNUUpqMTg1eFNkQnFacUdSd1pjUnFjMGNEcDRwNjZNY0JoRTM1cU5wM2FlS1d1MjdkckJVb1JiLVhrcktPSXZicDlDaDZLOTE1VjFRVHJVRG1Iekx3YzJNdFlVX0xsMjdaYW9WYXJOOHV6dUZENWVKMDZqelJWMWxZcEg1a3kyb1B3YkdCN3BJcXBGQWVYYjBTRDZYSDBVb0NNMHRNdTRnUllxUHZLVFJHbTVhb1JwR19EQnRHMGhkT25SbkJmekRvaW4zX2lB?oc=5",
+   "norm": "markets fall for 2nd day as crude oil tops usd 90 sensex down 446 points nifty ends below 25 500",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and falling broader markets weigh on sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "ThePrint"
+   ],
+   "title": "Markets fall for 2nd day as crude oil tops USD 90; Sensex down 446 points, Nifty ends below 25,500 - ThePrint",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-22T11:49:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T12:01:29.377823+00:00",
@@ -10563,7 +10559,6 @@
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5b4f651a290f6819": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10579,9 +10574,9 @@
   "bf75acd4b05020e4": 2,
   "d34a96afb7dfddf4": 1,
   "d5a74427ca9602e0": 2,
+  "ecd5047288993641": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
-  "f7e9f04d7cd424c7": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11288,31 +11283,6 @@
   }
  ],
  "seen": [
-  "eea3a7f8d97e2cb3",
-  "8914b7d585372dd0",
-  "565bda702c466606",
-  "b752f010ac0aacd4",
-  "e266c5bac0cd0f82",
-  "b85d8d0d2d8fc49f",
-  "71345315a063db06",
-  "649fd58f73e0bb89",
-  "da21b2d6ab7ed1fc",
-  "8c92c08255756a45",
-  "281008749c556065",
-  "1cb449feefc15ff2",
-  "83e4ea6b047dd5f8",
-  "e4eef08c182bb675",
-  "95c24cd43e58c74f",
-  "96d2e61abe9c9756",
-  "3953b463da91887f",
-  "a237ce8098074d07",
-  "3aa8d5f652226165",
-  "ac608f91e8740f77",
-  "551f670c6a247315",
-  "383fb75e3672b3ea",
-  "3397e36d34c39807",
-  "bb9d55beee81f3d8",
-  "08dc3b8484546bd4",
   "84040fadf9a725c8",
   "11fab5dfb1eb76a5",
   "06d3baf3a40106ab",
@@ -15287,6 +15257,31 @@
   "b8a03db70d649612",
   "8a896facd2535bc0",
   "0841dbd7404107f1",
-  "469adcd88d80deae"
+  "469adcd88d80deae",
+  "26b524b846caac16",
+  "67e33dd682cb124a",
+  "700d0710678527f3",
+  "1a931feefa14a15e",
+  "1e2b0168b8558506",
+  "9fe35f94ea1330f0",
+  "0b134316444050c0",
+  "fd72908b72d56827",
+  "dc218cff2ff38429",
+  "12560952109abf29",
+  "04b0b636c76afa22",
+  "0614c4165ba696ed",
+  "7bdd3f0c7fa8381a",
+  "b9573e8f0ae2984c",
+  "ec2a7bee04881b32",
+  "eb6996ca87b96991",
+  "e40e1686d1a0e7a8",
+  "01597b234d6e9729",
+  "68830dcca15e0f61",
+  "ac7116b1a1f51185",
+  "f6f1a05de6f393c8",
+  "5f702adb8d060670",
+  "054b8821d8bac454",
+  "f7e9f04d7cd424c7",
+  "5b4f651a290f6819"
  ]
 }
