@@ -14,37 +14,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "541df2dc77c66ef3",
-   "impact": 5,
-   "line": "Goldman Sachs expects global crude oil prices to drop to the high $70s per barrel by the end of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQWIxT21zZTUtYlJfNzE1eHFud3hMQ0FDemI3OFNfTG5lU0JzRVp5ejF0YXdXZ29ENTlvOHRYWVh3ajY4MnNiVVJJbHhaUFpkckxVbmJPX204UEl2SjFPZ2g2aDhyZEs2enFrdzVwVnlsQ2g4ZDRmeml3R3RpSWRkalh1dWpwaThGR0d6REliSVNpOVQ5M3ByVzhwWUNOdmhnaFVPUUNYV25QQmRlY2g1UkdlWmdyZ2tfNHpBQXF3RWlSMWxESVFvWHNrRV96aUQydjR1Qjh5Y2E?oc=5",
-   "norm": "goldman sachs sees brent oil prices falling to high 70s bbl by end 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global oil prices generally mean reduced revenues for oil-producing and exploring companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper crude oil lowers input and operational cost pressures, aiding transportation and vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Goldman Sachs Sees Brent Oil Prices Falling To High $70s/Bbl By End-2027 - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T19:49:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "3ac3981471c3a201",
    "impact": 8,
@@ -10509,6 +10478,32 @@
    "ts": "2026-12-22T02:28:27+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "02b7fb7231054092",
+   "impact": 3,
+   "line": "Indian stock markets are expected to open on a positive note today.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEVaNlVkcVg0UXQxSmFxZnhkTWJiYmxpbkxuWmczZ0JKaXZ2b0lEVUxPa0Y3RUY5djdENE9UWDNiZEFQa19KSFJuTVdka3M5QkFFWGZjelFsd3BidFJETUdzMHpuTzFZbGlDTnZHcG9jMG9nZWU0bl92Y2JCVHp4N1I5SnYwcTJEcmxBQlRLbzlUbUs4R1phdHNnYnJKODlscXRPUUJOMV90MDJUcDlVa2tXc25rQW56N3FzcS1IWHdMT1BVbVFFbkZNWGFFU3E0LXlISVJVbzlyYlYxa1ZRdXpLdFpNdEdE?oc=5",
+   "norm": "pre market 22 december 2026 gift nifty hints at a positive opening as crude oil and global cues remain in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices remain in focus.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Pre-Market 22 December 2026: GIFT Nifty Hints at a Positive Opening as Crude Oil and Global Cues Remain in Focus - Kotak Neo",
+   "topic": "Pre-Market Opening",
+   "ts": "2026-12-22T02:46:53+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10532,7 +10527,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "90c23f00ff258db2": 2,
+  "90c23f00ff258db2": 3,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11207,9 +11202,6 @@
   }
  ],
  "seen": [
-  "0fff8ea0ed5bf945",
-  "74716e166a0ecff9",
-  "10744742ffab755b",
   "ad46fa8c0aa26bc6",
   "0b02c090b500a018",
   "925b070ed5fb6a90",
@@ -15206,6 +15198,9 @@
   "d3b923d0c09771a3",
   "4933fcc6d5efcfbb",
   "d75153fa6c1f6579",
-  "d975dff5ced4d80f"
+  "d975dff5ced4d80f",
+  "84bb4815f59c1e93",
+  "bc00c4c0b0d6f848",
+  "02b7fb7231054092"
  ]
 }
