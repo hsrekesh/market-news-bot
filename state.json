@@ -1,86 +1,37 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6c7ba2ac1d0b433c",
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMmp1N0ZoRGdkbGIxT0N5VHF1Y1ZKNzZfWmptd281d2taZFhSaVRRcmc0amNjX0VtNDZjMTBfUnRJLVF6LWNHZUdfZE5QRDl1WVpoemVhdUpBNTRKQmt5VmRlTi05WjMyZlVNMlFpSlRVblZ5R1E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Oil prices jumped to a two-week high after ship attacks in the Middle East.",
+   "ts": "2026-12-22T15:15:53.237898+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs for countries like India, which can lead to higher inflation."
+  },
+  {
    "impact": 5,
-   "line": "Brent crude oil prices surged by six percent over a week, while a US agency forecasts prices at $77 in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmlZU1Z1OFZWXzhWek9lRXZlLVp5VDl5N0JqQUZzZ2xORGdnS04zSVJWaGExVEphX3dMQnB4NFlxLXhFUTlwS05LOFR0QTRPNHpXOGlrYTZ4Yjg3Zmt5bkdYYzJNMHh4WkJ1N3pBWHFfMkxpdEZiZkl5Y2REeE1tQ0ljWVZPWEVoZTBIOUlxR3V3aVFwMWNqZzZxSQ?oc=5",
-   "norm": "oil price forecast brent surges 6 in a week but eia sees 77 in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Coinpaper",
-    "CryptoRank"
-   ],
-   "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027 - Coinpaper",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T17:30:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Crude oil prices went up because of new attacks on ships in the Middle East.",
+   "ts": "2026-12-22T15:15:53.237898+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices push up import costs and stoke inflation fears globally and in India."
   },
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7987900edd55f113",
-   "impact": 3,
-   "line": "The RBI Governor stated that banks must ensure uniform implementation of government and financial schemes.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkc0akU5WDJfNWdhZTU0ZFRKQTZ5VTQyYjk0STdIOHlLUW9GaHpKRkJLcFJpZnR1azF6WUxpdWlaaWNfcGxOV2p2eDhRc0pXalYyN2c0em9nbWkxaGhpa0YtZXpQd2V3VUFudVYzYjdlMG4zdFM1dGdGY1Z1Y19oTk16TFQ0a2tVeENna0VTb0R6WnVaQkpsckxn?oc=5",
-   "norm": "banks should ensure uniformity in schemes implementation rbi governor lead",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Uniform implementation rules may affect operational processes across lenders.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "tennews.in",
-    "IBTimes India"
-   ],
-   "title": "Banks should ensure uniformity in schemes’ implementation: RBI Governor (Lead) - tennews.in",
-   "topic": "RBI banking uniformity",
-   "ts": "2026-12-19T17:23:56+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8e7e3404d1be49e0",
-   "impact": 4,
-   "line": "Canada and India have reached a trade deal featuring farm tariff concessions and investment pledges.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWtOWGZOYktmUm5UcFRDTlBSSkptNEFnYWRNLTJseEhwclJ0TUM1T3N0SjBHSk5aV1ZrTXdXZC04dlgzZFlxSXN1V1FybGhVbE1UY2xMNEgwcFFBYTRKZndObWoydERUaXhLOUZOSHFySGpua1BFVDhHb1Q0M3ZmTGFyZkZxWjlKdzN3OXlER1YzTzgxZ1hQWkM4OHFhT3lBYmtJTElSa211YUZPRDcxcjN6b3RDVjlXMFhwcmtuZHN5N3lOUklULWwxN1Z0RWMtQUYxRE1Uak0?oc=5",
-   "norm": "canada clinches india trade deal with farm tariff concessions investment pledges",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Farm tariff adjustments can influence agricultural and food supply chains",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Daily Star"
-   ],
-   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - The Daily Star",
-   "topic": "India Canada Trade",
-   "ts": "2026-12-19T15:53:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9obDI3aWdISXpienlQVHhTakRLaGhFeEV5OVJQOGpZX2w4TjFNOXlHTldRQzQzOGNOYjRxVnZjOTY4TjNTOFJ2QXhsNndveElHT3JHSGt6UjVFUlVTekU0Z1lkQkVqdGZFbXVJNGYyQkYyc21CR3BubjV4NENxQlJsUlUtWlphdklwenJEUTJ0SnVheV9BYVRUXzlaVFBqc0swc2otdXdWRWUxSUxN0gG0AUFVX3lxTFBRSUNPLXBFZDVNZWtNRUxlNFAtRjluMmdIRDA3VkMwYkk4SFduWWFsY2xpUGMzWFNYWU56dVBGZjJHbnJVcDFHYkZYZGJtQnpWOThINDZxV1hUcXIzQVpxQW56MENDWUo1aUFtaUpUa2NWY25fNVRhZ3dxM2Jqa2IyUDhuVEljckJNdVZJYkF0R093d2M5dFJwVWxPZzlZN3FKUG9nV2dwU1lMaG9samkzcm5nLQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Rediff Money)",
+   "title": "Market regulator Sebi has made it easier for foreign investors, reduced SME public issue sizes, and tightened corporate governance rules.",
+   "ts": "2026-12-22T15:15:53.237898+00:00",
+   "verdict": "positive",
+   "why": "Markets care because regulatory changes directly affect market liquidity, the ease of doing business for companies, and investor protection standards."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10481,6 +10432,78 @@
    "ts": "2026-12-22T13:51:07+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cadd54e3c8b4e9e9",
+   "impact": 6,
+   "line": "Oil prices jumped to a two-week high after ship attacks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMmp1N0ZoRGdkbGIxT0N5VHF1Y1ZKNzZfWmptd281d2taZFhSaVRRcmc0amNjX0VtNDZjMTBfUnRJLVF6LWNHZUdfZE5QRDl1WVpoemVhdUpBNTRKQmt5VmRlTi05WjMyZlVNMlFpSlRVblZ5R1E?oc=5",
+   "norm": "oil surges after string of ship attacks in middle east brent futures hit two week high of 91 6",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally boost energy company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Oil Surges After String of Ship Attacks in Middle East; Brent Futures Hit Two-Week High of $91.6 - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T12:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "58f19ecd1dc58c9f",
+   "impact": 5,
+   "line": "Crude oil prices went up because of new attacks on ships in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5",
+   "norm": "oil prices climb as renewed middle east shipping attacks raise supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are rising due to supply concerns.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Climb as Renewed Middle East Shipping Attacks Raise Supply Concerns - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1504b9bd79c70d7d",
+   "impact": 5,
+   "line": "Market regulator Sebi has made it easier for foreign investors, reduced SME public issue sizes, and tightened corporate governance rules.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9obDI3aWdISXpienlQVHhTakRLaGhFeEV5OVJQOGpZX2w4TjFNOXlHTldRQzQzOGNOYjRxVnZjOTY4TjNTOFJ2QXhsNndveElHT3JHSGt6UjVFUlVTekU0Z1lkQkVqdGZFbXVJNGYyQkYyc21CR3BubjV4NENxQlJsUlUtWlphdklwenJEUTJ0SnVheV9BYVRUXzlaVFBqc0swc2otdXdWRWUxSUxN0gG0AUFVX3lxTFBRSUNPLXBFZDVNZWtNRUxlNFAtRjluMmdIRDA3VkMwYkk4SFduWWFsY2xpUGMzWFNYWU56dVBGZjJHbnJVcDFHYkZYZGJtQnpWOThINDZxV1hUcXIzQVpxQW56MENDWUo1aUFtaUpUa2NWY25fNVRhZ3dxM2Jqa2IyUDhuVEljckJNdVZJYkF0R093d2M5dFJwVWxPZzlZN3FKUG9nV2dwU1lMaG9samkzcm5nLQ?oc=5",
+   "norm": "sebi eases fpi rules cuts sme ipo size tightens governance",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Sebi Eases FPI Rules, Cuts SME IPO Size, Tightens Governance - Rediff Money",
+   "topic": "Sebi market regulations",
+   "ts": "2026-12-22T12:49:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10509,10 +10532,10 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b921547cdbcedbfd": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "cadd54e3c8b4e9e9": 1,
   "d34a96afb7dfddf4": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
@@ -11227,18 +11250,6 @@
   }
  ],
  "seen": [
-  "f1d6e9eb47f0b9b7",
-  "4e602b4f30fc86ae",
-  "dfc93b52c82add1a",
-  "e0a5eaaf561d3b14",
-  "bc5cc2c046cf3a3d",
-  "84ef8de318c90ac8",
-  "286272871abb8ed8",
-  "86fbe2517fcc359a",
-  "c368d1e82af09877",
-  "6bdeb31044da90e2",
-  "7bed6688a18f6241",
-  "96306724576dfa31",
   "28ab49e0ca278106",
   "b1a109fc6337c59a",
   "96b6490af9ac9bf1",
@@ -15226,6 +15237,18 @@
   "ffdedee833085e76",
   "e196bd13279e8508",
   "3ae7ed9e54910297",
-  "dcdef6fc542852c6"
+  "dcdef6fc542852c6",
+  "01a541e769941ef8",
+  "9c61b852975bc1e8",
+  "b7347aa82b1530b8",
+  "ea9f3bc86cd466df",
+  "3c5431b968946032",
+  "a166b1c23e9fb784",
+  "ea50e4ad9a74df09",
+  "49ce2b6a64b755da",
+  "cadd54e3c8b4e9e9",
+  "58f19ecd1dc58c9f",
+  "610979477bc32593",
+  "1504b9bd79c70d7d"
  ]
 }
