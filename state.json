@@ -269,40 +269,19 @@
    "ts": "2026-12-22T21:01:27.496178+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices fuel inflation and raise costs for businesses and transport, which hurts overall economic growth."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Crude Oil Prices Today | OilPrice.com)",
+   "title": "Global oil prices surged as conflict in Iran and attacks on tankers intensified.",
+   "ts": "2026-12-22T21:15:59.596074+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sharp spike in crude oil prices fuels domestic inflation and hurts the trade balance in oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0cac3addee5ecad7",
-   "impact": 6,
-   "line": "Attacks on oil tankers in the Middle East have caused global oil prices to rise.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSF94NzVwdk5RWlRFNlNWV2lKS3R4MktQaHV2MVpVUEJIdU1mXzEtRlBkeEZTamdmMnFGSFFnOWg2SXZNZEU2N1ZiTkxoR0VhOWtFWEZXLWN6dDJ1eldqZWhCcl9YRGNUc3ByZDBkczVpWmdyYUxxZXdaVzVjdDlIOVBUQlFwZXEtS2U5ZVRTSVhRdw?oc=5",
-   "norm": "tanker attacks in middle east push global oil prices higher",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global oil prices can benefit upstream energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can impact vehicle demand and company margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Daily Inqilab"
-   ],
-   "title": "Tanker Attacks in Middle East Push Global Oil Prices Higher - The Daily Inqilab",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T03:55:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10341,7 +10320,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Nasdaq"
+    "Nasdaq",
+    "Barchart.com"
    ],
    "title": "Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices - Nasdaq",
    "topic": "Crude oil supply",
@@ -10757,6 +10737,37 @@
    "ts": "2026-12-22T16:21:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ebdf75509feb7ed1",
+   "impact": 8,
+   "line": "Global oil prices surged as conflict in Iran and attacks on tankers intensified.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
+   "norm": "opec loses its grip on oil markets after iran war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T21:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10779,7 +10790,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6681ca9813e897c4": 1,
+  "6681ca9813e897c4": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11515,12 +11526,6 @@
   }
  ],
  "seen": [
-  "5e32e3396e659099",
-  "a4ed946a493173ed",
-  "4f8dcf8dff900fe2",
-  "2ee63bf5c4e17346",
-  "700b07e67258facc",
-  "d91a837ecb3d0e6a",
   "8db03c5cc812e5e3",
   "008450f0ee0476dd",
   "39cd325a67b13c24",
@@ -15514,6 +15519,12 @@
   "5db661b4d033a464",
   "0a2d4b263656bd4b",
   "a023d83e8373fecf",
-  "6e8de85af9a7b3da"
+  "6e8de85af9a7b3da",
+  "24da8d1414abcc34",
+  "94d3369d7eddc7af",
+  "380eb841032fd3ff",
+  "edbb05009b79755d",
+  "ebdf75509feb7ed1",
+  "6ac1f47c758c522c"
  ]
 }
