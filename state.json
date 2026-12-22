@@ -369,35 +369,19 @@
    "ts": "2026-12-22T23:15:52.237093+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in trade taxes affect the cost of goods sold abroad by Indian companies and influence overall export health."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OWHJFb2h0WlJ5Nll6Ym04cWwzaUNSbmpfR0g3eWU3ZzhyR1BPTmRzVHFEMzlGMmV3dHhnQUszRUFoWTZtN1dvdk1QSDE4bjB5RXQzVVNEQXU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (파이낸셜뉴스)",
+   "title": "Brent crude oil prices jumped 3.63 percent due to attacks in the Middle East, continuing a five-day price rally.",
+   "ts": "2026-12-22T23:31:36.432877+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so rising global crude prices increase import bills and threaten broader economic inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e2f513cb25004416",
-   "impact": 4,
-   "line": "The RBI Governor asked banks to improve cybersecurity and resolve customer complaints faster.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGlOVloxYjl0ZWkteHVmSDc1d0dKLWxXbVFRYklBRWdqcmkxUkpxc0k2RU9mcmFYakJuU1drdy1NMVhTamItNGhjczd2QTNuYjFLSUZMV2M5YjJGbVNuUzNzZGJ5MWV5bVNVS091QVNnNzJBNWlxdGVCbWd2NEpYS1VLcTgzT0dUejkwT05JSV9uUVN1MVhMN0djYzFQTFVmYTBnRVlR?oc=5",
-   "norm": "rbi governor urges banks to strengthen cybersecurity speed up complaint resolution",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Stronger security and better customer service build long-term trust and stability.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "RBI Governor urges banks to strengthen cybersecurity, speed-up complaint resolution - NewsBytes",
-   "topic": "RBI banking security",
-   "ts": "2026-12-20T08:50:31+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10826,6 +10810,32 @@
    "ts": "2026-12-22T22:45:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "55871faa3bb3f973",
+   "impact": 7,
+   "line": "Brent crude oil prices jumped 3.63 percent due to attacks in the Middle East, continuing a five-day price rally.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OWHJFb2h0WlJ5Nll6Ym04cWwzaUNSbmpfR0g3eWU3ZzhyR1BPTmRzVHFEMzlGMmV3dHhnQUszRUFoWTZtN1dvdk1QSDE4bjB5RXQzVVNEQXU?oc=5",
+   "norm": "international oil prices brent crude jumps 3 63 as middle east attacks fuel five day rally",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit upstream energy companies but strain downstream refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "파이낸셜뉴스"
+   ],
+   "title": "[International Oil Prices] Brent Crude Jumps 3.63% as Middle East Attacks Fuel Five-Day Rally - 파이낸셜뉴스",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T21:46:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10840,7 +10850,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "25fe013d3836bdb8": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
@@ -11584,11 +11593,6 @@
   }
  ],
  "seen": [
-  "4752ad26d357d9df",
-  "151a623fee3bc844",
-  "bb7090a7be312b17",
-  "bfc81ff8bc563288",
-  "ffe2af13ebf68f0d",
   "ee8107a7301952b8",
   "6d984728f6295e81",
   "948b7464607ab705",
@@ -15583,6 +15587,11 @@
   "1e545e2bdddd2c65",
   "eb983b25c2b16a8b",
   "fb533a66f69220b0",
-  "f1567464848314b1"
+  "f1567464848314b1",
+  "687894d4d74facce",
+  "25fe013d3836bdb8",
+  "43203aab8d318223",
+  "a58c6d756cbc5ce0",
+  "55871faa3bb3f973"
  ]
 }
