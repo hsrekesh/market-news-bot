@@ -219,88 +219,39 @@
    "ts": "2026-12-22T19:15:54.689986+00:00",
    "verdict": "positive",
    "why": "Changes in US borrowing costs can influence global financial flows and investor confidence in emerging markets like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28zei1OcURYYm01eG54SnNVMEtBMXVrNzl5NzNLaVN5SDZGUE5ORGYyYUs4OHYyQlpmVDdWaGh5NnB5YlVGbm1oUzJpaUM0elJ3dEJwc2xFcFJDWHdXWmN3bmJkbFlvNlQtZElranZtbGZzNkl4VWdIZWNtb09sNHhqWjQ3Xzk2Qmg0X0JNa2NLekM2blZVSWdDSC1jNkRMcjNNUGdtUHE5VWpTbEtXUlNrUG5SNTh0dFBmNFRzSHJDaFVWcGtiVzc4dGZidGl4VWw0cFVFd3ZNeWhTelBPSw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (marketscreener.com)",
+   "title": "Crude oil prices jumped significantly in international markets.",
+   "ts": "2026-12-22T20:01:27.368480+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for countries like India, which can lead to rising inflation and pressure on company profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNk9tcEN5M1NrSkd6X1FhblV6NWZYcDB1VjdyTHluUGJCT0ItbXNiUV90WnhwTWFmRUVGaDNmWnM4RE9mTjFTYjdpd0hrT0pjV3ByNEtLRV9iek9fODhqZE55S1RnUWthSTBHdnA2dDZON21yMjNwR0o5S0RrSjNJNlZ0anBiRFlXMmZyT2xlUnhHY3NsRVEyQnpGdlZwZw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Crude oil prices surged by 2.9 percent to reach their highest level since December 3.",
+   "ts": "2026-12-22T20:01:27.368480+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for companies and can push up inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVo3ZXduZF95dmVSZ1JqMTQzNDR5RE5DdDlRU0NlMVM3bXhrUTR4SFRYVk5aT3JoYlJkSXFRZ3pGVzltVEhjVEVRSjU0dFI4T1JOLUh1OEJCWjdPeUQzUGxhSVR6UTFranFYSXZlZlh4M1ZjUlVZVGc4VmNxMGtSbjFTZi1ITjBlZG5HR2ViVVpjZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices surged due to worries about supply disruptions in the Gulf region.",
+   "ts": "2026-12-22T20:01:27.368480+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase production costs and stoke inflation. For India, expensive oil puts pressure on the country's import bill and currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c435e9a61912d766",
-   "impact": 5,
-   "line": "OPEC+ has deferred its production quotas for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3dWTlZaVUhPQ0dLcXVkTkgwZGdTUDlTVVNITVBva3BSYnNqOGNhM2xsVzF6MFJDdVBObzlQS0NmU21tQ1Z0UVZTQ2dJWURlc0RtZXF1djI4V1B3bGJReElpVjVBamtWLXd3b1lmZkdWQnM2VWJpVHdxd3R1c09aVUNB?oc=5",
-   "norm": "opec s deferred 2027 quotas when spare capacity becomes a political claim",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in oil quotas directly affect energy companies and fuel pricing trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "IndraStra Global"
-   ],
-   "title": "OPEC+'s Deferred 2027 Quotas: When Spare Capacity Becomes a Political Claim - IndraStra Global",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T03:17:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d14bc32f2804e9a0",
-   "impact": 6,
-   "line": "Foreign investors poured ₹30,683 crore into Indian markets in December.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTlRwQVVKUkdsNmxjdHJ4ekhiUFFLWlctNGdTdjRJaDhuRVlDa0Y0M0IxaFRfRTU5SDNBcEdCSk5XUHhaZnJWYk9ZY0NtRzEtdnhLSEw0U1haQk5kNTRzZ1BLaFhpQjF2NzQ2SW11eC1rRjlDVlVWSXlicXh6MGRGdzJCelNYLXFnTENyMlVGMGxnMEpURDllRDV3d2VRUk1HSFpXRHY1Q19YV3ZsYS12Y2c3RVZHb0RQWktYQTlRMkFMQjYzVlVlZXFQNW1OamNQUnFUX2E5X1hucmhVNFQ00gHkAUFVX3lxTE16eDdKMzhKYWdfWGZ4cEpKNU9EX1RVRmdJZTlXUjlycnRfSHlwbEFOVExHZkZPOFRCNy1BTll0RUM0YTJ0NktfTU82QnFQUmxOa3RPc0FKaVJrZEpjVnZ1dEdlMWJMZ3FhQWFZWEI4YmtHVE9QTWNzMXF0TlFGOWExSnVhNXVJV1g5OFVsNGdBazN1RW9jU3hyNVdaa2V5M08yMWdKOHBHQW94cXNuWmp5Q0hwUUNZdDJ2QTl5VHU0NU1LUmNjOC1yUVF3RERjMHhMVW5BNkdrUk9aN1pwSUtTSl83NA?oc=5",
-   "norm": "fpi inflows hit 30 683 crore in december strong fundamentals weakening ai trade may sustain foreign",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign inflows generally support broader market momentum including infrastructure stocks.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "FPI Inflows Hit ₹30,683 Crore In December, Strong Fundamentals & Weakening AI Trade May Sustain Foreign - Free Press Journal",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-20T04:24:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "163fae85102143b6",
-   "impact": 5,
-   "line": "Upcoming market triggers include US inflation, crude oil prices, NIFTY50 expiry, and foreign investor activity.",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX0hnTG9kMnBZcWp1R0lVR1RsWVVLUlprd19OMWdtelR5OXFpVmE1SkNVWFlZaHpETlhYeWczLVRpSHUzRGNsdUdhbjBxNkxIb0VIcjZnN3U1M3otWVFueldDQ2w5WE5tQnpZSzZGQ1hCZERzQzFfUE9kSEJoaHVzZkg5UEhsUWh1M0lhb2FnUDFWNDFUU2gwYmxyR2FQSnRkNFZub0dQX1Z2dTlEVWs1SUNNb25JaExpU2k4SFUwS1hWekpFYk83UXRzVTNTU0p4TktWWHZLZ0RxVDRzMWVfU1pWcVVYN3hOVmpyVkNlVVVOTVpjQlN5cFFkOUdvN2RSNnBUQ1RiUTg?oc=5",
-   "norm": "week ahead us inflation crude oil prices nifty50 weekly expiry and fiis activity among key market triggers to watch",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are a key trigger influencing energy sector stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Upstox",
-    "Dailyhunt"
-   ],
-   "title": "Week ahead: US inflation, Crude oil prices, NIFTY50 weekly expiry and FIIs activity among key market triggers to watch - Upstox",
-   "topic": "Market triggers watch",
-   "ts": "2026-12-20T04:33:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10708,6 +10659,89 @@
    "ts": "2026-12-22T17:45:19+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f2322bd51edaaa93",
+   "impact": 6,
+   "line": "Crude oil prices jumped significantly in international markets.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28zei1OcURYYm01eG54SnNVMEtBMXVrNzl5NzNLaVN5SDZGUE5ORGYyYUs4OHYyQlpmVDdWaGh5NnB5YlVGbm1oUzJpaUM0elJ3dEJwc2xFcFJDWHdXWmN3bmJkbFlvNlQtZElranZtbGZzNkl4VWdIZWNtb09sNHhqWjQ3Xzk2Qmg0X0JNa2NLekM2blZVSWdDSC1jNkRMcjNNUGdtUHE5VWpTbEtXUlNrUG5SNTh0dFBmNFRzSHJDaFVWcGtiVzc4dGZidGl4VWw0cFVFd3ZNeWhTelBPSw?oc=5",
+   "norm": "february wti crude oil contract last seen up 2 74 or 3 4 to 84 41 per barrel february brent oil last seen up 3 17 or 3 5 to 93 78",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy producer revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "February WTI Crude Oil Contract Last Seen Up $2.74, or 3.4% to $84.41, per Barrel. February Brent Oil Last Seen Up $3.17, or 3.5%, to $93.78. - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T19:46:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "654eded7142176b3",
+   "impact": 5,
+   "line": "Crude oil prices surged by 2.9 percent to reach their highest level since December 3.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNk9tcEN5M1NrSkd6X1FhblV6NWZYcDB1VjdyTHluUGJCT0ItbXNiUV90WnhwTWFmRUVGaDNmWnM4RE9mTjFTYjdpd0hrT0pjV3ByNEtLRV9iek9fODhqZE55S1RnUWthSTBHdnA2dDZON21yMjNwR0o5S0RrSjNJNlZ0anBiRFlXMmZyT2xlUnhHY3NsRVEyQnpGdlZwZw?oc=5",
+   "norm": "crude oil surges 2 9 to its highest level since december 3",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce vehicle demand and squeeze margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Crude oil surges 2.9% to its highest level since December 3 - investingLive",
+   "topic": "Crude oil surge",
+   "ts": "2026-12-22T19:27:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "783bc6e7415937bc",
+   "impact": 6,
+   "line": "Crude oil prices surged due to worries about supply disruptions in the Gulf region.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVo3ZXduZF95dmVSZ1JqMTQzNDR5RE5DdDlRU0NlMVM3bXhrUTR4SFRYVk5aT3JoYlJkSXFRZ3pGVzltVEhjVEVRSjU0dFI4T1JOLUh1OEJCWjdPeUQzUGxhSVR6UTFranFYSXZlZlh4M1ZjUlVZVGc4VmNxMGtSbjFTZi1ITjBlZG5HR2ViVVpjZw?oc=5",
+   "norm": "crude oil soars as gulf supply disruption concerns increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Soars As Gulf Supply Disruption Concerns Increase - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T19:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10723,7 +10757,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "25fe013d3836bdb8": 1,
-  "282d756ceaaaf3a9": 1,
+  "282d756ceaaaf3a9": 2,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10731,7 +10765,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "654eded7142176b3": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11467,17 +11500,6 @@
   }
  ],
  "seen": [
-  "aa691a1622a69f9e",
-  "8b44bdaf760e0281",
-  "1f533c05baa2addc",
-  "eb8a2914769c2287",
-  "f9b00e06e3c0e381",
-  "98590389b8bc22a8",
-  "64b354d391a26400",
-  "cebd858e8ec3e156",
-  "63272f524f6c02cd",
-  "755898099cb00c7b",
-  "1a7ceaf66a2d1f40",
   "79e97b6f065b9019",
   "f38c3d9986ba5fb7",
   "5a0aafb28ee1c004",
@@ -15466,6 +15488,17 @@
   "f79c1e103e18da29",
   "af2f07768ff0d8e0",
   "39114500d9d2602a",
-  "21ba3e8f8d3f7503"
+  "21ba3e8f8d3f7503",
+  "577ec87b320992aa",
+  "542dc6df4b64bd76",
+  "19157bb7234f7877",
+  "b3d6f636d19c7e63",
+  "72f4f1187ee28601",
+  "4b23c6c74f58ffef",
+  "0a33d0da58e6749b",
+  "7ba4fd632f7ab066",
+  "f2322bd51edaaa93",
+  "654eded7142176b3",
+  "783bc6e7415937bc"
  ]
 }
