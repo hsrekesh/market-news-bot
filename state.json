@@ -49,35 +49,19 @@
    "ts": "2026-12-22T09:31:14.077792+00:00",
    "verdict": "mixed",
    "why": "Markets care because international trade rules directly affect the revenues of Indian companies selling goods to the US, which can influence overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkxaLWI5czRHNVBmMkktMFk0TEVMeHdWR01SRVdVQWlHeVJPUlhIbXZQbkdYSlltS2k1ZEJISWVkQkl3dXhwWmpUdTJuQTR0Wksxak1fVl9kd2Y2ZDExNTNkTENQZVh6Z3hvV2g0MzVIbXJqLVlIVElPUEI2c1FXLU0zcnRWSnZ5VUtMSmpWSThRS2dVT295TXNxYksya2xYR1J6RXl0OG94UUk5UWlKaHRISXk0SkRYdWhadU1sdEZKUmx4YnZvYUlVSWNfSml4dEJ4aDh4VlBENlXSAdsBQVVfeXFMT0JMWi1iOXM0RzVQZjJJLTBZNExFTHh3VkdNUkVXVUFpR3lST1JYSG12UG5HWEpZbUtpNWRCSEllZEJJd3V4cFpqVHUybkE0dFpLMWpNX1ZfZHdmNmQxMTUzZExDUGVYemd4b1doNDM1SG1yai1ZSFRJT1BCNnNRVy1NM3J0Vkp2eVVLTEpqVkk4UUtnVU9veU1zcWJLMmtsWEdSekV5dDhveFFJOVFpSmh0SEl5NEpEWHVoWnVNbHRGSlJseGJ2b2FJVUljX0ppeHRCeGg4eFZQRDZV?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "Morgan Stanley says US tariffs might rise in 2027 and slow down the cooling of price rises.",
+   "ts": "2026-12-22T09:46:09.481687+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US tariffs can keep inflation stubborn, potentially keeping interest rates higher for longer globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "bbd06aa379070428",
-   "impact": 6,
-   "line": "The US central bank has raised interest rates, affecting global markets and gold prices.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TelpER2Jjamhwei1QWTk0UXZRYk93ckpJdk9tbWhhV0hkRUpNaDhXOTFIdzRGaVptbF92b053QW1kci1aRFZIbVdvQy1vSDF0dHRMeHNJRHk1X0NMNzE3a09CemQwY2RQRjFYNFRsUTdWemFFOHJzU054dw?oc=5",
-   "norm": "us fed raises interest rates what it means for gold prices and global markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global interest rate shifts can influence borrowing costs and foreign capital flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
-   "topic": "US interest rates",
-   "ts": "2026-12-19T07:29:07+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -8993,7 +8977,8 @@
    "sectors": [],
    "sentiment": 1,
    "sources": [
-    "News18"
+    "News18",
+    "ET Now"
    ],
    "title": "Sebi Board Meeting Today: FPI Disclosure Relief, Rs 1 Lakh SME IPO Entry, Fund Monitoring; Key Proposals To - News18",
    "topic": "Sebi board meeting",
@@ -10570,10 +10555,35 @@
    "ts": "2026-12-22T09:22:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "09e34679600cc8f8",
+   "impact": 5,
+   "line": "Morgan Stanley says US tariffs might rise in 2027 and slow down the cooling of price rises.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkxaLWI5czRHNVBmMkktMFk0TEVMeHdWR01SRVdVQWlHeVJPUlhIbXZQbkdYSlltS2k1ZEJISWVkQkl3dXhwWmpUdTJuQTR0Wksxak1fVl9kd2Y2ZDExNTNkTENQZVh6Z3hvV2g0MzVIbXJqLVlIVElPUEI2c1FXLU0zcnRWSnZ5VUtMSmpWSThRS2dVT295TXNxYksya2xYR1J6RXl0OG94UUk5UWlKaHRISXk0SkRYdWhadU1sdEZKUmx4YnZvYUlVSWNfSml4dEJ4aDh4VlBENlXSAdsBQVVfeXFMT0JMWi1iOXM0RzVQZjJJLTBZNExFTHh3VkdNUkVXVUFpR3lST1JYSG12UG5HWEpZbUtpNWRCSEllZEJJd3V4cFpqVHUybkE0dFpLMWpNX1ZfZHdmNmQxMTUzZExDUGVYemd4b1doNDM1SG1yai1ZSFRJT1BCNnNRVy1NM3J0Vkp2eVVLTEpqVkk4UUtnVU9veU1zcWJLMmtsWEdSekV5dDhveFFJOVFpSmh0SEl5NEpEWHVoWnVNbHRGSlJseGJ2b2FJVUljX0ppeHRCeGg4eFZQRDZV?oc=5",
+   "norm": "us tariffs may edge higher in 2027 risk slowing disinflation morgan stanley",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "US tariffs may edge higher in 2027, risk slowing disinflation: Morgan Stanley - The Tribune",
+   "topic": "US Tariffs Inflation",
+   "ts": "2026-12-22T08:02:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T08:45:55.592237+00:00",
@@ -10584,12 +10594,14 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "36a6dadbfd479b35": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "69d6ca55e045b371": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11291,30 +11303,6 @@
   }
  ],
  "seen": [
-  "f8e43aa718a0b3fe",
-  "4c68d6afc50814b9",
-  "4eb36eb8eaefdf1f",
-  "7d468738fb207970",
-  "b7e4af093c8e0d3b",
-  "c2c7bfaa00f8c7c5",
-  "9274a30e2a802397",
-  "726c046bb8588537",
-  "96455adbec3f8fb4",
-  "664a556450e8c3ed",
-  "85a1148a7a162f8d",
-  "ac31c1bb21087b7d",
-  "c91fc6e9c42ce548",
-  "6b43a11af61b381a",
-  "35cb6391bcdc3980",
-  "6306400800509136",
-  "02c697661467fab9",
-  "3469eaa0f52868f4",
-  "e338b9f056b08d2f",
-  "246d1931a5ed9853",
-  "801cbeeda9c9de24",
-  "3db28370dd6a703b",
-  "2a1f87ecf1fe01eb",
-  "412be85b0a29fd04",
   "18e55857e12a7713",
   "73691c332bc4c14a",
   "e727f7d00ba9033d",
@@ -15290,6 +15278,30 @@
   "d954e89a5aef3051",
   "2c421934517717eb",
   "f5888bf36971ce10",
-  "7664234f2a186440"
+  "7664234f2a186440",
+  "826f6cf2226436a1",
+  "8d4e4bed9f79134d",
+  "be82ae366ee5d3aa",
+  "7889879424040fb0",
+  "ddfda892fb3b458c",
+  "039db79966575319",
+  "1b030a9e24b9b5f6",
+  "2d5564334be78de5",
+  "935abf4b9277a058",
+  "1a731abbfda57e61",
+  "0585723dc0c31b6f",
+  "eb8425bc0c955764",
+  "f86eb0d40fbe2f35",
+  "50972d27fe294d18",
+  "36f80782398676b9",
+  "ab96ef4323eacd3b",
+  "ae7509abe125f282",
+  "a60469df2a1959db",
+  "0fb2c564dfcf3444",
+  "60401516f476b873",
+  "a25b9a4baf11a048",
+  "c7b7a3258817b5fe",
+  "a9bcb758bebc375b",
+  "09e34679600cc8f8"
  ]
 }
