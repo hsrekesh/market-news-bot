@@ -29,36 +29,19 @@
    "ts": "2026-12-22T15:15:53.237898+00:00",
    "verdict": "positive",
    "why": "Markets care because regulatory changes directly affect market liquidity, the ease of doing business for companies, and investor protection standards."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Financial Express)",
+   "title": "People in India are searching online about a stock market crash, high oil prices, and interest rates.",
+   "ts": "2026-12-22T15:31:17.689072+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because widespread public worry about crashes and high costs can change how people invest and spend their money."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9cb456dd686716b8",
-   "impact": 3,
-   "line": "The RBI governor stressed the need to bring more people who lack bank accounts into the formal banking system.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjNhZnpsLU1DR3NpREZiLUlKaWVpY2pUWF9MZU11QkxPNEZTa3NHYWJhajNYd2JSbHFyYmlaYWZ3eTMxY1B4MXplUEFKVlR4dURPZ3NsWk16RFEtSjRfRTZTZUhvYWcxb1o1MWk5QURfdUgzb1RNUWlZTlFQQ1laTTdoLTN5NTRVb19fNGF1VGlPTlJsRUZ1SjlicXloWXQwVk01Ql930gGmAUFVX3lxTE5SM2FmemwtTUNHc2lERmItSUppZWljalRYX0xlTXVCTE80RlNrc0dhYmFqM1h3YlJscXJiaVphZnd5MzFjUHgxemVQQUpWVHh1RE9nc2xaTXpEUS1KNF9FNlNlSG9hZzFvWjUxaTlBRF91SDNvVE1RaVlOUVBDWVpNN2gtM3k1NFVvX180YXVUaU9OUmxFRnVKOWJxeWhZdDBWTTVCX3c?oc=5",
-   "norm": "need efforts to reach people who do not yet have bank accounts rbi governor",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "More people opening bank accounts can increase deposits and customer base.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "OrissaPOST",
-    "Press Trust of India"
-   ],
-   "title": "Need efforts to reach people who do not yet have bank accounts: RBI governor - OrissaPOST",
-   "topic": "Financial inclusion push",
-   "ts": "2026-12-19T15:02:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10504,6 +10487,32 @@
    "ts": "2026-12-22T12:49:57+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "other",
+   "id": "10bb242ca2741477",
+   "impact": 5,
+   "line": "People in India are searching online about a stock market crash, high oil prices, and interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5",
+   "norm": "google trends market crash 90 oil 6 repo rate lead india searches",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Public focus on high oil prices affects energy sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Financial Express"
+   ],
+   "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
+   "topic": "Google search trends",
+   "ts": "2026-12-22T14:02:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10511,13 +10520,14 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T15:01:38.946724+00:00",
- "last_risk_check": "2026-12-22T14:15:53.921640+00:00",
+ "last_risk_check": "2026-12-22T15:31:17.689072+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "1d9893e80868a6c0": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10529,10 +10539,11 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
+  "8f6f3436bca7e08c": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b921547cdbcedbfd": 1,
+  "b921547cdbcedbfd": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11247,18 +11258,13 @@
   {
    "score": 53,
    "ts": "2026-12-22T14:15:53.921640+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-22T15:31:17.689072+00:00"
   }
  ],
  "seen": [
-  "28ab49e0ca278106",
-  "b1a109fc6337c59a",
-  "96b6490af9ac9bf1",
-  "8bed36a0b31584c7",
-  "f95aaa06e82fbfd3",
-  "32196fb749b37e91",
-  "d416902d57863424",
-  "7235bd89d015e98a",
-  "30d72dcf0fae11f7",
   "c9f5b0f00132f0a3",
   "c877caf27b0c7c3b",
   "cea9933b7dfb1946",
@@ -15249,6 +15255,15 @@
   "cadd54e3c8b4e9e9",
   "58f19ecd1dc58c9f",
   "610979477bc32593",
-  "1504b9bd79c70d7d"
+  "1504b9bd79c70d7d",
+  "013997e31e6bc102",
+  "e6cbb952ccdfa656",
+  "ce87289b55b2cb99",
+  "f2aa816adb738523",
+  "5ef528709e104582",
+  "54902405714300b5",
+  "93a6e8a4bda95d7f",
+  "7298a3e56c2ba832",
+  "10bb242ca2741477"
  ]
 }
