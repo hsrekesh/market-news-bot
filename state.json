@@ -89,61 +89,29 @@
    "ts": "2026-12-22T04:31:10.168630+00:00",
    "verdict": "negative",
    "why": "Markets care because selling by foreign investors reduces stock prices, which impacts overall market wealth and investor confidence in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3pwU0dNc3gwYVRJc2I4dTJyMHBGankwM0l4UUowN0ROaFp0X3VJUUFlUmJzejRJYlVSTTVSaFF2S2tXTkRnM1IxUWpzTVdwOTVpeDc4NzQwT1VlQ040QUdGNTVuQVdlQTEyczNXekM1amF2ZG1xTjdDSXJxUWYzTGpwQ3JQanlQUVlheWpqZE9sTU56MzhoWEFJeXFIU1VFVnlISlZwYnBvdmNWbGd3eUdGc1VvNUljZW84ZnZGLTdNRDJBaWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Brent crude oil prices are near $90 per barrel due to ongoing tensions.",
+   "ts": "2026-12-22T05:01:20.686830+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and can push up inflation. This puts pressure on the country's trade balance and currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnVzX3BmUkRBbUFETHRRMUxQMTRXaFVHM3RlQk53Y1BqSVhVajNCbzByOXdVT2g5SlBoNDJvbW1wV0RadFVvZklQWG53cFFsZHI5dzBoQ3lrVG52Si14VkhtVGlwalBSRE1NNEhGZ24zTXltUXFuOXl4ZmZHQS12N2hOOTNxOXpDYldJbk51ZTNkM0xnSm1idUViRTdrYXhxblZneGdYa0tlQ1BIY2ZzZGxUNzBFTHItR2ktenNpSTNnNTFZMTE2RUVMOXdCaFnSAdQBQVVfeXFMTjdkYnBDQmEtQmxYekpPc3ZHN2NnSk45c3BMbXVHNXFYZmZpbklHSEdhSkFGQWZyTHVCRTVoZUN3RWw4cE1fZmlBZWZhLUNMNlRmbkJGdzdiNG9SWUNuWkNoX3hUbFBwMU44dkNkdGVPSlltWXhuRTdBY1JDQ1Q5RFRvdHA3dk5tZ3QxR2w2MTNEY09WbFdCRXJVS3hQZzlZdVFOY0JKeWU0ZmxYbFRNQkF1UW9zeGhvX1ljQnFqY1IzLUR6QWxwbEFNdk9IWlZUSklWVTY?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ETV Bharat)",
+   "title": "Indian stock market indices Sensex and Nifty fell due to high crude oil prices.",
+   "ts": "2026-12-22T05:01:20.686830+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import bills, hurts company profit margins, and pushes up inflation in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "30472be68ff966fc",
-   "impact": 4,
-   "line": "Global oil prices settled slightly higher due to US inflation hopes and supply concerns.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaU5kZ1JwUVprenZfUUdIeHRMMlVXM3I3LUFFWl93cEZTVGI4OVg4MUVqVTRBSmpaT1U3SGdsMFA2RGdmclZNTDJMSVhyenJYX1J6VTFzMEhMbkFFMGhENFlEQ1NqWUZlVDdjbEt3Mmd2MThHTUdMRHhKWWU0RU9sR1N5U1k2Q3J3SklVNU1SM3RtekpPa19kMFRWbEZVU0p3STFQbklDeGJscTh2TnotazdJY0NEbjlhNURLZU5OZ2syZy1fS1dNd3BXYzg?oc=5",
-   "norm": "oil prices settle slightly higher as optimism around us inflation data outweighs opec supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices settled slightly higher amidst competing market factors.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Settle Slightly Higher as Optimism Around US Inflation Data Outweighs OPEC Supply Concerns - EnergyNow.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-18T21:08:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6e00bed3a838a730",
-   "impact": 5,
-   "line": "Global oil prices jumped 6.2 percent in one week due to attacks on oil ships.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
-   "norm": "brent rises 6 2 in week to dec 18 after tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Nation Thailand"
-   ],
-   "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T23:53:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10599,39 +10567,62 @@
    "ts": "2026-12-22T04:14:01+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e67085421c2c33bd",
+   "impact": 6,
+   "line": "Brent crude oil prices are near $90 per barrel due to ongoing tensions.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3pwU0dNc3gwYVRJc2I4dTJyMHBGankwM0l4UUowN0ROaFp0X3VJUUFlUmJzejRJYlVSTTVSaFF2S2tXTkRnM1IxUWpzTVdwOTVpeDc4NzQwT1VlQ040QUdGNTVuQVdlQTEyczNXekM1amF2ZG1xTjdDSXJxUWYzTGpwQ3JQanlQUVlheWpqZE9sTU56MzhoWEFJeXFIU1VFVnlISlZwYnBvdmNWbGd3eUdGc1VvNUljZW84ZnZGLTdNRDJBaWc?oc=5",
+   "norm": "crude oil prices today brent near 90 amid tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices can benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Crude Oil Prices Today: Brent Near $90 Amid Tensions - HDFC Sky",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T04:13:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ae016f73385ab23e",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty fell due to high crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnVzX3BmUkRBbUFETHRRMUxQMTRXaFVHM3RlQk53Y1BqSVhVajNCbzByOXdVT2g5SlBoNDJvbW1wV0RadFVvZklQWG53cFFsZHI5dzBoQ3lrVG52Si14VkhtVGlwalBSRE1NNEhGZ24zTXltUXFuOXl4ZmZHQS12N2hOOTNxOXpDYldJbk51ZTNkM0xnSm1idUViRTdrYXhxblZneGdYa0tlQ1BIY2ZzZGxUNzBFTHItR2ktenNpSTNnNTFZMTE2RUVMOXdCaFnSAdQBQVVfeXFMTjdkYnBDQmEtQmxYekpPc3ZHN2NnSk45c3BMbXVHNXFYZmZpbklHSEdhSkFGQWZyTHVCRTVoZUN3RWw4cE1fZmlBZWZhLUNMNlRmbkJGdzdiNG9SWUNuWkNoX3hUbFBwMU44dkNkdGVPSlltWXhuRTdBY1JDQ1Q5RFRvdHA3dk5tZ3QxR2w2MTNEY09WbFdCRXJVS3hQZzlZdVFOY0JKeWU0ZmxYbFRNQkF1UW9zeGhvX1ljQnFqY1IzLUR6QWxwbEFNdk9IWlZUSklWVTY?oc=5",
+   "norm": "stock market today sensex nifty drop amid elevated crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Elevated crude oil prices create cost pressures and market volatility.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "ETV Bharat"
+   ],
+   "title": "Stock Market Today: Sensex, Nifty Drop Amid Elevated Crude Oil Prices - ETV Bharat",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-22T04:22:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T02:31:23.601688+00:00",
@@ -10648,6 +10639,7 @@
   "599e3532d388e311": 1,
   "5c0af342d4abd070": 1,
   "5e3d1a2e914ec8ac": 1,
+  "62e36b26dc5c2039": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -11334,44 +11326,6 @@
   }
  ],
  "seen": [
-  "b1341c7eacffc696",
-  "1c4b8c45a797e42a",
-  "a1a1fa5d6dbb0967",
-  "804a8553c2007de1",
-  "d4ad32e8148562d8",
-  "0355bf7ab8a08bf4",
-  "4c055b7f6caab097",
-  "9ae3e2fde438e800",
-  "5911ce01051a5f4b",
-  "f03e2c3b53c18370",
-  "1f20f111850bf8f3",
-  "aeac05fb4c72877b",
-  "0d106ed444f47d7b",
-  "d88f247c438b9783",
-  "975d9e465d5a0b38",
-  "3b1eb83a72add691",
-  "2e782ae2004d98fc",
-  "8e0614187ef1b321",
-  "602c6745c39057ba",
-  "c3a92ad8e7abae00",
-  "de156f25a6b747e3",
-  "350254aa8472e1b2",
-  "41e99d968af6d81c",
-  "90d0a60a14d9e776",
-  "2c01ba7d91ab1355",
-  "199f70c7f7f7f94a",
-  "eb1ca1112b005296",
-  "076b76df751b4835",
-  "dee4250f8fd5df4d",
-  "300164ddff757f02",
-  "9e8ebcfb2db538c3",
-  "ce0b1aa2cb7c6cad",
-  "ca6008636251624d",
-  "fc5b97419c789179",
-  "5c454f2a1fd72f38",
-  "dbdb425c9b95c9ce",
-  "0933735bb6cef93a",
-  "fde2584598ad104e",
   "db0eb819bc90341f",
   "42ac5f437afe0278",
   "1af180ec28c87cfe",
@@ -15333,6 +15287,44 @@
   "827a0d72b7b2000e",
   "61e870660da1be8a",
   "54b956e6b206bce4",
-  "8cab9d6629ef3c15"
+  "8cab9d6629ef3c15",
+  "ae028a6da3db93f1",
+  "a44784093df82e3f",
+  "2c0ca1921564b9de",
+  "4cf454757ed3ed4d",
+  "8940459ad43e84d7",
+  "ceb0e69411649fd3",
+  "9e4cf461c2d3c413",
+  "94f1ee64a0569ac6",
+  "c2c3a299d4c8b51d",
+  "c5c6cbba52737718",
+  "f24ed683a285e010",
+  "2d4852f23193db8d",
+  "793553f6420e2ceb",
+  "b4f77b5293cf3536",
+  "521abfcf552f1708",
+  "cb252157da65801f",
+  "468400706136c6f7",
+  "ae67c474e67d6f4e",
+  "189af3b7e660a209",
+  "e9e597105ce4db21",
+  "fd0d17216c0588f1",
+  "d09d3748c6a55586",
+  "40b4e8f3cf6b9e02",
+  "ece04435894f8c15",
+  "8d0e5a5d4edc9231",
+  "4e8d3d2b6b5e6192",
+  "b0cd0997a674df83",
+  "da09dc780f750649",
+  "488ccbc01c9ab0b7",
+  "8c563d608e47fff7",
+  "b3636e680195be15",
+  "95e2136e597fa30c",
+  "7cf16ad28b22437a",
+  "077eb7e747f6f745",
+  "fe86ccc239b9fc53",
+  "26847a16d0767847",
+  "e67085421c2c33bd",
+  "ae016f73385ab23e"
  ]
 }
