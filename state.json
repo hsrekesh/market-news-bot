@@ -359,36 +359,19 @@
    "ts": "2026-12-22T22:31:11.608111+00:00",
    "verdict": "mixed",
    "why": "Changes in US interest rates influence global money flows and can affect the value of the Indian rupee against the US dollar."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV05IcG80eDlUczlod1BWbENWaERfTW9PdFliNGppeTBDWWEwY3IzbF9HQTNQNW5qMlc5UG5TRk8tQlBaUkFrcldhdEFhbS1tVi01LU5KV2RpZ0V3NG5xNHVCNjRDTGdvYWlMOHd1Vl9NQTViVkxNU3ZITGs5U01DdC1LbWczM19IRTBpQg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (JournalArta)",
+   "title": "India faces a 17 percent US tariff under an interim trade deal, which is lower than its rival countries.",
+   "ts": "2026-12-22T23:15:52.237093+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in trade taxes affect the cost of goods sold abroad by Indian companies and influence overall export health."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "917eb07236b1ce3e",
-   "impact": 5,
-   "line": "Brent crude oil prices rose because Iran increased attacks on ships.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJjaTk0WjZNb1RmNURLRkg2WUdfbkZlc0FtYWp2WDJvNWxMX0xJLWtJcndZRExOX0hINVEyYXlIRnRCYUhySzdGbmZLMmowUG1BNVkzVXItZkI5UUR4a1BQOVVxeHVGUEhtdFR1WGJ3ck13WHlzNTVDU2tFOEFDQlc2TGNCTnFmRTdWQjF3WDdNY3MxdjhxU09GZEFRWGp0dDBEME5qMWhKbnktZE1zaVhPZ1Fjb0kwWUE?oc=5",
-   "norm": "brent crude climbs as iran escalates ship attacks but a crash is still possible",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Invezz",
-    "Howl.link"
-   ],
-   "title": "Brent crude climbs as Iran escalates ship attacks, but a crash is still possible - Invezz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T08:44:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10823,6 +10806,26 @@
    "ts": "2026-12-22T22:16:47+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f1567464848314b1",
+   "impact": 5,
+   "line": "India faces a 17 percent US tariff under an interim trade deal, which is lower than its rival countries.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV05IcG80eDlUczlod1BWbENWaERfTW9PdFliNGppeTBDWWEwY3IzbF9HQTNQNW5qMlc5UG5TRk8tQlBaUkFrcldhdEFhbS1tVi01LU5KV2RpZ0V3NG5xNHVCNjRDTGdvYWlMOHd1Vl9NQTViVkxNU3ZITGs5U01DdC1LbWczM19IRTBpQg?oc=5",
+   "norm": "india faces 17 us tariff under interim deal below rivals",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "JournalArta"
+   ],
+   "title": "India Faces 17% US Tariff Under Interim Deal, Below Rivals - JournalArta",
+   "topic": "US Tariff Deal",
+   "ts": "2026-12-22T22:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11581,13 +11584,6 @@
   }
  ],
  "seen": [
-  "9ebc8a8c0f0b0782",
-  "7aa3e8de3110c0dc",
-  "882ebc6cbc80904c",
-  "a2cd51d6c21bf388",
-  "6f85f7f3e5b55524",
-  "37e8ba5a99e80bc6",
-  "56b90f1ee7aedab8",
   "4752ad26d357d9df",
   "151a623fee3bc844",
   "bb7090a7be312b17",
@@ -15580,6 +15576,13 @@
   "9e14d3b12d203083",
   "cf0f65065bcedd5f",
   "18671f8ce991b26b",
-  "983bc3d8648d1182"
+  "983bc3d8648d1182",
+  "06e34db55f2ea78f",
+  "8813c9128e111eeb",
+  "ea86a7c9d34f2bf6",
+  "1e545e2bdddd2c65",
+  "eb983b25c2b16a8b",
+  "fb533a66f69220b0",
+  "f1567464848314b1"
  ]
 }
