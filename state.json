@@ -79,87 +79,29 @@
    "ts": "2026-12-22T07:15:48.208047+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase costs for companies and can push up inflation. India imports a large share of its crude oil, making the broader economy sensitive to these changes."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQdIB8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "The RBI December 2026 policy may affect personal loan interest rates like those from Bajaj Finance.",
+   "ts": "2026-12-22T07:31:23.597611+00:00",
+   "verdict": "mixed",
+   "why": "Changes in central bank policies influence borrowing costs across financial institutions, which affects consumer loans and market liquidity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UF9Mc0x1Qnpia3YzT0lCS3hRbEFXQVBvSHR3dF9oU0FDbG1zNnM0aGFHNEdkemVMRUlkNUZxeHZDdEl3TXpCeGhsai1ZajBzaEI2UTFhZXNReG8?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (AzerNews)",
+   "title": "Crude oil prices fell slightly while remaining high due to ongoing political tensions.",
+   "ts": "2026-12-22T07:31:23.597611+00:00",
+   "verdict": "mixed",
+   "why": "Global crude oil prices dictate the cost of imported energy for India, influencing the broader economy and trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e5f659bba400593c",
-   "impact": 5,
-   "line": "Global tensions pushed up crude oil prices on MCX while gold and silver fell.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVh1Q3JETzJRQzd1NnJRTlRsSVlCZWlhc3VfdV8xRnZ2dnIwTC0wajZEcmJYVUJoTGpyT3dVcU9XWU1rSW9PSjNWZXQxVTd3b01LR0o0aVlSeVZDbkU3el9wYXI1MXdPczl3QlZQbXhLMU9Sc1hWeG56X0VfUllPV0dSWlNJSWtzZnMyeg?oc=5",
-   "norm": "weekly review geopolitical tensions trigger sharp rally in mcx crude oil gold and silver prices decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices saw a sharp rally due to geopolitical tensions.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Weekly Review: Geopolitical Tensions Trigger Sharp Rally in MCX Crude Oil; Gold and Silver Prices Decline - Hindusthan Samachar English",
-   "topic": "Crude oil rally",
-   "ts": "2026-12-19T05:51:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "81bb0b3b8afbad51",
-   "impact": 5,
-   "line": "Global oil prices recorded their biggest weekly rise since September following attacks on oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXdsdnNYTzBHb0dtWWcyTkhNQTBFc014SGZSaHgtblRHbHYwYVdVVG9JMHZoOElSTVVIT01KbEJuWkJFenlfb2RXMmNXaVRmUmFtRUdOaFFfS0JXUFFmZ3puaFpuZzcya21YMThDYlU5dVZ2Q3NRX0pfQWF2N2dtRy1XcnRMT0NxQ0loRVE5R1VGdWozTVNtbEFWdlJZbG9EOHlZU3NRSFptUno5a0FSNlZWZWc0YXhhbVVRa2RrRmM?oc=5",
-   "norm": "brent posts best weekly advance since september after spate of tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration companies but increase costs for downstream users.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Brent posts best weekly advance since September after spate of tanker attacks - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T03:57:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "af8808c8ae3c9f46",
-   "impact": 5,
-   "line": "Global oil prices dropped below $85 as supply concerns grew and US reserves reached a 44-year low.",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSmMweXpVTUVRV2ZSbm44LXdjS2FUU2xWTFNwYXRBWHozRjFjOTBqdnNQZ19NMy1mN0VZQmU1U01NT2Q4NTBrYUFBUEpxdGlldUdza0cyRHN2NE5hNE5DQkRPUWhaS1l3WDhGMk5saGVpRDFlbUlZS1RsbmkwSEpIZW0tQkVtcXVLYnhXTXB2VTB1Mm9OTi1FZ3FERG1yVnp4NklSMXZpcHd3MHhYYWk5NDZDUy1MRkM3V3ZoUHZ6ZVZqS05LVWZYX0FFeVl6dGtsLThfdUtuWUZ0YVlBeGlzOW9fTUhTVXFXN3pObEhJcy1oQkhHNGdKamZUVEtlVXVwdkNraXRud3I5Mkt5RVJSZWdtTVZKOEpHSElGM180aXltQTV2TmJIVVptLTVoZ2MyTlN3?oc=5",
-   "norm": "midweek oil wrap brent tumbles below 85 on supply concerns us strategic petroleum reserve hits 44 year low analyst price targets on top companies",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices can impact revenues for upstream energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Stocktwits"
-   ],
-   "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies - Stocktwits",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T02:30:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10603,10 +10545,98 @@
    "ts": "2026-12-22T06:25:17+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "620444e7b7ad8501",
+   "impact": 3,
+   "line": "Gold and silver prices dropped on the MCX trading platform, while crude oil and base metals went up.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkRHdmN2ZHl1NzlwMy1HRTE1Z3RFZGh2STBLX0JoSEpzY2RfcDIxOF9sWEkxbXZGZXl5NDZBR2VoY2ZoU05GSXkwaDU4QWdtd0RFb1k4OWVscTNfRG1Ock4xdjNiY3JZaEY4YXRsUVNWZGhSUkZEc1c3TUs4M1lMSEwzSzdpWTY2V2RYYg?oc=5",
+   "norm": "mcx trading gold and silver slip while crude oil and base metals post gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Precious metals slipped while base metals gained.",
+     "sector": "Metals"
+    },
+    {
+     "direction": "up",
+     "reason": "Crude oil posted gains.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "MCX Trading: Gold and Silver Slip, While Crude Oil and Base Metals Post Gains - Hindusthan Samachar English",
+   "topic": "Commodity market movement",
+   "ts": "2026-12-22T06:52:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c707ca688c099b70",
+   "impact": 5,
+   "line": "The RBI December 2026 policy may affect personal loan interest rates like those from Bajaj Finance.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQdIB8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQQ?oc=5",
+   "norm": "how the rbi december 2026 policy could affect your bajaj finance personal loan interest rate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Central bank policy changes impact lending rates and borrowing costs for financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "How the RBI December 2026 Policy Could Affect Your Bajaj Finance Personal Loan Interest Rate - The Tribune",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-22T07:22:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3a0a01aa0ae80e3b",
+   "impact": 5,
+   "line": "Crude oil prices fell slightly while remaining high due to ongoing political tensions.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UF9Mc0x1Qnpia3YzT0lCS3hRbEFXQVBvSHR3dF9oU0FDbG1zNnM0aGFHNEdkemVMRUlkNUZxeHZDdEl3TXpCeGhsai1ZajBzaEI2UTFhZXNReG8?oc=5",
+   "norm": "azeri light falls below 97 as brent holds above 90 amid geopolitical tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly affect oil companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "AzerNews"
+   ],
+   "title": "Azeri Light falls below $97 as Brent holds above $90 amid geopolitical tensions - AzerNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T07:03:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T05:45:52.602522+00:00",
@@ -10617,18 +10647,19 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "3a0a01aa0ae80e3b": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "5f343f949c148e3f": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a671d55c6a88a72e": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11317,23 +11348,6 @@
   }
  ],
  "seen": [
-  "e35a6e73b5308c0a",
-  "1e494d4a12d58725",
-  "3f7cf2c875f84521",
-  "36e87bf96c027c9e",
-  "0814c1b722ba980e",
-  "fad5e01cde69e75a",
-  "b7bb49c5af03a07d",
-  "e91f1da41cf12a1f",
-  "cbe5e5582b1da031",
-  "4b163b2b19227088",
-  "bbe3634e18a25a3a",
-  "6e28d49472d100a9",
-  "3374cbaada127239",
-  "e0c0c02916b25fc8",
-  "38497f39e9f0aa10",
-  "7464f28123b85b31",
-  "48f0ae3bab42d45f",
   "e9cdcb4e9eb43a7b",
   "60250783b4dd4bf6",
   "adf288eb01de2a03",
@@ -15316,6 +15330,23 @@
   "c9e9afdb0e276975",
   "815c3e4f5d7b18ac",
   "1b8df5ece4e43891",
-  "cea6bb400624c5ee"
+  "cea6bb400624c5ee",
+  "261e424aa77993e3",
+  "8f67d3c816a4a133",
+  "62ba0aca16cbd0bb",
+  "5021dd2b427dc852",
+  "452e70c28fd504f6",
+  "e437ee6d23f0934f",
+  "e6feea1ec84a2262",
+  "eb643dd6e542aa16",
+  "6ce923ffa8637aa4",
+  "7e56529012e3ef1d",
+  "3fd478d4955832da",
+  "d2ac51d5f536e64c",
+  "1adc206f91548156",
+  "620444e7b7ad8501",
+  "c707ca688c099b70",
+  "80e484424f4acf52",
+  "3a0a01aa0ae80e3b"
  ]
 }
