@@ -224,89 +224,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "80098d3522de1d7d",
-   "impact": 5,
-   "line": "An explanation of how RBI repo rate changes affect home loans and monthly installments.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0ZVZMT2haWTNhRGU2azBsUjJDdnpTaGhiM2FVY3V0MzhsdG1YX1dseUJrclFUY0gxVHNDb196V2NDdlBJcEF3RkQ3TEc1UW40dmd3bUdnNHg3cTdxNTBvZzNNcGxZakxqdmZEM056NUlIZw?oc=5",
-   "norm": "what is repo rate how rbi interest rate changes affect home loans and emis",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in central bank lending rates affect lending margins and loan demand for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Housing demand fluctuates depending on whether home loan EMIs become cheaper or costlier.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "What Is Repo Rate? How RBI Interest Rate Changes Affect Home Loans and EMIs - LiveChennai",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-20T01:52:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "09f97e167c173852",
-   "impact": 5,
-   "line": "Iraq wants to double its oil production with US help, raising questions about oil cartel unity.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1gyNURZbGNDZ2RwS0U1UUpRQ28ycWQ4aVl4TV84VFFjZnY1aldObU83T3VwNEVTSV9odVZuaVVQaG9aWHR2cnotbEN0QmhCcFVfTGdlVUVVRjlFYmUzT0pJcWlTREhKUVczWkg0U0ctN3lBa2Z4WTJTNl9pdVNNWXJqNVNLN1E2VGtJTFBaMEVxZmtQVFFFUjgtM2lyVGdNWnljOHpkbmVZX2tqTWdNU2dn0gGwAUFVX3lxTE4xcWdnQlU5SG1XM3NYc1FQdHp3Q3RfbVNyVEcyWWxBbi0tVXE4Tk1jRkd1Y3ZVbFRIMUNnclhNWXVMckVlNUdxUDBpRmRRcHVqekRTUWRiQmVIRDY4ek5hQVptcl9sdE1qSG9tb2Z1QW1tWmhyU0dpNGNXOVhiWTVhMnBldUFlSW04d18tM0lvRWxNTWEzMlE1WmVpMmdnX1JTYnppei1vT0E1YUZ2b0JD?oc=5",
-   "norm": "iraq wants to double oil production with the help of the us does this threaten opec unity",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Potential changes in global oil production and cartel unity can impact energy companies and oil refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Українські Національні Новини (УНН)"
-   ],
-   "title": "Iraq wants to double oil production with the help of the US — does this threaten OPEC unity? - Українські Національні Новини (УНН)",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T04:16:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3c5346ab66ba585a",
-   "impact": 5,
-   "line": "Gasoline and oil prices saw a sharp increase on December 20th.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWXhfeUQ2MjcxRERBYmJsLThrQWlFbnIyQ1JBVEFKLTNUY2hZN29NRXlPSEVqUXNDMWlyeHYxQmpELVhhV19yRmp1clpnRGRCaWdoc2pFRENLc0sxSy1Ma3Q1eVFmS09acUNfSU9LRmNiSENKeXA5OUhXcU1Fa25kMzRLOFVHbm9vYWNQQzFFUW85OXBBbVJn?oc=5",
-   "norm": "gasoline and oil prices today december 20th simultaneously increase sharply",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher gasoline and oil prices increase values in the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Laodong.vn"
-   ],
-   "title": "Gasoline and oil prices today, December 20th: Simultaneously increase sharply - Laodong.vn",
-   "topic": "Gasoline and oil prices",
-   "ts": "2026-12-20T04:19:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "c435e9a61912d766",
    "impact": 5,
@@ -10713,6 +10630,84 @@
    "ts": "2026-12-22T18:52:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "af2f07768ff0d8e0",
+   "impact": 3,
+   "line": "An evening update report on crude oil prices was released by Economies.com.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnZrZDNrS3NGT21oZE1CcTVwV3ptUDhXbGhwV2dUdHRsd3dENXcwbWlrTlJmdk56SXpjNzdPalItdDMtdFlraW5IY01wSVlFajY4NjlSSVVCSmN1SjNvSm5aX1RsaDNLdV8xU0ROTFRnX1g5VUp5Q2wzcE5MZ3BSaGlUQy1aVWdMY0hXZ18xdWo5THNRcnQtOTZyNERpcUU?oc=5",
+   "norm": "evening update for crude oil 22 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil updates directly relate to energy sector tracking.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Evening update for Crude oil -22-12-2026 - Economies.com",
+   "topic": "Crude oil updates",
+   "ts": "2026-12-22T15:30:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "39114500d9d2602a",
+   "impact": 3,
+   "line": "Norway's crude oil production dropped by 8.7% in November compared to the previous year.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnlaNmhXTVpGRHJZV0hzcEFhWGtpVzBuYUFvZkF6SDNFYnczd2I3cF9EZ2JrMHhtNEF5OXdsTm1NQ3ZXWTlRZ3hGLUZzV1hRU2NaR2ktcTdobjBxUklZeHJ5ZEF1bWd2amRTRnpkZThaUTNaYUl0X1NNZms4czVmUUhkRmV6Wm1zZ0VvSS13?oc=5",
+   "norm": "norway s crude oil output fell 8 7 year on year in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower oil supply globally can support energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Norway’s crude oil output fell 8.7% year-on-year in November - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T16:02:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "21ba3e8f8d3f7503",
+   "impact": 3,
+   "line": "Analysts expect a weekly drop in U.S. crude oil supplies.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSE9BMlotWk90a0Y0cXNjLThHeXFNOUJ6Y1NBc0Q1UUR2M0FQajZDd0pxeHNxRzZMbEJESy1oUjh2czI1d0NGT0tnem9JNGM0VkF3LUFzTy10RXp6UTJBUnhvRDFZQm12U081dkdNQ0hpUTl4WWZzbGxTcVM5eHRCUDdtNW1kaVpVQUhYbkhFdjdxNG9ob2t2d0pHN0FEMUFIQnlYajFEUW5aWG5yY3c?oc=5",
+   "norm": "analysts see weekly decline in u s crude oil inventories",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in oil inventories affect crude prices and energy company stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Analysts See Weekly Decline in U.S. Crude Oil Inventories - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T17:45:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10728,6 +10723,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "25fe013d3836bdb8": 1,
+  "282d756ceaaaf3a9": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10735,14 +10731,13 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "654eded7142176b3": 1,
+  "654eded7142176b3": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "af2f07768ff0d8e0": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11472,17 +11467,6 @@
   }
  ],
  "seen": [
-  "de2bee20f011a24a",
-  "febbf1af3ebccf2f",
-  "92daea5dba89e4ea",
-  "cf57b3eb341c60cf",
-  "74bcbed3b918cd86",
-  "2e39abd6939cd730",
-  "1064c5948e70fb07",
-  "d10c72059a96e3b0",
-  "89cd8be80893da11",
-  "7834850e0b59bd09",
-  "e1c83f6e254bcd1e",
   "aa691a1622a69f9e",
   "8b44bdaf760e0281",
   "1f533c05baa2addc",
@@ -15471,6 +15455,17 @@
   "536a8056bfa0f8c9",
   "0ade92c459ce7a6b",
   "87ffa2e15cbf1d47",
-  "a5dd5d0a496769e0"
+  "a5dd5d0a496769e0",
+  "183c42884c64dd77",
+  "14722b2b03891e01",
+  "92ba10579642129c",
+  "e6e9c128911df34e",
+  "d76dbe67e28823dd",
+  "a61aba7b961bcf5a",
+  "0847d41726aba365",
+  "f79c1e103e18da29",
+  "af2f07768ff0d8e0",
+  "39114500d9d2602a",
+  "21ba3e8f8d3f7503"
  ]
 }
