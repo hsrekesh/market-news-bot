@@ -1,86 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "16991fbadbe8b977",
-   "impact": 3,
-   "line": "Nigeria's crude oil production fell to 1.542 million barrels per day in October, according to OPEC.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeks0cnFoMmQtNUdPQUZQSlBIM2xGaHZfUGpEMDVKQndaSV9LeFZvaXdrcDg4YXJpNUZ6NnFyR3VwS0ZVbzYzenN1WWtwNlBJUlYxQ3Q2NW00MHY5MXNERFlPbTJhYlF2MzdSMzNlV3B6Q2U5WnlhWnJyUlhaVDRTaktXc1VtX2pFQ3JLM28wUU1XczQ5VFZFVlRuQQ?oc=5",
-   "norm": "nigeria s crude oil production drops to 1 542m bpd in october opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Fluctuations in global crude oil production impact energy companies and refining margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Realnews Magazine",
-    "APAnews - Agence de Presse Africaine"
-   ],
-   "title": "Nigeria’s Crude Oil Production Drops to 1.542m bpd in October – OPEC - Realnews Magazine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T02:54:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "The US central bank raised interest rates and signaled more hikes for 2027.",
+   "ts": "2026-12-22T06:01:39.823885+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America draw money away from other countries, affecting currencies and stock markets worldwide."
   },
   {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "65dadd7fab1c9abf",
    "impact": 5,
-   "line": "The US has placed sanctions on two Indian companies and three executives over trade involving Iranian oil.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3QzVEo2NE43XzBSZHhtUjBnVXh4ZDZYLXN6amVManp3TU5lY3ZsNk1MR2VfcDFtV0w4SDlfS1laZ1N0OWRRNFBTZnhhV1g0SG5VdGFPSk13dWI5UTZGTW0wWFNqTkowQmRxYXFaVDg5a1VRbDZTQXRZZ1l1YjZTRzltbWkzOWRSMkVyNXNjeGZzaWNYcmxtNEE1NjFhRzBNOTJCMmdwOF9JZ0JyNkJhQmYzTHFHUU4wNDU5Y01MRkY5SFFGTWJqWWpoX2JyUE5DTW16dkV0Rnc?oc=5",
-   "norm": "us sanctions 2 indian firms 3 executives over iran oil trade in major seven country crackdown world news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Sanctions related to oil trade create regulatory and operational uncertainty for energy businesses.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "News18"
-   ],
-   "title": "US Sanctions 2 Indian Firms, 3 Executives Over Iran Oil Trade In Major Seven-Country Crackdown | World News - News18",
-   "topic": "US sanctions on Indian firms",
-   "ts": "2026-12-19T02:43:51+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "a0e9582e22d88527",
-   "impact": 4,
-   "line": "The US has placed sanctions on two Indian firms and three executives for ties to Iran's petrochemical trade.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWll5YzM5ZWUyV29GWW1jQzBoNkF1YlNUMUFxTXRwME1PQnBobWlqRVZyM21FVk8wekdxUjh6X2c5M1pEQVpUZ1liYmVSVEU5cXFOYWFyQ09nOGlEQjVNRUd0ejFacWp0MGRwczgzRldIdkVHUEVFUXJzY2xvaEhuUnJJNDhocTBJUVlhX1MwWFJYcHhLbmVWNEdDWDNoVTdYdmwzZXc3M3dZNjFBb1J3QjN0RmQxbE1ybGhvOFZLLXZIeUNCVUVDS0FB0gHPAUFVX3lxTE1BLXBZRlF2dGgzRmg0ODByblpMTUtVbjdSOFFoYlRWeFk3OFRYUUExZ2NId040WWMzN3ppR2hIQThraWlWS0dLc0lhSjJzTHhyNmMzSmtzVVFLOE5vTHVrdDB3LUE3aTRNV0FEcE95MS1ZVElyUGdNMUU2a3hYUVNsWmNlS0Vxa3A2MVRIaU0tcm9XOV9Fcl9ubUJ1VFdpNng4M09xbFVqcW1ZU3BJcHZNLUZPTDk4ZTkyVTRtX0JMTy1kdjhRNXpvc0JTQ1Fndw?oc=5",
-   "norm": "us sanctions two indian firms three executives in fresh crackdown on iran s petrochemical trade",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Sanctions related to Iranian trade increase regulatory and operational scrutiny on energy-linked supply chains.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Statesman",
-    "The Pioneer"
-   ],
-   "title": "US sanctions two Indian firms, three executives in fresh crackdown on Iran’s petrochemical trade - The Statesman",
-   "topic": "US sanctions on India",
-   "ts": "2026-12-19T02:57:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb21FakY1cDFINkt0MkRDREVzQWtsQTJwYko0VXM3aUt5c2tnckJzaFhSRlU1OUpiMFotRkQ3c3hQLXhMcm9lbUMwX1ZSTlBwd09QajkzTEM2LWotQXpzcjdGc3pkRTV0cHF4Tm9tTmd2QmF0dmE1bGQ3azA2c2lCMDVPNEJSaWZOcmg0bzAwMnlzYzllOENjSHBWcXFJaEx1VkVQRk9nWExXWExFYzdlMHYtN3JseDVRc1BISlJEYlIwUzTSAcgBQVVfeXFMUElpazFKZF9Pbnh4OW11WHJ0aUZCMXZJb0poTFZITDVKTS1BV0gwaU01QWdDQ194eldrZ1JrMXdpLXF0cnliUHVnWGtMYmdFTkNnd3JGLUV2X2V2VDFodm1Fd1ZhT0g2SHM0V2Vqa3U5Mzh4Nk1KN2F3dTQtLVhFR3UwVEVmSlRLNERLNFJxdkxsMUtGNi1EOHRPTFFib3FlREhGWVFqTzRvWGxGb2JZRF9NVm8yM255aE00SnU4RFVQT3RNNnczVC0?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Free Press Journal)",
+   "title": "The market regulator SEBI is holding a board meeting to discuss easier rules for foreign investors and cheaper SME share offerings.",
+   "ts": "2026-12-22T06:01:39.823885+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes to investment rules and fundraising costs can influence how easily money flows into Indian companies and smaller businesses."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10527,6 +10468,78 @@
    "ts": "2026-12-22T04:51:36+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "27b596804dc1cdd9",
+   "impact": 6,
+   "line": "The US central bank raised interest rates and signaled more hikes for 2027.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
+   "norm": "us federal reserve raises interest rates signals further hikes in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027 - INDIA New England News",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-22T02:46:59+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9ab595de8d5febfa",
+   "impact": 5,
+   "line": "The market regulator SEBI is holding a board meeting to discuss easier rules for foreign investors and cheaper SME share offerings.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb21FakY1cDFINkt0MkRDREVzQWtsQTJwYko0VXM3aUt5c2tnckJzaFhSRlU1OUpiMFotRkQ3c3hQLXhMcm9lbUMwX1ZSTlBwd09QajkzTEM2LWotQXpzcjdGc3pkRTV0cHF4Tm9tTmd2QmF0dmE1bGQ3azA2c2lCMDVPNEJSaWZOcmg0bzAwMnlzYzllOENjSHBWcXFJaEx1VkVQRk9nWExXWExFYzdlMHYtN3JseDVRc1BISlJEYlIwUzTSAcgBQVVfeXFMUElpazFKZF9Pbnh4OW11WHJ0aUZCMXZJb0poTFZITDVKTS1BV0gwaU01QWdDQ194eldrZ1JrMXdpLXF0cnliUHVnWGtMYmdFTkNnd3JGLUV2X2V2VDFodm1Fd1ZhT0g2SHM0V2Vqa3U5Mzh4Nk1KN2F3dTQtLVhFR3UwVEVmSlRLNERLNFJxdkxsMUtGNi1EOHRPTFFib3FlREhGWVFqTzRvWGxGb2JZRF9NVm8yM255aE00SnU4RFVQT3RNNnczVC0?oc=5",
+   "norm": "sebi board meeting today will easier fpi norms cheaper sme ipo entry reshape markets",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "SEBI Board Meeting Today, Will Easier FPI Norms & Cheaper SME IPO Entry Reshape Markets? - Free Press Journal",
+   "topic": "SEBI board meeting",
+   "ts": "2026-12-22T05:15:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b675a62d08cbe0a2",
+   "impact": 3,
+   "line": "Analysts expect U.S. crude oil supplies to drop and refined product stocks to increase last week.",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52UW5YV25scTNtU2Z1OFVfWXlQNzVEa2VjLVVkOUNSUVlxWWlXUlZHdjZLbzRjVEY0Uk1KLTJqWXpXLTNIVTNoUzl1Qktod0ZjZmIwX25ucG5UaXB2LXc?oc=5",
+   "norm": "u s crude oil inventories expected to fall last week refined product stocks likely to rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in crude oil and refined product inventories impact energy companies and global oil price trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Sunsirs"
+   ],
+   "title": "U.S. Crude Oil Inventories Expected to Fall Last Week; Refined Product Stocks Likely to Rise - Sunsirs",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T02:37:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10534,7 +10547,7 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T05:45:52.602522+00:00",
- "last_risk_check": "2026-12-22T04:45:59.592093+00:00",
+ "last_risk_check": "2026-12-22T06:01:39.823885+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10542,6 +10555,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
+  "43d998c8ea1639d4": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10551,7 +10565,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "9ab595de8d5febfa": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11231,23 +11244,13 @@
   {
    "score": 52,
    "ts": "2026-12-22T04:45:59.592093+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2026-12-22T06:01:39.823885+00:00"
   }
  ],
  "seen": [
-  "d70bdf7bca443116",
-  "acb1fb9968fb1d1e",
-  "eb803a63c85b110a",
-  "5b94f36f072eaee8",
-  "b51b788275e6983d",
-  "182877eba0a53e36",
-  "5243ee3172c4c96e",
-  "4c34685f522e8bb7",
-  "d99e9f99f0a8abe3",
-  "b0c1ec462a09f13f",
-  "a33c6fed203787bc",
-  "c67df62cb6a8506e",
-  "de8539cde01ac920",
-  "10ce7aaf1803e238",
   "0dfb37218c0aa700",
   "684348df69718ac3",
   "8bcf6798d6878920",
@@ -15233,6 +15236,20 @@
   "f8943dc766aa07a0",
   "0ba3b72df586fe0b",
   "7196bb073e48834f",
-  "7c2883616bb75e34"
+  "7c2883616bb75e34",
+  "d6d095d76862696f",
+  "79aa88f96da49bc8",
+  "717e3ed09258a3d6",
+  "b7d0a3a0e26bb2f1",
+  "5e287f65972cad03",
+  "da0625a7dc447a85",
+  "36be9cde817f5a7a",
+  "08ec2ee50d7c07e2",
+  "ea598db6a6c5cca2",
+  "df3fe30b6f3f99c0",
+  "6e24d566924e4455",
+  "27b596804dc1cdd9",
+  "9ab595de8d5febfa",
+  "b675a62d08cbe0a2"
  ]
 }
