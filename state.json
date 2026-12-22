@@ -149,61 +149,29 @@
    "ts": "2026-12-22T18:15:54.943742+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports a major share of its oil, and rising crude prices can increase inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1dfQjBnUWw4akVlYk5HN2lUQm5ubk96ZTkxcHJiZ2d1dUQ3VFFUWFE4SDEwTlhOU3VUbkZ6c3I2SGQtaGdEckp3WktWNjI1T0NJTU5CajAyYVdlSHo0WDBRcDljZFJJMWVVUm8wNnEyY1BBbS1SR3I2MGljdnEwLTUxWGdpTk9Dd0NOUTFNVGxUSGFOanNhamFXdXpDX2p4aDV2VzdJRWFLV3lzTGNwYnRwdENUZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Global oil prices jumped due to fires near the Hormuz shipping route.",
+   "ts": "2026-12-22T18:31:17.821065+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so expensive crude means higher import bills and potential inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTlzM21FQXZ6cDR4U1JjV1lZUkg3VXhVSWY3Slo3SUxZSlRxQkZab0ItN0V5ZmI1TDVFUXduNTd3cWR0Nl9VTEhWUUR3VjdXaW9aUDBTblFXT2tOeVRRUmhoQUd1ZkNCS2VIWTJPV051dU9qZFNsaW5LdmpERHlhVw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Arbiterz)",
+   "title": "Crude oil prices rose with Brent reaching $93.56 and WTI hitting $84.36.",
+   "ts": "2026-12-22T18:31:17.821065+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can drive up inflation and pressure the domestic currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "afe412a8217c0bbc",
-   "impact": 3,
-   "line": "World oil prices experienced a volatile week according to reports on December 20.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFgwWFE3RWtja05xc0d0WVRZb1pzYmlfbDd3amVYa3VWTF85eGFrVmhfdWNMdldGSkYtSm0xOTZQNF9HckVwU3B2VFZmVTY2QUhXdUYtUHNMMUJMblJyamQzc2FmaEVCV3Zkb3lObW1Zd0RadlBBS0tscjE2b2JLOXJxaXhRTldCd3ItUEZIc3ZRZw?oc=5",
-   "norm": "today s fuel prices december 20 a volatile week for world oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil price volatility directly impacts energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Today's fuel prices (December 20): A volatile week for world oil prices. - Vietnam.vn",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T01:22:56+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b48ee0f9b42f31f2",
-   "impact": 5,
-   "line": "Global crude oil prices increased, with Brent Crude rising to $90.02 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KRnIxNzRSemNMZmtVdU53ajVjYl9OdVJPS3Vob2Q5ZEx3cHp4N2FzRUY0ZS1hVG9HYzNSd1ZROXJaMDd3RUpiaGlNam5QMU9Sa1BmNkV2d196WTFPYjlrXzhldjZLR3RJa1A0elRZUzJTQ3BJTk1kVnJhWFU0SWM?oc=5",
-   "norm": "brent crude rises 0 40 to 90 02 as murban gains more than 4",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly increase revenues for upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Sada Elbalad English"
-   ],
-   "title": "Brent Crude Rises 0.40% to $90.02 as Murban Gains More Than 4% - Sada Elbalad English",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T00:43:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -7404,7 +7372,8 @@
    "sentiment": -2,
    "sources": [
     "Bloomberg.com",
-    "The Business Times"
+    "The Business Times",
+    "Advisor Perspectives"
    ],
    "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
    "topic": "Crude oil and inflation",
@@ -10626,7 +10595,8 @@
    ],
    "sentiment": -4,
    "sources": [
-    "Financial Express"
+    "Financial Express",
+    "The Financial Express"
    ],
    "title": "Rupee sinks, stocks slide as crude oil prices surge - Financial Express",
    "topic": "Crude oil surge",
@@ -10659,6 +10629,58 @@
    "ts": "2026-12-22T18:08:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8ee249602a3d3463",
+   "impact": 7,
+   "line": "Global oil prices jumped due to fires near the Hormuz shipping route.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1dfQjBnUWw4akVlYk5HN2lUQm5ubk96ZTkxcHJiZ2d1dUQ3VFFUWFE4SDEwTlhOU3VUbkZ6c3I2SGQtaGdEckp3WktWNjI1T0NJTU5CajAyYVdlSHo0WDBRcDljZFJJMWVVUm8wNnEyY1BBbS1SR3I2MGljdnEwLTUxWGdpTk9Dd0NOUTFNVGxUSGFOanNhamFXdXpDX2p4aDV2VzdJRWFLV3lzTGNwYnRwdENUZw?oc=5",
+   "norm": "oil price forecast wti 84 49 3 5 86 89 brent 93 43 3 1 96 55 upside targets on hormuz fires",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($84.49, +3.5%) $86.89, Brent ($93.43, +3.1%) $96.55 Upside Targets on Hormuz Fires - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T17:55:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c01d72f532447321",
+   "impact": 5,
+   "line": "Crude oil prices rose with Brent reaching $93.56 and WTI hitting $84.36.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTlzM21FQXZ6cDR4U1JjV1lZUkg3VXhVSWY3Slo3SUxZSlRxQkZab0ItN0V5ZmI1TDVFUXduNTd3cWR0Nl9VTEhWUUR3VjdXaW9aUDBTblFXT2tOeVRRUmhoQUd1ZkNCS2VIWTJPV051dU9qZFNsaW5LdmpERHlhVw?oc=5",
+   "norm": "oil prices today brent climbs to 93 56 wti hits 84 36",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Arbiterz"
+   ],
+   "title": "Oil Prices Today: Brent Climbs to $93.56, WTI Hits $84.36 - Arbiterz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T18:01:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10683,7 +10705,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "8ee249602a3d3463": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11416,17 +11437,6 @@
   }
  ],
  "seen": [
-  "de523dde4b33525f",
-  "cabb7d3f743f5ecd",
-  "ae8b591b51c68e0f",
-  "9a86b1549a76fd4c",
-  "0da6029e96ce0239",
-  "8f30a731e973a72b",
-  "81d73360514ad629",
-  "3ac3f3e52bca7e0a",
-  "b12a3872bc0c7766",
-  "fdcf42eff51310f9",
-  "d3f134d8f5eaa134",
   "c15ebb4a0e83d5ab",
   "ea9c5ab94a6cb803",
   "16991fbadbe8b977",
@@ -15415,6 +15425,17 @@
   "dbb4ef68080469f3",
   "a7a749ba7d192451",
   "0960f52b9cbb10f4",
-  "e346bc795f23f43d"
+  "e346bc795f23f43d",
+  "74480aeae11b33ac",
+  "b1c97d208943ca8e",
+  "5ab494bc55bb827b",
+  "e67ae485b34247f7",
+  "12b2b0122f8c6bb0",
+  "54c63735cd4dcbd5",
+  "d57bd150160fb68b",
+  "8ee249602a3d3463",
+  "c01d72f532447321",
+  "52815179ab951edb",
+  "56d5202d483c02d2"
  ]
 }
