@@ -119,35 +119,19 @@
    "ts": "2026-12-22T16:45:53.016682+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import costs and can fuel inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJiSDdCSFhGXzJlSUZHREd4QW9fQ0U3cF9ONVV6ZkRuNS1UNGZSclBsMjlNSlRPTTdXY1RUMkpqZzRmS3BYZVFjX2NaWjNoanB5elJFc21TUnVSVk5INW1QZzNJWnRsMkptb2xJb2YzSlhEWUg2QjV6TEFFQ2Z2MjdjUmRQaVF1Q3pEUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "Indian stock markets fell as rising crude oil prices neared $90 per barrel.",
+   "ts": "2026-12-22T17:45:50.850787+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases overall costs for India, which imports most of its oil, hurting company profits and economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9f1e9dbbe3865494",
-   "impact": 3,
-   "line": "Domestic fuel prices decreased while global Brent crude headed for a weekly increase.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaTRRTV9HT2dLck43YVhPd3BpV0tmYUlaaHQxNHJ4WGlCbkN1cHBYMGR6WGVES3hkTjN3VUs3ZUZtak1zaTJINnBLTDRxOXM4dnkyM0duZnllMHdKQnJhdi1kY1Y5Ym1keEIwbVM1TDVoLTM2SXNGb2NRd2t2dGRrNnJuM3JkV3hSOC16cXBmT2h2eUxnN09obnBkd09vMm1WMDhLcGhSVmt6TnlucE1UR3dYUWxmejhwQm1td29xWjhIcHVlaDU1b0p3?oc=5",
-   "norm": "fuel prices on december 20th domestic gasoline and diesel prices decrease simultaneously brent crude heads towards a more than 6 increase this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Domestic fuel prices decreased while global crude oil headed for a weekly increase.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Fuel prices on December 20th: Domestic gasoline and diesel prices decrease simultaneously, Brent crude heads towards a more than 6% increase this week. - Vietnam.vn",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T00:51:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10612,6 +10596,32 @@
    "ts": "2026-12-22T16:39:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b4ed28a462194772",
+   "impact": 7,
+   "line": "Indian stock markets fell as rising crude oil prices neared $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJiSDdCSFhGXzJlSUZHREd4QW9fQ0U3cF9ONVV6ZkRuNS1UNGZSclBsMjlNSlRPTTdXY1RUMkpqZzRmS3BYZVFjX2NaWjNoanB5elJFc21TUnVSVk5INW1QZzNJWnRsMkptb2xJb2YzSlhEWUg2QjV6TEFFQ2Z2MjdjUmRQaVF1Q3pEUQ?oc=5",
+   "norm": "sensex falls 446 points as crude oil prices approach 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices increase input costs and economic pressure.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex Falls 446 Points as Crude Oil Prices Approach $90 - INDIA New England News",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-22T16:54:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10619,11 +10629,12 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T15:01:38.946724+00:00",
- "last_risk_check": "2026-12-22T16:31:31.570839+00:00",
+ "last_risk_check": "2026-12-22T17:45:50.850787+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "0960f52b9cbb10f4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10639,7 +10650,6 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b4ed28a462194772": 3,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11362,12 +11372,13 @@
   {
    "score": 57,
    "ts": "2026-12-22T16:31:31.570839+00:00"
+  },
+  {
+   "score": 57,
+   "ts": "2026-12-22T17:45:50.850787+00:00"
   }
  ],
  "seen": [
-  "71294b200ada24c6",
-  "820bd1f3cd66e511",
-  "92d3b2dcdde58141",
   "72b846a51371ba0d",
   "6fcb31dc2bfde4a2",
   "d4fab72a6124e4c6",
@@ -15364,6 +15375,9 @@
   "80c8552973889fd7",
   "4c1cc2cd29410b23",
   "6b3f785f4f08cfd4",
-  "c6ff47dc3ba09341"
+  "c6ff47dc3ba09341",
+  "92cfbff882f5cd23",
+  "e15494cfde046094",
+  "b4ed28a462194772"
  ]
 }
