@@ -85,73 +85,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "b0f9d4b2e3948676",
-   "impact": 3,
-   "line": "Reserve Bank of India Governor Sanjay Malhotra urged banks to bring banking services to rural areas.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTk1tRnN3QV81V2JwN1NFbzJyS09fajFia2lRek9VbnRFRVRKR0JDb0cxd3o0QUJ1bmtjRDNNN1I0ZG5yVHUxcmFfSlV6RlBNWjRhb3c2REJMblE0R1ZKbWsyb3Z6NG1vZnFqQkg0UlZwS0pCckE1X2NkaTlIckc1TGRUbGtGdTVnSzdyaS03ZGYzTy05UEtCS1prdHJfcVBDSEVzUjVKNXdsSTBrM3Mxcg?oc=5",
-   "norm": "rbi governor sanjay malhotra urges banks to help rural unbanked",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Expanding into rural unbanked areas creates new long-term customers and deposits.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Public sector lenders often lead government-backed rural financial inclusion drives.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "RBI Governor Sanjay Malhotra urges banks to help rural unbanked - NewsBytes",
-   "topic": "RBI banking inclusion",
-   "ts": "2026-12-19T12:53:48+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": true,
-   "category": "monetary_policy",
-   "id": "985cd8702d105132",
-   "impact": 9,
-   "line": "The Reserve Bank of India increased its key lending rate by a large 50 basis points.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmlFeTlwSGZoY3pvMzVvdlFCc1I5NnJXdkxFd0pQMUJXMGtmUU9mOHE1LWpQcmdHWG0wOWRNdVpLX2JQVnBSUmpYX0VqMmN5RmpxVlh4SW15VXdINFdGbGlxZ1k4VjM2VTFhdExSdjR0N2lXelJuTmRmSm1oVUw4UnNtTWFkd0gzaGpMOW9OcFVqajlhTTZiQTFLTmpza2pKcHktazdRSjRtOGFic1JBRW9kN0szNGJjaFE?oc=5",
-   "norm": "rbi announces jumbo 50 bps rate hike amid inflationary pressures robust gdp growth",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher interest rates generally increase lending margins for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates tend to reduce property buying demand.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "More expensive vehicle loans can reduce consumer demand for cars.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Cityairnews"
-   ],
-   "title": "RBI announces jumbo 50-bps rate hike amid inflationary pressures, robust GDP growth - Cityairnews",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T11:03:39+00:00",
-   "unconfirmed": true,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "a78aa7fd3f137e87",
    "impact": 4,
    "line": "RBI Governor Malhotra urged banks to bring more unbanked people into the formal financial system.",
@@ -10590,6 +10523,58 @@
    "ts": "2026-12-22T10:05:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "4d7eb34b21e5e072",
+   "impact": 4,
+   "line": "The Reserve Bank of India tightened rules for risk management and internal checks at special financial institutions.",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+   "norm": "reserve bank of india all india financial institutions miscellaneous amendment directions 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Clearer risk and compliance rules improve long-term stability for large financial bodies.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Notifications"
+   ],
+   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+   "topic": "AIFI Governance Rules",
+   "ts": "2026-12-22T10:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "21dd9be8d9a648e1",
+   "impact": 4,
+   "line": "The Reserve Bank of India updated governance and risk management rules for Regional Rural Banks.",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+   "norm": "reserve bank of india regional rural banks",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Stricter governance rules improve long-term stability and risk management in regional banking.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Notifications"
+   ],
+   "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+   "topic": "RRB Governance Rules",
+   "ts": "2026-12-22T10:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10597,7 +10582,7 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T08:45:55.592237+00:00",
- "last_risk_check": "2026-12-22T09:15:56.904028+00:00",
+ "last_risk_check": "2026-12-22T10:31:13.018979+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10611,7 +10596,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "680ba649d0513c44": 1,
+  "63e319c4b0396fb5": 1,
   "69d6ca55e045b371": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -11311,36 +11296,13 @@
   {
    "score": 53,
    "ts": "2026-12-22T09:15:56.904028+00:00"
+  },
+  {
+   "score": 52,
+   "ts": "2026-12-22T10:31:13.018979+00:00"
   }
  ],
  "seen": [
-  "fd8bd6013854140c",
-  "b99bb7cd56557d48",
-  "505758cb7a3f18b2",
-  "e26ae9571510ebf8",
-  "85a865c95ad96a40",
-  "8d2e8b830bc719d0",
-  "8bad76cfdf29cbe4",
-  "edaf51cd74e2b6dc",
-  "a19c5aefd4afe0ea",
-  "9c37300f37620244",
-  "2b1619ba368d58bd",
-  "beb94026ac1ed9c3",
-  "8f431b1a3171b034",
-  "04bb4e6820ef0ef3",
-  "9453d6742ae5c379",
-  "5eede2fc1594151e",
-  "250a1bb5d34205d2",
-  "80c99e0d2396e614",
-  "b3e96e1bb1691cf4",
-  "dba57d7b9e29aa87",
-  "913bcd9593cb0b1d",
-  "7a0fdfd89fb56975",
-  "2f82e65105446974",
-  "557184b70a193ccc",
-  "585db165468257b4",
-  "039885ad85417241",
-  "a6621076bb11a574",
   "2f7797df5507139b",
   "9bf0c1213af4e90f",
   "6ba6afd3ad584f18",
@@ -15313,6 +15275,33 @@
   "516ba4c117abd748",
   "13b2ea65682714d5",
   "8e0dc33af0ee4a24",
-  "eff6ea7130566a42"
+  "eff6ea7130566a42",
+  "f2041d680e4838d8",
+  "3e6af7be241683c1",
+  "7b2b989d6239d6c3",
+  "f3cb7013af61945f",
+  "0e5948ff0667331a",
+  "21e5f489d13a06af",
+  "cbb2b1dc655adb74",
+  "30492fe732b13c2c",
+  "e0c289e6254bffad",
+  "96d7f166e5ffde19",
+  "c51f19fa31d4d6ca",
+  "c639c6334a7f0a70",
+  "42fa98e0a8c1280e",
+  "d39f78b6ed12869a",
+  "9170041dae6c08a9",
+  "2eb3646c98386173",
+  "662057a8720aa326",
+  "a33eec7abfdd492e",
+  "a1ba68a2ee9ccee5",
+  "f67b9df5a0d0a171",
+  "b73df67922b8736b",
+  "a3dbcca4d8326b02",
+  "680ba649d0513c44",
+  "4d7eb34b21e5e072",
+  "21dd9be8d9a648e1",
+  "6d670b81846f9a88",
+  "9e1967b98f69ed19"
  ]
 }
