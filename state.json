@@ -59,81 +59,29 @@
    "ts": "2026-12-22T09:46:09.481687+00:00",
    "verdict": "negative",
    "why": "Markets care because higher US tariffs can keep inflation stubborn, potentially keeping interest rates higher for longer globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVBpc3ZsMmRRNm1GNWJNZzJkOFZHX1N0NUI1N24xTW9ScHkxSm5BekhOTzRxTW94TVhQZWFXWEZfM3pVV0JqaXhFNEpkRDhIMXQySFJrYkstbjA4b3RGekYtbk43NC1ORk9PbXZia0NZbWhfSl93bVZPeWxQbXJFekd5Y0ZrWmNqWHIyWk9FODFpZWpsSkdF?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CMB News)",
+   "title": "Crude oil prices went up because supplies are tight in the near term.",
+   "ts": "2026-12-22T10:01:43.662729+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for energy companies and can fuel broader inflation. This impacts the overall economy and market sentiment."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdzdvVk5ob0JiWmxEWGdFbHVpcTNwbmgxVG0tc2xhLVo1QVhfRW5iYzB5WGpqTXVodENSdndBdVVzUjVUNkdmaFJzcm14YnZnUWFkVk9uNmJ3T2pIVmtUT01zc2RkYllLWVAxbUgxTTlDeF94TDRubjZ3ZnFhMU1sNE1MYkRDdVBuZHNzcVRlUm9CQWMtbE1JakhXak1Penp4cTFHYXdoM1Ftd2NOV25vSTM3SnhQZHFDR1FSMndUX3FpNmFMX2UzYkFxdTY0SlRVNkNLdjBsSnV2ZXNmZmR2VnRrLUVuSnJaMWlWR0QyRGgzY1RnTmFnZzFkV0h6ZzhfSmlDSy1KWG5jRUVmTVHSAZMCQVVfeXFMTUN2X2R3bThPQzRMMWF3LURhZjdUcmoxcTFKZXRaVF84OC1GbWZRV2gwV1oxd29GeEk4dmRTeVdYeU9ueWptRlphVjRTMkRYb09RS2E3T2pRUEs2Q3Zta2hMUVhsazZ1ZmVCbEVLSW8wb3dOT19QM2JzNnlmTVgzRG1ZT1lWWGhaalVSQ1NkY2t4ckozVGxBZlAxM2pvZTFmUUJkM3JadFNQUVE2cGNGZVJGN2tmeVlwQzhkZWh2TkNqN3h0aXYxX1J1TGdXVUJFWm1pUmhSTTE4N1AzalluQjBvUGFJTUlpYktJbmhrM1prOGU0WFAyVVZKRkZ2SW4tMENIUkJNbDE3X25jV0dLSmkyMk0?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "A new India-US trade deal gives tax relief to some Indian exports, but over half still face special duties.",
+   "ts": "2026-12-22T10:01:43.662729+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because export earnings are a major part of business revenues and affect the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e4482ff90752d010",
-   "impact": 5,
-   "line": "A report says falling energy prices might stop the RBI from raising interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFJpZi1Mb1FKQ3hldWgzekFQLThCU2Z2LW92X2gtUWdsbTduVU9wVzFqZkFoVUhyWnBDdm5qQ0dtckJmaWpVUXE1MFlfVUJGUXZ4SE5xdXdEUlhpbEpxdU4wYzZiVkNmQmJuaXk1RzZJTWlSYVFnblRIOFp3emdGOXpQUVExM1NkRE56UllrRlNYTklfUVNpcnJyWXFMaE91TVBBLTJab3d5UXRLRHg5aWF6czg4ZHlZemVYN2JaaTZMZjBOZTk0?oc=5",
-   "norm": "falling energy prices could limit rbi rate hikes icici bank report says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower pressure on interest rates can be favorable for banking operations and credit growth.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says - TradingView",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T10:52:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d1f80376b60991dd",
-   "impact": 5,
-   "line": "Gold prices in India dropped below one lakh rupees.",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBibi1jUXVEbUhmdEFieWtzWDlqWHN0bUJ6MFJ3NGM5RGZMWG5UcFluVTljQlZBYlBmOFhHZ3ZzclhsR09CbkVYc0pvSDBLNzVBdkZOWi1ySWNyWVd4Y3l6ZnMxR2Nsa0JtS2x0VWlla3g?oc=5",
-   "norm": "gold prices fall below 1 lakh will us fed interest rate decision trigger a further decline",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai",
-   "topic": "Gold price movement",
-   "ts": "2026-12-19T07:00:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2d407e53ec74b1be",
-   "impact": 3,
-   "line": "Foreign investors currently hold far less than the allowed limit in public sector banks.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcHNOMDhfcGUxUy1Lc2R2NUdoWFpXYjQ0Sno0aEphYjh0YjB0dVhIVExTb1hYYjZyd1l0NHdNZWxOajRzQnpHdEpsVDdQbnZzeTRuSmhHTTJOU0d1bkFtaFJ4VkdwMDFEQmZHOElYWXpYVUt5Rlc1U1ZmSU95NVJING5SNS1DSlB1TGtPWkhUbWJkek5zemhoRXRWYnYzQ29NdF8wa2V4V0NQbEZvZW1tem1OREtnVGFtRmp4UHk0NjNURkd1WHB1SFdiMzFLNzFZUXg4aTlUYmdjQUU4RkppRGItTkxfUkdwcXhfOTNSSlB0eF82dnc?oc=5",
-   "norm": "49 foreign cap for psu banks fpis haven t come close to filling the 20 they already have",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Foreign investment limits are being discussed, but current usage is low.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Gujarat Samachar"
-   ],
-   "title": "49% Foreign Cap for PSU Banks? FPIs Haven't Come Close to Filling the 20% They Already Have - Gujarat Samachar",
-   "topic": "PSU Bank foreign investment",
-   "ts": "2026-12-19T05:50:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10575,15 +10523,82 @@
    "ts": "2026-12-22T08:02:38+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4d99bca72255f783",
+   "impact": 5,
+   "line": "Crude oil prices went up because supplies are tight in the near term.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVBpc3ZsMmRRNm1GNWJNZzJkOFZHX1N0NUI1N24xTW9ScHkxSm5BekhOTzRxTW94TVhQZWFXWEZfM3pVV0JqaXhFNEpkRDhIMXQySFJrYkstbjA4b3RGekYtbk43NC1ORk9PbXZia0NZbWhfSl93bVZPeWxQbXJFekd5Y0ZrWmNqWHIyWk9FODFpZWpsSkdF?oc=5",
+   "norm": "crude oil prices rise on tight near term supply 22 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift energy sector stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Crude Oil Prices Rise on Tight Near-Term Supply, 22 Dec 2026 - CMB News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T09:03:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "36a6dadbfd479b35",
+   "impact": 3,
+   "line": "The price of WTI crude oil is facing a resistance level at $87.41 during its upward trend.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmNsbUx2NmVacXM0R2l2cU1qZjg5TFVYUXdQeFVudTFLZGF5dktacUF2cTBvdnQ5VW45V1U1RkhwaU05bTM3TnJpU1lOai1uMXVjV3g3MWJCR2VCbXlFZHNSUVhJdDRIQmVWOGRkUGZMb0wtTnRhenc4VTQ1RVF2bXpodXI1c2p3emhkOG9qZk0?oc=5",
+   "norm": "wti crude oil price forecast uptrend faces 87 41 resistance ahead",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "WTI crude oil price forecast: Uptrend faces $87.41 resistance ahead - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T09:32:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "68dbd08f21858fc7",
+   "impact": 6,
+   "line": "A new India-US trade deal gives tax relief to some Indian exports, but over half still face special duties.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdzdvVk5ob0JiWmxEWGdFbHVpcTNwbmgxVG0tc2xhLVo1QVhfRW5iYzB5WGpqTXVodENSdndBdVVzUjVUNkdmaFJzcm14YnZnUWFkVk9uNmJ3T2pIVmtUT01zc2RkYllLWVAxbUgxTTlDeF94TDRubjZ3ZnFhMU1sNE1MYkRDdVBuZHNzcVRlUm9CQWMtbE1JakhXak1Penp4cTFHYXdoM1Ftd2NOV25vSTM3SnhQZHFDR1FSMndUX3FpNmFMX2UzYkFxdTY0SlRVNkNLdjBsSnV2ZXNmZmR2VnRrLUVuSnJaMWlWR0QyRGgzY1RnTmFnZzFkV0h6ZzhfSmlDSy1KWG5jRUVmTVHSAZMCQVVfeXFMTUN2X2R3bThPQzRMMWF3LURhZjdUcmoxcTFKZXRaVF84OC1GbWZRV2gwV1oxd29GeEk4dmRTeVdYeU9ueWptRlphVjRTMkRYb09RS2E3T2pRUEs2Q3Zta2hMUVhsazZ1ZmVCbEVLSW8wb3dOT19QM2JzNnlmTVgzRG1ZT1lWWGhaalVSQ1NkY2t4ckozVGxBZlAxM2pvZTFmUUJkM3JadFNQUVE2cGNGZVJGN2tmeVlwQzhkZWh2TkNqN3h0aXYxX1J1TGdXVUJFWm1pUmhSTTE4N1AzalluQjBvUGFJTUlpYktJbmhrM1prOGU0WFAyVVZKRkZ2SW4tMENIUkJNbDE3X25jV0dLSmkyMk0?oc=5",
+   "norm": "india us trade deal offers tariff relief to 40 of indian exports but 53 face section 301 duties gtri",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI - The Economic Times",
+   "topic": "India US trade",
+   "ts": "2026-12-22T09:31:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T08:45:55.592237+00:00",
@@ -10594,9 +10609,9 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "36a6dadbfd479b35": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
+  "49ac039f6d5d26ff": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -11303,24 +11318,6 @@
   }
  ],
  "seen": [
-  "18e55857e12a7713",
-  "73691c332bc4c14a",
-  "e727f7d00ba9033d",
-  "ed45934f1a75e855",
-  "a9c381f219ea8152",
-  "df39235867ab8585",
-  "3697ef78f528f318",
-  "d27760e85f42973c",
-  "47f2f30fb4482d11",
-  "2e92cde0632766b5",
-  "f5aa7f601307942d",
-  "1798fae657638e67",
-  "47a4a7eda7a9d665",
-  "46d9b038f7220b63",
-  "99e0def0f49e31f2",
-  "bea555443294f935",
-  "43252adc7f3c0ba9",
-  "09ea29d389798b34",
   "aba2e2f8267f252b",
   "4868c2d9c1f9b446",
   "938af6127597342f",
@@ -15302,6 +15299,24 @@
   "a25b9a4baf11a048",
   "c7b7a3258817b5fe",
   "a9bcb758bebc375b",
-  "09e34679600cc8f8"
+  "09e34679600cc8f8",
+  "823404ff7a2b87e2",
+  "7df069816c4504d7",
+  "f6683634def839ee",
+  "f7eed31cdc7130a4",
+  "819f8017ad284e2c",
+  "b41247b9bfc7142d",
+  "70ff7b7050d02acc",
+  "810cfa657484129d",
+  "5ff309e540a1c656",
+  "41e27e39685729aa",
+  "5e9691a792acfe7c",
+  "5323b63ed30444dd",
+  "1544093fa5c99847",
+  "89ce7a4e83ef0589",
+  "4d99bca72255f783",
+  "36a6dadbfd479b35",
+  "308d8cd50517b2d9",
+  "68dbd08f21858fc7"
  ]
 }
