@@ -15,57 +15,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "3ac3981471c3a201",
-   "impact": 8,
-   "line": "The Reserve Bank of India has set the repo rate at 6 per cent following a rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ueDl0WmhxUXlBQlFURFp3SVl4ckQzZWx1ZUoxWk1fWDByYktLMXV2ZFhna1p6OFp4QklnT3FfVzNHQnAxZnd0ZFA3ZU1xSlMydGxVUjRjVHpxdVJaZjBSeDlNWS1YRlRmMWdOWnlzVUE2aHJtb3lLaFln?oc=5",
-   "norm": "rbi repo rate 6 per cent",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher interest rates can expand lending margins over time.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan rates can reduce property demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "rbi repo rate 6 per cent - bfsi.economictimes.indiatimes.com",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T21:19:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "3ba5805ba292b093",
-   "impact": 5,
-   "line": "The Bank of Japan has raised its interest rates to a 31-year high and hinted at more increases.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjRxUEJtLUlXbENXcTllc1lhMjV2UXBxaHJ4X0I1NGdqcVo5WWhHblB2dXVNbDlXcEgwS05tTEVyalRyYi1xTk01dmZRTjJ3WGt3U1lneUVTSW5YMTRJaFEzeEJVOFQzZENib1VRUm9HOEx3WGM2UUZiMk8taW5VbUUxcXQxZGpVejcwZDRJZDAtTGJHVmhCQUpCOExTaHk4M3B3aklNNnRlNmNCUEpBdDBiY0dpWUd3YU1PVlJEYXpMN0FCZWhvLUwtaHBZbllN0gHWAUFVX3lxTE1EWmFzVVhNbU9BWlg3bVZ2RHRmcWwzM2VUU0NMT3ZnZXY1VHRaZFlkSXB3ejR6TkFQZDUxd29BdmZvVDNpR09HQjRENE1ZejU3X0VSSFdweG13by1OWlhieEdPZWptai1zb1ZPQW05dFM0NktlbEl1NWdlbU95dnVVR25fdi1NWUJLR2I5NVZiWjZjUEpfc081RnNFVEFKTWlMRzhDampYWlFiWkU1WVQwWm5oSndKSkpQUERobkpETzZpaS1KamRBUzI3SU0xaHJCY2RSTUE?oc=5",
-   "norm": "bank of japan raises interest rates to 31 year high signals more hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Bank of Japan raises interest rates to 31-year high, signals more hikes - Business Standard",
-   "topic": "Bank of Japan rates",
-   "ts": "2026-12-18T16:46:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "bd3698a53e5302f3",
    "impact": 8,
    "line": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 per cent to control rising prices.",
@@ -10504,6 +10453,63 @@
    "ts": "2026-12-22T02:46:53+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "90c23f00ff258db2",
+   "impact": 3,
+   "line": "The Sensex dropped 377 points to 83,278 as state-run banks and pharma shares fell while crude oil neared $90.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFJqeHBnSkQzN0lvQU5pSUpualN2cGtVRWdENlctYVRLcjlJbFlvRVhqSlYzbS1XbnFBQ1ZqR0ZKSEsxeFN6YmhTSkk5Ykc3aTg1VWZEOUR1a3hKZWF2LUNvWjVWdFVIT1B2UXMwQVNaT0NNREpaSGQ2UWo2akJvOW5xY2Z3ZzJJTlpJR0JwUzlRVVE?oc=5",
+   "norm": "sensex falls 377 points to 83 278 as psu banks pharma stocks drag and crude oil near 90 rattles investors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Shares fell and dragged the overall index lower.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Selling in pharmaceutical stocks pulled down the Sensex.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "International Business Times Australia"
+   ],
+   "title": "Sensex Falls 377 Points to 83,278 as PSU Banks, Pharma Stocks Drag and Crude Oil Near $90 Rattles Investors - International Business Times Australia",
+   "topic": "Stock market fall",
+   "ts": "2026-12-22T02:32:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bd9252a68a1f96ab",
+   "impact": 4,
+   "line": "Global oil prices remained steady as attacks near Hormuz were balanced by higher crude exports from Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0t4S3BnRGRnbUdLVTVQY0otb3VWVUtialFqaGlONzQ1cTllLVB5LW1PYWdlSDgzanpDQ2dyNDA0QWpXY2k2eUZPdHJpZzUtVXZ1SWlKZm5GcHdfV3BGU3FGS19NVF9OZUt3cFlvLVdrMGNfUlNOYTBWMzFkRXZFWFJIQ1ZJcURXYlZqN2FBVzhzLWtqV1hFbUIwZUgwNDVqbTlLeVFJal8xMXBuVldxZmdULWR6TmlIejJzZVVCNUhtMjN1Q3Rzdk9wNllqWTRGV0hmalpKZU1YZDExV29R0gHkAUFVX3lxTE5scEpROHBmQTg4SGNzZllVZDBGR1M4ZlljRGpnV0h3WVRfRF9JMlNYNXZDWU5KV1NscnBYaTgxNENNUVNmbkFsVXBCb21lczRGSG1WbkNvYnhMSkFzQ2V4ZXFxZ3BKWGZYUllMREltRXZERUVOcXdfYmNLVHRjd282YzZWMDU0YnF3Sng4c2FCQmFUaHRySHZjQzNiQnBVclhCTDVPOWhmQm1FUnJuWkpqcWZJMmxmbUpsS21abk1jcElqQjZ5QU1tdGZiMUEwT1V4bDlBSGt5MF9yTGU3MmJxWmFXdw?oc=5",
+   "norm": "oil prices steady as hormuz attacks offset by higher saudi crude exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical risks in Hormuz are balanced by increased Saudi exports.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T02:08:03+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10511,7 +10517,7 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T02:31:23.601688+00:00",
- "last_risk_check": "2026-12-22T02:31:23.601688+00:00",
+ "last_risk_check": "2026-12-22T03:45:59.005579+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10527,7 +10533,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "90c23f00ff258db2": 3,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11199,21 +11204,13 @@
   {
    "score": 53,
    "ts": "2026-12-22T02:31:23.601688+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-22T03:45:59.005579+00:00"
   }
  ],
  "seen": [
-  "ad46fa8c0aa26bc6",
-  "0b02c090b500a018",
-  "925b070ed5fb6a90",
-  "5d36020440761e11",
-  "75eec30b345be712",
-  "88cfeb1397d7a19f",
-  "3e3333e26877e9d4",
-  "a6909845b8f6f664",
-  "53ef2b998b2b131f",
-  "98974c006739be81",
-  "27044aee0545ed5c",
-  "a6a1414d765bf498",
   "91488f7bbe8f39fe",
   "29f9eec76ce9f97a",
   "f4ff4e4259ae36f9",
@@ -15201,6 +15198,18 @@
   "d975dff5ced4d80f",
   "84bb4815f59c1e93",
   "bc00c4c0b0d6f848",
-  "02b7fb7231054092"
+  "02b7fb7231054092",
+  "e394520687682867",
+  "2a8b1b49324193e1",
+  "f7a9db970aa88204",
+  "85002df2ab4a7725",
+  "08ba9193a9e6e4ec",
+  "0ae79078b0526731",
+  "d0ca681a098b15b8",
+  "64ac4ed18a13695b",
+  "a8133f12b4a48434",
+  "0bee34ba464991da",
+  "90c23f00ff258db2",
+  "bd9252a68a1f96ab"
  ]
 }
