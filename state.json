@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "9fd4d6cfd2a54d7c",
-   "impact": 5,
-   "line": "India and the US have agreed to a trade deal that protects Indian farmers and keeps sensitive sectors safe from import tax cuts.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW1ZOW8wQzRTNzZUTFVjMndTS0NFamFEMGFJV3dXWm1wMC00NVRibG1hMjFORTk3b0NfRnhMSmlWUXNYbFZvUzZBNzctWWZGdHA4ZnpFYnk5cm5JX2xiZ1IwdTJWV1N6Y1E0SUdEZnJTNkdUTXl0TTBGM3l3ZVJ0TEtTVEItYnpFb2hXdkg0WGN5REJtd0VDZU5rU2FoWEV6b05HOUw3MUdQSG14V0pwVkVOTTJrbXI3MFhN?oc=5",
-   "norm": "india us trade deal farmers interests protected sensitive sectors kept out of tariff cuts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Protection of local farmers and sensitive sectors helps domestic producers avoid cheap foreign competition.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Only Kashmir"
-   ],
-   "title": "India-US Trade Deal: Farmers’ Interests Protected, Sensitive Sectors Kept Out of Tariff Cuts - Only Kashmir",
-   "topic": "India-US Trade Deal",
-   "ts": "2026-12-18T17:58:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Brent crude oil stands at $90 per barrel due to fresh attacks and sharp exports.",
+   "ts": "2026-12-22T03:01:28.267472+00:00",
+   "verdict": "negative",
+   "why": "Oil prices directly influence inflation and the cost of doing business in India."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10498,6 +10483,32 @@
    "ts": "2026-12-22T01:24:28+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "83439c5cb6b60034",
+   "impact": 6,
+   "line": "Brent crude oil stands at $90 per barrel due to fresh attacks and sharp exports.",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZU9xbWItRmhmMnFFTTNLSHVFNzJIX1JvYW5yQkVIVEFqdTRPMzAzdjZCX3ZUNmRkVi13MTZUU3lLdUZuTkN6SXFyZm85ZGU3Mnp3dGJyVi0zOWtWLWdXeW9SYlBZX1RvTHlUd0U5Z2lWNmpBd3ZtLWRiLXVaYWR3c1FydVpIX3hPQlg1ZkxGOWt6djlKbi1HQmdrd1N0M0dvdDVWLXJyT1BvVE1QRVVKSF94dDlTc0JqWW5yS1pQVko3TlFvUHNpM1o2ejNoVEF0bmY4MUFXbnA5UXRqYVpSREpfdGExUlhucGtWZnVMN2djSzhkTVJXaEV0djZBeDMxMjVyZmNqYnlVLWVGOFZyOUNscXJERGMyVktkb3dLS0hkaHFRVUHSAasCQVVfeXFMUFFQcDJfWWNUbjlDV1pnTXhQc1czZ3BrNXBScUJmOFA1TjlVMHZFSmlFeUJLYnNUV0p0M205WWlUbU9RN2hxTlJJV25xUnFuQVUyZlRwZ2plSFFKYzg1emJpT0Jnd1NuYXNXVW5MUEVMVmJVRHZHOUdkUFh0M0VJY2tucmhxamkyUENsSzZoSFN1YkZwZjNYLWRqU2V5akh3YWFheXdhY3JpSE9UMFZYdlFtei1VY1RyS3NMWEtWQ2o2Q0ZmVGdxOE1idF95TE5uOXgyMDNvSnc2d1AzNFZua1hmemlDaF9aNmFVQ05iVFVfbXVHNjlGTmxOTTVnZUk3bkdHWWtoTzQ1NVNpbXhIaHdwN0dFTW5DQ2VFdk44UEVCRGtSSUVPZTRqNm8?oc=5",
+   "norm": "oil price today december 22 brent crude at 90 as traders balance fresh attacks and sharp exports wher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices affect energy companies and overall sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Oil Price Today (December 22): Brent crude at $90 as traders balance fresh attacks and sharp exports. Wher - The Economic Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T02:28:27+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10520,8 +10531,8 @@
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "83439c5cb6b60034": 1,
   "8770d6c3026de17f": 1,
+  "90c23f00ff258db2": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11196,15 +11207,6 @@
   }
  ],
  "seen": [
-  "4a0dc31e21288341",
-  "41968bf43e854624",
-  "8221d81e9dc9a3f6",
-  "966c6cf1b8111bd4",
-  "c1b005753ba5ade6",
-  "ca6f92edeec6a66d",
-  "1afa2e71987c0396",
-  "3d5c55ae92e6a7d5",
-  "ebb390eaa42ae2ce",
   "d5fbd76e717ae9cc",
   "bd1839603f1938e1",
   "7680957d8ddb0b65",
@@ -15195,6 +15197,15 @@
   "27c3290ad79bdfc7",
   "9e7187df7fda72e7",
   "bc11446fbfc691e6",
-  "c76138bc1329aae8"
+  "c76138bc1329aae8",
+  "603a5f524d58cfe4",
+  "77dec34526dfa164",
+  "5c5e50c2baaa46d4",
+  "3ce5ba7779e512a8",
+  "5a3cffabdaf7db93",
+  "6d813855c55e7a1e",
+  "d72e231ef546a4fb",
+  "83439c5cb6b60034",
+  "1d88f05be49af589"
  ]
 }
