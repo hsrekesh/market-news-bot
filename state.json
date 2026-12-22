@@ -269,45 +269,19 @@
    "ts": "2026-12-21T23:45:57.486585+00:00",
    "verdict": "mixed",
    "why": "Markets care about OPEC because any changes in the group can influence global crude oil supplies and prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Bloomberg.com)",
+   "title": "Gold prices stayed lower after crude oil prices rose, bringing back worries about inflation.",
+   "ts": "2026-12-22T00:15:55.630743+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising crude oil prices can trigger higher inflation globally, forcing central banks to keep borrowing costs elevated."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7f6c5fe8ea7c5c0f",
-   "impact": 8,
-   "line": "Most RBI members favored a large 50-basis-point interest rate hike to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25DVHQtMEhFZ1FVUkFGUFdyNGFSaDVudzUzYjc5ZXBVN21nY2dVVm9uYlpGeVBDbzZhUFAyZ1IybmF0SUx5aVNtQ2dNSzI1MVNJZzE1dGN6YzVITm5nX3BvYTNHSGV1Rjd2c0NkcXl1enMtT0k2Tl9SQkhUOVJtUHAtZ3JnRUhlWUptUlczQVBxdjFPZm9qSjNEVHN3SzVO?oc=5",
-   "norm": "rbi mpc minutes five favor 50 bp hike nagesh kumar supports smaller rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher rates can improve loan margins but may slow down credit growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan rates typically reduce property buying demand.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle loans can dampen consumer demand for cars and bikes.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "RBI MPC minutes: Five favor 50-bp hike, Nagesh Kumar supports smaller rise - FlipItMoney",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T15:05:49+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10795,6 +10769,32 @@
    "ts": "2026-12-21T21:53:36+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "840fcd4043dd2a83",
+   "impact": 5,
+   "line": "Gold prices stayed lower after crude oil prices rose, bringing back worries about inflation.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "norm": "gold holds loss as rally in crude oil revives inflation risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are rallying.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
+   "topic": "Crude oil and inflation",
+   "ts": "2026-12-21T23:45:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11477,11 +11477,6 @@
   }
  ],
  "seen": [
-  "174bdcfb576d36fe",
-  "6498a8ca23f13c35",
-  "fc088897a744246d",
-  "5cb3cc90c00e9793",
-  "f73ac03ecc64ca8f",
   "574e0d077022ffc3",
   "057b45090b44106c",
   "84b0c626c4310389",
@@ -15476,6 +15471,11 @@
   "be14ba2c29cac899",
   "a0ea0dd1959b3561",
   "80ef4ca9ff990542",
-  "7d7c036d45ac59cb"
+  "7d7c036d45ac59cb",
+  "2942ea24bb928668",
+  "413e1e10b6ebd29d",
+  "8fb14e688f5f07b8",
+  "840fcd4043dd2a83",
+  "262ae919e8940257"
  ]
 }
