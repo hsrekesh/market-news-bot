@@ -29,163 +29,29 @@
    "ts": "2026-12-22T06:31:07.232815+00:00",
    "verdict": "positive",
    "why": "Markets care because changes to entry limits and foreign investor rules can alter liquidity and the number of participants in smaller company stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORktFOTZMYmp1THRIT0FNeE9UVmhkNnVFN045c3kwb2tIMDdXSXEwYW1rRTlERWZIRlJJMjNXU1MwSXFpUUpTRkNZc3RtcE1Lb05QQ3NoamFTZ1gxcWtFajZWYmhiUEVJOTJjS1l0OUx4U1ZzVl9jNkZiNktHMkhsZVVkcWNyblVzZjRYU3l2T0JUUU9hV3p3aE5hbDBMRG1tWjg4M2tCLU41UTBaVkExRm1iLVZBc0RvNTlQMl9nWWdFV1ZqVF9HQV8tOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "US oil reserves hit a record low while Brent crude watches support levels.",
+   "ts": "2026-12-22T06:46:02.930103+00:00",
+   "verdict": "mixed",
+   "why": "Global oil prices dictate how much India pays for its energy imports, which influences domestic inflation and economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFhvUGQwbzE2RlJrMHNUUWVQT2dZRXFjNDBpeGNZbDdYTXVsVEN6T244SUR6VVRIM0ZTS3lmSzV5dkRKOG9kcTVQMVJqaEZYSXU1VnROTllZSnFpMEpxWng5NndLSnJVM1JrOW5jZHNqaUZwS0tGSFhDMVZYWmI5WTg2a3NtUXhQZ3N1b2JHMXNDc19UclQ3eTBIUW40YUV1ZjNv?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Daily Forex)",
+   "title": "Analysts are warning about potential trend reversals in WTI crude oil prices.",
+   "ts": "2026-12-22T06:46:02.930103+00:00",
+   "verdict": "mixed",
+   "why": "Changes in oil prices can influence domestic fuel costs and inflation levels in India, which markets closely monitor."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "74bcbed3b918cd86",
-   "impact": 5,
-   "line": "Market regulator Sebi may consider removing extra disclosure rules for foreign portfolio investors.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLWVRcld1ZVVhYlpJSmhITk5VRlJKU3lfamxBWTVkZjVReFA5RjQyMzlHOVZ3Wll5Zko3TExqTk91MVIzUUhZY1ZSQ0NHSmFUR2gtMWJjOGZaM0Q4aGtVNlVHQ1ZDZmh4SWo5dGF3clIxY21QdUhZOFFhZllGUWhKdE1WSGd3cnFXM2N0QjU2c3pZNTBMVlhwdzZuenQ0RjZlWHZUdFhNMlNWTFk4eGk1QzlVeXB0R3oyRFE0N3Rnd0h6Mmk4eGFMMjg4enE2dWhLQmpRLURUVkh3UTTSAeABQVVfeXFMUDhpSTFieHJPWGNzMjNOQXI3dFN4bER0VXR3M29TXzRQVE9IeXN2VnBxcGhybVN1ek50bTMwMUZRclZSdHZTTDc5NGxaRHFWSTRyMnJJamtCNFhwTUlENm9rdmpzeEdZelFTWWVXRC02QUpSR3M3WE9OaUw1b2RGdUJPZnlpSXg2enY5bi0tQnROLUFpU3Z3RmU5dTNLdnpCaVNhNU1KVUdQZVZLREREZzVHTS1LT0syQTl5TngzYlVMYVhWWnJfRXVpS0pfWVItOWYzN3ZBSEUxZ2ItaUhzVVo?oc=5",
-   "norm": "sebi likely to consider plan to scrap additional disclosures for fpis",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Foreign investment flows affect overall market liquidity and stock market activity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Sebi likely to consider plan to scrap additional disclosures for FPIs - The Economic Times",
-   "topic": "FPI disclosure norms",
-   "ts": "2026-12-19T03:57:42+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1f533c05baa2addc",
-   "impact": 6,
-   "line": "Global oil prices diverged as Brent crude finished the week above $90 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEFLemhiaGlvV2U0T0xrMkpscjZNT2ZFZWktc0FJOHc3Yi1VVGduWEtNN1RkNWxRaDRYVzB5OVhKdlc1M3g4UlpfQ3kyWFVUZ2NyeTFlbUJkOER5NDcwalZaazhDU2pVcDRyaElBUUtfTnZmb1c0WHVUS0lFMkxhXy1FZWlSQzhuc01J?oc=5",
-   "norm": "oil prices diverge as brent ends the week above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CEOWORLD magazine"
-   ],
-   "title": "Oil Prices Diverge as Brent Ends the Week Above $90 - CEOWORLD magazine",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-19T03:40:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "eb8a2914769c2287",
-   "impact": 5,
-   "line": "US Federal Reserve interest rate decisions affect gold prices in Tamil Nadu.",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mSUdoTmV3U09zZDZtYVV0c3N2cGU5MEttOXFVdE5oSHlTNVRBOXNmU3U5b1FIYjNQOHlnSXVocktna204NXpvdGxkb1g0bm0xd1VETHlyNVNaV2FDb2JTTEp3Z0ZpSGZuVmRzSFUyS1VKTDQ?oc=5",
-   "norm": "how us federal reserve interest rate decisions affect gold prices in tamil nadu",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-18T23:38:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "98590389b8bc22a8",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key interest rate by a half-point to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQm55SW00T3pXWHZxTExlYmphTU44WWdzYlRObnBGU0VhMW80dkEwRm0yS0lORExBTW5BWTFlaE93bGVjX2FoUUxXRzZKdUl6aXdoSlBjWEFIZW9UVVhtUmtpalJNR3J3R3I5TXpFeks2YzZ1MDVrR183RVdobTdGNXBNRVBzdjZBU0ZadkJOVzdnTWFpQ2NaYzJB?oc=5",
-   "norm": "rbi minutes show why five policymakers backed a half point rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates impact borrowing demand and loan pricing.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates can reduce property buying demand.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle loans can slow down car and two-wheeler sales.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "RBI Minutes Show Why Five Policymakers Backed a Half-Point Rate Hike - Goa Chronicle",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T04:28:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "33fc11ac1204a100",
-   "impact": 5,
-   "line": "The US has placed sanctions on India-based firms for their involvement in the Iranian oil trade.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5",
-   "norm": "us sanctions india based firms over iranian oil trade in major sweep across 7 countries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Sanctions related to oil trade can create caution in energy-related sectors.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries - Moneycontrol.com",
-   "topic": "US sanctions on firms",
-   "ts": "2026-12-19T04:28:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "4151633d18b550b3",
-   "impact": 5,
-   "line": "India is set to keep lower US import taxes than its competitors while full trade talks resume soon.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUHhoTWxyMnIweDZwaDZZVloxQzJtY1pucGkwbGV6Wk1BdmJRQk5fTzZTNHp2VDI3S3BlOTVPUHV2QkFmc0E5WTJVZlJnQ3Z0SkRVaC1vZXR0blFIcTYyNUNZck5CZHB3WGdrQzExblNWWG5CMklOdmxQaUoyV2Y5OFZTWWp5djAwSTZsMEZuOXpHdDlhU05FVnVKVEtWV1pINjVDY1dleWkzTW1tTWJMREJfLXNLdXE1NERJbFJkWW1tYjV0T2ZQT3FCRlBIRWZHd3IwYWVWUE5vVjU0ZHFjWHFDWmnSAesBQVVfeXFMTXN3TUJxSU1ISFF5amU5Z0pnWkxvRVJTb3A5WnVMSkZJQzZvdi1BV0FnWmFfX2V3dzVqQTQxVzRRV1pWMTFKSFJCTnpxTmxMVkZGLWZ4clJ5YmVhcGE0TzFfTGk2M3ZBSWdoRjZROHdGVkpCdXJWTDc2Rk54MGdkdl9lQ2FqUFh0STJQZTZEblpGM1JFVldLSXpna3gzcWtEUlZLS1FLQlRBVTh2U2RmQ0l5c3ZFa3Q3UTJKekY1Y3ZtYjJtQU8zcHd4cTNkcXZPbV96RTYxaUlNZHpkeTNVMkxQMzZjUlJVbEUxYw?oc=5",
-   "norm": "india to always retain lower us tariff than competitors full bta talks to resume soon",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "India to always retain lower US tariff than competitors; full BTA talks to resume soon - BusinessLine",
-   "topic": "US India trade",
-   "ts": "2026-12-19T04:48:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10544,6 +10410,162 @@
    "ts": "2026-12-22T04:42:19+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "94efe0b4739a82ea",
+   "impact": 5,
+   "line": "US oil reserves hit a record low while Brent crude watches support levels.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORktFOTZMYmp1THRIT0FNeE9UVmhkNnVFN045c3kwb2tIMDdXSXEwYW1rRTlERWZIRlJJMjNXU1MwSXFpUUpTRkNZc3RtcE1Lb05QQ3NoamFTZ1gxcWtFajZWYmhiUEVJOTJjS1l0OUx4U1ZzVl9jNkZiNktHMkhsZVVkcWNyblVzZjRYU3l2T0JUUU9hV3p3aE5hbDBMRG1tWjg4M2tCLU41UTBaVkExRm1iLVZBc0RvNTlQMl9nWWdFV1ZqVF9HQV8tOA?oc=5",
+   "norm": "natural gas and oil forecast us oil reserve hits record low can brent hold 89 28",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global crude oil prices directly impact oil exploration and refining companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: US Oil Reserve Hits Record Low, Can Brent Hold $89.28? - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T06:27:33+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "06f2a91576f948d6",
+   "impact": 5,
+   "line": "Analysts are warning about potential trend reversals in WTI crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFhvUGQwbzE2RlJrMHNUUWVQT2dZRXFjNDBpeGNZbDdYTXVsVEN6T244SUR6VVRIM0ZTS3lmSzV5dkRKOG9kcTVQMVJqaEZYSXU1VnROTllZSnFpMEpxWng5NndLSnJVM1JrOW5jZHNqaUZwS0tGSFhDMVZYWmI5WTg2a3NtUXhQZ3N1b2JHMXNDc19UclQ3eTBIUW40YUV1ZjNv?oc=5",
+   "norm": "wti crude oil forecast 21 12 reversal risks loom",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price shifts directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Daily Forex"
+   ],
+   "title": "WTI Crude Oil Forecast – 21/12: Reversal Risks Loom - Daily Forex",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T06:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5c0af342d4abd070",
+   "impact": 3,
+   "line": "Global oil prices remained steady as supply worries were balanced by higher exports from Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40Rm5XWDNSbV9ncnhsSWU2VldFaGRqaWR6NTdxb0R0NHgzRmNnQXkwYjVsemNaMkNqRmxjVmlGTl9YMlRzZ2dGcEpCY2Z3ajdNcGx0OVdFb3Y3WWJHS3FPQUhVRGpPcUNJR1BOMEEtTkt1RGgwNkE?oc=5",
+   "norm": "oil prices trade in narrow range as strait of hormuz supply concerns vie with rising saudi exports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Supply concerns and higher exports balance each other out.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T02:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2911abbfc14ec973",
+   "impact": 3,
+   "line": "Silver prices dropped in the market as investors waited for important US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMURXb3dnak5RRDJUNV9pV0VGM010WjlYTzRtUHFCYVAtV0dvX3NnZnMtVmlwcmc4d3M3X21tUF9kRTFhLXh4TDB3OXpOb0Z0OEdUaHozT0tsX0NwWUdqVENuUkFlUFJVa1VnVlpCZUJsZE9zb1pnbllxYUtKUjh1R3R5NldwbVlYV1ZNcUI2VTNfTldsLVp5R1VEX0lfQUNtYXg0VlllZGp2UFRuRlAtTUpPMTBEQnlmdy1vSjd2ZnZoYWxRTWx0T3dxVElhN2c?oc=5",
+   "norm": "silver falls as investors await key us inflation data for federal reserve clues by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global silver prices fell as investors waited for US inflation data.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Silver Falls As Investors Await Key US Inflation Data For Federal Reserve Clues By Kedia Advisory - Investing.com India",
+   "topic": "Silver price fall",
+   "ts": "2026-12-22T04:58:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "1b2ff37b10ca3728",
+   "impact": 4,
+   "line": "India has opened its market to soybean oil from the US using tariff-rate quotas.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3pmN19aNF9aeU1pWG5FYWlLSWk5SG13ZVNLQUJJOTNEMURYQUdOVExyWVpHdzRlYy0wU2stZ3BmS1hsMVc0SzV1clNtRlNfcnZJS2p3ZWtjMTNhbzlHalhmM0xrbGlEZnBlV1dZMnJ0QlNacHMwUFVJOUdxb0FpWE52aHZITmpVY1R0MWstM2tyV2k4dklFNWFMWVF3QQ?oc=5",
+   "norm": "india opens market to us soybean oil under tariff rate quotas",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Edible oil imports affect raw material costs for food makers.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "УкрАгроКонсалт"
+   ],
+   "title": "India opens market to US soybean oil under tariff-rate quotas - УкрАгроКонсалт",
+   "topic": "US soybean oil",
+   "ts": "2026-12-22T05:33:15+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "9b7ed17a92cb6b2c",
+   "impact": 3,
+   "line": "Palm oil prices remained steady in India on December 22, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmpyenRvUm44X0NiN0ZMNWhCZnZ0TkVrd2QwMl9jUEc2cW4xV2xHLVJ3eU11Zl9fbkFsQWJIRmx4dVVsN2VhY2FqNFQ4T2kxd1ppYndUOHlVSXRNY0JLcExURFByU1V5MDVORzJMRVBGWkdWQzQwek53emtGRk5CV1pNWmR4bUNCNWc5SndwTDNwX0EtSmFV?oc=5",
+   "norm": "palm oil prices steady in india 22 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady palm oil prices keep input costs stable for consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Palm Oil Prices Steady in India, 22 Dec 2026 - CMB News",
+   "topic": "Palm Oil Prices",
+   "ts": "2026-12-22T06:09:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10555,7 +10577,6 @@
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
-  "06f2a91576f948d6": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10563,7 +10584,6 @@
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5c0af342d4abd070": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6fc88b75c2f58060": 1,
@@ -11255,25 +11275,6 @@
   }
  ],
  "seen": [
-  "4c10d2ce93f12562",
-  "df54011bfc3a406a",
-  "ca1c48997d81265c",
-  "a3fdd2fe15bc47c2",
-  "43d62f8f24c1efac",
-  "e95867976d8557bd",
-  "e71e2491c03be64d",
-  "6708aa73cc65c4e2",
-  "c739108c5a06448c",
-  "32a180e3a2524224",
-  "63503ad0669176b5",
-  "ef8cec357e7c0d20",
-  "e3206013b3c36a31",
-  "deb736bae6b16e3b",
-  "4cfd51f51022b4e8",
-  "8fc0d99f606f2e96",
-  "19abfbd3b7eddf8a",
-  "89ff62be2f4262bd",
-  "41bd9e872b6b2135",
   "ef88a214d797c28a",
   "2f67305d9cefb016",
   "40cc8096c352a3f6",
@@ -15254,6 +15255,25 @@
   "aea47af4d68f9a62",
   "ec116f2265d92bb0",
   "02cf97b5afa45b1e",
-  "43d998c8ea1639d4"
+  "43d998c8ea1639d4",
+  "13038c1b9c1969b1",
+  "c1388fda3cb47b20",
+  "90ab70fc6fe1b206",
+  "3aaa60f0be064b3f",
+  "9e33fe065bc80218",
+  "6080ea49f8056b2b",
+  "52904240d6b562c1",
+  "3eaeec2f4ed7a3e9",
+  "46f49c38e155f345",
+  "523cf59c906bddaa",
+  "d755bab5c5e38a4b",
+  "669dcb15811b7624",
+  "bd7e28484758df7f",
+  "94efe0b4739a82ea",
+  "06f2a91576f948d6",
+  "5c0af342d4abd070",
+  "2911abbfc14ec973",
+  "1b2ff37b10ca3728",
+  "9b7ed17a92cb6b2c"
  ]
 }
