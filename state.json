@@ -139,35 +139,19 @@
    "ts": "2026-12-22T11:15:52.720849+00:00",
    "verdict": "negative",
    "why": "Global investors watch US yields closely because higher returns in America pull money away from developing countries like India."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFNEME1ycVRBTHdxRWtaeWlfTEg4ZnpZNU1qeFZ5SnJEZnFvS0dWb2FvS2dLa184aXVyUzZTdUZEeDJrNkR0WmdDMTNIcWMySlk2dnFqREZsOXZZckNFOTBGd3F4WXV3Y1NpR0I3bmZUbm1GVWxsdXJna0tIMUNxRnVxc2w5OEtLMW5sM2FrRE1kdEd3cVY2QzdxaUJQUlVpazhvNXpGVDXSAa4BQVVfeXFMT1ZfaldQcndyak1adzNUa0lyZlAwTy10d0p5SEFGRGw5REJUWXN5Qkt2czlQaFNCSFB1TDRjOFRxOWF6OFVIWTk3OFJ1MXZqVnlBMkxCRExQV0RybkhpNHFJWk9wNld3TUFiN2JSd25naVN6aFdWbTR4akZJTlpXVHhDZmdiUkFkRDc5aU85Mm5UYm9VZHBRSzF1SWpSR1h6b25BR1h2N2hWcXRVcGVn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DNA India)",
+   "title": "Indian stock markets suffered a major crash, wiping out Rs 8 lakh crore of wealth.",
+   "ts": "2026-12-22T11:31:10.861903+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sudden loss of eight lakh crore rupees reflects deep panic and a massive withdrawal of foreign money from the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "8fe97e68deee2bb8",
-   "impact": 5,
-   "line": "Foreign investors bought shares worth ₹10,393 crore in five days, but the Nifty index still fell by 0.8 percent.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnhKMFpFS0R3RXdPQ2kzZmVxTjF4MU1rai1lQnJ1dHZZUjk1WEN6MWhNdS0yN2ptcVdpdUJQQ2tJaHFwV0FGSHFQb2FfVmFQYzNFX1hQTEZFeDRrT2F4WU9Wdk1PalF3eGY5MnFEcHItLWNXRGJhbFB6RW80ZmM3dl96RQ?oc=5",
-   "norm": "fii dii data fiis buy 10 393 crore in 5 days yet nifty falls 0 8",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Broad market movement reflects mixed trends despite foreign inflows.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "NiftyTrader"
-   ],
-   "title": "FII DII Data: FIIs Buy ₹10,393 Crore in 5 Days, Yet Nifty Falls 0.8% - NiftyTrader",
-   "topic": "FII DII market flows",
-   "ts": "2026-12-19T10:12:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10606,7 +10590,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Deccan Herald"
+    "Deccan Herald",
+    "The Hindu"
    ],
    "title": "Stock markets fall for 2nd day amid rising crude oil prices; Sensex drops 446 points - Deccan Herald",
    "topic": "Crude oil prices",
@@ -10644,6 +10629,32 @@
    "ts": "2026-12-22T10:10:54+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b7a65021256e0811",
+   "impact": 8,
+   "line": "Indian stock markets suffered a major crash, wiping out Rs 8 lakh crore of wealth.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFNEME1ycVRBTHdxRWtaeWlfTEg4ZnpZNU1qeFZ5SnJEZnFvS0dWb2FvS2dLa184aXVyUzZTdUZEeDJrNkR0WmdDMTNIcWMySlk2dnFqREZsOXZZckNFOTBGd3F4WXV3Y1NpR0I3bmZUbm1GVWxsdXJna0tIMUNxRnVxc2w5OEtLMW5sM2FrRE1kdEd3cVY2QzdxaUJQUlVpazhvNXpGVDXSAa4BQVVfeXFMT1ZfaldQcndyak1adzNUa0lyZlAwTy10d0p5SEFGRGw5REJUWXN5Qkt2czlQaFNCSFB1TDRjOFRxOWF6OFVIWTk3OFJ1MXZqVnlBMkxCRExQV0RybkhpNHFJWk9wNld3TUFiN2JSd25naVN6aFdWbTR4akZJTlpXVHhDZmdiUkFkRDc5aU85Mm5UYm9VZHBRSzF1SWpSR1h6b25BR1h2N2hWcXRVcGVn?oc=5",
+   "norm": "bloodbath at dalal street rs 8 lakh crore wiped out why did oil prices and fii selling hit bse nse",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Impacted by rising crude oil prices and broader market sell-off",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "DNA India"
+   ],
+   "title": "Bloodbath At Dalal Street: Rs 8 lakh crore wiped out! Why did oil prices and FII selling hit BSE, NSE? - DNA India",
+   "topic": "Stock market crash",
+   "ts": "2026-12-22T11:05:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10671,15 +10682,15 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9ee3b95e6f73339d": 1,
+  "9ee3b95e6f73339d": 2,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b7a65021256e0811": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "bfcf61da0826c0c1": 1,
   "d5a74427ca9602e0": 2,
-  "ed3180bfd9da32bd": 2,
+  "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
@@ -11379,25 +11390,6 @@
   }
  ],
  "seen": [
-  "d132cb91b8e80653",
-  "12a70129531e1ebb",
-  "6c83810485315b6b",
-  "25a99d9f4d1e37f2",
-  "cec245f0ec4e38ae",
-  "453fadbba1901035",
-  "9a61d0a04b62a245",
-  "16d9b4b9fdb19bb5",
-  "9f7f48fa064b9355",
-  "e8bf11833ec74ce7",
-  "f592458e1e43bcf1",
-  "2b88ffb55a491c5e",
-  "4d1dcab63554e8ba",
-  "a483c9a09a8c2e50",
-  "9bcb09ad154dc883",
-  "024a10a78ff2efb4",
-  "511cb9c562a540c9",
-  "53c227dded11cc33",
-  "13326f74094186e3",
   "2c647a14fdb49731",
   "6a0f9af2101bd6d6",
   "891915d8f06ea33b",
@@ -15378,6 +15370,25 @@
   "2524999164352b10",
   "e50d60ac02e32eff",
   "8005df78b6ecd7b1",
-  "6601e03138109c56"
+  "6601e03138109c56",
+  "a8c072d17f53d723",
+  "993613c6ba0ef3ea",
+  "e9c3e2682c692c7d",
+  "2b54879db3d539c7",
+  "fe46fe142d67639b",
+  "cc314e6d13e07e5d",
+  "bd00037b24ce20d7",
+  "97ef56ce32a6203b",
+  "d4ff4c7dd631b0a7",
+  "b00556d8427c6537",
+  "5d877d850b07de76",
+  "6b07a80140db1136",
+  "369dfcbce3759cf8",
+  "b844fce099cb470a",
+  "ebe3c01bb3c08885",
+  "a1fe9080c3e13c1d",
+  "7c2f6a99de2bda2f",
+  "c78e4f41f2e17258",
+  "b7a65021256e0811"
  ]
 }
