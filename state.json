@@ -49,35 +49,19 @@
    "ts": "2026-12-22T13:15:55.356481+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases costs for the country and businesses, leading to lower stock prices."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Indian Express)",
+   "title": "Indian stock markets fell for the second consecutive day as crude oil prices stayed above $90 per barrel.",
+   "ts": "2026-12-22T13:45:55.180579+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import costs for India, which can lead to higher inflation and lower corporate profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "d14efa3049801e79",
-   "impact": 5,
-   "line": "Analyst Mike McGlone says crude oil and Treasuries signal deflation risks in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUd3dl9LS0FGSkU4Q3dqQ2szdTBhb0ViZ1d1MDhESUU4dEdNZlhBU3BWUTNuNURrVkJVTTRLVFlqeGdhRi1JSVpqMHl3TnRicThQM3pVUHZuRmFSWEw0UHFZUDlBbUJHREwxanB2b3hyOGxYTVVYT0VkSFdTVzdVajlFSUtrNHlDM2c?oc=5",
-   "norm": "mike mcglone crude oil treasuries signal deflation risks in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Potential deflationary pressures and lower crude oil signals can weigh on energy prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Mike McGlone: Crude oil, Treasuries signal deflation risks in 2027 - Traders Union",
-   "topic": "Deflation Risks 2027",
-   "ts": "2026-12-19T14:47:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10541,6 +10525,32 @@
    "ts": "2026-12-22T11:49:30+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "769fcb27a574662f",
+   "impact": 7,
+   "line": "Indian stock markets fell for the second consecutive day as crude oil prices stayed above $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5",
+   "norm": "stock market today sensex falls 446 points nifty slips below 25 500 as crude oil prices stay above 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices put pressure on the broader economy and markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Indian Express"
+   ],
+   "title": "Stock Market Today: Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-22T13:22:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10565,8 +10575,8 @@
   "69d6ca55e045b371": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "769fcb27a574662f": 1,
   "8770d6c3026de17f": 1,
+  "93bff92aa2d8513d": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11284,31 +11294,6 @@
   }
  ],
  "seen": [
-  "087604f4a14ee3b4",
-  "f9b8f25e0fbede1b",
-  "278e991fec19e3fa",
-  "29e1d682553a6c28",
-  "6f1709564fe3b6f5",
-  "ce0cc503954cb210",
-  "792e451f2b0a5a13",
-  "7f6c5fe8ea7c5c0f",
-  "09871a8b35fa7116",
-  "4b610bc89cf6ffdf",
-  "9b9c2b3baf956ad6",
-  "922c812393dd9f36",
-  "a15046a3cfa6bef5",
-  "929cbc46ab10f3ff",
-  "f52169eb9ad63ded",
-  "5a6e011620b30bef",
-  "287b817b4a6ad786",
-  "67705abdcd2823c1",
-  "d6800ba3000fc5c2",
-  "15004371463b881b",
-  "921f6991d8413def",
-  "82a1a4ba727b80b6",
-  "d56f5fa5d259f21e",
-  "94e9132dc5dbe06d",
-  "40db9e20a12f268a",
   "32debf2dc3e0e471",
   "c414948b732933c4",
   "3bfe046002492801",
@@ -15283,6 +15268,31 @@
   "64725e4630cc6314",
   "7b65b1238c422f8a",
   "8489b37c695e2664",
-  "855e18e6c7e86fb2"
+  "855e18e6c7e86fb2",
+  "1675887a9e1e4433",
+  "f3dcbeb1c3d71d18",
+  "35cd7179eccef9cd",
+  "2c7be1a1345dd89c",
+  "dd2e1590d088e101",
+  "bc8ee527a87cdf13",
+  "a550e0aafb246b64",
+  "9a089e14a73690d5",
+  "a6fa68e3b7f61b91",
+  "d5f0a1c131e9ce4b",
+  "3913836707c20d4c",
+  "1e0f9c7b472391bd",
+  "a243967c1fe521c6",
+  "7c93effd2943e129",
+  "363d7b3fa62aa802",
+  "bb83ce389fdcfdde",
+  "e2faf60a13177715",
+  "f90765c1fb13ed24",
+  "2df1190e85bd3655",
+  "8a461493c43143e2",
+  "406476a1a180e60b",
+  "eae1dfb64e3a08a0",
+  "163f584f7bc0b9f6",
+  "26f7155785768c94",
+  "769fcb27a574662f"
  ]
 }
