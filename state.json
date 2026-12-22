@@ -59,45 +59,19 @@
    "ts": "2026-12-22T13:45:55.180579+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases import costs for India, which can lead to higher inflation and lower corporate profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX0dVS3puSjdzQ1NJS2pTRmxaWTRNQzhFX1VzT0EzOG1nNG1nOC1yek5WTXVxSU5zQ0J0R0RZUVp4U0hwUzVESE1tVkRhQlB4clRUR1c5QjJPdExJcWR5akFtcXd4bXI4UmpjZHAtZ0UyT0x5aVpPTFZkTmN2YTlKQVUxSVBMakQyUEsxZ05rMk1xOGdkZ1E0ZDVlTFkxQkJ1SVdMNV8yQUt6cjdqRGJ0R25GLTJST25QcVNYQlY1XzF6OENaNUplMnNaZ1lQek5SYmNv0gHYAUFVX3lxTE9peE5ySWNDazlybUswSWw2RnA2Vl9SQ2hyWkp0VzBSOWRlRWw4cFdfem1MdFh6UUY2RG1TZU9TSGVWOG45cU1pUlQyTkRveHlqZkdUSWVZQV9OVG14N05OcUhFRUhKa1FmRVJveElsMHM1dWoxaUlrZjdzNjY2LWhZQlBjVDhHeEpuNGE5dzdvT1BTYlVjVnlHcjg1bVY1X2JMR254cGMtZlJ5eU44Z2JlMmM0Q2pIbkVCY0sySE54WVpuTmRTV0huT09ULVdYOHVVcFJOc010UQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Foreign investors sold shares worth ₹2,534 crore while local investors bought shares worth ₹3,331 crore as stock markets fell.",
+   "ts": "2026-12-22T14:01:26.620372+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the balance between foreign selling and local buying shows who has more influence on stock prices during a market downturn."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "322bbac17e0c8540",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised its key lending rate by 0.50 percent to 6.00 percent to fight inflation.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc3RnY3pINE5jUlA3eG4xNC1JNV95dERobU8wMzJ3eG43TXlRUmgwc0dPcGVEbGpFemh6V1B4dXVzRERIZzhmX3ItdmNvOW50VERLaUYzQkQ1LXEyWGZxNzRjd3JoYUxtbVdlWkFVcldvaURVR3Y0Qk9Edm5EMEFtaGYwcnltZVNXQy1PZ2NiWGQwOEY3ck9iZmttdktGRHg3VXRV?oc=5",
-   "norm": "rbi mpc december 2026 policy repo rate raised by 50 basis points to 6 00 calibrated tightening stance retained",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Cost of funds rises, though loan yields may eventually reprice.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates typically slow down property buying.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs make vehicle loans more expensive for buyers.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TaxCorp AI"
-   ],
-   "title": "RBI MPC December 2026: Policy Repo Rate Raised by 50 Basis Points to 6.00%; Calibrated Tightening Stance Retained - TaxCorp AI",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T15:06:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10551,6 +10525,26 @@
    "ts": "2026-12-22T13:22:02+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "88da0ca43bd418b3",
+   "impact": 5,
+   "line": "Foreign investors sold shares worth ₹2,534 crore while local investors bought shares worth ₹3,331 crore as stock markets fell.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX0dVS3puSjdzQ1NJS2pTRmxaWTRNQzhFX1VzT0EzOG1nNG1nOC1yek5WTXVxSU5zQ0J0R0RZUVp4U0hwUzVESE1tVkRhQlB4clRUR1c5QjJPdExJcWR5akFtcXd4bXI4UmpjZHAtZ0UyT0x5aVpPTFZkTmN2YTlKQVUxSVBMakQyUEsxZ05rMk1xOGdkZ1E0ZDVlTFkxQkJ1SVdMNV8yQUt6cjdqRGJ0R25GLTJST25QcVNYQlY1XzF6OENaNUplMnNaZ1lQek5SYmNv0gHYAUFVX3lxTE9peE5ySWNDazlybUswSWw2RnA2Vl9SQ2hyWkp0VzBSOWRlRWw4cFdfem1MdFh6UUY2RG1TZU9TSGVWOG45cU1pUlQyTkRveHlqZkdUSWVZQV9OVG14N05OcUhFRUhKa1FmRVJveElsMHM1dWoxaUlrZjdzNjY2LWhZQlBjVDhHeEpuNGE5dzdvT1BTYlVjVnlHcjg1bVY1X2JMR254cGMtZlJ5eU44Z2JlMmM0Q2pIbkVCY0sySE54WVpuTmRTV0huT09ULVdYOHVVcFJOc010UQ?oc=5",
+   "norm": "fiis sell 2 534 crore worth of equities diis buy 3 331 crore as sensex nifty extend losses",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "FIIs sell ₹2,534 crore worth of equities, DIIs buy ₹3,331 crore as Sensex, Nifty extend losses - CNBC TV18",
+   "topic": "institutional investor flows",
+   "ts": "2026-12-22T13:17:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10576,7 +10570,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
-  "93bff92aa2d8513d": 1,
+  "93bff92aa2d8513d": 2,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10585,7 +10579,7 @@
   "bf75acd4b05020e4": 2,
   "d34a96afb7dfddf4": 1,
   "d5a74427ca9602e0": 2,
-  "ecd5047288993641": 1,
+  "ecd5047288993641": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11294,18 +11288,6 @@
   }
  ],
  "seen": [
-  "32debf2dc3e0e471",
-  "c414948b732933c4",
-  "3bfe046002492801",
-  "161d3fa8172c5459",
-  "a8b6d9b3bcea853f",
-  "9b24b3129a60c40d",
-  "803ad470b63cf7f5",
-  "725d53aa732252b8",
-  "0867b035d5ffe2ac",
-  "d0505f38b96fefa7",
-  "70f1ce723bae731b",
-  "5676b9d7377e0916",
   "a18ef95fccc161bf",
   "8a53caa9e0db9c1d",
   "5c507c3f326b71c6",
@@ -15293,6 +15275,18 @@
   "eae1dfb64e3a08a0",
   "163f584f7bc0b9f6",
   "26f7155785768c94",
-  "769fcb27a574662f"
+  "769fcb27a574662f",
+  "06f5f3efda202ea5",
+  "97848c525ed0f315",
+  "f532db57c2b6dd82",
+  "1c010f509aabf7f8",
+  "3df2e541073e29fb",
+  "4d08be4ddab99079",
+  "2ae8c8c6dff4f5b8",
+  "2e50c71b176362e9",
+  "a68fb3c8e30b889d",
+  "a9bdce918dde579b",
+  "185c1b553d6ccb2b",
+  "88da0ca43bd418b3"
  ]
 }
