@@ -309,82 +309,19 @@
    "ts": "2026-12-22T21:24:09.121661+00:00",
    "verdict": "positive",
    "why": "Markets care because clearer rules and eased norms can attract more foreign investments into Indian financial markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnVMSHlub3ZFTnhaTVRja1ZnTl92ajdSLTRfXy0zRFRVXzdNS0JjUzExYmpjd3g4eWpqNmw1UDZYbVVZdWQ5eEVJNUdocDA3OHl1alVRblljYVB6X3dEUFpUbEhiRzhjell4R0xYWmlDVVkwdy1mcFZYOVp4QzNIRS1TNGhyemxBV0JWbGJCbHQtdXpoU19MUjZ2c3VuYlBCWWxZ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PrimeXBT)",
+   "title": "OPEC is trying to regain control over the oil market following challenges like the Iran war and the UAE exiting.",
+   "ts": "2026-12-22T21:31:23.479111+00:00",
+   "verdict": "mixed",
+   "why": "Changes in oil group control can affect global crude oil prices, which directly influence India's import costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1c0d27e468504881",
-   "impact": 5,
-   "line": "Upcoming global interest rate decisions, crude oil prices, and US inflation data will guide the markets next week.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnEyX3g3Q0lTYW5kQXRSeWVlTXBVU1dfa3dIMW5YZG1waElUWnFoeHlYZUpIQ2tiZW9WSTZuSGJKem1hNjFfNTNGZlJDVlBZMkpnaFp4aGNkNDUyQlNfeWNzWXpXYWZCd04wZ3RtNVRUX1NzZFZDRjFKZmdUVEg3Z1ZGaEh2TktxZ092bFBOMXpjbU5CMHQzR3lyTmFXUmRmTVNfd0x4TkdIUDZyMy1HSV9GTDNUOUp5WTA5UjBVQdIBvwFBVV95cUxPNnEyX3g3Q0lTYW5kQXRSeWVlTXBVU1dfa3dIMW5YZG1waElUWnFoeHlYZUpIQ2tiZW9WSTZuSGJKem1hNjFfNTNGZlJDVlBZMkpnaFp4aGNkNDUyQlNfeWNzWXpXYWZCd04wZ3RtNVRUX1NzZFZDRjFKZmdUVEg3Z1ZGaEh2TktxZ092bFBOMXpjbU5CMHQzR3lyTmFXUmRmTVNfd0x4TkdIUDZyMy1HSV9GTDNUOUp5WTA5UjBVQQ?oc=5",
-   "norm": "global rate decisions crude oil us inflation data likely to steer markets next week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and overall import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Social News XYZ",
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - Social News XYZ",
-   "topic": "Global market drivers",
-   "ts": "2026-12-20T06:38:51+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "f42db5667b81bceb",
-   "impact": 4,
-   "line": "The United States has placed sanctions on two Indian firms for helping Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVVVrZXpPTWFVb2xnZ1VLTGlfd0FYQXYyZDF3bG5uaC1ZN0lCWGp0WUdHaDNwWDk0OHU3Q0Z4aXQwVnA3UTJHbzBxZDE0NTBWOUNva3ljX09qeDVmbGo1c1h0Y3NiSGx5OThrNWVzSzNGTFZ3V0xqaW5UbkRLR25sUC1maEFWMHhVOF9EN18xSWI1TW5ObEhOUzR3V0ZyZTY2ME44d01DRzJKWlVFa1llVUlkM1BQZlRfeVN1SWU1bzRnVTB0MUNHSzZYNXRYWmtWbWJFcEJObGthZ0ZFZkhV?oc=5",
-   "norm": "us sanctions 2 indian firms for aiding iran",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Udayavani"
-   ],
-   "title": "US sanctions 2 Indian firms for aiding Iran - Udayavani",
-   "topic": "US sanctions on Indian firms",
-   "ts": "2026-12-20T06:49:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "317537d4fe295683",
-   "impact": 4,
-   "line": "Upcoming global rate hikes, crude oil prices, and US inflation will drive stock market sentiment next week.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHktaGI1TElpWXFwSGszWEI4aHZjVVUwZUJHSzNpeUhLdURGQUdFSEhVMmhaS0U5QTdRdVhyalU0cVlFMzdLQzFUa2dvREJrOWVvWjV2T3RjRkJiTHRYV2ZvMEtIZFZBWEhidE1kQjY1THllaDNrQ3FUcUo2QlV4dlZlOENoSTZ2c3E2anVoMXM5RVo1cHF2S0lRS2xBdHhMVnhCd2loUU92MVVfV0lYOXRnU0k1aVZEcUhMbl9NRVFVcXVIUWFGVkM1ZHNyb1lhYlV4YWN3SdIB3AFBVV95cUxNN0UwbmlCYUxjei1RbmJpQWtPSnJ2YzFkY0ZWdG9wem1wWl9KN2ZVZk8yekowbUdZRzNSczBTM256T2F6LTNqR01Rcy1oSUJyd3o5RURKMDJJWmhYWGRnWXpnOEhrbkFfSjFfSmZNbzJaT05vUmRlRDdYbFd5NGxmMnZnS2pIQzY3QXhrQkNvRlpjQUllVDVQSlIxeFBtX0pZS3UyRklRU0k4bDJGRlNYc3FSLWVGaFVoYlB1eHJONEtPWlo4LWsyMGpDak93b3lYdlVMWnM0U1VIQUxW?oc=5",
-   "norm": "stock market outlook next week global rate hikes crude oil us inflation to drive investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices drive sentiment for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Stock Market Outlook Next Week, Global Rate Hikes, Crude Oil & US Inflation To Drive Investor Sentiment - Free Press Journal",
-   "topic": "Stock Market Outlook",
-   "ts": "2026-12-20T06:58:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10781,6 +10718,78 @@
    "ts": "2026-12-22T15:40:17+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a895128259cc96ce",
+   "impact": 5,
+   "line": "OPEC is trying to regain control over the oil market following challenges like the Iran war and the UAE exiting.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnVMSHlub3ZFTnhaTVRja1ZnTl92ajdSLTRfXy0zRFRVXzdNS0JjUzExYmpjd3g4eWpqNmw1UDZYbVVZdWQ5eEVJNUdocDA3OHl1alVRblljYVB6X3dEUFpUbEhiRzhjell4R0xYWmlDVVkwdy1mcFZYOVp4QzNIRS1TNGhyemxBV0JWbGJCbHQtdXpoU19MUjZ2c3VuYlBCWWxZ?oc=5",
+   "norm": "opec fights to regain oil market influence after the iran war and uae exit",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in OPEC influence and oil supply dynamics impact energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "OPEC fights to regain oil market influence after the Iran war and UAE exit - PrimeXBT",
+   "topic": "OPEC oil influence",
+   "ts": "2026-12-22T21:02:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "f6a0a0049fe7502b",
+   "impact": 3,
+   "line": "Russia and Ukraine attacked bridges ahead of a planned Christmas ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlV0THM0VjlsOXJzOTdoWTJrU2lzUTUzSFptVlJQMWtqN1FqLUw3ZGllZVJFVllwNHRUWGJmcVFtTDFhU0VvTG93Xzd6M3ktbGdmRndjM0RCbWtNUF9zZFg5aDdvWFJTMkNUUnVuU3l6QTUwMHd2YV9PVmhYWmwwR013d1lIaWRkMkljZGMxWlF6WWhVaXJ2M1hSS3VVYU9EcUdHN0x6SF9wUVRfSmxVc19rcTNmdjFpMUN3ZTJqQkE0T3Y0UFI3NXBkcUNLQVNtUGfSAdcBQVVfeXFMTjFtWFNqeFVtUk8wMVJEUk1FZFRpd01iajZwUGpsVGNDSTJqVkl0Qk1taVN4NmNBRG9tSjRLR0xqZWpmS2h6bnAzN2lJYzg1STM2NTcyTjdFUTlGNjhfMk91NjhrcUR4ZXVuTzVKeWtiYnJ2WWVUUzRrTDBGYll0ZUlGa0w4WURpQWNjMHJaLUhsZ2FoWWlCVm5NNGotMkVJTjlPMkYxSUVLV1FkNVJhUXFTYkp3ZVRJTTNHS2g4aEx3YVRWUTI4eFRlLUJxd0FXOEVzcjhEVXc?oc=5",
+   "norm": "russia ukraine launch barrage of bridge attacks ahead of christmas ceasefire",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Times Now"
+   ],
+   "title": "Russia, Ukraine Launch Barrage Of Bridge Attacks Ahead Of Christmas Ceasefire - Times Now",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-22T18:40:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4ba605cd28a6d75e",
+   "impact": 3,
+   "line": "Global oil prices rose because of tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHRHTVBqdnUtMFQ3YnlNaDd4WkFIU0luRFVHVTlYcEtDNE4yMG92OGprZzFwN2h2QWF6SmFWZE9LLW95aGZWNzk3Rk53eGVEYTZxVlI5SHpVMkJJVnNzUmsxd0RsUTdKZndaVXVqbkVQTDVOZ1JGM2ZJSUJlanNRNzlEWmV6QTBDMHRJMVFxcmZqRkNmVXlyXw?oc=5",
+   "norm": "west of suez brent lsgo higher on mideast tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies while increasing input costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent, LSGO higher on Mideast tensions - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T17:48:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10796,6 +10805,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "25fe013d3836bdb8": 1,
+  "2a70554a5aeeeb38": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -10803,7 +10813,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6681ca9813e897c4": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11539,12 +11548,6 @@
   }
  ],
  "seen": [
-  "9a293f06b0408ea0",
-  "57d111c1a53eb0ac",
-  "e5c46271b8f64994",
-  "0b22454bf5aceef0",
-  "be00e009ef5b5796",
-  "1ac5b80059d8f741",
   "0426ac5c537c9f87",
   "e0d8118ea3a57325",
   "a8658091d7684c30",
@@ -15538,6 +15541,12 @@
   "f9b4f5407d332a59",
   "72ac0a7f2b7b532d",
   "58090550ab1425fe",
-  "6748931bb5851e63"
+  "6748931bb5851e63",
+  "6681ca9813e897c4",
+  "d72723d308e1a23c",
+  "a895128259cc96ce",
+  "f6a0a0049fe7502b",
+  "2cc137cf1f1330f4",
+  "4ba605cd28a6d75e"
  ]
 }
