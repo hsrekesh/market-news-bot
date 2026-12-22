@@ -349,66 +349,19 @@
    "ts": "2026-12-22T01:45:50.897185+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in trade taxes can affect the earnings of companies that sell products to the United States."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODZ2djVpZ2Nqb3BfZDVBYmpQSHJ1SDYyU0JRekRjeW5fb0hlNGxEQTJHcWttM2FzUkt0VDFBN1lzX0RYbW9rS3V3WG9qVFRvckUyNzY5ZkQ2OFcxUjMxS095U2thZDNZNWJkcWswTDViLWp2YkRpX096UTNTN25CakFPd0RMWWdCOHMybDNKdDBRQ1AyUG10NHF4OGhEc1gwVF9heWJR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "Goldman Sachs questions the 2027 oversupply forecast for crude oil and warns prices could bounce back.",
+   "ts": "2026-12-22T02:01:31.366895+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because unexpected changes in oil supply and prices impact inflation, corporate expenses, and the cost of importing energy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "e85dc7432e51ae36",
-   "impact": 3,
-   "line": "India has reduced the import tax on eligible beer from the European Union.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekl3TmdhS1NMUmp2Ql94S29WVlJja0JPcmRrWUdFeFZDRGJ3cmpXUXhNVFJieUhuQi1UVk93Slg2ZHYzcldvaUhkc3lVUUFvYXVCaXUzZWxTWnpfVlkyalg3UTdWdjJMZUFfVk82UnFHcDhsa2puNjN3bVVKWGpsVzJBVDFKWEJxazlZYjZZa1NpRDlhMjM2clRkMVhWSFVHRW45WG9BTDNYSGtpd1NGVmNLdTVhdEl3Yi1rdWtwdGlpZ9IBxwFBVV95cUxQNEFZMDEwdzhmQ3FTckRMZjY5emVpTDczUEsxZ1ZvdkMtckpLSEtnRmwxWHlrdjA2ZnZHVWU1Q3M1WWZKWTFCM3RNM2R5V0YxdGlyTjg4Q3BBZkxITDZ6N2cyb2llbjFWNWpERlJTd2R5M2d3WmFhMmRJOEx5dDZXRHFBZ2V5RHJHMVlrVktGZ1Rjc2hjcFFQSzAxaUs0NFBYckIySnRWQlJzZXRVQUR2YjFrNUdBcWR2blN6bUEwb2FIQ2xtbmpF?oc=5",
-   "norm": "india s trade deal cuts the tariff on eligible beer from the eu to 50 from 110",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower taxes on imported beer increase competition for domestic beverage makers.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vinetur"
-   ],
-   "title": "India’s Trade Deal Cuts the Tariff on Eligible Beer From the EU to 50% From 110% - Vinetur",
-   "topic": "EU Beer Tariffs",
-   "ts": "2026-12-18T17:04:58+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "9317ccc8f7a6053c",
-   "impact": 4,
-   "line": "The Monetary Policy Committee stated that its future decisions on interest rates will depend on incoming economic data.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0dRN3otb1hzdy1WWnhSZ2ZTdlhIVTBoRlU5M0hsME01SFd2NEpMWDg0TUs4UnA0WUl6a2ZyMDNObzBEUEtmTk50X0RsUXNLNVZ3YnBjT0dzVkVweS1YMmJiVi04TnJLeW5OaGZkc3hIMVU3R2FHb09yN0VkbmZnSGF2MU9qWkhfVGVTQzlmemZHTVlac3NVdnVtRGk5ZlB5WDdRV1ktRjh1RnFVNVVDNEVDcUdLVTJHRTdiZmlmSGt2dEl30gHKAUFVX3lxTE5ZLTBZVEtJMExRVVA2N1p6NENBTnJsaDBTdHAzOUpRXzlxR3c1aVF3bjZlX3BiaEd4MmQzUG5NalhuSXNicFFGNHRmU1RTUEtucno2TG13WDZDV0FDZzFOeWFrSTdNQnduUWEtbjBqR184LXFPOHZzeW1vVEc4dDJlOVZFa1JYS0FHNW81WjViSEZpU2ZHUjIxZHB2cVpGUUx6LUoxeVJHWW53OVhjUG5uTm01UXQyamVXOF9uQko5dzloZXRMU282V2c?oc=5",
-   "norm": "future rate action to be data driven mpc",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Uncertainty on future interest rates keeps bank lending and deposit trends waiting for concrete data.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Home loan buyers await clearer signals on whether borrowing costs will decrease.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Future rate action to be data driven: MPC - The Times of India",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T19:08:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10618,7 +10571,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "The Business Times"
    ],
    "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
    "topic": "Crude oil and inflation",
@@ -10858,12 +10812,73 @@
    "ts": "2026-12-22T01:31:10+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "59cb7d9cd2b65b26",
+   "impact": 5,
+   "line": "Goldman Sachs questions the 2027 oversupply forecast for crude oil and warns prices could bounce back.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODZ2djVpZ2Nqb3BfZDVBYmpQSHJ1SDYyU0JRekRjeW5fb0hlNGxEQTJHcWttM2FzUkt0VDFBN1lzX0RYbW9rS3V3WG9qVFRvckUyNzY5ZkQ2OFcxUjMxS095U2thZDNZNWJkcWswTDViLWp2YkRpX096UTNTN25CakFPd0RMWWdCOHMybDNKdDBRQ1AyUG10NHF4OGhEc1gwVF9heWJR?oc=5",
+   "norm": "is the global crude oil pricing logic changing goldman sachs questions the 2027 oversupply glut forecast and warns of an oil price rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifting expectations on oil supply and prices impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Is the global crude oil pricing logic changing? Goldman Sachs questions the 2027 \"oversupply glut\" forecast and warns of an oil price rebound. - 富途牛牛",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T01:33:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c15f1320250f3b04",
+   "impact": 3,
+   "line": "Oil prices stayed steady and gold stabilized as investors waited for upcoming US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZTA1WkxwSUFJY1Zja0F5ZGM2RDNIZVN2TlgzS1lnLVI5UHdyQnpaVXQxZFJVaW5OUzdkcnM5QTBVMXNtY3F5RlM5SmtfMElmeHRRNmdVdExYNXJBT05KaV91YlRpNHpMcE4xQ0RjdFR4REwwU2w2WGlQeV9WQ3BiZWp2a1h4Ym5pbzJLZl9NeFFwbUtQR1VBdUhzdkdmYkZvaU40MU1WLUNtbDRXdllRdEhheWlGR3pqcXN0cy1QSGFRV0VteWpSMXR4ZXdyLVBEZEtGWnlINGZMRGFMZkNBNU5hbmdlOE40a2lSMNIB8gFBVV95cUxPbTRXc2xXYXJyQ1VtTGR0a3RDekROaVRhNjQxM2Y0c3J6Nk85VHZ5Z0lZSldlOVRMNDVhRGRWZTJielR4NjJPNlEwRW0yTkJUV09IUzhSM19GVEgxRklkY3ZfLXRUdUVsVnFNLTdxRll1MHpHWlphNUxqYklyRXRxcG1PNUY0bnd2QmQzTnVQNzk4SVV3S21TdnFEcHJ1U3hZNFZtUFFfV202cFQ3WkNXck4yYWtOZlY0V2xKX2R0NUZibldrMkpjR0Uwa3g4RHJIZTFDY1RHaUp6M0MzcE5tZ2dTa01sZ2dJVFlRam9nN2lBUQ?oc=5",
+   "norm": "commodity corner oil prices steady gold stabilises as investors await us inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are remaining steady while awaiting new data.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Commodity Corner: Oil prices steady, gold stabilises as investors await US inflation data - Moneycontrol.com",
+   "topic": "Oil and gold",
+   "ts": "2026-12-22T01:52:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
- "last_brief": "2026-12-21",
+ "last_brief": "2026-12-22",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
  "last_risk_check": "2026-12-22T01:31:09.602697+00:00",
  "last_wrap": "2026-12-21",
@@ -11545,21 +11560,13 @@
   {
    "score": 51,
    "ts": "2026-12-22T01:31:09.602697+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-22T02:01:31.366895+00:00"
   }
  ],
  "seen": [
-  "df414b4023300896",
-  "1a701dbd5e32d1ed",
-  "d7061558a4d98799",
-  "0af92a0a3959a218",
-  "1e4f89bdde2b194f",
-  "0fe76f1ea5bb737a",
-  "a1a99589bf0bdc22",
-  "b68a3624242aae87",
-  "864cc630626a575e",
-  "7fa41fd170b8a72f",
-  "4b546dbea1683471",
-  "7fbcfec76feb85cc",
   "0ef16287f1a76d29",
   "d9bc96457b703488",
   "336087003786dd7a",
@@ -15547,6 +15554,18 @@
   "398a9bd035a7a691",
   "9f0f6b571dc423b4",
   "2117e6e29d23cdcd",
-  "de1568b6a9ce0e81"
+  "de1568b6a9ce0e81",
+  "a1589c5f8bfefdde",
+  "2bb1117d140f1d43",
+  "9685404692351a7a",
+  "6b57a3b54724d857",
+  "2ec39af93954eda0",
+  "d657a6c1c6a1f9e5",
+  "dcee006cfc85a563",
+  "7dd8b4d5a489f1da",
+  "59cb7d9cd2b65b26",
+  "97297834888dc581",
+  "c15f1320250f3b04",
+  "49f2be2e6eab6f22"
  ]
 }
