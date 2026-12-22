@@ -119,61 +119,29 @@
    "ts": "2026-12-22T11:01:26.478679+00:00",
    "verdict": "negative",
    "why": "A weaker rupee makes importing goods more expensive, which can fuel inflation and increase costs for businesses relying on foreign materials."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUJaUWJZb05CS1ZDVnFkM1U0YUNIN1Q4cmtPbVVSX19rRzVPWWdFVUF4N3FCZ0I3ZW03ekp2ai13MThhdE1XY2pxOGRsSXhadlZXWUpra3lBV3BfRE8xaFJkLVBMelJFOHVaU3VUV0IyM3UwNjdOZlNjcnVZdlZnTFJDQlVDbUpmWk9NTmJjR0l1TW4yUHZRRmFQOThBcFNfcW5JYlBDMFRaRFhoQ3JIajBJNEZ1SGt4TThKMHpYNHFlbkhxM3JPMkpTVFhTeDRQX2pB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Deccan Herald)",
+   "title": "Indian stock markets fell for the second day as crude oil prices rose, with the Sensex dropping 446 points.",
+   "ts": "2026-12-22T11:15:52.720849+00:00",
+   "verdict": "negative",
+   "why": "Markets worry that higher crude oil prices will increase costs for businesses and stoke inflation in the broader economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0dkbDFJREMtVEtVdzdmbkZyNXVjeHVzbm01RllsaExSMnAwUWZkR2VJc29vYmVCNFZtVFljQXRaRHhadm9JMzI0ZjdlSzdBV3RwX3hxdXZLNGFDVFZzdHpDSTE0TVpSUXZnTDVReFU1T3dlaFduMVBOQzNBOTROQXU4eTFqOUZ2?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Serrari Group)",
+   "title": "US government borrowing costs have risen above five percent due to worries about US interest rate hikes.",
+   "ts": "2026-12-22T11:15:52.720849+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US yields closely because higher returns in America pull money away from developing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1e4a759678f514df",
-   "impact": 6,
-   "line": "Brent crude oil prices have risen back to $90 per barrel due to attacks on tankers in the Gulf region.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGZ6bjV4cTVMaHgxSGo1V3NCYml2UllUSEhVcVM3Wi14ZUpwT1RoY2RqYzA2NWxhMmM3YXAzVzBLYWxVZ0IzcGNDWWZyaGROdl9hNWROdm9ZeUlVd1JDdUxLUnZmcHQ1NFd4MUF2bXF0ZEhNWV9RdDl2ZS1NVnl3NkV2UTF4YmoybV8wVnR3bG9odi1TbVJucThNNTJsYzE1MFJoRFFNaXFPNlFmdDlnZjJEVC10SnZUZlE?oc=5",
-   "norm": "brent crude reclaims 90 as gulf tanker attacks clash with surplus forecasts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil companies benefit from higher crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXLeaders"
-   ],
-   "title": "Brent Crude Reclaims $90 as Gulf Tanker Attacks Clash With Surplus Forecasts - FXLeaders",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T11:36:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "02b5358a5786b543",
-   "impact": 5,
-   "line": "Global oil prices increased due to supply risks, with Brent crude recording a weekly gain of 4.8 percent.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2s5ZjRyT20xRlFWZ0tKaUdPdGhZN1VfR2d4STAtUmZuRzA5SHp6VzNjZEpoUU93ZE1sb2swcmp3UG1WZHh6T044X3R2STZpdERUVmZSbkxhZE1nQllTWlFjZXFlMnhCZDNfMWlVUHhOUGdxMHUyV0xnbnpiR3RLYWVWREhUdjZvbm5QS1dR?oc=5",
-   "norm": "oil prices climb on supply risk brent logs 4 8 weekly gain",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy and oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "MarketForces Africa"
-   ],
-   "title": "Oil Prices Climb On Supply Risk, Brent Logs 4.8% Weekly Gain - MarketForces Africa",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T14:48:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10619,6 +10587,63 @@
    "ts": "2026-12-22T10:49:28+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e50d60ac02e32eff",
+   "impact": 5,
+   "line": "Indian stock markets fell for the second day as crude oil prices rose, with the Sensex dropping 446 points.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUJaUWJZb05CS1ZDVnFkM1U0YUNIN1Q4cmtPbVVSX19rRzVPWWdFVUF4N3FCZ0I3ZW03ekp2ai13MThhdE1XY2pxOGRsSXhadlZXWUpra3lBV3BfRE8xaFJkLVBMelJFOHVaU3VUV0IyM3UwNjdOZlNjcnVZdlZnTFJDQlVDbUpmWk9NTmJjR0l1TW4yUHZRRmFQOThBcFNfcW5JYlBDMFRaRFhoQ3JIajBJNEZ1SGt4TThKMHpYNHFlbkhxM3JPMkpTVFhTeDRQX2pB?oc=5",
+   "norm": "stock markets fall for 2nd day amid rising crude oil prices sensex drops 446 points",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices impact market sentiment and costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Deccan Herald"
+   ],
+   "title": "Stock markets fall for 2nd day amid rising crude oil prices; Sensex drops 446 points - Deccan Herald",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-22T11:04:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "8005df78b6ecd7b1",
+   "impact": 6,
+   "line": "US government borrowing costs have risen above five percent due to worries about US interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0dkbDFJREMtVEtVdzdmbkZyNXVjeHVzbm01RllsaExSMnAwUWZkR2VJc29vYmVCNFZtVFljQXRaRHhadm9JMzI0ZjdlSzdBV3RwX3hxdXZLNGFDVFZzdHpDSTE0TVpSUXZnTDVReFU1T3dlaFduMVBOQzNBOTROQXU4eTFqOUZ2?oc=5",
+   "norm": "us treasury yields top 5 as fed rate hike fears persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign investors may pull funds out, impacting market liquidity.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher global interest rate fears can push up domestic borrowing costs.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Serrari Group"
+   ],
+   "title": "US Treasury Yields Top 5% as Fed Rate Hike Fears Persist - Serrari Group",
+   "topic": "US Treasury Yields",
+   "ts": "2026-12-22T10:10:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10644,16 +10669,17 @@
   "69d6ca55e045b371": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "8005df78b6ecd7b1": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9ee3b95e6f73339d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b7a65021256e0811": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "d5a74427ca9602e0": 2,
-  "ed3180bfd9da32bd": 1,
+  "ed3180bfd9da32bd": 2,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
@@ -11353,33 +11379,6 @@
   }
  ],
  "seen": [
-  "83530a64275509a4",
-  "01ea4a097c9a7ad7",
-  "19f50c9802c3394c",
-  "a1438b6e52e92aff",
-  "87d00406b6ea2eda",
-  "3def1c7398793129",
-  "f3eab8642c1f7d12",
-  "139ce9801cd4633b",
-  "773bd1473b93b880",
-  "968d3828ffbc99ae",
-  "840bb3e1a70c70c7",
-  "7039aee63c6df144",
-  "fc17e72b8b819343",
-  "d12bd2b035891ab9",
-  "e92b3227f6b6816d",
-  "6d9e7b533c7bc341",
-  "adc5739fd8d7b66f",
-  "a9283893805aea4e",
-  "c627b7e830005d5a",
-  "44f8302cfa08b9e8",
-  "7c293904a0e033d9",
-  "2a3e6cb32de27a37",
-  "7095b5a7853bd7f2",
-  "45ea8c45ccc42c38",
-  "301e22acfef8b0f4",
-  "d1d173a4bc08668b",
-  "ea283b1d024fa58a",
   "d132cb91b8e80653",
   "12a70129531e1ebb",
   "6c83810485315b6b",
@@ -15352,6 +15351,33 @@
   "3bae4535d80b9f26",
   "fc5a814aa48aef3a",
   "8d7b420d5723fb12",
-  "3e37f3ced0b7250c"
+  "3e37f3ced0b7250c",
+  "93d093e0822a4c28",
+  "4f4e547e0748a695",
+  "05553926d98b5170",
+  "94a21d481285b0ad",
+  "d5a7684cb9e647d5",
+  "b412185841a0fd9d",
+  "03f582494b39cf94",
+  "d9846120cc1163e6",
+  "76ec0b9dbd326790",
+  "5bbaba6ef3a4e9d2",
+  "a83f5ddde6564e2a",
+  "7e87aa7071f912bc",
+  "f25bed21cce44bfc",
+  "ee577e926e86b0c9",
+  "ccd8910922b6764a",
+  "f635fea75c258c5e",
+  "d29dca00ff912bc6",
+  "db6e628960093773",
+  "6e6e38bfacb9c68c",
+  "db299fd7c7cdefc4",
+  "4c1ae41a785e438c",
+  "5ba04ce3673aa673",
+  "d133d93ae45df592",
+  "2524999164352b10",
+  "e50d60ac02e32eff",
+  "8005df78b6ecd7b1",
+  "6601e03138109c56"
  ]
 }
