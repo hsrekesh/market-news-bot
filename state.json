@@ -69,35 +69,19 @@
    "ts": "2026-12-22T07:01:24.774373+00:00",
    "verdict": "mixed",
    "why": "Markets care because money moving in and out of major sectors changes stock prices and shows where large global investors think the profits will be."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlRnTWVYaXkwOEl3eUxpM0JYa1NSWjNTTXFkcU5RUGlmeU00TnJLbUZ4MHdPSFBiNHJVTXV5ZXIxTzUwOXRVYVlwVjdCRlNvV0ZSaGtrMmhERzA2OHBtSy1DZHZoU0xNVDhnclpJSU92MzVsTGJ2T0FKZ3MyeC1FUVAtQVcwNWhFSTRObDF5MVRwbnRTb2l0NEMxVUFtVVk0UFhRYkU2SU1sUdIBrwFBVV95cUxQWkExakw5bUJFU3ZxdjEzYzEtTEtjYzZiYXU1bFhhSGJTX0RxM0I1OVdEaE00MHlpd2o1ZXBuTV9rY0ZScVlGbUpoajljdlNJdEUzT1BFNDdKemVPUWtmU01ybDV3M215OWEtSUlyd3daOUwya2o4eTlsWWJNVXBPVlpmOTBWLTdqSDVhbEx2cDI2YWN0cnhKWXFkR3lRTHVhSUw5WC1zSkVra2ZmV3RZ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rediff Money)",
+   "title": "Crude oil futures went up because people started buying more and worries about supply grew.",
+   "ts": "2026-12-22T07:15:48.208047+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for companies and can push up inflation. India imports a large share of its crude oil, making the broader economy sensitive to these changes."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "43e2c9bed11d9d3d",
-   "impact": 4,
-   "line": "The Indian rupee weakened slightly over the week due to a stronger US dollar and rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdjg3WkVaaGtfTUo3WkNVc1VsQ19seEVHUVZtdmFsd1JyTUhsc2RHX2VWalE5Y210cGVyU2V4ODZ6bHBLMy1vUjBxeEdaQzdlWWlSVFhIUWdaN3ZGVzZfM2s5OUlrMXpQaTVNTENXa0pvT0ZpQldiNC1lZWN0TGIyd2xRd2k3ZzRNN3VuX19R?oc=5",
-   "norm": "dollar strength and rising crude oil prices weigh on rupee indian currency sheds 11 paise on weekly basis",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices increase costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Dollar Strength and Rising Crude Oil Prices Weigh on Rupee; Indian Currency Sheds 11 Paise on Weekly Basis - Hindusthan Samachar English",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-19T05:51:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9855,7 +9839,8 @@
    "sources": [
     "ChiniMandi",
     "The Tribune",
-    "Public TV English"
+    "Public TV English",
+    "ANI News"
    ],
    "title": "Indian markets open lower amid rising US bond yields, elevated crude oil prices - ChiniMandi",
    "topic": "market opening lower",
@@ -10592,25 +10577,47 @@
    "ts": "2026-12-22T02:59:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1b8df5ece4e43891",
+   "impact": 5,
+   "line": "Crude oil futures went up because people started buying more and worries about supply grew.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlRnTWVYaXkwOEl3eUxpM0JYa1NSWjNTTXFkcU5RUGlmeU00TnJLbUZ4MHdPSFBiNHJVTXV5ZXIxTzUwOXRVYVlwVjdCRlNvV0ZSaGtrMmhERzA2OHBtSy1DZHZoU0xNVDhnclpJSU92MzVsTGJ2T0FKZ3MyeC1FUVAtQVcwNWhFSTRObDF5MVRwbnRTb2l0NEMxVUFtVVk0UFhRYkU2SU1sUdIBrwFBVV95cUxQWkExakw5bUJFU3ZxdjEzYzEtTEtjYzZiYXU1bFhhSGJTX0RxM0I1OVdEaE00MHlpd2o1ZXBuTV9rY0ZScVlGbUpoajljdlNJdEUzT1BFNDdKemVPUWtmU01ybDV3M215OWEtSUlyd3daOUwya2o4eTlsWWJNVXBPVlpmOTBWLTdqSDVhbEx2cDI2YWN0cnhKWXFkR3lRTHVhSUw5WC1zSkVra2ZmV3RZ?oc=5",
+   "norm": "crude oil futures rise on fresh buying supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "Crude Oil Futures Rise on Fresh Buying, Supply Concerns - Rediff Money",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T06:25:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T05:45:52.602522+00:00",
- "last_risk_check": "2026-12-22T06:01:39.823885+00:00",
+ "last_risk_check": "2026-12-22T07:15:48.208047+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "3a0a01aa0ae80e3b": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11303,23 +11310,13 @@
   {
    "score": 53,
    "ts": "2026-12-22T06:01:39.823885+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-22T07:15:48.208047+00:00"
   }
  ],
  "seen": [
-  "0cdf1921e4f2d2ad",
-  "2afc47b9309fd5f1",
-  "520e9c9327b39d03",
-  "483a4474e0a28e29",
-  "85b4e4f2ccdb1799",
-  "4facf95209334177",
-  "d9d8bbb0f0860187",
-  "6d0adef9f02dbc04",
-  "15bb57c08296cfff",
-  "7dcbc9a1d20edf0a",
-  "3dc7ec684f987737",
-  "a46ab68ed0a042ef",
-  "f323ba11a83be972",
-  "330c91c9a00aec0c",
   "e35a6e73b5308c0a",
   "1e494d4a12d58725",
   "3f7cf2c875f84521",
@@ -15305,6 +15302,20 @@
   "d616391181dfc4ae",
   "b61182514f28566f",
   "33f8a2569d63fc97",
-  "ff0b9c16fa8577f5"
+  "ff0b9c16fa8577f5",
+  "7b08bb65fd7c6498",
+  "354ce0a5d8ab68e5",
+  "0eb6597fe66c46fc",
+  "49ef31b06aaf1ac5",
+  "ea8f05c7061d9845",
+  "80c486dc69e444e7",
+  "0d8bbcef72873d60",
+  "8a23d0a094646298",
+  "7cc2d9c47e84380c",
+  "cfe989ba75dbe467",
+  "c9e9afdb0e276975",
+  "815c3e4f5d7b18ac",
+  "1b8df5ece4e43891",
+  "cea6bb400624c5ee"
  ]
 }
