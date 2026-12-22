@@ -29,35 +29,19 @@
    "ts": "2026-12-22T09:01:44.511319+00:00",
    "verdict": "negative",
    "why": "The US is a key trading partner, and higher tariffs can hurt the earnings of Indian exporters. Investors often react cautiously when major export lines face potential tax barriers."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnowVElLYlBLQzFwVGFXS0FYRVVVa0ViRjdzbktzQW5wUFN6WHRkVzEtNFZ0b1I0aFh6MXVYUExDZUNrcFpEV19BV2pwbTByMkFmbHJKbHR4aWFpNFlKUFk3Z3hQMm54akY2V0tSekQ0Z1kxZHd0ZTVCT05OTEZPeFF3ZFdob3Y4OTJMM3NHRDVMZFFrYWF6NnJLb1NKRzhoNWFibDc4NE4zMFBKOVZnMEpUOGtpdnVZTHNQckhycVhEVmRFaksyVGdINA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Bold News)",
+   "title": "Indian stock markets fell further due to rising crude oil prices and global uncertainty.",
+   "ts": "2026-12-22T09:15:56.904028+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices can increase costs for companies and hurt the wider economy. Global uncertainty also makes investors nervous, causing them to pull money out of stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "2e4678be3ec38dc3",
-   "impact": 5,
-   "line": "Following an RBI interest rate hike, banks are offering fixed deposit interest rates of up to 8.25 percent.",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRlVEUXRpSElOejFzOW43WTZoX09LME1tZ3pISVhZam9qS1kyM0syWktlSUJKWTNEbW43QUN4NmVZWVQwT0ttNGFNOW1LeUR3QUR6c09qcTZZOGlpZmhxOXpWVGxtRzRfWnBnM3FQaWowdFVOY0ZEX2dXcEtjSnBUemtYWTZibV9sSkgtQW55Ry1ZaTltYVlfOGJ5SnltQ2RtR3FEcDV0MjZBVldJZkJ4U05GdjFBZC04WXZpUV9fcUgzT3l4Z3lfM3RtUDc4QkE4MHplYzhGSm5XeWhsUEEwM1Z1OEFubDBxTkFLNlROLWE1YU90TTBmeFpVTTIxT1h1YmhoTmJNb0VyX2tYd2w40gGUAkFVX3lxTE5HNk9QWkRnakNOV200RVl4b0pzaW9ueWxGMDQtdHFkbFRDN3NyUkdsSDBsZTZtejE3aVR3ZXRGWVdmeDRnQ05QeUQwVS1GQ0g3QVNmZFk1STd5dHhZdE80U2d1S3pKdE1xV2MzcVRYeG5VczhNdjREcGFrSW5sdzBLTUo3WmZvUlg0Z1NEQzJ2MWpaQ1dXZEhqcGRQT2VLZG1uOEJISFVpcVpMaGZBSFBQT1B2QmlTUDF6SWxJMFlZSTMycEdZUWVieHNBREFhWE42WFRQUUl5TEs3UWRWemc3Q3BPSzh4SmotVnZaR19tQXd3OHVJckQxZVZVVG82dkJCcnhVYWJyb2xUTnAxZU1XbmEyag?oc=5",
-   "norm": "latest fd rates after rbi rate hike earn up to 8 25 interest public private banks sfb fixed deposit rates compared",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher deposit rates attract more customer savings.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared - Livemint",
-   "topic": "Bank Fixed Deposits",
-   "ts": "2026-12-19T10:01:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10557,23 +10541,40 @@
    "ts": "2026-12-22T06:53:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9a56965105340304",
+   "impact": 6,
+   "line": "Indian stock markets fell further due to rising crude oil prices and global uncertainty.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnowVElLYlBLQzFwVGFXS0FYRVVVa0ViRjdzbktzQW5wUFN6WHRkVzEtNFZ0b1I0aFh6MXVYUExDZUNrcFpEV19BV2pwbTByMkFmbHJKbHR4aWFpNFlKUFk3Z3hQMm54akY2V0tSekQ0Z1kxZHd0ZTVCT05OTEZPeFF3ZFdob3Y4OTJMM3NHRDVMZFFrYWF6NnJLb1NKRzhoNWFibDc4NE4zMFBKOVZnMEpUOGtpdnVZTHNQckhycVhEVmRFaksyVGdINA?oc=5",
+   "norm": "indian stock market extends losses as rising crude oil prices and global uncertainty weigh on sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are rising.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Bold News"
+   ],
+   "title": "Indian Stock Market Extends Losses as Rising Crude Oil Prices and Global Uncertainty Weigh on Sentiment - Bold News",
+   "topic": "Indian Stock Market",
+   "ts": "2026-12-22T05:39:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T08:45:55.592237+00:00",
- "last_risk_check": "2026-12-22T08:15:50.384018+00:00",
+ "last_risk_check": "2026-12-22T09:15:56.904028+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11280,25 +11281,13 @@
   {
    "score": 53,
    "ts": "2026-12-22T08:15:50.384018+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2026-12-22T09:15:56.904028+00:00"
   }
  ],
  "seen": [
-  "0b51e7c82696f31f",
-  "dc85dd3b737c2fe2",
-  "24fd1501e4746db3",
-  "d46f1d0c9447fbae",
-  "bd1c4865215d8bfb",
-  "acbdadc1166ed065",
-  "e70cc7cfc31e3a86",
-  "53f8248f9bd3c3b9",
-  "d7bf2f12b73c3cff",
-  "521f263f594f73bc",
-  "4d58606eef3ab63d",
-  "7410dc999e2cdcdb",
-  "c96782d899737de3",
-  "8f6becbda3f8641b",
-  "a34791f832aa27b3",
-  "8c7dbde6c67e6144",
   "9f2aa725ecf01907",
   "dcdf042498bf829d",
   "1717918e2811dddb",
@@ -15282,6 +15271,22 @@
   "9d3eb2df28f2b2ad",
   "4b8b034ec1302a19",
   "575324443930d4a0",
-  "4d91d040d48197b8"
+  "4d91d040d48197b8",
+  "b2b286c6f7b85dbc",
+  "2c35960ae9cea9fd",
+  "fee9aab44d09fa9c",
+  "06f3a5272e0b8df7",
+  "86b94276f4ad7cf4",
+  "64dd4ff43d058016",
+  "d0a9676c0c9ad762",
+  "e096c1198c0f1008",
+  "170c7656c5398c76",
+  "a2e07fb57155457e",
+  "60862662965d604f",
+  "f5535876f5b5be90",
+  "d50b159e0a54cc5a",
+  "9a56965105340304",
+  "6900ce0489265500",
+  "672b9ccde960f4a1"
  ]
 }
