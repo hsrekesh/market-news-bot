@@ -209,35 +209,19 @@
    "ts": "2026-12-22T19:01:25.382372+00:00",
    "verdict": "negative",
    "why": "Markets care because paying much more for less oil hurts the country's trade balance and can weaken the currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aN1ZkMTRvQS1fNXh4b0c1SkNCT0ZhZUxFdUtySkI0ejZCUEZkTW5abGJ5OTBqOXVNczdvZ0RsMmg0a2tSQWE2ZHhZZWdaMmpyUEZWQ2Q5RkFYRDA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Fox Business)",
+   "title": "Trump urged the United States Federal Reserve to reduce interest rates to support economic growth.",
+   "ts": "2026-12-22T19:15:54.689986+00:00",
+   "verdict": "positive",
+   "why": "Changes in US borrowing costs can influence global financial flows and investor confidence in emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "028fa5f864943ff1",
-   "impact": 4,
-   "line": "The United States has placed sanctions on a company located in Thoothukudi for its involvement in the Iran petroleum trade.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXlSQUpVYmxRX3k0Z3RUbzBMdW5KWFNtTG83dHlRMjN0eWJPUGMyMU8wN3JaeUZLOFdpa1c3TF9lWldSQ3c5RHdYT3RMbGJOY0xGY2VIZ1RWaF8xMW5UZkJwM1NOdmpfNEZLaHJ1eThueDBlT3ZDN042OFU0bU5fWHVhdEtQU3F2S2lKb1hwNl_SAZ4BQVVfeXFMUDRoOWhpUkFCaDBEV2FoMXdtcW1GUk5aMGh2cEZFbG5SSlhOcThraFpNQ29BZldUbUxpbDNJY0JybXh2UVk4VlpxX1FDREJmYmc1cXFSX3RETWNJdktNSExVU2tBUF9NVHpWaWZVbkxkam56RzdadmIyVG1DRVFSMm1zbk44S1lHNzdpLTZteG5VYUVzMmVfSGdodmlIX3c?oc=5",
-   "norm": "us sanctions thoothukudi firm for iran petroleum trade",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Sanctions on petroleum trade routes can create ripples in the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "DT Next"
-   ],
-   "title": "US sanctions Thoothukudi firm for Iran petroleum trade - DT Next",
-   "topic": "US sanctions firm",
-   "ts": "2026-12-20T03:37:57+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10709,6 +10693,26 @@
    "ts": "2026-12-22T16:31:55+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4fa7a93d33010cab",
+   "impact": 5,
+   "line": "Trump urged the United States Federal Reserve to reduce interest rates to support economic growth.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aN1ZkMTRvQS1fNXh4b0c1SkNCT0ZhZUxFdUtySkI0ejZCUEZkTW5abGJ5OTBqOXVNczdvZ0RsMmg0a2tSQWE2ZHhZZWdaMmpyUEZWQ2Q5RkFYRDA?oc=5",
+   "norm": "trump urges federal reserve to lower interest rates to boost economy",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Fox Business"
+   ],
+   "title": "Trump urges Federal Reserve to lower interest rates to boost economy - Fox Business",
+   "topic": "US interest rates",
+   "ts": "2026-12-22T18:52:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10723,6 +10727,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "25fe013d3836bdb8": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
@@ -11466,12 +11471,6 @@
   }
  ],
  "seen": [
-  "3b8f658a47a1070f",
-  "849b5b4dbd79733e",
-  "971a60c6502fecd3",
-  "ccbda769b6a84a29",
-  "f37383b578e879f8",
-  "904e80582f64f677",
   "7ed0d84225d16b37",
   "37bcd8ed9b7fea43",
   "cc836301e22ba857",
@@ -15465,6 +15464,12 @@
   "81942e068699760e",
   "71917a14bd7771cc",
   "7938d1036b20d50a",
-  "9ef86323dfcb259f"
+  "9ef86323dfcb259f",
+  "161265fbad2fb4e5",
+  "98266e9479fb3897",
+  "e2c0f1c6d7d173f4",
+  "836cbb76b9cd9c55",
+  "3e99bf136bd1e64b",
+  "4fa7a93d33010cab"
  ]
 }
