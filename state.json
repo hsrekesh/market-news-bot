@@ -324,32 +324,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "803ad470b63cf7f5",
-   "impact": 5,
-   "line": "Global oil prices rose four percent due to renewed risks for Gulf tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0c2OC1jQkRibnN0TElSSGhuUHl6UmthVnVvSW1uT2pVWWROa2xZaTFoYUFrTlVHUlR6dUdkU2VaaFFmUkJTZ3JfUTdkYjFlbnFiOUtXbGRVTnBZRjRWWVZLNXNQWElkWHMwZFB1c0VJNzRsVVh5dnlXc1pBVHQ4TXdBVHhlNGtJNVplcFdQcHNOM19iWVhVX2VXRDNDOGhacFE?oc=5",
-   "norm": "oil prices rise 4 percent as gulf tanker risk returns to the market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global oil prices generally lift energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CEOWORLD magazine"
-   ],
-   "title": "Oil Prices Rise 4 Percent as Gulf Tanker Risk Returns to the Market - CEOWORLD magazine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-18T17:27:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "725d53aa732252b8",
    "impact": 3,
@@ -10830,6 +10804,32 @@
    "ts": "2026-12-22T00:44:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0a527c817ba93135",
+   "impact": 4,
+   "line": "The US Federal Reserve excused two major American banks from adding nearly $20 billion to their safety cushions.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5",
+   "norm": "the federal reserve has handed wall street a big christmas gift jpmorgan and bank of america are exempted from adding nearly 20 billion in capital buffers expanding their room for share buybacks and dividends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Relief from extra capital safety rules leaves more room for shareholder returns.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - 富途牛牛",
+   "topic": "US Bank Capital",
+   "ts": "2026-12-21T23:56:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10842,7 +10842,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0a527c817ba93135": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11517,15 +11516,6 @@
   }
  ],
  "seen": [
-  "e4020252120e53c9",
-  "2fa388d27b9f6f48",
-  "13d5b3cbadfeeca2",
-  "d02569c8cbdc5a8f",
-  "d85ff6ed0917dc1e",
-  "2b0440240efba2be",
-  "3fd8365a88892744",
-  "6cd5f38e0e4333f7",
-  "abb6a9fb1e962c0d",
   "a440d4e1e420fc24",
   "091e6448942699f5",
   "236ac6f1b88d6182",
@@ -15516,6 +15506,15 @@
   "3864f1155740789f",
   "a8bba87825314084",
   "7942963e16bce427",
-  "90ae129d4e236276"
+  "90ae129d4e236276",
+  "d47c62e462a1b5c9",
+  "07220c95e36c4209",
+  "8bf38b0270c0b59a",
+  "57423ad2dfed955b",
+  "aefcc0e86120ace1",
+  "13ec96c0b1c24ca8",
+  "db67fbcef2749c64",
+  "0a527c817ba93135",
+  "7348b77c65927e71"
  ]
 }
