@@ -319,35 +319,19 @@
    "ts": "2026-12-22T01:01:28.317372+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for countries like India, which can lead to higher inflation and pressure on the currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzR0X3JjcmFVNThrYkRBWWRBa2F5d2w0UXRmbmEyWGl5dXlfRngzdGhIWmFzQmNwUUx6aE5CYzF2dWJTSkZ0ZllZVXFhaUFhUVdiaGJRUXVYYkhFdWZNU2V0VnUyN3hmTjNPWkNyR1JkT0tPZTZZUXhZTkJuUlpheDZiZjFjel9PQ25aRHZkZE8xSF93c0kxcXVtaXFUc3lod19pOEVKU0ZQcGVOUjBPWTNfTlIxa3NSdkpHZUkxc0JleFNINkdWdThn0gHKAUFVX3lxTE9fNHRfcmNyYVU1OGtiREFZZEFrYXl3bDRRdGZuYTJYaXl1eV9GeDN0aEhaYXNCY3BRTHpoTkJjMXZ1YlNKRnRmWVlVcWFpQWFRV2JoYlFRdVhiSEV1Zk1TZXRWdTI3eGZOM09aQ3JHUmRPS09lNllReFlOQm5SWmF4NmJmMWN6X09DblpEdmRkTzFIX3dzSTFxdW1pcVRzeWh3X2k4RUpTRlBwZU5SME9ZM19OUjFrc1J2SkdlSTFzQmV4U0g2R1Z1OGc?oc=5",
+   "sec": "PSU Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Public sector bank shares dropped because a bill to raise foreign investment limits faced political opposition.",
+   "ts": "2026-12-22T01:31:09.602697+00:00",
+   "verdict": "negative",
+   "why": "Markets care because foreign investment rules directly affect how much money can flow into government-owned banks, impacting their expansion plans."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "725d53aa732252b8",
-   "impact": 3,
-   "line": "Gold prices remained low because the US central bank's stance made the US Dollar stronger.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa19WNFo3a2EwLWh3UEJ0NzBfLVpqX1NGMmh1MUw2djcxWnFDV3RlR2lhblNJTVdJQzFPOTlZakJHV2txbG5QQTE5N0hCMzBYeEdYNnJVb0RuOFVYYzZ5YzR3X2dvVVU4MDBoV25ncUkwejFfblV6MGQtZVIyWVNKWVNkZzU1dnRMZXJxaHh1dw?oc=5",
-   "norm": "federal reserve stance keeps gold subdued as stronger us dollar challenges safe haven channels",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Gold and precious metal prices remain subdued under pressure from a stronger US Dollar.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Federal Reserve stance keeps gold subdued, as stronger US Dollar challenges safe-haven channels - Traders Union",
-   "topic": "US Dollar gold",
-   "ts": "2026-12-18T17:07:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10830,6 +10814,32 @@
    "ts": "2026-12-21T23:56:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d173dc9c94b1bc91",
+   "impact": 5,
+   "line": "Public sector bank shares dropped because a bill to raise foreign investment limits faced political opposition.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzR0X3JjcmFVNThrYkRBWWRBa2F5d2w0UXRmbmEyWGl5dXlfRngzdGhIWmFzQmNwUUx6aE5CYzF2dWJTSkZ0ZllZVXFhaUFhUVdiaGJRUXVYYkhFdWZNU2V0VnUyN3hmTjNPWkNyR1JkT0tPZTZZUXhZTkJuUlpheDZiZjFjel9PQ25aRHZkZE8xSF93c0kxcXVtaXFUc3lod19pOEVKU0ZQcGVOUjBPWTNfTlIxa3NSdkpHZUkxc0JleFNINkdWdThn0gHKAUFVX3lxTE9fNHRfcmNyYVU1OGtiREFZZEFrYXl3bDRRdGZuYTJYaXl1eV9GeDN0aEhaYXNCY3BRTHpoTkJjMXZ1YlNKRnRmWVlVcWFpQWFRV2JoYlFRdVhiSEV1Zk1TZXRWdTI3eGZOM09aQ3JHUmRPS09lNllReFlOQm5SWmF4NmJmMWN6X09DblpEdmRkTzFIX3dzSTFxdW1pcVRzeWh3X2k4RUpTRlBwZU5SME9ZM19OUjFrc1J2SkdlSTFzQmV4U0g2R1Z1OGc?oc=5",
+   "norm": "psu banks fall as fii cap hike bill faces opposition",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "FII cap hike bill facing opposition",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "PSU banks fall as FII cap hike bill faces opposition - The Economic Times",
+   "topic": "PSU banks FII cap",
+   "ts": "2026-12-22T01:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10837,7 +10847,7 @@
  "initialized": true,
  "last_brief": "2026-12-21",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
- "last_risk_check": "2026-12-22T00:31:09.074785+00:00",
+ "last_risk_check": "2026-12-22T01:31:09.602697+00:00",
  "last_wrap": "2026-12-21",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11513,15 +11523,13 @@
   {
    "score": 51,
    "ts": "2026-12-22T00:31:09.074785+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-22T01:31:09.602697+00:00"
   }
  ],
  "seen": [
-  "2d025f0858782a9e",
-  "4ef2051d1bd01aea",
-  "2e3754ac07d8b1d6",
-  "b0cec8c3231d005d",
-  "ac230233a384aeb9",
-  "c63f90cabf8c2593",
   "283ad78dc6939262",
   "eeb21f80dcc84bba",
   "fcbb041ee9a5812b",
@@ -15515,6 +15523,12 @@
   "7348b77c65927e71",
   "6cd5f38e0e4333f7",
   "4a82c2d40bbfcbce",
-  "138c129584c5c770"
+  "138c129584c5c770",
+  "8ba05a8b067b163e",
+  "58215452a7a6984e",
+  "33489b1a45fc698a",
+  "6c4ac01fe850f69b",
+  "407a92cb76df9856",
+  "d173dc9c94b1bc91"
  ]
 }
