@@ -1,114 +1,37 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "907b2b8dd4603540",
-   "impact": 3,
-   "line": "Egypt plans to use new technologies to increase its national crude oil and natural gas production.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnBjTDE4VVlQdF9EN3Z0azBUNGY5bUJQVkFNa0poVWpleldyemx3SXQ4QzNMaXp6MnpLRkExUTBseGZRMllzLXF3Q2RxMVk4VXZsbk9IR09PZTI1RDZoY2M1Y3FkbUdhdEJhRW05MFZzMEE4RVc4LVZLNHVMM3JETTV3X29UODBSS20zWERtOUJEdVlBM3NmSERWWTlpZDlSdWFZY3poQQ?oc=5",
-   "norm": "egypt new technologies to boost national crude oil and natural gas production",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New production technologies affect energy output and global supply trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Italpress"
-   ],
-   "title": "Egypt, new technologies to boost national crude oil and natural gas production - Italpress",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T09:16:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZTc4dC1LMnB3angwMWgtaDc3ZEhXNk5GTGlHTzRkX0E2R214QkNvSEJTZmQyNDVYbE1oWFJhSlVmMXh1Mm5fYVpfQTVaUHpEekgtNTdUY1pGdTZTaTVwUTRlTzhxcFE5S0pSSzlhMm1FRS1NaXZfRFZVVWNicWRNc3NuTW15ekFHTExjUDd5NF9mejNNQ291MVdSN0tCVDcxWmF3d1FDMk1XVi1TX25uZjNQaDZtQnotMmhLbGVvSThqQXVjVFI2dDZFMnpLRTZYNTJqV3NweElrTzg5dHRkNlplaVg1ZjBadkxiRm5nUHFnektfc1c0RG9iek1ndmPSAYQCQVVfeXFMTlhvUlhtR01TcnZpOXVMNlo2SDE2TkxucWpYSGdVa1Rrc01LUThGMmR0OTVVc1ZmRlFLdFJRa2xJbkx2YWpjNnBrcFBtTWtoVUFMSUVhMkd0cEZDYjRyU2pLY1NXY0VJcVdBXzFldEt6cVg4bXFpc2NqRVZUcjd3amNWN1Y4bUtXeXFGNXZ4VGJOYUxfcEI0NkxMT0ZJcXRuSlczcF9hUk9GR1IwSnRoeTl3cFFDZGhoWVZfQnMtNFpUUEg5TlJKa1NSZUhpbjhDYWRsYmVoWXJRU0p6ZXVlSUhmdlRhc21hM19sNHZaRW94dHJNM0F0R054V1N4NEc4OUpfS20?oc=5",
+   "sec": "PSU Banks, Pharma",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Major Indian stock indices Sensex and Nifty dropped sharply as bond yields rose.",
+   "ts": "2026-12-22T09:01:44.511319+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising bond yields and foreign investor selling reduce money flow into local stocks, pulling down overall valuations."
   },
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "0682b8bc533a555d",
    "impact": 5,
-   "line": "India saw record exports, rising imports, and tariff changes in 2026.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmpRc2NEdW51M0pDWFNYaXNFLWVVM2NSRE5LbFV0Y1VvYm1TbkNKVjBGczJDTm1ET2VTa0ZFcV9tR2NPVU9BWHV5RUtPdDl2UG82bmFEZ2xOUk9saGhLdkcweC1qbkNEVVZzWVRxMDMtZXkyUENfVjhRWVJTMjdjbXh6dDNkVEJfcVIxY0lQbFphTDNYMW16dzNxMkZYM04zd1RNX1BkOTQybGo2T2xETVcwMklXZ3hBVGp5dzRYNFd5NElKd244aHhhbnJVUFR2NWxR0gHYAUFVX3lxTE9CWkFxQWF2QXVlSUVkS0J4NTB6RXBKMzV2cFVERGFaQUNMc2hacVM3cTFqU2xQTzRvTWJmN3VTUnRDZEhSZHZ3TWR1LVRlSHBwcDBkMHdJYjYtVnNGY0szczFqRkI1b0dSZi1uWTlBT3BRNDJUdUNtM1ZYRElmSVk5NWNOYXJzVHdDRmZSNk5nN05xanpsY3ByYXRUakNQUGw3ZW9NS0xRSXVDOTB1SjJ5eElKSm1sRDFCRXJnMFY0QlBCeFByVWtuaUpReGpiY0k1cTVIMXhUOA?oc=5",
-   "norm": "india trade wrap 2026 record exports rising imports and tariff changes",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes - Business Standard",
-   "topic": "India trade wrap",
-   "ts": "2026-12-19T08:56:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2dfV3ZMYkRaTFZaaWtpQjR4N3NveXFKRjZsM3hyb3l6OWpSSWIxakI0VEVUQjZqSjgyX3prN3hqOXY3M3ZjMV9wRnF4OVpYUF9mQjlmWGtEUlBGNXdScEh6SXEwOFFoRkVEd292QnEwRm9HUWpmdzRoQzdsdkhwRjF6Y29ISm5EU2tidW5hcksxVWp1VE14bWNXU0p0SUs5ejJpZFBReHVzaVIzUWV6bg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Analysts expect United States interest rates to reach a high point of 4.50 percent in March 2027.",
+   "ts": "2026-12-22T09:01:44.511319+00:00",
+   "verdict": "mixed",
+   "why": "Global financial markets closely watch US interest rate predictions because they influence global money flows and currency values."
   },
   {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "e83d76f3a650500f",
-   "impact": 3,
-   "line": "The US has placed economic restrictions on two Indian companies and three executives for doing business with Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEY2MWlKcVVhLTdEVVVzUGlEQ2NnUEQzazB1UjlVV3FoWDV1Q0lWakM2aDB2NXlVOVFOeWRYbG5BMVdWTFZRSVJ0U3F4dXJVWGdtSlZBUlZWd3cwVUFuZExoaVR5d1BuQS1VcGZQOTdRVUR4dFVkLWdfbUJ3WVJmYm95MGNUcGF0c0p5b2hPQ29CU2VYZl95Q3lMZ3ZkSmZNT2RoZTEzNDlpaktEQWhWUFJKR0g4RmFOSXdOV2k4NWdTZ0J0Szc1S2VWSVQ2RF84elF30gHYAUFVX3lxTFBlT0EzVk02bUtqZG13WXFwMDBSWFFWRm9UYlRxV2pfdHNnNGtHTTd0NTdwTFF3T2xVS3ZaWUtId3lEY2ROTlk2a01RaEVreVdpNlBEbWpvUFpoZVRETWphU19HV21GUUtHdlpmdElkdF93NERieFYyazRkdjBGbmhuTWpTZnhEN3hhaVBoakhxTFdybmxycFBySm5zeGNncmNZczBrbUdOY09HMWt5SW5PYS1SZkhKcTlpRi1SNTdQS2xvLXlSVm1CbVFIdm9hejFfX2NiU2lIdg?oc=5",
-   "norm": "us sanctions 2 indian firms 3 executives for trading with iran in latest crackdown amid war",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Increased regulatory scrutiny on trade related to restricted nations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Firstpost"
-   ],
-   "title": "US sanctions 2 Indian firms, 3 executives for trading with Iran in latest crackdown amid war - Firstpost",
-   "topic": "US sanctions on India",
-   "ts": "2026-12-19T09:39:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e7f06d942f14577a",
-   "impact": 6,
-   "line": "RBI minutes show a 5-1 vote to raise interest rates by 50 basis points to fight inflation.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWh2c2E1U3N5ZXpfc3VIUVhyNkxZRC0za1RXSGw3YnBIZWpwbTllTndac3NWN0FiQ1g4X2lUc2RhVG56RGZHR0owaksxLVZlaF9GYkw1ejl6YUtlVXN4ak5PSUlyd3pmN0RGZUNmYWJzblFxZllSX3AzcUU5SDc4SUhWUW5jV29JLV9UbnJwODYzY0tFRUhjZ19sNUp2c1BnZ211WXZtU0tmenNVbXF4WTlkdVAtNkpwZXFKM29VeUlEb2lUUlVwTGVTeVRTSW9adFRiY2Jtdmk3UjBCLUdrcWdsVG1yYU9HSndZUzQ3eXdfZjdlaEpxOGJtVW3SAYMCQVVfeXFMUHFBcUE5ZWdUbFpzY2pCRjVfQjhPUm1iaGRTVWU2MG5TWFFOYXhFVFdSa0djTGxyTkx1TmUyNE0wN1Jwb3dnXzBOSTZHWW5MMmJ1N0llSkN4LUx6TjdWYXlEZ243UnBxeHhUNk1TRzZFcFQ3X2pfY0FFdDQzbFBoQ3B4UGJmUkpaOW9jVTNTb3d0Vy1id1VGZ2tmWHktcXFzbnBYV05UZ3doX1QxYk1nd0swVWZETVp6ZkJQQ1QwLW9nd1RvMkJNSi1ZZmVrT1h3dHp4Tjg1QTItTGttdEJCYkwyUVJiY2hwQWVtR25PdEU2R2FuQ25TYVNGdjRFZ181M19fNA?oc=5",
-   "norm": "rbi governor calls for firm and forceful response to inflation mpc minutes reveal 5 1 vote for 50 bps hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates increase buyer costs and can slow down housing sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle financing can reduce customer demand for cars and two-wheelers.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Higher lending rates improve loan yields but could slow overall credit growth.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Hindu"
-   ],
-   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike - The Hindu",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-19T09:50:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmFRN3hMWmJCYkNXNHkxVjhmU0JSdE5TQmpuc29EeUhEOHNhUjBMeXkwQ2pJQ3lISXFDY1pqUk9rcGhNTzJnWGZ6UVBLSWdQaFhwTjVyWFNyV25NNUhJNk96WHBYZjNMVm1CMl9HTzZaRkxldTZrbTlJOUx3SElYUVhVcDJ3d2U3OGVfZHF1ZlItLTFlM3JDTFp0WnpZMkZ20gGmAUFVX3lxTE84OXpZWjBadktRWW1aQUNmcWh5Q2h5V3M0cXQ2TTdfOFEtRS1UMHNMUjRKMlVYNWtUMm1FdUZiQ25HcWRLVzlVTVItUERBMEEwbkRpOHVSUnJsMm55eUFwWnlYN2xwUFVfY2ctV3Nuei1wM2ViLTNlYWdodktld0p5ZVZTLWluQkE0OG03OFI4dWx5Tkdvb0phbE9wUk9vSEhjeHN6WkE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (TheWire.in)",
+   "title": "A proposed 17 percent US tariff could hurt 18 Indian export sectors.",
+   "ts": "2026-12-22T09:01:44.511319+00:00",
+   "verdict": "negative",
+   "why": "The US is a key trading partner, and higher tariffs can hurt the earnings of Indian exporters. Investors often react cautiously when major export lines face potential tax barriers."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10537,10 +10460,116 @@
    "ts": "2026-12-22T08:32:03+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9d3eb2df28f2b2ad",
+   "impact": 7,
+   "line": "Major Indian stock indices Sensex and Nifty dropped sharply as bond yields rose.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZTc4dC1LMnB3angwMWgtaDc3ZEhXNk5GTGlHTzRkX0E2R214QkNvSEJTZmQyNDVYbE1oWFJhSlVmMXh1Mm5fYVpfQTVaUHpEekgtNTdUY1pGdTZTaTVwUTRlTzhxcFE5S0pSSzlhMm1FRS1NaXZfRFZVVWNicWRNc3NuTW15ekFHTExjUDd5NF9mejNNQ291MVdSN0tCVDcxWmF3d1FDMk1XVi1TX25uZjNQaDZtQnotMmhLbGVvSThqQXVjVFI2dDZFMnpLRTZYNTJqV3NweElrTzg5dHRkNlplaVg1ZjBadkxiRm5nUHFnektfc1c0RG9iek1ndmPSAYQCQVVfeXFMTlhvUlhtR01TcnZpOXVMNlo2SDE2TkxucWpYSGdVa1Rrc01LUThGMmR0OTVVc1ZmRlFLdFJRa2xJbkx2YWpjNnBrcFBtTWtoVUFMSUVhMkd0cEZDYjRyU2pLY1NXY0VJcVdBXzFldEt6cVg4bXFpc2NqRVZUcjd3amNWN1Y4bUtXeXFGNXZ4VGJOYUxfcEI0NkxMT0ZJcXRuSlczcF9hUk9GR1IwSnRoeTl3cFFDZGhoWVZfQnMtNFpUUEg5TlJKa1NSZUhpbjhDYWRsYmVoWXJRU0p6ZXVlSUhmdlRhc21hM19sNHZaRW94dHJNM0F0R054V1N4NEc4OUpfS20?oc=5",
+   "norm": "sensex drops 600 points nifty below 25 450 amid rising bond yields no secret santa gift this time",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "State-run bank shares faced selling pressure as noted in recent market trends.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Pharma stocks dragged indexes lower during recent sessions.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Sensex drops 600 points, Nifty below 25,450 amid rising bond yields. No ‘Secret Santa’ gift this time? - The Economic Times",
+   "topic": "Indian stock market fall",
+   "ts": "2026-12-22T06:03:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4b8b034ec1302a19",
+   "impact": 5,
+   "line": "Analysts expect United States interest rates to reach a high point of 4.50 percent in March 2027.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2dfV3ZMYkRaTFZaaWtpQjR4N3NveXFKRjZsM3hyb3l6OWpSSWIxakI0VEVUQjZqSjgyX3prN3hqOXY3M3ZjMV9wRnF4OVpYUF9mQjlmWGtEUlBGNXdScEh6SXEwOFFoRkVEd292QnEwRm9HUWpmdzRoQzdsdkhwRjF6Y29ISm5EU2tidW5hcksxVWp1VE14bWNXU0p0SUs5ejJpZFBReHVzaVIzUWV6bg?oc=5",
+   "norm": "federal reserve rates expected to peak at 4 50 in march 2027 rabobank",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
+   "topic": "US interest rates",
+   "ts": "2026-12-22T08:23:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "575324443930d4a0",
+   "impact": 5,
+   "line": "A proposed 17 percent US tariff could hurt 18 Indian export sectors.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmFRN3hMWmJCYkNXNHkxVjhmU0JSdE5TQmpuc29EeUhEOHNhUjBMeXkwQ2pJQ3lISXFDY1pqUk9rcGhNTzJnWGZ6UVBLSWdQaFhwTjVyWFNyV25NNUhJNk96WHBYZjNMVm1CMl9HTzZaRkxldTZrbTlJOUx3SElYUVhVcDJ3d2U3OGVfZHF1ZlItLTFlM3JDTFp0WnpZMkZ20gGmAUFVX3lxTE84OXpZWjBadktRWW1aQUNmcWh5Q2h5V3M0cXQ2TTdfOFEtRS1UMHNMUjRKMlVYNWtUMm1FdUZiQ25HcWRLVzlVTVItUERBMEEwbkRpOHVSUnJsMm55eUFwWnlYN2xwUFVfY2ctV3Nuei1wM2ViLTNlYWdodktld0p5ZVZTLWluQkE0OG03OFI4dWx5Tkdvb0phbE9wUk9vSEhjeHN6WkE?oc=5",
+   "norm": "proposed 17 us tariff leaves 18 indian export sectors in the red",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "TheWire.in"
+   ],
+   "title": "Proposed 17% US Tariff Leaves 18 Indian Export Sectors in the Red - TheWire.in",
+   "topic": "US import tariffs",
+   "ts": "2026-12-22T08:21:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "4d91d040d48197b8",
+   "impact": 4,
+   "line": "India is exploring maintenance, upgrades, and weapons integration for Malaysia's Su-30MKM fighter jet fleet.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWllxRzl1WjdIZmlrckt2RkhvVkpsOW1Ma2lrZnZVRF9FZmR5MWhJcmN6dGVRNUZFMzA2ZEd1TlNEbW9nTUs4X1NzTmdwXzRLcGZfRXNzLWNKUG53LTNsbGJPYlE2bHZkdWNtVHdJbkptWXdYNl8wZzBQV2xpNFppT1NTQWhqTjk1WTV4TmRFZnJZX1dXeTl1NlNDMlpnMS1ZeFQ3Y0dTNG9EbFpMRW1rVjQwT1RfWVF3NU5hWDV3TklaMVMxQmJIa3g3N2I4aWU5ZUJZa3BPVElSSGtvUTdTWExYN3Q1ZE1D?oc=5",
+   "norm": "india explores mro upgrades and weapons integration for malaysia s su 30mkm fleet as sanctions disrupt russian servicing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Growth in domestic defence manufacturing and maintenance services.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Defence.in"
+   ],
+   "title": "India Explores MRO, Upgrades and Weapons Integration for Malaysia’s Su-30MKM Fleet as Sanctions Disrupt Russian Servicing - Defence.in",
+   "topic": "Defence MRO expansion",
+   "ts": "2026-12-22T06:53:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T08:45:55.592237+00:00",
@@ -10561,7 +10590,6 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9d3eb2df28f2b2ad": 2,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
@@ -11255,24 +11283,6 @@
   }
  ],
  "seen": [
-  "183f147bfed424a8",
-  "cfb98e972aea20b8",
-  "184ccb3399be242b",
-  "c4f0097f9c0cddfd",
-  "6f66062380a3f841",
-  "94c20fe4e8044ff5",
-  "c811f3aa935fc9bd",
-  "b2b286c6f7b85dbc",
-  "2c35960ae9cea9fd",
-  "fee9aab44d09fa9c",
-  "4ad8092f1b2940fa",
-  "8c88ac495915b80a",
-  "8d9569854092a62e",
-  "0dfa30055aadcb4e",
-  "721d8d45332c7767",
-  "a1b4b63e2dff3236",
-  "2fa2f55569756598",
-  "a452d1607d37dd8e",
   "0b51e7c82696f31f",
   "dc85dd3b737c2fe2",
   "24fd1501e4746db3",
@@ -15254,6 +15264,24 @@
   "7e30c001eacced39",
   "a3a9b74b1afe69ba",
   "0358417dd53cb96d",
-  "6d38e7db43c90c4c"
+  "6d38e7db43c90c4c",
+  "fc466382a876526e",
+  "e07897e6c69f00db",
+  "0817e39931144da3",
+  "e12b28b8500c1914",
+  "9b41ba50d1998e8e",
+  "98d5e7fd00bff4f7",
+  "1ab9a46c8e6c46b1",
+  "b1adac8903886c98",
+  "7b0bad0410ffb5ef",
+  "cb9275bcafea300a",
+  "b623917004f15768",
+  "21db678bcc66c2ce",
+  "80f6aa19c0b18666",
+  "f3d50f64f63e2444",
+  "9d3eb2df28f2b2ad",
+  "4b8b034ec1302a19",
+  "575324443930d4a0",
+  "4d91d040d48197b8"
  ]
 }
