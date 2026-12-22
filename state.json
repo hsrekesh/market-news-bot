@@ -365,32 +365,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "66a7a5151cb49747",
-   "impact": 5,
-   "line": "The U.S. budget office raised its growth and inflation forecasts and expects interest rates to rise.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
-   "norm": "u s congressional budget office raises growth and inflation forecasts expects federal reserve to hike to 4 5 in q2 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "U.S. economic growth affects tech spending, while interest rate changes shift global currency values.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-18T20:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "9fd4d6cfd2a54d7c",
    "impact": 5,
    "line": "India and the US have agreed to a trade deal that protects Indian farmers and keeps sensitive sectors safe from import tax cuts.",
@@ -10857,26 +10831,38 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "Commodity Corner: Oil prices steady, gold stabilises as investors await US inflation data - Moneycontrol.com",
    "topic": "Oil and gold",
    "ts": "2026-12-22T01:52:54+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "66979464e8ee36d7",
+   "impact": 3,
+   "line": "Financial media lists daily morning cues like GIFT Nifty, foreign investor activity, and crude oil prices for the stock market.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcWl6ZUxXMnhWV1lJWFdWY3RETGNYV2pUdlhvZnE5V1YxdHNtOGNhSEZxNkZBZFN0TmtienhISVVQd0s3Vk1XbTQ1NHd5UmdIOHRIZjVmTVRGTGxNWkI0dW1SSmNFRmdteDZLbVIzdUQwMk8wQUNCWGEyYkJkU1pQQzRRTkpJMzVoUFNiOFVmN3ZMQ184YzFQalQxMm5EcEFDU1ozQU1BUi1tc21XSTIzUFJWUkFDSmlFSG04WlRqajlLcDA3VmRCUnUya21mWkNnTVlJaV9nSzRyNGZmaW54MEw0T3rSAeoBQVVfeXFMTlpkUHN5VGRYNDlFM3JZWEwyTm1JRkp0NlhOdDRVWG00eEY0LXdOSjJxRTI3MnlqRW9YN05yZ2dnVExuMnJ6c0lEYTlOcEFhczNCaHVaRWt2NUNMR0tYZ2g2ZFJkRWNjVl96RkxYbW1pY1ZGejdsSUoyVDR6dVJOWkNyYnRNV2ZjU3EwMUp0UlVoZE5wRnJWMmdZQWNfTVFpclFSZU9zTzJackgyLUdUeXV2V3hiUmRxclNtZk9WMGRDU0dYMS1oOVlacmJvQ3E0UW9fczVON1oxc1RZSEI4Mnp4Tk8taUZhcmZB?oc=5",
+   "norm": "stock market cues to watch today gift nifty fii crude and other data",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Stock market cues to watch today: GIFT Nifty, FII, crude, and other data - ET Now",
+   "topic": "daily market cues",
+   "ts": "2026-12-22T01:24:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-21T14:46:05.604836+00:00",
@@ -11567,14 +11553,6 @@
   }
  ],
  "seen": [
-  "0ef16287f1a76d29",
-  "d9bc96457b703488",
-  "336087003786dd7a",
-  "9a60df29602b79b3",
-  "8275908704924c56",
-  "8f525dd366fe59e2",
-  "2d838ac4f156a967",
-  "a379abe55e8460dd",
   "96ad6b75b5cf1c88",
   "22f46efe83e51576",
   "9f2821f4b071579f",
@@ -15566,6 +15544,14 @@
   "59cb7d9cd2b65b26",
   "97297834888dc581",
   "c15f1320250f3b04",
-  "49f2be2e6eab6f22"
+  "49f2be2e6eab6f22",
+  "477bd83d6efe462a",
+  "45c7bf798ca6047c",
+  "22e523d074d3229a",
+  "2b4c2120f348e047",
+  "ceaf4e3725c7385d",
+  "45dcf92c6f383ae5",
+  "a17334a01b89d217",
+  "66979464e8ee36d7"
  ]
 }
