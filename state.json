@@ -1,79 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX25iSG9DQjVmOUI0NGpJN0Fyb2pDQmt3SmpUZFd0Nk00YXVsT1VnR29pODBJYVdaQ3FJa21Rb19fVnZxUkE3cXBqaFRwbHRyWmVobVNWZmgyLXd4djhtYUVLSGsyVzlrbnByd2g2YWItbGQzc0V1R3E5Mnp4N19pNl9fTzRSNDZoR2xpNXBNSTNaLUY0WjlFSg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (https://www.engine.online/)",
+   "title": "Brent crude oil prices increased due to ongoing attacks on oil tankers and Saudi Arabian ports.",
+   "ts": "2026-12-22T12:31:25.575510+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase costs for companies and raise inflation worries for the economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2FkTTZSbURGSlJfMnhya0sxRnl5a2pzNjg4cEhXN2JjeDBBQkdnWDFuanRycmlORUZHeWFvOVFRRDdBenF4S2Z5ZGhDRGNpeXFRR2ZIYTI2bHlSMmRNcEVISm1EZUJGdV9Pb2FEU2xyc21naGdRNGdNb2cyYnk3VkJiY0lTREx3aTJWZlBNUjg3c0FWdkUzX0NRSlZBYWxSOWNFdmt6RDF2YlhxZG1kLUJKVW4zenlCaGNoMUhuZVlDcFBlM2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Punjab Newsline)",
+   "title": "Indian stock market indices fell and the rupee hit a record low against the US dollar.",
+   "ts": "2026-12-22T12:31:25.575510+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee makes imported goods and oil more expensive, while sliding stock indices reflect a general pull-back by investors."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c53fe285a860a54a",
-   "impact": 3,
-   "line": "The RBI governor emphasized the importance of bringing people into the formal financial system.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUFVMampqX09GNnV0WUx3SUtrMXRVU2RCQTZpbGs3aE0tanZzTk5pWGhOdVRDY1dfaFMtbFB3c1pvMEpQcGdqRUE1THFtOGRjTmE5XzJiVXlYOURBdTNFV3lBTktUM1hEOWVWM0V4SmIxX1hWbEhZaDdlRUNrVHVFbWNuTV8wMm1KbkVKbm9WVFZjX3NKdTNKdnI3RVZUWkhzV2tJQThrWXJpMWRU?oc=5",
-   "norm": "rbi governor highlights need to include those outside the formal financial sector",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Bringing more people into the formal banking system expands the customer base for loans and deposits.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "RBI governor highlights need to include those outside the formal financial sector - FlipItMoney",
-   "topic": "Financial inclusion push",
-   "ts": "2026-12-19T15:29:34+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1a475028bba73b17",
-   "impact": 4,
-   "line": "Upcoming factors like US PCE inflation data and foreign investor flows will decide the stock market trend next week.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYU9PZGhFcWVlY2Z4b1FLT3BhOGQxVFA1clhraEtNZVR1TWllZlI0a281Si14cXdCMlppRC1KNmU0b21YSG9WYUVaNGJNdEY3V3BrYUlIal9SOGlfeTNLNl9vbzhXQm5RQkh2cHJ5VEpPVWVVdXctc2Y1ak5JSVpxNWd3ZlJMSWRaOWJkel9idDNhZU5yWmkyZmNXTFpwR0p1bjNzb2kweWU4VDJlUzV4WWlWNGJpR3M3RzlYemdLVUg5b3lfTUpreHEydGs2LWwzUS1LQXNmRmZNWGJaZUJIMm5qRVU2WFYwdS1qddIB8gFBVV95cUxQTTEzcFhtYzdkakJURmRhT2Z6ekxOcC1zSUVZZE1OTS02bW9RWDRwVnVMYTRZUzU1Wm5mdzlTRGZ6YlhQN1h2QmFWYzBRUW1VSzRnSkplQWtzWEdCVkk1Sml4SEJuNU9Kakpna29ITXEwMjFmQlljNTkwRlpiWXJxS1hRT0Q1ekRETkI2S1VoRzRsTUhMUVNtYUdPQ1lHaG10YVNhcERSSm5QN0RReUNRSUdSSWtNRnV5b01rWGdVaHFWcXk2QmFmSS1ZM3NER2NPQWRpUGpCSm9UUGhoM0l6LUNpczVTZjNFOWgzLW5BYVBxQQ?oc=5",
-   "norm": "stock market triggers for next week us pce fpis and other key factors that will dictate the market trend",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "ET Now"
-   ],
-   "title": "Stock market triggers for next week: US PCE, FPIs and other key factors that will dictate the market trend - ET Now",
-   "topic": "market triggers",
-   "ts": "2026-12-19T11:54:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "29577d3ccdfb9a3c",
-   "impact": 4,
-   "line": "The RBI governor told banks to improve digital safety and quickly fix fraud complaints.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3p2OWEzTE1CQXV6Zk1tdjYyUEg1SDdIQ0t0VTJLVjBFeGwxZWJDUXBIYmFrNDhhZnJxS2xTb2VETFVxa0NNZ3Zha1pmb1ZvY2Q2cDIzNkMzY2xXaGx2bE1CQkRIbTIxZ2xNZTZwaHVTLW5MT2psa0VNaDlTbUFrMGJfQVdKRGJ4cE1vTE1adkthQjRScXFNRzZNazF0ODFzbF9MTFZsMXJuYjNjcUxrSDJ0bkRkRTliT2gzeVpqTkZyd1ZEVWMyWndEaVdkTGkxV3dhOGJaQkFZV1lBVEZEdDNZbnJieHR2T2ZrakJOc3oxdWdSdGc?oc=5",
-   "norm": "rbi governor asks banks to strengthen cybersecurity ensure time bound resolution of fraud complaints",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Better security builds trust, but might raise technology costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "TradingView",
-    "Moneycontrol.com"
-   ],
-   "title": "RBI governor asks banks to strengthen cybersecurity, ensure time-bound resolution of fraud complaints - TradingView",
-   "topic": "RBI bank cybersecurity",
-   "ts": "2026-12-19T15:17:09+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10500,10 +10448,93 @@
    "ts": "2026-12-22T10:56:21+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "49ac039f6d5d26ff",
+   "impact": 5,
+   "line": "Brent crude oil prices increased due to ongoing attacks on oil tankers and Saudi Arabian ports.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX25iSG9DQjVmOUI0NGpJN0Fyb2pDQmt3SmpUZFd0Nk00YXVsT1VnR29pODBJYVdaQ3FJa21Rb19fVnZxUkE3cXBqaFRwbHRyWmVobVNWZmgyLXd4djhtYUVLSGsyVzlrbnByd2g2YWItbGQzc0V1R3E5Mnp4N19pNl9fTzRSNDZoR2xpNXBNSTNaLUY0WjlFSg?oc=5",
+   "norm": "brent gains as attacks on tankers and saudi ports persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies but increase costs for users.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "https://www.engine.online/"
+   ],
+   "title": "Brent gains as attacks on tankers and Saudi ports persist - https://www.engine.online/",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T09:49:10+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "d03771946099e777",
+   "impact": 7,
+   "line": "Indian stock market indices fell and the rupee hit a record low against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2FkTTZSbURGSlJfMnhya0sxRnl5a2pzNjg4cEhXN2JjeDBBQkdnWDFuanRycmlORUZHeWFvOVFRRDdBenF4S2Z5ZGhDRGNpeXFRR2ZIYTI2bHlSMmRNcEVISm1EZUJGdV9Pb2FEU2xyc21naGdRNGdNb2cyYnk3VkJiY0lTREx3aTJWZlBNUjg3c0FWdkUzX0NRSlZBYWxSOWNFdmt6RDF2YlhxZG1kLUJKVW4zenlCaGNoMUhuZVlDcFBlM2c?oc=5",
+   "norm": "stock market today sensex falls 446 points nifty slips rupee hits record low against dollar",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and currency depreciation negatively impact energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Punjab Newsline"
+   ],
+   "title": "Stock Market Today: Sensex falls 446 points, Nifty slips; Rupee hits record low against dollar - Punjab Newsline",
+   "topic": "Rupee and Stock Fall",
+   "ts": "2026-12-22T11:54:42+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0232f4b1eb814f91",
+   "impact": 4,
+   "line": "OPEC is supporting Venezuela Energy Week 2027 as Venezuela aims to produce 3 million barrels of oil per day by 2030.",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPd2ctTkF0elYzdjlUc21obmtlRHNQTXI2c3hzS3ZLbWxTZllCMkF6NnVoUy1OcVI3MTZoOWdDdjJNTDhfaGpHbU8xcUpXZ3BjVHVuYUNnZVA4dHZYVXVOQ1NWQlAwVDU2VlZ4ZTdOY25XRHd6T3FFd2ZZdHNfeXZJQ3N6YzBoaUFZQWp0c1VOMFBNRTVmUno4VVA2Uzg3NFpJWHQzYzBnR19CV2lZa3N5bWoxS2M3UFItRVpoZ19ESnFwUnlHUTd1TElVUFNCWkVlNXJET3gtNmlEQjJNcGowT2pHQTJyZ1NBSWRZMnFzc1dPcS10ZElJM2t4VFI5RTJhWEpvNG43NnpsbVExQWQ0d2Nkbmg1b0lNd2c?oc=5",
+   "norm": "organization of the petroleum exporting countries opec throws its weight behind venezuela energy week vew 2027 as caracas targets 3 million barrels per day bpd by 2030",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Long-term production targets from oil-producing nations affect global crude supply outlooks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Africa.com"
+   ],
+   "title": "Organization of the Petroleum Exporting Countries (OPEC) Throws Its Weight Behind Venezuela Energy Week (VEW) 2027 as Caracas Targets 3 Million Barrels Per Day (BPD) by 2030 - Africa.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T11:49:56+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Rupee and economy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T12:01:29.377823+00:00",
@@ -10516,7 +10547,6 @@
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
-  "49ac039f6d5d26ff": 3,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10532,6 +10562,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "d34a96afb7dfddf4": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
@@ -11237,26 +11268,6 @@
   }
  ],
  "seen": [
-  "746cf3f5a3690f38",
-  "3268c12860ab2a27",
-  "f374903679d46351",
-  "00ddc826bbd09ffd",
-  "ef3fa820270da59f",
-  "59fbc5c2ed37ceb0",
-  "fed16729485192c7",
-  "f8ccdb672c1d2748",
-  "a67833c8e7c9e48d",
-  "1b567e60bd56ca5a",
-  "112a3c35d9a8b18c",
-  "8d5e4a8862f520a6",
-  "e9d7bbc4dc109b22",
-  "b5b7a5a3a7d348d3",
-  "49ca8269dbe4c567",
-  "afcc250348124969",
-  "53ece06209bab47d",
-  "0dfdc81a890f6d9d",
-  "6b5c78294f59ddf8",
-  "8a56bcd1cc455219",
   "c34904906cceac47",
   "0ae7643f586529fe",
   "c5d3126d6923b117",
@@ -15236,6 +15247,26 @@
   "b496cc3d012b438e",
   "32e85a6e86902e8e",
   "03f42785128c6b83",
-  "baeb9fa6bf4962ee"
+  "baeb9fa6bf4962ee",
+  "d13a05eeadf6d2db",
+  "227c4597e05b6cfa",
+  "672663161148430d",
+  "9ed5afdd078433c0",
+  "a811e404584d3668",
+  "31040ef0eb427c0c",
+  "df9aa636ff76c416",
+  "180dd03e22fb3b92",
+  "dbea21294f0dc9ae",
+  "93bb8bfcb35db15b",
+  "49e654822f8b5ba7",
+  "18c7133ff56e88b6",
+  "2702818a393aa811",
+  "07f1b007d10ce6ba",
+  "f52657b769cfc21d",
+  "ff8222b61a5fac44",
+  "49ac039f6d5d26ff",
+  "d03771946099e777",
+  "91a97ba21488617c",
+  "0232f4b1eb814f91"
  ]
 }
