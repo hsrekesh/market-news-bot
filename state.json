@@ -109,35 +109,19 @@
    "ts": "2026-12-22T16:31:31.570839+00:00",
    "verdict": "mixed",
    "why": "Markets care because global interest rates drive the price of gold and currencies worldwide. These shifts change the value of investments held by people and institutions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzlUbXhTZndzM3h4QnVOOUYtam9GRldmWFlobllYZWl3R2ZRR3p5LWp5eFdSYmRDX3RZWDF3SVlkVURxaXJoMzZIN1ZLMUVhMnJ3N1FGajZ1VUhpWkRObHlCOXQ5RVFVdW9WVmJybnQwVXE4MUlHTUxkNlBXQXp1VzROZEdINmhySHJ1dNIBkgFBVV95cUxPR0RxbzZ2cTdRVnZfcGh0bmtZWDRZeTNqQjliaFBLVVl3b001UEhxaTQ2dzBrT2EtdmdmWDR6WFA4V1QxWGxsUzdYb1BRWkR4ektwUVJzZlF5MzY4a1cyWFB6Tkp2QWJWVXM3R0M1UFFtSnZYNjdpQ3hwM3dMa2ZoQk5aM3FLbnVqaEYxcjN0NnZSUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Crude Oil Prices Today | OilPrice.com)",
+   "title": "Brent crude oil prices jumped to $94 per barrel during a pre-Christmas rally.",
+   "ts": "2026-12-22T16:45:53.016682+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and can fuel inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d94a969a2af22a64",
-   "impact": 3,
-   "line": "The US Energy Secretary stated that the United States is in talks with China for crude oil exports.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUhjdS1xTXI4dE81N1ViNlZWQXREcEVLRTlTNWJuWnBrQlVOZHhhRC0yN0xxNkx3YUtGVWpLRkg2LUNRd0dBZi14U1BqZDEwOG0zMVBZMHF6WW5VNktiN212Ml9YQWpiLTFnOGY4ZmFtMm9nekJCY1VMT0ZrWmk4c18xUDJSM1Z3dUg2QWh5al9PRWJrNjZCb0FWS0VHV3JVOHJuMGtfdw?oc=5",
-   "norm": "us in talks with china for crude oil export energy secretary",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil trade discussions can influence overall energy market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Vision Times"
-   ],
-   "title": "US in Talks with China for Crude Oil Export: Energy Secretary - Vision Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-19T23:36:41+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10602,19 +10586,36 @@
    "ts": "2026-12-22T14:47:35+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "576fd242ced1e313",
+   "impact": 5,
+   "line": "Brent crude oil prices jumped to $94 per barrel during a pre-Christmas rally.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzlUbXhTZndzM3h4QnVOOUYtam9GRldmWFlobllYZWl3R2ZRR3p5LWp5eFdSYmRDX3RZWDF3SVlkVURxaXJoMzZIN1ZLMUVhMnJ3N1FGajZ1VUhpWkRObHlCOXQ5RVFVdW9WVmJybnQwVXE4MUlHTUxkNlBXQXp1VzROZEdINmhySHJ1dNIBkgFBVV95cUxPR0RxbzZ2cTdRVnZfcGh0bmtZWDRZeTNqQjliaFBLVVl3b001UEhxaTQ2dzBrT2EtdmdmWDR6WFA4V1QxWGxsUzdYb1BRWkR4ektwUVJzZlF5MzY4a1cyWFB6Tkp2QWJWVXM3R0M1UFFtSnZYNjdpQ3hwM3dMa2ZoQk5aM3FLbnVqaEYxcjN0NnZSUQ?oc=5",
+   "norm": "brent surges to 94 in pre christmas rally",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "title": "Brent Surges to $94 in Pre-Christmas Rally - Crude Oil Prices Today | OilPrice.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T16:39:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T15:01:38.946724+00:00",
@@ -10641,6 +10642,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
@@ -11362,8 +11364,6 @@
   }
  ],
  "seen": [
-  "6190be416ede7a13",
-  "29cac57fcafaf600",
   "533115374c2678dd",
   "d6a049ad5853911c",
   "3a8f9d31106de45f",
@@ -15361,6 +15361,8 @@
   "b81cb359d32bec4c",
   "96039c0696aebde0",
   "9bf615a030a91571",
-  "51de701c59ddd975"
+  "51de701c59ddd975",
+  "b4de2e08830bb87e",
+  "576fd242ced1e313"
  ]
 }
