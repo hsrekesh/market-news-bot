@@ -354,63 +354,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "2b48eef0127e7ed3",
-   "impact": 5,
-   "line": "Brent crude oil prices reached $90.50 per barrel due to worries about future supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DVS1uS21XemdpbnZXVm1NUUtqSEM5VXp1NE1JRVhWVFlJR056aVhaZ285UVRyRW5uQ3RFbzIzWDhaaUhPdXdsM19kcXhqZXVUM0tOc2lR?oc=5",
-   "norm": "brent crude at 90 50 per barrel amid ongoing supply concerns sadanews economy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce consumer demand for vehicles.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "وكالة صدى نيوز"
-   ],
-   "title": "Brent crude at $90.50 per barrel amid ongoing supply concerns.. SadaNews Economy - وكالة صدى نيوز",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T06:37:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cd38f890ece09e16",
-   "impact": 5,
-   "line": "Iran stated that its oil exports will continue using alternative routes despite ongoing sanctions.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbHpiRUxkb1pFam5BYmdVY2luY0ZiTEFOU3FqamlQTTlqbWdaTkJOUUhBNWx5RDdrUmFXWEc3MU5lUkFCeFhMS0xBV1RMRlExRTNJbnlRMFlTRXhrU196b0hYWG55cE53aVBYYXM1a21iTXl6dXVhcEJzWUxraWV2cnAwZS0xM1gyeHBOSTVYTmFPRXRYRDZXZTBpc1NsN3FRcGlzVE5UN0g2M3NtaEJHcm81Y1BoQzA3VFd2ejdFU0VCdTgtR0VyMWgzYm5vSjVzcmhYSklEdFFSSTJjZklzMkhUYjQ5Z9IB5gFBVV95cUxNbHpiRUxkb1pFam5BYmdVY2luY0ZiTEFOU3FqamlQTTlqbWdaTkJOUUhBNWx5RDdrUmFXWEc3MU5lUkFCeFhMS0xBV1RMRlExRTNJbnlRMFlTRXhrU196b0hYWG55cE53aVBYYXM1a21iTXl6dXVhcEJzWUxraWV2cnAwZS0xM1gyeHBOSTVYTmFPRXRYRDZXZTBpc1NsN3FRcGlzVE5UN0g2M3NtaEJHcm81Y1BoQzA3VFd2ejdFU0VCdTgtR0VyMWgzYm5vSjVzcmhYSklEdFFSSTJjZklzMkhUYjQ5Zw?oc=5",
-   "norm": "iran s oil exports to continue via alternative routes despite sanctions says pezeshkian",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil supply continuity affects energy companies and fuel pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "Iran’s oil exports to continue via alternative routes despite sanctions, says Pezeshkian - The Tribune",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T07:58:02+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "corporate",
    "id": "b0e6f4aa294a89aa",
    "impact": 5,
@@ -10834,6 +10777,52 @@
    "ts": "2026-12-22T18:30:48+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "60b6e5bca3b10682",
+   "impact": 3,
+   "line": "A financial report discusses Tata Steel and other Indian metal companies with low exposure to import taxes.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0hIQmNqZzZSZ3hqQ2tuclZlQk1PczA5bWdHVFQ3LUg2Z3lQVF9DOGFmN1NYT194dVlUVkVBWTJ4elBfSC1NaVVYaHBnZ0ltMmotaVhuTkY5VVlLejV6cEpkWjduRFNwYjN0eEY2OGg2Mk93MkZMQ25XRUppa0dWUWdqWmhVOGdsbkI4WV9vd2c0UUUtbE95cHE0Um5wRVMxUnN6TnMwTVdBdUh6eUtTSXAzeGxIMkdaWkpGaUZPRm4wVWpqaXo3U3pIXzM1VXNpMnQweFB6NklGeHk5R2d4OU9B0gHnAUFVX3lxTE5VNWRqNUEtSHRpMm9jSlUzMWNLd0NDSkI1Z0xBSVdxcWhNWmh4dTJuZ1BLdEJMVWc4QVRKOWMwMlpuanpMWmtvdmw0QjFBeTlPMHRPVERISWFCS2RwYWFQZVpFSXhuS1pnVi16VFVzaXZMdURHZThfS2h0Qmk4cVVsdDFRanFnNUp1elh0N1FabFQ3QWt5M3Q3TEhtb21teGhDMVJFQWxXbU5HYUpJbXRNVGVEZTZPUFQ2Yi1fU09GU1prMTJMY3ZuLWQtWFV5UHU5WkZ2cU9Ha3FIODRGTExhOGt6WlZVOA?oc=5",
+   "norm": "tata steel stock and 2 indian metals plays with lower tariff exposure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Analysis highlights tariff exposure for metal companies like Tata Steel.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Simply Wall St"
+   ],
+   "title": "Tata Steel Stock And 2 Indian Metals Plays With Lower Tariff Exposure - Simply Wall St",
+   "topic": "metal tariffs exposure",
+   "ts": "2026-12-22T20:08:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "other",
+   "id": "010939c6b52ff0c7",
+   "impact": 3,
+   "line": "Finance Minister Nirmala Sitharaman defended budget planning, the rupee, and inflation against opposition criticism.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0lHbDEySDBUVkZUTTZfMFhraW5iRm8xeWMyZUczUU5nYkRoNnh0RHo1eTNmSVJjV2x5eFJZN2YwUWphdHJyVmh2dmpsS21Ub09lV0lGY2tvSE00NVZET05nVklONHAwOFJwdmtMU2h4VkFzbDZkWHFDYlg5aml1M291OVQ4UHQwY0pxX0JHeXh2YXZONkJrV3Q2R1YzN0x2dTJoTW1TaUhZV0R3OEFqWGNzUDl0d0d4ZUM1ZW1HMW1ZQVdyOGdlSDN1emVJS2dzdFhIU2VlcXZLU0xqV01TQ01aX0dCM1pCOXVwWmg5WC11WnF20gH7AUFVX3lxTE1KaWhRa0NpME5hZkNvVDJPWkVxdGExTnlHeHVnOHRMWm5vcFAxcEVQcC16bGlXXzlsSmRJYUxEaGxuWDZ5N2Z5R0MxMWJiYnNaNFZMVGQ1cElEaFEtS1R0NFpuZ1BlZWlmMGpHaUt1TGxxZE9TdktMbTIyR0RFM0Y1Y29YcEtIM0M5NGJIZGVpdEFZd3J3ZjN2bm83RUE0MHhBUUhKdjFieUdWQ3hxZHdRRW9Lem8yZ2FlV0VRWXotdVE4em54YUxIbGhzRHR4VDctclZEZHpQc0x1RDN4TkdVWW1BMjVwUVMxMjRfa3l2ckRRbHdIVzNOVnhv?oc=5",
+   "norm": "fm sitharaman takes on opposition on budget planning rupee inflation and measures for poll bound states",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Hindu"
+   ],
+   "title": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States - The Hindu",
+   "topic": "budget planning debate",
+   "ts": "2026-12-22T17:40:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11592,13 +11581,6 @@
   }
  ],
  "seen": [
-  "f8efe9a797f9730d",
-  "57cceadcfb50549e",
-  "4c6268cb59043302",
-  "43e2c9bed11d9d3d",
-  "bcbf31f2e13ba95f",
-  "e5f659bba400593c",
-  "81bb0b3b8afbad51",
   "27b13b0089db5f62",
   "4f2f87049627ec84",
   "de3ae4f96817f807",
@@ -15591,6 +15573,13 @@
   "33e25fb4b9ad23ef",
   "9dd1c3c666c8d90b",
   "d4986bec4b67c9a4",
-  "6d79f5b1b3adf78b"
+  "6d79f5b1b3adf78b",
+  "db127663fd6fabec",
+  "07226c71f3a30b44",
+  "6a7f750292cac71b",
+  "2201bd216888355c",
+  "60b6e5bca3b10682",
+  "a1109bf50b253c30",
+  "010939c6b52ff0c7"
  ]
 }
