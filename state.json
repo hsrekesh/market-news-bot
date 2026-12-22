@@ -275,37 +275,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "792e451f2b0a5a13",
-   "impact": 6,
-   "line": "RBI meeting minutes show Governor Malhotra strongly pushed for a sharper interest rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU0FRMXIxMV9wOEVGVVJBZ1pTVlRVMmRFVXlnTXBYaU14S3p0c0ZBZDdzODlQdUxtczNXTzBHTW1tY3lWNk02VnRTWkVZV3ROLUo1M3FtOWRwNFJENGpKLVFzZ2FkaXZTdFpRbzN4eHh0S2U4MWpoRF83WmZ3VzNmNU42UGNscGYybFdKU2J5UFRuck9iZGNyaDhaNW9BakhhR3hCeEcxcmkwV1VNVkxsUFFBb1pFVDVkWEliYlM0b2NxVkg3MjliUWVtTFBVbUJFS1BLVHJ0VUFGNjlOVVFGNm5MWnNyY3U5emItT2Jwc2nSAfYBQVVfeXFMTzd4SDdvc1l2Q3J4SHRqY1RKN0xjYi1MNGktWGY2b2tZZ0w1OFdPLXpabmVjeExMakc5RXl0VnlKNy1JajNWMDF2WWJQbjVNWGRhSS1HZ2ZFTzg5ZWg2bkFTOFM3LVpuT24wck1ORGhpN2VfdlNoaG43bXNiQlN4S2twbWlHYUd1amNHeVo1V0tEYkVndFVoNmhqTXRUSVFsd3BjUVFtbUNVcWU3bnFWbGFvdGIzY2JQRmFma2ZpdUNndWxDZjYxZkNFekgyRjU1UDdDdUhnT0R1Zk95enJIM0JnMF84UnFNaXBtbmM5V0dMVlRUQ3pR?oc=5",
-   "norm": "rbi minutes show governor malhotra made strongest case for sharper rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can affect loan demand and deposit costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs usually slow down home sales and property demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "RBI minutes show governor Malhotra made strongest case for sharper rate hike - Livemint",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-18T16:03:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "7f6c5fe8ea7c5c0f",
    "impact": 8,
    "line": "Most RBI members favored a large 50-basis-point interest rate hike to control rising prices.",
@@ -10800,6 +10769,32 @@
    "ts": "2026-12-21T18:50:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "7d7c036d45ac59cb",
+   "impact": 3,
+   "line": "India has drafted a trade amendment that could lower taxes on certain British spirits.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmozU3VXbENFcG94NmNUMjZRZG9tYUdoM2F3QzVDQ0ppOVZqVmVyZkQxRmlPYmh4cDhFVlBjWXhDZ19pcGdHeElmVjRqRVhJTG5oUDlQSTBMVUJVb0dTLUF4UGZUamRkZk5RaGtNVjdqak5yNEVKTEY2UjByLVcwM2Z6aEVzTThZcENmWjNheVBTcDZoenhOUVVMRUNaejVVMGxudGVIa1hkZDVUT0R0SUpzMEdMLW84Y3gzUnpKcFNSUdIBxwFBVV95cUxQdWxCSGpqZVN4SkxBaGRGdXA4aExPWXJYWjgyZFZubF9jZjZrWHExMnVEZTA3UXk5eGJ1MnpqVXY0eEdBNU9LbHhoQS11UkN0WjZSNTRRZ3plYlJjWHR3dTl5NUpMM3djT2FHWTk0aTBaRW1hY3ZaYWZRQWFaME5XZHhUak1ROW82SjJqQTlqQ3R4WHRsNk5pek9QcUZ3aTRyb3JweldBTENybkRoT2k3X2NTWkxZQ1JEdHJlRXlrUkFCeEdqWkg4?oc=5",
+   "norm": "india drafts trade amendment that could lower tariffs on more british spirits",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on imported spirits could alter competition dynamics for consumer goods and beverages.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Drafts Trade Amendment That Could Lower Tariffs on More British Spirits - Vinetur",
+   "topic": "UK India trade",
+   "ts": "2026-12-21T21:53:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11482,11 +11477,6 @@
   }
  ],
  "seen": [
-  "ee82fe6bd4e7157b",
-  "1e866d4ecdb005cd",
-  "49a83b2db1c228c8",
-  "fb8760d41a1cf445",
-  "581050274b5cfa70",
   "174bdcfb576d36fe",
   "6498a8ca23f13c35",
   "fc088897a744246d",
@@ -15481,6 +15471,11 @@
   "564d445161eca752",
   "4a1dee702c54d089",
   "4329e91268007b69",
-  "9df04683f2a71f0d"
+  "9df04683f2a71f0d",
+  "fc29291164f7379e",
+  "be14ba2c29cac899",
+  "a0ea0dd1959b3561",
+  "80ef4ca9ff990542",
+  "7d7c036d45ac59cb"
  ]
 }
