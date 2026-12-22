@@ -84,89 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "9a1292e94b0656f2",
-   "impact": 5,
-   "line": "Diesel prices dropped because crude oil values fell.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVlHQWw0TG53YnFQczhlM3lpTjl5WTBvUV9ZSGhVZW1Td281OXktMU9WcHpwYWotT1J3VGxzZTVuekE4aEMwZ1pEczJxanZQNFZjUV9GZVJkWGFsZGNSUzIzYTJhYnZfUkp2cHNyYU1rbWNad1VDT0h6ZVU4bVN2MjZWeWdJdktLMVNN?oc=5",
-   "norm": "diesel prices respond to falling crude oil values",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling crude oil values lower fuel prices.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper fuel can support transport and logistics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Western Producer"
-   ],
-   "title": "Diesel prices respond to falling crude oil values - The Western Producer",
-   "topic": "Diesel price trends",
-   "ts": "2026-12-19T12:00:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "b71114672e7a09c0",
-   "impact": 6,
-   "line": "India has accepted a 17 percent tariff imposed by the US, according to Commerce Minister Piyush Goyal.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2h2YXVNcDFnRGg2WkRsQ0Yzb2hab0w4S1VBb0hkWHhTLWZmOGNHV2RQV3BVT2xfdGpsbVY5WWdfQXJ4c0wzeklfeDhVaDQwQlhjWkdVbHUxNEY0clZjNFNUVkZiUGN4bDY0M2c0N0xidHFYME9zSTZ2anlfZ0dxZ0ViaEJFb3cwdXVaMEhVUUYzcGdScEdvNXNkcmd5UmwwZTRLQTJOZUtfcGZI?oc=5",
-   "norm": "india accepts 17 us tariff says piyush goyal what the trade deals mean for exporters",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "thepamphlet.in"
-   ],
-   "title": "India accepts 17% US tariff, says Piyush Goyal: what the trade deals mean for exporters - thepamphlet.in",
-   "topic": "US India Tariffs",
-   "ts": "2026-12-19T11:19:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "3e330432828e4611",
-   "impact": 3,
-   "line": "RBI Governor Malhotra urged banks to reach people who do not have bank accounts.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmE1XzI5aV9HZ2RUNHBSdFhzTk0zaXUwakE0RWhUWmFuTVZ1OXAwUm9tLTEwLUVGWUFiY29pdTd2X0ZlZ3ZxUHpkenFQMXJVS0lrYXd1UjZFRWNKa2JQaGdqTkpfZFUtd1Y5M21lcUtJUVlCR2hvTHQ5SENjckZ1NTc2a0tLRTBFQU5qb3ktb0VwUnVfc1h4WHpIVmVIUWJ5dUZnZ1NsRV9JSDZ5S09OTk05RGhJWW1zeHpjTGFsdlI3VGdNR3BpREhuMzJCMGhBZ1JfbGhHS2RYbDF5NExnUHgtTURXQzjSAewBQVVfeXFMUHhsYkdYSURqR21JQWM5WWNKRWZSZ2hrT2RHcVhZNVdfTlRmZzdLNmFSVjRsYkNxTWQtS3VubHBuUnBlM0VjVlRudFUyblZSNDQyS19XUkNMaWNHcUhQc1lqN2hXVzhqVWw2OUZYMWljOXNDR3llUkQyYl9Jd1pEb1pDSEMzdmZIdjBjTGpRZXJfc0Y2cGVHcTMwUDk0M3p6OVpXWkFjODZmM1V2cUlfYXRvTGlabjhiZzQzV29IU05SQWNZa2kwOTJPR09QamhCOUdYaFhTRmNSb0NiUWptX1VUM2JPd3NOcXdocFQ?oc=5",
-   "norm": "rbi governor malhotra asks banks to step up financial inclusion cover unbanked population",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Reaching unbanked areas expands customer base but may raise short-term operational costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Public sector lenders often lead rural and unbanked expansion efforts.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Moneycontrol.com",
-    "LinkedIn"
-   ],
-   "title": "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population - Moneycontrol.com",
-   "topic": "RBI financial inclusion",
-   "ts": "2026-12-19T12:39:58+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b0f9d4b2e3948676",
    "impact": 3,
@@ -10595,6 +10512,84 @@
    "ts": "2026-12-22T09:31:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fdee4c2dfc5b8090",
+   "impact": 4,
+   "line": "The Reserve Bank of India has issued updated final rules to streamline internal control rules for banks and financial companies.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
+   "norm": "rbi issues amendment directions harmonising and consolidating control functions",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New governance and control function directions require updated compliance standards for all lenders.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
+   "topic": "RBI Control Functions",
+   "ts": "2026-12-22T10:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "516ba4c117abd748",
+   "impact": 4,
+   "line": "The Reserve Bank of India has issued new compliance and internal audit rules for Asset Reconstruction Companies.",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+   "norm": "reserve bank of india asset reconstruction companies second amendment directions 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Better regulated Asset Reconstruction Companies improve stability when cleaning up bad loans from banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Notifications"
+   ],
+   "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "topic": "ARC Governance Rules",
+   "ts": "2026-12-22T10:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8e0dc33af0ee4a24",
+   "impact": 4,
+   "line": "The Reserve Bank of India updated governance rules for rural co-operative banks to strengthen risk management.",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+   "norm": "reserve bank of india rural co operative banks governance second amendment directions 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Stricter governance and compliance rules apply to rural co-operative banks to improve safety.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Notifications"
+   ],
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "topic": "Rural Co-operative Banks Governance",
+   "ts": "2026-12-22T10:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10616,6 +10611,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "680ba649d0513c44": 1,
   "69d6ca55e045b371": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -11318,27 +11314,6 @@
   }
  ],
  "seen": [
-  "aba2e2f8267f252b",
-  "4868c2d9c1f9b446",
-  "938af6127597342f",
-  "f990910a0f572da9",
-  "d66cffc34d77dbd0",
-  "a5d14f2fca470a89",
-  "45a90ec4f0f77289",
-  "e8ba60f8ae99f5d7",
-  "55b79ec05f1fb2ed",
-  "3d9880a5bfcd649c",
-  "1d2519078b348335",
-  "39160805d73f14d4",
-  "bc6c030d750bc128",
-  "77289f243bb9cf43",
-  "8669b297bf28d0af",
-  "290bb4dc3dd433a5",
-  "9ab2d72e5a7d73bc",
-  "e51b3bc852481bb3",
-  "24c7a5711f44cee5",
-  "e7f861b48c7e2b7a",
-  "dbb4dcaf45f78eec",
   "fd8bd6013854140c",
   "b99bb7cd56557d48",
   "505758cb7a3f18b2",
@@ -15317,6 +15292,27 @@
   "4d99bca72255f783",
   "36a6dadbfd479b35",
   "308d8cd50517b2d9",
-  "68dbd08f21858fc7"
+  "68dbd08f21858fc7",
+  "20225ef5c2bf2422",
+  "6808b0bfc65ea426",
+  "eafc1d4bee1514c8",
+  "c36cc6d731320f1a",
+  "b02fc5de7e67ea42",
+  "30cbe200480e8ef8",
+  "cb6e5dd3c8041138",
+  "b6b6404e25596e9c",
+  "355b8409e5769c06",
+  "a629e531dffe8e80",
+  "7d3c1abdb327e302",
+  "e24c8c6b3339e5fe",
+  "8dc7dd3291deab1f",
+  "3013d33d3374b3be",
+  "02ac216e11d552e3",
+  "bddd678a20107855",
+  "fdee4c2dfc5b8090",
+  "516ba4c117abd748",
+  "13b2ea65682714d5",
+  "8e0dc33af0ee4a24",
+  "eff6ea7130566a42"
  ]
 }
