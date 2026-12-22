@@ -19,35 +19,19 @@
    "ts": "2026-12-22T12:31:25.575510+00:00",
    "verdict": "negative",
    "why": "Markets care because a falling rupee makes imported goods and oil more expensive, while sliding stock indices reflect a general pull-back by investors."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWluZFdaY085MkhVSjR1d3V6YW5hVDZDSkJPYUJuWWg0al82SVVKSklUUzQ2cjdpNm9UQVo5dVZMM202a2RxWDk4dkkzalozUWVoZGlGcEo2bl82RWdRMnBDdEdhNFM3TWZ4VjVOc1U0S2VzQ1lOVldUcy13ZXFQbno4LUdkZlliY2xFOUpjNU1qV1BDTExfZW1ySFBqYnNyYWlUbUxucVRJX19KVjlZU0FMNWpEeWpnS3E3TTZGSzJVS0h5ZWFSNmlBNXJNdzhZWWYtcw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "Indian stock markets fell as oil prices and bond yields rose.",
+   "ts": "2026-12-22T13:01:31.693948+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and bond yields increase costs for companies and reduce the appeal of stocks compared to safer investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "cf5fbe9d440ecd0e",
-   "impact": 4,
-   "line": "RBI Governor Malhotra urged banks to reach people who still do not use banking and insurance services.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGxSVjdfSWdpXzZzTlAxOGNubXk5TzE2UEVSbzBBb29uY21FNWRYRUhpbGFNVl9kTjc1OWlVWXd0RldUU0dKVjd1ZkZTdWtXUWhEZDhqbmRnSFc5QjVOR1l1NXVfSGVzejl2SmxvODhySlg3dllLUlNnUElrZEdjTW5MdjFhY3hlaExuWXlqTGllY2hlcDZPU1FfS1pHVkR3OXZWQmhnaUpYbTk0LXNjOHdFQlJsT2PSAbsBQVVfeXFMUFpNeDhvV0ZpY1d4OVJmWjdDUkNINi05UnB5cUpnVldyR3k1Y01CWFFtb2R2aEQ0Y3VFa0VPdXAwVmpCaGczakIwUE45Vm9wSTdFSEwxU1JEVU9CZGxzSm5XSWpxNjFfMURVS3NZSThsdnpUZS1Pcm9QNS1xanpzVWZnOTF5RmJ3bWJfNWp4T1lNRG1FOE96U0RaX3RLcWxzU1VXcXl5UVZsZFFGd0V6SG55a3pyemVnSEJ6NA?oc=5",
-   "norm": "reach those still outside banking insurance system rbi governor malhotra",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Expanding the customer base into unbanked segments can increase deposits and loan opportunities over time.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "Reach those still outside banking, insurance system: RBI Governor Malhotra - The Tribune",
-   "topic": "Financial inclusion push",
-   "ts": "2026-12-19T16:08:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10526,25 +10510,60 @@
    "ts": "2026-12-22T11:49:56+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "469adcd88d80deae",
+   "impact": 6,
+   "line": "Indian stock markets fell as oil prices and bond yields rose.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWluZFdaY085MkhVSjR1d3V6YW5hVDZDSkJPYUJuWWg0al82SVVKSklUUzQ2cjdpNm9UQVo5dVZMM202a2RxWDk4dkkzalozUWVoZGlGcEo2bl82RWdRMnBDdEdhNFM3TWZ4VjVOc1U0S2VzQ1lOVldUcy13ZXFQbno4LUdkZlliY2xFOUpjNU1qV1BDTExfZW1ySFBqYnNyYWlUbUxucVRJX19KVjlZU0FMNWpEeWpnS3E3TTZGSzJVS0h5ZWFSNmlBNXJNdzhZWWYtcw?oc=5",
+   "norm": "closing bell sensex drops 446 points nifty falls below 25 500 as oil prices and bond yields climb",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Affected by rising oil prices and broader market decline.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
+   "topic": "Stock market decline",
+   "ts": "2026-12-22T12:36:13+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T12:01:29.377823+00:00",
- "last_risk_check": "2026-12-22T11:45:55.419439+00:00",
+ "last_risk_check": "2026-12-22T13:01:31.693948+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0841dbd7404107f1": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5b4f651a290f6819": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10562,6 +10581,7 @@
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
+  "f7e9f04d7cd424c7": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1
  },
@@ -11261,31 +11281,13 @@
   {
    "score": 52,
    "ts": "2026-12-22T11:45:55.419439+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2026-12-22T13:01:31.693948+00:00"
   }
  ],
  "seen": [
-  "b936cc6ff97a7a6c",
-  "018bb385e90203be",
-  "93a6e8a4bda95d7f",
-  "485cf6c952b53489",
-  "4c9fec254c9cbf8e",
-  "ec0aa0b9e76e2cfe",
-  "a7f7a8a7cf6d482c",
-  "c0ec82d99ca747e1",
-  "d34ce42ef25f2514",
-  "63125bb651a87186",
-  "8c53cfb8c4e49d57",
-  "99dc5c4a936b3bd0",
-  "9bfb10df691b9959",
-  "47819a688d84d6ec",
-  "1456085822978da0",
-  "21422c36ed799e54",
-  "12d99577c4aab921",
-  "913938bf00b7a55a",
-  "43b36f935bd6a4fc",
-  "25f50b63398b92db",
-  "1341cd789e79cd7e",
-  "17249f8cc272e742",
   "eea3a7f8d97e2cb3",
   "8914b7d585372dd0",
   "565bda702c466606",
@@ -15263,6 +15265,28 @@
   "891975ae32bab881",
   "495e137f0eba3309",
   "4b452c991e5933ba",
-  "9aadc65142b20ab7"
+  "9aadc65142b20ab7",
+  "cf500f05d296a2a8",
+  "5d665c1249234307",
+  "291e09cdbb0ddc9c",
+  "d45a9c2482c035a1",
+  "7eec17640a648b00",
+  "8ee012789b50f5fd",
+  "7afa118b9ace2ff1",
+  "fa40893d42a7cfbd",
+  "fc01299e55191fd2",
+  "dc5079c5dc480188",
+  "9bd5cedde4ec6ff5",
+  "9115f7f6fae95c22",
+  "26dae5fb6dfac459",
+  "036d846642e4f464",
+  "bd0831bf61a8b859",
+  "435c6b886ce6abae",
+  "5347a9bdd14e0775",
+  "b9d5d0ed422cf40a",
+  "b8a03db70d649612",
+  "8a896facd2535bc0",
+  "0841dbd7404107f1",
+  "469adcd88d80deae"
  ]
 }
