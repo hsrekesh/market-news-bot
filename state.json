@@ -9,65 +9,19 @@
    "ts": "2026-12-22T03:01:28.267472+00:00",
    "verdict": "negative",
    "why": "Oil prices directly influence inflation and the cost of doing business in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMTl1WENuVDRQenRBU0RYNEVjcTZXY3I1U1ZFa2U2MlNGQ2c1ZHhqUDdMUUIxQjZHWWZlRGsxZVZIUDNfOWliMmZWeWNWWm1Zb0VneTNxS2dwQnYtNHdyWXhZZXVMWlVaTW56YXlIdGo3bnJXaHhrdlItTDg5eHgtdTdfMFBGZjJHNDJoRXVwbkg2UWJkV3V1NGg1c3JsTDk0WkJFeXhHY3U2c3h6T0p0X0REUFdqUGMxS2tPMU10dXk3SnVJczY5ZWxHZ21QajF2VHpxSzMzMW9KRmdQMmJ3cW1OLXpDdktBRF9fay1wZ2gtd0UyeVHSAfsBQVVfeXFMUEs3dERUV3NLbGE5WVNFc2ZocjNBcXBuMms5ZGxPaHlKOG5NMWxrWTJKWFM3bmV6UVpfYVRiUERfUUhoM2xtRnZNOURxV0dSZXYtSDlXY2VUVjZFTEIyNmlhQmM5OXRiR2VLa0tRWGx0T1ZYd2N1T0ZPMWZNRGtwYzh1Q0owSzFvOFlsTEtzSHVJLXUzNVhhZ1FwcTBITk1hQ09tU1dQYmk3OE9HNDhlcFEwbnFobTZnX010TlA3a0FLVnExNTVRM0x6dWJRd0xDWEVNVGE0RWxUd2pSUlNVWlM1UW5Hekh3bEk1Y3JnNFNPT2F6azE5YVVpaUk?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (News18)",
+   "title": "The Securities and Exchange Board of India is holding a board meeting to discuss rule changes.",
+   "ts": "2026-12-22T04:01:24.511339+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in rules for foreign investors and share sales directly affect how money flows into Indian companies and stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "bd3698a53e5302f3",
-   "impact": 8,
-   "line": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 per cent to control rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmJLWEtmNUNiVnM0azJTTmtWY3Rac0NwNlk1WXhpOXBRaXgxSFVlLUFVdFNob3lKdlFwcEhmd0hBMnE1U2JZYXdrMkttUGRoby1BYktvRkRkY1BRS3p2aVJuUVhvRVExcExfWlprX1RXQ0dMYjlscHpXQnl2a21sYmd3dFA?oc=5",
-   "norm": "rbi repo rate hike december 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can increase borrowing costs and impact loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher loan rates typically slow down home buying and real estate sales.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "More expensive vehicle loans can reduce consumer demand for cars.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "rbi repo rate hike december 2026 - bfsi.economictimes.indiatimes.com",
-   "topic": "RBI repo rate",
-   "ts": "2026-12-18T21:14:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2ecfa2d59b054076",
-   "impact": 5,
-   "line": "A large majority of top company leaders are worried about a potential economic slowdown next year.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1M3MzBOMjZSRTVyWEhkQXJDcUp1NkxyTzZiamFibThUVDZ1ZE9PUHk4a0JORmdhcGNENnc2UUpOb1dZczVPZFc0ZWtHV1hZSlBmT1pJWEVwM0FqV2hlb1dnY0M0QXdNYmR1UnZlVzkxRDRQM3dia0s0NE1KWG43RFRXOWFiM01jWHpR?oc=5",
-   "norm": "behind closed doors 70 of top ceos and leaders are worried about a recession next year they re looking at the data",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Fortune"
-   ],
-   "title": "Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They're looking at the data - Fortune",
-   "topic": "CEO recession fears",
-   "ts": "2026-12-18T17:22:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10510,10 +10464,61 @@
    "ts": "2026-12-22T02:08:03+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ee56c1a8a362fcb2",
+   "impact": 4,
+   "line": "Indian stock market indices Sensex and Nifty opened flat as crude oil prices stayed around $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOU03bFhzVGlCTGJiTjBGN3ZqUGZybXJSdnZKVDNkVE1xZVlONmJsYlU2S2RBNFRQczVvdXZQX1dyS0hzNlUtNXBzTENjNm92X3hiaGdFU2w0WGkxb2x0R1pPbnR0UjJjdEN5S3VDOTlwQV93eEtLNUNDdFl5eGpSS201d2M0YmJQVjVGbk14bURmQ0VwbVN3dTdHT1BVQmZmNTZRdll2S1k3c3VJWmtHVXM2NTl4SEtZNm1aYURGZTBmTkFZZXlSd2V30gHPAUFVX3lxTE5qbXpCSHFyb3ZhMEZjNGg0Ml8zNnR6MFNHWmtqaktwS1hFbm43c3pEbDlvUzlsTUJEbWF2ZkVfVHN2TWo0am4xX0p3empFbDJYdW9hOXFUaFhoVy1JLUpkMFNiRDRhVk0xV0ZqMEF2d195WVQzWXpLWlNURGlJMlR3MXd0emgxTVJhdHB4eGZlaXBTeXYzdWlnazFVYlUwd05Zd2twU3NOdkhuZURyaHhEcERjNlFtTHp0bXlkTnFqNk9mc09iZ3hBRVdGSENyMA?oc=5",
+   "norm": "sensex nifty open flat as crude oil prices hover around 90 per barrel business news",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil hovering around $90 per barrel impacts energy companies and overall market costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Hindustan Times"
+   ],
+   "title": "Sensex, Nifty open flat as crude oil prices hover around $90 per barrel | Business News - Hindustan Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T03:46:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d94180dfd1711f77",
+   "impact": 5,
+   "line": "The Securities and Exchange Board of India is holding a board meeting to discuss rule changes.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMTl1WENuVDRQenRBU0RYNEVjcTZXY3I1U1ZFa2U2MlNGQ2c1ZHhqUDdMUUIxQjZHWWZlRGsxZVZIUDNfOWliMmZWeWNWWm1Zb0VneTNxS2dwQnYtNHdyWXhZZXVMWlVaTW56YXlIdGo3bnJXaHhrdlItTDg5eHgtdTdfMFBGZjJHNDJoRXVwbkg2UWJkV3V1NGg1c3JsTDk0WkJFeXhHY3U2c3h6T0p0X0REUFdqUGMxS2tPMU10dXk3SnVJczY5ZWxHZ21QajF2VHpxSzMzMW9KRmdQMmJ3cW1OLXpDdktBRF9fay1wZ2gtd0UyeVHSAfsBQVVfeXFMUEs3dERUV3NLbGE5WVNFc2ZocjNBcXBuMms5ZGxPaHlKOG5NMWxrWTJKWFM3bmV6UVpfYVRiUERfUUhoM2xtRnZNOURxV0dSZXYtSDlXY2VUVjZFTEIyNmlhQmM5OXRiR2VLa0tRWGx0T1ZYd2N1T0ZPMWZNRGtwYzh1Q0owSzFvOFlsTEtzSHVJLXUzNVhhZ1FwcTBITk1hQ09tU1dQYmk3OE9HNDhlcFEwbnFobTZnX010TlA3a0FLVnExNTVRM0x6dWJRd0xDWEVNVGE0RWxUd2pSUlNVWlM1UW5Hekh3bEk1Y3JnNFNPT2F6azE5YVVpaUk?oc=5",
+   "norm": "sebi board meeting today fpi disclosure relief rs 1 lakh sme ipo entry fund monitoring key proposals to",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "News18"
+   ],
+   "title": "Sebi Board Meeting Today: FPI Disclosure Relief, Rs 1 Lakh SME IPO Entry, Fund Monitoring; Key Proposals To - News18",
+   "topic": "Sebi board meeting",
+   "ts": "2026-12-22T03:12:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T02:31:23.601688+00:00",
@@ -10530,6 +10535,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "6eb2adcab66ebd4b": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11211,25 +11217,6 @@
   }
  ],
  "seen": [
-  "91488f7bbe8f39fe",
-  "29f9eec76ce9f97a",
-  "f4ff4e4259ae36f9",
-  "198ce8e5f800e5b3",
-  "a4a853510b188843",
-  "91ec8c5f2b35bfbf",
-  "57427cc9c54c3dca",
-  "ab7b41b043413c33",
-  "cb0cf575fad93429",
-  "ce98d0ed135110ac",
-  "de1805a8d6f92073",
-  "d47f601f6203eaf0",
-  "7d4810e4e0cabb7c",
-  "7ab7f5907b994568",
-  "e4a7adaa71635c8f",
-  "ed2d31abee9b2ccf",
-  "2fcfa1cce150aa7d",
-  "a285752952962897",
-  "c16958f21313d5d7",
   "3bb49a396e295edd",
   "0fb70a9aae1bb537",
   "d79112d8f7f730f7",
@@ -15210,6 +15197,25 @@
   "a8133f12b4a48434",
   "0bee34ba464991da",
   "90c23f00ff258db2",
-  "bd9252a68a1f96ab"
+  "bd9252a68a1f96ab",
+  "5c43b3e53fafe8a1",
+  "096b9ee089a81cc7",
+  "f3cb3dfbb72bd056",
+  "fa2fd8521441f979",
+  "55ecf493a14d740a",
+  "289fa2cb46165c51",
+  "587f499eeff2a28b",
+  "afed7b63b47c755d",
+  "9973607628ba3f2d",
+  "d52dd18e6021695b",
+  "8424569aa0f5ba80",
+  "43b4406e567b357f",
+  "0b371956bee0d468",
+  "9a80a188d8d0d67f",
+  "5adb4294f6084d02",
+  "72eb33ac395c67b1",
+  "56178d75dd74f37b",
+  "ee56c1a8a362fcb2",
+  "d94180dfd1711f77"
  ]
 }
