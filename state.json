@@ -249,92 +249,29 @@
    "ts": "2026-12-22T20:01:27.368480+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase production costs and stoke inflation. For India, expensive oil puts pressure on the country's import bill and currency."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEZvdTluZ3hQLWk4Sjh0dm5ONDk5Z3dfRzJET2tITUpSb3BfbFJhdUJpVG5FTXlmNWdVVENjQlB2Tk0xamhfRjVuN3dLWVhzMUx5LTZsQS02NzJJQUw5ZEduTDdIVlBrZWtyT25IOXBGNzdwREZxN0w2X29YVVFmWjlfVUpWa3BMV0owVGV3TFhhbVphQ25YOEFDNWI0LWxYNDJOMFNUQkV1SUkwR2tqQg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Barchart.com)",
+   "title": "Crude oil prices surged sharply as attacks on oil tankers escalated in the Middle East.",
+   "ts": "2026-12-22T21:01:27.496178+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs for countries like India, which can fuel inflation and pressure the domestic economy."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Brent crude oil closed higher at $93.90 per barrel as attacks on oil tankers spread.",
+   "ts": "2026-12-22T21:01:27.496178+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices fuel inflation and raise costs for businesses and transport, which hurts overall economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e0c4c4727d25f81c",
-   "impact": 6,
-   "line": "Crude oil prices saw a sharp jump with Brent Crude rising 5.57% and MCX Oil gaining 5.05%.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmh1RlJTc0hIWFZNRlJUeHBNYjliUkZrMjBhR2xPN3JnX3ZsWk1BbVZkUUxKenBVaXFqUTdiSDF5RTlneWdXUkU4a29WSElwM0ZyalhoTE9hTENwR19RajFzWmRXLW1ZeEtmekloQVh0cUE5UlI4akI3aFBpMjdkTThEZWFuWUVqZ1lGVmd1YmJMclZDekU3dS10WF92SWR2UEh1ZE5nZFJlMG1TNHY5b3dUaTh1NUdNa3RCQjJ2OXZWNmNpZ1Bpdmtpbw?oc=5",
-   "norm": "brent crude rises 5 57 mcx oil gains 5 05",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce demand for vehicles and hurt margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Brent Crude Rises 5.57%, MCX Oil Gains 5.05% - HDFC Sky",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-20T04:13:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "4db62a04281e1e9b",
-   "impact": 7,
-   "line": "The United States central bank raised interest rates and signaled more hikes for next year.",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbHh6OEVMZDZKWlhybDQyVU1qQV84dVprVVA0azQ3VHYtMzJoVm9aemlhVHdwT1FzRFBHQnR5YUpTbzNxNENKNHhCU1BNMllaX0RpVU5rZDJ1dklhUV9lNkF4ZzJQelQ3eWpKYU5zQnVUcjZzRnhtSml3?oc=5",
-   "norm": "us fed raises interest rates by 25 basis points signals two more hikes in 2027 impact on indian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global rate hikes can lead to tighter liquidity and pressure on financial markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
-   "topic": "US Fed interest rates",
-   "ts": "2026-12-20T02:19:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "536b86b5a5fdba25",
-   "impact": 4,
-   "line": "The RBI Governor told banks to improve their digital security and solve fraud complaints faster.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVjlqdy10cTlKVW5HdktMQ2hZNkktRkpYQlBnWTlMWVNfUXRiVm5XYWl3WGZ0TGxJbUk1MUFMRl9zdWRTNW1tUmZjMFpLZHFSNEJEbG5rU2VaWXZxM0I2SzZVdFMzUzFZNHJhWk5OeC1nV3I4X055WGp0MVNuNFNQTGtXci1WekRjbUlyVUVxTUl2bGhXLXNLMjBWOWlSRXNDem43UWhFWnR0M2tiQUtaeU5uT3U4a1VJd2xF?oc=5",
-   "norm": "rbi governor urges banks to bolster cybersecurity resolve fraud complaints within timeframe",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Security costs may rise, but consumer trust improves",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Bold News"
-   ],
-   "title": "RBI Governor Urges Banks to Bolster Cybersecurity, Resolve Fraud Complaints Within Timeframe - Bold News",
-   "topic": "RBI banking cybersecurity",
-   "ts": "2026-12-20T04:16:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10742,6 +10679,84 @@
    "ts": "2026-12-22T19:40:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0a2d4b263656bd4b",
+   "impact": 7,
+   "line": "Crude oil prices surged sharply as attacks on oil tankers escalated in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEZvdTluZ3hQLWk4Sjh0dm5ONDk5Z3dfRzJET2tITUpSb3BfbFJhdUJpVG5FTXlmNWdVVENjQlB2Tk0xamhfRjVuN3dLWVhzMUx5LTZsQS02NzJJQUw5ZEduTDdIVlBrZWtyT25IOXBGNzdwREZxN0w2X29YVVFmWjlfVUpWa3BMV0owVGV3TFhhbVphQ25YOEFDNWI0LWxYNDJOMFNUQkV1SUkwR2tqQg?oc=5",
+   "norm": "crude oil prices soar as tanker attacks escalate in the middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T20:16:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a023d83e8373fecf",
+   "impact": 8,
+   "line": "Brent crude oil closed higher at $93.90 per barrel as attacks on oil tankers spread.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5",
+   "norm": "brent crude price 93 90 close as tanker attacks spread",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T20:21:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6e8de85af9a7b3da",
+   "impact": 3,
+   "line": "Norway's crude oil production dropped by 9 percent in November compared to the previous year.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qcjVoX0MyaU9LOHl2MERoSlVySzRkRXpPM1dOWUdDTjVILUlEMEk5c3hqV3B3QmE4VVYyYzRvM3BsdmhwWFZyb1B0ME5oSDdRQ0RrQnlQX1Y?oc=5",
+   "norm": "norway s november crude oil output falls 9 from year earlier",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude oil output from Norway impacts global supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "www.tokenpost.com"
+   ],
+   "title": "Norway's November Crude Oil Output Falls 9% From Year Earlier - www.tokenpost.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T16:21:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10754,7 +10769,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0a2d4b263656bd4b": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "25fe013d3836bdb8": 1,
@@ -10765,6 +10779,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
+  "6681ca9813e897c4": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11500,13 +11515,6 @@
   }
  ],
  "seen": [
-  "6c0d1721b6098f76",
-  "4151633d18b550b3",
-  "f212eda0f4a74cb2",
-  "c78d155b6846a3b4",
-  "a6a106d80f3f4aad",
-  "1ee637584d6c5c20",
-  "43de1bcb88e5a2bd",
   "5e32e3396e659099",
   "a4ed946a493173ed",
   "4f8dcf8dff900fe2",
@@ -15499,6 +15507,13 @@
   "28678a594fbf3562",
   "11604b09564c0745",
   "3babd9b7fda3cc96",
-  "24c26bd9d4574d03"
+  "24c26bd9d4574d03",
+  "46dc0a96e016728b",
+  "ee516b71d4a81b73",
+  "94d7f4a3015758ca",
+  "5db661b4d033a464",
+  "0a2d4b263656bd4b",
+  "a023d83e8373fecf",
+  "6e8de85af9a7b3da"
  ]
 }
