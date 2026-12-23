@@ -119,40 +119,19 @@
    "ts": "2026-12-23T17:31:14.527473+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices increase inflation and business costs. Higher energy costs can reduce corporate profits and slow down the economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS19hTG9JUThLUmp6MlNDcEQzVjNyS2t5VGY0bERhVDhIcmJQN3BMUFdLbFQxbEFlS3JhWTFXNnpqM1hXSWpXQnotUDJVUldLZ2NEalczeFNvOUd6a1pVSmdZMEJEWXU0Z2hIQzU3SlFHenJnT1NCRzNTSVNxZUlEWjE3eHg0LUsxclh5UkxVVlM4cTZnQndLSDZkcThLZkRXUXZ0cFdZUWtLTVE?oc=5",
+   "sec": "Realty, Auto, PSU Banks",
+   "src": "UNCONFIRMED - single source (The Indian Awaaz)",
+   "title": "Indian stock market indices Sensex and Nifty bounced back as crude oil prices fell.",
+   "ts": "2026-12-23T17:45:54.986824+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs for India, which helps the economy and boosts investor confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d212c22eea33f77f",
-   "impact": 6,
-   "line": "Brent crude oil prices rose to 88.44 dollars following attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2dsN0RFWk8yYzRNZG5Uc3RFandJSE5NM1pxengtcWZpSmgyNW1NWV9qaXJNMVk1OGoteVN1SzR6WkVrZUlBVkxLcDdtaGRyZTI0Z1NXT3JCcUF4anFTSTJkT0dNVVVveFhUUGNpeWxyRkk3dmxNTVAwSTFrcnI0QTNZbjRWX1RkT0JORHJmY3F6cmxPTlBITFk5MXg5SHFLRm43S2xYNzU?oc=5",
-   "norm": "brent crude at 88 44 as middle east attacks fuel worries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices directly affect energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising fuel costs can weigh on vehicle demand and operating margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "UCapital"
-   ],
-   "title": "Brent crude at 88.44 as Middle East attacks fuel worries - UCapital",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T08:02:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10532,6 +10511,42 @@
    "ts": "2026-12-23T15:50:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e9ace0873b0e4bcb",
+   "impact": 6,
+   "line": "Indian stock market indices Sensex and Nifty bounced back as crude oil prices fell.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS19hTG9JUThLUmp6MlNDcEQzVjNyS2t5VGY0bERhVDhIcmJQN3BMUFdLbFQxbEFlS3JhWTFXNnpqM1hXSWpXQnotUDJVUldLZ2NEalczeFNvOUd6a1pVSmdZMEJEWXU0Z2hIQzU3SlFHenJnT1NCRzNTSVNxZUlEWjE3eHg0LUsxclh5UkxVVlM4cTZnQndLSDZkcThLZkRXUXZ0cFdZUWtLTVE?oc=5",
+   "norm": "sensex nifty rebound as crude oil retreats realty auto and psu banks lead gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Led market gains during the session.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "up",
+     "reason": "Led market gains during the session.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "up",
+     "reason": "Led market gains during the session.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "The Indian Awaaz"
+   ],
+   "title": "Sensex, Nifty Rebound as Crude Oil Retreats; Realty, Auto and PSU Banks Lead Gains - The Indian Awaaz",
+   "topic": "Crude oil market",
+   "ts": "2026-12-23T15:20:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10548,6 +10563,7 @@
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
+  "445ea32547d80291": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
@@ -10558,6 +10574,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
+  "815c37cbfcba0456": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9e1aa1ed1652f944": 1,
@@ -10570,7 +10587,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e9ace0873b0e4bcb": 1,
+  "e71be71e157baa2e": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11369,10 +11386,6 @@
   }
  ],
  "seen": [
-  "eb6efdd0425544bf",
-  "72fba66d89481444",
-  "ef819a1c68a4082e",
-  "7d1328e28c76e8e2",
   "506030a2d39cd6e4",
   "602b7708a9168bac",
   "b20443e00c6b3323",
@@ -15368,6 +15381,10 @@
   "4a796bb27ecd0347",
   "8f37dc651e6f4758",
   "0d32a760997daede",
-  "f502075607479a2b"
+  "f502075607479a2b",
+  "53fc3add92e17ac5",
+  "64aa74361ea79709",
+  "494271f60e13edd5",
+  "e9ace0873b0e4bcb"
  ]
 }
