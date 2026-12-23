@@ -139,61 +139,29 @@
    "ts": "2026-12-23T18:01:29.181745+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude oil prices directly increase input costs for companies and stoke inflation. For India, a net importer of oil, rising crude prices can put pressure on the country's trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeU5UNHhKX1k1QUxJWEozZ0t4azRpc2tyR01aQ2Nma2tteWJ3M3BWQ2JFbUFCc294NmhDNnh5Smw0T3V6dUZ2NXRfV1VTa0pkYXJtX00wZWNiT3RjbHFWUV9RdjJhWVNxRXZLRW9PdWs5STNYRmJ3YmVQaURaZWZLMXFyX2hMVlU3V3BlUnZOUk96NXQ5Wlpz?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Coinpaper)",
+   "title": "A news report questions whether Brent crude oil prices could drop by another 15 percent in the year 2027.",
+   "ts": "2026-12-23T19:01:28.050339+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil price forecasts because crude prices heavily influence inflation, transport costs, and the country's import bill."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWE54cU5LWm1DNURzakZlRVliVk80WHJUTkFTSUhDMTdmOHJHcDNnaFA0WmFQRW5Ua0JnTmRkRXl1ZE4yYzF3ckppcFc1NGZ4S0hWYWtSaXlCNmNQS3F6Zkp5WFNhU3A2c2dKblpEdFdqZlduWjZQS1hRY0FsMHo4d3lhSkRIcFVyZHA1emE1aHF0blVpajduYnh1UTNXQmx2ZlVaZFJtdXZzR0M5SlE?oc=5",
+   "sec": "Energy, Pharma",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Crude oil prices fell by more than 3 percent.",
+   "ts": "2026-12-23T19:01:28.050339+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil price drops because they influence import costs and inflation. Stock plunges signal negative investor sentiment for specific companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "ed926c828a5bb778",
-   "impact": 4,
-   "line": "The Indian rupee fell in value because high oil prices put pressure on the currency.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUc3WjJ5bkJadXhub1JwVGVrbXdhaFpzOE5POWIwRDVGSHdfeGpnQ3MzU1RIcWZFby1JVTRqak4xWjFveExjV0Y4cS1CWll1TEJTdmxXTnN1cmd4aDZiVTJ0T3h3ZVFzNW52eWJPNkRtaGJpYTFiUkFaX1VVOEN4RTNhUy1iNmJxM3lJZGhpNVdfUQ?oc=5",
-   "norm": "the indian rupee slipped as oil prices kept the pressure on",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher oil prices and currency pressure impact energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "The Indian Rupee Slipped As Oil Prices Kept The Pressure On - Finimize",
-   "topic": "Rupee and oil",
-   "ts": "2026-12-21T10:04:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "4a5ffbaeccf5e0f0",
-   "impact": 3,
-   "line": "The Indian rupee remained stable as money coming into the stock market balanced out expensive crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQm1vMTBnSjJOVHd4YmI5R1R6SU4xbXhyRE5fRzFrX2wyNFk5UnZwZDBpRTltQWNka3V4bnFMYXl3MW90V0Nmc0dUWERlQ2F1OHkzM2Jnd2FSZ25FVmVLckQ0T3ZPMm85bEJwNklPVzVXT0MtYkZjVUlmRW1iX3I5Z3RnMUpDOUZPNW1pS0tvYTE2cFJUV1FqTENGcGY?oc=5",
-   "norm": "indian rupee holds steady as equity inflows offset higher oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher oil prices affect energy costs while equity inflows support overall market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Indian rupee holds steady as equity inflows offset higher oil prices - Traders Union",
-   "topic": "Indian Rupee stability",
-   "ts": "2026-12-21T10:10:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10550,6 +10518,63 @@
    "ts": "2026-12-23T18:32:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5070c7da415a55c6",
+   "impact": 5,
+   "line": "A news report questions whether Brent crude oil prices could drop by another 15 percent in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeU5UNHhKX1k1QUxJWEozZ0t4azRpc2tyR01aQ2Nma2tteWJ3M3BWQ2JFbUFCc294NmhDNnh5Smw0T3V6dUZ2NXRfV1VTa0pkYXJtX00wZWNiT3RjbHFWUV9RdjJhWVNxRXZLRW9PdWs5STNYRmJ3YmVQaURaZWZLMXFyX2hMVlU3V3BlUnZOUk96NXQ5Wlpz?oc=5",
+   "norm": "oil price forecast could brent crude oil fall another 15 in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Coinpaper"
+   ],
+   "title": "Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027? - Coinpaper",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T18:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6f6d9ec0bd83aeb3",
+   "impact": 5,
+   "line": "Crude oil prices fell by more than 3 percent.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWE54cU5LWm1DNURzakZlRVliVk80WHJUTkFTSUhDMTdmOHJHcDNnaFA0WmFQRW5Ua0JnTmRkRXl1ZE4yYzF3ckppcFc1NGZ4S0hWYWtSaXlCNmNQS3F6Zkp5WFNhU3A2c2dKblpEdFdqZlduWjZQS1hRY0FsMHo4d3lhSkRIcFVyZHA1emE1aHF0blVpajduYnh1UTNXQmx2ZlVaZFJtdXZzR0M5SlE?oc=5",
+   "norm": "crude oil down over 3 medicinova shares plunge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices dropped over 3 percent.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "MediciNova shares plunged.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Down Over 3%; MediciNova Shares Plunge - Benzinga",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-23T17:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10573,8 +10598,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "689ca8af394f56f9": 1,
-  "6f6d9ec0bd83aeb3": 1,
+  "689ca8af394f56f9": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
@@ -11390,11 +11414,6 @@
   }
  ],
  "seen": [
-  "7ba8179c8f1c3a70",
-  "ff4bf62cd99aadfc",
-  "539258a43cb19ad8",
-  "6df0d23a2c0948ae",
-  "80d49b84b413e22f",
   "51741611b1de54f6",
   "fffb41b716f4b1bf",
   "bd7bbec4c65e921f",
@@ -15389,6 +15408,11 @@
   "ae45e913d749ec67",
   "625e2667debfd52f",
   "8cebd2117f168ee1",
-  "b08b453dcad0bc2b"
+  "b08b453dcad0bc2b",
+  "7381f11b572b3a76",
+  "1b9667122dbb3991",
+  "24394cfddf8c265e",
+  "5070c7da415a55c6",
+  "6f6d9ec0bd83aeb3"
  ]
 }
