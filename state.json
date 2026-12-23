@@ -379,35 +379,19 @@
    "ts": "2026-12-22T23:31:36.432877+00:00",
    "verdict": "negative",
    "why": "India imports most of its oil, so rising global crude prices increase import bills and threaten broader economic inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1Mxc3R5UjhqeTFwY0p5N0k0X3owWFFIVVVLZmotamNUN01YQ0I5c3JfSWV1eDZZVEppNjhHclV1bm9RTnVEOGZDVlhJTXVYM2lzWDZKM19kajV4SFlpajZxTklENkFpNFJyRkcwS0E2bXZRRlRpY21wek5sMS11UUlnSS1zbGlSejJhb0NIVDNueFRUaTRTQ2dQNDFjSFQyWGRTMTN1cTlsN3hGOE9nYWFBcjhVN2lyU1U3NXdfcWlrVDUxR0puZnl6X3RGeFcta2FFZ0V2dmpuWko4SkdKcUlxMDdrRTlXZU5qT1JJM1NtaWYtbG5za19WalE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Action Forex)",
+   "title": "Brent oil prices rose over 3% on Tuesday due to increasing geopolitical tensions.",
+   "ts": "2026-12-23T00:01:30.077979+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase inflation and affect the cost of doing business globally and in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "28dad97b7b19b984",
-   "impact": 4,
-   "line": "The National Stock Exchange is launching dated Brent Crude oil futures with S&P Global.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVFKejNpQm9QblN2OWNnSkpLVEpneURDM0dWb3d0VU5Ta3VfRjUzUXlvNG8ydm5HaUJmX05GdERRQVNNVlp1aHJVdnFTVkhCR3psSUVIcENQdy11UUVSWlBRNHRfVk9zUzVobkItX2JtRGxnd2huTEdyRWFQZ0twckxaTEFKUkZIem1kTWV5ZmVVZ25MZ0ZxM1JaaDBBaEtDS0RJ?oc=5",
-   "norm": "nse to launch dated brent crude oil futures in collaboration with s p global",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New crude futures contracts offer better risk management tools for energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "DD News"
-   ],
-   "title": "NSE to launch dated Brent Crude oil futures in collaboration with S&P Global - DD News",
-   "topic": "Brent crude futures",
-   "ts": "2026-12-20T04:11:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10837,6 +10821,32 @@
    "ts": "2026-12-22T21:46:32+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fb07c5c98f219e38",
+   "impact": 5,
+   "line": "Brent oil prices rose over 3% on Tuesday due to increasing geopolitical tensions.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1Mxc3R5UjhqeTFwY0p5N0k0X3owWFFIVVVLZmotamNUN01YQ0I5c3JfSWV1eDZZVEppNjhHclV1bm9RTnVEOGZDVlhJTXVYM2lzWDZKM19kajV4SFlpajZxTklENkFpNFJyRkcwS0E2bXZRRlRpY21wek5sMS11UUlnSS1zbGlSejJhb0NIVDNueFRUaTRTQ2dQNDFjSFQyWGRTMTN1cTlsN3hGOE9nYWFBcjhVN2lyU1U3NXdfcWlrVDUxR0puZnl6X3RGeFcta2FFZ0V2dmpuWko4SkdKcUlxMDdrRTlXZU5qT1JJM1NtaWYtbG5za19WalE?oc=5",
+   "norm": "brent oil gains over 3 on tuesday on rising geopolitical tensions key resistance zone under pressure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Action Forex"
+   ],
+   "title": "Brent Oil Gains Over 3% on Tuesday on Rising Geopolitical Tensions; Key Resistance Zone Under Pressure - Action Forex",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-22T23:56:42+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11594,9 +11604,6 @@
   }
  ],
  "seen": [
-  "314874a6c0c47aca",
-  "dddbe5f147c68d8c",
-  "d854f3aa744f9661",
   "34d2b5074607a01f",
   "c89b5d0f99b49c07",
   "a79f9f0c36ea536b",
@@ -15593,6 +15600,9 @@
   "945b2fdb1bf55d09",
   "206ddb1b16b248ce",
   "12f4d254f858a4f0",
-  "c472397fdfa8a3a7"
+  "c472397fdfa8a3a7",
+  "65c27e66da3daa9b",
+  "d8ac8faa4ca0eda8",
+  "fb07c5c98f219e38"
  ]
 }
