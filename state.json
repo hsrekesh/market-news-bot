@@ -454,32 +454,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "2448784425b07ebb",
-   "impact": 3,
-   "line": "Crude oil prices, foreign investor activity, and US economic data will guide Indian stock market trends this week.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln?oc=5",
-   "norm": "stock market outlook crude oil fii activity and us data to drive trade this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India",
-   "topic": "Stock market outlook",
-   "ts": "2026-12-20T10:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "91626e98dd20ca35",
    "impact": 4,
@@ -10922,6 +10896,37 @@
    "ts": "2026-12-23T01:48:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e93876932ec8ea22",
+   "impact": 4,
+   "line": "Indian stock markets are expected to open on a positive note today.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLWZFWjdVNWFiLW9tNDhTZ0VnZkdoQkVPNERwMXVlbTdtcFh5ZnpsNWQxbG5SQ3pYU0NFQ2ZUazk3cFZCVDlQYU9LbVNXSkpqLW5HT2YyTGJ5ajE1Nk1pZWRna2xNaUJ1ZnJSczJUZVBZbFNRdHBBaURwaTFGZklZc01vMDRHMGZXbGVNY3c2SUVCanF5a2lxQ2NENTBuRHNWVjVZZ1lUOEVGYlBJTXlTY1VEbC1aX1FNWURQSzUtSkxCNTdwTkNJcXdYTllPcnAtdGpoX1RaSkIzSkI2cHhLU25mcXJ3YUJ4?oc=5",
+   "norm": "pre market update gift nifty signals positive start sebi ipo rules crude oil and global tech weakness in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global tech weakness is in focus.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are being monitored.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Pre-Market Update: GIFT Nifty Signals Positive Start; SEBI IPO Rules, Crude Oil and Global Tech Weakness in Focus - Dalal Street Investment Journal",
+   "topic": "Pre-Market Update",
+   "ts": "2026-12-23T02:14:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11692,12 +11697,6 @@
   }
  ],
  "seen": [
-  "b4a79f577649084d",
-  "b72b21ab2a8985cb",
-  "061823bf89fd3a90",
-  "8308608e95ed42c1",
-  "17bf88f8c57d5fa9",
-  "261a7b4419330a56",
   "a8545a280d7e466f",
   "b832c295f76147d5",
   "65545c58144719ac",
@@ -15691,6 +15690,12 @@
   "ba4f45f9fa689f93",
   "c0272e68d2ff87f8",
   "36489fd0aa4ca421",
-  "c17c0f54a359063b"
+  "c17c0f54a359063b",
+  "e8647b3aa6097896",
+  "2d49890d9b4b4cb6",
+  "1c974ea34cb083ee",
+  "c303bb8b0f2a9d9c",
+  "e93876932ec8ea22",
+  "1a7c1833cbed422b"
  ]
 }
