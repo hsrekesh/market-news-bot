@@ -179,40 +179,19 @@
    "ts": "2026-12-23T04:15:50.604417+00:00",
    "verdict": "negative",
    "why": "Higher crude oil prices increase import bills and inflation pressures for India, which negatively affects stock market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUxYZUJUcG0wMVBfM3VOZmFJeHI1aUc3TUdxWHBOdXZlc3FNUGU1cWlvZGFSeDhNNnJDR0JNS3NEOE1wZllJTGJTU1lrODNOUVVtZWJnM09jcEk2R1hWajlOV2psZjRKbGtLS2ZlS1NYSWRpTmppbGJJQ09jdzRXZ0doM2xsTHNpUWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CMB News)",
+   "title": "Crude oil prices have risen in Iran as reported on December 23, 2026.",
+   "ts": "2026-12-23T04:31:12.854054+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in crude oil prices can affect inflation and import costs. India imports a large share of its oil, so oil price movements matter to the wider economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "2e0e70a7d183cd8c",
-   "impact": 6,
-   "line": "The Reserve Bank of India raised interest rates, making it harder for people to buy homes.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnZJcFF4VmpRWWUyM18wdG16Q2tsV3VWRnFqb250cEphRlpXXzdiNFZwald4aGJ0aFRJcXRTeFdoOXNtanM2N3J2ZGFkODBxQVRwb1FSSTQ3YlM5TjZuQ0hJUC1TWTdRWEU3ZXZqbzBfLTc2RHZtVUN1dlQyLXZVUmkwaVZ0ejdqM2JyRUoyWHZWRjVITGlTZjNZeW9rSElBTVlxcm9OOVozTFVJWkQw?oc=5",
-   "norm": "rbi rate hike raises affordability concerns for homebuyers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher interest rates reduce home affordability, lowering property demand.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Loans become more expensive, which can slow down new borrowing.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "PropNewsTime"
-   ],
-   "title": "RBI rate hike raises affordability concerns for homebuyers - PropNewsTime",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-20T16:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10657,6 +10636,32 @@
    "ts": "2026-12-23T02:00:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b22a126bfb7cd6b8",
+   "impact": 5,
+   "line": "Crude oil prices have risen in Iran as reported on December 23, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUxYZUJUcG0wMVBfM3VOZmFJeHI1aUc3TUdxWHBOdXZlc3FNUGU1cWlvZGFSeDhNNnJDR0JNS3NEOE1wZllJTGJTU1lrODNOUVVtZWJnM09jcEk2R1hWajlOV2psZjRKbGtLS2ZlS1NYSWRpTmppbGJJQ09jdzRXZ0doM2xsTHNpUWc?oc=5",
+   "norm": "crude oil prices rise in iran 23 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally relate to the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Crude Oil Prices Rise in Iran, 23 Dec 2026 - CMB News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T04:05:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10691,6 +10696,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e3dad7c62d2b9f9d": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11435,29 +11441,6 @@
   }
  ],
  "seen": [
-  "a388b6a67631410e",
-  "c7e1c83125348d23",
-  "cf25216bae83667f",
-  "c7175c3d77ccf35a",
-  "6c1322d193a17c21",
-  "900fb802ab2bde71",
-  "b6757e49de2c7f5c",
-  "29f30320f1886a6d",
-  "73a5bf4a908acde8",
-  "dc6722c41e6d6d46",
-  "6961f0037eb24b66",
-  "79d71f50aa21cbf3",
-  "dfee94e63706f29d",
-  "d1f80376b60991dd",
-  "8619777e9c33d211",
-  "2d407e53ec74b1be",
-  "351c2d2b687c7d60",
-  "e329470431aec11d",
-  "f171bc9a992f679f",
-  "5dccffbb02ba04f9",
-  "e6e4d64d8c0ff28c",
-  "5c68a6cbea409cf1",
-  "fc82a993189321e9",
   "b7aa06918ffe2650",
   "068521d17631857f",
   "b719368dad90d363",
@@ -15434,6 +15417,29 @@
   "3e9acf251eb16cd1",
   "25c963dd09b6d4b4",
   "1f97f1bcca0da9c9",
-  "414abdcf1a508540"
+  "414abdcf1a508540",
+  "9debaccdf3d7f77f",
+  "637ab52952e582ca",
+  "52893835e8f4cb70",
+  "49ed680b125117ce",
+  "20367dfd495b66da",
+  "87c35b26be409648",
+  "e545e9d3465e5a24",
+  "7b2715fd0144cb0d",
+  "c0a5051de13674ed",
+  "caa13e0809c897ea",
+  "1222d2d79bdc1ed8",
+  "2335502329f1911f",
+  "5a64a44662b9123b",
+  "47d76797ce4d7cf3",
+  "35eb1bedd6ccb3b0",
+  "e608e2d15fb47bf4",
+  "2c6704d7185c95e6",
+  "726aa3ae11a621af",
+  "af4ff1fd63c174d7",
+  "4ac4ce1484ed2f09",
+  "6fd736da2447d589",
+  "b22a126bfb7cd6b8",
+  "05cc4f0807a1cad3"
  ]
 }
