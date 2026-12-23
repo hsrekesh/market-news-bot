@@ -1,115 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "91626e98dd20ca35",
-   "impact": 4,
-   "line": "Crude oil prices, foreign investor activity, and US economic data will guide the markets this week.",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yNFk2Ynh5Z1Z1ZDJIdG5uNC1aa3BBRXh3YUJCNHRxdG10eGJnWEQ0YXpwZVhvOXhuNGxtNktySVNQVVNwa1NpNk9IZ0I2SG9PQm1BTFJaaHFsbGl3NXRnUnJUdVA?oc=5",
-   "norm": "crude oil fii activity and us economic data to guide markets this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly influence energy sector stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Daijiworld"
-   ],
-   "title": "Crude oil, FII activity and US economic data to guide markets this week - Daijiworld",
-   "topic": "Market guiding factors",
-   "ts": "2026-12-20T09:32:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "fffb41b716f4b1bf",
-   "impact": 6,
-   "line": "The US central bank raised interest rates again and expects two more hikes in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-   "norm": "federal reserve raises rates again with 2 more hikes expected in 2027 abc news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten liquidity conditions.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "US rate changes affect spending appetite of American clients.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "ABC News - Breaking News, Latest News and Videos"
-   ],
-   "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-20T08:24:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "57d0176e9801f6a5",
    "impact": 5,
-   "line": "Crude oil prices are facing ups and downs due to the Iran conflict and shipping risks.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNREhqTUdJNmtudnRodTNLcE04b1hBc1Y3aGdoZnhuSmQ3b3RJdV9DSFNyS2JzR0RaUjlSa2xGVVFXRHBnZnhqNHlld3VnLVBrY1doTUFmQXVsSXVDcE9xb3gyOFQwejFQVm96UjJMOXRyNjdjbGJhR3J6Yk9YVG9mWDNqQ2lUR3B2empRTi1IWG1YeG13T0tTbXdhWjl3NDR3VHpnZkpsWHlLLUNORlJVOEw1TmR1d0REaTQ4aW9YejNEZUExbXRGQ2s0WmxTQ0tuQWQ0YVVEcDdRYUdNeXZYQU44dGtzRWhQdkpVLUVHOWhNa0pHNHfSAfsBQVVfeXFMUFlaYlRscE5SLVJYWHRwa1JyR25pazdjYzB6cmlrZWkxTTE4UVU2RFhZYk9BZDRUSHJNb1luajJxVEpPeDZ3azNlYzllNmVfUno5ckw2YmtHNlpGSjl2bHJLRHlCcWlDSlRVZEFRcWZrQWdIeVF1SDZrbzVERzNhd2ZXeTRzZXc0eC1PUFJwUTEzcmMzeDlhWTFuSXJheXF5N0FWcjV1NGsyMkFQTkh5bktDVGdTc0t5cFoyakExbjdXQ09tdklZQk1pRzVTVUdZaWNoTTlLdEdzbnF0SDdONTNqeXRydVVHZC1OR2lrbmFxZXl4RWt5cGdxbWM?oc=5",
-   "norm": "crude oil prices face volatility as iran conflict and shipping risks weigh on markets analysts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price volatility directly impacts energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Crude oil prices face volatility as Iran conflict and shipping risks weigh on markets: Analysts - Moneycontrol.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-20T11:14:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOT20zVHpGRWJWX3FtU0lCWlZkWDU5VnlGVkpZMlRaaGFKYldNLWRSMVlnd2gtU0V3QlZRV3oxNlFwa3puY25FZTdQaDNndnJmN1hSWDVPRV9sQzgwS25EMUZtNXh3V2x3OHdTT2R6Ylc2MnBfaTVZVW1XNEJDQjlTWDFiZWZzeE4wZGpZcnQ0VUVlVzBEcGxrc3VPRjRPZGVjbllBVG9mUU9jZm11TFBqaEUwaUhOY1BCdmo0R0drTlktcHZTNjFqSzFoamFPZWtOSjd5czFfODFhUWVCdGJ0Y3hkX3lhdEZON1NPTURlOUZtMFQtT25pTUFqVEJKMDhFRjQ2UmRGUEhHWmZEaHRBV0doUEpaclJsSF96cXFrdXfSAaYCQVVfeXFMT0YyTnVMd2Jsd2xTbzg1cGdmZjJSc1h1LW5FcDNGWTNwNjJwOWhCMHhGckU3WWxjRklmb2xXdDBXNzRsczk2eUpiUTZDa2dFeHRGVzlwQ3RYQmpZY2UxaUdVZkdRNlpVVjc2Q0hjMmVHa2g3blVMNFVPa3IxWVJNVVQyWGtmMkdOSkM2M1NSamRSYS0yMWVzbTZORmJyUlpDUk1RNzRQUXNGYUlZVjBhNnVkODZUdjlyV1N6d0JOdmJhSGoyTU5nSEprc2ZIcEtJWXFzUElYOTNES0ZPMm50SkRXLXJObjFHcEpjQ2tUWThKX0dGTjg1cS1WVlgxWWVWbkZ6c0ZpQzZ6TW16bGh1THFvNlZRSGlFWGNpT3dTUmVsOFZObm13?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Brent crude stayed below $94 as continuous attacks keep supply worries alive.",
+   "ts": "2026-12-23T02:46:09.284227+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil supply worries can push up prices, which drives up inflation and impacts overall economic growth."
   },
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "4e9bf211728871c7",
-   "impact": 3,
-   "line": "US 30-year fixed mortgage rates fell to 7.15 percent despite a Federal Reserve rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwdzdvdlZ4cmJKU0JvQlZZXzVGXzgwbHAwSmtqZFhPRXA2MXdPODdkQ3dfTUpLV21RUzNCeEpNVTBOZHJFNmNWMmFiSHlTUXA5RHFFRkpvRGNaMmNyX0JiWTVEQXdyanpEallvVTVJV3lHa1BIREIzdTZfaw?oc=5",
-   "norm": "30 year fixed mortgage rates fall to 7 15 despite fed rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower mortgage rates can boost property demand in the US market.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Aktualita.co"
-   ],
-   "title": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike - Aktualita.co",
-   "topic": "global mortgage rates",
-   "ts": "2026-12-20T09:03:37+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnRYYlNiWnlrRXp5d25aX1V1MEt4V0UxZDYySVhmXzkxNmNEWHlZU056LXF0aE9SNnRKMXNjY0F4ZFNkV0c1MC1OQmJ5bE5oTUZDbEJfQzdvWmdPc0JOeTktNnotSHM5aUFIOGUtVXJxdXdQeHNHLTRhVm9Zd1NnSHE5MUFsb3NaN3c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Finimize)",
+   "title": "Rising oil prices are challenging the recovery of the Indian rupee.",
+   "ts": "2026-12-23T02:46:09.284227+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices increase import costs for India, which can pressure the rupee and overall economic stability."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10476,6 +10388,110 @@
    "ts": "2026-12-23T02:14:21+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3a983ddaf86ceb78",
+   "impact": 5,
+   "line": "Brent crude stayed below $94 as continuous attacks keep supply worries alive.",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOT20zVHpGRWJWX3FtU0lCWlZkWDU5VnlGVkpZMlRaaGFKYldNLWRSMVlnd2gtU0V3QlZRV3oxNlFwa3puY25FZTdQaDNndnJmN1hSWDVPRV9sQzgwS25EMUZtNXh3V2x3OHdTT2R6Ylc2MnBfaTVZVW1XNEJDQjlTWDFiZWZzeE4wZGpZcnQ0VUVlVzBEcGxrc3VPRjRPZGVjbllBVG9mUU9jZm11TFBqaEUwaUhOY1BCdmo0R0drTlktcHZTNjFqSzFoamFPZWtOSjd5czFfODFhUWVCdGJ0Y3hkX3lhdEZON1NPTURlOUZtMFQtT25pTUFqVEJKMDhFRjQ2UmRGUEhHWmZEaHRBV0doUEpaclJsSF96cXFrdXfSAaYCQVVfeXFMT0YyTnVMd2Jsd2xTbzg1cGdmZjJSc1h1LW5FcDNGWTNwNjJwOWhCMHhGckU3WWxjRklmb2xXdDBXNzRsczk2eUpiUTZDa2dFeHRGVzlwQ3RYQmpZY2UxaUdVZkdRNlpVVjc2Q0hjMmVHa2g3blVMNFVPa3IxWVJNVVQyWGtmMkdOSkM2M1NSamRSYS0yMWVzbTZORmJyUlpDUk1RNzRQUXNGYUlZVjBhNnVkODZUdjlyV1N6d0JOdmJhSGoyTU5nSEprc2ZIcEtJWXFzUElYOTNES0ZPMm50SkRXLXJObjFHcEpjQ2tUWThKX0dGTjg1cS1WVlgxWWVWbkZ6c0ZpQzZ6TW16bGh1THFvNlZRSGlFWGNpT3dTUmVsOFZObm13?oc=5",
+   "norm": "oil price today december 23 brent crude below 94 but relentless attacks raise supply worries what are",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil supply worries directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Oil Price Today (December 23): Brent crude below $94 but relentless attacks raise supply worries. What are - The Economic Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T02:25:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6b849896d37135f1",
+   "impact": 4,
+   "line": "Indian stock markets are expected to open flat as high crude oil prices hurt investor sentiment.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3hSSHJ5U0tMNVMxYjhXTG9GMTdrMkN0RWd1LTlULTJFLTVDY08yYkpaYXE1NFFPQUY2VXF2Vkw1dnhmblVEYUNGSjVXblZPUEpoX0laUWtoNGJuTWIzdzdlU2ZQRWZ5LTh1MzBIX1NVSmFyMEprWmFFWmdVcTl0d1ZJYlhrSzFtYS1tSWF3ZWRUNk5XODlCUUdSamkteFQtZmxjdEd2TndEb2F6dWhxNXBjam9lajVkUWJQNmh4bUtVd1lpdVHSAcwBQVVfeXFMT3pzS2JUSk9KZ3k3WC1nTDd0dEVveEpNUzVvekR4dFRxZHBxcDFMY29JLTZxUEZNRlhXdTBXU1dCM2RGV1hFZE1zSjhZblp5Zkk3bWFmS0hQWFctdWdBMkZjUEFBRk1PRjk0TzFjS2FXRjdkX1ladUQwSDRsMDFpTDZjNEZjaWFVdFVNSXFSbU9VQUp2Ul9xdEpLbmEzTk5vNFFVU3poa0szbUZZYzBIQ1RSMmpuUDk0R1JfU280Tm01aWRXV3BOOThJQXZv?oc=5",
+   "norm": "sensex nifty seen opening flat crude oil at 94 dents sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "High crude oil prices can create cost pressures and dampen market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment - BusinessLine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T02:34:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "5eb3d436a2ac4d4a",
+   "impact": 3,
+   "line": "Indian stock markets are heading for a weak start as global cues remain mixed.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSHJNWGZPM3J4TUFjZFZHUHh3ZERhWkVGRGhMUDc4cFlLNTdoU1VUbUVmWmRtaWI4SHc2bUJIMThLMkRJeVJ4dzJUNW80V1lONGdOU1BwNWFOcmREMXpqMWg4cXVWUmxVOUlia2VHellZYlFHdWRtS0RwNHo2aklUblI5cG1IRTBwRVdaTHViMVhFWHpWaXpFT0VVSHJfNWV2Z2ZSa0N2T180MDY1Q0QwbEJ0RVdMbWhSaGI3RUZ2MGVjTEc3M2tuSG5ZNFZlR054aVhZOHFmQmJpbkhVdU1MVU8xbXdrYWdqMFJoWHo1MGRXbzNp0gH6AUFVX3lxTE5saExqdV9wTjVpM1ZrcE1QUk1nNXVWTERfd0VKY0N5eElnR0ExeG1rQ2c0U25WRmF2ZVpaUEZFbl9iYVltNG1zVVo3UkttZXVVb0FOUjhVTE1HNmIyTmZ1cXRid3pXQmxUcjZfRnhadzF2ZkVEQVRveTAzdnhmTXBCN0dac2tLRmpjeW9tMDV2VGtPcW5GVU8zLTlwYXZHakN4b214ZFVMb091Q3JvX3lzX1o1UjZyQTIwOW9QV3FyejA1MDdsLU8xMERRV2x4dUZ1VVM4MFdPT0xXZ2ozN01jTHlHNUdlNl9UUk1leGJUUmhGbXJOMllYc3c?oc=5",
+   "norm": "gift nifty marginally down signals weak start for sensex nifty asian markets mixed brent above 93",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are staying above $93 a barrel.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty marginally down, signals weak start for Sensex, Nifty; Asian markets mixed, Brent above $93 - Moneycontrol.com",
+   "topic": "market opening signals",
+   "ts": "2026-12-23T02:19:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "fb8b2bd424523720",
+   "impact": 5,
+   "line": "Rising oil prices are challenging the recovery of the Indian rupee.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnRYYlNiWnlrRXp5d25aX1V1MEt4V0UxZDYySVhmXzkxNmNEWHlZU056LXF0aE9SNnRKMXNjY0F4ZFNkV0c1MC1OQmJ5bE5oTUZDbEJfQzdvWmdPc0JOeTktNnotSHM5aUFIOGUtVXJxdXdQeHNHLTRhVm9Zd1NnSHE5MUFsb3NaN3c?oc=5",
+   "norm": "rising oil prices put the rupee s recovery to the test",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Finimize"
+   ],
+   "title": "Rising Oil Prices Put The Rupee's Recovery To The Test - Finimize",
+   "topic": "Rupee and oil",
+   "ts": "2026-12-23T02:38:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10496,7 +10512,6 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "5eb3d436a2ac4d4a": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
@@ -11251,24 +11266,6 @@
   }
  ],
  "seen": [
-  "37c94ec1db634282",
-  "0f28a52ac5746afc",
-  "ad2a24302942c90b",
-  "1d3fa3fa8bc442cd",
-  "abd1f6e7f5216337",
-  "7aff433f04eeb8bf",
-  "b6ffa67c192b9bc6",
-  "321ca6540a3e59c8",
-  "9472d07e106bec97",
-  "4b1d3fa19472112e",
-  "2002ed44f416d4f9",
-  "416f65cb62446e4a",
-  "907b2b8dd4603540",
-  "ab411d6c6de5cf69",
-  "0682b8bc533a555d",
-  "0ca5c09c002f5927",
-  "4eacd083ec28f673",
-  "bd5590ed50b1ff02",
   "a5ef574ce7c34fcf",
   "0ca7a66434ba9662",
   "7783af5ec1165731",
@@ -15250,6 +15247,24 @@
   "97989772e2f73036",
   "41871aa9ebd9b61d",
   "247a5315626164f3",
-  "7d314d7dbfcf7fce"
+  "7d314d7dbfcf7fce",
+  "9204d0d6364f7370",
+  "7f94fdd8231f2d3f",
+  "1ea04c592b29ef4e",
+  "f624a6c84df9ccb0",
+  "9e7b7b53b799c4fe",
+  "4aad53049c7feb54",
+  "4bb1a4b6c14695d2",
+  "372fa2e7bf27e650",
+  "33464b0a20a2fdb8",
+  "b35b6a7a7a7b155e",
+  "340ac71ff837782a",
+  "da43c3b76abfe048",
+  "5b539c2f5fff0381",
+  "47dd78246b37c774",
+  "3a983ddaf86ceb78",
+  "6b849896d37135f1",
+  "5eb3d436a2ac4d4a",
+  "fb8b2bd424523720"
  ]
 }
