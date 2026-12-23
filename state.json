@@ -1,99 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b235ef271ed73256",
-   "impact": 7,
-   "line": "Middle East attacks push crude oil prices above $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlRjTFQ0eDNGWklBNEZNZmpYcFNVRVFMRVYzY0JFcHBjckhnblZOa2c2VHV4cFltS1lpd2JQbDQ4VmhuT0FQSTJ6Yng1Nm9rVkdkM3FzS1MxRnVNa01DZ1o3S1lEZlJxMzR2Zmc0UjRQTldIbEp6MTVDZ2x3S182blJjSVJYcFNyRmxIRDNVakc3ZFV2dkZXZTZhVXhEQmNGMC1kVjl1by00bFVNM1U1N3NuZw?oc=5",
-   "norm": "middle eastern shipping faces a crisis iran escalates attacks pushing brent crude above 90 per barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Moomoo"
-   ],
-   "title": "Middle Eastern shipping faces a crisis! Iran escalates attacks, pushing Brent crude above $90 per barrel. - Moomoo",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T00:51:06+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnpvN002MmxqWnpNZmg3N01ILVdVOXFTUlpmM1pnNDZub245ZThVVEVydzhCZzdjNGdzTVU2VFJHaHRCZUhvRUEwVkR4WkRLclNjeTNteVdlblFReGZhVlU0a0ttaWF6R0tEZGM0U1Q4ZzZQMWtGQ2dzczlZX3F1dWd6dkZpekMtUGVJWk9tZXZQenJKSkY3ZXBQVVV4aHJzN29lV2d4WUJ1X0FKMzNjUElNTk5QdmNKRUlRSEV4V0cxYkU2N1hmYnJn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.tmgm.com)",
+   "title": "The Indian Rupee fell because crude oil prices and bond yields went up.",
+   "ts": "2026-12-23T06:15:49.558924+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imports like fuel more expensive, which can increase overall costs in the economy."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a81fbcd1ca34c567",
    "impact": 8,
-   "line": "Crude oil prices have surged to $91 per barrel due to intensified attacks on tankers and Saudi targets.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNm5TdFJFSTJUcGFlVUY4a0Y1aEZkaVBiamJHSF9qOHZNMDBYVHk1LUUtRXYzX01RQVhieFgxT1NFakZzRDEzUkJIaXRDNU9ud0VZRUdOTGkzSmJuX2tneFBvZFJObDRmYWI4TDhyX0lGNUdQX0lhazlLR3RaUVNXblFQVVMxd3gxMkVocXZUQkc2S0N3NVZhT0dDUkhqU1NvaXhJNmxxYmI4S3dGcjhHaDY2cGZFQzVNTjVrNWRETUVoTndoLTlCZWlleFJHZWNLVkRtMVBIdEVFSzNld0hNQWlXanA2T25jeEFrNjJMekM1RDYyaC1MTWl30gH_AUFVX3lxTE9mNzZ1TTQ3Q2dVVng1NXRhV0hkVnVPcHAyczJwZVlrSzhSU05DYXhxSEZvWGtSSi1EUGpwMkluMXRCUmZucTRjdHJpSnlYa3VVdEhDOUxlNmFRNnpzVU9hS0R3MmhhZUlTUV9TUWl2Szlyc3piUkF2aWhHTXZSM2sxNUNjVzM3cFozS0pITHFiX1BCd1BNTGRnYWxmQWotUWR0NlhNSERsRllMajJNOG1TVG82d0ZVcVh4WXYxdWh6b24wRFBFcGpZV3lPa3Z4WVY5UHRwSXc2OURVWkZhUWFEXzY3VlVDN0dQZzhreG9TRXp5dFhtNDdmckdvbkcxOA?oc=5",
-   "norm": "brent rises to 91 oil surges as iran steps up tanker attacks houthis strike saudi targets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher transport and packaging costs squeeze company profit margins.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent rises to $91, oil surges as Iran steps up tanker attacks, Houthis strike Saudi targets - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T01:08:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "63ff889f07eac495",
-   "impact": 7,
-   "line": "Brent crude oil nears $91 per barrel as attacks escalate on Middle East shipping and Saudi ports.",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU2tiZ3g2N0NZTU5rTWxQNHNFR3pxWkJMc3A4QWE5UnpoVGhDLVFYdEVRUmVaQ2hvSlhvNVdyaWw5SEtCQ255eTRmSUVtVUF1SjU2TQ?oc=5",
-   "norm": "brent nears 91 as iran expands middle east ship attacks houthis strike saudi port",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce consumer demand and increase operational costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "bloomingbit"
-   ],
-   "title": "Brent Nears $91 as Iran Expands Middle East Ship Attacks, Houthis Strike Saudi Port - bloomingbit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T01:05:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxaanEzUDNEeHRqdUNlc3ZIUWdKR3lndWFJRmZrQ2pFZUlqM1hFTWlOZVVTWEZuOUZUOTdtdzMyeVJSQTZ4dWhWYXpZMFhYa0NiUzJIdjdXWWx5ZmNhYWptRXhEZHRnMzZjWDJpRUl6NGNaME53Wkc0WFgyZk1WVXlEZV9GVmFZczRBeDJ6OA?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Hindusthan Samachar English)",
+   "title": "The Indian Rupee has slid towards 93 per US dollar due to rising oil prices and foreign investors pulling money out.",
+   "ts": "2026-12-23T06:15:49.558924+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imported goods and energy costlier, which can stoke inflation and hurt corporate profit margins."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10432,7 +10360,8 @@
    "sectors": [],
    "sentiment": 1,
    "sources": [
-    "ETLegalWorld"
+    "ETLegalWorld",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Sebi relaxes FPI disclosures, overhauls SME IPO rules, tightens executives' tenures at MIIs - ETLegalWorld",
    "topic": "market regulator rule changes",
@@ -10465,6 +10394,90 @@
    "ts": "2026-12-23T03:50:55+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0b399b450121984b",
+   "impact": 3,
+   "line": "The Reserve Bank of India announced an underwriting auction to sell government bonds worth ₹33,000 crore.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
+   "norm": "underwriting auction for sale of government securities for 33 000 crore on december 24 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks act as primary dealers and absorb government debt during auctions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
+   "topic": "Government Securities Auction",
+   "ts": "2026-12-23T05:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "c46ce212250938c3",
+   "impact": 5,
+   "line": "The Indian Rupee fell because crude oil prices and bond yields went up.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnpvN002MmxqWnpNZmg3N01ILVdVOXFTUlpmM1pnNDZub245ZThVVEVydzhCZzdjNGdzTVU2VFJHaHRCZUhvRUEwVkR4WkRLclNjeTNteVdlblFReGZhVlU0a0ttaWF6R0tEZGM0U1Q4ZzZQMWtGQ2dzczlZX3F1dWd6dkZpekMtUGVJWk9tZXZQenJKSkY3ZXBQVVV4aHJzN29lV2d4WUJ1X0FKMzNjUElNTk5QdmNKRUlRSEV4V0cxYkU2N1hmYnJn?oc=5",
+   "norm": "indian rupee falls further as oil prices and bond yields climb",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are climbing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "www.tmgm.com"
+   ],
+   "title": "Indian Rupee falls further as oil prices and bond yields climb - www.tmgm.com",
+   "topic": "Rupee and oil",
+   "ts": "2026-12-23T05:47:48+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "95058539d532c924",
+   "impact": 8,
+   "line": "The Indian Rupee has slid towards 93 per US dollar due to rising oil prices and foreign investors pulling money out.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxaanEzUDNEeHRqdUNlc3ZIUWdKR3lndWFJRmZrQ2pFZUlqM1hFTWlOZVVTWEZuOUZUOTdtdzMyeVJSQTZ4dWhWYXpZMFhYa0NiUzJIdjdXWWx5ZmNhYWptRXhEZHRnMzZjWDJpRUl6NGNaME53Wkc0WFgyZk1WVXlEZV9GVmFZczRBeDJ6OA?oc=5",
+   "norm": "rupee slides towards 93 per dollar as oil prices and foreign investor outflows intensify pressure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and a weaker rupee increase import costs.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier fuel and raw materials can impact consumer demand and margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Hindusthan Samachar English",
+    "www.thehawk.in"
+   ],
+   "title": "Rupee Slides Towards 93 per Dollar as Oil Prices and Foreign Investor Outflows Intensify Pressure - Hindusthan Samachar English",
+   "topic": "Rupee depreciation pressure",
+   "ts": "2026-12-23T05:48:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10477,7 +10490,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0b399b450121984b": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -11253,23 +11265,6 @@
   }
  ],
  "seen": [
-  "605a2779d20ab950",
-  "7592c38b54e776eb",
-  "b554ef4eb780555b",
-  "c157e022310a4d43",
-  "521292fbe69ad23a",
-  "76be146e0dfb95f0",
-  "2b48b8e626b23c73",
-  "5dcbd8ae4e7c63c0",
-  "40acdc76ea90f61c",
-  "f02c10276dec3401",
-  "27a812625f0d5377",
-  "d2e1b796b7f3ef17",
-  "cec128f17d4cca9f",
-  "919de2340b7d5a33",
-  "fae9686fa61f9d13",
-  "192228029d763ea4",
-  "4206bb7caf187b95",
   "437ec8581ae6185b",
   "0bd8946451395128",
   "dbc0b67dccd324c4",
@@ -15252,6 +15247,23 @@
   "9a9d76d0ec450ec3",
   "9a213e558bd63e08",
   "3fd7dd656f653b52",
-  "136d8916c57e925c"
+  "136d8916c57e925c",
+  "b59398407766319a",
+  "4b6ee8b5949ee9b4",
+  "3c4824be7d8b525c",
+  "66561a971e55c263",
+  "3b3c83d9ebda333b",
+  "ae859f954588d1c3",
+  "0d1d10e413e65bc1",
+  "90bb963a8d1681e4",
+  "00aa4b1fbed39d60",
+  "cf585602b8944374",
+  "6495f310b4260629",
+  "0b399b450121984b",
+  "c46ce212250938c3",
+  "76cc6eb72eb29362",
+  "7f48919e3451354d",
+  "95058539d532c924",
+  "2f7a35a60be89f12"
  ]
 }
