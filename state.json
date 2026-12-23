@@ -334,32 +334,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "currency",
-   "id": "eec107b8cca7f25e",
-   "impact": 6,
-   "line": "The Indian rupee fell to 92.99 against the US dollar due to higher oil prices and strong demand for the dollar.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RVY1RoQkhFU00zWGszUDJ2aWJOa3dTdjBPNEU2TGdtZEJZWEVoZ2U0YktVbkdDVjJXUlR2SlVlTGI4amFvcGtUcnVXNHh5UEJxS3dpZXZ6c2gtQ2kycjNpNnNkbWNzQzgxSVNHTGV1WTlBLWR0bnhycWVfbS1uNkc5Q0JvVUlTUkhLS2x3ZHJNOThfWnNBNlhBYTl0QQ?oc=5",
-   "norm": "rupee falls to 92 99 against us dollar on higher oil prices strong dollar demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher oil prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "Rupee Falls to 92.99 Against US Dollar on Higher Oil Prices, Strong Dollar Demand - APAC Media",
-   "topic": "Rupee depreciation",
-   "ts": "2026-12-21T11:56:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "990dfe291b22c80d",
    "impact": 4,
@@ -10698,6 +10672,32 @@
    "ts": "2026-12-23T18:30:35+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d5292ee6d3613505",
+   "impact": 3,
+   "line": "Libya has reopened a crude oil pipeline after a 53-day shutdown.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnpKVnRvX1NBb05nbXlNWEQ0Q3JyRUpSZjB6YW9DNlcxTnR3QUIzeHQ5UG9DZjdBcm9KTGpHYklfa3JJZHNyRzNoMEQ1ekcyal9uWEVjQnZXSWRVY2F3UnZob2xDS3kzUGk0UGt6QzNoTzdUTjhkX0VYOHh3YzgyTF9zaVlPTXBUTUVFZFdHRlVOeHJV?oc=5",
+   "norm": "libya reopens crude oil pipeline after 53 day shutdown",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Increased oil supply flow from Libya helps ease global oil market tightness.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Anadolu Ajansı"
+   ],
+   "title": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T22:50:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11536,10 +11536,6 @@
   }
  ],
  "seen": [
-  "182acda34e20ea77",
-  "6a9c43b8699b0c6e",
-  "3bfa1b249988e9a3",
-  "e4ad19fc7eb2cb69",
   "9c79e4aa847cde7e",
   "ce895f8dcbcc615d",
   "e2238d755ff05b43",
@@ -15535,6 +15531,10 @@
   "a8205491243c4ad3",
   "afd1b098041569f6",
   "888f6f891036e984",
-  "582f6d0bb832d19c"
+  "582f6d0bb832d19c",
+  "db7e5f4ce27ae5a1",
+  "7118db9a8be164b9",
+  "136d3bf573ddadd8",
+  "d5292ee6d3613505"
  ]
 }
