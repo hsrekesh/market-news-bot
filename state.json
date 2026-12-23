@@ -1,83 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bf2ad70cf8787f21",
-   "impact": 7,
-   "line": "Indian stock markets fell as crude oil prices crossed $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWlJpMGVMM1FxblFfNHQyZjVuYW1YNzZ0RmZidHJqR1B1TmY2ZWgtb29ZUGlIeV8tUDd3X2Y5MTVMTXE1dzlwNUJ4QTFjUjJGVWhaVXdNRFRwa0VTLWNwYWFWeVBFTHpxRDQ2ZkVLZTNlaFdIcS1XUHNlc0JMMlZkNmRpUHMtOUVCU1cxWVNfd3QxT293cHI0UncyQkpkZ3VHbGx3STY1MEQ2UkFNRFFXVWFzVlhNUUFRaHdXRlFYbXNoUUs0ZG8zb2pqYjNMbXBDcllXRU9YMkNiWm82QjJsa2JIeE5CVzdFY3U4T2h3enV5ZDU3NWfSAfsBQVVfeXFMTzlGVHFMTURCVkV0cS1xVDhKMl9qNTFkYUJLTVd2RXRaTmo3QUg5RUpHN0NPLXhzR2FUR2lISzlrMUhUZWxOUDM0U2pfc2hsbWMyR1duaGNXYll6RzBOeXpXS0RUMUlLRW9sd2hsc3VTOEgzc2NfREd3c0RjdlZOMnZ0V1ZyUTNDQVR6ajlLOE5mbHQwXy1WMkp2eXQ5OHJick1kMzV0cklBYVhXbXg1LXBiV19YS3B3Y3lNNkNEOGx6TDU2RkVBLWdlYjVxZ1NsOVpma08zYWhILWhFV003Y2dJSEtQN0w3c3pkMDhGcW1wV2ROSGFMQVo4VjQ?oc=5",
-   "norm": "sensex falls over 300 points nifty below 25 600 as oil jumps back above 90 what lies ahead",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Sensex falls over 300 points, Nifty below 25,600 as oil jumps back above $90. What lies ahead? - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T04:05:13+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "84299e4239e25078",
-   "impact": 3,
-   "line": "Hopes of tax relief from the US are lifting India's gemstone export sector.",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdXpQM3Z5ZUpDSlktamp1aDBrdFdaTE52aFlRT3BPTlZuekVJbUNlaDdaaVRYY24taUd5SlJsSlgwUFpJc1V6aVZlbF9Jc1lFV3d5dEFWTnk5cEp4YlVQeVhqRzh3Q1RLWmVCWGtpMVpucnNXWUpLMnNyUnF2TTlyRUpUMGlEVFB2RW8yZDBTRGxzOHQtaW9aczdEQmNHdVUtcGV2UXU2R0IzMjVWMG5yTHVXRkwxLVViTjdtX1hxZW55elZLaEh2US1pelhBMFhpWDhJYW9ldHVicFFDZDZwR1FsZ3dQY0I4bExacDllZ0R4MnlLbWR4Yzd3M0k1ajJqbl9UUTQ5NjNpVTZsWlRXaWEwMDJUZ9IBmwJBVV95cUxOUTFsU1JtVUFTbDUtc2VKTEJGN3VDSnBPSnUzTzFTMXJ0bWk4Ulo1RWNudUdFcVhjM0N2ZDhkeUZSMTcycHVXUjJ6Z1ZjSjZFb1N0UmxmTV9SRmZ1c2drTFg5aTNYM2VDMEwwN05VZE1aQVVFd2syTWxuVGhWRllVbkFpS0tuMmhhNWFRYVJLQU1uSG9lTkNtdTQ0cklGUF83bDlnMDk5Sll6dmdHWGxfSkNjVjEtQ3VYWlJUUFM3S0k5Q3lWWE9wNEtXUHZ6aG41S2tRMm1kQ2hEajJIakZPaDEyTFhaNnBQOTZhX3ZBRlR5YzBLZjhiNFZzalQ0a3Y2N0NQZ2ZvSkVpUmNUdDFQNFNOaUpZRnBpdmpv?oc=5",
-   "norm": "jaipur s centuries old jewellery legacy shines globally as hopes of us tariff relief lift india s gemstone export sector",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Jaipur’s centuries-old jewellery legacy shines globally as hopes of US tariff relief lift India’s gemstone export sector - Livemint",
-   "topic": "Gemstone export relief",
-   "ts": "2026-12-21T04:05:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bd841c7463c9b1af",
    "impact": 5,
-   "line": "Crude oil prices went up because of rising security threats in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSC12RzJDWW94Sm5FcHVQV3NLN08tdkhHRzBqanlCX2RheDBEdk9FU2tEcC14c2NER1VKUm5rYnplT2NacDNobEE5NWNCYXMyaGU4a192QTVndXNjUGxkVmFNdWdRU2M3clZ4dGppUDg5RkRkZktsUF9Fa09tc0ZVaEZQMU03U05XMHNfdWRxTXl3M3BlaEJfQzMtaDk4eDBnaEYyT1ItRFZDWXVQQ2hOV1d1Vm9IQ1daemNrV0NaM290Z2ljNHphVTMxWUVXUDZkTHBPekdidE00NE5QQWhOcXcwRXJVbGdaWERWR2hZVnFrcGVQWjhHWtIB_wFBVV95cUxPZmhxRVJkT0tQRVVwcDlJbGhRbXBzOVFqOHgzYzVaT1c3M2JlbmNzM2NBS3FsVFlFWHFSNmI4RVpvS1dDQndCSjJQV201U0RnamlQRW5ab0dfNTlQNl9ITWwtdkVjczFhUWZ6bm9jWU5FMWpva3BVX3A5cEp0bDBiNFJhTUwyLXBLNW93WXVkZDdqWFJEYlNsemhRVHVsNTNKRXFHak5kRkxDSFU4cEpvTDZiWmpYVXozekV0VTFUbjJhZHBldzlvRTYycXk4QzMzQkpCb3JLOUh3cGVGQURySm1tQ1ZIR1BOaC1yUjA4WkJDbUVTN3NOc08zTzJiRmM?oc=5",
-   "norm": "crude oil prices gain amid rising security threat in strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit upstream energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can hurt vehicle demand and margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil prices gain amid rising security threat in Strait of Hormuz - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T04:14:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (grafa.com)",
+   "title": "Global oil prices dropped after reports indicated that Trump does not plan immediate military strikes on Iran.",
+   "ts": "2026-12-23T09:01:27.599439+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil requirements, so lower global oil prices help reduce the import bill and ease inflationary pressures."
   },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEZSWDBwQmI0TFliNFZIdHozU3BkYm5Fd3E2SDlTeUhhOFZIVWp1cnQtcU5HQkRHSlIyam5GRUZFdWUzUGRyYTlHSHNYaHIwSXptMy1mcjJxeHN6N2trU3dzbzllNW4zdkZOZkZ1MVB4V21iNmxHOG0zT0NDbnFYOEI0X2hlRUdTYmdBMmxjeHEwWVFBRVd2dzBUUTBKXzBfd0l3bEZscVNhdk5ScWw4a9IBtwFBVV95cUxQR1JEV2UwWGs5TEg5a3hZWHVpM3pNWWJTVnF0R0NBaUxzT21FeXM1eUl2a0w1dFFQdWpzZlV2Z2dKd0ZQaFpQV0VDOU13Q2MwNWNZUE52RE5nLXF0M0xkZFhxdk1TVk5obDVFU0c2UkJ4OUtwNmFLZ3k2cWlkQ2RONVBjMEgzVm1DZ3cyc1Nud0RkeFBsQ2o4amxIdndicy1wUEpLcndIRENLX1pxSTVYWTJkV210ZXc?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "Indian stock indices fell due to pressure from IT shares, and the rupee approached 93 against the US dollar.",
+   "ts": "2026-12-23T09:01:27.599439+00:00",
+   "verdict": "negative",
+   "why": "Markets care because drops in major stock indexes reflect falling investor wealth, and a weaker rupee can increase import costs for the country."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10318,7 +10262,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "The New Indian Express"
+    "The New Indian Express",
+    "Deccan Herald"
    ],
    "title": "Congress calls SEBI move to scrap additional disclosure framework for FPIs a 'huge step backwards' - The New Indian Express",
    "topic": "FPI disclosure framework",
@@ -10443,6 +10388,84 @@
    "ts": "2026-12-23T07:21:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "79587ba77fcb3d2c",
+   "impact": 5,
+   "line": "Global oil prices dropped after reports indicated that Trump does not plan immediate military strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNLWTIta0lSSEFHaVFmNVd6SnlyTllBc0RWb3lwWVdxNWlTSTg5RHFtRmhZaUtPUFNZLWY1MGhkazkxRHFWVmRibzlPYURxTjFaeWpQejdoY0taT3RMdTdfZjd0dGpKQWVEYzQ2UDlMOC1jcm9ub2xoUzVEQTNxZHljZmRGT3FNd09kOQ?oc=5",
+   "norm": "oil prices fall as trump signals no immediate iran strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for upstream energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "grafa.com"
+   ],
+   "title": "Oil Prices Fall as Trump Signals No Immediate Iran Strikes - grafa.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T08:59:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d196ec6b8662375a",
+   "impact": 5,
+   "line": "Indian stock indices fell due to pressure from IT shares, and the rupee approached 93 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEZSWDBwQmI0TFliNFZIdHozU3BkYm5Fd3E2SDlTeUhhOFZIVWp1cnQtcU5HQkRHSlIyam5GRUZFdWUzUGRyYTlHSHNYaHIwSXptMy1mcjJxeHN6N2trU3dzbzllNW4zdkZOZkZ1MVB4V21iNmxHOG0zT0NDbnFYOEI0X2hlRUdTYmdBMmxjeHEwWVFBRVd2dzBUUTBKXzBfd0l3bEZscVNhdk5ScWw4a9IBtwFBVV95cUxQR1JEV2UwWGs5TEg5a3hZWHVpM3pNWWJTVnF0R0NBaUxzT21FeXM1eUl2a0w1dFFQdWpzZlV2Z2dKd0ZQaFpQV0VDOU13Q2MwNWNZUE52RE5nLXF0M0xkZFhxdk1TVk5obDVFU0c2UkJ4OUtwNmFLZ3k2cWlkQ2RONVBjMEgzVm1DZ3cyc1Nud0RkeFBsQ2o4amxIdndicy1wUEpLcndIRENLX1pxSTVYWTJkV210ZXc?oc=5",
+   "norm": "it stocks weigh on sensex nifty rupee nears 93",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "IT stocks weighed on the overall market indices.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93 - BusinessLine",
+   "topic": "IT stocks and rupee",
+   "ts": "2026-12-23T08:52:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8756afdd4fa1128e",
+   "impact": 3,
+   "line": "Trump places a 100 percent tax on a specific type of coal called anthracite.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQi1wOEFqNnJpbVlmcXpQRWY1ZVdGVjJac1N1SzFmSXg0di1iOVI2ZW9rZUtUOUdTNUlpRG4zTnJWTWJ4ckdJcjhQOW5MaWFhdHowejA0TmVoLWFKUVhBbVdHUHozX1d4amR1WXVpSlZtVzVUSmhvVjhxWkJVVGtPTFhEMWZ2NmZ1aFZGT2VBcjh1dHQtbkgzZERB?oc=5",
+   "norm": "trump imposes 100 pc tariff on anthracite coal",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariffs on specific coal types can alter global energy and fuel flows.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "New India Abroad"
+   ],
+   "title": "Trump imposes 100 pc tariff on anthracite coal - New India Abroad",
+   "topic": "US coal tariffs",
+   "ts": "2026-12-23T03:49:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10450,7 +10473,7 @@
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T08:46:00.871658+00:00",
- "last_risk_check": "2026-12-23T08:01:27.402730+00:00",
+ "last_risk_check": "2026-12-23T09:01:27.599439+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11235,17 +11258,13 @@
   {
    "score": 52,
    "ts": "2026-12-23T08:01:27.402730+00:00"
+  },
+  {
+   "score": 49,
+   "ts": "2026-12-23T09:01:27.599439+00:00"
   }
  ],
  "seen": [
-  "113d46b26bb74b3b",
-  "07dad324a63390d6",
-  "052ad79181190363",
-  "d97e170ca5e630fd",
-  "6487906803995f5c",
-  "a51337766b2e9a9f",
-  "9e0e524025fbe01a",
-  "9c9c55c25e7c0480",
   "2bd96f2973dde1bd",
   "461da8ff74328892",
   "d07714e4ffcbc726",
@@ -15237,6 +15256,14 @@
   "43cc9721033ead2e",
   "2e94bf47825eac49",
   "b9a410e9e2102249",
-  "3cbc6bb6e8881b28"
+  "3cbc6bb6e8881b28",
+  "b593c3d1265c4aa4",
+  "48efb8d053a96bcd",
+  "64e21aa483d31c6d",
+  "0f3d94f564339312",
+  "79587ba77fcb3d2c",
+  "c48898ae22d64851",
+  "d196ec6b8662375a",
+  "8756afdd4fa1128e"
  ]
 }
