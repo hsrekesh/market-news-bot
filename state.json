@@ -34,37 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "c9b9dce1a35b44f4",
-   "impact": 5,
-   "line": "The Reserve Bank of India has asked companies that give loans against gold to collect money faster.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ2JjMzRlMnJXU0ZKZF93Rzl5YWx0RFF3b2JpY0FXZ0FMN20zNXFnUFRqSENEUzdLbVZ0cWhFMHY4VkVaTzgyVXZHZDZVdGpnZDEzbjRoSWs4emNobXdsTWRDejJDaGtrRml2UGFVaG1oN0dsTFA5SE9TX2l1aTJjdFM5S0wtT2RYLVg0dDlKdVhhQklYb1NuZm44bFNrYUNiVlFEVGZTczVna3paWGVxVklMTC10OEh1LXNXamdNZjNDbVozMzZlejNzYS1WQVNSemp3bzZkWmpyT3R2REFxdVp0eE9mMFpteXpSStIB8gFBVV95cUxOcFp3ZTE0aVFuaVZneVkzOGpWa19Uck1RelB1aExpbzFqbWxXTlVPMlNwNjNRa1BYaGxfTWctUUxrZGI5dks4dVo1RDMxZ1FXSG5xaVhuVWJYR3pDV3FQaUZUU1Z3U2NOenpNUHhQZU9ES2lDQXJTckF2YVhjMmFXQVNjeEsxYUIzcEItTjUyQUM2djRoRWQ2dU5RN2xud2RsZncxOEZhZUlWQS1ROE1jMklUY3VqZmgwWFMxem8zS3E4dmdIbmd6UTdnMjFQdjV6MnN3enMyVUh0clE0SEstcVctcnpIOEtFRXVMNVhjZVBzZw?oc=5",
-   "norm": "rbi asks gold loan lenders to step up collections as price correction raises default concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Increased worry over loan defaults and higher collection pressures.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Exposure to gold-backed lending risks.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "RBI asks gold-loan lenders to step up collections as price correction raises default concerns - Moneycontrol.com",
-   "topic": "RBI gold loans",
-   "ts": "2026-12-21T04:31:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "5373747f3a1b329f",
    "impact": 7,
@@ -10480,6 +10449,37 @@
    "ts": "2026-12-23T09:10:27+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a64efb33515e34a2",
+   "impact": 3,
+   "line": "Precious metals and crude oil faced minor selling pressure on Indian commodity exchanges while base metals traded mixed.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPem1lZzFrN2I1d1RoZXdsTU5fdm91T2t0SGU2VGZWMl8ycDVYbXVGemMwdzY2bDRQYmtNQmFoNU5VUGpkbUhMYkNnUUhtakNHVi1BX0I2dU5qX21BeURFdUFLTks5SWpNSzI2Vi1vd0l6eFZVa244anZiM0t6QjFvWjZUT0FiLUVKUHF1MQ?oc=5",
+   "norm": "precious metals face mild selling pressure on mcx crude oil eases from highs base metals trade mixed",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil eased from its highs.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Base metals traded with mixed results.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "Precious Metals Face Mild Selling Pressure on MCX; Crude Oil Eases from Highs, Base Metals Trade Mixed - Hindusthan Samachar English",
+   "topic": "Commodity market movement",
+   "ts": "2026-12-23T09:13:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10508,7 +10508,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a64efb33515e34a2": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10518,7 +10517,8 @@
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
-  "f8f66f2935ba8533": 1
+  "f8f66f2935ba8533": 1,
+  "feb464ec3eb5a556": 1
  },
  "risk_history": [
   {
@@ -11279,14 +11279,6 @@
   }
  ],
  "seen": [
-  "a436131789ecd5d9",
-  "68a90480bc81f8c0",
-  "23fb84b8fbc2fc6f",
-  "4a07c84e46f59dd4",
-  "79cf625c6e7861d2",
-  "30d933ef50190b36",
-  "c70b545270fda04c",
-  "f44123e94b179518",
   "2b870e5931accc6a",
   "5d743859eec89868",
   "5f789425bb946d5e",
@@ -15278,6 +15270,14 @@
   "e3b0c1f4b2e4fa95",
   "681dad0fcabc68fd",
   "5e20efb131999db9",
-  "73c2ffeaba03ea73"
+  "73c2ffeaba03ea73",
+  "4bd61f30fb5804a8",
+  "6acbf4840c86e0b6",
+  "7807fc893e551158",
+  "0fa9c98eaadc7cf3",
+  "337cd3e9f23986c3",
+  "530aea1b1689c39b",
+  "f88698ef0978f5e0",
+  "a64efb33515e34a2"
  ]
 }
