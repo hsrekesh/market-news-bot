@@ -59,92 +59,19 @@
    "ts": "2026-12-23T16:15:54.498954+00:00",
    "verdict": "mixed",
    "why": "Markets care because oil prices directly affect import bills, inflation, and the cost of doing business."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlBmdnpnSnVpeU95YkxNX0dhOXBkYmRReHpscU1GSXotN3ZPSlBDMWJlRGhGa1Ezd2R2YklndFoya3h3YzczSzMyRENYdDR6U0Njemx0bm1pWkVIMUZsYkVFdS1HWU9zR3BOY3VpcUFzZzdoQ3hoVFpULVlKeDUyRw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FinanceFeeds)",
+   "title": "Brent crude oil prices jumped 3.6 percent to $93.90 following claims of strikes in Saudi Arabia.",
+   "ts": "2026-12-23T16:31:16.936763+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7825e8dcf67d3a7d",
-   "impact": 5,
-   "line": "Crude oil prices went up because of rising tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk5idWpWS1dyZy1KRXdlU0VxSGlXbFdHVU5vckdUQlhXRTZVQjlfa1VzMks2RDZCc18ybXlPOGlJU2xWM2ZRNG5wMlZZZ2U3Z2NOUmhCRjhwSGtWSXFXcXJOeFhBbVFjVHVMeUx1TVpiSnNDRXlabFhnM2tJeU84aUo5Y0VuazI2ZnBSZlczZzAwaFNyZjZlT1NtSzl2bUVZaEhOMHdzZGx3Z3RFd1FtbUtqZjNsaUlzbEpVdVlNUFVXa1lfbFhlbG53V283WUFVSWlPdG5kMWxOZw?oc=5",
-   "norm": "crude oil prices rise as middle east tensions escalate",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Crude Oil Prices Rise as Middle East Tensions Escalate - HDFC Sky",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T07:42:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "36dad93d317c7181",
-   "impact": 5,
-   "line": "Indian stock indices traded lower as the central bank warned about gold-loan default risks following a drop in gold prices.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEo1LTRoRVhmXzVXc0JXSGlyUENTU2FDS0Q3SHoyRE5CWWpjdFBkYUhnamI2THJfS0E1RG5OQVdSdklVcmtPTUwxUERPRGh4VnQ0dVBGVGNVSXc2T1pOR0NrUlRqdllKd01qZGJ6S0Z3T09OUzQ1cUtyczY0X0JXaS1kN1BITm1pUUdkWl8wTm5WWDZHWmVndWJEaHFJMFNkRUxubVJaam9Obm9Gb3ZWSUFUbFVUY0diYW8tLVQwUlNYeUxfdndjVXF0ekxHaldieUhXbG93?oc=5",
-   "norm": "mid day nifty sensex trade lower rbi flags gold loan default risks amid price correction",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Central bank warning on loan default risks can pressure lending institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Kalkine India"
-   ],
-   "title": "Mid-Day Nifty, Sensex Trade Lower; RBI Flags Gold-Loan Default Risks Amid Price Correction - Kalkine India",
-   "topic": "gold loan defaults",
-   "ts": "2026-12-21T07:12:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7d0cf0b232220dd0",
-   "impact": 7,
-   "line": "Global crude oil prices have crossed $90 per barrel due to growing fears of supply disruptions.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDlUeEY4OEFhdjV5aHlmSXJicDVHYlpuVi1BWEdHVDdQWDg1UXlkSmZNUXhKN2tNRDJaMjQ2UDdxSEFLRkhpM1ItOTNrcU5iUjJ4S1RLR1FYUmdfX1RWdjBCUGd4ejJjcXhBanlUVnE3QmFkdnJNU0ZRNzM5bGRnajI0OGlidWl2RHp3SEFiSERSTjR0R1JxNGJOY2dGbVpsOTlnTGNsQmoweEFaVHc?oc=5",
-   "norm": "brent crude oil surpasses 90 as supply disruption fears intensify",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce vehicle demand and squeeze profit margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "VT Markets"
-   ],
-   "title": "Brent Crude Oil Surpasses $90 as Supply Disruption Fears Intensify - VT Markets",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T07:22:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10471,10 +10398,93 @@
    "ts": "2026-12-23T16:18:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f7b79b26aaf68a86",
+   "impact": 3,
+   "line": "US crude oil storage levels at Cushing increased by 1.218 million barrels.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFoyV2tUSU8wVzVGSDQ1cFM1cXVpWDJnR2xzeDNFMXdDR01kQ2l4SVB0M1lFVmpDc29vTEUxckxOeGdzNU9NcHBHelhaVWlrUDg2YmU3UUdjLXg4cXk2bFhsN0JhQ2pvU19TeXl2NzFiT3c2TmthejlrcjhIaURNZzkxSlVpTVFhR3pqU2E5eDN4VGlISFBuaWhTaw?oc=5",
+   "norm": "eia cushing crude oil stocks change dec 18 1 218m prev 0 257m",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude inventory changes impact oil refiners and exploration companies through shifting global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "EIA Cushing Crude Oil Stocks Change (Dec/18) 1.218M (Prev. -0.257M) - Newsquawk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4cd11bcbd18ca40f",
+   "impact": 6,
+   "line": "Brent crude oil prices jumped 3.6 percent to $93.90 following claims of strikes in Saudi Arabia.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlBmdnpnSnVpeU95YkxNX0dhOXBkYmRReHpscU1GSXotN3ZPSlBDMWJlRGhGa1Ezd2R2YklndFoya3h3YzczSzMyRENYdDR6U0Njemx0bm1pWkVIMUZsYkVFdS1HWU9zR3BOY3VpcUFzZzdoQ3hoVFpULVlKeDUyRw?oc=5",
+   "norm": "brent jumps 3 6 to 93 90 on houthi claims of saudi strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Brent Jumps 3.6% to $93.90 on Houthi Claims of Saudi Strikes - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:30:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ea1989b786b2169c",
+   "impact": 3,
+   "line": "US crude oil imports rose by 1.276 million barrels for the week ending December 18.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE4zNzk4OGpEby1rZV9kTnAtc3Fjc1NKUEc2Z3U5RmQzcUVDQlZwMWs3a2NkSTVlRjluTUZvODhpYVhuME5JMXF3azJTQmtMS2kxbDZEVkVnU3djSGFPa2FhQWxCNENyODduaVZhZ3VSV3ZZVGo1V2RQbHZDZVY3US1LY003ZWxER3pLbjZPUG12aVRpWWc?oc=5",
+   "norm": "us eia crude oil imports change dec 18 1 276m prev 1 690m",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in US oil imports affect global crude prices, impacting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "US EIA Crude Oil Imports Change (Dec/18) 1.276M (Prev. -1.690M) - Newsquawk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: RBI and rates": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T15:01:30.100161+00:00",
@@ -10483,7 +10493,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0d32a760997daede": 1,
+  "0d32a760997daede": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -10510,13 +10520,13 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e9ace0873b0e4bcb": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
-  "f7b79b26aaf68a86": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "fde9bd472fc146fb": 1,
+  "fde9bd472fc146fb": 2,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11306,10 +11316,6 @@
   }
  ],
  "seen": [
-  "42b2c86d67d9a420",
-  "c5ae765d0dcbb429",
-  "bd9a13189f20f40d",
-  "d2ec4320f5f4a32b",
   "795feb7f2b75f2a4",
   "44525569fdcdaa11",
   "c4dc81f8d1579faf",
@@ -15305,6 +15311,10 @@
   "d9ec7eea2cb84a22",
   "44aaf0330c45898c",
   "3a9e2390f1e50fe2",
-  "9e0e070a9f9526c6"
+  "9e0e070a9f9526c6",
+  "c87f9519f8e5c755",
+  "f7b79b26aaf68a86",
+  "4cd11bcbd18ca40f",
+  "ea1989b786b2169c"
  ]
 }
