@@ -19,97 +19,39 @@
    "ts": "2026-12-23T15:15:56.044065+00:00",
    "verdict": "negative",
    "why": "Financial markets care because higher US inflation and potential rate hikes can pull foreign money out of Indian markets and weaken the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "Stubborn inflation in the US keeps the American central bank on track to raise interest rates in 2027.",
+   "ts": "2026-12-23T15:45:52.846033+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America pull money out of developing countries like India into US markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZmpiR3hnQjNqN3AwUXJhTGJGRF83bHBtS1l3RHFEWTR0eUxuSE1KNlkwQUpjY0ZSX1RDNnJHNmZVRU9pNUFfZTRFOFhNSHFVejM2SlVnTENsb3NQaWNmSTc0NzlFbFg4R0YtMDJKMW1uVzVRVkg0LTNtX0VELXJjN0p2Wmc1c3FWSkNXa0FjSGhLN1VrQ1BISW5mY1BIb1JjVTYxMjgtbERpa2lyS3VhM3NJbTVQeGFBVE41dUtFUVF5R2hQS011cm9xRnd6Yk81V2xfUVctT3Z5bWJYTHlfS1d5Q2kwZDBZRVNOM2tDVHFVdUV3c3hKVw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "US crude oil inventories rose by 0.8 million barrels last week against expectations of a drop.",
+   "ts": "2026-12-23T15:45:52.846033+00:00",
+   "verdict": "mixed",
+   "why": "Markets track US oil inventories to gauge global energy demand and supply balance, which drives crude oil prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dlkxTWVJNEhNcEhHemFQNGNnOHcyQ3QyWUNGd2dPNW1vUU1IRWpGN0xEMjZmRDUyMy1paWFjczJJSm01UU1hQTVzNTVVQjNiV1gwOENWOEtMQQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TOKENPOST)",
+   "title": "WTI crude oil prices dropped by 3.58 percent to $81.67 per barrel.",
+   "ts": "2026-12-23T15:45:52.846033+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce energy costs for importing countries, which can ease inflation pressures."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "719ab61626e49dfe",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell in early trade due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcU40ZnNEcHBBNHRYQmZ4bDloSFRIdGVfWThDYlNUVy11MjZMV3hvbWxreGFqV1JzenNhSUk2OFItVEFFS0JBWkxDeFdJU0RmYUllQ2Rfai1GbDAzamRTZXBjQk9yampycFJYTi1jVC0tb3dYbU1aVFE1ZEFJbUdOUzU1bllka2JjT2t5MURpYjZ5elZsVmUtbWZWd0otV21UdVJmUWZ3UXlvMEs1TWYwYjZqemF3M2VBR2VLeUlqLXU5MTNteHBnR3c2Q1NlSHN6MmU1RGZ5NNIB3AFBVV95cUxNWjd1Yi1rVHRwSDMtWmVKcklhQXJDaXVuMWR6Qmh3RHJnTFpkdjUyajQ4RUNZcXVlemtLMjY1dXd3VmNtamtGN25XeXRUNmpKOVJFck11cldhUXZNLVNUaWlORmFqSWtmd1UyRllWZThiNFlacW1RREdheGFRNkotU3UzQndVQWYzWE9Za2ZKR3lCcHBiREFuY3c2bEI1eFpCNlZRbkY5cnBEMmZlS2h5eHBaZnktUnh4eGptRDk1WVp1djI3ZE5xenM0cURMZ0JkUXJqdThndDVMRmdv?oc=5",
-   "norm": "sensex nifty decline in early trade as rising crude oil prices weigh on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil costs weigh on market sentiment and energy-related expenses.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Deccan Chronicle"
-   ],
-   "title": "Sensex, Nifty Decline in Early Trade as Rising Crude Oil Prices Weigh on Sentiment - Deccan Chronicle",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-21T04:57:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "97009fba888faf1b",
-   "impact": 5,
-   "line": "Gold prices dropped while the RBI told banks to increase loan recoveries due to default worries.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMjFUQWZ1SmZhU1JYR1FlWWxwQjBZVDVrZVFXdU1wV0ZycllzeHVQTmViUlFrUEVNdnVSVVdDdmU1NVd0Z3RLeDhoOThoYTJDc21yazRUbnZERC15dTRrcmxEamlSd2R3WC1nLVBUdnljcnJkV2E3enhhVkR5SF94UlJ3a0dvcUFKWmRybGw1cFpJRWJocXNkMGotdXlDMVk3Uy1QUjFxTDFqd1FmNllMOG9zQVlIMEZYZmZJMVBBMW9ldnI2bGtvNG4zbl9WV1Y5Q2FOQkhYcVRNRFpP0gHiAUFVX3lxTFBfdkdvUEJob3VSVHAxVWh4Sm9zX1F0MTNjZ1h4amVVdkRJWDBzQkpEWmhEdWJGOXAxS2pURk5vLUpBSzNQNTlGeEkwQ21nUTlVSHZXazdFQkRRUU9Od05jRkFLeS12Q080YmRuNmRiYkk1T0VtcGEyU3Q1TVNXOGRjWHNmcERIa0lkczBMTE5nUnNKVUpha1FBRnVDSTlqMVVWWU9rd2xoVUhVakVONDZzQ2xCcU1oUVNaRXc1d01UTUJ4VEs0Q2ZXak51Y0t2TV9TZzNWaXBBUzR1NDhpeElwT1E?oc=5",
-   "norm": "gold prices fall rbi asks lenders to step up loan recoveries amid default concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Pressure to recover loans and worry over defaults can hurt banking sentiment.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "News18"
-   ],
-   "title": "Gold Prices Fall, RBI Asks Lenders To Step Up Loan Recoveries Amid Default Concerns - News18",
-   "topic": "RBI loan recoveries",
-   "ts": "2026-12-21T07:45:24+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "dabf9ac6eabda0e7",
-   "impact": 7,
-   "line": "Rising inflation in India increases the chances that the Reserve Bank of India will hike interest rates further.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOW1nU3NnMnFDMHBTUHVYSFh4M3RGTGxZOTZ1LVdyZWhhdzlJQjNQWWxadjFIOENuUWc4S2p5ekJvd0lhXzMwQlA0dkNFWEVLTzk1VlRyLXdINnE1YjdhM1VSNGNULTV4cWRsTXQtZFA3eVJtd3dkUVlqRUtWVkJ2MDM0Zi00a0psNkFqdDVIaG9JZEVPQk11LXhlcnkyVjFNYW1hNGR0QTdsQjBiejdfS3lrM1o?oc=5",
-   "norm": "india s inflation broadens raising odds of another rbi rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can affect loan demand and deposit costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates usually slow down property buying.",
-     "sector": "Realty"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier vehicle loans can reduce consumer demand for cars and bikes.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Business Times"
-   ],
-   "title": "India’s inflation broadens, raising odds of another RBI rate hike - The Business Times",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T08:11:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10440,6 +10382,89 @@
    "ts": "2026-12-23T15:09:02+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "900d215cb0b98b0a",
+   "impact": 5,
+   "line": "Stubborn inflation in the US keeps the American central bank on track to raise interest rates in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "norm": "sticky us inflation keeps fed on track for 2027 rate hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global interest rate pressures can increase borrowing costs everywhere.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+   "topic": "US interest rates",
+   "ts": "2026-12-23T14:25:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cadf9f424f67a3d2",
+   "impact": 5,
+   "line": "US crude oil inventories rose by 0.8 million barrels last week against expectations of a drop.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZmpiR3hnQjNqN3AwUXJhTGJGRF83bHBtS1l3RHFEWTR0eUxuSE1KNlkwQUpjY0ZSX1RDNnJHNmZVRU9pNUFfZTRFOFhNSHFVejM2SlVnTENsb3NQaWNmSTc0NzlFbFg4R0YtMDJKMW1uVzVRVkg0LTNtX0VELXJjN0p2Wmc1c3FWSkNXa0FjSGhLN1VrQ1BISW5mY1BIb1JjVTYxMjgtbERpa2lyS3VhM3NJbTVQeGFBVE41dUtFUVF5R2hQS011cm9xRnd6Yk81V2xfUVctT3Z5bWJYTHlfS1d5Q2kwZDBZRVNOM2tDVHFVdUV3c3hKVw?oc=5",
+   "norm": "us eia crude oil inventories 0 8 mln barrels in latest week from previous week vs 0 9 mln markets expected",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US crude inventories can pressure global oil prices downwards.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "US EIA CRUDE OIL INVENTORIES +0.8 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. -0.9 MLN MARKETS EXPECTED) - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:31:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a2db02ec7827eeeb",
+   "impact": 5,
+   "line": "WTI crude oil prices dropped by 3.58 percent to $81.67 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dlkxTWVJNEhNcEhHemFQNGNnOHcyQ3QyWUNGd2dPNW1vUU1IRWpGN0xEMjZmRDUyMy1paWFjczJJSm01UU1hQTVzNTVVQjNiV1gwOENWOEtMQQ?oc=5",
+   "norm": "wti crude oil falls 3 58 to 81 67 a barrel in trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can benefit vehicle demand and transport economics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TOKENPOST"
+   ],
+   "title": "WTI Crude Oil Falls 3.58% to $81.67 a Barrel in Trading - TOKENPOST",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-23T14:32:31+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10469,11 +10494,9 @@
   "770c509a4950b036": 1,
   "7dabaabf60212811": 1,
   "8770d6c3026de17f": 1,
-  "900d215cb0b98b0a": 2,
   "9aba62657bac4ddf": 1,
   "9e1aa1ed1652f944": 1,
   "9ff197509c232072": 1,
-  "a2db02ec7827eeeb": 1,
   "ac649e20e7f13197": 2,
   "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
@@ -10483,6 +10506,7 @@
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
+  "f3516d15da184854": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "ff79ced04a6c52c9": 1
@@ -11270,22 +11294,6 @@
   }
  ],
  "seen": [
-  "25fb3d75a8a48d89",
-  "b2bb4e56f5bdbfa8",
-  "512473aed44bb4e6",
-  "676540c241e5365d",
-  "58b0d384b764e3e1",
-  "316c4b6c85d58912",
-  "6eeb5a3f13a69dfb",
-  "bf36078fc9d7345f",
-  "cd38f890ece09e16",
-  "b0e6f4aa294a89aa",
-  "53929a9f400c7627",
-  "a32949e4adc1c737",
-  "33bbbe107ff9b6d2",
-  "9fd09b80c37e4e66",
-  "e5a434e92e6cfaad",
-  "403e1b6b0b6de825",
   "0b48310ae9fb722f",
   "953011de1417008f",
   "31d53d279d47dfcd",
@@ -15269,6 +15277,22 @@
   "3ecfacc56cec9cc6",
   "dc33bfadb22b122f",
   "a616f46ddd19b20c",
-  "404215691c6dd797"
+  "404215691c6dd797",
+  "cd5fbf8abb372136",
+  "5c0758325d25dd14",
+  "e7f0e611c41a41e7",
+  "2fe1f2bd66fd2c8d",
+  "431e8cb5e10e475a",
+  "8b347858f04bab4c",
+  "b6abecc11a9c9ee3",
+  "e0ab1154d64ff5a2",
+  "7b252e0dbf740a90",
+  "75b6461e18795d20",
+  "3ea8575ec6f3c186",
+  "900d215cb0b98b0a",
+  "6ed5fb7367561563",
+  "cadf9f424f67a3d2",
+  "a2db02ec7827eeeb",
+  "beab99027ce665fd"
  ]
 }
