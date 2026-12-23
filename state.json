@@ -139,35 +139,19 @@
    "ts": "2026-12-23T13:46:08.289186+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence import costs and inflation pressures for importing nations like India. Lower prices give breathing room to the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR2VQSGtRWVdJeklZV2xjZHRaXzJCc1ZwYjNpM3JFbXJUYXljMlJha084cm5iaHVRQ0VObGtDOXVRVFJoSVhDOHc3MHp3SXJtTnU5Rk1OZ0R0QUtYMU5mX3ZPRTNpRjc5cTRBdDRFbTlqMVY3SlhZamh1ZzFQRHd4RzRXRnNIT3k4QzFzSGQ0ZGlOYXpOM1RWcDlfc3ZMalZzMU83M0hxMFNIbGZfVDB2amRkN3lEeGl5b2pkMVhiTTdDWDVwTnpfOExBQ1c3UkpSTW4zT2lOUdIB3AFBVV95cUxPejlEZC1sZExpbnc3TmZ5dnFYZWd6TUlFM19NMzBPRkhiTktDRlpMczlGU3otT0NlbXA4Skgxc0wtOGN0UTJSM2x2MkxCR0RUbUM5b2dRaVl2ekNNc2VtTGRLVUtDdUU2M2xuY0EzR1NIOU8tTFZieldTbGlUQXh2Z2R2aWRIbkc5MHdsLU5kcTVfRUlVakVmMUs5dks0U2JDaDh3RnZPMlk1bHZaNnRuZEJGZEEwT1AxQ2xXVFJyUzNNQU9SVHNYYzZVVDRHS0lhOFhIMTVpWF8xN3RI?oc=5",
+   "sec": "Banks, PSU Banks",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "The Reserve Bank of India rejected bids for two short-term government securities as a cash crunch pushed borrowing costs higher.",
+   "ts": "2026-12-23T14:01:28.034182+00:00",
+   "verdict": "negative",
+   "why": "Markets care because tighter cash conditions and higher yields signal stress in the banking system, which can increase borrowing costs across the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5edc59c1bb7251b7",
-   "impact": 3,
-   "line": "Indian government bonds remained steady while Brent crude prices stayed above $90.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFlid2gtZ1Radnpyck10akwxZWR6cUJUYzFzbW5FcmtZcWRsWHlxZ2JWUEd1bFMzc3dBTTNZS1I3akw1cllWdUpQMWRYN0ZUOXBxNktHZlI1YXlCeHpBbzRxSVo4cklWX29HbjZFdzBfaWFSbnNuQmxVNG11cHJ1c0VScXpWVjJEdEhmS295cjZDWFhKdlMwLVdYRzlyZVM1VlhYeVQ0eDFiWExQ?oc=5",
-   "norm": "indian government bonds steady as brent crude holds above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "High crude prices impact energy companies and overall import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Indian government bonds steady as Brent crude holds above $90 - NewsBytes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T06:51:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10555,6 +10539,37 @@
    "ts": "2026-12-23T13:39:12+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d2d73be667d32424",
+   "impact": 5,
+   "line": "The Reserve Bank of India rejected bids for two short-term government securities as a cash crunch pushed borrowing costs higher.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR2VQSGtRWVdJeklZV2xjZHRaXzJCc1ZwYjNpM3JFbXJUYXljMlJha084cm5iaHVRQ0VObGtDOXVRVFJoSVhDOHc3MHp3SXJtTnU5Rk1OZ0R0QUtYMU5mX3ZPRTNpRjc5cTRBdDRFbTlqMVY3SlhZamh1ZzFQRHd4RzRXRnNIT3k4QzFzSGQ0ZGlOYXpOM1RWcDlfc3ZMalZzMU83M0hxMFNIbGZfVDB2amRkN3lEeGl5b2pkMVhiTTdDWDVwTnpfOExBQ1c3UkpSTW4zT2lOUdIB3AFBVV95cUxPejlEZC1sZExpbnc3TmZ5dnFYZWd6TUlFM19NMzBPRkhiTktDRlpMczlGU3otT0NlbXA4Skgxc0wtOGN0UTJSM2x2MkxCR0RUbUM5b2dRaVl2ekNNc2VtTGRLVUtDdUU2M2xuY0EzR1NIOU8tTFZieldTbGlUQXh2Z2R2aWRIbkc5MHdsLU5kcTVfRUlVakVmMUs5dks0U2JDaDh3RnZPMlk1bHZaNnRuZEJGZEEwT1AxQ2xXVFJyUzNNQU9SVHNYYzZVVDRHS0lhOFhIMTVpWF8xN3RI?oc=5",
+   "norm": "rbi rejects bids for two t bills as liquidity crunch pushes yields higher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "A liquidity crunch and rising yields put pressure on bank funding costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Tight cash conditions affect government securities and state-run lenders.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "RBI rejects bids for two T-bills as liquidity crunch pushes yields higher - Business Standard",
+   "topic": "RBI T-bills liquidity",
+   "ts": "2026-12-23T13:46:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10581,15 +10596,18 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
+  "7dabaabf60212811": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "db61ba393d941e09": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11374,26 +11392,6 @@
   }
  ],
  "seen": [
-  "c1a92817297e2a54",
-  "eee28115b92d4005",
-  "310b8dd06738e92e",
-  "757880f55b484aea",
-  "8d25cd1d1dbb527b",
-  "1421c7e37a718d17",
-  "d58441d979dcda3d",
-  "7d982f5816323941",
-  "04b32cc606d211cd",
-  "eab7157b92dd5dc8",
-  "ba2c21622b9f2079",
-  "7d6235283857a623",
-  "7754a31a4bc40f62",
-  "7cfa3a061f2e9a2d",
-  "c7704db6fa11d438",
-  "07f4c8550375bdcb",
-  "35e2448953154ee1",
-  "767f8715b38d920c",
-  "eabb4529bb05d3d2",
-  "cca803a81c278805",
   "b3aa7d42bb733a38",
   "c835d29551cb4d08",
   "f0d7624d468cbaa5",
@@ -15373,6 +15371,26 @@
   "bb4f6371e5754c4c",
   "ece2f30fd97864c5",
   "6e2245a24161fb94",
-  "c75be62cf5bfc056"
+  "c75be62cf5bfc056",
+  "a3652904a623aba0",
+  "e4cc49f1d66c80da",
+  "d157584c2b1ad8c6",
+  "174e01bd7e6fb6d5",
+  "df37fa1e215f4d4e",
+  "38b5c5a5ab1cbbf0",
+  "03d7d2c34ae3bca6",
+  "a7790134a8f22ea5",
+  "1e0bb15f06789e06",
+  "ad98a80c64a42fb8",
+  "70307fb5fc8fd1dc",
+  "0d36209807a60562",
+  "98e5c69dc051a274",
+  "4a607579410e2280",
+  "5a906708f45f3b6f",
+  "a27f8e1c796c7725",
+  "7594425f243f7ed0",
+  "1e2edb0841163bd2",
+  "7cf6d432f61f1961",
+  "d2d73be667d32424"
  ]
 }
