@@ -329,61 +329,29 @@
    "ts": "2026-12-23T21:45:54.084257+00:00",
    "verdict": "positive",
    "why": "Markets care because massive foreign money inflows drive up stock prices and show that global investors trust the Indian economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdU1VNjBuZW1IdWZxa0FuemQ4c0JRY2h3c1hCLW5rMk9aWDlHT3hUYmRlZDZuQmZHemRJc1V0aVlpWFd3WWlZOE1PX3NzR0NMa1Z1TzZqQTYyVzVjdmNOWVFLSTBaNXFVejQybGVoM2xpN2tDLTdRSTRvU3ZTNXhKRF8zREt5MmIyd0RmbXhaVU9YY19leEMzUmJQa3Z3Y296cjJOejJQRlJWR2NzaENtYnpOYXhNMXBLa3Rnb0RVRjRtODZ5UjZtV0tDeGhVeG9CMjNwalhjVlZMUEppLWkxNkQ0bFJQejJv0gHuAUFVX3lxTE5KcnNCaTNReTJERGNTekwwM0VnYjV3blZ2ZVRvYUM1ODl0ckpRMUpFQkF1RTVVS3RpT05VRFN5YUh3SFRCVlk2M052b05nVE54c2lpT1RZdEVkREFEZF9PX2tfbTJwdVkydVllYmJPQmpfenRDaDZCQko3aVFsQlhyejk4ckdEV1IyR2RIaHczdjVmTDQwbmtyZmtwYXAzWDg2ZldINC1aT3Job0E5NVVwZW1zN3VZNGJHOWFPRkpBZVlIMmlYZzFvLVlQeFNYNHFMaUNuOHVjaDROejlzWTBfTGxxcVZBSVBVc1ljZlE?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The US and China extended their trade truce by six months to avoid fresh tariffs.",
+   "ts": "2026-12-23T23:45:52.126969+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a trade war between the US and China disrupts global supply chains and hurts business confidence, whereas a truce keeps trade flowing."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHpVM1F4bVRhWGt5azlPQXJjWDJiUjZ6cjVscVFVamNaZUtiZF9oT0JKOHlpaXFBN2plcFZPTUpQUkprR3hYLXFuUGh3d0twM1RiZkpRYkJaNmlaWkJETWlpV3pUM3BjSmxrS25vVXlrNmtaYU5zbnVtaHVlYWZpRjFsbDZlbGg2ZmJ0c2ZFejBLemplNnEwRw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Newsquawk)",
+   "title": "Global crude oil prices fell sharply, with WTI settling at USD 81.29 and Brent at USD 88.45 per barrel.",
+   "ts": "2026-12-23T23:45:52.126969+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import bills, inflation rates, and trade deficits for oil-importing nations like India. Lower crude prices are generally welcomed by markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "990dfe291b22c80d",
-   "impact": 4,
-   "line": "Gulf countries announced their crude oil reserves exceed 518 billion barrels.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclBSQXZTQ1FKd0xBeXNKT0tWSFdNQk8wOTk4OXpGUl9PdUJSZ0VvYkEyVklEaWFFdWgzQjZ4UmkwMXlIY1FjcmNZVGhGMzJ2YndUbGRsOE90NXpVelEtbTFhYjNEdGFpcUNfdnYzMTF0LThjcERZbXh3VTNTZU9tQldtRXNtenJ2YkRRWUJfNlFrd1ozcko0QWxMRWEyYThGbG15a3F4YWJHbVNTZk1KVGZVdTkySGRSZEhHLQ?oc=5",
-   "norm": "gulf countries crude oil reserves exceed 518 billion barrels gcc head says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Massive long-term reserves assure supply, but prices depend on immediate global demand and production limits.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "وكالة الانباء الاردنية"
-   ],
-   "title": "Gulf countries' crude oil reserves exceed 518 billion barrels, GCC head says - وكالة الانباء الاردنية",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T10:07:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3b19e7b91402d80a",
-   "impact": 4,
-   "line": "India and the European Union reached a trade deal affecting apple and mango trade.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHh2UThjYVRGQzd0WjdubTM1TUFsNms2WHhjeFg1VW5GVF9mRnBHR1lMQnV1NTMyQmo5QkR3Q3ZCYkg3TUE1SVFzdE1nMjEyR1dnQk5wV09Kbl9yU3g1MF9vUnEzZkFNTmplY0wwZnpTcnJIVHlrbXpucjkyVlQzVlBYckc4emJmVFBGZWpOVEMtbW9pd1I5M1NqLXE2VTlEeHA5S1o2UmEtdnhUendoSHdiSVVyU2JJQ2gwWlNSNA?oc=5",
-   "norm": "india eu trade deal caps apple imports and removes mango tariffs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Fruit trade rules change for apples and mangoes.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FreshPlaza"
-   ],
-   "title": "India-EU trade deal caps apple imports and removes mango tariffs - FreshPlaza",
-   "topic": "India EU trade",
-   "ts": "2026-12-21T13:25:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10698,6 +10666,58 @@
    "ts": "2026-12-23T22:50:39+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9cfe0512a0fd43c5",
+   "impact": 5,
+   "line": "The US and China extended their trade truce by six months to avoid fresh tariffs.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdU1VNjBuZW1IdWZxa0FuemQ4c0JRY2h3c1hCLW5rMk9aWDlHT3hUYmRlZDZuQmZHemRJc1V0aVlpWFd3WWlZOE1PX3NzR0NMa1Z1TzZqQTYyVzVjdmNOWVFLSTBaNXFVejQybGVoM2xpN2tDLTdRSTRvU3ZTNXhKRF8zREt5MmIyd0RmbXhaVU9YY19leEMzUmJQa3Z3Y296cjJOejJQRlJWR2NzaENtYnpOYXhNMXBLa3Rnb0RVRjRtODZ5UjZtV0tDeGhVeG9CMjNwalhjVlZMUEppLWkxNkQ0bFJQejJv0gHuAUFVX3lxTE5KcnNCaTNReTJERGNTekwwM0VnYjV3blZ2ZVRvYUM1ODl0ckpRMUpFQkF1RTVVS3RpT05VRFN5YUh3SFRCVlk2M052b05nVE54c2lpT1RZdEVkREFEZF9PX2tfbTJwdVkydVllYmJPQmpfenRDaDZCQko3aVFsQlhyejk4ckdEV1IyR2RIaHczdjVmTDQwbmtyZmtwYXAzWDg2ZldINC1aT3Job0E5NVVwZW1zN3VZNGJHOWFPRkpBZVlIMmlYZzFvLVlQeFNYNHFMaUNuOHVjaDROejlzWTBfTGxxcVZBSVBVc1ljZlE?oc=5",
+   "norm": "us china extend trade truce by six months as trump seeks to avoid fresh tariff war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Reduced trade tensions support global commodity demand.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "US, China extend trade truce by six months as Trump seeks to avoid fresh tariff war - The Times of India",
+   "topic": "US China trade",
+   "ts": "2026-12-23T22:58:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ebe28279f018b1ee",
+   "impact": 5,
+   "line": "Global crude oil prices fell sharply, with WTI settling at USD 81.29 and Brent at USD 88.45 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHpVM1F4bVRhWGt5azlPQXJjWDJiUjZ6cjVscVFVamNaZUtiZF9oT0JKOHlpaXFBN2plcFZPTUpQUkprR3hYLXFuUGh3d0twM1RiZkpRYkJaNmlaWkJETWlpV3pUM3BjSmxrS25vVXlrNmtaYU5zbnVtaHVlYWZpRjFsbDZlbGg2ZmJ0c2ZFejBLemplNnEwRw?oc=5",
+   "norm": "crude wrap wti g7 settle usd 3 05 lower at 81 29 bbl brent h7 settles 2 89 lower at 88 45 bbl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices reduce the revenue realization for upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "CRUDE WRAP: WTI (G7) SETTLE USD 3.05 LOWER AT 81.29/BBL; BRENT (H7) SETTLES 2.89 LOWER AT 88.45/BBL - Newsquawk",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-23T19:52:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11536,14 +11556,6 @@
   }
  ],
  "seen": [
-  "a22d15e42e2f42d4",
-  "bceccf1598496df0",
-  "ce8a6de69c2ef591",
-  "21a30f5bedc88d92",
-  "fe6fd2c296f78a2a",
-  "426969e39a90ff85",
-  "ee6620640dd31fc8",
-  "2a544e20dcc074f0",
   "9861b3faf713e2cd",
   "948722693745bcfc",
   "0a2923dc5502f2c0",
@@ -15535,6 +15547,14 @@
   "b414b4052b2fbec1",
   "fb1c887c342a62c5",
   "c4aba0b5567e15e2",
-  "b6187b8173589816"
+  "b6187b8173589816",
+  "6c13301d0dc3cd2b",
+  "6895f156026a4c08",
+  "804b737e481be5b4",
+  "7b8be37f57e69df2",
+  "eaf976e828df0767",
+  "bdebea8ca0d21b8c",
+  "9cfe0512a0fd43c5",
+  "ebe28279f018b1ee"
  ]
 }
