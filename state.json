@@ -65,32 +65,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "4311fb84c09f81a9",
-   "impact": 5,
-   "line": "Global crude oil prices have eased.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1haNWwycjJKTVFxLUV5OTRRRjVLQk54NVJjbDNJMWFzaDliY0xGNkZYWVgydWdGTXBxQ082a0xvMEkycDhPcVEtcnNtQm9PZGpnemxNUzFMZVhRRkgzdkVjZVVMMTVKNlZ3ZTRnaUJOeTdfY2gtc28wYi1ucklRTDdPVGhNRHZta0RVQmROSXFxNWxJMDQtdA?oc=5",
-   "norm": "crude oil prices ease globally 21 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global crude oil prices have eased.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Ease Globally, 21 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T07:48:56+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "7825e8dcf67d3a7d",
    "impact": 5,
    "line": "Crude oil prices went up because of rising tensions in the Middle East.",
@@ -10471,6 +10445,32 @@
    "ts": "2026-12-23T15:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9e0e070a9f9526c6",
+   "impact": 3,
+   "line": "American crude oil supplies recorded an increase over the week.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+   "norm": "u s crude oil supplies post weekly increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude supplies can put downward pressure on global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "WSJ"
+   ],
+   "title": "U.S. Crude Oil Supplies Post Weekly Increase - WSJ",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T16:18:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10513,6 +10513,7 @@
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
+  "f7b79b26aaf68a86": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "fde9bd472fc146fb": 1,
@@ -11305,10 +11306,6 @@
   }
  ],
  "seen": [
-  "5681d7f844f36ead",
-  "0a3c6ecbac26e2c9",
-  "28dad97b7b19b984",
-  "48205f64795267c2",
   "42b2c86d67d9a420",
   "c5ae765d0dcbb429",
   "bd9a13189f20f40d",
@@ -15304,6 +15301,10 @@
   "d0ec28f54c406e94",
   "d7509b9f1449b8ac",
   "18426b601e7a6971",
-  "932e506c3f01f047"
+  "932e506c3f01f047",
+  "d9ec7eea2cb84a22",
+  "44aaf0330c45898c",
+  "3a9e2390f1e50fe2",
+  "9e0e070a9f9526c6"
  ]
 }
