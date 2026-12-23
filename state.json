@@ -129,97 +129,19 @@
    "ts": "2026-12-23T17:45:54.986824+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices reduce import costs for India, which helps the economy and boosts investor confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS19VUENPM2lrcmE5Z2JYX20xZ2NTS0xNcV9WRmgtdHlvbDBkMmFpMnB5VHdQWVNvMl8xLVFuTGNmdjBmVmN3TUNrZF9pVnBxTnAzX0E2azUwaTR1NWdlLW02clZVYXlBQ2dTZ2MtWlhkUWUzamd6ZEhWbG1BbXR5WDNHd19HNWswTU1lc2NzV2lEZGVMVGRRc0p1ZUMxQXMtN0dOY3JDcTVHTVNaVDBITQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices face upside targets as Trump shelves a strike on Iran.",
+   "ts": "2026-12-23T18:01:29.181745+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices directly increase input costs for companies and stoke inflation. For India, a net importer of oil, rising crude prices can put pressure on the country's trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "621d57696618ea38",
-   "impact": 6,
-   "line": "Brent crude oil stays near $95 as mine strikes in Hormuz balance out worries of oversupply.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkRuV3ZjckZDZWxhbmw2TFRFOTFhajh1MkRhYnltaEpnV212MmQ3dG96eFF4Umpka2tXYzlSQkJVdXM5TWhfMU1vN1VWX0RMeF9ocmFZdjN4RXJtRnE0Mko0NnZzNjZSc0ttX19mWWF5dFdjRDBLakZqZTdOSWg1cTlsT1kwYlBMb1RyOGpJU0RZQWVKREJ1a3ZtNHBaOHdKcjBibE44bmUydzRyelNYWml3?oc=5",
-   "norm": "brent crude oil holds near 95 as hormuz mine strikes offset glut worries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "High oil prices affect refining margins and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries - APAC Media",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:36:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "5306c2d86f404b3d",
-   "impact": 7,
-   "line": "The Reserve Bank of India's rate hikes in 2026 are increasing household financial pressure and making loans more expensive.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQekRJbmxja1VzZDBraFh6RGRRYU5XdXRHaU9pWXptSzhWNUNpcUQtWUFmS3gyVjNhYTR0WmdVODA0NENnRlRyTnZYTFVnaXJ0M3hTX1BpOEk0Z1pZaUJabW1yQXRQa1F4TWRqZWVlMFRDMG1vcnlwZHNZSVZkZ2h5Y1BnYy1OV1Nzc3ZZVHY0d1dsOVZoYW1PRXY0Z0VfRzVqQXUxWVZPRkRxbVRueU9LUTZvTEhHU3dIQUFERTBZYjFvTGZTemhKb1Q2RGXSAdIBQVVfeXFMUG9YZ2FJSmlidkJ3WmstdGtoRFRwblZrM1RaZHBpY3hER0pqdmlWZ2w5c0FkTHV1VWlJU2FtS3VOZmR4bTdQYXVLeG9jRzBxN2xsVGlBUC1Sd21Qb01Iek0xeEFvODFJckVuVGx0Q290QmhCbm0zUklsSVp5RFRxaUZUeUVNalpyZUJJS3NnMERzdk1LMWh2SXFJa1ZSbFNNTHZsWng3eTdqU0hqRmx6Y1RiQWdpcWo4dnpVb1QxV05yeVMteFY1SC1vY3dkc0lmc0tR?oc=5",
-   "norm": "rbi s 2026 rate hikes reshape household finances how inflation costlier emis hit your wallet",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can improve lending margins but may slow down credit growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier home loans reduce consumer demand for buying new houses and properties.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "RBI’s 2026 Rate Hikes Reshape Household Finances, How Inflation & Costlier EMIs Hit Your Wallet - Free Press Journal",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T09:29:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "26dfb812f3720409",
-   "impact": 5,
-   "line": "The US Federal Reserve has signaled more interest rate hikes for the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
-   "norm": "federal reserve signals more 2027 interest rate hikes as trump criticizes hawkish monetary policy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global bond yields and capital outflows can tighten liquidity for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Tighter global financial conditions typically weigh heavily on property and real estate sentiment.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Crowdfund Insider"
-   ],
-   "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
-   "topic": "US Federal Reserve rates",
-   "ts": "2026-12-21T09:49:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10547,6 +10469,84 @@
    "ts": "2026-12-23T15:20:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "eb5e0b4161d2b9ab",
+   "impact": 5,
+   "line": "Oil prices face upside targets as Trump shelves a strike on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS19VUENPM2lrcmE5Z2JYX20xZ2NTS0xNcV9WRmgtdHlvbDBkMmFpMnB5VHdQWVNvMl8xLVFuTGNmdjBmVmN3TUNrZF9pVnBxTnAzX0E2azUwaTR1NWdlLW02clZVYXlBQ2dTZ2MtWlhkUWUzamd6ZEhWbG1BbXR5WDNHd19HNWswTU1lc2NzV2lEZGVMVGRRc0p1ZUMxQXMtN0dOY3JDcTVHTVNaVDBITQ?oc=5",
+   "norm": "oil price forecast wti 81 42 85 16 and brent 90 92 94 90 upside targets as trump shelves iran strike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil price targets benefit energy producers and oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($81.42) $85.16 and Brent ($90.92) $94.90 Upside Targets as Trump Shelves Iran Strike - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T17:51:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "e71be71e157baa2e",
+   "impact": 3,
+   "line": "Russia launched a massive attack on Ukraine just before a planned Christmas ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ2dqSy0tV3VhQlozWGFTeVRMZHBrX3dxY0FIbjJUZFdPUUUtcW9NVzZ6TXlwaS1QYlRKRzl0dHMwNUxBb3c3SEdjYUl0X3M1cEt2QVhkTHNBYjZrRS1KWUdORnB3dVpzUThyV1lQYU1NU3ZmSS1aVkhWajdLTWZRMVhjaUdPUmhrLTB4cllheUxFNHRTN0hfSl9XN0kyN1h2dFV6ZmU2Y3BQazg5NGVNaGxLYm5oNmJTMFFJMVhUZzczZ1lqMzNpR2d3LVBiTlN2QVBDdHM2cURySmk3QTViNlNselFZUVY3TjJaNWljN1NKZVY5UnUtVUVtNNIB-wFBVV95cUxPZ2dqSy0tV3VhQlozWGFTeVRMZHBrX3dxY0FIbjJUZFdPUUUtcW9NVzZ6TXlwaS1QYlRKRzl0dHMwNUxBb3c3SEdjYUl0X3M1cEt2QVhkTHNBYjZrRS1KWUdORnB3dVpzUThyV1lQYU1NU3ZmSS1aVkhWajdLTWZRMVhjaUdPUmhrLTB4cllheUxFNHRTN0hfSl9XN0kyN1h2dFV6ZmU2Y3BQazg5NGVNaGxLYm5oNmJTMFFJMVhUZzczZ1lqMzNpR2d3LVBiTlN2QVBDdHM2cURySmk3QTViNlNselFZUVY3TjJaNWljN1NKZVY5UnUtVUVtNA?oc=5",
+   "norm": "russia unleashes massive attack on ukraine hours before christmas ceasefire zelenskyy condemns strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Geopolitical tensions in key regions can push up oil and energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Russia unleashes massive attack on Ukraine hours before Christmas ceasefire; Zelenskyy condemns strikes - The Tribune",
+   "topic": "Russia Ukraine war",
+   "ts": "2026-12-23T17:37:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8882765e04f4aab1",
+   "impact": 3,
+   "line": "European stock markets rose ahead of Christmas, while crude oil prices fell back.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1g5ZllZTDVTcVRaYVpqTkFscEtWV2pKR0JRQk16M3lCR0owc2doNlgtZXNYYTdWWFRUQ1FyaWdwSVhLem51a0NmVEp3T2oyMXVHTEZzQUhob1dXR3NsWVlPVFU5MUlqOVFabllCbWliQy0zbFdkN21TcFVWQkJob3U2VjZlZUtjbDd5X3pwMFdTR1Yxa2N2YmJ6Wk9fbEJGU2E3WlEzYkJINEJQU0d1UUk5MA?oc=5",
+   "norm": "european stocks rally ahead of christmas crude oil gives back yesterday s gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices gave back previous gains.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains - investingLive",
+   "topic": "global market update",
+   "ts": "2026-12-23T17:54:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10554,7 +10554,7 @@
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T15:01:30.100161+00:00",
- "last_risk_check": "2026-12-23T17:01:29.061447+00:00",
+ "last_risk_check": "2026-12-23T18:01:29.181745+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10563,7 +10563,6 @@
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
-  "445ea32547d80291": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
@@ -10587,7 +10586,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e71be71e157baa2e": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11383,19 +11381,13 @@
   {
    "score": 47,
    "ts": "2026-12-23T17:01:29.061447+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-23T18:01:29.181745+00:00"
   }
  ],
  "seen": [
-  "506030a2d39cd6e4",
-  "602b7708a9168bac",
-  "b20443e00c6b3323",
-  "b1a1ba86e01d7ae4",
-  "5455b92f8bffb225",
-  "9b010d47a45a8be7",
-  "2b92e33102d881f5",
-  "3071b1ca07734e83",
-  "c3317beb12848350",
-  "41ed650a9b537be7",
   "27100344f068d844",
   "8e326158816eaaff",
   "4e95721cdbceea44",
@@ -15385,6 +15377,16 @@
   "53fc3add92e17ac5",
   "64aa74361ea79709",
   "494271f60e13edd5",
-  "e9ace0873b0e4bcb"
+  "e9ace0873b0e4bcb",
+  "e4719a1b6e5e6a8e",
+  "4ec7030ae2d0c07a",
+  "eb4869e1f8f91bf6",
+  "a736746d91ffd362",
+  "eb5e0b4161d2b9ab",
+  "e71be71e157baa2e",
+  "445ea32547d80291",
+  "57f8883082b1b5b5",
+  "8882765e04f4aab1",
+  "975b02358b7cac59"
  ]
 }
