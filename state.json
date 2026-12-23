@@ -389,35 +389,19 @@
    "ts": "2026-12-23T00:01:30.077979+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase inflation and affect the cost of doing business globally and in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk14TVhfQ09DUDJHemwtQWN4aVEwS0FVd2lEWS1QNXRoMU5rT0RtdDF0aTdtbHUyYXljdWZyY3NqeEcwZEx6ZXBkTWtZUk5vNVdzWHVJU0xzSGk1YmdCQ29yMnBlQUJOX0hWVnNhcDg4UHMxTURXbGlOU1d5RFp1T1RRRHhCOVFYNVZaTHI3VndlRHNJY2FOMFVuUHhCTC1JQ3ZwWDRLZUg0eE9mcTdNMjBOdThmWnA4SThRS9IBwgFBVV95cUxPY0c5MUR6Tm5zWjdUWlNrQXpKSG5kZ2FlNFd1elU0Y09sbjdmWXhEVHE3NkxoalRBMGdwcktjSFlEUElkY19OVWFGQnlzcWtuRE1sak1zQlBKX2JqdmJFdEN3aDhZZ1lVbDQweDFWQXc1R3ZJMnNLTTlMOFh1Nzl6TUxCTzdhcEdvYkVCVGY3QWkwbWs5LV9hcU5EQTNjZjQyaWdxalRkOFFsS0YzRTl1Nk1Ob042eEo5eGNRYmpqRkhuQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Market regulator Sebi has made it easier for foreign investors and changed rules for small company listings.",
+   "ts": "2026-12-23T00:31:11.783240+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in investment rules directly affect how easily overseas funds enter India and how smaller companies raise capital."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "48205f64795267c2",
-   "impact": 5,
-   "line": "Upcoming reports on oil prices, foreign investor trades, US economic growth, and inflation are expected to guide the markets this week.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRldNcFdEcGxzQXRMQjd3TjhzQ2t2Rl8tSTRfR0k3V3JKZ0g4OXFueW9vekJlTmpKM1ZBUW1sYllmNGVyU3pIejhZTkhFV2lmSW1kajhFcnhuVDgyaE5fUnJtNlVBSi13aTBQY1FmZTlhM28zWDBkT1NWdlNTaGZERF8yUnludnd6LUdzd1dzd3FaNFZEaWVsVThSUC1LUzViSE0yNkN1TmhmTDh0V3I5bllhWkg1cE5lb1ZYSUNOTGI0SnZfcmxDUGtvcl82Rm12TVJWSk1TNnQ5ZnNHdnlHUFI5MzjSAeoBQVVfeXFMTmFhYm15c3ExeE8wbWlud1FfREZTMHVQdFV3UTgxOWhXT3RMZEJhMkoyU0treUlDVXNyQ1ZWcnFNQ1ltYk1TX1pnSTBTb2JucFdsN3FOT3lSdzR2SGxGd2dSZVJTWmo5QVdSckZ1dERGY2lVNGxaSFVzX0ZnY3RDVDFzR0RiWmlxTzhIaWhWQXNNZnpPdDd0NkpSNGZOSEZCZWp2andiTEE4UmRnU0d5U2NBT1JSUWdJQzE0ZVVUbDlhUnNWRDlCUXFrSEFlVUw0RnBQSHY2TGdQTTNSd05WamJ4d0tDWmE2MU5B?oc=5",
-   "norm": "oil fii trading us gdp inflation data likely to drive market this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy sector companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week - Business Standard",
-   "topic": "market driving factors",
-   "ts": "2026-12-20T09:06:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9270,7 +9254,8 @@
    "sectors": [],
    "sentiment": 1,
    "sources": [
-    "ChiniMandi"
+    "ChiniMandi",
+    "Magzter"
    ],
    "title": "India-US trade deal to expand market access, but tariff differentials may influence export competitiveness: GTRI - ChiniMandi",
    "topic": "India US trade",
@@ -10847,6 +10832,26 @@
    "ts": "2026-12-22T23:56:42+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "77fbb7103f6c4706",
+   "impact": 5,
+   "line": "Market regulator Sebi has made it easier for foreign investors and changed rules for small company listings.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk14TVhfQ09DUDJHemwtQWN4aVEwS0FVd2lEWS1QNXRoMU5rT0RtdDF0aTdtbHUyYXljdWZyY3NqeEcwZEx6ZXBkTWtZUk5vNVdzWHVJU0xzSGk1YmdCQ29yMnBlQUJOX0hWVnNhcDg4UHMxTURXbGlOU1d5RFp1T1RRRHhCOVFYNVZaTHI3VndlRHNJY2FOMFVuUHhCTC1JQ3ZwWDRLZUg0eE9mcTdNMjBOdThmWnA4SThRS9IBwgFBVV95cUxPY0c5MUR6Tm5zWjdUWlNrQXpKSG5kZ2FlNFd1elU0Y09sbjdmWXhEVHE3NkxoalRBMGdwcktjSFlEUElkY19OVWFGQnlzcWtuRE1sak1zQlBKX2JqdmJFdEN3aDhZZ1lVbDQweDFWQXc1R3ZJMnNLTTlMOFh1Nzl6TUxCTzdhcEdvYkVCVGY3QWkwbWs5LV9hcU5EQTNjZjQyaWdxalRkOFFsS0YzRTl1Nk1Ob042eEo5eGNRYmpqRkhuQQ?oc=5",
+   "norm": "sebi eases fpi norms revamps sme listing rules",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Sebi eases FPI norms, revamps SME listing rules - The Economic Times",
+   "topic": "Sebi norms revamp",
+   "ts": "2026-12-23T00:21:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10854,7 +10859,7 @@
  "initialized": true,
  "last_brief": "2026-12-22",
  "last_digest": "2026-12-22T15:01:38.946724+00:00",
- "last_risk_check": "2026-12-22T17:45:50.850787+00:00",
+ "last_risk_check": "2026-12-23T00:31:11.783240+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11601,14 +11606,13 @@
   {
    "score": 57,
    "ts": "2026-12-22T17:45:50.850787+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-23T00:31:11.783240+00:00"
   }
  ],
  "seen": [
-  "dcfa9ee2107afb06",
-  "e7ce48cc2c7a44b8",
-  "a777158f30c712ea",
-  "f6f4dd6918cb94e6",
-  "af6da7f343006189",
   "b91d37df75b28353",
   "7296cd932662d0a7",
   "c4974a9adc09b840",
@@ -15603,6 +15607,11 @@
   "fb07c5c98f219e38",
   "ad5ca0c98ba79a4f",
   "6b42a73c3240e6f8",
-  "d196a15a1fee0da7"
+  "d196a15a1fee0da7",
+  "d6bbff62143cad03",
+  "32482806e3f9273a",
+  "19323c3c6c3ed1b3",
+  "77fbb7103f6c4706",
+  "41989a5fea71809d"
  ]
 }
