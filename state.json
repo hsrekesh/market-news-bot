@@ -74,32 +74,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "c972ad004a0ac7c1",
-   "impact": 3,
-   "line": "Stock market indicators point to a positive start for Indian indices.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMlVOWFBpS2h3QzBIazdKTzdSLUhoZm5ReVB3Z01kSUNnYmlTUE9CMm9RSnRwTjYzRjVYdUpLRi05R2Q4ZnZ1YzZldl9TWlNjdjk5Tkh5d1MzTXdoNUpGZUxVaVRrcEVCak1vMzVYZXN5RlBRYWNfSDZfOXZMQWRNcDJ2UFlwbVRUQVRxLUFwZ0xtUngtM1pncVIyV3pEbVdJTHVUMjZ3bElKRE90bWUtVlVPOUN4Z3g4WUcySkR6My11TnhCMFVfbm5wNnZpc0N5eGVnODZ5SmdKQVdET1lFWmt1SEYtWGNpaG52QU16anFzLUl00gH6AUFVX3lxTE9nZWhYVUdxVmJJUGI3WHJUdkg2M2lOMjNVU1BZZzRoZXVuU25YMnV2N05qSks2N1BpbXoyRmQyV0xzbGthTk9BMU5wTzVUNjVvSklscDZEbm9fdE8yZmxRSkZuZE1PODI3a2RxWVZ2eDh1WVp2SGs2MTRXTzUtdDBQRUVPa3UyM25JMDJ3S0dRWWp5Ukk1WHBsVG1HX2NKbXBXbml2dmZwcXVqNU1SZkZOaUJQNUtNUkFoM20xTHJXREZoaTZsOXdyM2JTV3FuV2NXT2w3VnlRbDZhQjRLdUdONjFGWHc5N2NrcVV5QnpaSkJHd2QzQjEwcWc?oc=5",
-   "norm": "gift nifty rises signals mildly positive start for sensex nifty asian markets gain brent above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude is trading above $90.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty rises, signals mildly positive start for Sensex, Nifty; Asian markets gain, Brent above $90 - Moneycontrol.com",
-   "topic": "Market opening trends",
-   "ts": "2026-12-21T02:10:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "b4b49abfd55efcb2",
    "impact": 6,
@@ -10519,6 +10493,32 @@
    "ts": "2026-12-23T04:29:03+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "67f59d7db356d886",
+   "impact": 3,
+   "line": "Brent crude oil prices fell back at $91.61 after a surprise increase in American oil stockpiles.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObjNsbnJYdWhmLTMzOEthMkpyMDg3eTBjdENRT2NmVlQxSHhfSDhTVTRqeGZ4XzU5bzRHRHE3MFpoX2MzV0FiMHRqSGlvTlRZZ21FbkZyVFE3YVdnZkdlVl9uVldJNHJodU52MmVXdVBNcG5KbFNqVGxKWFFwSldqQ2FRODFBNlpsRGktWXEwdWdwU2pEN01GVnpvSEpsaHl2djdhZVNwc0ZlVnNMVDRIcWdqb0pDRmZRTUJPT0lHQVgzUG5WQnF3VDMwYVdoZw?oc=5",
+   "norm": "natural gas and oil forecast brent turns back at 91 61 as api shows surprise build",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude prices and surprise supply builds impact energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: Brent Turns Back at $91.61 as API Shows Surprise Build - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T06:55:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10539,10 +10539,10 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "59da9ac0249db673": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "67f59d7db356d886": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
@@ -11310,19 +11310,6 @@
   }
  ],
  "seen": [
-  "81e37b3d5ba64fa8",
-  "1d97535e6e562dd9",
-  "44eefcc2f85080bd",
-  "09319f14bbda4860",
-  "a210d74a40c1c77d",
-  "341df2a21d1fa21e",
-  "c53fe285a860a54a",
-  "1a475028bba73b17",
-  "7e368c486b122c12",
-  "a9de7d0164e6fa84",
-  "6e31fa6486e1545c",
-  "29577d3ccdfb9a3c",
-  "6bc067f5810fdfcc",
   "41da22c99e09065d",
   "ae45d35a75b7e72f",
   "685a8f7bfda7df4f",
@@ -15309,6 +15296,19 @@
   "13c0c56be9bda708",
   "5a976e265d81ba6a",
   "f24693c237d0367f",
-  "ff7ee179266a802b"
+  "ff7ee179266a802b",
+  "d01b7ebd50736da4",
+  "2efd96a02cd12693",
+  "a01083ef980c3a97",
+  "358f8dec906af77d",
+  "1188f448f15c6041",
+  "6cbf8c5d6374e6ed",
+  "e09a297cd142451b",
+  "23c2dc81581f9325",
+  "4c854aa5decfb21a",
+  "e1cc7b42f19f15ba",
+  "17ce15f423aac07a",
+  "1398df549cc1ea70",
+  "67f59d7db356d886"
  ]
 }
