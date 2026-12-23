@@ -249,97 +249,29 @@
    "ts": "2026-12-23T20:45:52.724750+00:00",
    "verdict": "negative",
    "why": "Markets care because rejected government loan bids signal friction in short-term borrowing and tight cash conditions, which can push up overall interest rates in the economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5MYXJKZENab1VHWkFvVHM4R0dnLUt6Qk5fSjJOQmd4Qk5nQ1pxcW5IaEh0TkJRc2d0TkVnWDhlWWZMX3E3QmoxbmlQYXlzclUyVTZMZjI3VC1mNWxhTzVyLTNOTHpLa2tZZjRqbkZjX0ZVY0tKREFmd2ZFN0ViMm85YjJmdzIyN1ZPWE0xOW5wYUx1ZVlrdHZRVQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Brent crude oil prices rose to $90.65 after oil tankers were attacked near Iraq.",
+   "ts": "2026-12-23T21:01:32.292126+00:00",
+   "verdict": "negative",
+   "why": "Higher global crude prices increase import bills for India, threatening inflation and putting pressure on the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZU55aXZmQWl4R3hFREo4T3FiUE4yQWJCQ3ZGZEFSVmRqTlAtcFN0NmljQ0p0SUhoalhfeF83LUtyMDF3TlQ1WDNFSTlJd0RjUFRJdV9qS1hZVE5oV0pUSlNINHQxZUpjdWlwc0V4Q3JKa2R3MW55cEdzTF9QamoyYmVFMmUwUzc5Q1k1cWxpNFRNbEhfa09nTkpvWFdFVDBNSTh4ZURrVEZfVWM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Quantum Commodity Intelligence)",
+   "title": "Global oil prices dropped after Trump downplayed hostilities.",
+   "ts": "2026-12-23T21:01:32.292126+00:00",
+   "verdict": "positive",
+   "why": "Lower crude oil prices reduce import costs for a major importing nation like India, helping keep inflation under control."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0bf5cc4d6e31c4ea",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell due to changes in crude oil prices and selling of public sector bank shares.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTA5UmJtVURYNzJ5US1BbV9pQWs0LXdVUXF6UkFFaGtnWUFuVEVUaFgxamVHaWU5d2FlM0JqRTFTVnBxLVJZVjRwQ1hqZlRuT0VPRE9pdW52YmNLcmZWdDg0WmJWYjQxdWwxY0I5d1BXUDhGN2F6OHB6dzB6TjIwdXlqUkJGUnFza0FJR2VFakROaVhTdkY2R1R5QXU2aUJKdFo2N3NsT0tQT2RWT0JtcUU0bWp6eHRrdGd1encwRW1UTk1EMERScHFsbzM4M21OQVhrbU1zNmtZa1XSAeIBQVVfeXFMUG5mNmtKbk1uXzFFTXRnNUV4dkh5ck1OSEdvVTZQR19Xbk1DMVV0U2IwR3RQMFRfUDRmY1Q1bzB6ekFXbHI0VHZyR3dBbmtibGhFdnFnV19Za1EtVHZhTmFYV2Q3dldUV3IydDVaNEY5MXpHTjVwTnRuQjBGal9JTmI5cF9pNVQ4amNGZkxSZklwU09fWUl3Y2drQy1XMzNhTG9kWVdxVVU1dTZXejl1YlBYbVJ4WGRwcmZNbmFKOTYyMDgweVplcXYwQURqNGN1SXZPdUM1Y2VUZGdCUWNfUDJBQQ?oc=5",
-   "norm": "sensex falls 377 points nifty declines 166 points amid crude oil prices psu bank sell off",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Experienced a sell-off as mentioned in the report.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Affected by crude oil price movements.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Hindu"
-   ],
-   "title": "Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu",
-   "topic": "Stock market fall",
-   "ts": "2026-12-21T11:43:23+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f385ce4714d2de5e",
-   "impact": 5,
-   "line": "The Reserve Bank of India has issued new directions for secondary market transactions in government securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-   "norm": "rbi issues reserve bank of india secondary market transactions in government securities directions 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New rules for government securities trading directly affect bank treasury operations.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-   "topic": "Government Securities Rules",
-   "ts": "2026-12-21T12:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "6778fe4da15671f4",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell due to concerns regarding crude oil and cybersecurity.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVdZY214Q3RxMzdhcVhaVk5QbzFIc2phaWdpcF9Nd0pUUWJLOXRPVUc0b3huSTd1aVlsRi16MVAtSjdob3pjOFRoeGE0VTh1MkdGdEtoU0Z6aDNCQ3pTVFBWalU5cFNQTWtaaEt4WHZsakFLY1ZlQ1BmQkJpT25HaXlpT19HejdKUkVQc01fUGpsY1hiQW1xUEppbVM1QXphTmVSM3ZTR1dici1ydjEzVWV1eWdMNGNqSW41dDhOU3g1Y25xTmNMbNIBzgFBVV95cUxQeHdIZnNnd244TWVQRE1hdzRiOTNGVVBIQ1ZUeDcwdmRjMUtEWW5ZNXYzTTZQektNR3MtLWRuTUVIVHJjUFBSbTVOOXJoR0lkc0wyUk5CdmFhN29rODNkYno2bExaWWpmZzR0YzJ1VlRqaUplQlg1bWJUTmVJQlhoV0pJZ1BMek8tYlNEQUJUUmJ5ZGh1VVgtUHNwYS1CdzVyTEVZUklvT1hGNjVoV096MkNaakF0QTF5QVJIZlp3TEh0bjd5R2R3LWxrSi1WZw?oc=5",
-   "norm": "sensex falls 377 points nifty slips 166 amid crude oil cybersecurity concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil concerns",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Cybersecurity concerns",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns - Telegraph India",
-   "topic": "market fall",
-   "ts": "2026-12-21T11:59:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10621,6 +10553,89 @@
    "ts": "2026-12-23T15:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "122c26923c0d0e63",
+   "impact": 3,
+   "line": "US crude oil and fuel inventories rose according to a report.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUFneEk4NHFuUGo1Wkt0VGJ4MHh5ellpY0txM2pZTDZ4XzRBYkZSZHpMMUhiYjlIaHlOWUFabkwwazVXOC1BWXdfWU16eGQzeGxLMkVQam45WHlHaVotdnlsZ0kwN2R6OFRUai1SSFNxQmdXR3VjX2lEdGQwbjBxX3lSODdoeEZiUmhiXzZ2M29ROU5rd3JrRldCSTY?oc=5",
+   "norm": "u s crude oil gasoline and distillate inventories rise eia reports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in US oil inventories can influence global crude prices and oil company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Oil & Gas 360"
+   ],
+   "title": "U.S. crude oil, gasoline and distillate inventories rise, EIA reports - Oil & Gas 360",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T20:45:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "00bb1581224f5099",
+   "impact": 7,
+   "line": "Brent crude oil prices rose to $90.65 after oil tankers were attacked near Iraq.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5MYXJKZENab1VHWkFvVHM4R0dnLUt6Qk5fSjJOQmd4Qk5nQ1pxcW5IaEh0TkJRc2d0TkVnWDhlWWZMX3E3QmoxbmlQYXlzclUyVTZMZjI3VC1mNWxhTzVyLTNOTHpLa2tZZjRqbkZjX0ZVY0tKREFmd2ZFN0ViMm85YjJmdzIyN1ZPWE0xOW5wYUx1ZVlrdHZRVQ?oc=5",
+   "norm": "brent crude price 90 65 close as tankers are hit off iraq",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T20:43:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f931fc8851a00d58",
+   "impact": 5,
+   "line": "Global oil prices dropped after Trump downplayed hostilities.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZU55aXZmQWl4R3hFREo4T3FiUE4yQWJCQ3ZGZEFSVmRqTlAtcFN0NmljQ0p0SUhoalhfeF83LUtyMDF3TlQ1WDNFSTlJd0RjUFRJdV9qS1hZVE5oV0pUSlNINHQxZUpjdWlwc0V4Q3JKa2R3MW55cEdzTF9QamoyYmVFMmUwUzc5Q1k1cWxpNFRNbEhfa09nTkpvWFdFVDBNSTh4ZURrVEZfVWM?oc=5",
+   "norm": "west of suez brent lsgo pull back as trump downplays hostilities",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent, LSGO pull back as Trump downplays hostilities - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T18:13:34+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10635,6 +10650,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "1da0c6d197848278": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -11459,13 +11475,6 @@
   }
  ],
  "seen": [
-  "1159655c9544ad50",
-  "2a16a1fe60973801",
-  "41794573c3865fd0",
-  "80dcf41979ae4d85",
-  "8b74fe2c0c745291",
-  "3b9084fe22299101",
-  "d2d6f611b3618d6b",
   "e8feae52a44ca163",
   "59c8fd501d072006",
   "24c5d15367f8077e",
@@ -15458,6 +15467,13 @@
   "ad1d4e9c6733702a",
   "05665c1da265e0da",
   "992e870580af6716",
-  "0cd1e218ffc61992"
+  "0cd1e218ffc61992",
+  "60476fd4089b7eb9",
+  "bd23c7b1a42d68c0",
+  "08a6265d84b8a702",
+  "122c26923c0d0e63",
+  "00bb1581224f5099",
+  "f931fc8851a00d58",
+  "67d146a7930ddcb9"
  ]
 }
