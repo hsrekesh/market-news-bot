@@ -159,139 +159,29 @@
    "ts": "2026-12-23T19:01:28.050339+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil price drops because they influence import costs and inflation. Stock plunges signal negative investor sentiment for specific companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNem1rdUZkX1NEVHZkRnFFUVVwdGlnQUlUVGxhYS0yT2xrVXVQYnlPZ1daRUw3WlFJRFNQWFROZkh5YVoyYVpwSkVURVZ2eHZKLUQ0bWZpeFNJd2hqRWZCa2xEbTZFbDdyWGpIdFdzalZKRTJCMG03Yzl5ZVl5dGFtLUpPcm9tc0duQ3FRRkZLOG5TRGYxdzgxYXlYR185Ul8zYjRUMEJoSndtNFFmblRCS1ZDS0xrQ2Q5bHVvY2lfR1lWVjZINzJiYnRGNTN6T3Y4VVNkV2d3ZzNyWjJORmJ6dnJFSTNnVXotVm1zTFZsOE9talNWNXc0UW11a0t3eDh1VEJ2SmVCaVljdzItVm93Uk1MM0dfSWRWSGJkenBB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.marketscreener.com)",
+   "title": "Crude oil prices fell by 3.8 percent, stopping a five-day price increase.",
+   "ts": "2026-12-23T19:16:06.389658+00:00",
+   "verdict": "positive",
+   "why": "Oil is a major global commodity whose price movements influence inflation and import costs for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONW93aF82dFdKWFhsbWRvekpJV3RraTd3ZzBkSnpYWVFRNHRqZngzd1Bjbno4YUdTeVdHaDNkbE5KMWlOOWxvVHBzMG96MXdWX2VWcUFGQ0hpSkxyWkdLRnhqOUVkQngzZFE3M3FCcllkai1UcF94SVBrdDJRLUhEaTJiVHlmZnhXbEVybDFKSHo0SjJSdmRhMld2Q3B5QQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "US inflation eases to 0.1 percent, and a January rate hike is likely.",
+   "ts": "2026-12-23T19:16:06.389658+00:00",
+   "verdict": "mixed",
+   "why": "Global financial markets track US inflation and interest rate decisions closely because they affect foreign money flow into emerging countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "b9ee221a3bccec55",
-   "impact": 5,
-   "line": "Senior citizens can now earn up to 8.70% interest on bank fixed deposits following an RBI rate hike.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2ZQQzVKdGk0OEJjdW1kZXBWeTJOWXM3Z0JjaEgxRy1WSUZQcmdqYzFjTmpqRkcwQkhKUTBEcDRuMHJNSDBFVGNKTUR3eW5RZ1dadHp2ZFBNNW9MYWVieG5YNzZsOGxuVS1uTG5VN0dPZ1ZweUFaWUZlM1RFSkdkUU9yakV0TFhieXRxN2llVFRvazZaX1VhQ1UzLWl2MGFMQktQbVJWU0F3S1Js?oc=5",
-   "norm": "senior citizens can earn up to 8 70 on bank fixed deposits after rbi rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher deposit rates increase funding costs for banks while attracting more savings.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "informalnewz"
-   ],
-   "title": "Senior citizens can earn up to 8.70% on bank fixed deposits after RBI rate hike - informalnewz",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T09:46:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1ea32add909902df",
-   "impact": 5,
-   "line": "Public sector bank shares fell up to 6.5 percent due to worries over delayed foreign investment limit increases.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTXA1dmZiZXdyTFBUR0RLRmlMbzU3bWVQbUMwT0JaamZsdFYxUlN3MnZjU3YyVTdBOEx1VklrMF9FMVhnemQ3OXBxc0J3bGxjdGZfUXlFWXoyTVhPeHVnM1ZJejJGa181Mm9NZ0NOUnI2dW5McEFYUFhaMzdmZWlIcmdSZlU5VFhGVFlZT1hIQm1BX1ZadzhiaXFiNGItdzJPNHM0TDI4ZWVMYlJJVGk0Wi04VkNnU3c2LU1GMHdCTkp3V1NZazVMZmFRclU0dFlpX3pRZHFjSVZjZkdtb1Y1N3k3YmxaeWd3UWdyZVY4d3B5em9oelZjM2hR0gH_AUFVX3lxTFBLbmp3d2pXa1ROaGkxUU1HOUlQVmlnTnJYZHpqVVo2Tm80Zzl4NzlRN0RpOWE2ejdWazBNay00cUlqZGhlUUs3U2stN2dGbnZJd3psejZDbXM3aTkzODJzcXhHNTdMbEFCR1p1c3Q2czVvM2VtdTVHVzdMcThpWFY4UTNCVmpGWDhzd1Q1T1dUMXRtVFliSGRTdGJ4TU9wbDJhX3VNNHdCaVY1eGRCRm1uZEU5TG9qWWNlTU5YSHdOUHQzQTVtVk5uMXdFUk9pcjNDS2F4U3pfTlNfcVJiVC1laTVwMXIwd1ljTkJOemxLNkNwNDhXWXM2SWVLdi1xSQ?oc=5",
-   "norm": "psu bank stocks crash up to 6 5 amid concerns over delay in fii limit hike sbi among top nifty losers",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Fears of a delay in foreign investment limit hikes caused a sharp fall.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Moneycontrol.com",
-    "TradingView"
-   ],
-   "title": "PSU bank stocks crash up to 6.5% amid concerns over delay in FII limit hike; SBI among top Nifty losers - Moneycontrol.com",
-   "topic": "PSU bank stocks",
-   "ts": "2026-12-21T09:29:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "51e9a2cea4928207",
-   "impact": 5,
-   "line": "Everyday retail investors invested more money in new share sales in 2026 than foreign and mutual fund investors.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZWw5dHJ1UmE1aUpWZVBkUnFTWmlDQ0xEY2NmbEd3dTUtWTZLTmx6NXQ1WDQwSmIxWmhvWlEtY3BDckFvLVlZU1VLQUgwVmctQVM2cU9wVTZqeklvUVdfUkZlUDFRY3IxejFRTDBjMWt1QmZaWnFldkozNDlfc2FiWkktdVNhN2JzTXRneDNfNFp0TWpKLWdhWW1kQUF5bUllZ1NhbDdnZmhYaDFBVDg0by13Z05uaGtDZmhHZmdNOHdrTXNzMDkxeGpMMFIteXJ2UFhqZ28tb1dFUkE?oc=5",
-   "norm": "ipo market retail investors beat fpis mutual funds in 2026 investments for first time since 2023",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Zee Business"
-   ],
-   "title": "IPO Market: Retail investors beat FPIs, mutual funds in 2026 investments for first time since 2023 - Zee Business",
-   "topic": "Retail IPO investments",
-   "ts": "2026-12-21T08:43:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0af70785625f9b96",
-   "impact": 6,
-   "line": "Crude oil prices went up because of ongoing attacks on ships and Saudi oil facilities.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVRwQ0Y5YVd6UlExczZMQWExd1N2VDN6TE4tbHFRTFpRRnllQlVnak1Ld1E2ZXRUTnd0WUJOYnkxTU9QR3pxaGgyTmRSVzJSOEs3UjFpb3hQcGYwT3RUNUdRSW9kY1A5aFFLV0ZpV0FmWmZBcE9MNjU1a1pPR0Z5Ulg0bTBTWURMdksyNXdTTHRGNW5fcnJxRG9NeEpsMFBJ?oc=5",
-   "norm": "brent rises as attacks on tankers and saudi facilities continue",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel can hurt vehicle demand and company margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Brent rises as attacks on tankers and Saudi facilities continue - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T10:04:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "da6f78a2e6539513",
-   "impact": 7,
-   "line": "OPEC oil output falls to a record low in 2026 due to the war involving Iran.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcVhQVWN5Z1lOSE5WSmNZamtZWVJXQWh6dHg2V01laXh6b0lpXzI0R0FBbG9Mb0prV0VxMUxidjFNbHFNYzZlRzE5SlFRQUcydmZVdjhiQkhzbmF2b3ZEc3prUkFxdXlFOFV5MHJVRnFVMGdGeTk1ZC1vb2ZQZzFGMGpfVUEySFBaY3pQZmJnaUdNX2tkb05QaTRXdl9FU1gzY0JLYm5aS04?oc=5",
-   "norm": "iran war leaves opec weaker as output falls to record low in 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices and supply shortages impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Marine Link"
-   ],
-   "title": "Iran war leaves OPEC weaker as output falls to record low in 2026 - Marine Link",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:29:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10214,7 +10104,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "LinkedIn"
+    "LinkedIn",
+    "CNBC TV18"
    ],
    "title": "Top Stories | RBI sounds cyber alarm, Brent tops $90, Govt pushes nuclear sector reforms - LinkedIn",
    "topic": "Crude oil and nuclear",
@@ -10575,6 +10466,118 @@
    "ts": "2026-12-23T17:16:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "174ec9bff24e1e7c",
+   "impact": 3,
+   "line": "A trading platform published trade ideas for a specific crude oil futures contract.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZDRGeUtPWGZBQVNkOE5kMnEwdFZ1UFRqaFp4aHl1Mmo5ZjM4VDRHdUc3RHNySV95MUNGLUw3djRWTlhjNU5DeC1ObXpyZ1NITTJQQ0JmaUd6UkpTTkZfYkdKY3pFRkdZc0MybVFxZUx1ZEZkOTNTa3FnRFBDR28?oc=5",
+   "norm": "mini dubai crude oil platts balmo futures mar 27 d17 trade ideas nymex dbt17h2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Relates to crude oil futures contracts.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Mini Dubai Crude Oil (Platts) BALMO Futures (Mar 27 D17) Trade Ideas — NYMEX:DBT17H2027 - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:14:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "689ca8af394f56f9",
+   "impact": 5,
+   "line": "Crude oil prices fell by 3.8 percent, stopping a five-day price increase.",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNem1rdUZkX1NEVHZkRnFFUVVwdGlnQUlUVGxhYS0yT2xrVXVQYnlPZ1daRUw3WlFJRFNQWFROZkh5YVoyYVpwSkVURVZ2eHZKLUQ0bWZpeFNJd2hqRWZCa2xEbTZFbDdyWGpIdFdzalZKRTJCMG03Yzl5ZVl5dGFtLUpPcm9tc0duQ3FRRkZLOG5TRGYxdzgxYXlYR185Ul8zYjRUMEJoSndtNFFmblRCS1ZDS0xrQ2Q5bHVvY2lfR1lWVjZINzJiYnRGNTN6T3Y4VVNkV2d3ZzNyWjJORmJ6dnJFSTNnVXotVm1zTFZsOE9talNWNXc0UW11a0t3eDh1VEJ2SmVCaVljdzItVm93Uk1MM0dfSWRWSGJkenBB?oc=5",
+   "norm": "cme wti crude oil futures fall 3 8 snapping 5 day rally",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil futures prices reflect a drop in oil valuation.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "CME : WTI Crude Oil futures fall 3.8%, snapping 5-day rally. - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T18:19:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "209bf995830b54b6",
+   "impact": 3,
+   "line": "Bitcoin traded near $47,000 as rising US inflation led people to expect higher interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcm93bUh1WkxfWmM2R1l2cm8wcU0ya2xuRF9vbzVXTHVvY05SWWZPbUNCbnZpMU9reXNybE55aEhPUFlyV0l3NUxMcVBrSm4wX2FTY2hJQnVDSzVpdnZhTDNJS1VTNUc2WVYzcGFRcE9wZTF2anpPMEZkU3d1N3l3bndhUkZjUEFyVXVjcFg3cnZ4N0VQNHhqYTZySTdxOXJYdmNFZm1kTzBkYkF4cGhSVjd2N2JZNGQ1aF9na0s0dVV6TnBtTDFPZklfY1Y?oc=5",
+   "norm": "bitcoin trades near 47k as us inflation fuels rate hike expectations",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations - TradingView",
+   "topic": "US inflation rates",
+   "ts": "2026-12-23T17:40:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "1e2d565e4f7632ed",
+   "impact": 5,
+   "line": "US inflation eases to 0.1 percent, and a January rate hike is likely.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONW93aF82dFdKWFhsbWRvekpJV3RraTd3ZzBkSnpYWVFRNHRqZngzd1Bjbno4YUdTeVdHaDNkbE5KMWlOOWxvVHBzMG96MXdWX2VWcUFGQ0hpSkxyWkdLRnhqOUVkQngzZFE3M3FCcllkai1UcF94SVBrdDJRLUhEaTJiVHlmZnhXbEVybDFKSHo0SjJSdmRhMld2Q3B5QQ?oc=5",
+   "norm": "us inflation eases to 0 1 january rate hike likely",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "US inflation eases to 0.1%, January rate hike likely - NewsBytes",
+   "topic": "US inflation rates",
+   "ts": "2026-12-23T14:33:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "76a7daf06393e985",
+   "impact": 3,
+   "line": "US inflation has slowed down, but the US central bank's next steps on interest rates remain unclear.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGY0WHR3em1xQXpLSnhBVDY4ZTc0YkVpUk5RQ0FiSkRLS0FpSnNJamNjbDhUNTJicDhmMUhnUkZGamctbHNMRmI2enJZcEZmdDNpXzhIaE1aN0NLOTlqaU81YUtYOWtFWHdjYnRKZ0MxdzFLQ01XdlU4OHRMTVBqdlhBcVZobVVpblF3YW11czZvSlNfTVFOT3N0Zk9OSndJR3lMcjRLcnRwR3l4M3c?oc=5",
+   "norm": "us inflation cools but the federal reserve s next move remains uncertain",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "US Inflation Cools, but the Federal Reserve’s Next Move Remains Uncertain - kalkine.ca",
+   "topic": "US inflation cooling",
+   "ts": "2026-12-23T14:43:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10598,7 +10601,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "689ca8af394f56f9": 2,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
@@ -11414,20 +11416,6 @@
   }
  ],
  "seen": [
-  "51741611b1de54f6",
-  "fffb41b716f4b1bf",
-  "bd7bbec4c65e921f",
-  "8d5708ae8212a99e",
-  "62174823e1c02936",
-  "8ee9a020b4c2f314",
-  "4f99441362d1f28b",
-  "368ddad9d8bf7799",
-  "d9aa7ff065dca49d",
-  "09ff886011ed0ba2",
-  "ba67ed2f25578165",
-  "57d0176e9801f6a5",
-  "0c3bb5a977d164c6",
-  "1aa6b0e27d469966",
   "6e6d62bdd57a9cbf",
   "61c07b5a1063dafc",
   "49a447c9cd46f3be",
@@ -15413,6 +15401,20 @@
   "1b9667122dbb3991",
   "24394cfddf8c265e",
   "5070c7da415a55c6",
-  "6f6d9ec0bd83aeb3"
+  "6f6d9ec0bd83aeb3",
+  "5708d09d88120ec9",
+  "7bdf5257d6d360a8",
+  "739c7f5f71e7b562",
+  "ca3929dc7e5e6c9f",
+  "cd8f9f575931ab68",
+  "45c78ffaeee8170c",
+  "ad075902348be30a",
+  "8d412c9059307df2",
+  "174ec9bff24e1e7c",
+  "642e48b590173c2c",
+  "689ca8af394f56f9",
+  "209bf995830b54b6",
+  "1e2d565e4f7632ed",
+  "76a7daf06393e985"
  ]
 }
