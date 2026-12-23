@@ -69,35 +69,19 @@
    "ts": "2026-12-23T12:46:03.608063+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in rules for share sales and foreign investors can affect how easily money flows into Indian companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMjBOOHl6QWl3ZllfUDhYbmdORVVFaDFhTW9XVEZzeExZWnNLMXpXaGc3R2pWQkZKOXNvR0l0S0JBY0RuQ2pGZTdvTE9pVU5MQUdtU09wbXJ0QmI5VjFya0lmeVU3czlfUkhCRWlocy01OW1fTjlzcm5qQUFSUk9pU0x5R3lrNU1GRkE?oc=5",
+   "sec": "Energy, Metals",
+   "src": "UNCONFIRMED - single source (Opening Bell Daily)",
+   "title": "Brent crude prices jumped while silver dropped significantly.",
+   "ts": "2026-12-23T13:15:52.250650+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because big shifts in oil and precious metals affect inflation, import bills, and company costs. This can influence overall stock market sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e64bcf92af24c2fe",
-   "impact": 7,
-   "line": "Indian stock market indices Sensex and Nifty 50 traded in the red due to high oil prices and bond yields.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV1I2SDdZR3drZ2RNT2pRVXFVQ2Fpc0VqNUYwQjd0eHYtTk1YMGVtZU5TTXFReVo4c0hfX20ySDJHSGtHSVhZT1Mtb0RfNEM1azlSU1U0alVRVnlpdWZUeGx1cHpLNDhRZmljYXFCdC1wRW5mbllsQm9lYkZEcUtja1JyTWF2bXZiN1lxQmV5OERZeGx6RmRIVXhhaGlZakNJak5DRlVCRUFyOHJXVGVHcW9kUHo2M2x0NXlYQW9qRlh6VWNScmxTN215X1FlUmlibTlGUkdBNUdVYjU4dHBqOTFzaw?oc=5",
-   "norm": "market midday 21 december 2026 sensex and nifty 50 in red as high oil prices and bond yields hurt sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High oil prices and negative market sentiment weighed down the sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Market Midday, 21 December 2026: Sensex and Nifty 50 in Red as High Oil Prices and Bond Yields Hurt Sentiment - Kotak Neo",
-   "topic": "Market Midday Fall",
-   "ts": "2026-12-21T06:55:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10003,7 +9987,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "TradingView"
+    "TradingView",
+    "marketscreener.com"
    ],
    "title": "Gold edges higher as oil prices ease; US inflation data eyed - TradingView",
    "topic": "Gold and oil prices",
@@ -10485,6 +10470,37 @@
    "ts": "2026-12-23T09:45:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "82ea7d334348a462",
+   "impact": 5,
+   "line": "Brent crude prices jumped while silver dropped significantly.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMjBOOHl6QWl3ZllfUDhYbmdORVVFaDFhTW9XVEZzeExZWnNLMXpXaGc3R2pWQkZKOXNvR0l0S0JBY0RuQ2pGZTdvTE9pVU5MQUdtU09wbXJ0QmI5VjFya0lmeVU3czlfUkhCRWlocy01OW1fTjlzcm5qQUFSUk9pU0x5R3lrNU1GRkE?oc=5",
+   "norm": "brent crude vs silver oil jumps 54 3 as silver drops 41 4",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Brent crude prices jumped significantly.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Silver prices dropped sharply.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Opening Bell Daily"
+   ],
+   "title": "Brent crude vs silver: oil jumps 54.3% as silver drops 41.4% - Opening Bell Daily",
+   "topic": "oil and silver prices",
+   "ts": "2026-12-23T12:45:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10499,7 +10515,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "23421c5f8d40ed9e": 1,
+  "23421c5f8d40ed9e": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -10511,14 +10527,12 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "763666920214fdae": 2,
   "770c509a4950b036": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
-  "ba41af525e56d692": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
@@ -11303,17 +11317,6 @@
   }
  ],
  "seen": [
-  "3b9c3dcb94130134",
-  "3dd20b9a1e490b42",
-  "c2d6e2053ef4d049",
-  "3fc9f66a44323ae5",
-  "ec1777f47719be97",
-  "bce0f4601be486b8",
-  "adbd878d052f7502",
-  "80098d3522de1d7d",
-  "85fdc4a35354af19",
-  "d9b6cdfc1c3fafe9",
-  "40cacd8ae7b9ec07",
   "a949cee6f90770e3",
   "40c61fd2a7358654",
   "bb1519115afba755",
@@ -15302,6 +15305,17 @@
   "4160053f07d0261c",
   "e196a47a07163e92",
   "9aaf4a52af5043d2",
-  "3c451ff1ac1f8481"
+  "3c451ff1ac1f8481",
+  "b568cc0e22489f02",
+  "fb8a341645967297",
+  "2cac3f1756bafe42",
+  "80d7952e82f530fa",
+  "e00cc135d15d7751",
+  "0c7a3a41975f132e",
+  "86631f431e7223c1",
+  "ba41af525e56d692",
+  "b2ba06c3a7aa309d",
+  "763666920214fdae",
+  "82ea7d334348a462"
  ]
 }
