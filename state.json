@@ -174,46 +174,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "2f91ec69b3c29c88",
-   "impact": 3,
-   "line": "Trump claims that lowering interest rates could generate twenty trillion dollars.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmOHR3bFRwWm9ZLXVfMEZOSUsyWTdqUFBfaVd2U1ZGTkpiUW9PNVZIUHlMaG50S25UOTdkVldabWRoT1E4clUyUXNpV3NJUS1mSGdVUGw0UFlKOXdsVDJxZQ?oc=5",
-   "norm": "trump claims rate cuts could generate 20 trillion dollars",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "cwibc.co.id"
-   ],
-   "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars - cwibc.co.id",
-   "topic": "US interest rate",
-   "ts": "2026-12-21T02:50:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "58e084b69dde0022",
-   "impact": 5,
-   "line": "Trump claims a three-point interest rate cut could generate twenty trillion dollars over a decade.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdVNJNzJvUDg0UV9mZVhYOUNoM19kTWs1eVl2OEVPcWZ5Qkd0dDBqN21HZlU0VjVLTlZONGxTM3llSlRXd0JfVHpBODFMSjBGMGVwbERnQlgtMVdLQmpWdFliOGp0NXRSSWNmMVR1VndwYmV0enlfTVdKbUpaeU91YjN6eVRNdk1L?oc=5",
-   "norm": "trump says three point rate cut could generate 20 trillion over decade",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "gadget.qoo10.co.id"
-   ],
-   "title": "Trump Says Three-Point Rate Cut Could Generate $20 Trillion Over Decade - gadget.qoo10.co.id",
-   "topic": "US interest rates",
-   "ts": "2026-12-21T03:01:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "2076bbdb364c1099",
    "impact": 3,
@@ -10554,7 +10514,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Telegraph India"
+    "Telegraph India",
+    "Dailyhunt"
    ],
    "title": "Sebi axe on FPI rules reopens Adani loophole, is ‘huge step backwards’, says Congress - Telegraph India",
    "topic": "SEBI FPI rules",
@@ -10601,6 +10562,52 @@
    "ts": "2026-12-23T06:39:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "29e7ba2425f5f8b8",
+   "impact": 3,
+   "line": "The Reserve Bank of India raised short-term loans through Treasury Bills, accepting only a part of the total requested amount.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
+   "norm": "91 day 182 day and 364 day t bill auction result cut off",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks invest in government bills, and partial acceptance affects their short-term deployment of funds.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+   "topic": "Government Treasury Bills",
+   "ts": "2026-12-23T08:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "8158f53eb1988a33",
+   "impact": 3,
+   "line": "Finance Minister Sitharaman counters the Opposition regarding the budget, the rupee, inflation, and state measures.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmVaeTdCcG1KV2tPNk92RGM4eDE3QVBTLTFjSHhkZ3FvNDdDNHJ0TUFGWVhvclFxeXFJc3V2Qmo2eEdjNGtmbzNGSUdUemVQVWpJeUNRM2FHalpGOThRQzVzNmoxbnNNMTkwLThZWmFzTzBMREZYelpfUzZsdzFlQXBfX2ExeXUxa3VVSzRCRWtWY0picTI4WWZVdElnWGRmUjAtSw?oc=5",
+   "norm": "sitharaman counters opposition on budget rupee inflation and state measures",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "Sitharaman counters Opposition on budget, rupee, inflation, and state measures - FlipItMoney",
+   "topic": "Government policy defense",
+   "ts": "2026-12-23T05:51:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10636,6 +10643,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "d713ef728f18e364": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11396,21 +11404,6 @@
   }
  ],
  "seen": [
-  "96d575db9180e504",
-  "27e0e3ba225bda49",
-  "6c7ba2ac1d0b433c",
-  "7987900edd55f113",
-  "8e7e3404d1be49e0",
-  "96335247ce1fff6f",
-  "73a6d894ccc809aa",
-  "9c773a6fc04d89e7",
-  "a510c7d3669b6898",
-  "1f20e2563951e5df",
-  "416d221bfaf51d10",
-  "746e02c9b41a18e2",
-  "37796cedbda00418",
-  "74eb72e3296f4b8e",
-  "95f2eb6305df086e",
   "a7c88530154f5778",
   "e9c7aa730116d6f3",
   "a10c0e46c26467f6",
@@ -15395,6 +15388,21 @@
   "021961507b7a17a4",
   "c667a9c280e6d3e8",
   "cff2b93fc84e58e6",
-  "6efe78490c75584c"
+  "6efe78490c75584c",
+  "40f8ffff7b538c7e",
+  "dd4c7a48ae3f182a",
+  "e0e8414e8794928a",
+  "5593c4ab7d570831",
+  "34c755c7f33c1a2f",
+  "93faed14efc69f13",
+  "caef3d6b71c193bb",
+  "8f9ed0a41db3d16e",
+  "65df23b0755688ca",
+  "5027682a01259939",
+  "4c1ea9d7ffc57097",
+  "29e7ba2425f5f8b8",
+  "b8e1682a2c91fec8",
+  "9469e94c1bbfafc9",
+  "8158f53eb1988a33"
  ]
 }
