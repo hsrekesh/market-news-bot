@@ -454,32 +454,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "276cab6f97b4ef7a",
-   "impact": 7,
-   "line": "The US central bank has raised interest rates for the first time since 2023.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-   "norm": "federal reserve raises interest rates for the 1st time since 2023 abc news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten financial conditions and affect capital flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "ABC News - Breaking News, Latest News and Videos"
-   ],
-   "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-20T09:21:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "2448784425b07ebb",
    "impact": 3,
@@ -10928,12 +10902,32 @@
    "ts": "2026-12-23T01:03:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c17c0f54a359063b",
+   "impact": 3,
+   "line": "The stock market faces direction on December 23 from factors like Gift Nifty, foreign investments, and gold rates.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeWdkZGhCYTJyM1hoUWxjMGRFNWF5bUNQQ3l2NjF6NGs3d1czY0dsdWxzUlpVUnhpLXlPMVBRMWVFOTBLWldmNlhVLVJ6WnNpVU5zTEhmcDZnVVptZHpFMmgxUmg3Wmd1dl9ZUUQ2dTQwdW94N1phTmhleUpjMGxVc3JQQVJ3SzZVaFo4by1WSHA4U1pVbmR3ZlJ4dUtpLTl6ajQxbDk0dWFoTUVWNjc1NmJoWFRTZWUwMlNfcDFNbVZhTWxVWVBxRFZTSEFJYnQ4cTZ2aU5kT2s5ZjEtaTB0MklDUHRrWVRDbkg3MG1n0gH2AUFVX3lxTE1QOFdHNTZ2MzAxT0ZwWC14ZmZHRkp3VmN5X2xHZ2gtWTNJa0k5cmZxZnpKM2lmSTRIN3JqZE5qYU1iOVZ2RzdKTmJuOXF6RHNvNDQ5MDQ3NkFKS0o4enh2NmpPNWlxZTlqZHRTZUVfSy1JcThVYjZRc29oazJjN1dsVE02cHlqd19DNS1oREcxOHFTck5oWHVpZVY4UmQzTGtmZEdJSHdQYURjUUJHaDhMMTJGSFdfbXZXUzdiTDJRMTM3ZC1tWXc3MHRMODF4RTBUNjI0Ums5SUZNUjlKci1wUGJtOHdRWGFXUldoZWJxeGpPbjRWUQ?oc=5",
+   "norm": "stock market today gift nifty fpi inflows to gold rates five key factors that may drive sensex nifty 50 on dec 23",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 23 - NDTV Profit",
+   "topic": "Daily Market Factors",
+   "ts": "2026-12-23T01:48:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-22",
+ "last_brief": "2026-12-23",
  "last_digest": "2026-12-22T15:01:38.946724+00:00",
  "last_risk_check": "2026-12-23T01:31:14.618087+00:00",
  "last_wrap": "2026-12-22",
@@ -10964,7 +10958,8 @@
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
-  "f8f66f2935ba8533": 1
+  "f8f66f2935ba8533": 1,
+  "fbf5dcc7eae15497": 1
  },
  "risk_history": [
   {
@@ -11690,18 +11685,13 @@
   {
    "score": 58,
    "ts": "2026-12-23T01:31:14.618087+00:00"
+  },
+  {
+   "score": 58,
+   "ts": "2026-12-23T02:01:30.328393+00:00"
   }
  ],
  "seen": [
-  "d520ff9acaf6162f",
-  "456744310bffa053",
-  "18eb1e7e037e2e98",
-  "015964c74278dc54",
-  "6ea5b2fb4466505d",
-  "281a954abe47427e",
-  "cfd302c8b68d0842",
-  "e08f9e5d33e77b70",
-  "d2d5add3ccc7b27d",
   "b4a79f577649084d",
   "b72b21ab2a8985cb",
   "061823bf89fd3a90",
@@ -15692,6 +15682,15 @@
   "57eeb76653498461",
   "1456085822978da0",
   "6fb3261e641b6729",
-  "afd92b48ec4f1f25"
+  "afd92b48ec4f1f25",
+  "929b75e976295f0e",
+  "36bd2648b70b9a3e",
+  "c268fdb1c6b508f4",
+  "13616b835bd17d28",
+  "96e21281a4b61f0f",
+  "ba4f45f9fa689f93",
+  "c0272e68d2ff87f8",
+  "36489fd0aa4ca421",
+  "c17c0f54a359063b"
  ]
 }
