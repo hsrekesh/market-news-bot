@@ -109,92 +109,19 @@
    "ts": "2026-12-23T17:01:29.061447+00:00",
    "verdict": "positive",
    "why": "Oil price drops affect import costs and inflation pressures for importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWZjVklDT1hyNFBkelE4LWs1RGJFMDQtb2psVXljTHp0cFdrZlkxMi1hUWxuN2M3aGJPT0dJeGh5MGdKekpfNmNCZ0NyME5meHZkbmh3LVdPbXFkNjN1Wm5XRndodXY4Wk1IRHEySVQ2WjJpTVNyQ19LTzZQWS1tWEVGNzRJSU1JZGV2WmxySFNiNW1BUGhHYXQ0REk1Tk9CWkdtOUF4cGMwOXNkeDB1bEgwdE0wem5pT1RESTlwZWpCTU1hY0xFMWNlQ24wTGRTeVp0V1kyeFdKVmNzNExJZ3Fn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kalkine)",
+   "title": "Tanker attacks near Basra pushed Brent crude oil prices to 93.90 US dollars.",
+   "ts": "2026-12-23T17:31:14.527473+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices increase inflation and business costs. Higher energy costs can reduce corporate profits and slow down the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2cb54add024eae3e",
-   "impact": 7,
-   "line": "Global crude oil prices crossed ninety dollars a barrel due to supply worries in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWM0czFvLXI5U0JSTGx2QWRXaFZrRlEwNjBFTjRDRUJBbzc3UmtlUko2OHhGMnpqcTI1Wm9FNlQxMk9SanZ0RzBXc25CUnNDek1wYk0wdEUwZHdfdE9QTnp4a05ONlp6THlfWDhKMURERF96WU5QRXZadG9MVkRxbA?oc=5",
-   "norm": "brent crude tops 90 per barrel amid middle east supply risks and 2027 outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Brent crude tops $90 per barrel amid Middle East supply risks and 2027 outlook - UkrMedia News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:06:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c1bc02f9dfa6b4f7",
-   "impact": 7,
-   "line": "Crude oil prices stay near ninety dollars a barrel as tanker attacks increase in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSmpIcUllMGU1MmZvbVV5TUdaMVlkUEJOT3NQNG1WSDVTUzRuTDc0TDE3Rk1NMnZscDEyeXl1MXNVLVZJUXRkTVh6TTYwb3NQaTFyQWNZSmRvWERnZUVTNF84LTVWOGRPMnNBYWRXY3lHTEU1cFhNV2FrbElZV0s4OQ?oc=5",
-   "norm": "crude oil prices hold near 90 as tanker attacks escalate in strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "Crude Oil Prices Hold Near $90 as Tanker Attacks Escalate in Strait of Hormuz - APAC Media",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:20:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1b3f36ab3d2ca8d3",
-   "impact": 8,
-   "line": "West Asia conflict has increased India's crude oil import bill by 25 billion dollars in just seven months.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeV9EYUM2M3RHUzRaVXNsU3dqQWZGQkFSSXBsdGJ2NWhERkMzSElFQ3RGcmU4ZElDTWhXNlc3dVAtYnF6NUU0YTN1MlR1dGdVWjY2X2dWOXA4YWJNUGZDczZhTjJMNmFtVjQwVVhmaXR0T2lGRVQwQ2tVNC1sSGdqa0tTamZITTMtZGJoUk8tRTJWR1F5QVpkZlRyLWpOOVpXaWxNSy1uRFJodmRIUVhvME1oZnRHZGZJSURpVGluN05KQXA5UzRWb2I1RnJGWkdjclI0MzdaaERIQmwyOVY5eHBB?oc=5",
-   "norm": "oil shock west asia conflict adds 25 bn to india s crude oil import bill in just 7 months",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher global crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and squeeze margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "Oil shock: West Asia conflict adds $25 bn to India’s crude oil import bill in just 7 months - Upstox",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:09:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10527,6 +10454,84 @@
    "ts": "2026-12-23T14:37:23+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8f37dc651e6f4758",
+   "impact": 4,
+   "line": "Banks expect oil prices to drop in 2027, but specific fuels like gasoline and jet fuel could still get costlier.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU1BPWDFfdjE2SFBVbWhKOUR5a0Q0d1FCZ0hvVllrd3RhcGl2aUNTTF9YY1ZZWUd1VU5sVHRJdG54aFRfaWV4cHZQQmF4TFc5djg4YmZkbnl2TWsxZU51ZmwzdE9lS3BYRHcxdGllRDJJZFg0Ump2NGtqNXpnRnVuOHR1YjVwRnA1TjJTQzR4TEdZeGl0S0lucWJZN3J3a0UwdzA1aDhEcFAxQm1VMkhJWGtFS1hvenUxb0Jsb2ZxQTQ?oc=5",
+   "norm": "banks expect oil prices to fall in 2027 but gasoline and jet fuel may become more expensive",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude prices expected to fall, but refined fuels like gasoline and jet fuel may rise.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Oninvest"
+   ],
+   "title": "Banks expect oil prices to fall in 2027. But gasoline and jet fuel may become more expensive - Oninvest",
+   "topic": "Oil price forecast",
+   "ts": "2026-12-23T15:33:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0d32a760997daede",
+   "impact": 6,
+   "line": "Tanker attacks near Basra pushed Brent crude oil prices to 93.90 US dollars.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWZjVklDT1hyNFBkelE4LWs1RGJFMDQtb2psVXljTHp0cFdrZlkxMi1hUWxuN2M3aGJPT0dJeGh5MGdKekpfNmNCZ0NyME5meHZkbmh3LVdPbXFkNjN1Wm5XRndodXY4Wk1IRHEySVQ2WjJpTVNyQ19LTzZQWS1tWEVGNzRJSU1JZGV2WmxySFNiNW1BUGhHYXQ0REk1Tk9CWkdtOUF4cGMwOXNkeDB1bEgwdE0wem5pT1RESTlwZWpCTU1hY0xFMWNlQ24wTGRTeVp0V1kyeFdKVmNzNExJZ3Fn?oc=5",
+   "norm": "how did tanker attacks near basra send brent crude to 93 90 usd and what could that mean for energy investors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Kalkine"
+   ],
+   "title": "How Did Tanker Attacks Near Basra Send Brent Crude to 93.90 USD and What Could That Mean for Energy Investors? - Kalkine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T13:01:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f502075607479a2b",
+   "impact": 4,
+   "line": "US crude oil reserves rose unexpectedly by 0.828 million barrels instead of falling.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnQwME15bEswQ2lwNmRCeTNPdEx3eHNUX1l1UU9CcWl2Q2ZJbnl0RHhMT0F4bDR6ZUtyTTV3RnJRWHB3RjhKUTFGZy1pS0pQNmFZVDl4LTQ0aVJTUG5qQ1JNZV9odV9WUTA0cHNRS2xwQkhrRmdFOUJ0NndqZ1hRSi1FOTNHM2RKbWdVeWFqZ2pSaDRqQ0czTG1hXzk4dWdCb2NGQw?oc=5",
+   "norm": "us eia crude oil stocks change dec 18 0 828m vs exp 0 3m prev 2 074m",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US crude inventories can put downward pressure on global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Newsquawk"
+   ],
+   "title": "US EIA Crude Oil Stocks Change (Dec/18) 0.828M vs. Exp. -0.3M (Prev. -2.074M) - Newsquawk",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10539,7 +10544,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0d32a760997daede": 3,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -10554,12 +10558,12 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
-  "7dabaabf60212811": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9e1aa1ed1652f944": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b08b453dcad0bc2b": 1,
   "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11365,14 +11369,6 @@
   }
  ],
  "seen": [
-  "39a5a503d66fa4b6",
-  "c6a3fb75be2b0339",
-  "b025a06e8f816585",
-  "aeb332cdd2fa64b8",
-  "10a29717714783ad",
-  "daa0a1d0ba86fdb4",
-  "8cec898079ce1015",
-  "8ef70397cab34fc7",
   "eb6efdd0425544bf",
   "72fba66d89481444",
   "ef819a1c68a4082e",
@@ -15364,6 +15360,14 @@
   "2505d93ea3e5eea6",
   "b2d0de58f1f6bfb6",
   "3bdb247145fd1531",
-  "bef8516f329e815a"
+  "bef8516f329e815a",
+  "cc7c987aa9cecfc8",
+  "7dabaabf60212811",
+  "99f45b06cdcc70e0",
+  "fc393ee155075a1d",
+  "4a796bb27ecd0347",
+  "8f37dc651e6f4758",
+  "0d32a760997daede",
+  "f502075607479a2b"
  ]
 }
