@@ -49,92 +49,19 @@
    "ts": "2026-12-23T15:45:52.846033+00:00",
    "verdict": "positive",
    "why": "Markets care because lower oil prices reduce energy costs for importing countries, which can ease inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0pOLUJzVXRUUkJvTU9MOFNqUlY0WFBMU05sbzBDVl9uV2pzc1VOSFZDVnFlU2ZfV1hqVnE2bGhSNWx0WFU2M1ZFclM0QnlnQm5VUlp6c2VoUE8yWmhwMmFqVkliRkFNMnJUSW5uX3Zid1lGeFRuWmtjUnByQlhEald1bnZqNnFHNkJKY3UzSVBpTTl0bW9oeEI3T3EzMkd5RVZVTnZOcE4taVpXaGZTRHV4NXhvcHpWV0E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Crude oil prices went up because of shipping security and producer exports.",
+   "ts": "2026-12-23T16:15:54.498954+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices directly affect import bills, inflation, and the cost of doing business."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "75760706996abaff",
-   "impact": 5,
-   "line": "Crude oil prices steady as worries persist over risks to oil tankers in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0VvaHlSOVotN2p5T1NYODV1cU12UzVna25fOTN6SFhuVmowUzFpSW5Ya1A5Q2hHdkxieFVBSlhiSG9CYXJRN1l3X3pXZXdxU0xlcHp2MW50b19LcEVYazBHR2VmU0ZyZ1h2ZHg2UVRZYjJvemZiTkVFV00xaElERlBKejJGQU8tVkhDd3JvRmRoRVhTTWRRd0Zn?oc=5",
-   "norm": "crude oil steadies on middle east tanker risk premium",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price steadiness impacts energy companies and refining costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingPedia"
-   ],
-   "title": "Crude Oil Steadies on Middle East Tanker Risk Premium - TradingPedia",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T08:04:31+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "811af2b433b294f3",
-   "impact": 3,
-   "line": "Precious metals dropped on MCX while crude oil and base metals went up.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVlWVGxNR1BlNXEzd1h3T21vWC1TVFY1cnRWZ0Vsd2VvN1BJR19aUVotTkRaMW1RMjJSR1hBeVMtenIyNFcydjZxb3hpWnZYU2U4aTI3SU4xT1lELUZhUlVNa3B0a0FjSG1nMFhjdmotQzBLeFBRZC1ySlYxSUV0QlNCTEVEWHo0ZFpwdw?oc=5",
-   "norm": "precious metals under pressure on mcx while crude oil and base metals maintain upward momentum",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil maintains upward momentum.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Precious metals under pressure while base metals maintain upward momentum.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Precious Metals Under Pressure on MCX, While Crude Oil and Base Metals Maintain Upward Momentum - Hindusthan Samachar English",
-   "topic": "Commodity market movement",
-   "ts": "2026-12-21T08:12:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2a4252d67ac3bc8e",
-   "impact": 7,
-   "line": "Global crude oil prices rose above $90 per barrel due to expanding attacks on fuel transport tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkZuNU9PUVFwUGxwczdfeTBRc29ocm5qNUktNFpLOEtpLS1MYXVja24zejRFeDJ0UjNGSlpVNkRwYlpKYkhVR2c3Y3lLYTZpN1NYbTRsZmZya244Z0cxZ0pXNkNFbHRtai1CWlloQ3dPcnNrZXpCcUJvZ2IxTTNWZDBtcUNIOE44Sk0xMFgyZG1qYW5ELW8tc05qNWNvbHYycTJZbU5PYW9jN3d6c1NqX0hBWWpsdV9a?oc=5",
-   "norm": "brent crude climbs above 90 as red sea and gulf tanker attacks widen",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Garowe Online"
-   ],
-   "title": "Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen - Garowe Online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T07:39:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10401,7 +10328,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Reuters"
+    "Reuters",
+    "Virginia Business"
    ],
    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
    "topic": "US interest rates",
@@ -10465,6 +10393,84 @@
    "ts": "2026-12-23T14:32:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d0ec28f54c406e94",
+   "impact": 3,
+   "line": "US crude oil inventories unexpectedly rose by a small amount.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlNXaU1zSUlqSEszM24wWFh5czQ1Nkh3QmdQRkNhRW5Hc1R6d29vRFVHUnJPbmp5WHl1V2JkQjdlWjhLWUwyajhrRTFrOEVHdzlqb1NCeHQ5OUJZWjZVVy1uejVldGtUZzV0ZXJfc3hnVGh3aFI3d0hoeThpbUdHM3V2dFIyT2JvSE9qOGxXdGhaUmtRTXdn?oc=5",
+   "norm": "u s crude oil inventories unexpectedly edge modestly higher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Slightly higher US oil inventories can influence global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:37:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "18426b601e7a6971",
+   "impact": 3,
+   "line": "Crude oil inventories rose unexpectedly, defying previous trends and forecasts.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNendMeTQwWjhkMkhPU2dKM2dXUEJHd1ZNZnY5eEgza1FLdGUwUFY4S3FWUTB6Y0Iwb3JvVm1paUczdFNleVBFQlFKNlFIalg4cDRZT01rQkNPMGJyakFPOS1KREdSelBHWDd2Mzl1SG9acjg4SlVNdUhHa1ZZTVYzOGNWUE1aQTllamFyX3JRZk1pVjR5WjFrVXMwNXdJejVTNDZhM1M4T2hyNUVlTVVCSmUzeHhfYkZFRUtWeWYwNEctRkowOGQ4?oc=5",
+   "norm": "crude oil inventories rise defying forecasts and previous trends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Unexpected changes in crude inventories can influence oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com"
+   ],
+   "title": "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends - Investing.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:32:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "932e506c3f01f047",
+   "impact": 5,
+   "line": "Crude oil prices went up because of shipping security and producer exports.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0pOLUJzVXRUUkJvTU9MOFNqUlY0WFBMU05sbzBDVl9uV2pzc1VOSFZDVnFlU2ZfV1hqVnE2bGhSNWx0WFU2M1ZFclM0QnlnQm5VUlp6c2VoUE8yWmhwMmFqVkliRkFNMnJUSW5uX3Zid1lGeFRuWmtjUnByQlhEald1bnZqNnFHNkJKY3UzSVBpTTl0bW9oeEI3T3EzMkd5RVZVTnZOcE4taVpXaGZTRHV4NXhvcHpWV0E?oc=5",
+   "norm": "crude oil extends recovery as shipping security and producer exports shape prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rising crude oil prices affect energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Crude Oil Extends Recovery as Shipping Security and Producer Exports Shape Prices - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T15:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10503,13 +10509,13 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "d0ec28f54c406e94": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fde9bd472fc146fb": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11299,21 +11305,6 @@
   }
  ],
  "seen": [
-  "8a4e3a48f7b6da8c",
-  "3624ced67c923909",
-  "0863e0b85e56f42a",
-  "823249cbcdb5e86b",
-  "917eb07236b1ce3e",
-  "c8a0e5515c6dcc36",
-  "56907242cde17844",
-  "f8987f5a94ec544d",
-  "e2f513cb25004416",
-  "739ebc16f969075a",
-  "e9dc05f0e8dbc845",
-  "53d5d18340609765",
-  "60bf2c4ff4c230c7",
-  "d81dd43f3e596b05",
-  "fcb2b770cb4d9481",
   "5681d7f844f36ead",
   "0a3c6ecbac26e2c9",
   "28dad97b7b19b984",
@@ -15298,6 +15289,21 @@
   "2604b52b635694e1",
   "a2b6a82e0492c01a",
   "ee7630744438844b",
-  "ea3c4d49f5795358"
+  "ea3c4d49f5795358",
+  "9bc6f94b6ec2f8f3",
+  "f5920b620dd0f2e7",
+  "55d0c91e0bbf497c",
+  "dfbf614814a44045",
+  "d8c1d21525a2a011",
+  "8d193991abc82a5d",
+  "90747489c15a333b",
+  "05648b6f45d8aa99",
+  "c3834f1de9d0b88a",
+  "1f299a1211b41dba",
+  "b1fa91afba51c799",
+  "d0ec28f54c406e94",
+  "d7509b9f1449b8ac",
+  "18426b601e7a6971",
+  "932e506c3f01f047"
  ]
 }
