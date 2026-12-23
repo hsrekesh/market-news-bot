@@ -45,27 +45,27 @@
    "swing5": 0.39,
    "vix": 13.62,
    "vix_5d_chg": -9.02,
-   "breadth": 78
+   "breadth": 67
   }
  },
  "watchlist": [
-  "ADANIENT.NS",
-  "DRREDDY.NS",
   "ULTRACEMCO.NS",
-  "CIPLA.NS",
-  "SUNPHARMA.NS",
-  "WIPRO.NS",
+  "SBILIFE.NS",
+  "ASIANPAINT.NS",
   "BHARTIARTL.NS",
-  "EICHERMOT.NS",
-  "SBIN.NS",
+  "BRITANNIA.NS",
+  "SUNPHARMA.NS",
   "APOLLOHOSP.NS",
-  "HEROMOTOCO.NS",
+  "KOTAKBANK.NS",
+  "ADANIENT.NS",
   "TITAN.NS",
-  "INDUSINDBK.NS",
-  "BEL.NS",
-  "TATACONSUM.NS"
+  "HEROMOTOCO.NS",
+  "SHRIRAMFIN.NS",
+  "TATACONSUM.NS",
+  "TRENT.NS",
+  "WIPRO.NS"
  ],
- "last_morning": "2026-12-22",
+ "last_morning": "2026-12-23",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1841,12 +1841,230 @@
     "promoter_pct_latest": 58.48,
     "promoter_pct_change": -0.81
    }
+  },
+  "SBILIFE.NS": {
+   "ts": 1797995822.6409626,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 12.0,
+      "from": "/financials[0]/stockFinancialMap/CAS[13]/period Length "
+     },
+     "pb": {
+      "value": 0.0,
+      "from": "/financials[0]/stockFinancialMap/BAL[2]/Long Term Debt "
+     }
+    },
+    "companyName": "SBI Life Insurance Company Ltd",
+    "industry": "Insurance (Life)",
+    "percentChange": "-3.74",
+    "yearHigh": "2132.90",
+    "yearLow": "1609.20",
+    "news": [
+     {
+      "title": "Stock market today: Gift Nifty hints weak start; eight day trading stocks to buy on Wednesday, 8 July",
+      "link": "/market/stock-market-news/stock-market-today-gift-nifty-hints-weak-start-eight-day-trading-stocks-to-buy-on-wednesday-8-july-11783475119935.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stock market today: Gift Nifty hints flat-to-positive start; eight day trading stocks to buy on Thursday, 2 July",
+      "link": "/market/stock-market-news/stock-market-today-gift-nifty-hints-flat-to-positive-start-us-iran-talks-global-markets-to-oil-prices-8-stocks-to-buy-11782953755858.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 55.31,
+    "promoter_pct_change": -0.03
+   }
+  },
+  "ASIANPAINT.NS": {
+   "ts": 1797995827.040136,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 29.23,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 29.23,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 23.43,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 12.35,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.21,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 10.38,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 24.21,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.13,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 2.21,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Asian Paints",
+    "industry": "Chemical Manufacturing",
+    "percentChange": "-2.74",
+    "yearHigh": "2914.30",
+    "yearLow": "2116.00",
+    "news": [
+     {
+      "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
+      "link": "/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Raja Venkatraman recommends three stocks for 14 December",
+      "link": "/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-14-december-11797068985806.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Asian Paints, Eicher Motors, Bajaj Finance shares | Target, stop-loss",
+      "link": "/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-asian-paints-eicher-motors-bajaj-finance-shares-target-stoploss-11797045329045.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "‘Jayesh Huang’? Asian Paints CEO Amit Syngle channels Nvidia chief’s leather-jacket look on hoverboard, sparks meme fest",
+      "link": "/news/trends/jayesh-huang-asian-paints-ceo-amit-syngle-channels-nvidia-chief-s-leather-jacket-look-on-hoverboard-sparks-meme-fest-11796472039014.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",
+      "link": "/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Of 30 Sensex stocks, 22 closed in the red - These 8 shares defied stock market crash | Full list of 22 red and 8 green",
+      "link": "/market/stock-market-news/of-30-sensex-stocks-22-closed-in-the-red-these-8-shares-defied-stock-market-crash-full-list-of-22-red-and-8-green-11795496983398.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "FMCG stocks recover from six-month correction; Anand Rathi picks 4 stocks for up to 57% growth opportunity. Time to buy?",
+      "link": "/market/stock-market-news/fmcg-stocks-recover-from-six-month-correction-anand-rathi-picks-4-stocks-for-up-to-57-growth-opportunity-time-to-buy-11794912749464.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India's biggest small-cap mutual fund adds 8 stocks, exits 4 in October 2026; ITC tops fresh buys; expense ratio rises",
+      "link": "/money/personal-finance/indias-biggest-small-cap-mutual-fund-adds-8-stocks-exits-4-in-october-2026-itc-tops-fresh-buys-expense-ratio-rises-11794625744671.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 52.65,
+    "promoter_pct_change": 0.02
+   }
+  },
+  "BRITANNIA.NS": {
+   "ts": 1797995834.0675478,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 48.66,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 48.66,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 66.91,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 13.25,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.62,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 7.83,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 15.27,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.87,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.12,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Britannia Industries",
+    "industry": "Food Processing",
+    "percentChange": "-1.46",
+    "yearHigh": "6269.90",
+    "yearLow": "4500.00",
+    "news": [
+     {
+      "title": "Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Oil prices, rural stress cloud outlook for consumer goods makers despite volume growth",
+      "link": "/industry/retail/oil-prices-rural-stress-cloud-outlook-for-consumer-goods-makers-despite-volume-growth-11794281021264.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Persistent cost inflation delays the treat for Britannia investors",
+      "link": "/market/mark-to-market/britannia-industries-biscuit-industry-input-cost-inflation-gross-margin-ebitda-margin-grammage-cuts-price-hikes-11794211688592.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Diwali stock picks: 4 large cap stocks to buy for Samvat 2083 - PL Capital bullish on BEL, Britannia to ICICI | Target",
+      "link": "/market/stock-market-news/diwali-stock-picks-4-large-cap-stocks-to-buy-for-samvat-2083-pl-capital-bullish-on-bel-britannia-to-icici-target-11793974105149.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Hindalco, Bharti Airtel, LIC, ONGC shares in focus on Friday, 6 Nov | Full list",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-hindalco-bharti-airtel-lic-ongc-shares-in-focus-on-friday-6-nov-full-list-11793928004864.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Bharti Airtel, LIC, Nykaa, Torrent Power shares in focus on Thursday, 5 Nov | Full list",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-bharti-airtel-lic-nykaa-torrent-power-shares-in-focus-on-thursday-5-nov-full-list-11793843425775.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best 3 stocks to buy: SBI, Britannia, Biocon by Ganesh Dongre of Anand Rathi | Targets, stop-loss, stock market views",
+      "link": "/market/stock-market-news/best-3-stocks-to-buy-sbi-britannia-biocon-by-ganesh-dongre-of-anand-rathi-targets-stop-loss-stock-market-views-11793467488582.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "PL Capital raises Nifty 50 target to 27,589; BEL, ICICI Bank, Airtel among top picks — check price targets",
+      "link": "/market/stock-market-news/pl-capital-raises-nifty-50-target-to-27-589-bel-icici-bank-airtel-among-top-picks-check-price-targets-11791968139555.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 50.55,
+    "promoter_pct_change": 0.0
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 23,
-  "today": "2026-12-22",
+  "used": 26,
+  "today": "2026-12-23",
   "today_used": 3
  },
  "plans": [],
@@ -1943,7 +2161,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 1.8,
-   "nr1": -0.12
+   "nr1": -0.12,
+   "r5": 1.07,
+   "nr5": -1.42
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -2346,6 +2566,66 @@
    "tech": 69,
    "sent": null,
    "fund": 83,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement",
+   "date": "2026-12-21",
+   "close": 11790.0,
+   "overall": 42,
+   "tech": 37,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SBILIFE.NS",
+   "name": "SBI Life",
+   "date": "2026-12-22",
+   "close": 1747.9000244140625,
+   "overall": 15,
+   "tech": 15,
+   "sent": null,
+   "fund": null,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ASIANPAINT.NS",
+   "name": "Asian Paints",
+   "date": "2026-12-22",
+   "close": 2485.0,
+   "overall": 62,
+   "tech": 37,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BHARTIARTL.NS",
+   "name": "Bharti Airtel",
+   "date": "2026-12-22",
+   "close": 1990.0,
+   "overall": 46,
+   "tech": 44,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BRITANNIA.NS",
+   "name": "Britannia",
+   "date": "2026-12-22",
+   "close": 4765.0,
+   "overall": 53,
+   "tech": 22,
+   "sent": null,
+   "fund": 100,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
