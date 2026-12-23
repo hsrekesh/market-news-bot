@@ -79,40 +79,19 @@
    "ts": "2026-12-23T13:15:52.250650+00:00",
    "verdict": "mixed",
    "why": "Markets care because big shifts in oil and precious metals affect inflation, import bills, and company costs. This can influence overall stock market sentiment."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVlmVFNMTnVXclF3Qjl4eEp4Z2lFel9Kb0ZpeEg0X3phRmgxOFVhbXR5NzFzMGt4VHdkME5kWEJqZTdYWWVOY3BuS0JZMnNqYUE3eTlvWlhEZnB6dkxvR2NjdW8yUkVhMEl0N2s1SEY5SUs5bHhSNnNkTzFLcXd1R1RjZlZmaGI4QlJIUGhNNWxOVFRK?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "The Reserve Bank of India reduced the repo rate by 50 basis points to 9.0 percent.",
+   "ts": "2026-12-23T13:31:18.401882+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a lower repo rate reduces borrowing costs across the economy, which can boost loan growth and business investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "bc599fe5773bb2fc",
-   "impact": 6,
-   "line": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February after a total rise of 75 basis points.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclVCbjNuVHlwb2NRNHpwV2pTMm5rN2RpY2kxakpCSmFGVFc2ZzJ2X1BZaG9mcVRpUEpLcUZ5ZzNYUlRGc2ZjYjYtNFh2UmxiRWJseGJDMTJqTXlLaTZmSUFQWURqOFYtd01uVm5KeGR6aW9DTU9idllhVFZMSlQwZzF6TVpMOGR2bTh1VGtBT0pUUDNGOXBSdQ?oc=5",
-   "norm": "rbi may pause rate hikes in february after 75 bps rise says nomura",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "A pause in rate hikes stabilizes borrowing costs and reduces pressure on loan books.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable interest rates can encourage home buyers to take loans and buy property.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "RBI may pause rate hikes in February after 75 bps rise, says Nomura - FlipItMoney",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T07:06:57+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9851,7 +9830,8 @@
    "sentiment": 0,
    "sources": [
     "KOB 4",
-    "WTOP News"
+    "WTOP News",
+    "Yahoo! Finance Canada"
    ],
    "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - KOB 4",
    "topic": "Global Stock Markets",
@@ -10501,6 +10481,37 @@
    "ts": "2026-12-23T12:45:22+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "23421c5f8d40ed9e",
+   "impact": 8,
+   "line": "The Reserve Bank of India reduced the repo rate by 50 basis points to 9.0 percent.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVlmVFNMTnVXclF3Qjl4eEp4Z2lFel9Kb0ZpeEg0X3phRmgxOFVhbXR5NzFzMGt4VHdkME5kWEJqZTdYWWVOY3BuS0JZMnNqYUE3eTlvWlhEZnB6dkxvR2NjdW8yUkVhMEl0N2s1SEY5SUs5bHhSNnNkTzFLcXd1R1RjZlZmaGI4QlJIUGhNNWxOVFRK?oc=5",
+   "norm": "repo rate reduced by 50 basis points to 9 0pc",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower borrowing costs can stimulate credit growth and loan demand.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Cheaper home loans tend to boost buying interest in the real estate market.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "Repo rate reduced by 50 basis points to 9.0pc - The Financial Express",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-23T12:24:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10508,14 +10519,13 @@
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T11:46:11.906401+00:00",
- "last_risk_check": "2026-12-23T12:31:14.251797+00:00",
+ "last_risk_check": "2026-12-23T13:31:18.401882+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "23421c5f8d40ed9e": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -10537,6 +10547,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "ece2f30fd97864c5": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11314,24 +11325,13 @@
   {
    "score": 46,
    "ts": "2026-12-23T12:31:14.251797+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-23T13:31:18.401882+00:00"
   }
  ],
  "seen": [
-  "a949cee6f90770e3",
-  "40c61fd2a7358654",
-  "bb1519115afba755",
-  "a08c49241c06b4db",
-  "acc2e87ed683ec37",
-  "522210451aabae2a",
-  "5005c67599506059",
-  "ac48a4887eefa070",
-  "afa69744a0c0c4ae",
-  "742d4c3a2e908f64",
-  "8c4c3d734145c306",
-  "90b3d8c002046598",
-  "fddf664ab23e41bf",
-  "09f97e167c173852",
-  "3c5346ab66ba585a",
   "e5a61a084f38cf24",
   "c435e9a61912d766",
   "d14bc32f2804e9a0",
@@ -15316,6 +15316,21 @@
   "ba41af525e56d692",
   "b2ba06c3a7aa309d",
   "763666920214fdae",
-  "82ea7d334348a462"
+  "82ea7d334348a462",
+  "29fcbdda8747eae7",
+  "47231fd8f77467fc",
+  "1bc1a78972e43c89",
+  "a5667141e76b187b",
+  "e002f107f0120f89",
+  "c0434b01e9c3404f",
+  "3f83fc1eb6bedf61",
+  "fe6896268dedf8d9",
+  "c19aab92ea09fab9",
+  "fd2c227a91b4aca0",
+  "3ece54957d2903bc",
+  "512a1ecbb320e617",
+  "044fc65ecfb8d40b",
+  "23421c5f8d40ed9e",
+  "526e9d59e1d9d4f4"
  ]
 }
