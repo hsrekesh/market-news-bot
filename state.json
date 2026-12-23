@@ -144,26 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "fe2fd40736598eae",
-   "impact": 7,
-   "line": "The Indian stock market fell as major indices Sensex and Nifty dropped due to foreign investors pulling out money.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWEN4N2YwT0FRN2V3cHJLWDM3OXdFTTBPWW5UVGtQb0p2aHpOWXAybFN5U04zZWxKa0E1blNQVkNjWjNrSWZ0TnVrVkRnQWgyU2JpaER4VEV0eU55ZVVFbDNlNjRibW1TSGFwU2N4VTBHUGx6MlFCRDNXODlPQ2NORnoxWkNxTWFkdHFaNEtBUDdCWlROX05xZ2UyQ2RvTTdLTFJPM2FuX28wclY4elFkUGNZUUtZaUp0bkN0cWpSSWE?oc=5",
-   "norm": "why is stock market falling today sensex slides 469 points nifty nears 22 400 amid fii outflows",
-   "official": false,
-   "sectors": [],
-   "sentiment": -4,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "Why is Stock Market Falling Today? Sensex Slides 469 Points, Nifty Nears 22,400 Amid FII Outflows - APAC Media",
-   "topic": "stock market fall",
-   "ts": "2026-12-21T09:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "ed926c828a5bb778",
    "impact": 4,
@@ -10543,6 +10523,33 @@
    "ts": "2026-12-23T17:29:39+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8cebd2117f168ee1",
+   "impact": 3,
+   "line": "Official data shows US crude oil inventories increased by 800,000 barrels.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
+   "norm": "eia us crude oil inventories up 800 000 bbl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude supply shifts affect oil marketing and exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Oil & Gas Journal",
+    "Forex Factory"
+   ],
+   "title": "EIA: US crude oil inventories up 800,000 bbl - Oil & Gas Journal",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T18:32:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10566,6 +10573,8 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
+  "689ca8af394f56f9": 1,
+  "6f6d9ec0bd83aeb3": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
@@ -10573,7 +10582,6 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b08b453dcad0bc2b": 2,
   "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11382,13 +11390,6 @@
   }
  ],
  "seen": [
-  "df2ab68ba2e07638",
-  "467450c00b4d2f06",
-  "a8b3141464c80cd2",
-  "2448784425b07ebb",
-  "91626e98dd20ca35",
-  "1b43816fc038a35c",
-  "d4e0cf7b495d802a",
   "7ba8179c8f1c3a70",
   "ff4bf62cd99aadfc",
   "539258a43cb19ad8",
@@ -15381,6 +15382,13 @@
   "c61bab6a63564905",
   "dd604641bed23989",
   "815c37cbfcba0456",
-  "562ebce515758505"
+  "562ebce515758505",
+  "3ebd5ddd97a0237c",
+  "fcd7352ab2c82864",
+  "3a03268b905745b1",
+  "ae45e913d749ec67",
+  "625e2667debfd52f",
+  "8cebd2117f168ee1",
+  "b08b453dcad0bc2b"
  ]
 }
