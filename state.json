@@ -34,26 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "currency",
-   "id": "b4e9d060394771fb",
-   "impact": 3,
-   "line": "The Indian rupee gained 14 paise against the US dollar supported by foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWNJZVloS2QtUjI3YlJfTU1Bemd2U3NEM0pDUmlkX2ppc3hvd0djMDZUTHZFX3BMM0RNRjFIQU5QTEJOSlRuUDRjWWd0bEoyQkZadDhtSE1jazlReXJXWjdBVTl3N1VrbXhNdV9tTTVEWjBfeGJrSU1MWWZGS1daVGlLc3RWLTlfVUtTdmlydk9rV1dicTkxeTVhMDRqbm5Bc1dOcDdnb0xiRTjSAbABQVVfeXFMTzBueEFsUEJjYjVOd2Rrb1BKeVozdFVqSFhyREpmS29BcFJOZWZPMnAzNzVqbVc2YXJUN19UdnVPeDk5Qk9PTkJTQ1luZGZGTGFtM1VjVzRZbWdVRERycV9YR185Y2ZWR1Iyd0NoUy1MSW1rckJ0MUVXbmtBSVJ2RmRNcmVZSndJMmtFUU9YN0gtVUlMTUJqVVppVVhsU2UyRW9zenJyX2lUUzJURExCOGo?oc=5",
-   "norm": "rupee gains 14 paise against us dollar amid fii inflows",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Rupee Gains 14 Paise Against US Dollar Amid FII Inflows - Rediff Money",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-21T04:30:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "d5c9007e213b3e89",
    "impact": 4,
@@ -10482,6 +10462,32 @@
    "ts": "2026-12-23T03:36:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8045c4b214d3887d",
+   "impact": 3,
+   "line": "International crude oil prices dropped due to selling pressure in the market.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE5IT3VHRXpZMXlDYnk3QlRINHYtSFNJTDUxSm9JTkpWVmpYWGRUUDI2ekItVmY5ZlRIdlpJQm1HYWUtSXIwdm9UaEFvTl8zWXZseS1SZGsxdWRYMG9Kc2xpSmVLeXJGYXRmMndNclNUT3dYY0FMTGY0djhMQ085eTBpaXB2LUVHNEZ3ZWY5b3BQdw?oc=5",
+   "norm": "brent crude falls amid intraday seller dominance and mixed momentum signals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude falls amid intraday seller dominance and mixed momentum signals - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T09:19:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11280,17 +11286,6 @@
   }
  ],
  "seen": [
-  "8c8e6fcd6fc139d1",
-  "25f5c03c03489cc1",
-  "46f56a065f40ab88",
-  "e283a275fbef85b2",
-  "fa074537129bbce5",
-  "c0c042a8a46f64fe",
-  "5ff1ed3025dbf6fc",
-  "e4671743f912e4e6",
-  "7516d3a99a494221",
-  "56d8c298d87366db",
-  "52a96b85ad0920ad",
   "fe6ade6efc28bdf6",
   "f5a138c00733e4c9",
   "8f09984b011eae03",
@@ -15279,6 +15274,17 @@
   "3b588f9a9423ebc0",
   "ba7bf57400f45a63",
   "f1aeadd00fa36716",
-  "9f45fc2da04aad98"
+  "9f45fc2da04aad98",
+  "96136b393bc73134",
+  "4e27fc657980fe7d",
+  "2eb512dac8238e43",
+  "14f414aae84a9cc9",
+  "01fdcfba57302da7",
+  "f7b712eb6fe65a50",
+  "a1888601575de5cd",
+  "3db1267c4aa26811",
+  "98a0ed0364c29ad2",
+  "666a51293dcf41e6",
+  "8045c4b214d3887d"
  ]
 }
