@@ -39,35 +39,19 @@
    "ts": "2026-12-23T12:15:57.819291+00:00",
    "verdict": "positive",
    "why": "Markets care because a large entry or exit of foreign money can sway stock prices and overall market direction."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDE1bElXUXI4YUk1V195YTd1VUl0aFpPSVlwMW1aWkkxTmJTN0JQbElHdVJOS3VEVkduTFlnb180WVFJcmJJVnRqQl9lMUQwd3hqend0Uy1HNWh6TDhQRVRYVmVRY1RZa19aMTFUZ0tIN3Vjek5JWUUxRnVlM2lfVUNsdXFQZ3Z5a0R3ZTVsajZ0bm1kSkRKTzFvWU50VnpXNVk2WHZBWVA0NWIw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneylife)",
+   "title": "Indian stock market indices Sensex and Nifty bounced back as crude oil prices fell.",
+   "ts": "2026-12-23T12:31:14.251797+00:00",
+   "verdict": "positive",
+   "why": "Markets care about crude oil prices because lower energy costs improve corporate profits and ease economic pressures in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "c42e0445f7e08fa5",
-   "impact": 5,
-   "line": "Upcoming US Federal Reserve decisions, crude oil prices, and US inflation will guide the Indian stock market.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2hyVXE0dHZnZ21YYk5pTE16a0p2bDhmT1RGTmNTS0dRMHhVMTJIS2lSSEFXRzJnbTFyRDg5ZXBiUEg5WUFobVZNSWV3Ni1ZS3ZUSjNpMHRiSUNOQUJ5dlM0bjFnaHF1cEZtSm1pTTJJWnI2TUJDTDJyci1DTjYzSFdWdWJRVXBIdE1XTzRPeWxScGYtaVF2UmNuUUVlczBySklxSDd4cVA4d1p2eHEzS18ya0lCVzNr?oc=5",
-   "norm": "indian stock market outlook fed decisions oil and us inflation to guide markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price trends directly impact energy companies and import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "India News Network"
-   ],
-   "title": "Indian Stock Market Outlook: Fed Decisions, Oil and US Inflation to Guide Markets - India News Network",
-   "topic": "Indian market outlook",
-   "ts": "2026-12-21T06:01:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9217,7 +9201,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "The Times of India"
+    "The Times of India",
+    "Munsif News 24x7"
    ],
    "title": "Rupee falls 13 paise to 92.95 against dollar as FII outflows, crude prices weigh - The Times of India",
    "topic": "Rupee value drop",
@@ -10458,6 +10443,32 @@
    "ts": "2026-12-23T11:11:54+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "43757235896a86bc",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty bounced back as crude oil prices fell.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDE1bElXUXI4YUk1V195YTd1VUl0aFpPSVlwMW1aWkkxTmJTN0JQbElHdVJOS3VEVkduTFlnb180WVFJcmJJVnRqQl9lMUQwd3hqend0Uy1HNWh6TDhQRVRYVmVRY1RZa19aMTFUZ0tIN3Vjek5JWUUxRnVlM2lfVUNsdXFQZ3Z5a0R3ZTVsajZ0bm1kSkRKTzFvWU50VnpXNVk2WHZBWVA0NWIw?oc=5",
+   "norm": "sensex nifty rebound as crude oil cools wednesday closing report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil cooling helps relieve broader economic pressures.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Moneylife"
+   ],
+   "title": "Sensex, Nifty Rebound as Crude Oil Cools – Wednesday Closing Report - Moneylife",
+   "topic": "Stock market rebound",
+   "ts": "2026-12-23T12:29:52+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10465,13 +10476,14 @@
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T11:46:11.906401+00:00",
- "last_risk_check": "2026-12-23T11:16:07.649034+00:00",
+ "last_risk_check": "2026-12-23T12:31:14.251797+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "23421c5f8d40ed9e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -10483,7 +10495,7 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "763666920214fdae": 1,
+  "763666920214fdae": 2,
   "770c509a4950b036": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
@@ -11267,35 +11279,13 @@
   {
    "score": 46,
    "ts": "2026-12-23T11:16:07.649034+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-23T12:31:14.251797+00:00"
   }
  ],
  "seen": [
-  "11f7b3fad5ea6bff",
-  "0b2f48bfd7bf5df7",
-  "6b1d17ca9e3c8b85",
-  "c2e8b2f91525227c",
-  "359b35c4f4e980e5",
-  "94bc998091c59588",
-  "fcea7d17c5ab3265",
-  "cfb33b775bba03fb",
-  "b13e13aaba3f6d4e",
-  "d6a0b80ebe20d5c5",
-  "18f56e07ca25d4e4",
-  "9485e0f623fc9307",
-  "b48ee0f9b42f31f2",
-  "6c8165df6d2ede0c",
-  "7a968675c7a08fbb",
-  "71d0c691aa2e9765",
-  "8f5178830ef0f97b",
-  "d6a12fb5435037b0",
-  "9834c995bf7b9974",
-  "59eb8160a2776047",
-  "d2338339c46ef5ff",
-  "8d6571135666e1e5",
-  "ed94b623dc3a62d1",
-  "cda47b0f0ff21d1b",
-  "e005bb26dcf8c633",
-  "5a39374d88084b29",
   "a5d97d79874b9302",
   "af5fd31ea7a4cb77",
   "17738319382611d5",
@@ -15269,6 +15259,32 @@
   "98d4b817f6d32705",
   "b775b803f0f0a5d9",
   "1f25ae325878db73",
-  "55ad3524bcc5ccb0"
+  "55ad3524bcc5ccb0",
+  "c897d72a2de8b14b",
+  "147532f058110be3",
+  "d70f806dbc155214",
+  "452758cfc1c3fbbb",
+  "2b8ade6da9b25c3a",
+  "affb852e2052b0b9",
+  "b56f32ac35b37b1f",
+  "e13cf65c61c9b7cb",
+  "a61f198754e51dfa",
+  "f99a830944c845c8",
+  "e640f4e589a193d4",
+  "8e4d797492a6e3db",
+  "f55cffd9b1073e6b",
+  "f7cacee34f3e2841",
+  "b6391fb14ad16f4b",
+  "b27e65d61cc36224",
+  "c42abebd97360df4",
+  "8a3f70bfdfdddb8b",
+  "590d3884298b715e",
+  "51deb110a4aa46d5",
+  "986104aa792c993a",
+  "07da67cce361c75a",
+  "6e6a3817c50939b5",
+  "18d2c044c40bf14b",
+  "43757235896a86bc",
+  "5d9f14e0683d1183"
  ]
 }
