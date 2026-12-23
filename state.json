@@ -144,37 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "c753d1920eeb3c6b",
-   "impact": 6,
-   "line": "Brent crude oil prices have climbed back above $90 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ3ZzR3JVb2d4VFl4cXZpWDlrek1sd2wtVnFlRjA5cnMtOTlpVE5hUUdONWlmM0xyank1UWdEdjRqWk1NQXA1SmY3ekpPOE1VZkxJbTFwWnVzTTdYNlFpRlJRR0F6bVBQdUdBWE1kUWpCOWJya0Y5eTBFUUlxbDRfSmZWa3I5Zw?oc=5",
-   "norm": "oil price 21 december 2026 brent back above 90 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream oil companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and increase transport costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Admirals"
-   ],
-   "title": "Oil Price 21 December 2026: Brent Back Above $90 a Barrel - Admirals",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T09:25:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "fe2fd40736598eae",
    "impact": 7,
@@ -10548,6 +10517,32 @@
    "ts": "2026-12-23T17:54:03+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "815c37cbfcba0456",
+   "impact": 4,
+   "line": "Tensions between the US and Iran have eased, lowering worries about oil supplies for traders.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUJDTDdSV183X2o1Y0JBRk5ENENtb3NXZ2Q1Umo3cjN1RTBJQ3VHSEFtVDg0Ul9mM0FuWjRrT2NLdm53VF80c0k4amdEWmxCanFkMEpPdmtwdjQ1aUtxNTlqbnU4emJtNDVvWXZ1OW5tWnl1Z0lLaUlkOWJrcXNNWlhaSGVjNWdrU3c?oc=5",
+   "norm": "us iran restraint eases middle east oil concerns for brent crude traders",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower geopolitical tension reduces oil supply risks, leading to steadier crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "US–Iran restraint eases Middle East oil concerns for Brent crude traders - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T17:29:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10574,13 +10569,11 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
-  "815c37cbfcba0456": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9e1aa1ed1652f944": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b08b453dcad0bc2b": 1,
+  "b08b453dcad0bc2b": 2,
   "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11389,14 +11382,6 @@
   }
  ],
  "seen": [
-  "0ebbc1e464ab7922",
-  "276cab6f97b4ef7a",
-  "5a43731c920cd667",
-  "41bf445f8dbb10ef",
-  "b3d8946d1dfca072",
-  "17cb5715a8686f2f",
-  "0851a711582b9399",
-  "61d8a86a7e380a01",
   "df2ab68ba2e07638",
   "467450c00b4d2f06",
   "a8b3141464c80cd2",
@@ -15388,6 +15373,14 @@
   "69e8758fb0b35b85",
   "0f3caf3b79ff78c9",
   "22964e0c17dd09b7",
-  "82beb71360f5310f"
+  "82beb71360f5310f",
+  "9e1aa1ed1652f944",
+  "88f80fda9b72024d",
+  "9191c168ebc26ad8",
+  "f41395a7f9efcf4e",
+  "c61bab6a63564905",
+  "dd604641bed23989",
+  "815c37cbfcba0456",
+  "562ebce515758505"
  ]
 }
