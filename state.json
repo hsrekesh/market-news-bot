@@ -19,92 +19,29 @@
    "ts": "2026-12-23T12:01:26.977750+00:00",
    "verdict": "negative",
    "why": "Markets care because higher taxes on exports can reduce profits for Indian companies selling goods to the US, hurting the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5janM0ZGIyNUJBNkxUeVkzbWc3QnFzNXdQMWlvaktycHlUdy1IaDJnYVNwNFl4QlNNTUN1Vk1VS29raW5fbjdraDZzZ2pCbHRjTDF1V2Jmay1yQ1FFX0lUR2N0UnUyRXhfLUNXWFVEUllCY0Rzdk9wb1VSMk8xQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Munsif News 24x7)",
+   "title": "Indian stock market indices Sensex and Nifty fell in early trade.",
+   "ts": "2026-12-23T12:15:57.819291+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil costs hurt the country's import bill and foreign money outflow reduces liquidity in local stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVWVaaVY1SjBWTkdnWkc1MTNmNnhsaFg0UkxmQ2QyM1VfbTNMNDVwSXBrR0I1cTRZOXlCVVVmZGhjZlRjYS11QTlYVnN5akU0aTNwXzNaNEhaTmYwdEh1aVhwbzZSbFpKZmV3eDRabUM4MjlIeVJ6WHBXUDF5UmdsM3JVUUFWLWNIS1pmekJ5dVNRNmNvUTlsOHhWbjdueUM2TWl4Y1gteHFkSXZnSjJObTMzNnY1STNha2d6d2k5b054cTNJTXNYN1dMTWQ5SW1uZGlibF9BNmctS1FjRzE3VUtzcXZCekFSNU9ySG4tcy1VQ3NG0gH6AUFVX3lxTE9kQlVNVTB6SjY1X3ZMak1BQ2IyTGVnWGYwcXd3UEdQamJHZ2JVb01Ec2JCdEdUd2dqeUotakY2RXZyNHdhN1laVHE2NHZMY0FiN3J1T0ZwT1Y4ZGtRLUYxdGd5UzhqaldnMjJmQmd0MUxXSVJnQ1J3M1d4YWNfWERvVVFGZ2s5Q0Q5WWRtQnBBdWJrSlo1MHplanVMeWZEX0ZxZFJxcW93RlkzQ3E0ZEc2MEE3YUJMWGp2b0h1TG9udEpLcGNnMEV4Qjg0d05VWXppOUdKY3p6Y28wSGMxWGlhTnhyYmdkN0IzTE80cUw2R1AybnZ0TW90RGc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Foreign investor money flowing into India has jumped, raising questions about whether they will stay or move to South Korea and Taiwan.",
+   "ts": "2026-12-23T12:15:57.819291+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a large entry or exit of foreign money can sway stock prices and overall market direction."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8c334dca9a842c60",
-   "impact": 7,
-   "line": "Two ships were hit by projectiles in the Strait of Hormuz, pushing global crude oil prices above $90 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oYl8zcXB0Mm5tcl9lUnJMN0JSRDNZS2trRThOSHBJN1hTZFUzMXVEQU01QjEzbE5tTi0zR0diOGVuZWlEdFhteTJDa3FFTDBLWnRQXzBsVHlObzc5b09GWkROXzFRb0k?oc=5",
-   "norm": "projectiles hit two ships in strait of hormuz as brent oil climbs past us 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce consumer demand for vehicles.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "3News"
-   ],
-   "title": "Projectiles hit two ships in Strait of Hormuz as Brent oil climbs past US$90 - 3News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T06:08:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1d39420907c824a8",
-   "impact": 4,
-   "line": "Crude oil futures fell due to weak demand.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHp0S3U2cGhTckRMeWtLejJmZHFGVTNIYlYwR2lCYVBTaVFRUGRucGFkcVoyNk5URDZHcXJOcFpxT2FmSE9PSE4tY1pRLU01WHBhanFhcXlTc0Z5bnRTb19tLTJXV3B2LVFINGxsbGRFbV9sZ0k3cHp0OWdpRGstTkowcUhxcFNNTHBaS0tGeFZ3NGc20gGaAUFVX3lxTE9EbDZTYzEwRVZfQ2VlQTZGNG1RVFpGTGlOQmxkbjNrenRXZFVESVcwcC1ITW8yd0VRQTZIRFh4czlMb0tBM09GN1gyamRNdGpCNkN0YUcyZC1FeDlHOHY4ZjFMZm5vZWVRTzFhdTJKRUxEUkFCMnNUOVlWUnhHc3Jiemhob1dMb0tYLWw4LWRNM2R1ZXk1b1AtdXc?oc=5",
-   "norm": "crude oil futures fall on muted demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling crude oil futures can impact energy sector revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Crude Oil Futures Fall on Muted Demand - Rediff Money",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-21T06:29:03+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6a4055116e1d40df",
-   "impact": 6,
-   "line": "Brent crude oil prices crossed ninety dollars due to supply worries caused by troubles in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHBHLXZzZUgtOUR3R0pRbnhqR1Zac1M4YURVa3FTNzV4YXJsOXczeUNFRFV4dVZfOURDcUhZVWhnV1NuQVpZZ3UzVEdfU3JpWFFja1ZweGpYSmx0ZHdoNFduR0xhcG5aY1lqMUozTTM4bHdvcVJOalZhenpOT3pxV2ljWExlTHhSSm1zeUdTVEZ5bFBLb20zSC0yMW4?oc=5",
-   "norm": "brent trades above 90 as middle east disruptions renew supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices can benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "Brent trades above $90 as Middle East disruptions renew supply concerns - Goa Chronicle",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T06:23:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10455,6 +10392,72 @@
    "ts": "2026-12-23T11:31:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b775b803f0f0a5d9",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty fell in early trade.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5janM0ZGIyNUJBNkxUeVkzbWc3QnFzNXdQMWlvaktycHlUdy1IaDJnYVNwNFl4QlNNTUN1Vk1VS29raW5fbjdraDZzZ2pCbHRjTDF1V2Jmay1yQ1FFX0lUR2N0UnUyRXhfLUNXWFVEUllCY0Rzdk9wb1VSMk8xQQ?oc=5",
+   "norm": "sensex nifty decline in early trade as crude oil prices rise fii outflows weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil price increases and broader market weakness",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Munsif News 24x7"
+   ],
+   "title": "Sensex, Nifty decline in early trade as crude oil prices rise, FII outflows weigh - Munsif News 24x7",
+   "topic": "Stock market decline",
+   "ts": "2026-12-23T12:05:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1f25ae325878db73",
+   "impact": 5,
+   "line": "Foreign investor money flowing into India has jumped, raising questions about whether they will stay or move to South Korea and Taiwan.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVWVaaVY1SjBWTkdnWkc1MTNmNnhsaFg0UkxmQ2QyM1VfbTNMNDVwSXBrR0I1cTRZOXlCVVVmZGhjZlRjYS11QTlYVnN5akU0aTNwXzNaNEhaTmYwdEh1aVhwbzZSbFpKZmV3eDRabUM4MjlIeVJ6WHBXUDF5UmdsM3JVUUFWLWNIS1pmekJ5dVNRNmNvUTlsOHhWbjdueUM2TWl4Y1gteHFkSXZnSjJObTMzNnY1STNha2d6d2k5b054cTNJTXNYN1dMTWQ5SW1uZGlibF9BNmctS1FjRzE3VUtzcXZCekFSNU9ySG4tcy1VQ3NG0gH6AUFVX3lxTE9kQlVNVTB6SjY1X3ZMak1BQ2IyTGVnWGYwcXd3UEdQamJHZ2JVb01Ec2JCdEdUd2dqeUotakY2RXZyNHdhN1laVHE2NHZMY0FiN3J1T0ZwT1Y4ZGtRLUYxdGd5UzhqaldnMjJmQmd0MUxXSVJnQ1J3M1d4YWNfWERvVVFGZ2s5Q0Q5WWRtQnBBdWJrSlo1MHplanVMeWZEX0ZxZFJxcW93RlkzQ3E0ZEc2MEE3YUJMWGp2b0h1TG9udEpLcGNnMEV4Qjg0d05VWXppOUdKY3p6Y28wSGMxWGlhTnhyYmdkN0IzTE80cUw2R1AybnZ0TW90RGc?oc=5",
+   "norm": "fii inflows surge will foreign investors stay in india or shift back to south korea taiwan",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "FII Inflows Surge: Will Foreign Investors Stay In India Or Shift Back To South Korea & Taiwan? - Business Today",
+   "topic": "Foreign investor flows",
+   "ts": "2026-12-23T11:47:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "55ad3524bcc5ccb0",
+   "impact": 3,
+   "line": "Lower taxes or duties alone will not guarantee the success of the Indian textile industry.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUtBR3ZYN2NDSjRDRlRRVzZIaHlOWldKZFdrLVd6SFNqblZZb3BhNnhNbVBTMHdlMUVsUUg1UUptb2RnWkVUZW1KbVlMVEg1Vmt2UXcyVUpOX1lSOVhfUnpDM0NQcjFsY1hxRWZDbnpCdFlFalpnMEZ6ZGxXeVNsaVVqdFFYOHluUWFrT05QdWw5ZmpDWlczZl9jemF0OWd3OTNoa3JFeWgtbi1wd3hNQUZpdDB4XzJHVmJF0gG-AUFVX3lxTE94aXNVTFdDT3dVTy1SWm9UaFVjaUd5QjUtZjh4Wks1d1pfZlVNM0F4ODViaEVBNThaWnloOGdtWW80QzFQdEc3Q3dHNnpWcDBIU05VRmJLM0wyQjUwTVhwekxMa2x6WDhTbFZGOFFCcVU0eERURnBoOWRTUkxmQmgwVjZvZFBVcHdNbDQ0dndNRzhwdUJ3UWtObVdYMGVsZ3hQQTFoV1ZQdnBuOUF5QUJ4b3BfUENVUkZyeC1EWVE?oc=5",
+   "norm": "why tariff gains alone won t guarantee indian textile success",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Why Tariff Gains Alone Won't Guarantee Indian Textile Success - Rediff.com",
+   "topic": "Indian textile sector",
+   "ts": "2026-12-23T11:11:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10480,6 +10483,7 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "763666920214fdae": 1,
   "770c509a4950b036": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
@@ -11266,21 +11270,6 @@
   }
  ],
  "seen": [
-  "9e4d5a8e19af9f14",
-  "b33d087c85587808",
-  "e5716df1c3908f6b",
-  "d2b36895faf50d46",
-  "0822c6e7b8bfd0d4",
-  "5b4f2664ebcd4486",
-  "59997a1cc15a115f",
-  "f38660b502a049f5",
-  "afe412a8217c0bbc",
-  "e2e3aff6c838a1c1",
-  "ba6e337744167c3e",
-  "44f91c50bedaf901",
-  "5aea2ec6160c9784",
-  "52b7231bea2720da",
-  "13e1f7e42e282184",
   "11f7b3fad5ea6bff",
   "0b2f48bfd7bf5df7",
   "6b1d17ca9e3c8b85",
@@ -15265,6 +15254,21 @@
   "b38e5e75393d766f",
   "f05013e342cf656b",
   "f83dd561ad8d0208",
-  "91a03d1b84b40c89"
+  "91a03d1b84b40c89",
+  "84790b9445c02a1a",
+  "96faf5400e6880b7",
+  "264aa98f25af3423",
+  "d25e24a0328ed088",
+  "4e771494d73e7d25",
+  "f59666e3705d10b1",
+  "cbf8de28fe5160be",
+  "93eec56c7752c544",
+  "28a943579accdd5c",
+  "9958f2238bf260e0",
+  "0208f49b1eedd4a6",
+  "98d4b817f6d32705",
+  "b775b803f0f0a5d9",
+  "1f25ae325878db73",
+  "55ad3524bcc5ccb0"
  ]
 }
