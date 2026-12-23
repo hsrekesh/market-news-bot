@@ -59,45 +59,19 @@
    "ts": "2026-12-23T10:45:55.723455+00:00",
    "verdict": "positive",
    "why": "Markets care because massive foreign investments in key sectors like financial services push up stock prices and show strong global trust in the Indian economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHVGVjAxdGZWeTVaWUJ2UFNOemRnOHRsZnlrX0ZLWEpDQVEtbVctWUR6QmFjRnlBSjZSZWhYb2xYWlFBTzkwUW4tZVUxQUxrcnZ0Y3BCZXdTRDVvakQ0a3g0aDREcnhLTTFhWXAtTHd0VW1keDdWbHBnUm1ndmJIa0FoV09jVk9iZXd3Si1sY3p3UGJnMnBvTVBSdDlsWWtUVERCemY3YXlZQWwtSVVpU1lB0gG3AUFVX3lxTE02OENhbGRCMFRIWEVJeldXNEJsd2JFYXRIbUVtYnVLdUpOdzhvYlkyYTZNWEpycTIzQ2pWaktQYnJUSV9NcmtlNWZLaWs0TkY0eDRZOUVHUm5jeEIzUDd4UUFMa0k5R05VWGY2RWxUSFBRSGdwUXFCTnVaWlNQSGRqWXdWOFdNYXBOTDFUV0UzUHBfbTFGQU00Sy02czBpWnB5a0g3THVHay15R3ZBYWdsRUc5WDZWQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Indian stock markets rose as crude oil prices dropped.",
+   "ts": "2026-12-23T11:01:27.182018+00:00",
+   "verdict": "positive",
+   "why": "Lower oil prices reduce India's import bills and ease inflation pressures, which is viewed positively by stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3de9d658c4e76ada",
-   "impact": 5,
-   "line": "Indian stock markets opened lower due to losses in government-owned banks and metal companies, along with rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb1RvbWdXRmlPY2FZdjltcGdGeUR1QnRTQ2JNaFVRLU53V2RwRHhrRnRvMlo2QVltYUlJU1NCTGlZSFB5ZURCQlluQlJCRVVhODg0OTF2SVZzQUtPRnNXVHh2Vll4eDBHY3BsQnVmb19DNndhYlJSeWxYNTB6NUc0M0xpS3ZlTmd4RkNGYVprM2xhOEVRZHNMdEc2elhMUFdCYWpaQmJmaE82RXFVRWllTTFIRlozNzJPakZVbHJKdmJBejloRDB6SWQ2QzliMTAxVnp2N3BieWtCTVZyUDRV0gHsAUFVX3lxTE1vYmdDMEQ5a3NKV3czVFlOd3FQaktaRERIVmhydkNjTGpxOUFJdXNxb3ZrSk1ZUWl0bkpCZ0FFZmlvQ3NtZmV4U1prWkF5S3Bmb1N2UW5wV1ZIbU1uSXRldElWOFkxOFNUMkMxOEZWbWdaQjJRT3BoekVKRnAzZGVRRklXVjNNVll0UUNvYUY0ektmdU5tT1p0NF9Jci1Uc3dsNmVYUllTZlk3Ri1feUF1ZFN4TGxVbTRldVprT1I0aDlWZk1qRkh5NVJ5ZlBpNkFMZmN2ZlA1cldyOWZwLWY4M1hkSE95VVdIQlJP?oc=5",
-   "norm": "sensex nifty open lower as psu banks metal stocks drag market rising crude oil weighs on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Dragged the market lower at opening",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Metal stocks dragged the market lower",
-     "sector": "Metals"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising crude oil weighed on sentiment",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex, Nifty open lower as PSU banks, metal stocks drag market; rising crude oil weighs on sentiment - PSU Watch",
-   "topic": "Stock market opening",
-   "ts": "2026-12-21T04:59:36+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10515,6 +10489,32 @@
    "ts": "2026-12-23T10:38:04+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f4a0a58d2b83970f",
+   "impact": 5,
+   "line": "Indian stock markets rose as crude oil prices dropped.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHVGVjAxdGZWeTVaWUJ2UFNOemRnOHRsZnlrX0ZLWEpDQVEtbVctWUR6QmFjRnlBSjZSZWhYb2xYWlFBTzkwUW4tZVUxQUxrcnZ0Y3BCZXdTRDVvakQ0a3g0aDREcnhLTTFhWXAtTHd0VW1keDdWbHBnUm1ndmJIa0FoV09jVk9iZXd3Si1sY3p3UGJnMnBvTVBSdDlsWWtUVERCemY3YXlZQWwtSVVpU1lB0gG3AUFVX3lxTE02OENhbGRCMFRIWEVJeldXNEJsd2JFYXRIbUVtYnVLdUpOdzhvYlkyYTZNWEpycTIzQ2pWaktQYnJUSV9NcmtlNWZLaWs0TkY0eDRZOUVHUm5jeEIzUDd4UUFMa0k5R05VWGY2RWxUSFBRSGdwUXFCTnVaWlNQSGRqWXdWOFdNYXBOTDFUV0UzUHBfbTFGQU00Sy02czBpWnB5a0g3THVHay15R3ZBYWdsRUc5WDZWQQ?oc=5",
+   "norm": "indian markets snap slide as crude oil prices fall sensex up",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices affect energy market dynamics and overall sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Indian Markets Snap Slide as Crude Oil Prices Fall; Sensex Up - Rediff MoneyWiz",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-23T10:57:10+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10549,6 +10549,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e6ca71675961177b": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11321,20 +11322,6 @@
   }
  ],
  "seen": [
-  "fbb2643702a719e5",
-  "524b0e877f1941b0",
-  "201f49a6df73e84c",
-  "11a0f52484be4618",
-  "de6a281bcbb7383f",
-  "c6c41e0158b7f212",
-  "01f5549280bbec9b",
-  "21a180ab22f3d9d7",
-  "5cbebf14c6f1df12",
-  "48e77b4b15129d54",
-  "2534b0038bdcdc3f",
-  "c2d0bbb668cc29d9",
-  "33c9b9dce0cc320c",
-  "8f76faf26e6d58c4",
   "53c115edc6c7bf0b",
   "03c28f52c870f63c",
   "6bd27ea905c57c0b",
@@ -15320,6 +15307,20 @@
   "068ee94d6f3dc33f",
   "dec565aac9b28ae2",
   "1ee4b920d3af31c0",
-  "986408973aa1112a"
+  "986408973aa1112a",
+  "831d9550c584acb4",
+  "41472d70985840bc",
+  "aff04b979cec9ad8",
+  "fe7fe1ad0153956f",
+  "b3232cffbf843e91",
+  "79f6e3fb9aa8207a",
+  "1e3e0cf6658a0663",
+  "6998380bdcb9167f",
+  "010af134fb446ccd",
+  "a1876c572c9b3823",
+  "e8201cad9bef92f4",
+  "6bddf8a97d110093",
+  "0f461c898947d415",
+  "f4a0a58d2b83970f"
  ]
 }
