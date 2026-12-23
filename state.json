@@ -69,144 +69,29 @@
    "ts": "2026-12-23T06:45:52.650246+00:00",
    "verdict": "positive",
    "why": "Markets track foreign investments, corporate buybacks, and government schemes to gauge overall economic health and investor confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2QxX2NNM3hKV0NCRWQwN1hESm5JYnpJdzBvWEJ6aU9tUE81NGxfczN4dkNLLTNlNUdDbVlOVFF3cnYyQ2NVckFOUnZ1b0tRLUJOeFFCcWU3bUg2X05tT3hTdXJpelBJeDY4V0J2SzlYSEMzZVNHbjRxWlVBSW45T2VhTW1wMUtqa3Q1MVExZGlvNGFGMWs3bWQ5ZloxSjJFQXhHRUhFNkVQTkVGRlNVUi1MUXBwUko5cUlYQWFR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "Brent crude oil prices have rebounded by nearly 14 percent over the course of a week.",
+   "ts": "2026-12-23T07:45:53.944298+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs and inflation risks for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQdIB_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The Indian rupee fell by 13 paise to reach 92.95 against the US dollar.",
+   "ts": "2026-12-23T07:45:53.944298+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imported goods and energy more expensive, which can increase overall costs and affect company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b4b49abfd55efcb2",
-   "impact": 6,
-   "line": "Crude oil prices have crossed $90 a barrel due to supply risks in the Gulf region.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjRMN1lZb3ZKSk5NUVpwY1VVR216NEpYd1Y5RjFMWFltUGJNTlhpQlducXpWTXh1bTZocTdlYTNJUmRrVUJYLW42dUdFVktBT0Fydi1wZmh5cHR0OHJtRWFsVkhqVkpFRGpCQ0ZPMWxNaDB5LUhuMGcyZXRTZVZHVGc4bw?oc=5",
-   "norm": "brent opens the week above 90 as traders price in gulf supply risk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream oil companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "houseofsaud.com"
-   ],
-   "title": "Brent opens the week above $90 as traders price in Gulf supply risk - houseofsaud.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T02:11:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d52586dce2d73a92",
-   "impact": 6,
-   "line": "Brent crude oil prices rose to $91 per barrel due to fresh strikes raising supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2NTZXNpdHdVMmVWdDJSS3E0SzJ4MU5wbDJFWUJsTGl6TFZ3cGl6M0NtWFlxdS16R3Q0N0hnYWtwN1NXXy11N1g3TmExQnZrUUx1QlQxZDhDVWMwZFZCVmo3TDhvVWl1ZEo4M2dWTGgtYjFBQXFOMXdKdUJUcUYwaDQyUkFhekJIUkhMeE8yby1VMzFFLUd1Unh2RkNpN1Buc21jbV80UlJvd01NRmNCY1ZIWFUwb0czbEVUeTRQWU1kS0tueGw1NEJmdU03SGY3MzA2R1hnSWx4c0dpRkE5RFpGR0pfOEd3UmZWNlhoLWZmS0lpd1FjWFFKTHhoUXhXcURrQ0hGeGNIYXo1SjYzdm44WHFOSkpDeXNBTUY2Z2lScG1hZ3fSAasCQVVfeXFMTU9JVEtOUHlzVzJTbFBMUExEV2tFNDd3ZmhJbXVMcFdyQkRDRzhKMTdYNWFRTEZVd29Zb2haaWtYLVJzdUpHR29JYm5VdmNac3QwSklHak5TMkp1UVhzMmdxbmkydlhJWWVFamtnYWVBeDJVUlZVd3ljX3Vvb0x5MVNwMWNfM3l1a29uT0FIMUpZSTdVaW5fTVg0X3BvdFFiZjBtdEZET29BSzVrSWQtWlE5VEhFZnNUVTU1dmR5OFBFT3JBYUE1MHQ4MTAwNTg4Yi00OXhpSkpLYlVsOWhSSmNsVUFfRjNCTXBLQ1NMYWVoYzd4RWJERDYzX2VKbnIyS1lkZWd4XzYzMkhiUGRXb2xXZkFtVEd5T0taMzlHeFE3Rkk0TGN1NHBzSlk?oc=5",
-   "norm": "oil price today december 21 brent crude rises to 91 as fresh strikes raises supply worries again wher",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T02:33:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "6220eace6ef88fc7",
-   "impact": 5,
-   "line": "Indian stock markets are set for a positive start while watching central bank stances, foreign rate hikes, and rising oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTFlQ1dNMDQ2aS1wM2NYTW82b18tdWkwem90XzRIeDlmQ3d1SmVsUkRpNmhwOEsxekRWaDBWZDhXbWdDQnViM2puMXZMc3pqeTdqUGhucFlqSlhrZWpmbHR0WnRsMWdNUVcyamtqYzdPUm02UlFNRkFEbnlseXlORU1ERmJWTDFsWG1FY1UxdXdiTTdqbUtyNk9ZNTZKbHpYc2h4RklNMFV1MDBGS0czVi1uUWEwVlNjaV9Kc2hhR1BQVXFFSlo0bFh0eHNkV1cyOU1sVA?oc=5",
-   "norm": "markets poised for positive start rbi stance boj rate hike and crude near usd 90 in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil is trading near USD 90 per barrel.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Markets Poised for Positive Start; RBI Stance, BoJ Rate Hike and Crude Near USD 90 in Focus - Dalal Street Investment Journal",
-   "topic": "market opening cues",
-   "ts": "2026-12-21T02:44:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c8d0296564f28e44",
-   "impact": 7,
-   "line": "Brent crude oil prices crossed $90 per barrel due to Iran expanding attacks on Middle East shipping.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YQV9Yb3gyV0x3YWI1YnJsTE0wVXo2T3l0WDllLXcxMXVDc3ZZSUkzLUVtYjM2ZXdyNGhYM0hjdG5BOGtZdm5yVFRfOFVXcm1Va2VFYThEa0w3clZXRkFma0hsbW80VEdUTGlQNE9Sc0tmMlpVT0E?oc=5",
-   "norm": "iran expands attacks on middle east shipping brent crude tops 90 up 49 this year",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly boost energy sector metrics.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Rising fuel and oil-linked costs hurt vehicle demand and margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Iran Expands Attacks on Middle East Shipping; Brent Crude Tops $90, Up 49% This Year - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T01:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "79c1198a3694285b",
-   "impact": 5,
-   "line": "India's bond yields face pressure from oil and the Reserve Bank of India.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVVMWmdyYzlqUUJxT1hYWUNIcm95aGoxTTJfU2NwLUFmVTc3aUVIMjNLNkhMLWF5c0tJakJ3ODJHeGRta1pBQWtmQWx1N21mUzJuMV9saWVnUGxPdm9NTmF4T1FJdDVuZnlnRjBrdkdLUXkyMWdIR0EzaUp6dVpGNFd1NGlwNm9SRkE?oc=5",
-   "norm": "india s bond yields face pressure from oil and the rbi",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Bond yield movements directly impact bank portfolios and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "India’s Bond Yields Face Pressure From Oil And The RBI - Finimize",
-   "topic": "Bond Yields Pressure",
-   "ts": "2026-12-21T02:02:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10519,6 +10404,130 @@
    "ts": "2026-12-23T06:55:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "59da9ac0249db673",
+   "impact": 5,
+   "line": "Brent crude oil prices have rebounded by nearly 14 percent over the course of a week.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2QxX2NNM3hKV0NCRWQwN1hESm5JYnpJdzBvWEJ6aU9tUE81NGxfczN4dkNLLTNlNUdDbVlOVFF3cnYyQ2NVckFOUnZ1b0tRLUJOeFFCcWU3bUg2X05tT3hTdXJpelBJeDY4V0J2SzlYSEMzZVNHbjRxWlVBSW45T2VhTW1wMUtqa3Q1MVExZGlvNGFGMWs3bWQ5ZloxSjJFQXhHRUhFNkVQTkVGRlNVUi1MUXBwUko5cUlYQWFR?oc=5",
+   "norm": "brent crude rebounds nearly 14 in a week is 100 oil back on the table",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices directly boost energy sector values.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Brent crude rebounds nearly 14% in a week: is $100 oil back on the table? - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T06:46:09+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "8097c1ca00f39194",
+   "impact": 5,
+   "line": "The Indian rupee fell by 13 paise to reach 92.95 against the US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQdIB_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQQ?oc=5",
+   "norm": "rupee falls 13 paise to 92 95 against dollar as fii outflows crude prices weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude prices and a weaker rupee increase import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Rupee falls 13 paise to 92.95 against dollar as FII outflows, crude prices weigh - The Times of India",
+   "topic": "Rupee value drop",
+   "ts": "2026-12-23T05:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d468c3126bcc8639",
+   "impact": 3,
+   "line": "European futures rose while Brent oil prices fell.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcE9oR0NFQnJwWEZoNUpPWXczSzlqVGRFOXYzUTFwUXhiTm1WVGJEdjhyWjk3RUtnTWhwMXJhOHVkZFNKbVQ0S3VxS3B2WU1vdGtPZFRBQmN5RzJ0Y1Rmb1lpSHR4cWpxZFRQQmJqWGRmVDZsemRmblBtSndJYlRLTjRMOTRBcDR0NGRqVW40WjljMG8?oc=5",
+   "norm": "european futures rise as brent falls",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent crude prices fell according to the report.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "European futures rise as Brent falls - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T07:21:20+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e66d70e16b362efd",
+   "impact": 3,
+   "line": "TRAI released a new order regarding tariffs for domestic leased circuits.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1dadllmTFVZU0lXc05hazdPU1dEMVI1NlQ2Y0JYbUtCTkRnbC1Oc3QtblNHZnNLWnlPTmo5a1lIZ1ZfMDY1ekdiT253c0p1ZUFPYk5CTjB6c0lsNTIxb0FKSFYySEVXci1fS180YVYzYVpCRW92bGhBdVZlZDExM1Z4RkRNX29CdVNBQmdZbHRhN1lZbXFOZDRLdGx1NFVQQTZFUE9NelkxMlQzMi1iaVZVVU56THlsV28zejdZRGVjN09ic2xxYzhDMmRGZW42OFZaeGdYS1M2c0VVdlpmbnJvN2FESFJ6Q2NWai1R?oc=5",
+   "norm": "trai releases telecommunication tariff 73d amendment order 2026 regarding tariffs for domestic leased circuits",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New tariff orders for telecom lines impact infrastructure and telecom service providers.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Indian Infrastructure Magazine"
+   ],
+   "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding “Tariffs for Domestic Leased Circuits” - Indian Infrastructure Magazine",
+   "topic": "Telecom tariff regulation",
+   "ts": "2026-12-23T06:16:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "4683a96935f4f428",
+   "impact": 3,
+   "line": "Kanpur's leather sector overcame a major US tariff shock in 2026 to achieve global gains.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWlJIRnh0aFBva0xpOGkwXzY5Nkc4dEtjeC1TbEpCNjFnU2hvN0xGMFVaeFROeDIyN2M4dEwyVGFwNlExRVRFWkt3U256U0toNEFXTG1rOGJWVFdmR29CTmVxdmthX3FnbTBnSjlKZXFrMzJNWldfNmx2aEN2V2MxTmNIZnpWMTNBV2F3bFVvTTNmMWMtcWhkUGJwRGpwaE9vd0R0b1E5Ml9VLU43VDB0VXZtTTJDRG8tYzUydkpHb3Bya2FsS1JRZHhqaGo5WW8tY3ZiX0dxZ0FjQVQ5VDZuTWZ5ZTBJRk8zMWc?oc=5",
+   "norm": "kanpur s leather sector stages historic 2026 comeback turning 50 us tariff shock into global gains",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "Kanpur’s Leather Sector Stages Historic 2026 Comeback, Turning 50% US Tariff Shock Into Global Gains - The Hawk",
+   "topic": "Kanpur leather comeback",
+   "ts": "2026-12-23T07:23:13+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10539,7 +10548,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "59da9ac0249db673": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10547,6 +10555,7 @@
   "71f2ea525b22bebe": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9f45fc2da04aad98": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
@@ -11310,26 +11319,6 @@
   }
  ],
  "seen": [
-  "41da22c99e09065d",
-  "ae45d35a75b7e72f",
-  "685a8f7bfda7df4f",
-  "5cdaf1cc89d6c1cd",
-  "c261878ee0046859",
-  "c0f2e44c94d88442",
-  "56785d207f175750",
-  "f5d518b6ba489452",
-  "b4cc260337434de8",
-  "a540d9fdb42c84dc",
-  "4ff925ea69b4db9a",
-  "f685d82b2b7844c1",
-  "02d0f334ba947862",
-  "f31d70a4ae3c068b",
-  "3c3b7322dfdf82bc",
-  "8762f32800bd063b",
-  "3a8c63e9a2e5f27e",
-  "cf5fbe9d440ecd0e",
-  "80cc34ca6215dcc6",
-  "b99712764d32b3ea",
   "6a727bbe3fe4e260",
   "64a5fc6823d1e5e5",
   "666f50cd370cac49",
@@ -15309,6 +15298,26 @@
   "e1cc7b42f19f15ba",
   "17ce15f423aac07a",
   "1398df549cc1ea70",
-  "67f59d7db356d886"
+  "67f59d7db356d886",
+  "98821d65995311ec",
+  "cef493c8a28b0ede",
+  "0cf31f97fd589c10",
+  "2204ffd165b30857",
+  "89b62cdfbbfee000",
+  "b76e264f61a823ce",
+  "08c37e827ca55771",
+  "c81650d7f4b267b1",
+  "6fd47cc77f135175",
+  "658c57deb3e60518",
+  "0066289c30212110",
+  "43e6b38257028893",
+  "7321245cf1cd1751",
+  "8a467b2823b6768b",
+  "43c9e538ef006350",
+  "59da9ac0249db673",
+  "8097c1ca00f39194",
+  "d468c3126bcc8639",
+  "e66d70e16b362efd",
+  "4683a96935f4f428"
  ]
 }
