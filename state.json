@@ -29,87 +29,29 @@
    "ts": "2026-12-23T09:15:53.895562+00:00",
    "verdict": "mixed",
    "why": "Markets care because a funding crunch for banks can slow down lending and squeeze bank profit margins, which impacts the wider economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3g3WVlhSGZyMWlLSmdleVpUVDluY0pHbFlLZHFwenNGcXczSTI3RUFmVWVraklFZVFyX3VfcF80QjFPNm9aUFNnWWhvRWM3czFIQS1XTHE3dFgydk84TklldFRJYzN0WnJrYTFMMkdhU1Z6WTZOSjlBQmljXzBjYzdHVExWQWhKMUs5UGR1VTMtTzcwb3ZjdnJpZ1o2RE5ZY3ZEelZXaWdWYmdLMFZJTVNXaVFCTnZqczVZa0tUelJqeS1OQ1h1Zzljc19acFhP?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "Shares of Indigo and HPCL fell after global crude oil prices surged 4% to $94.20 due to West Asia tensions.",
+   "ts": "2026-12-23T10:31:15.320836+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase operational costs for Indian companies, which can hurt their profits and the wider economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdHNzSGJQZjg4T3lBVmFnSW1venV3RjY1YTRVZlVqUnFCeWhpR2RURGtQTl9WU0l6a2NsdVRSaTN4VTR6UkhrbWpiTFYxaWxPdHkybnJNZFJTWUM0RmtvUTJRNkFrN2ZjcjVPeHhhajV5b0wxYXJKV2ZvNy0zVWQtR0R2Tm5GYzZCbEs1MVJ4cXg2NlA0WTk0SEpXV2tzSVZmb2lBQ0huMzB1YmlxZzh4NjdhOUtHVVN0bmJGZ09SMkZ1NnFjcHRpN1NBN0hNN2R3ZmVUcE5DeVR4Wlk0SkVHcTJwVlRwc2ZTS1NpMl9KMnhhSXRnbGfSAYYCQVVfeXFMUDN0YlJMZm9FQ1hEc0NxRWJhRzhEWUFDVVRVTnVSMGpQenJ5QlFiSDdUZHVoXzhVdVo3MEJGYjVDY2NRRlZ2VXpQbkRKWmdSaHJYX3dnRnFjbVlzbEs0MFBQMVJCQmtGWjFaM1UzNHMyTzZJRWxyTlZJckZfQXhxVnBIWU5rOUZBWG01MmlhRllpcUNqQjA1aW9wZEZFLTdIX29UU1JMQ3ZieGtZd2Iwci1xTlR6dUtTQlhMdEwyQ2xka1VwMWUzdmRiQXdrT2NBU0ZyYVI3MGRUWEE4OUY2UTFJcW8zOGFyYXRjWGt0bTF0cjJpQkZTcC1zdWpHeXdnWlo5QmxLQQ?oc=5",
+   "sec": "Infra, Metals",
+   "src": "UNCONFIRMED - single source (Swarajya)",
+   "title": "Indian Railways has approved 289 new infrastructure projects covering thousands of kilometers since financial year 2024.",
+   "ts": "2026-12-23T10:31:15.320836+00:00",
+   "verdict": "positive",
+   "why": "Investors care because large government spending on infrastructure boosts construction, manufacturing, and logistics companies, which helps the wider economy grow."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "584dc39dc30411cd",
-   "impact": 5,
-   "line": "Crude oil prices slipped due to profit-taking following earlier increases caused by attacks in the Persian Gulf.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNekkydk45SXQxMXRseFRvZkhWbXo2UjJJY3h1eTA0TlhvcVl6c0lpTC1sY2ZKRVpfYl9ZSlpuakdwV3c4Wk1PZFNnUGFyWEh1d2p5bFc1YVdjUUxhaUJHRldPTHdQMjhOYzIzNHVCYy1fZGRCbWxQTW5XQ0VLUVdfTXB5Smo2eXh3cmJnUHdGV3JlSzFjUUxNanpRUTZMallYMlNLcDNRMU50Si1jWVhfd05ma01GUXg2M1NYRUJQRzZDNGp1bWVZckZ5UldfQQ?oc=5",
-   "norm": "crude oil slips on profit booking after persian gulf attacks lifted oil prices by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices saw increases followed by profit-taking.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Slips On Profit Booking After Persian Gulf Attacks Lifted Oil Prices By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T04:48:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "be049b50c7fb906b",
-   "impact": 7,
-   "line": "Indian stock markets opened lower as crude oil prices crossed $90 per barrel and worries over inflation and the rupee returned.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzc3TVdVcl96MWdUMTJ4Nmh5ZmNvT3gtdnVSazhtb242WGNQTk5xWGxNUk1oc192aFhiRzlPUk54V0lFLU0xcjA5R243SWlva1RCVnVfUm11c0ZVU2NMRW84OEFjaHdBZ3hXckVQcGhJQzd2eDlSQzR1bDM4UTVDS3lpemVkbW0xSnZVRGZGaGFRRzVHb0pTal9ReURaSFFpakVKcTFmdzRfN1d4NnNyazlVYW1pNWw0Njl2amVVblhVQ0ZfRnd0MjR2c0NITFh1LVJTMi1vcjZ3QUR1OXNQVmJtYVUyMDExcUxj0gHvAUFVX3lxTE5tb0VhX2tiQ3pZQ1Q1VlBHUGtBQmVDRUFXc1dybV9WODl1MjFVUnlLZExjaXNfUGdKck5JcWV3R2taMldwVWlGblY3VlJFVFpYMFVISVFUOTZ1UGlBZE5uU3QzcDl6X3pYaXJuLURoWmc1dXQyRFRuTzhaV3p5b1JPRkFDUGtIRVJNV2F6dmNEN3d4bFF2QXBwWGdNMnVNSU16ZVBPQklxakY3bUx4ZnJxaWVEYjlyNFVZQWoyM2U3UUR1UDFHZGhQRG4ybnM3YVpzM2dmVFJVMnh3bjBrdElVU1FQU3JzZG1URkNha2FB?oc=5",
-   "norm": "stock market today sensex nifty open lower as crude oil crosses 90 per barrel rupee and inflation concerns return",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil costs and market negativity impact sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "News24Online"
-   ],
-   "title": "Stock market today: Sensex, Nifty open lower as crude oil crosses $90 per barrel, rupee and inflation concerns return - News24Online",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-21T04:24:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "9fa4d31529016c79",
-   "impact": 4,
-   "line": "Banks asked for less money than offered in the Reserve Bank of India's latest 28-day auction.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227",
-   "norm": "result of the 28 day variable rate repo vrr auction held on december 21 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Indicates comfortable cash levels in the banking system.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 21, 2026",
-   "topic": "RBI liquidity auction",
-   "ts": "2026-12-21T05:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10475,6 +10417,94 @@
    "ts": "2026-12-23T10:10:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "feb464ec3eb5a556",
+   "impact": 5,
+   "line": "Shares of Indigo and HPCL fell after global crude oil prices surged 4% to $94.20 due to West Asia tensions.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3g3WVlhSGZyMWlLSmdleVpUVDluY0pHbFlLZHFwenNGcXczSTI3RUFmVWVraklFZVFyX3VfcF80QjFPNm9aUFNnWWhvRWM3czFIQS1XTHE3dFgydk84TklldFRJYzN0WnJrYTFMMkdhU1Z6WTZOSjlBQmljXzBjYzdHVExWQWhKMUs5UGR1VTMtTzcwb3ZjdnJpZ1o2RE5ZY3ZEelZXaWdWYmdLMFZJTVNXaVFCTnZqczVZa0tUelJqeS1OQ1h1Zzljc19acFhP?oc=5",
+   "norm": "indigo stock price hpcl share price fall as brent crude surges 4 to 94 20 amid west asia tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices negatively impact refining margins and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Indigo Stock Price, HPCL Share Price Fall as Brent Crude Surges 4% to $94.20 Amid West Asia Tensions - Kotak Neo",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T09:36:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7f40532d319d475d",
+   "impact": 4,
+   "line": "World shares are mixed after technology and chip stocks fell in the US.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTZGMzg4QTZBRGFfR2tEekZ2RER4R3lXRFhzaGNyRGQ5Y05za3VnY2s2XzJqTmhQckxvcXVWek50QkN5Q3B5TDV3MFhZZEpETm41NjM4S0JzU08yLTg3R1BwVGJ4emhpbFZRbktoOU1FMFdiTUw4c01tdHI0VmM5Znc2T2FZdDJXX3lUNHV3eHppX1ZzUWJTUHp0d01OcTRrWXhrSElyTHhhNWJiWFpIY0xnWDBabTR3bUpN?oc=5",
+   "norm": "world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent crude oil prices fell by three percent.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Chip stocks sank on Wall Street.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "KOB 4"
+   ],
+   "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - KOB 4",
+   "topic": "Global Stock Markets",
+   "ts": "2026-12-23T10:02:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f3cf622cfa7659ff",
+   "impact": 5,
+   "line": "Indian Railways has approved 289 new infrastructure projects covering thousands of kilometers since financial year 2024.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdHNzSGJQZjg4T3lBVmFnSW1venV3RjY1YTRVZlVqUnFCeWhpR2RURGtQTl9WU0l6a2NsdVRSaTN4VTR6UkhrbWpiTFYxaWxPdHkybnJNZFJTWUM0RmtvUTJRNkFrN2ZjcjVPeHhhajV5b0wxYXJKV2ZvNy0zVWQtR0R2Tm5GYzZCbEs1MVJ4cXg2NlA0WTk0SEpXV2tzSVZmb2lBQ0huMzB1YmlxZzh4NjdhOUtHVVN0bmJGZ09SMkZ1NnFjcHRpN1NBN0hNN2R3ZmVUcE5DeVR4Wlk0SkVHcTJwVlRwc2ZTS1NpMl9KMnhhSXRnbGfSAYYCQVVfeXFMUDN0YlJMZm9FQ1hEc0NxRWJhRzhEWUFDVVRVTnVSMGpQenJ5QlFiSDdUZHVoXzhVdVo3MEJGYjVDY2NRRlZ2VXpQbkRKWmdSaHJYX3dnRnFjbVlzbEs0MFBQMVJCQmtGWjFaM1UzNHMyTzZJRWxyTlZJckZfQXhxVnBIWU5rOUZBWG01MmlhRllpcUNqQjA1aW9wZEZFLTdIX29UU1JMQ3ZieGtZd2Iwci1xTlR6dUtTQlhMdEwyQ2xka1VwMWUzdmRiQXdrT2NBU0ZyYVI3MGRUWEE4OUY2UTFJcW8zOGFyYXRjWGt0bTF0cjJpQkZTcC1zdWpHeXdnWlo5QmxLQQ?oc=5",
+   "norm": "indian railways sanctions 289 infrastructure projects covering 16 637 km under pm gati shakti national master plan since fy24",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Sanctioning of large railway infrastructure projects directly benefits construction and engineering companies.",
+     "sector": "Infra"
+    },
+    {
+     "direction": "up",
+     "reason": "Railway expansion increases the demand for steel and other industrial metals.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Swarajya"
+   ],
+   "title": "Indian Railways Sanctions 289 Infrastructure Projects Covering 16,637 Km Under PM Gati Shakti National Master Plan Since FY24 - Swarajya",
+   "topic": "Railway infrastructure projects",
+   "ts": "2026-12-23T09:39:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10500,7 +10530,6 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "7f40532d319d475d": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10510,12 +10539,11 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "dec565aac9b28ae2": 1,
+  "dec565aac9b28ae2": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
-  "f8f66f2935ba8533": 1,
-  "feb464ec3eb5a556": 2
+  "f8f66f2935ba8533": 1
  },
  "risk_history": [
   {
@@ -11280,22 +11308,6 @@
   }
  ],
  "seen": [
-  "bde35d492cb22203",
-  "8fa2389f1065c2f9",
-  "721bcf7be8793c20",
-  "059addb1f1dd1901",
-  "c75bb030a788ff0d",
-  "06bfd1c9c125b586",
-  "523241c9376be72a",
-  "7f4302ba2930777b",
-  "b080df0d4b1b6352",
-  "c7c08ab643b60879",
-  "c6b5a4b20d271b41",
-  "35397d8e80ebf782",
-  "9a31b33cdb3aa080",
-  "3e26a9a45dcf1bbe",
-  "b87c712c029888a0",
-  "74f90b43696f9a47",
   "c499a771272e682d",
   "f6ab2a46e2fcb46a",
   "a365ccde7199db69",
@@ -15279,6 +15291,22 @@
   "6b59fabd85c3f6e1",
   "908de0175b300842",
   "2f5f31da29f1f20d",
-  "067ac7084e0f0052"
+  "067ac7084e0f0052",
+  "eed946631723b798",
+  "ed6064cc291e6bcd",
+  "116698ddac554804",
+  "6dbada58e8f5c05e",
+  "4a7cf8e01b6d34f5",
+  "da03d94b8c2fd1d6",
+  "389b6788c6e42d77",
+  "180397a76faf4407",
+  "afe406ebbfb16465",
+  "15b2628c010fe2e5",
+  "76067bf4a350f42b",
+  "37ea3e85c20905bb",
+  "f37f1935d680d587",
+  "feb464ec3eb5a556",
+  "7f40532d319d475d",
+  "f3cf622cfa7659ff"
  ]
 }
