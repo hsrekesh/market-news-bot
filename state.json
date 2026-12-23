@@ -1,58 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "68c8fead80ee7928",
    "impact": 5,
-   "line": "Brent oil prices stayed above $88.68 per barrel following commentary linking it to Goldman.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHFOTm43Mk9qZ0szWDhrS0c5VXJmZ3RmcmZvMzJiQWhkaFN4Uzl3Tm1oWEVQSGpMOE5BWWhtVUFyd0FVMmV1cG92dklDekh6Vm9va05sc3kyMEVfc3NwbnE3YktoMmI3c0wtd1BwVmhMeXVmNTFOUVRiNzYtb2ZsbkVIVXJzMkhnckg2czE0SHRxQmc?oc=5",
-   "norm": "brent held above 88 68 as goldman linked its g",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Pluang"
-   ],
-   "title": "Brent held above $88.68 as Goldman linked its g... - Pluang",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T07:07:43+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tUUZRSkE4WGJMY0hmSzZ3X0dVTlZGRFhIMjBMcEdVU3lSanVkUUcxR2dGTFA2a1ZFQmMzaTlWbWhMSHVnYUdIOU1jbWNtakpwRVVCUTB2TEV6WEVlZjhrOWxaSQ?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (kaohoon international)",
+   "title": "US inflation came in higher than expected, pointing towards further interest rate hikes.",
+   "ts": "2026-12-23T15:15:56.044065+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets watch US inflation closely because it dictates the cost of money worldwide, affecting investments in India."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e82830c4640297b5",
-   "impact": 6,
-   "line": "Crude oil prices stay above $90 per barrel due to ongoing risks near the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hOHVXMkljOXZZTDJQb3ZEZlZ3RHY1QnJXVUk1QTNWM2FmX3AwN2FDLWI4Q0w0dVRpMDYza2hFS0tJRUtMbVc5eDBKc09qUUphLXE3LXpIRGV4aWJELWtjcno2V1Z4RW5va29kb0FGZHpNZTFZRDd3?oc=5",
-   "norm": "brent extends gains above 90 as hormuz risk persists",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Crisis Monitor"
-   ],
-   "title": "Brent extends gains above $90 as Hormuz risk persists - Crisis Monitor",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T06:28:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2RLUlV1b0RPNDdTcW9idGlRWUd1dzNGZ2pleEpQQ0xpSlkxeVNfT0pXR3FDaXh1ekNFUGFpSnNxR1N0TWRqcEdSRkFNdEkyeEhKRkc1RGFUNHRiQjBvSFdJLWZtbWpLWTEwdjN4YWhkRUFyNGcyYTU1Yzl3NDcxM1ZtZTI2VmU0dmYtOEZyWnl4NFlnUDRqZTU1RGpGNFZIc3lSVzd1ZEpnNWtfamEySw?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "US inflation rose to 3.8% in November, which keeps the focus on potential US central bank interest rate hikes.",
+   "ts": "2026-12-23T15:15:56.044065+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher US inflation and potential rate hikes can pull foreign money out of Indian markets and weaken the rupee."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10419,6 +10388,58 @@
    "ts": "2026-12-23T14:33:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "20831288fbb4f9f2",
+   "impact": 5,
+   "line": "US inflation came in higher than expected, pointing towards further interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tUUZRSkE4WGJMY0hmSzZ3X0dVTlZGRFhIMjBMcEdVU3lSanVkUUcxR2dGTFA2a1ZFQmMzaTlWbWhMSHVnYUdIOU1jbWNtakpwRVVCUTB2TEV6WEVlZjhrOWxaSQ?oc=5",
+   "norm": "us inflation exceeds forecasts as robust gdp growth reinforces january fed rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US interest rate trends influence global tech spending and currency exchange rates.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kaohoon international"
+   ],
+   "title": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate Hike - kaohoon international",
+   "topic": "US interest rates",
+   "ts": "2026-12-23T14:48:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "95b3267fe7ffcf90",
+   "impact": 5,
+   "line": "US inflation rose to 3.8% in November, which keeps the focus on potential US central bank interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2RLUlV1b0RPNDdTcW9idGlRWUd1dzNGZ2pleEpQQ0xpSlkxeVNfT0pXR3FDaXh1ekNFUGFpSnNxR1N0TWRqcEdSRkFNdEkyeEhKRkc1RGFUNHRiQjBvSFdJLWZtbWpLWTEwdjN4YWhkRUFyNGcyYTU1Yzl3NDcxM1ZtZTI2VmU0dmYtOEZyWnl4NFlnUDRqZTU1RGpGNFZIc3lSVzd1ZEpnNWtfamEySw?oc=5",
+   "norm": "us inflation rises 3 8 in november keeping fed rate hikes in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US interest rates can reduce tech spending budgets in the US.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
+   "topic": "US inflation rate",
+   "ts": "2026-12-23T15:09:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10434,7 +10455,6 @@
   "0d32a760997daede": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "20831288fbb4f9f2": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -10449,9 +10469,10 @@
   "770c509a4950b036": 1,
   "7dabaabf60212811": 1,
   "8770d6c3026de17f": 1,
-  "900d215cb0b98b0a": 1,
+  "900d215cb0b98b0a": 2,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a2db02ec7827eeeb": 1,
   "ac649e20e7f13197": 2,
   "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
@@ -11248,20 +11269,6 @@
   }
  ],
  "seen": [
-  "0ecfa84a63fdff65",
-  "0c2f2f5ba74b2957",
-  "8f4bda5962a2d9b1",
-  "b69244b0b18bd5b7",
-  "3bd3192f3f2a632d",
-  "519df8bfc928f741",
-  "3b9549f486ecffa8",
-  "492a317b2caf9247",
-  "4533b3007dd9899f",
-  "d40f4eb8777540a3",
-  "2e3c4ebbb497b5cf",
-  "bedbbb6cb6915fa7",
-  "5527c459f4c9b316",
-  "64a06d86142ca77f",
   "75b6461e18795d20",
   "e95441f45e5ea7dc",
   "5c3ac6d74eaaa6d5",
@@ -15247,6 +15254,20 @@
   "e4560bc08b82fd5f",
   "7acedc7cc5336a81",
   "51815e2303f9ee0a",
-  "f24df9ad5d597a08"
+  "f24df9ad5d597a08",
+  "d7fafff2c9ea0ae3",
+  "7a2586c243def05c",
+  "4f6c5758488261df",
+  "b9cd6aca159579e1",
+  "d55b3e5dfdddbdcc",
+  "18e061be98c65854",
+  "ec133c4015af3d52",
+  "1db1cd0084b1af1e",
+  "9750cf44a14578f5",
+  "c2fe0dff2488f0c8",
+  "29d7a02be1a966fc",
+  "20831288fbb4f9f2",
+  "95b3267fe7ffcf90",
+  "10c5868e6cf8196e"
  ]
 }
