@@ -35,37 +35,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "5373747f3a1b329f",
-   "impact": 7,
-   "line": "Brent crude oil prices jumped to $90.53 per barrel due to Middle East tensions and tanker attacks.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaElIektGbzllOTJXaVd4TXdzdWRpZzJxcnVCZHJ6d3BGRTEwWkJaOVF5RmwxLWd4QUtDLXN2TzFiNjF4Q3FINnkxeE9NanByV19naFBsVUVPR0RxS2ZSREZOX1BUcUFtS1FPZUZpT2FaVmxmTDZ2dkZXblVLSU1kc2FPR1Y1ZmI0LVRBczJ5V1IzZWFpSmNzY1dlZE45TGlpVkFfbHZqRnVBY2pQTExtcWVBNThFck4wT29mNWNaOXAyYVQyZGwzVGlrNFlVaFdGTUhFanN0SmZCcWJK0gHvAUFVX3lxTE1ZVjc1TXM5VWR4M0E3UGJtWjdSSnNvcEVtZGVhTmQ5TlVjVHhVWWdoT2dsOUY3MU9fckJ2bkVLQlJfM1M1bHJEVU1wQ3N1OWxkNTN0WEo2alBLUUstX3hSTllMZ2N0ZjBEYmltVnRYYV8tNUdZWjB1LUhaQnZhejUyTEhtbVRpREdyVEw0RlozZWY2bzc1NVRUTUsycUd1ejNBSTU4eE9Ja1Mwek90U1Btd3lBZjczYkg0MzN0ZDFrekJfSWd2SVhjdXREcU9FSHEzb0JUUG9zR2NmQ2RxU2QxeUplUVh1Y0xfWGlaQXR3?oc=5",
-   "norm": "brent crude at 90 53 barrel mid east tensions fuel oil market rally tanker attacks raise concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices bring attention and potential gains to oil stocks.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can negatively affect auto demand and input costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Gulf News"
-   ],
-   "title": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns - Gulf News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T04:33:29+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "584dc39dc30411cd",
    "impact": 5,
    "line": "Crude oil prices slipped due to profit-taking following earlier increases caused by attacks in the Persian Gulf.",
@@ -10480,6 +10449,32 @@
    "ts": "2026-12-23T09:13:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "067ac7084e0f0052",
+   "impact": 3,
+   "line": "The Reserve Bank of India released the full auction results for Treasury Bills.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
+   "norm": "treasury bills full auction result",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks participate in government debt auctions for managing short-term cash.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Treasury Bills: Full Auction Result",
+   "topic": "Treasury Bill Auction",
+   "ts": "2026-12-23T10:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10487,7 +10482,7 @@
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T08:46:00.871658+00:00",
- "last_risk_check": "2026-12-23T09:01:27.599439+00:00",
+ "last_risk_check": "2026-12-23T10:15:52.399842+00:00",
  "last_wrap": "2026-12-22",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10505,6 +10500,7 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "7f40532d319d475d": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10514,11 +10510,12 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "dec565aac9b28ae2": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "feb464ec3eb5a556": 1
+  "feb464ec3eb5a556": 2
  },
  "risk_history": [
   {
@@ -11276,24 +11273,13 @@
   {
    "score": 49,
    "ts": "2026-12-23T09:01:27.599439+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-23T10:15:52.399842+00:00"
   }
  ],
  "seen": [
-  "2b870e5931accc6a",
-  "5d743859eec89868",
-  "5f789425bb946d5e",
-  "8226e9a0466d4323",
-  "8255f3a6e2677880",
-  "a6654aad684c8629",
-  "0ea5f37b46ebc6d5",
-  "9b0737cd2c3def2c",
-  "f1fdd853b01ff615",
-  "83ed9a97c51d7746",
-  "79253e837aacbcf1",
-  "9cc0dd0a13005c6c",
-  "fa91e4defd523687",
-  "ae3704d8d4fa7534",
-  "e3b1f3b9c3e7497c",
   "bde35d492cb22203",
   "8fa2389f1065c2f9",
   "721bcf7be8793c20",
@@ -15278,6 +15264,21 @@
   "337cd3e9f23986c3",
   "530aea1b1689c39b",
   "f88698ef0978f5e0",
-  "a64efb33515e34a2"
+  "a64efb33515e34a2",
+  "4ff4e4b3e6123b01",
+  "05c39dd4408824ae",
+  "e6239e37fe88726a",
+  "59f1b1d365d37561",
+  "6e69d417a17b786f",
+  "efedd75e82cdf569",
+  "243956035df783d6",
+  "6793cd97cceaa958",
+  "31ab32fb4a4f2633",
+  "eafa474d18973d2a",
+  "6e913d866f4f390d",
+  "6b59fabd85c3f6e1",
+  "908de0175b300842",
+  "2f5f31da29f1f20d",
+  "067ac7084e0f0052"
  ]
 }
