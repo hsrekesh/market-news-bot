@@ -89,97 +89,19 @@
    "ts": "2026-12-23T11:16:07.649034+00:00",
    "verdict": "positive",
    "why": "Markets care because foreign money moving into the country pushes up share prices and shows that overseas investors have confidence in Indian companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOU9lQ29OYW15Tm4zNzlxZ1duOEtYYmlsNUFqbERrbVVyUVVqdjlsLXRnbFU1QUxTTDQ2VUxOUVRIZWdmOEhUUWFhNUR0Z3BmRi11NkF6RUxlNGlOb0d6T3NkWV9Xcno1VGNTa0hNczlQZEtPYnY3STRBVTV4cGhPdjV1R0l1bDNSRUwySjV3NS1xUlJhdEFvM08yNFJ0ZEk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Forextraders.com)",
+   "title": "Brent crude oil prices dropped by 2.6% after Donald Trump signaled there will be no action against Iran soon.",
+   "ts": "2026-12-23T11:31:15.993308+00:00",
+   "verdict": "positive",
+   "why": "Crude oil prices directly affect the import costs and inflation levels of oil-importing countries like India, making price drops relevant to the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "24ba0fb38860d730",
-   "impact": 3,
-   "line": "The MXV-Index increased by nearly 1.5 percent, driven mainly by higher prices for cocoa and crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTR0V3dhWlR4Mzd2QTRHTnNqdzJLOHJUWnI2UlRtNXgwczJfcGMyelVYNllWRHRub3BJcm5yX3JqTlJ0NGJXTHliRFJMaDZBbGFyVDhuNGdPTjNXemgxNWJ1Y200UDRzM0hGWjl3VU82NGl5M0hJYXpDdkRIVm5iM0RLSExvZmlwX3JvWlEwTmtOUDdM?oc=5",
-   "norm": "mxv index rose nearly 1 5 with cocoa and crude oil prices leading the rally",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are leading the commodity market rally.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cocoa prices are rising, affecting raw material costs for food and consumer goods.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "MXV-Index rose nearly 1.5%, with cocoa and crude oil prices leading the rally. - Vietnam.vn",
-   "topic": "Commodity price rally",
-   "ts": "2026-12-21T04:59:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "56635491ee529f39",
-   "impact": 4,
-   "line": "The Indian rupee rose slightly against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEZ6WTB4YkVGTmJJb0kzandJbjZGczBtWHpXdUdqdEdRbHpCdk5rOHV2WDNxcUdsRkRaMTlrbGx5QWdzQWhJdFJlZlVEUVhmNGlHMnUxNzNJa21WVjFDVGVpWEdLeDQ5eWhsYlJFZkVWQTlxMVJaaUNyZS1CR3lSSkJPaUlNRUxwaWpodlNvaXpJaS1XNS1qcG9xOVlIUEhzQmh1S3oxczFZWkZGek11eDJGZGc5R2xYRnRSYktoTTRpenY5ejMybko2bjl2UdIB0wFBVV95cUxNQUU0Ykt3SFA1blFMd1R3cElQU1hweE9GQVBBSW1XcDhCYUR4LW9ZYmN6ZnB3VjZvSFF4ZHpJblI0bExDRmZhUkFlR3dKTUJIZThGcE1Kb0thQnRtbWJDN2JwQWNpdHVvRGx5NkhTQjlHbVRYWDVFazNIRDYtX21iaWt4MFYwN2hrX3gxN256N051Q3V5VFBXY2lxLVNHMk1uWXpkNmNGTHJZVkdXNWE5c2ppOWd3WVVHQVBWVjNNVk9qSjZBV2pjWDlWZEhkSWlJV0xj?oc=5",
-   "norm": "rupee climbs 14 paise to 92 24 against us dollar foreign fund inflows cushion crude oil shock",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil shocks impact energy companies while currency shifts balance costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Rupee Climbs 14 Paise To 92.24 Against US Dollar, Foreign Fund Inflows Cushion Crude Oil Shock - Free Press Journal",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-21T05:12:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "13e50353e638c148",
-   "impact": 6,
-   "line": "Nomura expects the Reserve Bank of India to pause interest rate hikes in February.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbXVwRk9BWVIzMGVQb3R2cVA1LTY3NTR6aTV4M2l3X2IzZ3hLUjdEQXN4cVhRX0FlcDkxZmdFdVBpYlV0WHB3ZW80TzlDNWY5NVdOVUZxS2F2LW5XckZ5bHJ3ZWhUeVh0V05PUkRaZVU3NzNPRUZMOHZCR1RmVHJEQTdkQVJNUDhHU0dBM0ljSFZ0ZFc1NDZXZ0JmT0ctMWtUNzh6OFJJb2VVb3pEdXllTmx2bGQyTTRWQ2g4MUJWOTJHMXQ4R0lCc1BCd3F5S2hFTEU5S21mdEExSTl5dGxJTHAzTnhkOWMzMEQxRlk3UFhYWE1JLWZvRVR1TlBJUQ?oc=5",
-   "norm": "rbi likely to pause rate hikes in february after 75 bps tightening since october nomura sees extended hold",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "A pause in rate hikes can stabilize loan demand and reduce pressure on funding costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable interest rates encourage property buyers and improve housing demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "RBI likely to pause rate hikes in February after 75 bps tightening since October, Nomura sees extended hold - TradingView",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T04:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10523,10 +10445,93 @@
    "ts": "2026-12-23T11:00:07+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ac4c81b3a7068c13",
+   "impact": 4,
+   "line": "Indian stock markets rose slightly after falling for two days, helped by a sharp drop in crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3l5ZEJVaUhIaTBTVTc4QVFPV1dJdUpRM29xLXpreG84S2dkS2FFeDhyenZIazNyN0wzeW9MV1VZNTdXNlBQMUU5UFVvbEhHbFMydFhLX1BLUDJhMjB1VktVWUM0eHlaS2plNS1KaVlaS2JaTFJXUllNbE4wLXM?oc=5",
+   "norm": "markets snap 2 day slide amid sharp fall in crude oil prices sensex up 134 points",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can affect energy company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Deccan Herald"
+   ],
+   "title": "Markets snap 2-day slide amid sharp fall in crude oil prices; Sensex up 134 points - Deccan Herald",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-23T11:04:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "bc691500be682454",
+   "impact": 3,
+   "line": "World shares went up while oil prices dropped as people waited for US inflation numbers.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHdjV19JTkZNMHI0RHpid1R1VGswTExtUVIyczduZ3ZZa2lOYWhrS000dWVBTGJWU2pzQU5INmN1VU5zMlF3Q19aeklyaDhUUllMbEM3a3BxNzBPdXRPQzNGLTBURzd3MUVmaTI4a21aejNGRHhodWFqLUMwR0lMcWNEUnZrejktaEwtNTZIa20wYjZYQ0JsWGxMblVGc0YzOGlsVUkyREhHSTUzQmNqeDc1Y1Q4SnMtak1WMUdfbTg?oc=5",
+   "norm": "global stocks rise ahead of us inflation data as ai doubts linger but oil prices slip",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil prices slipped globally.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Straits Times"
+   ],
+   "title": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip - The Straits Times",
+   "topic": "Global market trends",
+   "ts": "2026-12-23T11:12:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "559fbdd6115545ab",
+   "impact": 5,
+   "line": "Brent crude oil prices dropped by 2.6% after Donald Trump signaled there will be no action against Iran soon.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOU9lQ29OYW15Tm4zNzlxZ1duOEtYYmlsNUFqbERrbVVyUVVqdjlsLXRnbFU1QUxTTDQ2VUxOUVRIZWdmOEhUUWFhNUR0Z3BmRi11NkF6RUxlNGlOb0d6T3NkWV9Xcno1VGNTa0hNczlQZEtPYnY3STRBVTV4cGhPdjV1R0l1bDNSRUwySjV3NS1xUlJhdEFvM08yNFJ0ZEk?oc=5",
+   "norm": "brent oil falls 2 6 as trump signals no iran action soon",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices reduce the revenue of upstream oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Forextraders.com"
+   ],
+   "title": "Brent oil falls 2.6% as Trump signals no Iran action soon - Forextraders.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T10:17:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T08:46:00.871658+00:00",
@@ -10552,7 +10557,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "ac4c81b3a7068c13": 2,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11335,25 +11339,6 @@
   }
  ],
  "seen": [
-  "f07f3f3565b4cbb3",
-  "4ef061021db1c0ba",
-  "d828697504ec0b4d",
-  "994af243dfd107e8",
-  "fa0f7c216d3b38e2",
-  "d7f691b0d2166dff",
-  "393b12549c9e16a1",
-  "111b18ff065fc2b9",
-  "cb363989cfadfcfb",
-  "441e59c0f0d2c0ca",
-  "d1ba4d8ae9097f60",
-  "8cbacde5f4a1576b",
-  "aa20f3405af9c958",
-  "3c91f672a5b50b87",
-  "2db6507ed92be056",
-  "a5fd3488d325bd49",
-  "4e85915be74b4c0f",
-  "b3457d1569e09c63",
-  "17d71afab8fa2727",
   "cd8c9c18cfbda23d",
   "e8b021c97b537982",
   "db055ee4556b793e",
@@ -15334,6 +15319,25 @@
   "d83d30a2ffd04a59",
   "e6ca71675961177b",
   "7bd11cc44e27ad8e",
-  "180e7f91e8c4c027"
+  "180e7f91e8c4c027",
+  "493e64dd7980c2f9",
+  "e6dca1974946ec94",
+  "936c04995e0ee7e6",
+  "dbeb3cbcc4497189",
+  "14820b350fd05128",
+  "f752d9894a87e712",
+  "5290a45b626fb448",
+  "f05335e4dec301bb",
+  "425245332d4e1d4e",
+  "ca26d5a99b591b0e",
+  "e297200f0fbbc390",
+  "05d73d3e33c7c59b",
+  "8e34d0e1a6182710",
+  "a7a7142256462292",
+  "15e2b747ef946233",
+  "d9292d4dd4dafe66",
+  "ac4c81b3a7068c13",
+  "bc691500be682454",
+  "559fbdd6115545ab"
  ]
 }
