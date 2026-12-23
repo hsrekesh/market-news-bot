@@ -34,61 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "d5c9007e213b3e89",
-   "impact": 4,
-   "line": "Indian stock markets fell in early trading because crude oil prices went up.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmFDWFgxc2J1eGFuVWxoZHk4TGRjLUREVDk5b3B6RmZVMzRSTnJHRVpGdkJZR0dVNGx2aGdsOFdVd2xfNlZBZUpOb05UYUU1VnA5M01QdE9vWjNOQmtXTFpuZ19uSUh6cTR0ZXJHVXpBbTJfd19aREFFdHVrOGJWay1DR01FRkJ2VlVfSDdleWg2NEswaTVValZ0TUFWLUZjeWxrMU5oeklTRFpzRVg1UzR4bmZwSVRq0gHGAUFVX3lxTE05ZHd2dHl3WU02SGdqcVY1bERjSmE5MW1aSkVLZXZKVEs5QllibFNXN2NZMUg0eVF1VTNObEJxYi1CaG9RaENuYkJLdEV6QXVJanFTeDhINnE4T1NNSHlna3NWZGpZQjF3YW9TU1BKMThUMFdDWTduXzVuR2tzend0Qmh1UFQwcE9rUjF1OWRWeFR6YmN4bzlFQjdvWjBhQUEzRXYzOXRSWEQzOF9uYW5ybm1DckJma2tpbXhIYTlIWHZwd0t0dw?oc=5",
-   "norm": "stock markets decline in early trade on rising crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market decline in early trade due to rising crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The New Indian Express",
-    "bfsi.economictimes.indiatimes.com",
-    "The Hindu",
-    "cfo.economictimes.indiatimes.com"
-   ],
-   "title": "Stock markets decline in early trade on rising crude oil prices - The New Indian Express",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-21T04:34:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "13fef186884203a8",
-   "impact": 6,
-   "line": "Indian stock markets fell because crude oil prices went up.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3NnWjVCWUhqdWdNNGZ3RjlONDVHaXdnM2lPUzI0STdFempZTlpKNTRHR3p6Qkx3cmRiYzIwMGtIRC1IXzlfT1FXd0J2ZndaNEMwQVVfbU1HTmNnM29FT255RUY2V1AybXctN3dfV1JCOWdGOFhESkVLeTdJZDVscGpTcUlhY2RyT2M2TjJvQlFDTF91a0t1c1hVTGtWV1lqT1HSAacBQVVfeXFMTnhTTGhyNTY2bEQzNk5VbHVKSmdQREp5d1ZQZ1g4b2l6UmFSVFBER1otV2tueGhFN1dRaXJKTEk4NGlYYjRVUmtRdm9xNWx6NWt1bml6cTJrMzMwcU1OdkZ4dkhzSkpUb1EtVllJZHNfbHVvOTFLZlV1SHVEZkhqcTdKYmQ5MFlnNXVuMUJ5ZE5ha1UzWWVWOXp0WGRrX1ZHR19OQ1V1cHM?oc=5",
-   "norm": "indian stocks decline on rising crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices negatively impact overall market sentiment and energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Indian Stocks Decline on Rising Crude Oil Prices - Rediff Money",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-21T04:34:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "c9b9dce1a35b44f4",
    "impact": 5,
@@ -10377,7 +10322,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "BusinessLine"
+    "BusinessLine",
+    "TradingView"
    ],
    "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93 - BusinessLine",
    "topic": "IT stocks and rupee",
@@ -10488,6 +10434,52 @@
    "ts": "2026-12-23T09:19:38+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "681dad0fcabc68fd",
+   "impact": 3,
+   "line": "Traders are questioning if West Texas Intermediate crude oil prices will find support after recent downward movement.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFNvVlpxRHFMVWZJWWVwR19DcVNQYlZEOFRIbkRvak5HNi1ZUEo4S043N25EbTVJTFlSUzVXMjM5YjIteVlHVVJfUjM3LVgxV3A1Z1VjRnRhdTJ5YW16NmhjbTdnMVMxMzYzRWJCbkFwa1pLelBkV1lJbG1TUlRyTnlZNXBhWC1HY3EzYndpS3lyZw?oc=5",
+   "norm": "will wti crude oil find support amid ongoing downside momentum",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil price movements affect energy sector companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Will wTI crude oil find support amid ongoing downside momentum? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T09:30:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "73c2ffeaba03ea73",
+   "impact": 3,
+   "line": "Three US industrial stocks, led by Deere, are linked to India tariff cuts.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5",
+   "norm": "3 us industrial stocks linked to india tariff cuts led by deere stock",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock - Yahoo Finance",
+   "topic": "US Industrial Stocks",
+   "ts": "2026-12-23T09:10:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10516,6 +10508,7 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a64efb33515e34a2": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11286,26 +11279,6 @@
   }
  ],
  "seen": [
-  "fe6ade6efc28bdf6",
-  "f5a138c00733e4c9",
-  "8f09984b011eae03",
-  "05a9fe65afe8b8c3",
-  "1b2575bd8b877ca6",
-  "f8dba0274433600c",
-  "16124b56ee66ad53",
-  "55de2086bf8cc083",
-  "d3facc7a242a6e82",
-  "06825289556bdb3f",
-  "3fa57a7684b99936",
-  "0c2c46b4d11e9091",
-  "51377cf41532d9f9",
-  "14eed7ec52002f74",
-  "068523357ff89239",
-  "6c497a2e9ec22a0e",
-  "743257e90325c121",
-  "0a4405ee730b4acf",
-  "b4e687ea799c8cea",
-  "54ac68aea40c9900",
   "a436131789ecd5d9",
   "68a90480bc81f8c0",
   "23fb84b8fbc2fc6f",
@@ -15285,6 +15258,26 @@
   "3db1267c4aa26811",
   "98a0ed0364c29ad2",
   "666a51293dcf41e6",
-  "8045c4b214d3887d"
+  "8045c4b214d3887d",
+  "2678806aa6647acb",
+  "34f32fbfc205375b",
+  "5f8380dff08e8381",
+  "1e711f1c05865431",
+  "46d9591c4e9255f1",
+  "1aad7ce7c043fd2b",
+  "77b100faadaf784c",
+  "cbb7555b587f0f88",
+  "a6405ce6d50e34ea",
+  "e99f3fea2667ce1a",
+  "951807de02cc68ae",
+  "63db49d272bcbae3",
+  "442c2e3bf41dbfce",
+  "71b070e7756d4e53",
+  "5e79443aee12694d",
+  "7517e7d63bfd9b22",
+  "e3b0c1f4b2e4fa95",
+  "681dad0fcabc68fd",
+  "5e20efb131999db9",
+  "73c2ffeaba03ea73"
  ]
 }
