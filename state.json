@@ -74,32 +74,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "de3692390ac02561",
-   "impact": 6,
-   "line": "Global oil prices crossed $90 a barrel because of supply worries in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWxma1Uzd1docjZ5bDdlejVhY1ZKU0tBX1BCN3NVVjFWWThLSjNDNEdMQUMwelB0U0l2WUxCMlFETnlKZDlYRHp3Y0N3MkEwVGlHWnlSYlNXaUhkZTdaSkpXaHB2NUJwWjlWcTVaYkhmbklaem4yanZ1TS1KLW9qMjlKZHJXNWRQNm96RWRGcFQ3VXRnbHVkaUJEUQ?oc=5",
-   "norm": "brent crude tops 90 amid middle east supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "grafa.com"
-   ],
-   "title": "Brent crude tops $90 amid Middle East supply concerns - grafa.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T08:28:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b79d5a54298b3e0b",
    "impact": 6,
@@ -10476,15 +10450,41 @@
    "ts": "2026-12-23T15:50:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fbb0d31a657b5c5f",
+   "impact": 4,
+   "line": "Crude oil prices went down because tensions in the Middle East became less severe.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWtRUGllWGc1TUVxT0ZxeUF3THZDQlM3WmxmeWhrQzZxRTdma1ZDd0xNRlFrTUE3bUtNX2t3MTd0eHdac1BIcXR3V1RJaEQtdlp4NmJtWkdVV0hhUW1ObS1IVzl5b3gyWWM0VHBGc3ZiX3FPTk5tQWk0RXJ2cldxV2tQUF9mbnVyNWRNV3NMQlZsXzVvWTVSMnJNbGFmQQ?oc=5",
+   "norm": "crude oil prices retreat as middle east tensions ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel cost pressures benefit auto demand and sentiment.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Retreat as Middle East Tensions Ease - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-23T16:26:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-23",
  "last_digest": "2026-12-23T15:01:30.100161+00:00",
@@ -10519,6 +10519,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "d1c431064812db78": 1,
   "d5a74427ca9602e0": 2,
   "e9ace0873b0e4bcb": 1,
   "ed3180bfd9da32bd": 3,
@@ -11316,18 +11317,6 @@
   }
  ],
  "seen": [
-  "795feb7f2b75f2a4",
-  "44525569fdcdaa11",
-  "c4dc81f8d1579faf",
-  "805b39cb9c95fd80",
-  "dec7299252e3f752",
-  "f72d5633f0dd6339",
-  "7b12da779d6f6e56",
-  "859126b902d009da",
-  "6f1b7f9ef604cdb7",
-  "315cfdd6463f8eef",
-  "2cd8fb25b55792f7",
-  "96e2f803b4ccc14c",
   "eeefe82b1216ad6f",
   "e4e81019abbfb53e",
   "05281e64b2dd16b3",
@@ -15315,6 +15304,18 @@
   "c87f9519f8e5c755",
   "f7b79b26aaf68a86",
   "4cd11bcbd18ca40f",
-  "ea1989b786b2169c"
+  "ea1989b786b2169c",
+  "7f13ba4dffddb62b",
+  "b1905450930e9740",
+  "d8363353d5718048",
+  "059db53eab5e0edb",
+  "fb85d54829e77e7a",
+  "c79ab75d6886f164",
+  "833826f84562829c",
+  "589be996c0d653ee",
+  "802ec1429de5b172",
+  "2103cda150bd8547",
+  "036f37d0bf784724",
+  "fbb0d31a657b5c5f"
  ]
 }
