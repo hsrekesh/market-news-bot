@@ -59,82 +59,19 @@
    "ts": "2026-12-23T06:31:11.710362+00:00",
    "verdict": "negative",
    "why": "Global stock declines and rising oil prices can shake investor confidence and increase costs for oil-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFIwcVBFajgyMGhFQW12TWtHWGpIZ3VpeWFnODA1em9qbEJNM3JxaHZfbUlBZWZLdXR2OG14NDRfRWNFcENfRTl4UkJ0QkpnY1RyLTF4SzZqNGo1cF9naXZ2dHJDWERPM21OTlZDRU9XSEVjcVVLbDNkZnFsbE1VSXBnU3lFcFRNX1JKN0Y4Wjc1em1SdWtGSFBpVEpnUXJ1ekRmMmNiUElWMnREeDlwQmllYTM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (LinkedIn)",
+   "title": "A news roundup highlights record foreign investments, a Vedanta buyback, an IIFL-Blackstone deal, and the PM Surya Ghar Yojana.",
+   "ts": "2026-12-23T06:45:52.650246+00:00",
+   "verdict": "positive",
+   "why": "Markets track foreign investments, corporate buybacks, and government schemes to gauge overall economic health and investor confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fcff7e45a600aac3",
-   "impact": 6,
-   "line": "Crude oil prices are rising because attacks on tankers are causing supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlk5TzlSeUVTQmEzald5b0w1X3d0U1Y3WFBqZEpnNVptRzZIalhoRm5nZmZqSkNUUWZVeTY3cGg5SEtzOHpuY1J4R1dPeWFZcFBkLW1lQmxwQW9wTGQ2Si1qNkV3UzBCdGhBTWhuNDNhSkdNVTZraXBFdVE1YjJ4M1k3TThKbXBELUVzYzBBVFJxZVJBcWtSWmNZLW44VzlZMmM5by1veUFnSDdxdGg1U1hqdUhaWmF3bTNra0t0b0pqSGpaTlplaUF2TVpLS01kRUluT1FqVm84QUE0SXlqQjhLMWx2ZmphR1E0QVc4amlWUUNHb0hzWlcwOG1xbkpnQ1BsS0JaMFDSAY4CQVVfeXFMTWtkREI0bTA2a0pWZWpmSnAwRmhmUy1VZnE0bjA1ZHBIOGZsd1FpdWxteXJkbWgwTGE0dnVIbjhzNjM5cDJWNkdxaDhKZG1QV3hoeUs1SGZIQ3dfOUhGSlpHd1EtWDF1N0tmWEVwSktGeFdjcjJEVTlHY1M1WGx2OUNIcFFiQk8zV19CYklqTkJiT0V0RE1GZlBEak5zYmJnOG53SWZFdm51OGRsb2ZhLTFDYWg0UjhlY05yVl8td2ExSWJ3UVR5WEtWUFVpcXF5UThTMGhWZmNVcGY1YS16MFJUWFFzTEl0SjBiOVM4RmJkT0FiMTZCdWdxdGZLelprSTFvYVk2MmR1cUZPcEpn?oc=5",
-   "norm": "crude oil continues to rally as attacks on tankers raise supply disruption concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Crude oil continues to rally as attacks on tankers raise supply disruption concerns - The Times of India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T01:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "86f5c92130a1d548",
-   "impact": 3,
-   "line": "Crude oil prices rose while gold remained steady as everyone waited for important US inflation data.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNekxIZ2tTbHhiTlJjaFNBWUtUNldLLTBBeGd3NUF4d0wzanE1LTU0VmFucmJxQ1NETTNIcjV6QUtWejg5d0pGR0lIUzlEY2g2UUlrUzNpYUJUekx6d1Bvc0NjQjJxUzlINXNXYXVCNmJ5MkZuYUJYR3Q2aDFxZmUzNU8wNHAtRUthOEhmS2hPOGFsUDFTRUVnMGMwVHRaOE1IT0tGRUFzQjNBNUZoMU9QUnR5MERYNXZnamltUUJUTHp1Y0xmT0Zpc05CNnQ1YlBxWHRXcm5XZw?oc=5",
-   "norm": "commodity corner crude oil rises gold steadies ahead of key us inflation data",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "Moneycontrol.com"
-   ],
-   "title": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data - TradingView",
-   "topic": "Crude oil gold",
-   "ts": "2026-12-21T01:59:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "b43aa9511793c133",
-   "impact": 5,
-   "line": "Trump pressured the US central bank to significantly lower interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWVoTXRXZnJyMGhkei1RM3dobFZ5Zng1b05TWnJ5cnlaWFNGWk1haTFPTkc2cXNSN0IwMHdMcE9iTHFuZ3k1MnNLQzUxNWhWWlNVY3p3QVE5cHVpYWt2cktrNXluYUJULUhhQ1RwWnk5VW5URm5HRHBQdEt6emdLVDNUSUtGT2hUNkQyRU5JVS16bmxPZXFRWTFvRmhqLWxLNVZXSTA2VUNTdw?oc=5",
-   "norm": "trump has renewed pressure on warsh urging the federal reserve to cut interest rates by 300 basis points and boldly claiming that the u s could reap 20 trillion in economic benefits over ten years",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Moomoo"
-   ],
-   "title": "Trump has renewed pressure on Warsh, urging the Federal Reserve to cut interest rates by 300 basis points and boldly claiming that the U.S. could reap $20 trillion in economic benefits over ten years. - Moomoo",
-   "topic": "US interest rates",
-   "ts": "2026-12-21T00:52:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10501,6 +10438,83 @@
    "ts": "2026-12-23T05:50:55+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "003cdfbe8dfd52d8",
+   "impact": 4,
+   "line": "The US tech stock market dropped and oil prices rose, which can affect global sentiment.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFQxcEtIeTRxQlhMR1N6MldGMnJ5b0JjMDRqZmlEajNKYVNDYWp5b0lOY3dXb2U4Q2ZJbjVKVEJVWmdOdW16cUlfVGdUc0FxaFdDTzJGc1UxNHd6ZEFkRFhTdE45WUEyZHFPQW1VcWdYTFlOWlBsb21wY1NkZEJxcUZ0YzJ5Mk5fcHMzcVF6Ry0?oc=5",
+   "norm": "nasdaq falls 1 1 as chip stocks slide and brent reaches 93 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global tech stock weakness can weigh on sentiment for Indian technology companies.",
+     "sector": "IT"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Rising crude oil prices impact energy costs and company margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Nasdaq falls 1.1% as chip stocks slide and Brent reaches $93.90 - Goa Chronicle",
+   "topic": "Global tech and oil",
+   "ts": "2026-12-23T05:30:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "23274141c6a0d095",
+   "impact": 5,
+   "line": "A news roundup highlights record foreign investments, a Vedanta buyback, an IIFL-Blackstone deal, and the PM Surya Ghar Yojana.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFIwcVBFajgyMGhFQW12TWtHWGpIZ3VpeWFnODA1em9qbEJNM3JxaHZfbUlBZWZLdXR2OG14NDRfRWNFcENfRTl4UkJ0QkpnY1RyLTF4SzZqNGo1cF9naXZ2dHJDWERPM21OTlZDRU9XSEVjcVVLbDNkZnFsbE1VSXBnU3lFcFRNX1JKN0Y4Wjc1em1SdWtGSFBpVEpnUXJ1ekRmMmNiUElWMnREeDlwQmllYTM?oc=5",
+   "norm": "11 11 record fpi inflows vedanta buyback iifl blackstone deal pm surya ghar yojana and more",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Mention of PM Surya Ghar Yojana relates to the solar and energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "LinkedIn"
+   ],
+   "title": "11:11 | Record FPI inflows, Vedanta buyback, IIFL-Blackstone deal, PM Surya Ghar Yojana and more - LinkedIn",
+   "topic": "Market updates and deals",
+   "ts": "2026-12-23T05:30:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e27b9683438bd552",
+   "impact": 4,
+   "line": "Countries in the Asean free trade group have proposed tariff rates to India.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWC03Y05FcGhIdmVxM254X2NGVDhyNTdscUdialRvSjd1YU1FTDY0SUhsUENWeU1oQU9idWo5bkVBZW9qaU1WUElYY1g2YVRJVVE0VU5PRnhTWTM5cTZEUF9meVZvWkNZUkx1SDB3Tkx2UEdjUkhqV3lDV2RySEdHOEFLbGI3SkxiOGRPSlZGXzFpa3RCT2RZRzRnS3pob2030gGuAUFVX3lxTE53TGtYTmt6LWw4Q1ZsLU5EVTdYdUpsRzZ5clF2bjZLR0hiVnRqbFh5R09veFRzQlFSRldrR085Z0NTX0pPQWtKUGxSM3RFSEh6TVdaamdQZndXX2IyeWNXOVZQRlo3WW51aXpsc3BWMzNnNFl1N2VqZ2VTcDRQQjlUbU5qZUVCeDllbFlSNmFfVkFfcWlYMzA0ZlEza2UtQWJUNjdwMFBhLXlURVJjZw?oc=5",
+   "norm": "asean fta members pitch tariff rates to india",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The New Indian Express"
+   ],
+   "title": "Asean FTA members pitch tariff rates to India - The New Indian Express",
+   "topic": "Asean FTA tariffs",
+   "ts": "2026-12-23T04:29:03+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10535,7 +10549,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e27b9683438bd552": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f8e8e4ab41fcc2c5": 1,
@@ -11288,22 +11301,6 @@
   }
  ],
  "seen": [
-  "8a467b2823b6768b",
-  "c0e988b8a2312d9c",
-  "f0a7197a83aceaf5",
-  "02b5358a5786b543",
-  "79104c33a329195d",
-  "013b3bc26fb2ec22",
-  "8fe97e68deee2bb8",
-  "71144cacce433c50",
-  "1cb54a5f442f6c53",
-  "2691bb2e146e3b41",
-  "537d105a68dc8d5d",
-  "b9395e210b0b2bd8",
-  "18d98126bb9827ce",
-  "13766b83e2902cd0",
-  "23ebc94effbccbc2",
-  "6af6971ada88f233",
   "f0191633cf1b29c8",
   "f2b6a3f8c70713b3",
   "3498366e8bfa46e6",
@@ -15287,6 +15284,22 @@
   "fcebbd60ec56120d",
   "7ab41921cf89dc73",
   "c13c107c03b42162",
-  "df96303b643b36d0"
+  "df96303b643b36d0",
+  "5ae000676a37b944",
+  "1cae9b965b0214b2",
+  "f5ea53bef8a9fc12",
+  "085318780a20fd18",
+  "f92d9d99a300c7a0",
+  "f0e7efbb4c6ebe5c",
+  "1d052130e81300b9",
+  "0553927065d012ae",
+  "dad49a87bae7c3f0",
+  "f928c8e0564d279c",
+  "08a66d19b08b097e",
+  "0b77b57ac7cdfcdc",
+  "003cdfbe8dfd52d8",
+  "528798608b034358",
+  "23274141c6a0d095",
+  "e27b9683438bd552"
  ]
 }
