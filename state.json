@@ -135,32 +135,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "43d998c8ea1639d4",
-   "impact": 3,
-   "line": "WTI crude oil prices have regained some traction in the market.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDJZMzlwMFJ1dGxPQmU0SllxeGNJOVJQYi1lcmw2X0RsZE9leHdJTm4wMDNlSFNmTXBfaHZHRld1dXplMll4ckxWVDdZOGtvMm8xMDJRSU1Ia3BRQWc4OVYtaVlTNjJNMUtkNUpIbWFmZjhXY3VNNWFuY0owTnpvYktVWEotby1BTmNjQV9ZclBDYjNfM1dQMm1tbTZmN0VwT2FaeGhJczQ1eGk2ZzVra0pPYkZ2VjRPQThaakNaY1d0Q3lu?oc=5",
-   "norm": "wti crude oil regains traction as bears make a final stand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Action Forex"
-   ],
-   "title": "Wti Crude Oil Regains Traction as Bears Make a Final Stand - Action Forex",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T04:42:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "94efe0b4739a82ea",
    "impact": 5,
    "line": "US oil reserves hit a record low while Brent crude watches support levels.",
@@ -10433,6 +10407,32 @@
    "ts": "2026-12-24T10:29:57+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1c24bbb8da4a440c",
+   "impact": 3,
+   "line": "A news report discusses the outlook for Brent crude oil supply recovery and Woodside.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnFsT3BWQlFxNDJ0c3ltdVdxZmVhUDJrdTg4Umh2bjk4ZHBTcHBNRElUeVlrdmQ2UGtQa3pSTENieEpsN0FGaVl6R2hXaHVkUHFIVGZzbWxSZTZyUDNHTXE0WlphbmlQRHJNdEYtdFdXZnZGa0VNX0V5a184Z2x2b0JVdDZHT1VGMG5oSHhUSzdqb0s2b0ZNTkdpWTE1bnR6?oc=5",
+   "norm": "brent crude oil supply recovery outlook and woodside asx wds",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil supply outlook affects energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Kalkine"
+   ],
+   "title": "Brent Crude Oil: Supply Recovery Outlook and Woodside (ASX:WDS) - Kalkine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T10:41:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10462,7 +10462,6 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
-  "815f401357218c22": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10475,6 +10474,7 @@
   "df4aba344c090b6f": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
+  "f20f83713836f7b8": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11323,29 +11323,6 @@
   }
  ],
  "seen": [
-  "d1134369c766523e",
-  "6174ce9515b35603",
-  "5b56b25ce3772ec5",
-  "7e865e726844e3fa",
-  "5786c3202e349fe4",
-  "f4d649cdab488bda",
-  "adda253ebdc1175c",
-  "108a7ca9bb00f179",
-  "c97c0b1f944897a0",
-  "05ac9cd7209e222e",
-  "5951fdfba90cc49d",
-  "9760c5a05694468c",
-  "e9e8544718df2dbe",
-  "0478667c545505da",
-  "dfacc14faa86f0aa",
-  "c32e3df4fedb00dd",
-  "ccc4847c3394d82c",
-  "17a16307e787cf31",
-  "25dc4200e90b23b0",
-  "fce0bae82dd45fc1",
-  "70eabec0c0edf935",
-  "54326064c1b5e44d",
-  "d425fca134fb8c10",
   "7eaff5c9d1a15eca",
   "f9110a4b53cda0e8",
   "b5a49e15aaaf338c",
@@ -15322,6 +15299,29 @@
   "a2d20690642060d6",
   "6653c61cec97442b",
   "60c2a7f5c9c21aba",
-  "99268507aeb01af5"
+  "99268507aeb01af5",
+  "fc4c37c017d51863",
+  "c8a12075f68f795e",
+  "22cf0b4957df72b0",
+  "9ef0c741aa984f9c",
+  "e2f9909c0e612ebc",
+  "0cd805ab3b0e0b91",
+  "5380cb8969dab4f4",
+  "cb497d1d35f4cc7f",
+  "e1c2c5f04127b6db",
+  "6e99bdcb67433b88",
+  "4e3b3773c9d52f8c",
+  "e7f5f2b7a1554de6",
+  "08d2f970fec161d7",
+  "c32123ab72ba68cf",
+  "e73d69a80af0f859",
+  "fc4d6ab9449b91dd",
+  "3a82617d29b4aca2",
+  "e1d49ba416c72e95",
+  "0374eb100f42837b",
+  "22462f11c18174eb",
+  "045dd9adf8ea7d4c",
+  "815f401357218c22",
+  "1c24bbb8da4a440c"
  ]
 }
