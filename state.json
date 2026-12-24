@@ -69,92 +69,39 @@
    "ts": "2026-12-24T10:15:53.784821+00:00",
    "verdict": "positive",
    "why": "India imports a large share of its energy, so changes in global oil prices directly affect the country's import costs and trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGp0ZktWbm5zVGU3dWRqaXVGcmxKYllndG1yaGZ4SVdoZGc0dlZLLV9nQVlaT0ZqU1VjdUV0V0FINnhkRXRvUXR3WnVqeHpxdVo5MnVIdXhVTHNXV3NnZEpYRWxTYVpVT1dicGFQLVlwZ0d2Q195amQ5V2VrdkZWRlZ5Znd3QVRNZWg0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (MarketForces Africa)",
+   "title": "Global oil prices dropped to 89 dollars as worries about supply eased.",
+   "ts": "2026-12-24T10:31:25.327500+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import costs and inflation for countries heavily reliant on imported energy like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJUUDJDUFc3dXRRWlJyMU5TaVRJdENsdzFDNjgyVmhVLVF1ZkI1eDZxSnBOTWZTUFpZT09GcFdOUzB5b3BXYkFFdWd2UmJpYVg5d0xXbng1dXpfeDRQOGp6VkE3SWJxWWxiRzZNSWdUZHBPRE5HUUt2ZG15X2piYTdFbVNYa0Y5d01pOFlQZG1SWE5iSU1hYUdQSUdmVTdJUk5LZXlFNjV3UXBZaVlFWW83ejE2dUI3dUt4cWtnQUtOYzd6bDFDZkU1OTdaM29RNzVV?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (marketscreener.com)",
+   "title": "The Indian rupee recorded its sharpest weekly fall in sixteen weeks due to oil prices and corporate flows.",
+   "ts": "2026-12-24T10:31:25.327500+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee raises the cost of importing items like crude oil, which can pressure domestic inflation and trade balances."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ05fNnNTSlEtMFZCdmlvenpBa0ZLaG5McFFNOFlzOVdRNVM0YlVZZ2VtVFZJWkhpaDBRSHl6b2g1UHctcjNIUkZmalppX25SYmlvZVlMbnRvRFdzd3o5bGdSZXY3dHB4b2xjUXJhS251LWVoa1psMHlWTXExLW4wWkZTcHNkekw3OFFqVWdCTDZ5SlhCS1VQYXl3Q1pyX3ZBR01PYmJHTm55R01ld2VoUGhzSXRjQnFtSFUtZWg2bUE1YVpfMFcwTHVhTEd6UXVPeFJZ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Fibre2Fashion)",
+   "title": "A report says over half of India's exports to the US could face a new 17 percent tax.",
+   "ts": "2026-12-24T10:31:25.327500+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher taxes on exports can reduce profits for Indian companies selling goods to the US, hurting their overall business growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "31b742b15b85a7e5",
-   "impact": 3,
-   "line": "Brent crude oil prices continue to show choppy and unstable trading patterns.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkpjMk1qeFdFdmlrVjZDY01MV1ZTZG16RUVLcjZtcFp3b2xjanYzV1dWbFBTZUU3T050TW14VnJJV2xIbnYwVXk5dTI0VElJdGtKZ1JmUTM0RTFpOVFwSlZFZVRQT3k2REVGVDc3RTl6WU9MS0h1N1piLU9WcUdGZEtrM0R0VlAzZ1NTalZ4SDVFMmtEVWRZY2Vmb3dCVzN2cC1Ca2lVSUR6Q24tQmNpeERoUmg0YkNXb0w4TmFLYW00ZzRjQWV5UUhydVd3algwSUtaMktoQnNpYXBHUXNzZA?oc=5",
-   "norm": "brent crude oil continues its choppy trading analysis 22 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Choppy crude oil trading creates uncertainty for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Continues Its Choppy Trading – Analysis –22-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T03:13:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4c908151fe9d51d9",
-   "impact": 6,
-   "line": "Indian stock market indices fell as high crude oil prices kept pressure on public sector stocks.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbS1xMW04TDNRMFZoaVpoRzIyQ0ZZSE00azdqcGs2VWJ5Mk1TMlFKUzlQUU1LeDFEMVhSQ2tZSzdVd2JhdGhDZkl3UlpXd2kzQXVQWjF5OVgxNUFPaGNpUlhRb0FkT1pmRGkzM3B6NjB2bk1ocG9sWi1EcFZvN0d0a0JvVkc2bms4dFpta2p1cURkS0FHdXpKRTRucWNwMDE0NXBKX1ZSSHI5N3pNLWRYYk9SdE8tYXZUYVkzUHFBYVBMQzBWakxHRGtUUmdlZHIt0gHeAUFVX3lxTE94U2NrNUxzMU9XSll4eDdobXphbExFU2ZaajN4TlQtVDVlOWd1VHhsazluLXNkM1B1QXJnUklSeWtzWEdKSklKaXc1RlJ2dFkyZ0owbTNNVnNzYTZxdC1CM3NpRnEycjBNRGN5cUpFQjlGNEE4QXUwSjFxSHFIRU50SmhhcVBRdThuQks2VXR5R3ZvQWw0TlhYMV9ndGlQNmt1dUxpYlhxMTJaQmFmeGEyY3FRQnMxTi1TUkpNTFZrMDM4WUtsMGlMb0dPUUQ4anA2dE4xZGI5THVFSHJlQQ?oc=5",
-   "norm": "sensex nifty extend losses as crude oil stays above 90 psu stocks remain under pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil staying above $90 impacts overall market sentiment.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "PSU stocks remain under pressure broadly.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex, Nifty extend losses as crude oil stays above $90; PSU stocks remain under pressure - PSU Watch",
-   "topic": "Crude oil pressure",
-   "ts": "2026-12-22T04:34:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7c2883616bb75e34",
-   "impact": 5,
-   "line": "Oil prices remain steady as attacks in the Strait of Hormuz raise concerns about global fuel supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHlZMzhrMFFkSlhhRTRRN09CbnA4YzlLLVlLQWFUV043TmFBaWsxOXRHTFNSeGdKSC1WejhxYmdwQUI3Y0FQemlFVzg0RHFLZHljUFRfT1NISDVDVTNub1hadlVhVFZsVE9qTXU0dGJjWkQ3SjVpRGhISmtuOFJobmV3eXJKcGgzd0VrVS1LU2VGV2lEeGdkUWpPT0s4MGdlbzBHY255ejc2U2QzUTh6amtmREVlWnBfUFZV?oc=5",
-   "norm": "oil price forecast prices steady as hormuz attacks fuel supply fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Supply fears affect oil prices and energy company costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Price Forecast: Prices Steady as Hormuz Attacks Fuel Supply Fears - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T04:51:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10377,6 +10324,78 @@
    "ts": "2026-12-24T09:49:54+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a50ebfe5d0caf8ba",
+   "impact": 5,
+   "line": "Global oil prices dropped to 89 dollars as worries about supply eased.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGp0ZktWbm5zVGU3dWRqaXVGcmxKYllndG1yaGZ4SVdoZGc0dlZLLV9nQVlaT0ZqU1VjdUV0V0FINnhkRXRvUXR3WnVqeHpxdVo5MnVIdXhVTHNXV3NnZEpYRWxTYVpVT1dicGFQLVlwZ0d2Q195amQ5V2VrdkZWRlZ5Znd3QVRNZWg0?oc=5",
+   "norm": "oil prices fall as supply concern eases brent dips to 89",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "MarketForces Africa"
+   ],
+   "title": "Oil Prices Fall As Supply Concern Eases, Brent Dips To $89 - MarketForces Africa",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T10:27:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "f65f0c57a7ab9c37",
+   "impact": 5,
+   "line": "The Indian rupee recorded its sharpest weekly fall in sixteen weeks due to oil prices and corporate flows.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJUUDJDUFc3dXRRWlJyMU5TaVRJdENsdzFDNjgyVmhVLVF1ZkI1eDZxSnBOTWZTUFpZT09GcFdOUzB5b3BXYkFFdWd2UmJpYVg5d0xXbng1dXpfeDRQOGp6VkE3SWJxWWxiRzZNSWdUZHBPRE5HUUt2ZG15X2piYTdFbVNYa0Y5d01pOFlQZG1SWE5iSU1hYUdQSUdmVTdJUk5LZXlFNjV3UXBZaVlFWW83ejE2dUI3dUt4cWtnQUtOYzd6bDFDZkU1OTdaM29RNzVV?oc=5",
+   "norm": "india rupee oil prices corporate flows push rupee to sharpest weekly fall in sixteen",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil price dynamics influence energy sector costs and valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "INDIA RUPEE-Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - marketscreener.com",
+   "topic": "Rupee weekly fall",
+   "ts": "2026-12-24T10:08:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "d2c59ffdcc65c05d",
+   "impact": 6,
+   "line": "A report says over half of India's exports to the US could face a new 17 percent tax.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ05fNnNTSlEtMFZCdmlvenpBa0ZLaG5McFFNOFlzOVdRNVM0YlVZZ2VtVFZJWkhpaDBRSHl6b2g1UHctcjNIUkZmalppX25SYmlvZVlMbnRvRFdzd3o5bGdSZXY3dHB4b2xjUXJhS251LWVoa1psMHlWTXExLW4wWkZTcHNkekw3OFFqVWdCTDZ5SlhCS1VQYXl3Q1pyX3ZBR01PYmJHTm55R01ld2VoUGhzSXRjQnFtSFUtZWg2bUE1YVpfMFcwTHVhTEd6UXVPeFJZ?oc=5",
+   "norm": "around 53 of india s us exports may face additional 17 tariff gtri",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "Fibre2Fashion"
+   ],
+   "title": "Around 53% of India's US exports may face additional 17% tariff: GTRI - Fibre2Fashion",
+   "topic": "US tariff on India",
+   "ts": "2026-12-24T09:25:52+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10398,6 +10417,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "59c892395e8832fc": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10406,6 +10426,7 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
+  "856c94d4f9365dc0": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10414,12 +10435,10 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "d2c59ffdcc65c05d": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
-  "f65f0c57a7ab9c37": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "ff79ced04a6c52c9": 1
@@ -11259,26 +11278,6 @@
   }
  ],
  "seen": [
-  "339ddc85e703e236",
-  "10c02d96b7e62a85",
-  "92aeddd4795d6ce9",
-  "6e69ea92b3108b6f",
-  "eff22675de23c80b",
-  "8d1ea4b6dd2cf49a",
-  "d358f8353cae5e1b",
-  "2bcc930e74ff6dec",
-  "7e5dcf549afda4b1",
-  "25e11cc9cf6939c1",
-  "ad2a53c090059132",
-  "ebb8ac32b2e78b44",
-  "c71f92aa22f680d2",
-  "9c4a4dbf171072a6",
-  "18ed7cc3f03ee98b",
-  "822cdb2067a8be98",
-  "66bd2dab39362b06",
-  "70f0cfae22a147d6",
-  "a4734f481b896f4c",
-  "8b4c5587b88e0d2e",
   "faa943c61f309220",
   "1b5ad9b546bcb9b5",
   "4297ec529cfe3b90",
@@ -15258,6 +15257,26 @@
   "700796cc7084ccdf",
   "ef27419d16701fe0",
   "60c8eb886fc6010d",
-  "9bb13843ae90027d"
+  "9bb13843ae90027d",
+  "3bf8de1f67f4f509",
+  "0b9ec7311b1f51f1",
+  "884397f6b4cdb0dd",
+  "7e36994628058851",
+  "1966798556cf6c4a",
+  "c9f1ccb0dd3e0d33",
+  "322705c44f758684",
+  "958411f092bb7398",
+  "98e30bddef3e63e6",
+  "56f29788fedd7dc3",
+  "807733d88693c8c4",
+  "4129a3e13d81dcb0",
+  "47e80dbcbcd21e88",
+  "2cc863c468fa6176",
+  "141d7650efc8023b",
+  "9f938521fb5fbb2f",
+  "a50ebfe5d0caf8ba",
+  "282b94c57a642bd5",
+  "f65f0c57a7ab9c37",
+  "d2c59ffdcc65c05d"
  ]
 }
