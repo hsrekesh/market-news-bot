@@ -29,93 +29,29 @@
    "ts": "2026-12-24T12:31:28.935939+00:00",
    "verdict": "negative",
    "why": "Investors worry that global rate fears could slow down growth and impact stock prices of major manufacturing companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0V1ZVYjRFX2FMZGI1Nm5XN0FzbmZUYkcyWkVaT243STRhS3VaQVg0Tm9xc0dCRWktemhF?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Howl.link)",
+   "title": "The Indian rupee fell further because oil prices went up.",
+   "ts": "2026-12-24T12:45:55.429101+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee and higher oil prices increase import costs for the country, which can lead to higher inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc2lKRFNqSEh4aE9QaG5ISHZ3TWtXNnY4aDdRZ1dUQlRQNVNTUmpWTmo2VnVxbDU1dEhVTnZUN0xmZG5UdG9ZQUJEOE9ydnVXb211aUFjdkl0aVhpSjRTbkhTREQ5aXdrejByZFVSQ1N2eExVX3c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FinanceFeeds)",
+   "title": "Brent crude oil prices dropped by 3.5 percent to $90.65 following comments from Trump regarding Iran.",
+   "ts": "2026-12-24T12:45:55.429101+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import costs and inflation for countries heavily dependent on foreign energy, like India. A drop in crude prices helps lower overall economic stress."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1b8df5ece4e43891",
-   "impact": 5,
-   "line": "Crude oil futures went up because people started buying more and worries about supply grew.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlRnTWVYaXkwOEl3eUxpM0JYa1NSWjNTTXFkcU5RUGlmeU00TnJLbUZ4MHdPSFBiNHJVTXV5ZXIxTzUwOXRVYVlwVjdCRlNvV0ZSaGtrMmhERzA2OHBtSy1DZHZoU0xNVDhnclpJSU92MzVsTGJ2T0FKZ3MyeC1FUVAtQVcwNWhFSTRObDF5MVRwbnRTb2l0NEMxVUFtVVk0UFhRYkU2SU1sUdIBrwFBVV95cUxQWkExakw5bUJFU3ZxdjEzYzEtTEtjYzZiYXU1bFhhSGJTX0RxM0I1OVdEaE00MHlpd2o1ZXBuTV9rY0ZScVlGbUpoajljdlNJdEUzT1BFNDdKemVPUWtmU01ybDV3M215OWEtSUlyd3daOUwya2o4eTlsWWJNVXBPVlpmOTBWLTdqSDVhbEx2cDI2YWN0cnhKWXFkR3lRTHVhSUw5WC1zSkVra2ZmV3RZ?oc=5",
-   "norm": "crude oil futures rise on fresh buying supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Rediff Money",
-    "ET EnergyWorld"
-   ],
-   "title": "Crude Oil Futures Rise on Fresh Buying, Supply Concerns - Rediff Money",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T06:25:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "620444e7b7ad8501",
-   "impact": 3,
-   "line": "Gold and silver prices dropped on the MCX trading platform, while crude oil and base metals went up.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkRHdmN2ZHl1NzlwMy1HRTE1Z3RFZGh2STBLX0JoSEpzY2RfcDIxOF9sWEkxbXZGZXl5NDZBR2VoY2ZoU05GSXkwaDU4QWdtd0RFb1k4OWVscTNfRG1Ock4xdjNiY3JZaEY4YXRsUVNWZGhSUkZEc1c3TUs4M1lMSEwzSzdpWTY2V2RYYg?oc=5",
-   "norm": "mcx trading gold and silver slip while crude oil and base metals post gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Precious metals slipped while base metals gained.",
-     "sector": "Metals"
-    },
-    {
-     "direction": "up",
-     "reason": "Crude oil posted gains.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "MCX Trading: Gold and Silver Slip, While Crude Oil and Base Metals Post Gains - Hindusthan Samachar English",
-   "topic": "Commodity market movement",
-   "ts": "2026-12-22T06:52:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c707ca688c099b70",
-   "impact": 5,
-   "line": "The RBI December 2026 policy may affect personal loan interest rates like those from Bajaj Finance.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQdIB8gFBVV95cUxNdk1ZZVpqQlhTbUEtVjlkRXUtTktqa2FMTmVNcjA5VXp4Um5EcC1FSFNXOTlkZDc3ckZneGNzNVhKQmROLTdOTlZGaHpuRTY5eFZrZ0drSG84a05iaTBTbzlQdS04TGk0QTh0cUh4OGFIb0o3aWk0Vng3WUVhVmpnOW9rb2p4Wi10TTc2d1NrQ1E2RC1oYUhMTmtZMlFibzJ0OUQ5NDYyQ0w1bVRqUjR3TkNPbmVod1cxSWs0ODNvc1cwWmtMX1h6X3pJTURLbDdVcG1GdjU2aXdVU1AtcGQwcGVMQ0NtaGI3T05KNm1raFRTQQ?oc=5",
-   "norm": "how the rbi december 2026 policy could affect your bajaj finance personal loan interest rate",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Central bank policy changes impact lending rates and borrowing costs for financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "How the RBI December 2026 Policy Could Affect Your Bajaj Finance Personal Loan Interest Rate - The Tribune",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-22T07:22:26+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10334,6 +10270,78 @@
    "ts": "2026-12-24T11:39:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "9e7b329abb68963b",
+   "impact": 5,
+   "line": "The Indian rupee fell further because oil prices went up.",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0V1ZVYjRFX2FMZGI1Nm5XN0FzbmZUYkcyWkVaT243STRhS3VaQVg0Tm9xc0dCRWktemhF?oc=5",
+   "norm": "indian rupee continues to decline due to recovery in oil prices talkmarkets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are recovering.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Howl.link"
+   ],
+   "title": "Indian Rupee Continues To Decline Due To Recovery In Oil Prices - TalkMarkets - Howl.link",
+   "topic": "Rupee oil decline",
+   "ts": "2026-12-24T12:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "70d575b3310eb236",
+   "impact": 5,
+   "line": "Brent crude oil prices dropped by 3.5 percent to $90.65 following comments from Trump regarding Iran.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc2lKRFNqSEh4aE9QaG5ISHZ3TWtXNnY4aDdRZ1dUQlRQNVNTUmpWTmo2VnVxbDU1dEhVTnZUN0xmZG5UdG9ZQUJEOE9ydnVXb211aUFjdkl0aVhpSjRTbkhTREQ5aXdrejByZFVSQ1N2eExVX3c?oc=5",
+   "norm": "brent crude falls 3 5 to 90 65 on trump s iran comment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Brent Crude Falls 3.5% to $90.65 on Trump's Iran Comment - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T12:33:31+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "f4d050230718ef2e",
+   "impact": 4,
+   "line": "India's tax agency has summoned the Samsung Southwest Asia CEO over an OLED TV tariff probe.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2tJWXBtRjV0MFV0WDRXemN5c3NxVHJZVnh0a3FJdXpxU080c1JDTDNCM1dqWXlxcVdKd1pYTzR3VjRwdG5xTFl5UVNFNkkwV1htSm5BZTRfckhPcEstelJqVm1WRUpJU3YwZmZidjhSZWd3YVhaUU16OTJIQ25YaVVSLThNSzBFTjhPRHYyU2xhM1h3OGN0MnJqWjZMZ2pHQk1UeWpFdHplWU1qbEpKVi1Lbw?oc=5",
+   "norm": "india s tax agency summons samsung southwest asia ceo in oled tv tariff probe reuters reports",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "MLQ.ai"
+   ],
+   "title": "India's tax agency summons Samsung Southwest Asia CEO in OLED TV tariff probe, Reuters reports - MLQ.ai",
+   "topic": "Samsung tax probe",
+   "ts": "2026-12-24T12:41:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10348,6 +10356,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "2162f60a3e83670e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11226,17 +11235,6 @@
   }
  ],
  "seen": [
-  "e82830c4640297b5",
-  "b456daab9bb6e426",
-  "71566778c264d739",
-  "8e2fadd68d7dca12",
-  "8dc86f19fbe478c8",
-  "090aa01a844ca36d",
-  "0e9f6d2600bdf096",
-  "9c0128004e23babe",
-  "84a5e2d826e7bbee",
-  "26cb64746b8a7084",
-  "b334d7e40375dc36",
   "86beb1ccaf0bc1a4",
   "1736e3985daff928",
   "e9b8ffe65d66af17",
@@ -15225,6 +15223,17 @@
   "fd550db7e8e02b83",
   "8485b6a86f146c34",
   "23c4e872687a18c0",
-  "d05ca21ecad77347"
+  "d05ca21ecad77347",
+  "1683228863ede0db",
+  "f02b204ec8fad61c",
+  "b11e36fd41885c23",
+  "95238450142dab12",
+  "7b7c53c3ddbea81f",
+  "aabd138858a73790",
+  "593fa5331fef213e",
+  "b347374b6e155512",
+  "9e7b329abb68963b",
+  "70d575b3310eb236",
+  "f4d050230718ef2e"
  ]
 }
