@@ -104,32 +104,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "27b596804dc1cdd9",
-   "impact": 6,
-   "line": "The US central bank raised interest rates and signaled more hikes for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
-   "norm": "us federal reserve raises interest rates signals further hikes in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten liquidity and lead to capital outflows from emerging markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027 - INDIA New England News",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-22T02:46:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "9ab595de8d5febfa",
    "impact": 5,
@@ -10389,13 +10363,34 @@
    "sectors": [],
    "sentiment": -3,
    "sources": [
-    "Fibre2Fashion"
+    "Fibre2Fashion",
+    "IFAB MEDIA"
    ],
    "title": "Around 53% of India's US exports may face additional 17% tariff: GTRI - Fibre2Fashion",
    "topic": "US tariff on India",
    "ts": "2026-12-24T09:25:52+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "59c892395e8832fc",
+   "impact": 3,
+   "line": "A central bank official says interest rate hikes in Europe are likely to pause soon.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
+   "norm": "ecb likely to pause rate hikes at next meeting stournaras says",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "ECB likely to pause rate hikes at next meeting, Stournaras says - Reuters",
+   "topic": "ECB interest rate",
+   "ts": "2026-12-24T10:01:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10404,7 +10399,7 @@
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T08:45:52.134688+00:00",
  "last_risk_check": "2026-12-24T09:45:56.248761+00:00",
- "last_wrap": "2026-12-23",
+ "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
@@ -10417,7 +10412,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "59c892395e8832fc": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10426,16 +10420,17 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
-  "856c94d4f9365dc0": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a2d20690642060d6": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "df4aba344c090b6f": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11275,31 +11270,13 @@
   {
    "score": 49,
    "ts": "2026-12-24T09:45:56.248761+00:00"
+  },
+  {
+   "score": 49,
+   "ts": "2026-12-24T10:45:55.619352+00:00"
   }
  ],
  "seen": [
-  "faa943c61f309220",
-  "1b5ad9b546bcb9b5",
-  "4297ec529cfe3b90",
-  "9f1c84d4a4b6a4aa",
-  "7df4f906e67db079",
-  "555b4fc6dc770b88",
-  "71b0d1220dfd55f9",
-  "21c25c23a089dfd3",
-  "1ece3a2ade44479e",
-  "f6e8d9c203b76dda",
-  "57512e0f650ebd06",
-  "3721b141a0481116",
-  "95ffaa3933025fcf",
-  "893f7e2c627180f5",
-  "88682ae4296c5189",
-  "f58a8c7b5854677e",
-  "8592471df0801153",
-  "cbf33e75d237fa79",
-  "f53317fa3471ff50",
-  "8c334dca9a842c60",
-  "f02709c0788440b4",
-  "fb7d83491f7600ac",
   "5861b224b3053be9",
   "5254f31281731d20",
   "25858076540135e4",
@@ -15277,6 +15254,28 @@
   "a50ebfe5d0caf8ba",
   "282b94c57a642bd5",
   "f65f0c57a7ab9c37",
-  "d2c59ffdcc65c05d"
+  "d2c59ffdcc65c05d",
+  "69e8b5dc6915001d",
+  "1f2ea0dae89265cd",
+  "4eac4a86262531e4",
+  "31cfdb5260a7197a",
+  "f07acb6c1d9a7dfa",
+  "168408fa0564524f",
+  "c075cc7f24ac3ff6",
+  "36aaac0e8c074dba",
+  "a80b69d2ac704c3d",
+  "4cb490db902aa35c",
+  "92cd6f4c83695e64",
+  "58882c18f70121f4",
+  "b0cf2da8744d761a",
+  "a90bb7def76547c1",
+  "25755a02b2bfcad7",
+  "47e296a0b909e017",
+  "fe382196110ce5bb",
+  "1c3a46d1868e7a5f",
+  "856c94d4f9365dc0",
+  "59c892395e8832fc",
+  "aa9dcc48dad21d51",
+  "5c79eb1f8f1efcd0"
  ]
 }
