@@ -59,35 +59,19 @@
    "ts": "2026-12-24T13:31:11.548318+00:00",
    "verdict": "positive",
    "why": "Global energy markets care because falling oil prices signal changes in supply and demand balances."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlpiNlVfR3ktTlZtUk54dFowdllOb25uanJhNE56RXM5ZVMyRUJ1dkVhdzBOakp4OGd6cHZhaDBGX2pRQlA1WmRSSXJjRVlYME8wZWV4Qm14Znp6VVdCYVpBaEVNSW1PSF92UkY1S3RnaW40alZJSFpUR1hNUmQ4TmpyVmtGQnNsbGdGY0lybERjRHJiWWgtMjRaRkV3blFISmh1SGlxc1VaZlk4NVgyZ2ZWdE5xaEloRGY2MU92Uml6aHpSVUh6STVzR2FfTmtjanB1NHQxNks?oc=5",
+   "sec": "Energy, Banks",
+   "src": "UNCONFIRMED - single source (Kalkine India)",
+   "title": "The Indian stock market index Nifty 50 faced downward pressure due to RBI tightening and crude oil concerns.",
+   "ts": "2026-12-24T13:45:53.977553+00:00",
+   "verdict": "negative",
+   "why": "Markets care because central bank actions and oil prices directly influence business costs and borrowing expenses. This shapes overall investor confidence in the stock market."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a671d55c6a88a72e",
-   "impact": 3,
-   "line": "Oil and gold prices remained stable while waiting for important US inflation figures.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkE2S1BtaHlXTWFZb2tJZmZLTmE2RkpIZEhpVmlhMFlxNGpJUkdYS25kb0w3VkxaNkprek5mRzZna003N24yakE5ckRHb0FGU0dFc0lnYXJfNUpHeWVkUDd6MmtPeGVDVlEzMXpXYmZHZDBuVHFBM2NHZUZKSWtzQ1VtczRHczVXSFFneVNLUkFpQ3Ns?oc=5",
-   "norm": "oil and gold hold steady ahead of key us inflation data release",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices are holding steady ahead of US data.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "Oil and gold hold steady ahead of key US inflation data release - FlipItMoney",
-   "topic": "oil and gold",
-   "ts": "2026-12-22T05:54:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10353,6 +10337,37 @@
    "ts": "2026-12-24T13:18:19+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0ac452f91d7d202e",
+   "impact": 6,
+   "line": "The Indian stock market index Nifty 50 faced downward pressure due to RBI tightening and crude oil concerns.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlpiNlVfR3ktTlZtUk54dFowdllOb25uanJhNE56RXM5ZVMyRUJ1dkVhdzBOakp4OGd6cHZhaDBGX2pRQlA1WmRSSXJjRVlYME8wZWV4Qm14Znp6VVdCYVpBaEVNSW1PSF92UkY1S3RnaW40alZJSFpUR1hNUmQ4TmpyVmtGQnNsbGdGY0lybERjRHJiWWgtMjRaRkV3blFISmh1SGlxc1VaZlk4NVgyZ2ZWdE5xaEloRGY2MU92Uml6aHpSVUh6STVzR2FfTmtjanB1NHQxNks?oc=5",
+   "norm": "nifty 50 under pressure as rbi tightening and crude oil concerns weigh on market sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil concerns weigh on the sector.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "RBI tightening measures affect banking sentiment.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Kalkine India"
+   ],
+   "title": "Nifty 50 Under Pressure as RBI Tightening and Crude Oil Concerns Weigh on Market Sentiment - Kalkine India",
+   "topic": "Nifty market pressure",
+   "ts": "2026-12-24T12:32:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11249,24 +11264,6 @@
   }
  ],
  "seen": [
-  "3f794ece300c0288",
-  "6edf7332cbb07a92",
-  "e4d899247523ef77",
-  "a3f9f8fd4a48d275",
-  "a090fbf2a31f0322",
-  "8bcd36d1cde56dc2",
-  "5e6b7e38f6acf2a3",
-  "3281dda79d8e655a",
-  "4311fb84c09f81a9",
-  "7825e8dcf67d3a7d",
-  "cca3d5e9b79df96a",
-  "652c2c7169036f26",
-  "0618450a8a718aa7",
-  "5ae8f87f93b02490",
-  "9d963dd3d26a8ad9",
-  "8935b31fb0a13a07",
-  "1fb7a4d76791bece",
-  "6035753426a092f6",
   "d39194fe33474ef7",
   "09ee6fd7b2e5c700",
   "e934961554028e9c",
@@ -15248,6 +15245,24 @@
   "a24817ea5c897d69",
   "a4ca174161dee4b8",
   "02f9c9b2f62d2892",
-  "689b874f7e97320a"
+  "689b874f7e97320a",
+  "e352a7211a3412bd",
+  "f54426f9dc86ec8e",
+  "df144f0ea17dd4e8",
+  "5f91e465c8804977",
+  "4ad3564ae970d898",
+  "8e428a7a58925af3",
+  "ac963cd96c4dd9de",
+  "8e7c60ec8ba4b9ad",
+  "e8310e54efdd281f",
+  "3a06128a374d7b6f",
+  "831aa9ddcfb61442",
+  "737f3c756b406883",
+  "61ca4445e4697338",
+  "85c32a011812df6c",
+  "da6f7a2a8b218cd6",
+  "ade76db06f0f22c1",
+  "0ac452f91d7d202e",
+  "494f8d2be03e7309"
  ]
 }
