@@ -49,61 +49,19 @@
    "ts": "2026-12-24T15:31:09.720851+00:00",
    "verdict": "positive",
    "why": "Foreign investments bring in foreign currency and boost confidence in Indian financial markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJOajVJUFljeFVDdTc3QXA3bjI3TTBXczQzbmNBbmdqbVVnSVNvbGhzTWZXaHRUZEV3cHJTc195OVdMTFM1cWhWWkloQm1BU0ljT2xJajh3RW1ZUUEydm1hRFRDbmpBdm9XcTQyenJ2S0pvSVR0RlNfY0ZiZHdCaTkya0VjQVVTRTlvWFlnOE0weHFPMnNDXzZMZllNem15WnVaZ0c2THVHVTlmYUZSR25GOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Crude oil prices are weighing geopolitical risks against a possible increase in supply by 2027.",
+   "ts": "2026-12-24T15:45:50.266006+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices directly influence fuel costs, inflation, and trade deficits in importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4d99bca72255f783",
-   "impact": 5,
-   "line": "Crude oil prices went up because supplies are tight in the near term.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVBpc3ZsMmRRNm1GNWJNZzJkOFZHX1N0NUI1N24xTW9ScHkxSm5BekhOTzRxTW94TVhQZWFXWEZfM3pVV0JqaXhFNEpkRDhIMXQySFJrYkstbjA4b3RGekYtbk43NC1ORk9PbXZia0NZbWhfSl93bVZPeWxQbXJFekd5Y0ZrWmNqWHIyWk9FODFpZWpsSkdF?oc=5",
-   "norm": "crude oil prices rise on tight near term supply 22 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift energy sector stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise on Tight Near-Term Supply, 22 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T09:03:40+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "36a6dadbfd479b35",
-   "impact": 3,
-   "line": "The price of WTI crude oil is facing a resistance level at $87.41 during its upward trend.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmNsbUx2NmVacXM0R2l2cU1qZjg5TFVYUXdQeFVudTFLZGF5dktacUF2cTBvdnQ5VW45V1U1RkhwaU05bTM3TnJpU1lOai1uMXVjV3g3MWJCR2VCbXlFZHNSUVhJdDRIQmVWOGRkUGZMb0wtTnRhenc4VTQ1RVF2bXpodXI1c2p3emhkOG9qZk0?oc=5",
-   "norm": "wti crude oil price forecast uptrend faces 87 41 resistance ahead",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "WTI crude oil price forecast: Uptrend faces $87.41 resistance ahead - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T09:32:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10329,6 +10287,58 @@
    "ts": "2026-12-24T15:07:20+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "ba4969706a6bacb9",
+   "impact": 3,
+   "line": "The US dollar fell due to strong stock markets and weaker crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRmdwQ2VzVm5qVEtqSUdETmFZcGlYSUQxLVVHckk5NEt0MlFtNEs3SE1XWk9aenplZ1JYMHh1ME1CX2w1T1ZoVE9INDN5UHdJN0J2TGV4UEY5MFpiNmtIczFTMVpiLWRhQVp3MEN1ZDdzdGVmN1VHUHNkekJweUpTN3VFbkZNX3VYTkRuY2NBbTlkM1NWdGdkTHVpeXVFZw?oc=5",
+   "norm": "dollar falls on stock strength and crude oil weakness",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil weakness impacts energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Dollar Falls on Stock Strength and Crude Oil Weakness - Barchart.com",
+   "topic": "Dollar and oil movement",
+   "ts": "2026-12-24T15:33:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dd4c95893d8cacfe",
+   "impact": 5,
+   "line": "Crude oil prices are weighing geopolitical risks against a possible increase in supply by 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXJOajVJUFljeFVDdTc3QXA3bjI3TTBXczQzbmNBbmdqbVVnSVNvbGhzTWZXaHRUZEV3cHJTc195OVdMTFM1cWhWWkloQm1BU0ljT2xJajh3RW1ZUUEydm1hRFRDbmpBdm9XcTQyenJ2S0pvSVR0RlNfY0ZiZHdCaTkya0VjQVVTRTlvWFlnOE0weHFPMnNDXzZMZllNem15WnVaZ0c2THVHVTlmYUZSR25GOA?oc=5",
+   "norm": "crude oil balances geopolitical risk against a potential 2027 supply rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices are balancing supply expectations against geopolitical risks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Crude Oil Balances Geopolitical Risk Against a Potential 2027 Supply Rebound - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T15:34:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10336,12 +10346,11 @@
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
- "last_risk_check": "2026-12-24T14:31:11.964483+00:00",
+ "last_risk_check": "2026-12-24T15:45:50.266006+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0c6d7de4abf4981d": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -11227,25 +11236,13 @@
   {
    "score": 47,
    "ts": "2026-12-24T14:31:11.964483+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-24T15:45:50.266006+00:00"
   }
  ],
  "seen": [
-  "28540c820430edb9",
-  "d9a04408e6b8f038",
-  "51e9a2cea4928207",
-  "a545cd33c8d01b8f",
-  "0af70785625f9b96",
-  "da6f78a2e6539513",
-  "8d9014142562192c",
-  "09afe5647a52d8fd",
-  "9cc9135253473ca3",
-  "fd91a23efbb8a5f4",
-  "5f71cc93ad053019",
-  "22495bda9bcab39e",
-  "653c0dd03759665d",
-  "ac4c7f8a1c728d9a",
-  "6109db41b2137097",
-  "c1bd884ce4cc1f09",
   "8251ca628890443b",
   "0c959e2d9bce29c4",
   "93b58f730d0e4226",
@@ -15229,6 +15226,22 @@
   "67d9cf74755f60e9",
   "8f23f7a427e17fc3",
   "df8a81396843c3a7",
-  "a7fdd0add98e07b3"
+  "a7fdd0add98e07b3",
+  "8ef7b59d22b5ec41",
+  "4344364b6a3878b4",
+  "17f56ecdd9464466",
+  "bd1fcaf09a7fe1ec",
+  "65ebf08f3a98022e",
+  "bce89ebda341213b",
+  "174376375d1f0763",
+  "f1a78359c90ba270",
+  "0fb119582f7eacd5",
+  "886e28bb64c5b1b5",
+  "f4c3019fa6c2f991",
+  "d0de64d68eeb14dd",
+  "ba4969706a6bacb9",
+  "dd4c95893d8cacfe",
+  "2a96c6e21e9c5aa8",
+  "0c6d7de4abf4981d"
  ]
 }
