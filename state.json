@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "ffae80151762604f",
-   "impact": 6,
-   "line": "Indian stock market futures dipped after foreign investors sold shares worth thousands of crores.",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS0lIWXE5UjFPV3hFdzRVeUxuYXRiRlczN2Y1YUNKYmdLSjFMRnBpTEM1R2dvenhqQmJjM1Zmd3l0bXJUdlFES2o3TllEcDJTVU95X1VOeHBnYk9hSjJwQlJZbXVkaDdqS0RRSGRIMGpHcnRpTktZOW42SkJfSVlDbVdSeF9HM1daNEV4UlROYVkxQVdRTTNuc0VHUHZYVk1lN0JsaXozWUYwbEVWQktQMGxCWFdXdERUUk8yaVNwT05hdmJRQTVIVzlBSFNCUE9yODhSRS11bzFXTFV0bFpOUE5sTHFEcmxmYWZ6VENrY29JYm52Vngxc2NGVFhyQ3Qy?oc=5",
-   "norm": "trade setup for today gift nifty dips as fiis offload 9 400 crore wall street ends higher as of december 22 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign selling typically exerts pressure on large financial stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "scanx.trade"
-   ],
-   "title": "Trade Setup for Today: GIFT Nifty Dips as FIIs Offload ₹9,400 Crore; Wall Street Ends Higher as of December 22, 2026 - scanx.trade",
-   "topic": "Foreign investor selling",
-   "ts": "2026-12-22T02:43:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "275d01aded199c72",
    "impact": 3,
@@ -5209,7 +5183,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Rediff Money"
+    "Rediff Money",
+    "Rediff MoneyWiz"
    ],
    "title": "Crude Oil Futures Fall Amid Muted Demand - Rediff Money",
    "topic": "Crude oil supply",
@@ -10321,10 +10296,35 @@
    "ts": "2026-12-24T08:31:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "5bf491c51afe3075",
+   "impact": 4,
+   "line": "The Reserve Bank of India published the cut-off results for a government stock auction.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+   "norm": "government stock auction results cut off",
+   "official": true,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Government Stock - Auction Results: Cut-off",
+   "topic": "Government stock auction",
+   "ts": "2026-12-24T08:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T08:45:52.134688+00:00",
@@ -10347,6 +10347,7 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "770c509a4950b036": 1,
+  "799f776d73fd8439": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -10355,6 +10356,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "c7558dab90853a81": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
@@ -11194,20 +11196,6 @@
   }
  ],
  "seen": [
-  "5373747f3a1b329f",
-  "d474abb27b74b630",
-  "776a371668bcfd80",
-  "e8e50ae1b927e699",
-  "b10daec6d86b52ce",
-  "6a03d89f0c0cb2ae",
-  "79970463ea6f87bb",
-  "5978c6161bfd57ef",
-  "77d07c9f89a228f1",
-  "9856c6110f2619f9",
-  "d23d677a7717c41f",
-  "2b26ff564ffc2bba",
-  "584dc39dc30411cd",
-  "be049b50c7fb906b",
   "fa952233bab280ba",
   "26194879b351f633",
   "15e06a325fa74072",
@@ -15193,6 +15181,20 @@
   "7c58d425bfe5cce3",
   "b447622a9fe5a7dd",
   "2522861ae58e3b05",
-  "985a7569f9054a94"
+  "985a7569f9054a94",
+  "2eda405c4e42096e",
+  "e4a72111dad231d0",
+  "a65ab786a5c94e9b",
+  "f22935a69658d1c6",
+  "ed2b36d535588a3c",
+  "c493f575c181c7ec",
+  "513a1b0f79fc45fc",
+  "e18148fed168ef95",
+  "109132713c58e238",
+  "b7f40934e141788c",
+  "5bf491c51afe3075",
+  "7e479b06a18b6e1b",
+  "123e7b23d15b43a7",
+  "3d2eff81c0ed78dd"
  ]
 }
