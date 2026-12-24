@@ -199,36 +199,19 @@
    "ts": "2026-12-24T21:01:25.197739+00:00",
    "verdict": "mixed",
    "why": "Changes to rules for foreign investors can influence how easily money enters or leaves Indian financial markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IamhVSVJjNmVQTWJDbk1LZ0lvZXFra2NiUW00cXVmUTVNemQwQ0pzYWxHQWVjOFpPVHFURVBCUFROamdGLUhJTXRZdFpBQlQ2NUZMU01WWjZ5eWdHSXN6THM2NW9yM05hM1dicENQU3lSUXk0OVE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Oil prices ended flat as threats regarding Iran eased, though Brent crude remained on track for a large yearly gain.",
+   "ts": "2026-12-24T23:31:15.726537+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil because high crude prices increase import bills and stoke inflation, impacting the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f7e9f04d7cd424c7",
-   "impact": 5,
-   "line": "The article discusses potential oil price movements if OPEC+ did not exist.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTZta1FWa1FDZGl0UzllczB5M2g3UFNuVVhXSTBtQTlCa0s2c0UzYzYtZHNDOGhyZ2dybVc2ZGIwdi04RmJYakFPMkt1VVY5VjVEeHlaeW9aTnlzNGF2c0VCd0o0OXBNdHlTcW9OcVBGalhHc25PSmVoRHBaT3BfejRJY245LVIxNWxnTU1LaUdHVjJYSkdIeFln?oc=5",
-   "norm": "where could oil price go without opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Hypothetical discussions on oil supply affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Rigzone",
-    "Forex Factory"
-   ],
-   "title": "Where Could Oil Price Go Without OPEC+? - Rigzone",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T12:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10471,6 +10454,32 @@
    "ts": "2026-12-24T22:31:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4525a26321e76429",
+   "impact": 5,
+   "line": "Oil prices ended flat as threats regarding Iran eased, though Brent crude remained on track for a large yearly gain.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IamhVSVJjNmVQTWJDbk1LZ0lvZXFra2NiUW00cXVmUTVNemQwQ0pzYWxHQWVjOFpPVHFURVBCUFROamdGLUhJTXRZdFpBQlQ2NUZMU01WWjZ5eWdHSXN6THM2NW9yM05hM1dicENQU3lSUXk0OVE?oc=5",
+   "norm": "oil ends flat as trump dials back iran threat brent still set for 48 annual gain",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices remained flat on the day but show a massive yearly gain.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Oil Ends Flat as Trump Dials Back Iran Threat; Brent Still Set for 48% Annual Gain - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T23:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11383,9 +11392,6 @@
   }
  ],
  "seen": [
-  "762fcb1761c34df5",
-  "a8367b7d667751a7",
-  "dbe48bde57d3596b",
   "48defd2afa084042",
   "01db6be65e18188c",
   "6bea5b9adc3c0a6e",
@@ -15382,6 +15388,9 @@
   "8161ebd8150e1599",
   "d28a53c830d08026",
   "6ccbd4f7d4fd5fd1",
-  "babd7e5683094a72"
+  "babd7e5683094a72",
+  "c106ba8b8b19effb",
+  "13882707466c5d25",
+  "4525a26321e76429"
  ]
 }
