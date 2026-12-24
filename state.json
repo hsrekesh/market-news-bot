@@ -39,88 +39,29 @@
    "ts": "2026-12-24T06:31:11.206156+00:00",
    "verdict": "negative",
    "why": "Markets care because trouble in the US economy often causes global investors to pull their money out of India. This sudden shift can lower the value of Indian shares."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcURfZl9lZkFDaGJMYjlFS00ycFB1a0JkRmZiRzcxSWFDbk9rM3hRZG5jTUhmQTJYVUF3LUgwT0lwdGxua0JJRHZ3N21ac3VJVlA5dXY3ejNxU1RCaXp1N2xFcHYzeWJRZDJWcjAwYWF5VXA3RmtSdHQ2LXVSeXZNVmVPa1BlY1dNU284Y1IzSVFmbElIVy1lMkNLdTJJSl9WbFJ6cTZwb2J1Sk1xYWF6bWV1VlNFenRhT09WcVpYUHpWRWU5SDZkTzhOOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Fears of a strike on Iran have eased, helping oil prices stabilize around key support levels.",
+   "ts": "2026-12-24T06:46:06.925910+00:00",
+   "verdict": "positive",
+   "why": "Global crude oil prices dictate the cost of energy imports, which directly influence domestic inflation and the import bill for India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0g0LUFISDRjMTVUeXhITkMwMElPQlBqUGlqTDVfRzZvN0VXWllLZDZIeUk1RnpzcDFCb3pwQVNoVnVpTV9NRVlkb1R1MnozVFZhbms0YUpySGFIUHFJcVkxM2ZiNlJFa2Vtak1ycmtzUGZ0VkFtanhQNklzZXRTUmtER2otRnpzTWFucHBXOGdYMThpaUJRV2lwNzhfb2Rj0gGuAUFVX3lxTE9PNmhVLVNNY1JkT1J4Q2xyOEZZQkFta3dtVDdNdE9lRHRVdWNIcTMxZ2dkYjhoQkFHVlMtUHZYQjU0Sk02VTdOencwcnNPTkRtOEJJSGIzQ2RkeXd2VlhaN0p3XzYyc3VfaVRDWjMwa1ZoOGdmQ0pybU5sdDBTdEhSd0lWazZ6bjltR0ZyQ2pjWDgyTGhsRXJOemJQbW80UXBmN3RCVEZEYnJQdWtEdw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The New Indian Express)",
+   "title": "Foreign investors put Rs 1.65 lakh crore into Indian markets in November.",
+   "ts": "2026-12-24T06:46:06.925910+00:00",
+   "verdict": "positive",
+   "why": "Markets care because massive buying by foreign investors brings in foreign currency and pushes up stock prices, reflecting strong outside confidence in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7942963e16bce427",
-   "impact": 6,
-   "line": "Crude oil prices stay above $90 per barrel due to ongoing attacks in Hormuz and political meetings.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX2d4Wno2VEdtMTZETmU2SVNqSEEwbzdfanJhWUFlZ0ZKeTJqUXpJVE9Jd1dzeWdQWFg4QlJDaHQ0UzJfY3RMY0oxUTRDTW9UX3RlSHJ5TGNJS3AxQUNtVVA0NXdYaGwwOVF1RjhqVGx4NDFScXBfLWpJR2YwZ0FJdU50Smo5MWxjcGNyRHVwVFNOT1JTcXBESnliMnRBVU9IZDJtbUlCNWhTUGpieTlLRXY4T2s2MXptV2FNeEE1R200VG91MndPUGlCWkFhVVVfVmpyRzZFVllramF1eGxtVFdJMFd0OHEzLWxnUW5qUnBSaEJjZFHSAfsBQVVfeXFMTjhlZC02a0FOcmhYeUlRU0FkZUxwOFpIc0ZsMkNDdDdCRDhsUm4yWWVXSk1manFRczhHd0VvYm5YaFZPWmpuUjBZbm4tOVc2LWh6MmJYWlphQ1IwMXkzSlBqSktDbjg3Umhtc1p5anJ0NHZoNUdTTTRrRENueWFuSG9TT09OVFNxekRlRkp2WktSUFlwOU1xNDJORURIM3pKSUFhaVVGVGszRmhBczVaU3U2azc5VEpaT01JemVQV0hmUmduYzJBY3ZpZVBYWlNTMlZwdVNpOWdITVdVVkRoMWYtYjlicjJUY3ZEQmtKTlJaMHptcnNBb2lQWkk?oc=5",
-   "norm": "brent crude remains above 90 a barrel amidst persistent hormuz attacks eisenkot trump meet",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices benefit energy exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T00:49:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "90ae129d4e236276",
-   "impact": 5,
-   "line": "Crude oil prices are expected to rise toward a target range of $91.89 to $92.78 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWttR2N0cW5MYjMzRnVvN3hMVWlNREFfSW9GNHhoYTRXOE9PYUZzMzFLZXhlX2FyME9sMEN4LVF4WGQyMzJHWXA4dlRhXzdXMl9DZllGZmtfeVNrWlptaTBUcUZaNkxWQ2JNUnhidk8wNnBua29CWU5iazBKUUQwczVBRlA5MnhUdzIyZFA4b0ZURnRCV0tuV25RZ25sVWNtT2Y2eUJkRnJkWUtGQkhlcQ?oc=5",
-   "norm": "brent oil still targets 91 89 92 78 range",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Brent oil still targets $91.89-$92.78 range - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T00:44:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0a527c817ba93135",
-   "impact": 4,
-   "line": "The US Federal Reserve excused two major American banks from adding nearly $20 billion to their safety cushions.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5",
-   "norm": "the federal reserve has handed wall street a big christmas gift jpmorgan and bank of america are exempted from adding nearly 20 billion in capital buffers expanding their room for share buybacks and dividends",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Relief from extra capital safety rules leaves more room for shareholder returns.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "富途牛牛",
-    "Moomoo"
-   ],
-   "title": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - 富途牛牛",
-   "topic": "US Bank Capital",
-   "ts": "2026-12-21T23:56:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10153,7 +10094,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Deccan Chronicle"
+    "Deccan Chronicle",
+    "APAC Media"
    ],
    "title": "Rupee Gains 8 Paise to 92.71 Against US Dollar as Brent Crude Prices Fall - Deccan Chronicle",
    "topic": "Rupee and crude",
@@ -10356,6 +10298,78 @@
    "ts": "2026-12-24T05:39:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "151439f123db3795",
+   "impact": 5,
+   "line": "Fears of a strike on Iran have eased, helping oil prices stabilize around key support levels.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcURfZl9lZkFDaGJMYjlFS00ycFB1a0JkRmZiRzcxSWFDbk9rM3hRZG5jTUhmQTJYVUF3LUgwT0lwdGxua0JJRHZ3N21ac3VJVlA5dXY3ejNxU1RCaXp1N2xFcHYzeWJRZDJWcjAwYWF5VXA3RmtSdHQ2LXVSeXZNVmVPa1BlY1dNU284Y1IzSVFmbElIVy1lMkNLdTJJSl9WbFJ6cTZwb2J1Sk1xYWF6bWV1VlNFenRhT09WcVpYUHpWRWU5SDZkTzhOOA?oc=5",
+   "norm": "natural gas and oil forecast iran strike fears ease can brent hold 87 02 support",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Easing geopolitical fears lead to lower oil prices, reducing input costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: Iran Strike Fears Ease, Can Brent Hold $87.02 Support? - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T06:32:22+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d6383394dd1a7edc",
+   "impact": 3,
+   "line": "Bangladesh Bank lowered its key lending rate by 50 basis points to 9 percent.",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JbV9KSHlUTDlwcUhLNkNlOTdYdEhTalBxa3ZWeGlWdk10WG5ldnBLUmlQYUFpWHJvNEtTNmJsdmRBRlpvcm9KX09DdFp6cUJMdk42Wnplc0JQajZOTkNyaA?oc=5",
+   "norm": "bangladesh bank cuts repo rate by 50 basis points to 9 en bd pratidin com",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "en.bd-pratidin.com"
+   ],
+   "title": "Bangladesh Bank cuts repo rate by 50 basis points to 9% - en.bd-pratidin.com",
+   "topic": "Bangladesh interest rate",
+   "ts": "2026-12-24T03:52:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "055246e5656856bd",
+   "impact": 7,
+   "line": "Foreign investors put Rs 1.65 lakh crore into Indian markets in November.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0g0LUFISDRjMTVUeXhITkMwMElPQlBqUGlqTDVfRzZvN0VXWllLZDZIeUk1RnpzcDFCb3pwQVNoVnVpTV9NRVlkb1R1MnozVFZhbms0YUpySGFIUHFJcVkxM2ZiNlJFa2Vtak1ycmtzUGZ0VkFtanhQNklzZXRTUmtER2otRnpzTWFucHBXOGdYMThpaUJRV2lwNzhfb2Rj0gGuAUFVX3lxTE9PNmhVLVNNY1JkT1J4Q2xyOEZZQkFta3dtVDdNdE9lRHRVdWNIcTMxZ2dkYjhoQkFHVlMtUHZYQjU0Sk02VTdOencwcnNPTkRtOEJJSGIzQ2RkeXd2VlhaN0p3XzYyc3VfaVRDWjMwa1ZoOGdmQ0pybU5sdDBTdEhSd0lWazZ6bjltR0ZyQ2pjWDgyTGhsRXJOemJQbW80UXBmN3RCVEZEYnJQdWtEdw?oc=5",
+   "norm": "fpis pump rs 1 65l cr into markets in november",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Large foreign inflows typically benefit major financial stocks and banks due to heavy buying.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "The New Indian Express"
+   ],
+   "title": "FPIs pump Rs 1.65L cr into markets in November - The New Indian Express",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-24T03:08:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11221,17 +11235,6 @@
   }
  ],
  "seen": [
-  "d6ca33c34a3811f5",
-  "dc5786d080c6befe",
-  "cb1a5e9be29ff5ee",
-  "ad62d5f43e360155",
-  "b8e3b5c7268e5464",
-  "2bf098a7a6be72fd",
-  "f4f7d7baad0be61c",
-  "1050db956831285a",
-  "ea544c31ad602c6b",
-  "475d178cce5236db",
-  "154851f8022d55c2",
   "647745d36ae689d0",
   "887459bd7b0f27ad",
   "a8c8c765f3320b2d",
@@ -15220,6 +15223,17 @@
   "fa72042f4ef56cac",
   "a14e12c188fb82f0",
   "12d982cb26e1e7db",
-  "43787bd82a60f123"
+  "43787bd82a60f123",
+  "f2ee92bc9e752d53",
+  "ae5f68f9c46defc7",
+  "3626d61ad3a6c743",
+  "945d6c6107f3656a",
+  "f2a3215d439f3b28",
+  "0f8762d50f6feaec",
+  "478ebfc07e0beff6",
+  "151439f123db3795",
+  "d7297bd0eb206d82",
+  "d6383394dd1a7edc",
+  "055246e5656856bd"
  ]
 }
