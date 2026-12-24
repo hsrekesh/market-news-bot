@@ -59,118 +59,19 @@
    "ts": "2026-12-24T10:01:27.535277+00:00",
    "verdict": "positive",
    "why": "Global crude prices directly influence India's import costs, inflation, and the final prices of petrol and diesel for consumers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1Yd0NTTjcyTTh0Ym1LWURJV29BSTVENzRXU1RLNkZsOE82bnpKRkZ1ZGcwQTBzc0pRUEtNRVdkNzY1N2E3SGlWd0E1MVRtcGlNQVVkWldNRm4wc3ZVQ3Q5UHhvOWF2ekUzQlBzWjY3N1h4TkJfQmJ2SEFlUDVvRU5xMDc2cGZTVVZqUVUycjY0aHAzOEFqMEFfRGhRZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (https://www.engine.online/)",
+   "title": "Global oil prices dropped because the US delayed action on Iran and stored oil supplies increased.",
+   "ts": "2026-12-24T10:15:53.784821+00:00",
+   "verdict": "positive",
+   "why": "India imports a large share of its energy, so changes in global oil prices directly affect the country's import costs and trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "62e36b26dc5c2039",
-   "impact": 7,
-   "line": "The Sensex fell 544 points due to profit booking and rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX2hJaTBuUVVDYlhLRnBMVnFHR2xOejhYcGxmTHF0VGV3clgwbnNNbTRVSWNuTWNDRk9qVjZ1eVNJRTdES3BDMVN6OGcxVk56MFkzSWU1WmJuRzR3TXl0RlhGOTBCMFM1REFYRGZpOWJOZF9wcXV1dkhibFY0RFN0Q3h1YTFpUDZ4OTl2aThISi05MVZTbUtKc3cySWhZZ9IBowFBVV95cUxOU2dudnhwMlVQUktwdk9fWFhINWR1NmtvZTAxTmFTUlhDTnl5Ums2MkJmSFVvZWpiX19vQkRCbkFELXBYb193NDRhbDBXV1dIUmMwQ256bUtheldiN3VqUTdVR0JnR0xweXlmaml0ZHg2cUFJczByX1hUZDRHOEpJN1BzTXJvOHZWMXY2TmVfMmZYcVRlUDNuZjZSRTBTTkNsZVQ4?oc=5",
-   "norm": "sensex slides 544 points as profit booking crude oil price hike add to gloom",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil price hikes affect this sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Week"
-   ],
-   "title": "Sensex slides 544 points as profit booking, crude oil price hike add to gloom - The Week",
-   "topic": "Stock market drop",
-   "ts": "2026-12-22T04:49:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "30ba3c698d599b12",
-   "impact": 5,
-   "line": "Crude oil prices fell despite rising tensions in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeTNfeEFnVlN1MmkzeGxCemRkdjg2OURoZU5fYkNKOFcya0dva1dabmVVNDJXNnc1QjVTUlNFbmtVTUNBNmdmQm83dXI1M2NGYzQzRDhPZXhVNkthRlZNX0lIQWxvenFhYkhGUkZwdGV1RzVzdVR2NjJDeXEtSFRtTHBNZGdNOEpQaGRYU3JSZWRkaFM1OWlSb2E4SjdVQjJ1QUdVTlc4SFpPSGhWY0c0MlEwQ0ducmU4cUNSQ1FXTU1zZmFJMVZ0WEh2bjE2bkxLdlA1T3VXZmlJcVVnRk93R0lLX2tHVTFhdmJqSHA0aGNHS2vSAfoBQVVfeXFMUHpaUm14TUp4TTh6TGYwS1BRbmY3cUp1bFFRWTZudmZOYkNocjh3b0VCVEdMYUxfd0JLWksxLWdpQUkyMXVsZ1JIQXIwaGtjQTlJTFdIeWlGUnJxcUszSzdZMG1ha2FZdW5FSW80SlNpZXlJN3lDVzNZcWZWOEtXaU5mVkpQMTY4ejlHLWFFQmhVMW5nazdjbnp5Zlg0MDVWV3puMlcxaGwtQjQ2SWFJcVYtREQxRjlOZVhvZUdfYkNBbmU2a3NTS0U3cE41MC13SU5pcG1xTk5JVzNoOEJ0Ul90MDNhcFd3X0tMR1Q2VkluUzdSTjUyM2FMZw?oc=5",
-   "norm": "crude oil prices fall despite rising tensions in strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices fell.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil prices fall despite rising tensions in Strait of Hormuz - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T04:30:23+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6e00ab32c9ab3525",
-   "impact": 5,
-   "line": "Crude oil prices went up because of rising political tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWExHZGF2dGRTRmZsNThJMkZwdDlLYmJOTThSLXcwZ2JYc3BvUk1HQk4zc2x4UU1aTkZYSzJDajlES3FpVHpndUNKcHFxajRfVEVZM240THNHSERtQkw1MjRZbm9UTWNob2ozeThPdGdrcENDM1MxQm1rcXZlVExFSXVuOTduMUQ3eURjVTFOZUZyd1ZZOTFHY3lKdko1SmlER1ZuUWNZV3JvVm50RXAwd201Q0dCdTZxWkNJWlBTQnZ3dXJBWnRmZU9qRlFQQQ?oc=5",
-   "norm": "crude oil gains as rising middle east geopolitical tensions support oil prices by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Gains As Rising Middle East Geopolitical Tensions Support Oil Prices By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T04:56:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "55d5cce1335c4ec0",
-   "impact": 6,
-   "line": "Reserve Bank of India meeting minutes suggest a possible interest rate hike in February 2027 due to inflation risks.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWVHTTFfc0Q2OFhCU2N6WkZobXIxRTlKeG5qREJEeUhYQTFsTjk0OEYzVmRqWTh3VHZmZl9ZR0k5YUloWDdUUFBud3hYWGtHaUpQeExqMjVuMTN2Rlo1dlppMlFtZ0EzQXNGRFFuMFNoVS1CM0d3RFNtR0N3WlpHbFVZSE9Lbi11MVpaVzQwRGVsTDRDR3RfcmRGMWZ4WDdTaXZkUHVpYTZCTmc?oc=5",
-   "norm": "rbi mpc minutes inflation risks keep feb 27 rate hike on the table",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can increase borrowing costs and slow loan growth.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher home loan interest rates typically reduce property buying demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Motilal Oswal"
-   ],
-   "title": "RBI MPC minutes - Inflation risks keep Feb'27 rate hike on the table - Motilal Oswal",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-22T03:15:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10373,6 +10274,109 @@
    "ts": "2026-12-24T09:33:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "700796cc7084ccdf",
+   "impact": 4,
+   "line": "Moneycontrol published a list of the lowest home loan interest rates across banks and housing finance companies for December 2026.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdlBmWFZFT2hERnpsdU9XNkZ5VVV1N1M1RkZ5VG1IaTFyalhJaDNEUXpUOU14eDJFU05GYlQtMVBDMTZVX25LMkY3TjFBNm9Pelk2WTBnM0w0MV8za0MtOHQ4Q3J6QWZtQlFPYWVoZUJXZW04V3ZadFp4Nmp1WjNDdV9KVFlFeThIUG43VDVPSndLVHJyRzk3dHNNcFMyS2E5Nm9WajdKM1ZrNi1oWlJHSnlWWXl3d1A4OWJkckJHdXY3Mm1sT1lJOHE1RlFYaHJ6azd0THVOa2NJT25heGtaQlZDMThJRjFTdGp3N1FxSkMxU3FCR0tvT2VYLXRTRzZY0gGGAkFVX3lxTFBKRUdLdmd4Z3NKMzlXU05iLThqY2pUQ2FSZWFNNDN1S3hhemhwWHpfRDVGbWhBMi13ci1qWjhaQjZvaUVpNTR1anAtakh4dVkzeGdxZ3BNdkQxYU10Nlk2WjBhaEotTGdIWTBvTFdHT3FiVC1ET1UxQllMVE5VVmNrSmtEcnFVRnNWNmJGSktnMkU4TUJCV2NQeXlJZllkempRMi1FbWpEWFJLeEg0eWsyTW8xY3FyTFZpbXNrNS1VWjMyZERkbnZoYTBUcjl2TUw3bjJkSFJadmszYjFwWXA5dU8zU2FrMFcwMnU0aF9aY0g0Qk1IdnNSclNtOG5OQmh2eWtyOEE?oc=5",
+   "norm": "check lowest home loan interest rates across banks and housing finance companies in december 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower or competitive home loan rates can encourage more people to buy properties.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Competitive loan rates drive loan growth but can impact profit margins.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Check lowest home loan interest rates across banks and housing finance companies in December 2026 - Moneycontrol.com",
+   "topic": "Home loan rates",
+   "ts": "2026-12-24T09:10:26+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ef27419d16701fe0",
+   "impact": 5,
+   "line": "Global oil prices dropped because the US delayed action on Iran and stored oil supplies increased.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1Yd0NTTjcyTTh0Ym1LWURJV29BSTVENzRXU1RLNkZsOE82bnpKRkZ1ZGcwQTBzc0pRUEtNRVdkNzY1N2E3SGlWd0E1MVRtcGlNQVVkWldNRm4wc3ZVQ3Q5UHhvOWF2ekUzQlBzWjY3N1h4TkJfQmJ2SEFlUDVvRU5xMDc2cGZTVVZqUVUycjY0aHAzOEFqMEFfRGhRZw?oc=5",
+   "norm": "brent slips as us holds off on iran and crude stocks increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "https://www.engine.online/"
+   ],
+   "title": "Brent slips as US holds off on Iran and crude stocks increase - https://www.engine.online/",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T10:05:52+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "60c8eb886fc6010d",
+   "impact": 3,
+   "line": "Analysts expect Brent crude prices to move sideways between $88.97 and $90.94.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVcwcWh1WUNOSThEUFhBNk5TRXJhUjlOelBjN2hHTmZpSWhDU2xjZXJOWG5mZUExRjRfX2tGZ0xKTjE5WldXR2tud3hXOEJnUmtDbW5WaVNiMk5VVm1QYjYyRkItNEgtY1F1N0VwOHlFT0pfUnJyMkJ2U0tiZjNvZElfV3E1VlY1Zk5jMEFwX0xWUQ?oc=5",
+   "norm": "brent crude price prediction sideways movement expected between 88 97 support and 90 94 resistance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Sideways movement in oil prices keeps energy company revenues stable without major directional swings.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude price prediction: Sideways movement expected between $88.97 support and $90.94 resistance - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T09:19:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9bb13843ae90027d",
+   "impact": 3,
+   "line": "India faces a 236 million dollar catch related to a tariff advantage by December 31st.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQzd0NXRFQk03SFd3UmF0aDVFajlrTW9aU1JsWFdvR09QbXFraE5uYVhMRmxaSDVUeEJQVDcxS0lWSkxIUGY4cVdpRXh0OFpTdXJFSVQ2OXp5NUV4dHNFX1dSZVRydUQ4MGR1OXlnSkpVWjN0b1k0NGNmVzk5ZzhzaF9XNW1FWjhEVTNmcXkyY0V2MmoxNVRUWjltNmZMcGdxakJtdmNfYlhTZ3NNSEFfbHBmU25mSloyN0lGT0hjblZqaVlLY2c?oc=5",
+   "norm": "india s 1 point tariff edge has a 236 mn catch by dec 31",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Fibre2Fashion"
+   ],
+   "title": "| India's 1-point tariff edge has a $236 mn catch by Dec 31 - Fibre2Fashion",
+   "topic": "India tariff edge",
+   "ts": "2026-12-24T09:49:54+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10395,11 +10399,9 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "60c8eb886fc6010d": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
-  "700796cc7084ccdf": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
@@ -10412,10 +10414,12 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "d2c59ffdcc65c05d": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
+  "f65f0c57a7ab9c37": 1,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "ff79ced04a6c52c9": 1
@@ -11255,20 +11259,6 @@
   }
  ],
  "seen": [
-  "56635491ee529f39",
-  "13e50353e638c148",
-  "121ba589491bdeac",
-  "ed96b767ef98f02c",
-  "33b8f578d61293eb",
-  "9ed58b7a4fd07165",
-  "08d96f3664ca16f3",
-  "9ba8d50f821ca20b",
-  "b7741389310fef15",
-  "a56e3e877e9ced23",
-  "cc5c6738485f65be",
-  "7cb0bac5e4525647",
-  "aeccb46f198584e2",
-  "bb265d1d63381ab7",
   "339ddc85e703e236",
   "10c02d96b7e62a85",
   "92aeddd4795d6ce9",
@@ -15254,6 +15244,20 @@
   "40fe55bfae48a3e4",
   "01089ae3a916aad5",
   "1fa99fd5694c334d",
-  "e7aea0b90929fb16"
+  "e7aea0b90929fb16",
+  "6fbbe7f4cbda2766",
+  "5ed1484517c24a3d",
+  "3f68a34ee93375f3",
+  "77b24f80c43f21fc",
+  "baece9a1c630f8b2",
+  "fb0177d0d58041e6",
+  "4513f9816af21188",
+  "72f857b89fe69ae5",
+  "b7681f45234785bd",
+  "e37c4b0a606588e1",
+  "700796cc7084ccdf",
+  "ef27419d16701fe0",
+  "60c8eb886fc6010d",
+  "9bb13843ae90027d"
  ]
 }
