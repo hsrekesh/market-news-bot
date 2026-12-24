@@ -1,89 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "The US central bank is expected to raise interest rates two more times in early 2027.",
+   "ts": "2026-12-24T09:15:52.432890+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher US interest rates draw money away from emerging economies like India towards the United States."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFJ1SVlpWTlaVFAxMXdlUGttWElFTklTb25vWjJSR1JLOUdjcXNEUm5JX1VlbHljTE80NF9UQ3oxT2ZaX2JrY29JaXgxZGtsQWg0b1FCbm1qWjVPU3dVeUdBc1o0bHVfOGdsdW8yLUtadWNNaW5iOG1paXM2YkVDVDR4ODJQZkExZ3MteFVEaE14WkRsdkc0VklxZzFkQTNlZmxxRzRoOTZLVkU?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "The US central bank is expected to raise borrowing costs in early 2026.",
+   "ts": "2026-12-24T09:15:52.432890+00:00",
+   "verdict": "negative",
+   "why": "Changes in US interest rates affect global money flows and currency exchange rates, which can impact Indian financial markets."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "275d01aded199c72",
-   "impact": 3,
-   "line": "Crude oil prices edged slightly higher with caution in early trading.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSWNqanUwclZPcE5TTE5XVGx6cTZnVFBHQjltUGt2NFh1N0Y1WnJwaWxzZUZvajNoUTJ0dVdNZkFiMGF4NW1vYXRCY3g5VWM2NEtESWNhTVo1R2JCMXVjLXJfY2FFbG9lUE11ZERNUEswV3JYUzhhOFVvMlRiX3Vla1o4dkctWURJR0o5aWNGWFhOeXZ1Zm1YYjFFTHZVWmhYV1E1VDZqZHRGR1dVZGtUQmF6NDJGNVgyY2ozWkhJMVdRVnluZ19yd1R3?oc=5",
-   "norm": "crude oil edges higher cautiously analysis 22 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally affect energy sector companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Edges Higher Cautiously – Analysis –22-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T02:41:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "aa57c74c79f2f33d",
-   "impact": 5,
-   "line": "Crude oil prices rose because of tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1ZYZDFwR0t5VUJ3RWZReDlCWHBvdjVVLVpLTFkteDVleWhiQnFEZktYNE5VZTNpRE1fMkRJVmRud2pLMC1GSDFNN21ldWhfOVlaQ0pHa3ZsaUpOaUZ1QjB0aXpuczh3MFMwS3dKQV9BUzJhRGFJcEdqN0VEdzRRODQ1ZzhqRGpCaUlqdUJDc21kTWFZX1Z6UHVPak93SGpoUHc?oc=5",
-   "norm": "crude oil soars as middle east tensions offset supply glut concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally boost energy and oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Business Post Nigeria"
-   ],
-   "title": "Crude Oil Soars as Middle East Tensions Offset Supply Glut Concerns | - Business Post Nigeria",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T03:34:27+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "827a0d72b7b2000e",
-   "impact": 5,
-   "line": "Indian stock markets opened lower due to rising US bond yields and high crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXpNZWViSGNpUUlDYTVfdWlMVng3RHp0cmpjZmNsVzZOb1VCSEhlM1d4ajdBWjM0UmNvNGFHWkY3bkVwcnVXdjVadjhaNnNLc1QyMUJaYWZnU0Vxekg0SndYTnlvVkozc3F5VFF6TnBkWFljNDkwcGRNREVfYW5tbWVJd0p0OVdLU0d2Q2tiVjZwYVNQb1hmYjBDbDcxaURJMEhlVWdzeU4xdw?oc=5",
-   "norm": "indian markets open lower amid rising us bond yields elevated crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Elevated crude oil prices create cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "ChiniMandi",
-    "The Tribune",
-    "Public TV English",
-    "ANI News",
-    "Big News Network.com",
-    "www.malaysiasun.com"
-   ],
-   "title": "Indian markets open lower amid rising US bond yields, elevated crude oil prices - ChiniMandi",
-   "topic": "market opening lower",
-   "ts": "2026-12-22T04:25:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10316,15 +10254,82 @@
    "ts": "2026-12-24T08:45:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "b3f7fc9bcad1d687",
+   "impact": 5,
+   "line": "The US central bank is expected to raise interest rates two more times in early 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5",
+   "norm": "us fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten liquidity and push up domestic borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated - The Economic Times",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-24T08:34:09+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c7558dab90853a81",
+   "impact": 5,
+   "line": "The US central bank is expected to raise borrowing costs in early 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFJ1SVlpWTlaVFAxMXdlUGttWElFTklTb25vWjJSR1JLOUdjcXNEUm5JX1VlbHljTE80NF9UQ3oxT2ZaX2JrY29JaXgxZGtsQWg0b1FCbm1qWjVPU3dVeUdBc1o0bHVfOGdsdW8yLUtadWNNaW5iOG1paXM2YkVDVDR4ODJQZkExZ3MteFVEaE14WkRsdkc0VklxZzFkQTNlZmxxRzRoOTZLVkU?oc=5",
+   "norm": "us federal reserve expected to raise rates in january march",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global rate hikes can influence borrowing costs and foreign fund movements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "US Federal Reserve expected to raise rates in January, March - NewsBytes",
+   "topic": "US interest rates",
+   "ts": "2026-12-24T08:51:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "7a7c29c479db11c0",
+   "impact": 3,
+   "line": "Bharti Airtel sees a potential market reversal due to hopes of higher mobile service rates.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSy1kMjBoaTRoN2NoNEthS1VRdXI0VU1adXZxUWxubXlkY2JnSjZUdEgwOS1zeXJiLVZZc2M0ellLWVNzUzJXb0M4ZGJyWGxyMW5ydGxxOWdDRlFMZ3FMUHNWR05VaHdSa1JKVFZkY2l5dG11OGxIdzl4VmRWLXpKV0RtMmt4S0xSMXExYQ?oc=5",
+   "norm": "bharti airtel limited tariff hopes support reversal case",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "Bharti Airtel Limited: tariff hopes support reversal case - Multibagg AI",
+   "topic": "Telecom tariff hopes",
+   "ts": "2026-12-24T07:00:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T08:45:52.134688+00:00",
@@ -10337,6 +10342,7 @@
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
+  "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
@@ -10356,7 +10362,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "c7558dab90853a81": 1,
   "d5a74427ca9602e0": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
@@ -11196,21 +11201,6 @@
   }
  ],
  "seen": [
-  "fa952233bab280ba",
-  "26194879b351f633",
-  "15e06a325fa74072",
-  "83c6836bdc281d4e",
-  "b32a4d0dbd595b19",
-  "9b7860ce99343d1c",
-  "b4feddd58c6512c4",
-  "97619cdc6dde3bdc",
-  "1a248466d8f865f5",
-  "8e4857eb0a874bb5",
-  "9a5ce7c2c1d464ce",
-  "f5f50377ea1276e8",
-  "52482d8492fd5547",
-  "fb0b446b6051bf36",
-  "9fa4d31529016c79",
   "10e7690c9a89ff2b",
   "0a937252b8ea4340",
   "19f93fd56a1157e4",
@@ -15195,6 +15185,21 @@
   "5bf491c51afe3075",
   "7e479b06a18b6e1b",
   "123e7b23d15b43a7",
-  "3d2eff81c0ed78dd"
+  "3d2eff81c0ed78dd",
+  "5f5b7f05022b002f",
+  "21f2c0dfb82513fb",
+  "d1de86cc12d94493",
+  "9a8be4022c1b231f",
+  "47ee50427de06907",
+  "bbaa3dc8a729a2e1",
+  "94031a7223889a50",
+  "3ec4c41344aaf6af",
+  "cc35a8735cf1c340",
+  "79079667deb6619c",
+  "4a8b7d90b3fd5a7f",
+  "b3f7fc9bcad1d687",
+  "c7558dab90853a81",
+  "7a7c29c479db11c0",
+  "27b980f2a54d116b"
  ]
 }
