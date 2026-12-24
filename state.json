@@ -389,61 +389,29 @@
    "ts": "2026-12-24T01:31:10.189010+00:00",
    "verdict": "positive",
    "why": "Markets care because India is a major importer of crude oil, and lower oil prices reduce overall economic pressure and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFpPcUE5M3pVREhjcXZ1ejZuZ3JCQTV1VzV0TXdDMVpzM3NpRUdUUklsbWEyN1pOYmpuUXBQMmdKU0txMjdYdTZRYWZ2S1AyZUctbXlMVW5EQ3JYcGNmX1JScXZWbDg5WUM4WDhhOHlSeE1aQkNtOG1TaHZZNkJHaWZ4ZWoySTdQY05JbC1jVFZhYXhiVWdRRmZkUUpzWWtyYzBkWXhOVnk3T2thdkxmLWE0aW5PTDJRSFRzLXQ4MF9wMG1YZDRmRThtVmRBMVRhc3fSAdcBQVVfeXFMUE42WUd5WTdsU3pUOEg0bXhiZ0dhd2pwMlFNWWVKNE5mU3U3aHBOT1JGUnpRVE80NjZGTzdRbEFnNWMtWldZOE5va19mNTN5bEFuM2ZBc0FxMFFnYjhhdUVFbHpCNkpSNDNkN0hWZTF4OVNJNUtMdkxBWWZHSk9zVHdtUndyZjFiVy1VNFZSTkFaaWMwMjZRZUU1NDZDZmd5TzlmZzRCZFlfd3FySjRYRERaR2dsUGpXUmUzRW4xX3dkcUt6UnhVZDhISG5ycEIxU2hDclg5YTg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (News18)",
+   "title": "Trump criticized the US Federal Reserve over interest rates, calling it a bigger problem than China.",
+   "ts": "2026-12-24T02:16:01.872304+00:00",
+   "verdict": "mixed",
+   "why": "Comments on the US central bank by prominent political figures can influence global market sentiment and currency movements."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SbmZxTW55enVzeTI1dDZzWDZacHFManpxcmt4SXJNajZZVm5jVmt2QkVlSExIaHZQM0ZPYV94cGlabmU0cmlHMDZLdXMycDlfMUQ1OWx1UzV4akdQWEUzS09fWjhxY05YcUgwRHBtcTZVVG5oMmc?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "The US dollar rose against the Japanese yen as US inflation picked up speed.",
+   "ts": "2026-12-24T02:16:01.872304+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets care because rising US interest rates can pull money away from emerging economies and affect exchange rates globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0aca511f0971efef",
-   "impact": 5,
-   "line": "Global oil prices stay near ninety dollars a barrel due to Middle East shipping risks.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN21jUU9nekZPWEZ2ckVydHFfY1FpSXVaUEYyZXJtNGFQZTBJWno4LXhHRWJ6Qm5yWnhoUGJncXlDRzd5RzQzZ3BfZmZSdzN0WUlaVUxXMmFYU3dOdXQ0MHZlYVNwS0pnZnRrR3VsSkY2aVNXd0RoNXJSdkxBWWZhVlJibjFQb1RoZ1RUSkdGOExFWnRrenNQdG1OYk4zLXJDdWJTd3doRTYyU3BZaVEwcHFRd2wzcDNPalJDVnNWUWNPT3pkVUNqN3p2eUIyVFlWamRGZ3pLekRIZDBrXzNGbnlQQ1RsWlhxZDlj?oc=5",
-   "norm": "oil prices hold near 90 as middle east shipping risks offset oversupply concerns treasury yields steady ahead of us inflation data",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices holding near $90 impact fuel import costs and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Tekedia"
-   ],
-   "title": "Oil Prices Hold Near $90 as Middle East Shipping Risks Offset Oversupply Concerns; Treasury Yields Steady Ahead of US Inflation Data - Tekedia",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T11:37:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "12713a0ebf252d56",
-   "impact": 4,
-   "line": "The RBI Governor urged banks to act faster on cyber fraud complaints and work closely with the police.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTndoUUMwN2VQTUV2djJubzVWbEtvRzYtU0ltM29fUnhBZDNOMjh2MUxaUEJ2bjRKeVdJVi1pR3BGbWFuTXFQOEY4bmYzS2xpWTR6SUI4NmFUZWNZVGhvV1BmYXZ0b2NQM0Jmd1NrSjNXWThla3dzcjV1SzdDZG8wV3pNbFUyYjJrMVVkN1ZYdXduYi1PeTh3d09KbmFtM05wWnFUVmhuSGRoRDhMVFQ3OWFJejFwSDdWS19ZODd30gHLAUFVX3lxTE5KWGFqN2xWZVZucG5BOXo4ZmZtTEVFc2hHMmx1Nm02STlnOTBwbnRlUW5BNFpuNFl1MDFablhUV2l0TGJTSWtULXhjWVF0YnMzSy1RZlFWd2dsY1c5SHNoSlRfSjZuNFQwMkdEU2dzOG0wOFVBNnNnYlJUdU9aVlBVX2tZckJkMzA4VWNrTTRYZHRYR1NTMlN6SEZrNTZFLXg1U0I0ZWlfTUZydENxM1BEOHZIeUVxRU1MVk5QNW5JRHZYc1RkSElzNE1F?oc=5",
-   "norm": "cyber fraud complaints rbi governor wants banks to act faster coordinate with police",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Faster fraud response improves safety but may increase compliance and operational costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Outlook Money"
-   ],
-   "title": "Cyber Fraud Complaints: RBI Governor Wants Banks To Act Faster, Coordinate With Police - Outlook Money",
-   "topic": "Cyber Fraud Complaints",
-   "ts": "2026-12-21T12:03:33+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10575,7 +10543,8 @@
    "sources": [
     "marketscreener.com",
     "NST Online",
-    "The Edge Malaysia"
+    "The Edge Malaysia",
+    "The Economic Times"
    ],
    "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
    "topic": "US interest rates",
@@ -10736,6 +10705,52 @@
    "ts": "2026-12-24T01:21:20+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3f3f9d8ac6dda99d",
+   "impact": 5,
+   "line": "Trump criticized the US Federal Reserve over interest rates, calling it a bigger problem than China.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFpPcUE5M3pVREhjcXZ1ejZuZ3JCQTV1VzV0TXdDMVpzM3NpRUdUUklsbWEyN1pOYmpuUXBQMmdKU0txMjdYdTZRYWZ2S1AyZUctbXlMVW5EQ3JYcGNmX1JScXZWbDg5WUM4WDhhOHlSeE1aQkNtOG1TaHZZNkJHaWZ4ZWoySTdQY05JbC1jVFZhYXhiVWdRRmZkUUpzWWtyYzBkWXhOVnk3T2thdkxmLWE0aW5PTDJRSFRzLXQ4MF9wMG1YZDRmRThtVmRBMVRhc3fSAdcBQVVfeXFMUE42WUd5WTdsU3pUOEg0bXhiZ0dhd2pwMlFNWWVKNE5mU3U3aHBOT1JGUnpRVE80NjZGTzdRbEFnNWMtWldZOE5va19mNTN5bEFuM2ZBc0FxMFFnYjhhdUVFbHpCNkpSNDNkN0hWZTF4OVNJNUtMdkxBWWZHSk9zVHdtUndyZjFiVy1VNFZSTkFaaWMwMjZRZUU1NDZDZmd5TzlmZzRCZFlfd3FySjRYRERaR2dsUGpXUmUzRW4xX3dkcUt6UnhVZDhISG5ycEIxU2hDclg5YTg?oc=5",
+   "norm": "bigger problem than china trump slams us federal reserve over ridiculous interest rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "News18"
+   ],
+   "title": "‘Bigger Problem Than China’: Trump Slams US Federal Reserve Over ‘Ridiculous’ Interest Rates - News18",
+   "topic": "US interest rates",
+   "ts": "2026-12-24T02:01:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "d637771e9570bf3a",
+   "impact": 5,
+   "line": "The US dollar rose against the Japanese yen as US inflation picked up speed.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SbmZxTW55enVzeTI1dDZzWDZacHFManpxcmt4SXJNajZZVm5jVmt2QkVlSExIaHZQM0ZPYV94cGlabmU0cmlHMDZLdXMycDlfMUQ1OWx1UzV4akdQWEUzS09fWjhxY05YcUgwRHBtcTZVVG5oMmc?oc=5",
+   "norm": "tokyo fx dollar yen recovers to 161 80 range as u s inflation reaccelerates fueling fed rate hike bets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Indian technology firms earning revenue in US dollars may benefit when the dollar strengthens.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Tokyo FX: Dollar-Yen Recovers to 161.80 Range as U.S. Inflation Reaccelerates, Fueling Fed Rate Hike Bets - BigGo Finance",
+   "topic": "US inflation rate",
+   "ts": "2026-12-24T00:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10748,7 +10763,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "09acc56934c41300": 1,
+  "0c7dabd7cfff0a8e": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -10767,7 +10782,6 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b7f401012b0adca2": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11587,17 +11601,6 @@
   }
  ],
  "seen": [
-  "e3d48ae4ed2482a6",
-  "b7db56926c43a4e0",
-  "11cb77698ca55c4a",
-  "329ebd7711330e87",
-  "a6b6248cde7a4abf",
-  "487bdd2a018515d7",
-  "60cda3f90e255598",
-  "0d70319ab28820ff",
-  "f176e0c8579fc1a6",
-  "5800a492ace151dd",
-  "a501223b5d8733aa",
   "fafb1237aadbfe82",
   "c985c023db7eeac7",
   "34aecf2010c8de8d",
@@ -15586,6 +15589,17 @@
   "b04a7f02002f0a71",
   "f2e67a1bc3ff9963",
   "3a14c990816aa7e2",
-  "3645f9155d8294ef"
+  "3645f9155d8294ef",
+  "8fd4180243b6ade7",
+  "3ad4e84b94dcc486",
+  "27efe66c2e93e5c9",
+  "a34945988b925b02",
+  "b7f401012b0adca2",
+  "549a485e67f71ecf",
+  "6f653fa3c657c90f",
+  "6618b3e08162cfd8",
+  "3f3f9d8ac6dda99d",
+  "d637771e9570bf3a",
+  "09acc56934c41300"
  ]
 }
