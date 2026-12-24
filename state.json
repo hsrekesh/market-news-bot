@@ -189,61 +189,19 @@
    "ts": "2026-12-24T20:31:14.952303+00:00",
    "verdict": "negative",
    "why": "Markets care about RBI decisions because interest rates set by the central bank directly affect loan costs for businesses and individuals, which in turn impacts company profits and stock prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oMUZpY0NHcElnVmd3THlrY3cwQV9NV29IVGFzckkyUGt4bmw5WkdIbms4N0wyd2xoMGJsWVBjLVhzd2RDZTd5TFlWUVNmR2Y3eTh6OEIzU3QtdU1seFgwblF3?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Reserve Bank of India Governor Sanjay Malhotra announced four major changes to rules for foreign portfolio investors.",
+   "ts": "2026-12-24T21:01:25.197739+00:00",
+   "verdict": "mixed",
+   "why": "Changes to rules for foreign investors can influence how easily money enters or leaves Indian financial markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "d03771946099e777",
-   "impact": 7,
-   "line": "Indian stock market indices fell and the rupee hit a record low against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2FkTTZSbURGSlJfMnhya0sxRnl5a2pzNjg4cEhXN2JjeDBBQkdnWDFuanRycmlORUZHeWFvOVFRRDdBenF4S2Z5ZGhDRGNpeXFRR2ZIYTI2bHlSMmRNcEVISm1EZUJGdV9Pb2FEU2xyc21naGdRNGdNb2cyYnk3VkJiY0lTREx3aTJWZlBNUjg3c0FWdkUzX0NRSlZBYWxSOWNFdmt6RDF2YlhxZG1kLUJKVW4zenlCaGNoMUhuZVlDcFBlM2c?oc=5",
-   "norm": "stock market today sensex falls 446 points nifty slips rupee hits record low against dollar",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and currency depreciation negatively impact energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Punjab Newsline"
-   ],
-   "title": "Stock Market Today: Sensex falls 446 points, Nifty slips; Rupee hits record low against dollar - Punjab Newsline",
-   "topic": "Rupee and Stock Fall",
-   "ts": "2026-12-22T11:54:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0232f4b1eb814f91",
-   "impact": 4,
-   "line": "OPEC is supporting Venezuela Energy Week 2027 as Venezuela aims to produce 3 million barrels of oil per day by 2030.",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPd2ctTkF0elYzdjlUc21obmtlRHNQTXI2c3hzS3ZLbWxTZllCMkF6NnVoUy1OcVI3MTZoOWdDdjJNTDhfaGpHbU8xcUpXZ3BjVHVuYUNnZVA4dHZYVXVOQ1NWQlAwVDU2VlZ4ZTdOY25XRHd6T3FFd2ZZdHNfeXZJQ3N6YzBoaUFZQWp0c1VOMFBNRTVmUno4VVA2Uzg3NFpJWHQzYzBnR19CV2lZa3N5bWoxS2M3UFItRVpoZ19ESnFwUnlHUTd1TElVUFNCWkVlNXJET3gtNmlEQjJNcGowT2pHQTJyZ1NBSWRZMnFzc1dPcS10ZElJM2t4VFI5RTJhWEpvNG43NnpsbVExQWQ0d2Nkbmg1b0lNd2c?oc=5",
-   "norm": "organization of the petroleum exporting countries opec throws its weight behind venezuela energy week vew 2027 as caracas targets 3 million barrels per day bpd by 2030",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Long-term production targets from oil-producing nations affect global crude supply outlooks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Africa.com"
-   ],
-   "title": "Organization of the Petroleum Exporting Countries (OPEC) Throws Its Weight Behind Venezuela Energy Week (VEW) 2027 as Caracas Targets 3 Million Barrels Per Day (BPD) by 2030 - Africa.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T11:49:56+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10465,10 +10423,55 @@
    "ts": "2026-12-24T18:45:33+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "1769d6dfe3c2bb4b",
+   "impact": 3,
+   "line": "Bitcoin rose as expectations of higher US inflation led to speculation about interest rate hikes by the Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGZaRnM2QUg3MGpVdkpWRnNnVW55Tjc3azQxT1NjeDBTR25TQ3lmOERlT0RUaHhPbVJoc3JCZkJNYUlldXU5UW9WWGZ4ZC1uSy02V1ctU2xYcDBxX05BSzhTaC1qTDR6ajNNa1UydGJfR0JZYkZkb0QtVGtQU3daczZCUW03RHQ4ZVVTSWw4X0NmMVBBUGdGUzBUYw?oc=5",
+   "norm": "bitcoin climbs with higher us inflation expectations fueling federal reserve rate hike speculation",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Bitcoin climbs with higher US inflation expectations fueling Federal Reserve rate hike speculation - Traders Union",
+   "topic": "US inflation rates",
+   "ts": "2026-12-24T20:48:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "cea8d06336ef6b43",
+   "impact": 5,
+   "line": "Reserve Bank of India Governor Sanjay Malhotra announced four major changes to rules for foreign portfolio investors.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oMUZpY0NHcElnVmd3THlrY3cwQV9NV29IVGFzckkyUGt4bmw5WkdIbms4N0wyd2xoMGJsWVBjLVhzd2RDZTd5TFlWUVNmR2Y3eTh6OEIzU3QtdU1seFgwblF3?oc=5",
+   "norm": "rbi changes fpi rules 4 big announcements by governor sanjay malhotra",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "RBI Changes FPI Rules! 4 Big Announcements by Governor Sanjay Malhotra - The Economic Times",
+   "topic": "RBI FPI rules",
+   "ts": "2026-12-24T17:50:50+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Oil and energy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -11377,10 +11380,6 @@
   }
  ],
  "seen": [
-  "4b768563cf0323f8",
-  "b4cf044ab66bdd5f",
-  "4135e5f4c4161af9",
-  "c823216872487bc0",
   "013113f18e63f564",
   "0b80581aa46893a2",
   "a3fb6c43d24bcf2a",
@@ -15376,6 +15375,10 @@
   "93898de0f08a1090",
   "4c069eefbe8d9261",
   "efa385b00c278ab4",
-  "e73755be0b2c372c"
+  "e73755be0b2c372c",
+  "3ae49d0fe69565b8",
+  "4889a108667df97a",
+  "1769d6dfe3c2bb4b",
+  "cea8d06336ef6b43"
  ]
 }
