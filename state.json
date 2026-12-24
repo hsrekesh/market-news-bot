@@ -89,87 +89,19 @@
    "ts": "2026-12-24T04:31:10.672340+00:00",
    "verdict": "positive",
    "why": "Global trade rules between major economies affect overall business confidence and supply chains worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0NSSG5mUUZpam1tNnNoYkE3UGpaQnp2dTN0TjVTeFNaSldGLWxQWGFFUXFxLXdLdlVTUkxqNHZ0NGc0Z1ZTOEtCWU1jc2MtV2tuMWJvS0xJS1NNaFdoLTRqei10cXpHSVdXdzlGOC1VQnV5SWU4Wk5yakdHWXh2YkVZRTZaemlmUm0wYUxzUW9jX1ZxRS1RZGMzZXlZd9IBqwFBVV95cUxPUTFmMjBDUFVZWFRPOU5HODlFTy02azRzb2NETGpLQ1MzbXd1ekFNaXhhaGtKNlZOX1FLamhFZ2FlSmlrdjdGSjlyMTZYUE1xRUpWRFRvN0t3Zy1rWU5Jc01aVDJnLUE2UlNnYWhmWHVPUUhhb0lJekE0VDl4eUduUTBWbUpNNURNckNhLWk0VWNsdmNtZXhmQ3JyQmMxV1hxOGVjOHh0b05DeHc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DT Next)",
+   "title": "Indian stock markets fell in early trading due to worries that the US central bank might raise interest rates.",
+   "ts": "2026-12-24T04:45:50.441530+00:00",
+   "verdict": "negative",
+   "why": "Markets care because actions by the US central bank dictate where global money flows. Higher rates abroad usually mean foreign investors pull money out of Indian stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "c491946f05495415",
-   "impact": 7,
-   "line": "The Indian rupee weakened and major stock indices hit one-month lows as expensive oil offset foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0xUUTdaNDItSDBIeThjZHRWNEYxMndNcjVEV1NhYUdFQXk2T0dtVG5uRlIxblcycTlqOFFfTzk0N2ZBYjItX1dTNE4wNjh1VmlwNF9meHNTaVpIU2lxVkVKMTJ4Q1c4Z2prVVlOX2Mtc0pES25EV21rLUU2eGlKSzNCSFgybU82dFRvLXlSTjFnbHJnUlBjLWJreHYwbFJtV1ZISzlDbUkwRHFLMDVyYUhucGxvUFV0Rmc?oc=5",
-   "norm": "indian rupee weakens as 90 oil offsets foreign equity inflows sensex nifty hit one month lows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High crude oil prices at $90 increase import costs and pressure margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Tekedia"
-   ],
-   "title": "Indian Rupee Weakens as $90 Oil Offsets Foreign Equity Inflows, Sensex, Nifty Hit One-Month Lows - Tekedia",
-   "topic": "Rupee and oil pressure",
-   "ts": "2026-12-21T15:16:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "86b482b5c4f5766e",
-   "impact": 6,
-   "line": "Crude oil prices went up because of attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uQjBqQk1hbVZNRGlwOEE2S1VUQnlJUTd5UVJJQXNHZ1RzUmk3RlZOQ0RnZFktc1hCRTZ5d2tpTGVKQ0RyMUNfVWM4Y1VacklhMnFwTnpydDBON1ZzeE9BM3VmdTU3RnFtaEJmc1kxV3l1RjQ3YUE?oc=5",
-   "norm": "crude oil rebounds as escalating middle east attacks revive supply concerns wti in the 81 range gold extends decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for energy and oil companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Crude Oil Rebounds as Escalating Middle East Attacks Revive Supply Concerns; WTI in the $81 Range, Gold Extends Decline - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T20:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7920206cbe91e92b",
-   "impact": 3,
-   "line": "Silver prices dropped slightly because of changes in interest rate policies by the US Federal Reserve.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXY5Sm9ZQjlReE51OXR6T3hyN0xIYjVvZmUxdERjM1ZNQUpILU5yNWpJZ3pDODJBdHZZczNWVWRWQjFIa1dPNF9idFpRcE1MMHVOVElPYXExTC0xLTBfYzJEcVZDbGViS3NSMERHd2syTWxnb0w1RUIzazNHSXRRWmhoZHR4U3hzQWN6Uk83V3JRQQ?oc=5",
-   "norm": "silver edges lower amid federal reserve policy tightening and shifting interest rate outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global silver prices edged lower due to shifting US interest rate policies.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Silver edges lower amid Federal Reserve policy tightening and shifting interest rate outlook - Traders Union",
-   "topic": "Silver price movement",
-   "ts": "2026-12-21T21:07:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10411,6 +10343,78 @@
    "ts": "2026-12-24T04:19:01+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3ed03503f4192737",
+   "impact": 3,
+   "line": "The Reserve Bank of India set underwriting fees for a government security auction.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+   "norm": "result of underwriting auction conducted on december 24 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Primary dealers participate in government bond underwriting and auctions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of Underwriting Auction conducted on December 24, 2026",
+   "topic": "Government Debt Auction",
+   "ts": "2026-12-24T04:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "d56f93e0bc77bb4f",
+   "impact": 5,
+   "line": "Indian stock markets fell in early trading due to worries that the US central bank might raise interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0NSSG5mUUZpam1tNnNoYkE3UGpaQnp2dTN0TjVTeFNaSldGLWxQWGFFUXFxLXdLdlVTUkxqNHZ0NGc0Z1ZTOEtCWU1jc2MtV2tuMWJvS0xJS1NNaFdoLTRqei10cXpHSVdXdzlGOC1VQnV5SWU4Wk5yakdHWXh2YkVZRTZaemlmUm0wYUxzUW9jX1ZxRS1RZGMzZXlZd9IBqwFBVV95cUxPUTFmMjBDUFVZWFRPOU5HODlFTy02azRzb2NETGpLQ1MzbXd1ekFNaXhhaGtKNlZOX1FLamhFZ2FlSmlrdjdGSjlyMTZYUE1xRUpWRFRvN0t3Zy1rWU5Jc01aVDJnLUE2UlNnYWhmWHVPUUhhb0lJekE0VDl4eUduUTBWbUpNNURNckNhLWk0VWNsdmNtZXhmQ3JyQmMxV1hxOGVjOHh0b05DeHc?oc=5",
+   "norm": "markets decline in early trade amid rate hike fears by us fed",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "DT Next"
+   ],
+   "title": "Markets decline in early trade amid rate hike fears by US Fed - DT Next",
+   "topic": "US Fed rate fears",
+   "ts": "2026-12-24T04:39:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2f99fe37d4f2f018",
+   "impact": 4,
+   "line": "Gold prices remained quiet as persistent inflation led to expectations of US interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+   "norm": "gold lacklustre as sticky inflation reinforces fed rate hike bets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Gold prices remain lacklustre due to rate hike bets.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "CNBC"
+   ],
+   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - CNBC",
+   "topic": "Global Gold and Inflation",
+   "ts": "2026-12-24T04:29:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11268,23 +11272,6 @@
   }
  ],
  "seen": [
-  "648967f66995a983",
-  "63971db3dca484e4",
-  "cdb3fca8d2de6b0f",
-  "d099cad6b9e1c0a9",
-  "d39ec9c25e1d5417",
-  "d2f03f29cc1d0eaa",
-  "0a36c146e20b9e7c",
-  "36634d8789194a67",
-  "0f8572781b393bf7",
-  "ae2a2bb227fdeef4",
-  "c826bd63acc6b808",
-  "b84db3a052205a93",
-  "f58f93bead394f42",
-  "bff2ac7d7930b159",
-  "b235ef271ed73256",
-  "a3c1fa801566c2a0",
-  "d566db1d3a9b0b9f",
   "fc03ae6e422abb39",
   "85e9ef9e6b36e164",
   "816b808f23c98f06",
@@ -15267,6 +15254,23 @@
   "47d6c9120c5817e5",
   "c764897f3853cddd",
   "8f93f21248541e74",
-  "a54ff2f5a0e13f4c"
+  "a54ff2f5a0e13f4c",
+  "7c182d9ddd0b16b1",
+  "975513408f01446c",
+  "839eab0941bc9b5d",
+  "4991e01da178adad",
+  "2ec0f3935025553f",
+  "3b300232c445d1ea",
+  "1ec262d6aa2f11df",
+  "4106e2f93b5d41e7",
+  "70f1e30670f47be1",
+  "e6c213b28394d520",
+  "0ae3c7a08db159c7",
+  "222b3fae1fd3eb71",
+  "3ed03503f4192737",
+  "e79b2b24f3186c78",
+  "c1499742f0e42397",
+  "d56f93e0bc77bb4f",
+  "2f99fe37d4f2f018"
  ]
 }
