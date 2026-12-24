@@ -95,32 +95,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "4d7eb34b21e5e072",
-   "impact": 4,
-   "line": "The Reserve Bank of India tightened rules for risk management and internal checks at special financial institutions.",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-   "norm": "reserve bank of india all india financial institutions miscellaneous amendment directions 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Clearer risk and compliance rules improve long-term stability for large financial bodies.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
-   "topic": "AIFI Governance Rules",
-   "ts": "2026-12-22T10:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "21dd9be8d9a648e1",
    "impact": 4,
    "line": "The Reserve Bank of India updated governance and risk management rules for Regional Rural Banks.",
@@ -10380,6 +10354,32 @@
    "ts": "2026-12-24T16:12:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9f4221928be673f4",
+   "impact": 4,
+   "line": "Crude oil prices fell as supplies moved smoothly through the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWxIaWFraTZ1U2dzZjR6dGFreDU0VnUzUzZERFJicmk3Q2p3dnVGZHpobHRaZHZuRTJoeWY2S0RLem9WVU1JOU5NN01HRXk5VTU4XzF6QXpXSnVPOUVXSkxLVG1Xd0szWUtXNjd5Y21taXRpMTVIdmxhYmZuNlV4enFSU2ZFVnFDSmJyWUE5cTRkOFFuUnJtMlZ4c2lkUmh3NGl5bDVBRWpLakJQV0xYMA?oc=5",
+   "norm": "crude oil prices pressured as supplies flow through the middle east",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for upstream energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T16:24:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11284,18 +11284,6 @@
   }
  ],
  "seen": [
-  "6ffc7161f632d74d",
-  "1588ecd59943a666",
-  "6432ac39391058c9",
-  "8bcbca13c2f782b5",
-  "30493866cebc869d",
-  "c70e19094576d311",
-  "9f11e1ede2742e99",
-  "783b175bff57cce6",
-  "9143e6bb1fbf5425",
-  "8d5e8dcd8bb2bc08",
-  "ea55fa0c0e338e09",
-  "11f46addc71d57ef",
   "f61ab70e3a550f73",
   "e44ebb4a815ba3b4",
   "6682c1155c97085b",
@@ -15283,6 +15271,18 @@
   "0ef8425a498fd400",
   "c668fe9527c5c860",
   "6a33f26b5115d1b5",
-  "1b2d7fd40727d672"
+  "1b2d7fd40727d672",
+  "6fada1335e3ad9c6",
+  "3147a07b7c5ef523",
+  "10a756bb51d07dab",
+  "a85292844e5a4460",
+  "0b2b1f29fa7f8833",
+  "fd8fffd1b4ff1e30",
+  "d4664ad95596cef1",
+  "07302c1ecfef3d2d",
+  "848a784927d656d8",
+  "96201f080c2999b2",
+  "9f4221928be673f4",
+  "f86c3697a98ca450"
  ]
 }
