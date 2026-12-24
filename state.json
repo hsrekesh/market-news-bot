@@ -19,94 +19,29 @@
    "ts": "2026-12-24T06:15:53.523310+00:00",
    "verdict": "positive",
    "why": "Changes in the rupee value and oil prices affect the cost of importing goods into India. This influences overall inflation and currency stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjBOTXVDdXgxOWs2SEVLd0lSY1JkT2lsY1dOQ0xlWHZsZkxLb0RWVVZMdDUyekNVdlVPdHJVeGVTTnlBTXRzY1pQaDZENzBDYS1lbG1XTWRBalVyWm5QRFgydjhiY3pZMGRQUWxaMHNqNmw5OEZPUDFZYlhUaXlFYm5xSnVFQlE0cndIR3Fsc21MajlIQmp1Vjg1WVV5dzlRZXh0VmN0SVNTeDFOV1E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (scanx.trade)",
+   "title": "US stock markets rose while crude oil prices dropped by 3.3 percent due to a jump in oil supplies.",
+   "ts": "2026-12-24T06:31:11.206156+00:00",
+   "verdict": "positive",
+   "why": "Lower oil prices help reduce import costs for oil-importing countries like India, which can ease overall economic pressure."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDI4N2JYak1udnpBWWlQMGRicHR4akdyNmQtelJYS3RLdlYxVUZ4b3FBMFlmcEhmeUlIY2NQN1AzZ2VrS2lMc29iaEJRVV8wX1Z4Q1g5OGJuQnVoTGxHUGdzVW9xeW4tcG5hdWtPU2tRNWIwNUJRVWkwRXZEV0RJNHBIS1JvaG5ldW5uRnd5OUs0RWtoYjE1YnNhSXM2TGx0YjZUN0ZYQXJIcVFLREo2cGZZX2pKM3Q1X0lmWGtndFpzMGRjVEQyNFRfeEp1NHo2TXBhUdIB2gFBVV95cUxOWm1YeUFJWVJab09XNXBmYS1YSmt4QVNhcGd0UUVBRWRMUXRnNS1BNkxCd0pmN09sZW1sTkVlNTBybkpld3N5SFR5ZU9zT1lwNklmV0RnWFllYTlpLXV2SnNXRFRLbW4zMjY2VXpMTjdyTnY5a3djZ1Y1d3N4OExETWp4UWZINm84YU1nVmVsazJsbTVxMVRFSFgxSzFqdXVnSnhVVWgydFNtZ2tqYzQ4ZnFXZWg0eWJWWWgwOGx5bXM4TTVGRll4WDFYdEE4WkpqUmFQWXpwZk95QQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Telegraph India)",
+   "title": "Worries about rising prices in the US caused Indian stock markets to fall.",
+   "ts": "2026-12-24T06:31:11.206156+00:00",
+   "verdict": "negative",
+   "why": "Markets care because trouble in the US economy often causes global investors to pull their money out of India. This sudden shift can lower the value of Indian shares."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "840fcd4043dd2a83",
-   "impact": 5,
-   "line": "Gold prices stayed lower after crude oil prices rose, bringing back worries about inflation.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-   "norm": "gold holds loss as rally in crude oil revives inflation risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are rallying.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Bloomberg.com",
-    "The Business Times",
-    "Advisor Perspectives"
-   ],
-   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg.com",
-   "topic": "Crude oil and inflation",
-   "ts": "2026-12-21T23:45:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "29ae840ade1e62e2",
-   "impact": 5,
-   "line": "The Reserve Bank of India's policy meeting has started, with experts expecting the key lending rate to stay unchanged.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHNiTXl0a0lucnhybXFqVVI0QklGbUxfLV9NdktNUkxPQUZoNWE5ZlNjZ1M0T09xSnp1M1BKYmRidS11U3pHNUQtdnRTVHdKZWZ1Tm5lVEZyY2p4RzQtbC1TSGhQMTNhVUFZcDJJSjhwLXVuX0NRSENRZjY3TlBhX2kwODJ6OVFEX0p3NlRSdGpfTnNSYnc?oc=5",
-   "norm": "rbi mpc meeting begins today repo rate likely to remain unchanged",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady rates keep borrowing costs stable for lenders and customers.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Unchanged lending rates help maintain steady property buying demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "DD News"
-   ],
-   "title": "RBI MPC meeting begins today; repo rate likely to remain unchanged - DD News",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T19:11:08+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a8bba87825314084",
-   "impact": 7,
-   "line": "Financial firm RBC warns that crude oil prices could climb to $120 if a Gulf war worsens.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFNUcVpOSkRZQjhtaTgyd0NQRDd4NHBhWEd0eE53dWxkbHBzSklNeDREYXBuSVdsdGs5eWdkbWc0YzRZYWJuTUZqbTk3dkViNVU3cEdDUGhzcEpSWFpBTktwYlU1XzllXzU4aDIwTzVKZTZ6bi11SHFBUUMtVGprYzQ4eUVEOUg1UTVQVEZ3YVg5am1sZGdLMW5haW1LeGVMN2k5TFJ2TXQ1cU9Gc0dPQklweTJvMHhremo0OTRXMA?oc=5",
-   "norm": "rbc rejects 2027 oil glut story warning brent could reach 120 if gulf war escalates",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T23:39:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10355,6 +10290,72 @@
    "ts": "2026-12-24T05:50:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c6259db63bd9de5a",
+   "impact": 3,
+   "line": "Indian stock markets opened flat before the Christmas holiday due to low trading activity by foreign investors.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmprRlJBTERxR2o2dWVydTQxVTdERmVVWkdBdWNfYm9HUXlrejBzWWowM2M4cnNOWjJHMW9rZWNIbWdydE90UXB0SjJfaUhOSTVRVVZ2UHJ1eTBmLTNKbFJpUmVadU9FN21yM25OckFXZzhySmdrMFZzMmdpWHhyaE9Id2JYakNMLXBsSkd3VEprRF9TRXVLcU5TMFhJd2R3UTJGR2dJZjFVSmJhdHBORFVKME02SDNJcS1JSnJxOGs1cjg1a3RKOTB5SHhTTHoyMEhLZmxNY9IB3AFBVV95cUxOaUsweEUyNXVOMWU1MkhVMGVjeHNuVWdleUNBNFdNMGQxdE5ySzZzU3dxTHJ2dHp1dmJfdzNsVXc1OE82bWZwRFJvOWh3eTNrTHZUaDcwYUNLR0Q1MjZiOWVJYi0wWk9NQy05RTlwNXJCYUJYZUNYWm9DZVFGT1lvRTVBZGUweTV6ZGxWSExNU1VQdXFkeW5CWmpDd0hUTUNKNlNfaEowdV9EOXdqaUNFNHdxUWZDLUVTejFrVHVHZEpHRWVfc3o1eEJTTDhzN0pWVXltQnIyQ2xGa3hq?oc=5",
+   "norm": "nifty sensex open flat ahead of christmas holiday amid subdued activity of fiis",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "bfsi.economictimes.indiatimes.com"
+   ],
+   "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs - bfsi.economictimes.indiatimes.com",
+   "topic": "Stock Market Flat",
+   "ts": "2026-12-24T05:26:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fa72042f4ef56cac",
+   "impact": 5,
+   "line": "US stock markets rose while crude oil prices dropped by 3.3 percent due to a jump in oil supplies.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjBOTXVDdXgxOWs2SEVLd0lSY1JkT2lsY1dOQ0xlWHZsZkxLb0RWVVZMdDUyekNVdlVPdHJVeGVTTnlBTXRzY1pQaDZENzBDYS1lbG1XTWRBalVyWm5QRFgydjhiY3pZMGRQUWxaMHNqNmw5OEZPUDFZYlhUaXlFYm5xSnVFQlE0cndIR3Fsc21MajlIQmp1Vjg1WVV5dzlRZXh0VmN0SVNTeDFOV1E?oc=5",
+   "norm": "us stocks rise while crude oil falls 3 3 on inventory jump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices fell due to a jump in inventory.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "scanx.trade"
+   ],
+   "title": "US stocks rise while crude oil falls 3.3% on inventory jump - scanx.trade",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T06:20:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "43787bd82a60f123",
+   "impact": 5,
+   "line": "Worries about rising prices in the US caused Indian stock markets to fall.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDI4N2JYak1udnpBWWlQMGRicHR4akdyNmQtelJYS3RLdlYxVUZ4b3FBMFlmcEhmeUlIY2NQN1AzZ2VrS2lMc29iaEJRVV8wX1Z4Q1g5OGJuQnVoTGxHUGdzVW9xeW4tcG5hdWtPU2tRNWIwNUJRVWkwRXZEV0RJNHBIS1JvaG5ldW5uRnd5OUs0RWtoYjE1YnNhSXM2TGx0YjZUN0ZYQXJIcVFLREo2cGZZX2pKM3Q1X0lmWGtndFpzMGRjVEQyNFRfeEp1NHo2TXBhUdIB2gFBVV95cUxOWm1YeUFJWVJab09XNXBmYS1YSmt4QVNhcGd0UUVBRWRMUXRnNS1BNkxCd0pmN09sZW1sTkVlNTBybkpld3N5SFR5ZU9zT1lwNklmV0RnWFllYTlpLXV2SnNXRFRLbW4zMjY2VXpMTjdyTnY5a3djZ1Y1d3N4OExETWp4UWZINm84YU1nVmVsazJsbTVxMVRFSFgxSzFqdXVnSnhVVWgydFNtZ2tqYzQ4ZnFXZWg0eWJWWWgwOGx5bXM4TTVGRll4WDFYdEE4WkpqUmFQWXpwZk95QQ?oc=5",
+   "norm": "us inflation jitters rattle dalal street sensex sheds 260 points nifty slips 73 points",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "US inflation jitters rattle Dalal Street, Sensex sheds 260 points, Nifty slips 73 points - Telegraph India",
+   "topic": "US inflation impact",
+   "ts": "2026-12-24T05:39:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11220,18 +11221,6 @@
   }
  ],
  "seen": [
-  "bfa06537f285e8eb",
-  "678922eb5ee2f674",
-  "bc1542bb7cb3fe2b",
-  "fcf624358b66baed",
-  "a0426057783b9e47",
-  "b41a5208736c4a7c",
-  "d52586dce2d73a92",
-  "e4458e73b5bdda02",
-  "6220eace6ef88fc7",
-  "c8d0296564f28e44",
-  "79c1198a3694285b",
-  "966193efd0c95c19",
   "d6ca33c34a3811f5",
   "dc5786d080c6befe",
   "cb1a5e9be29ff5ee",
@@ -15219,6 +15208,18 @@
   "ce1cc52dc1276063",
   "5b8e97ce0f3c517b",
   "f6b3d47397719f65",
-  "eccde93786c8052b"
+  "eccde93786c8052b",
+  "2b5929136f8eb91b",
+  "cee9f5239fc04e6b",
+  "b8ee396e181e2b41",
+  "2b1ef3bcd716d36c",
+  "0793ca7045adbece",
+  "4ad08aaeb367bc75",
+  "c6259db63bd9de5a",
+  "4387dd35995b1797",
+  "fa72042f4ef56cac",
+  "a14e12c188fb82f0",
+  "12d982cb26e1e7db",
+  "43787bd82a60f123"
  ]
 }
