@@ -1,78 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3cbac2290f96b4c4",
    "impact": 5,
-   "line": "OPEC oil production is expected to drop to 21% of the global market due to war and quota changes.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3lrZ3lOZlROWGNEdTJBYU9EMUk0WWJxeGZLMXhzeTVTNE92XzFrdjJRc3NGRnNERm1SNDNhQUJIMFFSZkVadVZIOS1OdHhoaFd3dUdaR0kwRmN4Ujc2SDg1VV9wUVVtTXNDX0MxeDllQmlXczY0X0k3QTF1TUl1RTdDcFotNUVMMDg4NlpNamJHRU13WjJaZkhDYWlRYUFscWJzczJwQmo?oc=5",
-   "norm": "opec output seen falling to 21 of oil market as war reshapes quotas",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in OPEC production quotas and market share directly affect oil-related businesses and energy prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Marine Link"
-   ],
-   "title": "OPEC output seen falling to 21% of oil market as war reshapes quotas - Marine Link",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T15:44:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "c4b822e238ad9880",
-   "impact": 4,
-   "line": "The RBI Governor has proposed new steps to make it easier for foreign investors to invest in India.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnZzX3FJc2dyVUJrcmJaTlhmQ2NIM1c0dHhHdjBxcE8tang1ZHQtOE1XSUl0bm12SUhBSzdRdlpXa2xCS1RWZm9Qblo0SFZTczRmVUlDNm84eXBBM1RyOEhNNmdMUmFDcjI2MkhjOUtKaGdNU0NDX2l0UkdOa2dZVVR2R0liMC1zNEpna1hlRkRjSVNHb3U3VjM0V3lhMzl5WFZuUTRyWnEwUE5GUnc?oc=5",
-   "norm": "rbi governor proposes new measures to enhance ease of foreign investments",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "Cityairnews"
-   ],
-   "title": "RBI Governor proposes new measures to enhance ease of foreign investments - Cityairnews",
-   "topic": "Foreign Investment Rules",
-   "ts": "2026-12-21T11:21:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a73241053fd47102",
-   "impact": 4,
-   "line": "RBI Governor Sanjay Malhotra-led FSDC panel met to flag global risks and push for KYC simplification.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPOHVBQ1o2ekc4YkhsRjJLMmo0VUZ4Wlp3dUFIWEdOaTgzMEdtVHR5SWxWcE95Z2lYdERXZHZoM2djMjNsZ2NJVG00TGxvLUx3aTRaVzRWWS1nVkVyWWNGTzJMUEhqd05HQ000R0F4UDdoWFA1eWxUeHo5NVZjRkpsQkQyOEw2VHpvRVVlaEZ6MXdWUmpUV1dlYnVTMGozWkVaS2pwVHRPcHRCRDdKTkZyVzB1VjhSZ1NjQmFld0pITHRBNXdpSWE1THJuXzVHMGRZRGluZy1iaDN6V1cwMnIyUEpTMFl5TEs0bEVVZGkyY0txODNr?oc=5",
-   "norm": "rbi governor sanjay malhotra led fsdc panel flags global risks pushes kyc simplification",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Simpler identity checks could lower paperwork costs, while global risk warnings keep lenders cautious.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "RBI Governor Sanjay Malhotra-led FSDC panel flags global risks, pushes KYC simplification - The Economic Times",
-   "topic": "FSDC panel meeting",
-   "ts": "2026-12-21T15:35:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRkR3Zm80dmtlRmJ6ZHI2Zm45TmtmZm1peng0TUp3M0t4bXNPOWQ4NHlYeElWVXprT3lQRE4wa0F6Q0VhWTY0NE16anhaNElQZW1vd3Z0eUFrRHI1QS1HM1A4Q0ZkbVBjRG94MU9oMFR1QXVIWTV1RjJpeEppM0JXdTM5YnJwNjVrV3BFTlFkNUNMU1prX1kzWktoa1htRFBzTUNWcEk5ejdFTWNhR3dYUjFqU2FpdEFmSXVySGZEeENzREF5WTNjQV9jM0FIZFVaUHV0UDd0eXpZcWJNcEZJeUZZYlI1eUZfR1ZmWFFtRDNzZS1JT0c1UmwzbDNSa1FCLUM3VlJQbFI2Sm8tR05GM2Rvd9IBmAJBVV95cUxQa25wQ2tvMW1SZUxhbkZyeXQtUWwxTjVYS0g4eHlWRUQ3Uy01VlRzdzM5SWpsM0tuUl9yaURjSmFGajZNb2xvV2RUSW93QUFlYW5qSE5fS1RtZGFRQmx3c3VIamRQeFQzdEZtbzZSTjlpVG9RaVVOZHRPMDZUellDcm5zQXQ5V0VhLXF6U0RpS2I2bjliaEFjQ1BYT09aT2NvbDFLNkViQTg5MGh6em1Fbm5ULW5mRXBVMHJfODRKNG5OdkFfd1J2UEUzS05VSjFoZlIxR2taWXJ5TFpRWjB5Tml3MlpmM3FLM1VRbFAzc1BHTnJVWEJqdzVZaG5CZzNKNEszZm5faVplSVdfR1FVMUpVWW5wZVdU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Brent crude oil prices dipped to $90 after recent comments from Trump eased market fears.",
+   "ts": "2026-12-24T02:46:01.849883+00:00",
+   "verdict": "positive",
+   "why": "Markets care because India imports most of its oil, so lower crude prices can ease inflationary pressures and support the domestic economy."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10340,6 +10279,72 @@
    "ts": "2026-12-24T00:25:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2a5cb35865c8f786",
+   "impact": 5,
+   "line": "Brent crude oil prices dipped to $90 after recent comments from Trump eased market fears.",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRkR3Zm80dmtlRmJ6ZHI2Zm45TmtmZm1peng0TUp3M0t4bXNPOWQ4NHlYeElWVXprT3lQRE4wa0F6Q0VhWTY0NE16anhaNElQZW1vd3Z0eUFrRHI1QS1HM1A4Q0ZkbVBjRG94MU9oMFR1QXVIWTV1RjJpeEppM0JXdTM5YnJwNjVrV3BFTlFkNUNMU1prX1kzWktoa1htRFBzTUNWcEk5ejdFTWNhR3dYUjFqU2FpdEFmSXVySGZEeENzREF5WTNjQV9jM0FIZFVaUHV0UDd0eXpZcWJNcEZJeUZZYlI1eUZfR1ZmWFFtRDNzZS1JT0c1UmwzbDNSa1FCLUM3VlJQbFI2Sm8tR05GM2Rvd9IBmAJBVV95cUxQa25wQ2tvMW1SZUxhbkZyeXQtUWwxTjVYS0g4eHlWRUQ3Uy01VlRzdzM5SWpsM0tuUl9yaURjSmFGajZNb2xvV2RUSW93QUFlYW5qSE5fS1RtZGFRQmx3c3VIamRQeFQzdEZtbzZSTjlpVG9RaVVOZHRPMDZUellDcm5zQXQ5V0VhLXF6U0RpS2I2bjliaEFjQ1BYT09aT2NvbDFLNkViQTg5MGh6em1Fbm5ULW5mRXBVMHJfODRKNG5OdkFfd1J2UEUzS05VSjFoZlIxR2taWXJ5TFpRWjB5Tml3MlpmM3FLM1VRbFAzc1BHTnJVWEJqdzVZaG5CZzNKNEszZm5faVplSVdfR1FVMUpVWW5wZVdU?oc=5",
+   "norm": "oil price today december 24 brent crude dips to 90 as trump s latest comments ease fears here s what",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce input costs and revenue gauges for oil producers and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what - The Economic Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T02:16:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "495d5c901eded67a",
+   "impact": 3,
+   "line": "Indian stock markets are expected to open weak following global cues, crude oil prices, and US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUZScTQ4Q0hyTnRwSVNWSERhU2tWX3cyTy1qOG5aN2Y2TU1PZUh1ejJmV1pBMGtINVpFQXR2cTlDVTRYamlBWTFpYTR5MGttenlkWEUybDlZWEVSRl96b0d2eWRYc3JobGNqc2Rid09Uajl5R3VuUXZwLU5hcGRSaEpZQVdRT2p0cWtEZWhzbVB5S2xreDRZYzlhbzNvQ0pEUDY3eDBNTzJoQXlyanVqRXhvVTdmenRRYnl0MXRtbUtZdnlCbWQyVFN2U2k5UU5CX21OVGRCSVo4SF94WGxKRQ?oc=5",
+   "norm": "pre market 24 december 2026 gift nifty signals weak start global cues crude oil and us inflation in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus - Kotak Neo",
+   "topic": "Pre-Market Cues",
+   "ts": "2026-12-24T02:31:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "599329291c15e68e",
+   "impact": 3,
+   "line": "Indian stock market indexes are expected to open cautiously despite positive trends in other Asian markets.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSzZmVjREMHFHM0lLR0V1bEpoRUQ3MnFacFZOdlMtRk5OZGs2SW9lYko1Q0NRQnBUSmZ5SDY1WmhoeG41UF9ZcEZHRkllaUhodHhjM2xFVE1Zd2lHYUVvenFiSkJBNjJXMVlEbnpRbjFZekNoMzVqWUxhb2tMYVlOdE1iYUlvX095RFMzUTNYQXRncVBDVGduVUVsTy1lTHRLSm1uallBNmlRaHdhbHI4aEw1ZDBnVEY4ZjNIakMteGN5Qnc3a2lNdk5vekJ2S0pHY09mWG9QUU54ZVZteG5ZVW1Hb2FuVm9BU25odXFnRlBmTGlHUG5RMGkyaTV0MnRC0gGGAkFVX3lxTE1QSFdhOTExc05jY2JrZjh2dUMtOExmeHpmZE94NnRybVBtQ1FBbF9pQVFfWi1EQjZwWEZGbDJFcDRoSkFaanp0eGpqeEsybjBMcTNUZC15NTQ3aDZnLVR5T2JCUWhzSjkzbVZLN29vRDlMZ0hLTFRfV1dvVldfSm5pQ09zWmt6NEliZGM5c19yTXR3UWptUWp5eGlXMDZIRGFkZWpZcU5SamdlYktsbjBBWnhHelNJdldYYnhxNHVYNlhhYkpiaFlzbm5wbEVLeEk0eElkY2JuYUJhUWhyRi0yYUI3SWhqUV9ob2VXcXMwTy13R3h2czZEQUVaUTN3cUo4aVZiS3c?oc=5",
+   "norm": "gift nifty mildly down signals cautious start for sensex nifty even as asian markets rally crude oil",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty mildly down, signals cautious start for Sensex, Nifty even as Asian markets rally, crude oil... - Moneycontrol.com",
+   "topic": "Market opening trend",
+   "ts": "2026-12-24T02:30:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10347,7 +10352,7 @@
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T02:31:13.673042+00:00",
- "last_risk_check": "2026-12-24T01:45:52.680538+00:00",
+ "last_risk_check": "2026-12-24T02:46:01.849883+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10355,7 +10360,7 @@
   "0c7dabd7cfff0a8e": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2a5cb35865c8f786": 1,
+  "2e2ecae696028818": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "45215f08a918506a": 1,
@@ -11188,27 +11193,13 @@
   {
    "score": 43,
    "ts": "2026-12-24T02:01:27.376616+00:00"
+  },
+  {
+   "score": 42,
+   "ts": "2026-12-24T02:46:01.849883+00:00"
   }
  ],
  "seen": [
-  "4aa4397f36bb9285",
-  "8194571fd9afd2f2",
-  "6c13b6f002f59097",
-  "f466d29dd7546732",
-  "aaf09a6de7ea3088",
-  "6a6c8214b1c9e37c",
-  "d6b24234c1f20845",
-  "cf09265ec4c8dc5b",
-  "8ff65711494db9d4",
-  "9ba4d5e52b6b508a",
-  "8fac75787f36a0aa",
-  "b01beea624184fcf",
-  "08c23683bfa48e9e",
-  "33ea624034c2fde7",
-  "581e2b840440f29a",
-  "d4a594f692f58021",
-  "0d70e7ba5c6a264e",
-  "ba39347ee892964a",
   "0a58773838a4b2c6",
   "aee1d48e27828740",
   "f61e857c0fdfde01",
@@ -15190,6 +15181,24 @@
   "29367b66243e74b1",
   "a58e0abe8fe0ca2e",
   "2884756897719c46",
-  "692630b2ef4dd4e8"
+  "692630b2ef4dd4e8",
+  "bc94a0eb2a882423",
+  "3309aa6ec4a38595",
+  "742e22bb5ae30ca3",
+  "c2aee566cce900ae",
+  "2e66f8ef7c02d2e8",
+  "c32b72bc3c2bc9f8",
+  "1f6e3296bf64dc97",
+  "e1dbb4d7b49e041f",
+  "0e2b1ec2ef2608bb",
+  "96a39f63836da94d",
+  "39cd325a67b13c24",
+  "62c47305a7211bf1",
+  "70ea4732d586f349",
+  "e2bf9a97bdc4ec54",
+  "48d10963489e3c1e",
+  "2a5cb35865c8f786",
+  "495d5c901eded67a",
+  "599329291c15e68e"
  ]
 }
