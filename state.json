@@ -79,66 +79,29 @@
    "ts": "2026-12-24T14:01:26.503275+00:00",
    "verdict": "positive",
    "why": "Stock markets watch central bank announcements closely because interest rates and monetary policies influence overall economic growth and company borrowing costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbS00b053d19BRy1aSTFvYldQb0trY1gtakYwdWhNUWJwUlBCc0M3VVdGUFphbWtTSUJmWXJNbEJJYWhzYm41RU1aRm40TWt0XzQwY1NwWHE3VFJfX2JrMGVtS0J4Q0JyMDBITWQzTllqYWs5U0hKd1ptU2NoOEpvREE0NWdmQVpqdXVsWGI4OTRrMk5FWC1FVFFMcGk0d3hlLUE2QTFINjNXTTFuaXVRODFzdkR3bm1tMW1waEJodXNJSm1XTURDX1RWMktJaHlGUHBrYzVtRmF3c3NLVW91cG82R0Q5ZzllRkFGN9IB8gFBVV95cUxNME1iM0pvdU5MbFcybmpyZlQ5ZnZCT2NMOXk1V2NtYXRRZnhmNzBSa2xWSkM0Q3BSTmdpeFl0QVplcVJmT0hXbG1fblJ4a1dQRmdfNko2NDQtX0I2RDE0YklET0JjMTd0b1pMTUt3eFBZbnJWZFhRb0xuelNacGtWTVg5YXg4Q1dtbFV1SWh3Sy1udTZZMVJSVGxKTVVTLUdITVF1NXFWR0ZFYWZ6aVUyNHdSTG93N2oxMGdxODRtWHJpZlZjbi1Zd2RWd3NDQjhUNEFLbXZNMzI1Z0NCUVdOWmJxYWJpNzRPRE1rZXJxWUVBUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "India's effective tariff in the US could drop to 11.5 percent after a trade agreement.",
+   "ts": "2026-12-24T14:15:59.232709+00:00",
+   "verdict": "positive",
+   "why": "Lower tariffs can help Indian companies export more goods to the US, supporting business growth and foreign exchange earnings."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcjJ2bUd5dUxaVWdWYi1HY3owOEhwbXhIUnp1RFFzYXVkMkNjMWpRdjJzNG5jRGdtZXp1dlUtLXl2TlNYVU9PYUI2Vl9UZ05RbDQ2TlFNSkpTOTQxQkdSZGxNLUJXZEhhS3p2TVZEQ1hVR3c5blR4ekxmS3lfUDY5Y3lCZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (energynews.pro)",
+   "title": "Brent crude oil prices held steady at $90.48 as worries about supply risks from Iran reduced.",
+   "ts": "2026-12-24T14:15:59.232709+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil prices because they directly influence inflation and the cost of doing business. Stable prices prevent sudden cost spikes for energy-importing nations."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0cffd293e6f1e3d2",
-   "impact": 5,
-   "line": "Financial firm RBC doubts a 2027 oil surplus and sees a high price case of $120.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaDFtRHRleUtVTWNYV2hjZGVPUlNkUzhMVl9zZHdqZ3NLUUlvOTFVSU9Md190bXVfZW1uTU5kbHkwN1o5SDd0S25qZlB6V2lmR2dJdlVzV05MWDJWZUkxTG9xaWN3LXhURXlNMmRBNi1uX1VCbkcxc3dONmRNVGwzbEt0QWhPS2FrQVE?oc=5",
-   "norm": "rbc doubts 2027 oil glut sees brent at 120 in high case",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil price forecasts benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "RBC Doubts 2027 Oil Glut, Sees Brent at $120 in High Case - PrimeXBT",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T08:02:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "29207a10fd32295d",
-   "impact": 7,
-   "line": "Attacks in the Strait of Hormuz pushed global crude oil prices above $90 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfV1Q2R1lhN1pLUERhOXJSX0VaQnBDdXkzTkt3U0hyVkpUekZ5akpDeTlMRVhFYThYdmt4cXVwR3h3ZUh2MUJQcld6U21TT2tkbmhzTE9MY2ZSd3pkMkNUYV9RLUhPRllzVUE?oc=5",
-   "norm": "strait of hormuz attacks drive brent crude above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Strait of Hormuz attacks drive Brent crude above $90 - UkrMedia News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T08:01:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10372,6 +10335,52 @@
    "ts": "2026-12-24T10:47:29+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "45083814fe81eee9",
+   "impact": 5,
+   "line": "India's effective tariff in the US could drop to 11.5 percent after a trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbS00b053d19BRy1aSTFvYldQb0trY1gtakYwdWhNUWJwUlBCc0M3VVdGUFphbWtTSUJmWXJNbEJJYWhzYm41RU1aRm40TWt0XzQwY1NwWHE3VFJfX2JrMGVtS0J4Q0JyMDBITWQzTllqYWs5U0hKd1ptU2NoOEpvREE0NWdmQVpqdXVsWGI4OTRrMk5FWC1FVFFMcGk0d3hlLUE2QTFINjNXTTFuaXVRODFzdkR3bm1tMW1waEJodXNJSm1XTURDX1RWMktJaHlGUHBrYzVtRmF3c3NLVW91cG82R0Q5ZzllRkFGN9IB8gFBVV95cUxNME1iM0pvdU5MbFcybmpyZlQ5ZnZCT2NMOXk1V2NtYXRRZnhmNzBSa2xWSkM0Q3BSTmdpeFl0QVplcVJmT0hXbG1fblJ4a1dQRmdfNko2NDQtX0I2RDE0YklET0JjMTd0b1pMTUt3eFBZbnJWZFhRb0xuelNacGtWTVg5YXg4Q1dtbFV1SWh3Sy1udTZZMVJSVGxKTVVTLUdITVF1NXFWR0ZFYWZ6aVUyNHdSTG93N2oxMGdxODRtWHJpZlZjbi1Zd2RWd3NDQjhUNEFLbXZNMzI1Z0NCUVdOWmJxYWJpNzRPRE1rZXJxWUVBUQ?oc=5",
+   "norm": "india s effective us tariff could fall to 11 5 after trade deal rbi bulletin",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin - The Economic Times",
+   "topic": "US India trade deal",
+   "ts": "2026-12-24T13:58:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dc277a7920a748cd",
+   "impact": 5,
+   "line": "Brent crude oil prices held steady at $90.48 as worries about supply risks from Iran reduced.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcjJ2bUd5dUxaVWdWYi1HY3owOEhwbXhIUnp1RFFzYXVkMkNjMWpRdjJzNG5jRGdtZXp1dlUtLXl2TlNYVU9PYUI2Vl9UZ05RbDQ2TlFNSkpTOTQxQkdSZGxNLUJXZEhhS3p2TVZEQ1hVR3c5blR4ekxmS3lfUDY5Y3lCZw?oc=5",
+   "norm": "brent holds steady at 90 48 as iran supply risk recedes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady crude prices provide stability to energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "energynews.pro"
+   ],
+   "title": "Brent Holds Steady at $90.48 as Iran Supply Risk Recedes - energynews.pro",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T14:04:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11268,24 +11277,6 @@
   }
  ],
  "seen": [
-  "ba88140af6fefcf6",
-  "555d623639d01638",
-  "47e478348feacaf9",
-  "75c8ad0d5655dc3e",
-  "e388e524204383d9",
-  "e7a3fa4dbebad3be",
-  "cd02f5c82bbb67fc",
-  "ace8429f5d3fcfb7",
-  "1b0e36830ff77cfd",
-  "a14142ddd0f25fa1",
-  "ff7718dbd2ce36da",
-  "e5ec4cc77a99081f",
-  "fa091c0086f36bd0",
-  "29d15aebcb0b0533",
-  "6002bb9180cf25ec",
-  "81c59f4f4f45f981",
-  "2bec459b2aeb4c13",
-  "3995c1aa4ca26834",
   "2cb54add024eae3e",
   "17e55dc8ee9cb4e8",
   "97f10c949c2da42e",
@@ -15267,6 +15258,24 @@
   "8a6cd38485a47811",
   "46bc7b2af1053919",
   "2c73fb57242c2804",
-  "59d4f3238c905456"
+  "59d4f3238c905456",
+  "feaa7657f8d292f7",
+  "6e679b93ac2af926",
+  "599fd5ba1eb148b2",
+  "1e05251edb070a25",
+  "85fcdd4b876f9a83",
+  "ebb74b6a5d6f21f9",
+  "cc28a27a1e1df135",
+  "b33156a9032caa2f",
+  "35795243b47887e3",
+  "ee6bde81bea3ffa9",
+  "2f306c0e247bbd2f",
+  "1314c05c99907e26",
+  "955573400eed2189",
+  "e36c573b3e762ad0",
+  "0bd727ff26a8deb7",
+  "45083814fe81eee9",
+  "dc277a7920a748cd",
+  "94096575d71db3a6"
  ]
 }
