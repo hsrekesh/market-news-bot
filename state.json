@@ -29,107 +29,39 @@
    "ts": "2026-12-24T09:45:56.248761+00:00",
    "verdict": "positive",
    "why": "Markets care because oil price forecasts influence global inflation expectations and the input costs for energy-consuming companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India published the full auction results for government stocks.",
+   "ts": "2026-12-24T10:01:27.535277+00:00",
+   "verdict": "mixed",
+   "why": "Bond auctions show how much interest the government has to pay to borrow money, which sets a baseline for all other borrowing costs in the economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5",
+   "sec": "Banks, Auto",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Fitch raised India's inflation forecast to 6.4% and expects another interest rate hike by the RBI.",
+   "ts": "2026-12-24T10:01:27.535277+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher inflation and expected rate hikes by the central bank usually lead to costlier loans for businesses and consumers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15RE5xWEF0NXlDRm5KblJKOGVNa2VmbG0zMldUNGkxeTBxejBtTmZ3TDhYWjhxMW9SUFljSGVjOGFmbk02Q1NjaUlZNl83azhIclhHeA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (bloomingbit)",
+   "title": "Wall Street experts expect a supply glut of oil after the Middle East war, pushing Brent prices to $75 by the end of 2027.",
+   "ts": "2026-12-24T10:01:27.535277+00:00",
+   "verdict": "positive",
+   "why": "Global crude prices directly influence India's import costs, inflation, and the final prices of petrol and diesel for consumers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "8cab9d6629ef3c15",
-   "impact": 6,
-   "line": "The Indian stock market fell as major stock indexes dropped due to foreign investors selling and rising US bond yields.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWZ1dUI3c1IxSy1SZHlfZVlvZUdYeXlqTVJIMUp4NWgtVWI1WG82dDNfS1M0NV9BcEpiZV9GRTJPRjZiSmd5TUhBZS12U05VdmJtdG5UdjVmWUs0WFpHWVJrMzYzampnVklmMVNvN2JraXJCM09abDNkZkx0LVN2WU9jZ1pRc202ZWxJcHBJRUUxNl96NENJTnNrUlh6SWR0aUJaanI1NzdZREt3bFp1QjFDRGFfcUNGNFJDZGF1bVU1RHVMcnlUR0FwRdIB0AFBVV95cUxNbm91OGF2d0g5b2U4ZUlHdlZaMHdvRjM2WE1LNGJWUlhXb1l1TTNGblMtbEpOaVJJVkdkenE3M09ORlZxc1FMMnlnLWhGenBYLVhPOExoT0dQdzB5MTZVRUhNR1RhbUxLZ2t5ZnI1b0VKOFFNTHlFUks4LXV3bHJibDhuSTB0Q0RwblhXRVYtN2I3ZUMtODlUSlBOU2hPTUEzT2ZBUjRJcW1HbUlCMllUU3ljMVU4ZXdWeFdDcmt4TFlRMHVkZjR5SFB3UUxRMVNL?oc=5",
-   "norm": "sensex sheds nearly 400 points can nifty hold 25 450 amid fii selling rising us bond yields",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Sensex Sheds Nearly 400 Points, Can Nifty Hold 25,450 Amid FII Selling & Rising US Bond Yields? - Free Press Journal",
-   "topic": "Stock Market Fall",
-   "ts": "2026-12-22T04:14:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e67085421c2c33bd",
-   "impact": 6,
-   "line": "Brent crude oil prices are near $90 per barrel due to ongoing tensions.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3pwU0dNc3gwYVRJc2I4dTJyMHBGankwM0l4UUowN0ROaFp0X3VJUUFlUmJzejRJYlVSTTVSaFF2S2tXTkRnM1IxUWpzTVdwOTVpeDc4NzQwT1VlQ040QUdGNTVuQVdlQTEyczNXekM1amF2ZG1xTjdDSXJxUWYzTGpwQ3JQanlQUVlheWpqZE9sTU56MzhoWEFJeXFIU1VFVnlISlZwYnBvdmNWbGd3eUdGc1VvNUljZW84ZnZGLTdNRDJBaWc?oc=5",
-   "norm": "crude oil prices today brent near 90 amid tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices can benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Crude Oil Prices Today: Brent Near $90 Amid Tensions - HDFC Sky",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T04:13:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ae016f73385ab23e",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell due to high crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnVzX3BmUkRBbUFETHRRMUxQMTRXaFVHM3RlQk53Y1BqSVhVajNCbzByOXdVT2g5SlBoNDJvbW1wV0RadFVvZklQWG53cFFsZHI5dzBoQ3lrVG52Si14VkhtVGlwalBSRE1NNEhGZ24zTXltUXFuOXl4ZmZHQS12N2hOOTNxOXpDYldJbk51ZTNkM0xnSm1idUViRTdrYXhxblZneGdYa0tlQ1BIY2ZzZGxUNzBFTHItR2ktenNpSTNnNTFZMTE2RUVMOXdCaFnSAdQBQVVfeXFMTjdkYnBDQmEtQmxYekpPc3ZHN2NnSk45c3BMbXVHNXFYZmZpbklHSEdhSkFGQWZyTHVCRTVoZUN3RWw4cE1fZmlBZWZhLUNMNlRmbkJGdzdiNG9SWUNuWkNoX3hUbFBwMU44dkNkdGVPSlltWXhuRTdBY1JDQ1Q5RFRvdHA3dk5tZ3QxR2w2MTNEY09WbFdCRXJVS3hQZzlZdVFOY0JKeWU0ZmxYbFRNQkF1UW9zeGhvX1ljQnFqY1IzLUR6QWxwbEFNdk9IWlZUSklWVTY?oc=5",
-   "norm": "stock market today sensex nifty drop amid elevated crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Elevated crude oil prices create cost pressures and market volatility.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "ETV Bharat"
-   ],
-   "title": "Stock Market Today: Sensex, Nifty Drop Amid Elevated Crude Oil Prices - ETV Bharat",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T04:22:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fe34534e7b3c8f61",
-   "impact": 6,
-   "line": "Indian stock markets opened lower as crude oil prices remained above ninety dollars a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUZRZmpCYkdaVG9YTFkwTDcyRXlnSGtoNDhFOVN4RFFYcFljeWZFWmtfZWdUWkRBYXlwdUtMbU40Q3VBWjZJSmpjWGs3aE5ydldIdjJoQ1ppWTJPZEVTOExYS3hRbWowX0J1UGhoTFU5Ql9NclVYM1ZFM2RRUEM5aF8zMlpfMjJyYTFLczh2YnBMZkJEdXlwbjBTcUtRQjZvTkRQRlNWbzJVVWUwV1NmNmRvY25uZ0tHeFQ4dUM3TUNjWEV2YldUYWp4TFE5UEXSAdQBQVVfeXFMUE5tN3lNckdLWW9oUnY4Y3lvM2JuVUN1bHB2b25LUUVKQmw0Vi1yWjlza3lCS242QWhpQ0xQSm1ka2lOWHBJZXdFY3FyZF9kNU83aEVYLTRQckdZdVRIZFdtZ2NEUnRod1FicE5raHBuRE50czVVOVliVk1hdFdNcHlDOFlQLWY1YU5faWFINGZQWXZ3cVRoXzUwRjgyN2dnYjZlS1RyU0JPZ0x4eE1sdF9icnlsU1FxYnhhejhRdWxnNkxtTF9WMHZPQV82MjM3NXMwRDg?oc=5",
-   "norm": "sensex nifty fall in early trade as crude oil prices stay above 90 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High crude oil costs impact overall market sentiment and energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Deccan Chronicle"
-   ],
-   "title": "Sensex, Nifty Fall in Early Trade as Crude Oil Prices Stay Above $90 a Barrel - Deccan Chronicle",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T04:57:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10332,6 +10264,115 @@
    "ts": "2026-12-24T09:33:45+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d6834db9b5c4c6da",
+   "impact": 5,
+   "line": "The Reserve Bank of India published the full auction results for government stocks.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+   "norm": "government stock",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks are primary buyers of government bonds, affecting their investment portfolios.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Government Stock - Full Auction Results",
+   "topic": "Government bond auction",
+   "ts": "2026-12-24T09:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "01089ae3a916aad5",
+   "impact": 7,
+   "line": "Fitch raised India's inflation forecast to 6.4% and expects another interest rate hike by the RBI.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5",
+   "norm": "fitch sharply raises india s inflation forecast to 6 4 sees one more rbi rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates can affect loan demand and borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Dearer loans can reduce consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Fitch Sharply Raises India's Inflation Forecast To 6.4%, Sees One More RBI Rate Hike - NDTV Profit",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-24T09:32:27+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1fa99fd5694c334d",
+   "impact": 5,
+   "line": "Wall Street experts expect a supply glut of oil after the Middle East war, pushing Brent prices to $75 by the end of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15RE5xWEF0NXlDRm5KblJKOGVNa2VmbG0zMldUNGkxeTBxejBtTmZ3TDhYWjhxMW9SUFljSGVjOGFmbk02Q1NjaUlZNl83azhIclhHeA?oc=5",
+   "norm": "wall street sees oil glut after middle east war brent at 75 by end 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices can reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "bloomingbit"
+   ],
+   "title": "Wall Street Sees Oil Glut After Middle East War, Brent at $75 by End-2027 - bloomingbit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T09:58:53+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e7aea0b90929fb16",
+   "impact": 3,
+   "line": "WTI crude oil is trading near a price barrier of $81.94 as sellers try to push prices down.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkJrWWFXODFFWlQ4UVk5YmxsS0lkc2ZicXlJSE9VYXNZdEhndnlkNTQ0ZVpmbTd3aVoza3dHaFpmTUo3NGFnQk9VQXdSUWFUMmR5OWlGd25wcjZkSjNRQU9ZZ3pmLWJLMWRUdzFsWW54M1pTVVBUOHB6SE5CZ2dUQkJiSlh5TE9jZXBmT2dvaUw?oc=5",
+   "norm": "wti crude oil consolidates near 81 94 resistance while sellers maintain intraday pressure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are facing selling pressure near resistance.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "WTI crude oil consolidates near $81.94 resistance while sellers maintain intraday pressure - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T09:33:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10342,7 +10383,6 @@
  "last_risk_check": "2026-12-24T09:45:56.248761+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
-  "01089ae3a916aad5": 2,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
@@ -11215,21 +11255,6 @@
   }
  ],
  "seen": [
-  "097fbbdd57377a55",
-  "37d576590e1d0f40",
-  "ae403e6d7e834bec",
-  "2864a362a9bd09b8",
-  "a9c3b74d676823ed",
-  "b5103e98f29e0386",
-  "3e04cc4cc98c269c",
-  "d20ea0892386d66d",
-  "da4e6d9abbef62b4",
-  "af07de37471d1121",
-  "4b111221f91ac4c3",
-  "6156891093110a36",
-  "e0470ab76f5db58d",
-  "08778e2f6d71e65e",
-  "24ba0fb38860d730",
   "56635491ee529f39",
   "13e50353e638c148",
   "121ba589491bdeac",
@@ -15214,6 +15239,21 @@
   "cf42ee43229036fb",
   "72cc1a7d2ef151b2",
   "004aed7b111b25ea",
-  "cfa12a528670c6bf"
+  "cfa12a528670c6bf",
+  "234d76085e44ff08",
+  "c0dc194aef211e39",
+  "0f3cb2e7a6850dcd",
+  "a9c3fb6ae222773e",
+  "2bfe0db13c957207",
+  "55c07afba79a5ba6",
+  "43de2997a0269ca1",
+  "1c5fc9f0014e672b",
+  "aecb836a41ce13c5",
+  "f8d57ddcd7ea7c3a",
+  "d6834db9b5c4c6da",
+  "40fe55bfae48a3e4",
+  "01089ae3a916aad5",
+  "1fa99fd5694c334d",
+  "e7aea0b90929fb16"
  ]
 }
