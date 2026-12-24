@@ -23,7 +23,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798080361.9235308,
+ "last_results_check": 1798082231.2456715,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -40,36 +40,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25562.55,
-   "ma50": 24563.21,
-   "ma200": 24013.08,
+   "nifty": 25526.0,
+   "ma50": 24687.99,
+   "ma200": 24014.66,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.39,
-   "vix": 13.62,
-   "vix_5d_chg": -9.02,
-   "breadth": 67
+   "swing5": 0.31,
+   "vix": 13.38,
+   "vix_5d_chg": -6.11,
+   "breadth": 69
   }
  },
  "watchlist": [
+  "CIPLA.NS",
   "ULTRACEMCO.NS",
-  "SBILIFE.NS",
+  "TECHM.NS",
   "ASIANPAINT.NS",
-  "BHARTIARTL.NS",
-  "BRITANNIA.NS",
-  "SUNPHARMA.NS",
+  "DRREDDY.NS",
+  "COALINDIA.NS",
+  "MARUTI.NS",
+  "EICHERMOT.NS",
   "APOLLOHOSP.NS",
-  "KOTAKBANK.NS",
-  "ADANIENT.NS",
-  "TITAN.NS",
-  "HEROMOTOCO.NS",
-  "SHRIRAMFIN.NS",
+  "SUNPHARMA.NS",
   "TATACONSUM.NS",
-  "TRENT.NS",
-  "WIPRO.NS"
+  "ADANIENT.NS",
+  "BAJFINANCE.NS",
+  "KOTAKBANK.NS",
+  "TITAN.NS"
  ],
- "last_morning": "2026-12-23",
+ "last_morning": "2026-12-24",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -658,7 +658,7 @@
    }
   },
   "DRREDDY.NS": {
-   "ts": 1797304662.7602692,
+   "ts": 1798082227.6555717,
    "data": {
     "metrics": {
      "pe": {
@@ -690,7 +690,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 0.58,
+      "value": 0.61,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -700,7 +700,7 @@
     },
     "companyName": "Dr Reddy's Laboratories",
     "industry": "Biotechnology & Drugs",
-    "percentChange": "-0.43",
+    "percentChange": "2.14",
     "yearHigh": "1451.85",
     "yearLow": "1080.05",
     "news": [
@@ -2063,15 +2063,126 @@
     "promoter_pct_latest": 50.55,
     "promoter_pct_change": 0.0
    }
+  },
+  "TECHM.NS": {
+   "ts": 1798082218.2989402,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 7.68,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 7.68,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 19.33,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 8.46,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.07,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 8.46,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 23.1,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 2.68,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.9,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Tech Mahindra",
+    "industry": "Software & Programming",
+    "percentChange": "-2.80",
+    "yearHigh": "978.75",
+    "yearLow": "652.12",
+    "news": [
+     {
+      "title": "IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions | Key reasons why",
+      "link": "/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+      "link": "/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch",
+      "link": "/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
+      "link": "/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know",
+      "link": "/market/stock-market-news/accenture-q1-results-impact-how-infosys-tcs-hcl-tech-and-other-it-stocks-reacted-heres-what-investors-need-to-know-11797567468948.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Will deal wins and AI pricing lift Indian IT revenue growth next year?",
+      "link": "/industry/infotech/ai-impact-on-india-it-sector-revenue-deal-wins-11797327677444.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mutual funds reshuffle portfolios: Which large-, mid-, small-cap stocks did fund managers buy and sell in November 2026?",
+      "link": "/money/personal-finance/mutual-funds-reshuffle-portfolios-which-large-mid-small-cap-stocks-did-fund-managers-buy-and-sell-in-november-2026-11797327839622.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tech Mahindra's AI pivot is exciting, but the road isn’t smooth",
+      "link": "/market/mark-to-market/tech-mahindra-techm-ai-strategy-growth-margin-targets-share-price-outlook-11796712977336.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 34.96,
+    "promoter_pct_change": -0.02
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 26,
-  "today": "2026-12-23",
-  "today_used": 3
+  "used": 28,
+  "today": "2026-12-24",
+  "today_used": 2
  },
- "plans": [],
+ "plans": [
+  {
+   "sym": "TECHM.NS",
+   "name": "Tech Mahindra",
+   "sector": "IT",
+   "date": "2026-12-23",
+   "verdict": "WARN",
+   "overall": 75,
+   "status": "waiting",
+   "style": "breakout",
+   "regime": "uptrend",
+   "created": "2026-12-24",
+   "entry": 924.1,
+   "zone_lo": 909.62,
+   "zone_hi": 938.58,
+   "stop": 879.26,
+   "t1": 991.36,
+   "t2": 1058.62
+  }
+ ],
  "card_log": [
   {
    "sym": "AXISBANK.NS",
@@ -2245,7 +2356,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 2.04,
-   "nr1": -0.9
+   "nr1": -0.9,
+   "r5": 5.26,
+   "nr5": -1.68
   },
   {
    "sym": "LT.NS",
@@ -2259,7 +2372,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.68,
-   "nr1": -0.9
+   "nr1": -0.9,
+   "r5": -0.05,
+   "nr5": -1.68
   },
   {
    "sym": "APOLLOHOSP.NS",
@@ -2273,7 +2388,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.11,
-   "nr1": -0.9
+   "nr1": -0.9,
+   "r5": 0.37,
+   "nr5": -1.68
   },
   {
    "sym": "HEROMOTOCO.NS",
@@ -2287,7 +2404,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -1.47,
-   "nr1": -0.9
+   "nr1": -0.9,
+   "r5": -1.41,
+   "nr5": -1.68
   },
   {
    "sym": "EICHERMOT.NS",
@@ -2301,7 +2420,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.35,
-   "nr1": -0.9
+   "nr1": -0.9,
+   "r5": -1.15,
+   "nr5": -1.68
   },
   {
    "sym": "SBIN.NS",
@@ -2315,7 +2436,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.82,
-   "nr1": -0.03
+   "nr1": -0.03,
+   "r5": 1.66,
+   "nr5": -0.55
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -2329,7 +2452,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.45,
-   "nr1": -0.03
+   "nr1": -0.03,
+   "r5": 3.34,
+   "nr5": -0.55
   },
   {
    "sym": "INFY.NS",
@@ -2343,7 +2468,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -2.89,
-   "nr1": -0.03
+   "nr1": -0.03,
+   "r5": -1.93,
+   "nr5": -0.55
   },
   {
    "sym": "LT.NS",
@@ -2357,7 +2484,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.0,
-   "nr1": -0.03
+   "nr1": -0.03,
+   "r5": -0.11,
+   "nr5": -0.55
   },
   {
    "sym": "HCLTECH.NS",
@@ -2371,7 +2500,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -1.95,
-   "nr1": -0.03
+   "nr1": -0.03,
+   "r5": -2.53,
+   "nr5": -0.55
   },
   {
    "sym": "INFY.NS",
@@ -2523,7 +2654,9 @@
    "sent": null,
    "fund": 33,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.11,
+   "nr1": -0.38
   },
   {
    "sym": "DRREDDY.NS",
@@ -2535,7 +2668,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.44,
+   "nr1": -0.38
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -2547,7 +2682,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.46,
+   "nr1": -0.38
   },
   {
    "sym": "CIPLA.NS",
@@ -2559,7 +2696,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.8,
+   "nr1": -0.38
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -2571,7 +2710,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.46,
+   "nr1": -0.38
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -2583,7 +2724,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.46,
+   "nr1": -0.38
   },
   {
    "sym": "SBILIFE.NS",
@@ -2595,7 +2738,9 @@
    "sent": null,
    "fund": null,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.23,
+   "nr1": 0.24
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -2607,7 +2752,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 1.21,
+   "nr1": 0.24
   },
   {
    "sym": "BHARTIARTL.NS",
@@ -2619,7 +2766,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.0,
+   "nr1": 0.24
   },
   {
    "sym": "BRITANNIA.NS",
@@ -2630,6 +2779,68 @@
    "tech": 22,
    "sent": null,
    "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend",
+   "r1": -0.42,
+   "nr1": 0.24
+  },
+  {
+   "sym": "CIPLA.NS",
+   "name": "Cipla",
+   "date": "2026-12-23",
+   "close": 1564.5,
+   "overall": 77,
+   "tech": 84,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement",
+   "date": "2026-12-23",
+   "close": 11930.0,
+   "overall": 55,
+   "tech": 59,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "TECHM.NS",
+   "name": "Tech Mahindra",
+   "date": "2026-12-23",
+   "close": 924.0999755859375,
+   "overall": 75,
+   "tech": 69,
+   "sent": null,
+   "fund": 83,
+   "verdict": "WARN",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ASIANPAINT.NS",
+   "name": "Asian Paints",
+   "date": "2026-12-23",
+   "close": 2515.0,
+   "overall": 71,
+   "tech": 52,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "DRREDDY.NS",
+   "name": "Dr Reddy's",
+   "date": "2026-12-23",
+   "close": 1345.0,
+   "overall": 53,
+   "tech": 44,
+   "sent": null,
+   "fund": 67,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
