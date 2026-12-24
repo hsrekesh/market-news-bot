@@ -1,136 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlVqb2ROMnExUGhYWnhoZHBpSE5zZUQ5dXpTUmd2Q21IVnBrVGtNYjM2elRjaENxU25QTkdSVW5LWmUtQUNUZld4XzVvUDlkQmJkRDBPNTNZQmZEMFA1YVN6emVxZFdSMEhoUU1teEZCaDBtd2tPYUJSQ2FjUlhiR2xBY3lGejdmQXBGRkNSU2xSaTczTmpCakZzeFlvTUZzQm40aW5sNXZCZzNVR2lzdEppV2VZaHJjMnNfTWNLT3FhUdIBxwFBVV95cUxPS0d2RUVYeUZaOUdNbjNBSjdBU3phaElmcGgwWS00blh3cmpuOEtlUmNOT2lwU2FVSFRzMkkwMTRLcm9XbzkwdzBnX1g0Wlc3eldnOXZDZHJWaThjWHlsWnpyeVNCWW1EREFyWDNycU1RRnNRMFcxUnBRWEwyTi1iN19PX0EzdmQxOThKVURUQkd6OGRsU0VlY2h1V3dGU1VZMU5tOUZIemFYLVV4WENEckFZTU5FVUZ2ck1YblJDa3dnZTJPM2Vv?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Free Press Journal)",
+   "title": "Fitch predicts India's inflation will rise to 6.4 percent in the financial year 2027.",
+   "ts": "2026-12-24T12:15:56.910795+00:00",
+   "verdict": "negative",
+   "why": "Markets worry that higher inflation and rising interest rates will increase borrowing costs for companies and slow down consumer spending."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGprNFE4bnBWRXN6S0JiUkNuTUlIVWlmN3Flb1lIN1ljU2xmWm5ESVNQdWhjNTlHcDA5U2xLRG1fWFBPRF9kVW9YRHhyUjRaYnJhaVpOeHo0ZEVrcm1SYmV1QURkUlV0RU15TGg2c2NhU3RPcG1QSkVxM1k1YXp3Zkx2VmRHQmVQSHh0S2I2M1otSUVxeWtOc3JNalRsX3llWXhuNzNwdmtKRWtaMkhuT1RtWVZZODVNaGc?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Indian stock markets dropped sharply as the Sensex fell 755 points due to US Federal Reserve fears.",
+   "ts": "2026-12-24T12:15:56.910795+00:00",
+   "verdict": "negative",
+   "why": "Investors worry that global inflation and Federal Reserve policies will make borrowing expensive worldwide, prompting foreign investors to withdraw funds from Indian stocks."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2911abbfc14ec973",
-   "impact": 3,
-   "line": "Silver prices dropped in the market as investors waited for important US inflation data.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMURXb3dnak5RRDJUNV9pV0VGM010WjlYTzRtUHFCYVAtV0dvX3NnZnMtVmlwcmc4d3M3X21tUF9kRTFhLXh4TDB3OXpOb0Z0OEdUaHozT0tsX0NwWUdqVENuUkFlUFJVa1VnVlpCZUJsZE9zb1pnbllxYUtKUjh1R3R5NldwbVlYV1ZNcUI2VTNfTldsLVp5R1VEX0lfQUNtYXg0VlllZGp2UFRuRlAtTUpPMTBEQnlmdy1vSjd2ZnZoYWxRTWx0T3dxVElhN2c?oc=5",
-   "norm": "silver falls as investors await key us inflation data for federal reserve clues by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global silver prices fell as investors waited for US inflation data.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Silver Falls As Investors Await Key US Inflation Data For Federal Reserve Clues By Kedia Advisory - Investing.com India",
-   "topic": "Silver price fall",
-   "ts": "2026-12-22T04:58:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "1b2ff37b10ca3728",
-   "impact": 4,
-   "line": "India has opened its market to soybean oil from the US using tariff-rate quotas.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3pmN19aNF9aeU1pWG5FYWlLSWk5SG13ZVNLQUJJOTNEMURYQUdOVExyWVpHdzRlYy0wU2stZ3BmS1hsMVc0SzV1clNtRlNfcnZJS2p3ZWtjMTNhbzlHalhmM0xrbGlEZnBlV1dZMnJ0QlNacHMwUFVJOUdxb0FpWE52aHZITmpVY1R0MWstM2tyV2k4dklFNWFMWVF3QQ?oc=5",
-   "norm": "india opens market to us soybean oil under tariff rate quotas",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Edible oil imports affect raw material costs for food makers.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "УкрАгроКонсалт"
-   ],
-   "title": "India opens market to US soybean oil under tariff-rate quotas - УкрАгроКонсалт",
-   "topic": "US soybean oil",
-   "ts": "2026-12-22T05:33:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9b7ed17a92cb6b2c",
-   "impact": 3,
-   "line": "Palm oil prices remained steady in India on December 22, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmpyenRvUm44X0NiN0ZMNWhCZnZ0TkVrd2QwMl9jUEc2cW4xV2xHLVJ3eU11Zl9fbkFsQWJIRmx4dVVsN2VhY2FqNFQ4T2kxd1ppYndUOHlVSXRNY0JLcExURFByU1V5MDVORzJMRVBGWkdWQzQwek53emtGRk5CV1pNWmR4bUNCNWc5SndwTDNwX0EtSmFV?oc=5",
-   "norm": "palm oil prices steady in india 22 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Steady palm oil prices keep input costs stable for consumer goods companies.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Palm Oil Prices Steady in India, 22 Dec 2026 - CMB News",
-   "topic": "Palm Oil Prices",
-   "ts": "2026-12-22T06:09:12+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6fd6bff3492f731a",
-   "impact": 3,
-   "line": "Traders have cut down their positive bets on Brent crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3phVGs5SmhLWUNVaVRJQlRCN2ktU001R29EOHdpZDZ1Nmc3MVdKTGZqaHBvejFKbG9YQTdSdkxRWmdfQm1hMi1xMFBqbjZSbWRTY0xGRXFYMWsyekJoeENNanhjR1RTRUpNdmRXNWdndjdUZFFLclZMTjY4WTlwSWM0SlVKVXh3U0E?oc=5",
-   "norm": "speculators reduce net long positions in brent",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in Brent crude positioning can impact oil marketing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Speculators reduce net-long positions in Brent - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T06:34:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d616391181dfc4ae",
-   "impact": 4,
-   "line": "Indian share markets are set for a small positive start as global crude oil prices stay above $90 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NMMV9ULVJFdFdLSHlIeFlkRnVYcm5fTTE1TFZNc2RDd09WaExISGRhLXNodlFHbjdKaEh5cmtzVE1tbnF2bVBUaDB2bGRPYW1uczlsNWlLc1M3VExPbGY5ZG05X3N2NnlmRlpyTGxzRFY5VjNTMTFpakJYT2daVWlYUVkxYjdXbUdfVGY3SQ?oc=5",
-   "norm": "indian shares poised for modest opening gains as brent holds above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil holding above $90 impacts energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Indian shares poised for modest opening gains as Brent holds above $90 - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T02:41:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10301,19 +10192,149 @@
    "ts": "2026-12-24T09:48:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "66cdd71d64f4c080",
+   "impact": 3,
+   "line": "The Reserve Bank of India has announced an auction to sell government treasury bills worth ₹23,000 crore.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+   "norm": "auction of 91 day 182 day and 364 day treasury bills",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks invest excess funds into government treasury bills, affecting their short-term liquidity management.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "topic": "Government Treasury Bills",
+   "ts": "2026-12-24T11:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "0af0ddbd26ed6e97",
+   "impact": 7,
+   "line": "Fitch predicts India's inflation will rise to 6.4 percent in the financial year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlVqb2ROMnExUGhYWnhoZHBpSE5zZUQ5dXpTUmd2Q21IVnBrVGtNYjM2elRjaENxU25QTkdSVW5LWmUtQUNUZld4XzVvUDlkQmJkRDBPNTNZQmZEMFA1YVN6emVxZFdSMEhoUU1teEZCaDBtd2tPYUJSQ2FjUlhiR2xBY3lGejdmQXBGRkNSU2xSaTczTmpCakZzeFlvTUZzQm40aW5sNXZCZzNVR2lzdEppV2VZaHJjMnNfTWNLT3FhUdIBxwFBVV95cUxPS0d2RUVYeUZaOUdNbjNBSjdBU3phaElmcGgwWS00blh3cmpuOEtlUmNOT2lwU2FVSFRzMkkwMTRLcm9XbzkwdzBnX1g0Wlc3eldnOXZDZHJWaThjWHlsWnpyeVNCWW1EREFyWDNycU1RRnNRMFcxUnBRWEwyTi1iN19PX0EzdmQxOThKVURUQkd6OGRsU0VlY2h1V3dGU1VZMU5tOUZIemFYLVV4WENEckFZTU5FVUZ2ck1YblJDa3dnZTJPM2Vv?oc=5",
+   "norm": "india s inflation may surge to 6 4 in fy27 fitch signals another rbi rate hike to 6 25",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates can increase lending costs, affecting credit demand and loan repayments.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, which can reduce property purchases.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25% - Free Press Journal",
+   "topic": "inflation and interest rates",
+   "ts": "2026-12-24T12:04:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6cc6e7b676e2540c",
+   "impact": 4,
+   "line": "Global oil prices stabilized on Christmas Eve following a sharp drop, as worries about supplies from the Middle East continued.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelNGTGlLazlIalRhVnVSUnUzTlp0QlNoWHZPcW5aWDhkMTdRQlFsa0ZhTmI3MW9wUGdDT2dTWUNidEpJMkJnT2Z4TUpRQnBoZlBBTnJRYjh3Z0duNTRTdG9Tb0ZfSFB3UWk2NE5GV3hrWENnWUIyN3RKQW5iS3d0NDZzMmpnM0htY0hqY2JyT3ZsaklyRVJwS0JiNjlpNE9JNVpKV2FQbDRNY0hNcU9zRHpROG5kczlaMDZ2T0RpOWhvbFZ0anhVSXVwSjFZeU84eW9WVngwYlBBTF80TGl4TFNzWGdkX25FX1FmV2lR?oc=5",
+   "norm": "the day before christmas oil prices stabilize in christmas eve trading after sharp selloff as middle east supply risks persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price stabilization affects energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "THE DAY BEFORE CHRISTMAS – Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T11:28:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9553b28ba0ce66f8",
+   "impact": 7,
+   "line": "Indian stock markets dropped sharply as the Sensex fell 755 points due to US Federal Reserve fears.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGprNFE4bnBWRXN6S0JiUkNuTUlIVWlmN3Flb1lIN1ljU2xmWm5ESVNQdWhjNTlHcDA5U2xLRG1fWFBPRF9kVW9YRHhyUjRaYnJhaVpOeHo0ZEVrcm1SYmV1QURkUlV0RU15TGg2c2NhU3RPcG1QSkVxM1k1YXp3Zkx2VmRHQmVQSHh0S2I2M1otSUVxeWtOc3JNalRsX3llWXhuNzNwdmtKRWtaMkhuT1RtWVZZODVNaGc?oc=5",
+   "norm": "sensex sheds 755 points nifty slips below 25 300 on fed fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global macroeconomic pressures and US policy fears weigh heavily on technology stocks.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - TradingView",
+   "topic": "US inflation fears",
+   "ts": "2026-12-24T12:01:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9153a2c11ae9707d",
+   "impact": 3,
+   "line": "UK stocks rose as oil prices fell and trade tensions eased.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZnMwNDdfRHhUTHdrdGxLYWM3YU1xLUFBdHJONXZtQV9sdjZ2ZjFwUHBCTlpRRXJxdk9CakhOMVZWeHNqcUNsRzRTaGotUGR2RUxrTkoyRmtybVhfc2t1bTAwVF9lRG1UWlllck5uVUREczFEaXBBcHhJMkFUb2ZScTE0T2FUdzkzalRfWG9zRmdJVV92Z3M5bzYybw?oc=5",
+   "norm": "u k stocks extend gains as brent crude retreats trade tensions ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent crude prices retreated.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "U.K. Stocks Extend Gains As Brent Crude Retreats, Trade Tensions Ease - Nasdaq",
+   "topic": "global market trends",
+   "ts": "2026-12-24T11:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Oil and energy": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T12:01:26.655123+00:00",
- "last_risk_check": "2026-12-24T11:01:29.194059+00:00",
+ "last_risk_check": "2026-12-24T12:15:56.910795+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10330,7 +10351,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "66cdd71d64f4c080": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
@@ -10351,6 +10371,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fd550db7e8e02b83": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11193,30 +11214,13 @@
   {
    "score": 49,
    "ts": "2026-12-24T11:01:29.194059+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-24T12:15:56.910795+00:00"
   }
  ],
  "seen": [
-  "e15e76609c5db457",
-  "93054e6630cef469",
-  "742872b6deda28df",
-  "108feb2c910856f5",
-  "c4967f02b93339c5",
-  "11d9b3da1bba8d2c",
-  "b5cbc5483e693fc6",
-  "58c3d2c6ed0d6278",
-  "d666d96249aa215f",
-  "e7c6240519e86456",
-  "b717091380124a21",
-  "81905389bf869ca8",
-  "ed7ba651b0cddf68",
-  "ff5fde4b62d27d16",
-  "c9fb82a51b2a7fdf",
-  "3d66afaac772a74b",
-  "0ed168d4f8c4b7c0",
-  "9ec539a768061417",
-  "c0c4a861d9e36d55",
-  "2f21c6770f0748d7",
-  "48919adbaacfa55c",
   "6d0c04d9b05418f1",
   "789a4d2d9f5d7cd1",
   "1ed8029e3df832b8",
@@ -15195,6 +15199,27 @@
   "3fc6b3a23fc89fb3",
   "581860798204e2ca",
   "aa02bca91ba3b8d5",
-  "48766589bdb93b24"
+  "48766589bdb93b24",
+  "68ae3f7f8b0a647c",
+  "163268956bbb75ae",
+  "a1c3def34b56d846",
+  "a9571d28ccfc0dbb",
+  "9664ef23b40be0d5",
+  "f015ef16152edbb4",
+  "ca7a3d6f709144f6",
+  "1976dba3c8f5f568",
+  "e5a8cbe41d245fd9",
+  "8103165623df5f39",
+  "01af8efc536a8743",
+  "14ff424c503c3ab2",
+  "d89fb7e0349496a2",
+  "b46f34d99c8e63c3",
+  "5d7da5fcc15ef6a4",
+  "e36521435b113ee7",
+  "66cdd71d64f4c080",
+  "0af0ddbd26ed6e97",
+  "6cc6e7b676e2540c",
+  "9553b28ba0ce66f8",
+  "9153a2c11ae9707d"
  ]
 }
