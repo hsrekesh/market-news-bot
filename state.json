@@ -204,32 +204,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "469adcd88d80deae",
-   "impact": 6,
-   "line": "Indian stock markets fell as oil prices and bond yields rose.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWluZFdaY085MkhVSjR1d3V6YW5hVDZDSkJPYUJuWWg0al82SVVKSklUUzQ2cjdpNm9UQVo5dVZMM202a2RxWDk4dkkzalozUWVoZGlGcEo2bl82RWdRMnBDdEdhNFM3TWZ4VjVOc1U0S2VzQ1lOVldUcy13ZXFQbno4LUdkZlliY2xFOUpjNU1qV1BDTExfZW1ySFBqYnNyYWlUbUxucVRJX19KVjlZU0FMNWpEeWpnS3E3TTZGSzJVS0h5ZWFSNmlBNXJNdzhZWWYtcw?oc=5",
-   "norm": "closing bell sensex drops 446 points nifty falls below 25 500 as oil prices and bond yields climb",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Affected by rising oil prices and broader market decline.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
-   "topic": "Stock market decline",
-   "ts": "2026-12-22T12:36:13+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "f7e9f04d7cd424c7",
    "impact": 5,
@@ -10466,6 +10440,37 @@
    "ts": "2026-12-24T17:50:50+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "32b5b2a9d8c4c48f",
+   "impact": 4,
+   "line": "Brent crude oil prices fell while copper prices rose in recent trading.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oZ19MN044VjhaRE9SZDYyczNjQkJHRHJ1NFdRNFhNZDNIVnJhYms0R1htOXIwZTA5b2szMjVuMTB4cTZCWTQwX0tJcGd6WlNMWFpZaUZERHFzVFItTy1lYXB0a3U?oc=5",
+   "norm": "brent crude drops 2 68 as copper jumps 1 89 in thursday s cross asset trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent crude prices dropped by 2.68%.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Copper prices jumped by 1.89%.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "CEO Economy"
+   ],
+   "title": "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
+   "topic": "Commodity price movements",
+   "ts": "2026-12-24T22:31:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11378,12 +11383,6 @@
   }
  ],
  "seen": [
-  "eec107b8cca7f25e",
-  "990dfe291b22c80d",
-  "53b181e090573048",
-  "0bfff2c2ec780ad5",
-  "5deb7d4f47e81d17",
-  "e1687893e77168ea",
   "0364618696e5e39d",
   "153440a5916bb139",
   "31ef349608e6fc57",
@@ -15377,6 +15376,12 @@
   "f88bac24e8da66da",
   "29aa659f46227975",
   "379e89f036d2474d",
-  "e240aa8dc7685fcf"
+  "e240aa8dc7685fcf",
+  "fb333202f9f0d09e",
+  "a9ccfc7593db31da",
+  "3e572807390da83d",
+  "5a8b4ea979a78d6f",
+  "32b5b2a9d8c4c48f",
+  "1d176e2c89a5656a"
  ]
 }
