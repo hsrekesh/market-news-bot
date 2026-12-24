@@ -89,35 +89,19 @@
    "ts": "2026-12-24T16:21:34.208771+00:00",
    "verdict": "positive",
    "why": "Financial markets care because steady inflows of foreign money help stabilize the rupee and provide liquidity to Indian stocks and businesses."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOUxzaDd4ZjlyNlhyYWVFdDd3b3libWoxRmVwRHVLdU5wWTVhb01fZEl3OXRJRUtXdTZpOWdLbXVYd0dyTW55RUdTbmJsTjZhQjVGVngzbzAwYTRUV1V6Ni1nYWNtQ0huSHppMklvOHhsZ01jUkxSNE5waW5YdGdqYg?oc=5",
+   "sec": "IT, Pharma",
+   "src": "UNCONFIRMED - single source (NiftyTrader)",
+   "title": "The Reserve Bank of India expects the effective trade tariff between India and the US to drop.",
+   "ts": "2026-12-24T17:01:24.922493+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower trade taxes can increase profits for companies that export goods to the United States."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "21dd9be8d9a648e1",
-   "impact": 4,
-   "line": "The Reserve Bank of India updated governance and risk management rules for Regional Rural Banks.",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-   "norm": "reserve bank of india regional rural banks",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Stricter governance rules improve long-term stability and risk management in regional banking.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
-   "topic": "RRB Governance Rules",
-   "ts": "2026-12-22T10:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10380,6 +10364,37 @@
    "ts": "2026-12-24T16:24:46+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3409648b7ca2e588",
+   "impact": 6,
+   "line": "The Reserve Bank of India expects the effective trade tariff between India and the US to drop.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOUxzaDd4ZjlyNlhyYWVFdDd3b3libWoxRmVwRHVLdU5wWTVhb01fZEl3OXRJRUtXdTZpOWdLbXVYd0dyTW55RUdTbmJsTjZhQjVGVngzbzAwYTRUV1V6Ni1nYWNtQ0huSHppMklvOHhsZ01jUkxSNE5waW5YdGdqYg?oc=5",
+   "norm": "india us trade deal rbi bulletin sees effective tariff falling to 11 5 from 18",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower trade friction and better economic ties with the US can benefit service providers.",
+     "sector": "IT"
+    },
+    {
+     "direction": "up",
+     "reason": "Reduced tariffs help Indian medicine exports become more competitive in the US.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "India-US Trade Deal: RBI Bulletin Sees Effective Tariff Falling to 11.5% From 18% - NiftyTrader",
+   "topic": "India US trade deal",
+   "ts": "2026-12-24T15:38:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10402,7 +10417,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "6091aa8e13f02b28": 1,
+  "6091aa8e13f02b28": 2,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
@@ -11289,14 +11304,6 @@
   }
  ],
  "seen": [
-  "3df020b48c6d336b",
-  "189c2e4baf8708fe",
-  "060dc98baefbe6d0",
-  "caaa9531e1d0881d",
-  "c493d96ae10dd183",
-  "365f19eda7b2d9e4",
-  "f47dd068354ecc9e",
-  "2fab04cbd0cc2b8a",
   "a9c57cf90f415660",
   "2a9935f6a2ee7875",
   "d09a4dffce1c2627",
@@ -15288,6 +15295,14 @@
   "ddf1d2121e2434c8",
   "be252b880e9f1b11",
   "8bd76bc1c3814030",
-  "c7bde9855c223b96"
+  "c7bde9855c223b96",
+  "c28597d15f7631c8",
+  "11ed384e360b3be6",
+  "2ab478851330f9d2",
+  "fcd2e019cace3224",
+  "fc247677e06ff5fe",
+  "9696e96edb31e68f",
+  "25da857af9266ad3",
+  "3409648b7ca2e588"
  ]
 }
