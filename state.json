@@ -1,103 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9d3eb2df28f2b2ad",
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcmlFeVcwUWFsRFprd25pS0g1Z1A4NUgzSVZCR3UtUUY0d0tURWN0SUxUalNCS2lJVDZsajZVcm9LUzRORXVFaURvY09NMFlBd1haU3p0Z3F6MTVodTdxWUxleHk5ZUpxcFJWSUxRQ3ExSHhlX2ZSaXF0STFYUU83bk1DNHFGTEl4MTNwUFYzbnA2clRSZFBpZlcyYW82Qm95WkpaN1dNbmFfZ25QVzZGLUFaX0lORE9qRzVtam4yTGZPSDhOQUJKMVFKZFpRd0RZRmtkUG9ZUGNpRWt4RWdzY3lWanlvZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (marketscreener.com)",
+   "title": "Crude oil prices fell for the second day after Trump ruled out an immediate attack on Iran.",
+   "ts": "2026-12-24T15:16:04.438564+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower global crude prices help keep the national import bill in check."
+  },
+  {
    "impact": 7,
-   "line": "Major Indian stock indices Sensex and Nifty dropped sharply as bond yields rose.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZTc4dC1LMnB3angwMWgtaDc3ZEhXNk5GTGlHTzRkX0E2R214QkNvSEJTZmQyNDVYbE1oWFJhSlVmMXh1Mm5fYVpfQTVaUHpEekgtNTdUY1pGdTZTaTVwUTRlTzhxcFE5S0pSSzlhMm1FRS1NaXZfRFZVVWNicWRNc3NuTW15ekFHTExjUDd5NF9mejNNQ291MVdSN0tCVDcxWmF3d1FDMk1XVi1TX25uZjNQaDZtQnotMmhLbGVvSThqQXVjVFI2dDZFMnpLRTZYNTJqV3NweElrTzg5dHRkNlplaVg1ZjBadkxiRm5nUHFnektfc1c0RG9iek1ndmPSAYQCQVVfeXFMTlhvUlhtR01TcnZpOXVMNlo2SDE2TkxucWpYSGdVa1Rrc01LUThGMmR0OTVVc1ZmRlFLdFJRa2xJbkx2YWpjNnBrcFBtTWtoVUFMSUVhMkd0cEZDYjRyU2pLY1NXY0VJcVdBXzFldEt6cVg4bXFpc2NqRVZUcjd3amNWN1Y4bUtXeXFGNXZ4VGJOYUxfcEI0NkxMT0ZJcXRuSlczcF9hUk9GR1IwSnRoeTl3cFFDZGhoWVZfQnMtNFpUUEg5TlJKa1NSZUhpbjhDYWRsYmVoWXJRU0p6ZXVlSUhmdlRhc21hM19sNHZaRW94dHJNM0F0R054V1N4NEc4OUpfS20?oc=5",
-   "norm": "sensex drops 600 points nifty below 25 450 amid rising bond yields no secret santa gift this time",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "State-run bank shares faced selling pressure as noted in recent market trends.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Pharma stocks dragged indexes lower during recent sessions.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Sensex drops 600 points, Nifty below 25,450 amid rising bond yields. No ‘Secret Santa’ gift this time? - The Economic Times",
-   "topic": "Indian stock market fall",
-   "ts": "2026-12-22T06:03:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "4b8b034ec1302a19",
-   "impact": 5,
-   "line": "Analysts expect United States interest rates to reach a high point of 4.50 percent in March 2027.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2dfV3ZMYkRaTFZaaWtpQjR4N3NveXFKRjZsM3hyb3l6OWpSSWIxakI0VEVUQjZqSjgyX3prN3hqOXY3M3ZjMV9wRnF4OVpYUF9mQjlmWGtEUlBGNXdScEh6SXEwOFFoRkVEd292QnEwRm9HUWpmdzRoQzdsdkhwRjF6Y29ISm5EU2tidW5hcksxVWp1VE14bWNXU0p0SUs5ejJpZFBReHVzaVIzUWV6bg?oc=5",
-   "norm": "federal reserve rates expected to peak at 4 50 in march 2027 rabobank",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Federal Reserve: Rates expected to peak at 4.50% in March 2027 - Rabobank - FXStreet",
-   "topic": "US interest rates",
-   "ts": "2026-12-22T08:23:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "575324443930d4a0",
-   "impact": 5,
-   "line": "A proposed 17 percent US tariff could hurt 18 Indian export sectors.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmFRN3hMWmJCYkNXNHkxVjhmU0JSdE5TQmpuc29EeUhEOHNhUjBMeXkwQ2pJQ3lISXFDY1pqUk9rcGhNTzJnWGZ6UVBLSWdQaFhwTjVyWFNyV25NNUhJNk96WHBYZjNMVm1CMl9HTzZaRkxldTZrbTlJOUx3SElYUVhVcDJ3d2U3OGVfZHF1ZlItLTFlM3JDTFp0WnpZMkZ20gGmAUFVX3lxTE84OXpZWjBadktRWW1aQUNmcWh5Q2h5V3M0cXQ2TTdfOFEtRS1UMHNMUjRKMlVYNWtUMm1FdUZiQ25HcWRLVzlVTVItUERBMEEwbkRpOHVSUnJsMm55eUFwWnlYN2xwUFVfY2ctV3Nuei1wM2ViLTNlYWdodktld0p5ZVZTLWluQkE0OG03OFI4dWx5Tkdvb0phbE9wUk9vSEhjeHN6WkE?oc=5",
-   "norm": "proposed 17 us tariff leaves 18 indian export sectors in the red",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "TheWire.in"
-   ],
-   "title": "Proposed 17% US Tariff Leaves 18 Indian Export Sectors in the Red - TheWire.in",
-   "topic": "US import tariffs",
-   "ts": "2026-12-22T08:21:08+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "4d91d040d48197b8",
-   "impact": 4,
-   "line": "India is exploring maintenance, upgrades, and weapons integration for Malaysia's Su-30MKM fighter jet fleet.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWllxRzl1WjdIZmlrckt2RkhvVkpsOW1Ma2lrZnZVRF9FZmR5MWhJcmN6dGVRNUZFMzA2ZEd1TlNEbW9nTUs4X1NzTmdwXzRLcGZfRXNzLWNKUG53LTNsbGJPYlE2bHZkdWNtVHdJbkptWXdYNl8wZzBQV2xpNFppT1NTQWhqTjk1WTV4TmRFZnJZX1dXeTl1NlNDMlpnMS1ZeFQ3Y0dTNG9EbFpMRW1rVjQwT1RfWVF3NU5hWDV3TklaMVMxQmJIa3g3N2I4aWU5ZUJZa3BPVElSSGtvUTdTWExYN3Q1ZE1D?oc=5",
-   "norm": "india explores mro upgrades and weapons integration for malaysia s su 30mkm fleet as sanctions disrupt russian servicing",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Growth in domestic defence manufacturing and maintenance services.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Defence.in"
-   ],
-   "title": "India Explores MRO, Upgrades and Weapons Integration for Malaysia’s Su-30MKM Fleet as Sanctions Disrupt Russian Servicing - Defence.in",
-   "topic": "Defence MRO expansion",
-   "ts": "2026-12-22T06:53:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2otUl9ZNFBDaExOd3daNEpQcVJmLW1YbmtWOHlwOE83RlBhN0hfOWZCR0tPLXdkUnFvU2FfaW9nT0U3Y2FDUmlIV1lFSkctSDRCN05aS1IyQkVkSDdkM1lpdVJwS1I2RjYzRExFNkJRRDI5VFR0aTJpUGpnTmhsS3p0V3Fpc2ZwbURMTml2LW15dGdseHh4Ty1oVVR0cU5zVS1ncGJ0X1l4elE4ZVF6NUYxd2hab2Y4NDBj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Indian stock markets rose as Sensex gained 564 points and Nifty crossed 23,400 due to lower oil prices.",
+   "ts": "2026-12-24T15:16:04.438564+00:00",
+   "verdict": "positive",
+   "why": "Markets care because India imports a large share of its crude oil, so falling oil prices reduce costs for companies and improve the country's economic stability."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8246,7 +8170,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Deccan Chronicle"
+    "Deccan Chronicle",
+    "TradingView"
    ],
    "title": "Sensex, Nifty Fall in Early Trade as US Inflation Fuels Fed Rate Hike Bets - Deccan Chronicle",
    "topic": "US inflation rate hikes",
@@ -10280,15 +10205,108 @@
    "ts": "2026-12-24T10:35:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e537d3e40a23a0b1",
+   "impact": 5,
+   "line": "Crude oil prices fell for the second day after Trump ruled out an immediate attack on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcmlFeVcwUWFsRFprd25pS0g1Z1A4NUgzSVZCR3UtUUY0d0tURWN0SUxUalNCS2lJVDZsajZVcm9LUzRORXVFaURvY09NMFlBd1haU3p0Z3F6MTVodTdxWUxleHk5ZUpxcFJWSUxRQ3ExSHhlX2ZSaXF0STFYUU83bk1DNHFGTEl4MTNwUFYzbnA2clRSZFBpZlcyYW82Qm95WkpaN1dNbmFfZ25QVzZGLUFaX0lORE9qRzVtam4yTGZPSDhOQUJKMVFKZFpRd0RZRmtkUG9ZUGNpRWt4RWdzY3lWanlvZw?oc=5",
+   "norm": "crude oil prices extend losses for second day after trump rules out immediate plans to attack iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Crude Oil Prices Extend Losses For Second Day After Trump Rules Out Immediate Plans to Attack Iran - marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T14:59:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "60d333033a965f58",
+   "impact": 7,
+   "line": "Indian stock markets rose as Sensex gained 564 points and Nifty crossed 23,400 due to lower oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2otUl9ZNFBDaExOd3daNEpQcVJmLW1YbmtWOHlwOE83RlBhN0hfOWZCR0tPLXdkUnFvU2FfaW9nT0U3Y2FDUmlIV1lFSkctSDRCN05aS1IyQkVkSDdkM1lpdVJwS1I2RjYzRExFNkJRRDI5VFR0aTJpUGpnTmhsS3p0V3Fpc2ZwbURMTml2LW15dGdseHh4Ty1oVVR0cU5zVS1ncGJ0X1l4elE4ZVF6NUYxd2hab2Y4NDBj?oc=5",
+   "norm": "sensex rises 564 points nifty ends above 23 400 as falling oil prices boost investor sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Falling oil prices improve overall market sentiment and economic conditions.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Sensex rises 564 points, Nifty ends above 23,400 as falling oil prices boost investor sentiment - DD News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T10:24:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "72eee59a417d73eb",
+   "impact": 4,
+   "line": "Gold prices face fresh pressure because bets on US interest rate hikes are rising.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5",
+   "norm": "gold prices face fresh pressure as fed rate hike bets rise should indian investors buy hold or wait",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait? - Livemint",
+   "topic": "Gold price pressure",
+   "ts": "2026-12-24T14:50:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9958f5391cd3362e",
+   "impact": 3,
+   "line": "The U.S. government has lifted sanctions on an oil tanker linked to an Indian businessman.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFdPckM0MkVxaTZES2tza2c2VThBVDZrYkJBUTlUb0xGam91bHVmR2NKMTA2UGZDRzV4VEVJY0FCU014QWNhQmIzTzRaYjZGclBxSThUOThyX1RpSERYbEhMbm8zelk5TjRjcy1sTFZfUVhsLUhEdEU2ajZUMzNZMFlQMFJhM0dETHc5cTEtLXJiWVhqUFE?oc=5",
+   "norm": "u s lifts sanctions on oil tanker linked to indian businessman",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easing of sanctions on an oil tanker could slightly help energy logistics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "U.S. Lifts Sanctions on Oil Tanker Linked to Indian Businessman - INDIA New England News",
+   "topic": "US oil sanctions",
+   "ts": "2026-12-24T13:54:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -10311,7 +10329,6 @@
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
-  "72eee59a417d73eb": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
@@ -11186,16 +11203,6 @@
   }
  ],
  "seen": [
-  "53ba2dd79a0bd7e9",
-  "46d13d1de7ca452e",
-  "d144e2fd3895905c",
-  "ad8c73595253475e",
-  "746b1e95a01b2601",
-  "5424bb133bf12a26",
-  "bde5084c3f7ceed3",
-  "949554b86b96ee6a",
-  "5ab55c7c68aaa3c4",
-  "bd9eebebc55457c7",
   "e6dbc592620e708b",
   "be275ba1a2d24124",
   "cdcc24d9ca583850",
@@ -15185,6 +15192,16 @@
   "85a0fe6247cbc436",
   "e82ba2c7bc017a56",
   "17a44c3c8f25a728",
-  "ddfc1eff8248156f"
+  "ddfc1eff8248156f",
+  "77ac9a1cf3ddf7db",
+  "ea59ec845d293bb8",
+  "0fd49ad844722026",
+  "4951a04377b967bb",
+  "8a23106764410930",
+  "e537d3e40a23a0b1",
+  "0691f696861178b8",
+  "60d333033a965f58",
+  "72eee59a417d73eb",
+  "9958f5391cd3362e"
  ]
 }
