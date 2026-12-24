@@ -19,40 +19,19 @@
    "ts": "2026-12-24T09:15:52.432890+00:00",
    "verdict": "negative",
    "why": "Changes in US interest rates affect global money flows and currency exchange rates, which can impact Indian financial markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0ZiU1ZDaG9Yb24yY0wzb1NTSTZlUnVTYTRlVGUySjR5Q2Qxazl1Q0FIM1diR1hxdWpTQ3UwS3BwbENRY1pfWU82SVllNFAtb18zYm5wZnV1alVnMHVPNGFINmJPaUl5UWZoVC1UcGlJRW1XZkhEQjBTZ21RTzhMdWNBQjZXb2RsdG1mcEFrb2M0VXpPTXc4M29COXpKSWJGSjQyWmZHR2R2THVuU0VuZ08xWkE2cHEwSTBPQnBn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "Major global financial institutions predict lower oil prices for the year 2027.",
+   "ts": "2026-12-24T09:45:56.248761+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil price forecasts influence global inflation expectations and the input costs for energy-consuming companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "54b956e6b206bce4",
-   "impact": 7,
-   "line": "Rising crude oil prices and heavy selling in big company stocks pushed the SENSEX down by 500 points.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaTJ6cFJld1hBeDZlamdlMmR6dWZJU3RnQ3lBR2NBdENtdU5Hb3lWcENUUllvRkJNcjQzaGRVZzkwZnRHV0dlWTNGenQ5dVFfWWZIVlRoX2ZSYzgzZFljMEtaa2MyX0NXVG90bUZYVGJ1OHVaU2c5UmxRbGlPQTk1U2E0V1lWOUFOVFRsdnpXdDFuVC1yYm8yUU5XeTJjcWFMSEVsN2JfeWxZQzB2YkxzMVVHMnBCY256TXVMdS1vc1plMUE1V0tJY2x0OHNVUUtyY2F5N0RrWVFENGRpZC1vTXZYeUF3Zw?oc=5",
-   "norm": "oil price rebound selling in heavyweights drag sensex 500 points lower 43 nifty stocks decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Rebounding oil prices affect the energy sector.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Continued selling pressure in state-run banks.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "Oil price rebound, selling in heavyweights drag SENSEX 500 points lower; 43 NIFTY stocks decline - Upstox",
-   "topic": "Crude oil market drop",
-   "ts": "2026-12-22T04:16:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9548,7 +9527,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "FXStreet"
+    "FXStreet",
+    "www.tmgm.com"
    ],
    "title": "Indian Rupee clings to recent losses due to higher oil prices - FXStreet",
    "topic": "Indian Rupee pressures",
@@ -10326,6 +10306,32 @@
    "ts": "2026-12-24T07:00:49+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "004aed7b111b25ea",
+   "impact": 5,
+   "line": "Major global financial institutions predict lower oil prices for the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0ZiU1ZDaG9Yb24yY0wzb1NTSTZlUnVTYTRlVGUySjR5Q2Qxazl1Q0FIM1diR1hxdWpTQ3UwS3BwbENRY1pfWU82SVllNFAtb18zYm5wZnV1alVnMHVPNGFINmJPaUl5UWZoVC1UcGlJRW1XZkhEQjBTZ21RTzhMdWNBQjZXb2RsdG1mcEFrb2M0VXpPTXc4M29COXpKSWJGSjQyWmZHR2R2THVuU0VuZ08xWkE2cHEwSTBPQnBn?oc=5",
+   "norm": "brent crude oil forecast goldman sachs and morgan stanley see lower prices in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil price forecasts can impact energy sector revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Brent crude oil forecast: Goldman Sachs and Morgan Stanley see lower prices in 2027 - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T09:33:45+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10333,9 +10339,10 @@
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T08:45:52.134688+00:00",
- "last_risk_check": "2026-12-24T08:31:27.404076+00:00",
+ "last_risk_check": "2026-12-24T09:45:56.248761+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
+  "01089ae3a916aad5": 2,
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
@@ -11201,24 +11208,13 @@
   {
    "score": 50,
    "ts": "2026-12-24T08:31:27.404076+00:00"
+  },
+  {
+   "score": 49,
+   "ts": "2026-12-24T09:45:56.248761+00:00"
   }
  ],
  "seen": [
-  "91dbe8f064572ac0",
-  "90af27568375c274",
-  "59c3bb877ccabcc0",
-  "cc7ecac6953b6bcf",
-  "e50b89afab79d017",
-  "76a014817d7591f4",
-  "b7359088e771fbbe",
-  "68fce2e30bc79b14",
-  "543d97266e300fb7",
-  "3de9d658c4e76ada",
-  "6390f99ddf9684e9",
-  "21812220163d3d32",
-  "96660b0ec798de47",
-  "c8caf05fcbd99ed3",
-  "000a18566cfa00c5",
   "097fbbdd57377a55",
   "37d576590e1d0f40",
   "ae403e6d7e834bec",
@@ -15203,6 +15199,21 @@
   "14469ddab64b0c5f",
   "6655d7bd271aa944",
   "4914f6069eecb49b",
-  "d01e78e262b80c7f"
+  "d01e78e262b80c7f",
+  "6613bd542728c77c",
+  "d23667d79c75f05d",
+  "d6aaa66695e96866",
+  "ab36066e51fc619b",
+  "8c325c79a5d13645",
+  "7387c84bb8e77e8d",
+  "2065c7934ea994d2",
+  "f388b13faae8c8e6",
+  "c8d06023e7821d71",
+  "b34da0bdcbb54662",
+  "6248ad100e4148bf",
+  "cf42ee43229036fb",
+  "72cc1a7d2ef151b2",
+  "004aed7b111b25ea",
+  "cfa12a528670c6bf"
  ]
 }
