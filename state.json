@@ -109,72 +109,19 @@
    "ts": "2026-12-24T17:31:14.059244+00:00",
    "verdict": "negative",
    "why": "Markets care because worries about interest rates can make borrowing expensive for companies and trigger heavy selling by investors."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSzNxYVlXVWxVNzR4dU5IV1JYUHRuSzV1TGlmZ2JYTnFFdnFLamJDa3hCbnRvMmt6cHNKNzFrdkYxaUF6a2xwbGRLaFhyekhWbm42ckd3bWMzSzk3ZzhpaDU3eUdOa0h2bFp1VEFhZ2xqeGVBZTk4RFQ2eGRqLVVwOFJrNUpOV2xJOFlxMnNLOXNhalVXVHdoSzFYd2lLbGhKNFN5TnJMclEtck1wUF9wRWZjbmpBckJwcGVLU2d5azZQWDdNRU5WUEhPWGx1QmJqZEVfLThjYjl6RVg2R1E?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices face higher targets due to a sharp drop in shipments through the Hormuz passage.",
+   "ts": "2026-12-24T18:01:26.548849+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports a vast majority of its crude oil, meaning higher global prices can increase inflation and pressure the country's trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "606889f397b3971f",
-   "impact": 7,
-   "line": "Indian stock markets fell as major indexes dropped amid rising global bond yields and crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFJoWjJYb0hGZXd1NThEenYzdDNTbXVvT29YQUMyWXdQZmhhRVBHbVdicWVZcVdLajdCc1FOdkVYQXBZTHdhdk1JZXRydFoyNmVJRDdsVkhlcjhaZ21lYkhPVEdRLVVDUkpVWS1zNjZ5RHdWNGNhSElHSFNOYnBPWE1FYTBKZS1mdkNCUXN1ZVUzS0dhTERSYVJLaVFxRVlmWWVmZy1MTGtFc09sSjBZSUdGY1lReWtFM29rRkR2T25zNW5ZenZGb1ZRRnN0STZqY0ZB0gHXAUFVX3lxTE9oSy1mVEhXWndfRDUya09QYUgyYW02cUtlcXcwWjIzcC1KLWY5UEtWYlBlRkdfME5VakhScWhGcUZRVlQ4cnp1MnZHTnBsZ1lMSlV1aW00YzBsUXJmbVljRDVhVTNqeFNEcmhISHFMMzZKM2JsTThyY0ZhbGxxaUdYU2hocWxLbXUzOXRCT0tEa3N0bGdDTXRrXzZhcnl0LUIxdjlRQjdaUzFqTmdsZHhuZkllMzJFNlFacF9YUUJSc0w1bnltVkNaODBxQWg3SU9vUDduN25B?oc=5",
-   "norm": "sensex tumbles 446 points nifty slips below 25 500 amid rising us bond yields crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "State-run bank shares faced selling pressure dragging the market down.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Pharma stocks dragged down the broader market indices.",
-     "sector": "Pharma"
-    },
-    {
-     "direction": "down",
-     "reason": "Crude oil prices near $90 rattled investors.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Tribune",
-    "Magzter"
-   ],
-   "title": "Sensex tumbles 446 points, Nifty slips below 25,500 amid rising US bond yields, crude oil prices - The Tribune",
-   "topic": "Stock market fall",
-   "ts": "2026-12-22T10:32:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fc5a814aa48aef3a",
-   "impact": 5,
-   "line": "The text only mentions a tracking update for Brent crude oil prices on December 23, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYXJHXzhVOEprTkRFNGNnV3R1c3F4QklTSFhKX1QycDJNMmhhcHlXaVhmX1dfQm96SkNSTWo1LUlZN2YtVVVMMkh6LUw5WElOY09XZXgzWGJKdUdVVmpsYTcxRW9XaFhEY2FkdTZxd3BCSTloY3Q1UmV1SUVvRXpnMlh6dmpiUUlfYXU2REZKMXpYMC1oQmstUUxpMHNXOWxPZWVBdG1aU2tSUXVCNVRjbWxCemhGLTlSRmpnbktLTXlMZmlPbjhJLUFB?oc=5",
-   "norm": "brent crude oil price on dec 23 2026 at 5 00 pm est",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price tracking is relevant to energy companies, though no actual price or event is given.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Robinhood"
-   ],
-   "title": "Brent crude oil price on Dec 23, 2026 at 5:00 PM EST - Robinhood",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T10:19:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10412,10 +10359,72 @@
    "ts": "2026-12-24T16:34:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bd27d2e4513d3b8e",
+   "impact": 7,
+   "line": "Oil prices face higher targets due to a sharp drop in shipments through the Hormuz passage.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSzNxYVlXVWxVNzR4dU5IV1JYUHRuSzV1TGlmZ2JYTnFFdnFLamJDa3hCbnRvMmt6cHNKNzFrdkYxaUF6a2xwbGRLaFhyekhWbm42ckd3bWMzSzk3ZzhpaDU3eUdOa0h2bFp1VEFhZ2xqeGVBZTk4RFQ2eGRqLVVwOFJrNUpOV2xJOFlxMnNLOXNhalVXVHdoSzFYd2lLbGhKNFN5TnJMclEtck1wUF9wRWZjbmpBckJwcGVLU2d5azZQWDdNRU5WUEhPWGx1QmJqZEVfLThjYjl6RVg2R1E?oc=5",
+   "norm": "oil price forecast wti 80 63 85 16 and brent 90 14 94 90 upside targets on 41 hormuz drop",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil price targets benefit oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles and increase operating costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($80.63) $85.16 and Brent ($90.14) $94.90 Upside Targets on 41% Hormuz Drop - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T17:48:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a6d611d9c739c2ff",
+   "impact": 3,
+   "line": "The official price of Oman crude oil has decreased by $1.92.",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KcmNjaG9OLWt3SVlhQ3FmdDMweFA3OTc3c1RaRjhGbk9pbnNOUnNlQ1hrR3NKOFFYakxXbFZ1ZHItVy14UkdkRko4Y29zU0tBSGR0NDBzSVRiUjR1?oc=5",
+   "norm": "oman crude oil price drops usd 1 92",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact the revenue metrics of energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "وكالة الأنباء العمانية (العمانية)"
+   ],
+   "title": "Oman Crude Oil Price Drops USD 1.92 - وكالة الأنباء العمانية (العمانية)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T14:14:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -10444,7 +10453,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a6d611d9c739c2ff": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11325,13 +11333,6 @@
   }
  ],
  "seen": [
-  "1af2cc5e1d865f71",
-  "3c08f794529c2a99",
-  "cc155525a7f8db82",
-  "b77ec2f663d337a4",
-  "9e7d20551f418cad",
-  "7822fb7701820120",
-  "77462619ed883a61",
   "ea190b4d628282ef",
   "8a446ea5fae2b154",
   "8e66c8bad29c901b",
@@ -15324,6 +15325,13 @@
   "c12e4cf28d9a3795",
   "fcc72062e3f42019",
   "9cb9992a78caf96a",
-  "8963b24cf8e805bb"
+  "8963b24cf8e805bb",
+  "80e14497ae5d0693",
+  "fdbae2ed64513b1f",
+  "c6de0b5727cc06f8",
+  "1f4154d2cb71fe61",
+  "2e4f72450c631c2b",
+  "bd27d2e4513d3b8e",
+  "a6d611d9c739c2ff"
  ]
 }
