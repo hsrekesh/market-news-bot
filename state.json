@@ -129,68 +129,19 @@
    "ts": "2026-12-24T18:15:53.464052+00:00",
    "verdict": "negative",
    "why": "Markets care because changes in crude oil prices impact inflation, national import bills, and overall economic stability, especially for energy-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEhhT2ZnU3kyYXRsTjZqZnpUR1ktMmxOczJXSnRWQ0NCWUlrdG1VUlppbFltOVE0eDZvd05tb3EtblpsVi1Rc0tlXzlNRFlmeWpfQjdmd1NzdFlHRG1adVpXQ0w1cTBPelBVdHVXUFNMa0h6RjJwUTl6SWZNY2hIWjBmbXFZbXdnTWNlWGNNNjlibkc1bThFdnNSUmNPQU93eGE1MHJvTm1JdEp2dS1GRmtXbXlBbmVIQnQyVXZyQ2xDSFZQS0IzWXhhd19RZUJGOHBhRVJscEt5QUnSAeABQVVfeXFMTWxOSXRJRUFkR3JRRVFJdFRLREREQzdZcEdqRmtWNTR6UWJmYndZeGwyemg5dW04NVUzVmpjYTdTSVI3em8tMjlqOGRXMHZ1NVRCN0p2YTNsMDBfMGRRVjNFd3RDUTFaTllUQmROSjVOLWNlTUVTa2hYdlo0NnE2aDQtN1NBN3hQY1h4R1A2U0xQcmttY1c5djF2Z25IaGlFNHloM1I5aFEzblY0R1E4c28tN25nSzk4dmZOT0ZQOGJ1ODNXQkxLakdHZm4wZGU2czgxS1g4YjV6QnFialRIbUk?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ET Now)",
+   "title": "An India-US trade deal is discussed as effective US tariffs fall to 11.5 percent.",
+   "ts": "2026-12-24T18:31:25.178223+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in trade taxes can alter export revenues for companies selling goods abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e50d60ac02e32eff",
-   "impact": 5,
-   "line": "Indian stock markets fell for the second day as crude oil prices rose, with the Sensex dropping 446 points.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbUJaUWJZb05CS1ZDVnFkM1U0YUNIN1Q4cmtPbVVSX19rRzVPWWdFVUF4N3FCZ0I3ZW03ekp2ai13MThhdE1XY2pxOGRsSXhadlZXWUpra3lBV3BfRE8xaFJkLVBMelJFOHVaU3VUV0IyM3UwNjdOZlNjcnVZdlZnTFJDQlVDbUpmWk9NTmJjR0l1TW4yUHZRRmFQOThBcFNfcW5JYlBDMFRaRFhoQ3JIajBJNEZ1SGt4TThKMHpYNHFlbkhxM3JPMkpTVFhTeDRQX2pB?oc=5",
-   "norm": "stock markets fall for 2nd day amid rising crude oil prices sensex drops 446 points",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices impact market sentiment and costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Deccan Herald",
-    "The Hindu",
-    "Metro Vaartha"
-   ],
-   "title": "Stock markets fall for 2nd day amid rising crude oil prices; Sensex drops 446 points - Deccan Herald",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T11:04:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8005df78b6ecd7b1",
-   "impact": 6,
-   "line": "US government borrowing costs have risen above five percent due to worries about US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0dkbDFJREMtVEtVdzdmbkZyNXVjeHVzbm01RllsaExSMnAwUWZkR2VJc29vYmVCNFZtVFljQXRaRHhadm9JMzI0ZjdlSzdBV3RwX3hxdXZLNGFDVFZzdHpDSTE0TVpSUXZnTDVReFU1T3dlaFduMVBOQzNBOTROQXU4eTFqOUZ2?oc=5",
-   "norm": "us treasury yields top 5 as fed rate hike fears persist",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign investors may pull funds out, impacting market liquidity.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher global interest rate fears can push up domestic borrowing costs.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Serrari Group"
-   ],
-   "title": "US Treasury Yields Top 5% as Fed Rate Hike Fears Persist - Serrari Group",
-   "topic": "US Treasury Yields",
-   "ts": "2026-12-22T10:10:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10427,6 +10378,52 @@
    "ts": "2026-12-24T16:09:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "af769f3d278da0fb",
+   "impact": 3,
+   "line": "US crude oil inventories rose unexpectedly instead of falling.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNXVlamhLeXJhcW0wdXNlb0tRM0JoUklBSE83c25rWW1KZkFCRExTNmJXSkZFWFVITlUwN1NpemhfczlkLVFiRmFCaWdkVHd1MTBUMUtrOVk2cGc?oc=5",
+   "norm": "us crude oil inventories rise against market expectations",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in US crude inventories impact global oil sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "AzerNews"
+   ],
+   "title": "US crude oil inventories rise against market expectations - AzerNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T18:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a28135e820ca8874",
+   "impact": 5,
+   "line": "An India-US trade deal is discussed as effective US tariffs fall to 11.5 percent.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEhhT2ZnU3kyYXRsTjZqZnpUR1ktMmxOczJXSnRWQ0NCWUlrdG1VUlppbFltOVE0eDZvd05tb3EtblpsVi1Rc0tlXzlNRFlmeWpfQjdmd1NzdFlHRG1adVpXQ0w1cTBPelBVdHVXUFNMa0h6RjJwUTl6SWZNY2hIWjBmbXFZbXdnTWNlWGNNNjlibkc1bThFdnNSUmNPQU93eGE1MHJvTm1JdEp2dS1GRmtXbXlBbmVIQnQyVXZyQ2xDSFZQS0IzWXhhd19RZUJGOHBhRVJscEt5QUnSAeABQVVfeXFMTWxOSXRJRUFkR3JRRVFJdFRLREREQzdZcEdqRmtWNTR6UWJmYndZeGwyemg5dW04NVUzVmpjYTdTSVI3em8tMjlqOGRXMHZ1NVRCN0p2YTNsMDBfMGRRVjNFd3RDUTFaTllUQmROSjVOLWNlTUVTa2hYdlo0NnE2aDQtN1NBN3hQY1h4R1A2U0xQcmttY1c5djF2Z25IaGlFNHloM1I5aFEzblY0R1E4c28tN25nSzk4dmZOT0ZQOGJ1ODNXQkxLakdHZm4wZGU2czgxS1g4YjV6QnFialRIbUk?oc=5",
+   "norm": "india us trade deal will indian exporters gain an edge as effective us tariffs fall to 11 5",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "India-US trade deal: Will Indian exporters gain an edge as effective US tariffs fall to 11.5%? - ET Now",
+   "topic": "India US trade",
+   "ts": "2026-12-24T16:25:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11339,11 +11336,6 @@
   }
  ],
  "seen": [
-  "1e24472cd0955415",
-  "0bf5cc4d6e31c4ea",
-  "4d7667242e349b0f",
-  "91391b5148b917a5",
-  "91d13993d9b5c5b8",
   "60ccf4ad0029beec",
   "605c5dbd6d84c411",
   "fa4f00e5803cf4f9",
@@ -15338,6 +15330,11 @@
   "ff2c3b297b02fb3a",
   "265eb28af05ffbea",
   "c6a7ab66119d373c",
-  "8f1b2ec200a29eb0"
+  "8f1b2ec200a29eb0",
+  "26d9bd6e47ce0255",
+  "8a87f86dd200f36f",
+  "2a31e6635a5fb261",
+  "af769f3d278da0fb",
+  "a28135e820ca8874"
  ]
 }
