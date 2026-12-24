@@ -159,84 +159,29 @@
    "ts": "2026-12-24T19:31:11.958802+00:00",
    "verdict": "positive",
    "why": "Markets care because money coming in from large foreign funds increases demand for shares and supports overall market growth. It also helps strengthen the Indian rupee against foreign currencies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTBmYnJZWm1lXzhzSmZxSUhyR2FzZU91MktmdFJKSk85NnV1TFpmeXBTOWJRNTZQVVVqUmhkeUlSZ1Y3YWZiYjJaMWtRVTJIbE9VZWJTa2NjamdtRUxVS2ZJVmQ0Y0V5S2RsSG45alVweDk4QWFCWV81S1N4OTdyNXNvbmM3Q1ZKWF9Ra1Nzb2tzUnl1Mng3bnZOLTE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices fell due to easing supply worries and an increase in U.S. inventories.",
+   "ts": "2026-12-24T20:01:29.517985+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in crude oil prices affect inflation and the import bill for energy-dependent countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX3NMNnBaWFZQTG5FVGk0U2NyM1ZDU3NUZXZqNXpiWlR5aHBFdHN5X1hHU3JLNXBfdzg0MGFVNUlSU0RzZEZRT190cjNIdGNSbnVscGRoV1VSZzVHSm5Xb3RCRk5HT3RvaE05RGFEc3hlLVI1MVU3eThaU2s5cjVvcy1lWkZPT3JLWkpxc2hmNUtxT1FHZ09wT1UzbmxrTGFzVWhZRHRXSlptU0FjUmJ1dnBXU1YwMV91eFZMNS11dXJSQzNkQ1NJV2hfQzRydXFyd3lmY1dkZ2ZUZk1NVG8ySk5IbjUzZjV5c0kxX0tBMF96RmpHWkNZWjh0UUdLRVl5N3dLdktiVi1jR2lEbnNyZWdwM1NhWEQ1NHfSAZ8CQVVfeXFMTzBQSl96bGZsT3B2bUt6ZENvTHRyTDlDRzE1OEZDOEt0dFFkbE4wSERLaldhQW9MeUJOVkRmcjNfQUc1cmJaQUMzb1ZxcnpUaDEtdTFaMXJYLW1SSVJpdTNFOWI1VTFQNVAyc2dCSjIzOGQ2VThRTU1RNWJmejFnLVdpSXYyc1lBQ3QyWjlrTm0zQ281eG9EM0pvbDVYZlRYWDdZUWZvSFAxUWYzbHdONDZPdm5uMERScmJncHJLRHE5Zkg5YjVCVTdnOFJRd2NKaFpidFEwbDhfVDdHVlJ0U2V1dWMyT05uR3I3UHVSU2VacDBxeFA0XzlMdjh3dHQ5eDlXajlOQ1M5alFjN2VxeGJFd2VLcGYtTHdlNTdxUnM?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Experts suggest India must ease trade taxes and labour rules to unlock free trade agreements.",
+   "ts": "2026-12-24T20:01:29.517985+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about trade agreements because they can boost exports and bring in foreign investments. Changes in trade policies affect how easily companies can buy and sell goods globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "cfe382ea742aeacf",
-   "impact": 3,
-   "line": "The Reserve Bank of India published the full auction results for State Government Securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
-   "norm": "state government securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks participate in government security auctions as part of their regular investments.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "State Government Securities - Full Auction Result",
-   "topic": "State Government Securities",
-   "ts": "2026-12-22T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "9ee3b95e6f73339d",
-   "impact": 6,
-   "line": "The Indian rupee fell for the fifth day in a row, dropping by 39 paise against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZkFhd2QtbnhKdHFvMkhSdGdubE1iR0lzc1FBcHpGWktHeGhsU3dHZWFVbk1lX2tDdkpuUTY5Ymh5dzlRZkl4V0pTbTVDYzQ4cVpQLUs2ZW1lSDFaRnhYZktEa04zcDF0a0NzR3AtWnIxZnlmOWY5ZmM5Z3RTVEhFWDRoNTdaNGg1M2hfZkxqaHd1Nk9MblNORVdvN1JBUWZGMTBoT19RR1lDUm5GVUNXWUpWblRReEZxaGFOdTBXbks2REg2UmRhSThPcnBqVUxQZEdlaXRKMmdVeUpjazZmQWhxMllGMFFqdVZlVnR1Q2FRVFJo0gH7AUFVX3lxTFBRZEt2cnFwcTdxWVIzMXNUSWVNcUVzdUlSOERWRHdJN3pCVGctREYyRHRRVmhYdTJLcTVjZXp3RzNqczU1N1Rzb2p4bEFyUEpxVVBQa2ctX0NkTlNYTEsyT3FwY013RFZmTmZFTDZESTlDNmRuazlEenF4WS1NU0FQNjF5VENhVUtSZmtCUnd1WGd2VDMzTk5oM0l1U1Qya0ZUWm85dEM4SlQxX2IyYmFUS25sMEc1ODIzeWxaU0prOWx4MTZBaEt1N1VQdURsb1NZZXFhTGxRTXFreGM0NDg0clNxNTNBWDRIYnczZDRLV0k4ZDZObWo1dkh3?oc=5",
-   "norm": "rupee logs fifth straight session of loss slips 39 paise to 92 79 as brent spikes firm dollar weighs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher Brent crude prices increase costs for oil companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Hindu",
-    "The Economic Times",
-    "TradingView"
-   ],
-   "title": "Rupee logs fifth straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs - The Hindu",
-   "topic": "Rupee depreciation",
-   "ts": "2026-12-22T10:53:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "6b5a679a9110eb03",
-   "impact": 5,
-   "line": "An upcoming India-US trade deal could expand market access while tariff differences might affect export competitiveness.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM25rTUhBZG1nYVRtemxITHA3eW9iZDlmbmRzRmhUMjJpbVBLbGNDc0ZlX19iQXdLVW5Yb0ppaWFnOFllSHN4VDFJdzh2cHZBR0xzc3Z4c1dXRG9XWGhELUk0aTNuRWl4QmlEZWdRTGFrVzRvQU8zXzdHY2ZQdFNOWllpeWlvNjh5ckZPZm40a0ZGM3MtY181NnU4SGhLcDZqM2hQTzZSYXRfSldjLUdNQXk1d3lXX0pfVy1JaVFFelY2bThmQTItS21oZzBKZk44dk1ETA?oc=5",
-   "norm": "india us trade deal to expand market access but tariff differentials may influence export competitiveness gtri",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "ChiniMandi",
-    "Magzter"
-   ],
-   "title": "India-US trade deal to expand market access, but tariff differentials may influence export competitiveness: GTRI - ChiniMandi",
-   "topic": "India US trade",
-   "ts": "2026-12-22T10:56:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10438,10 +10383,87 @@
    "ts": "2026-12-24T17:39:12+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7cfd3899f6655645",
+   "impact": 4,
+   "line": "Crude oil prices fell because worries about the supply of oil have eased.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFNnZFMwVjlsc081VlNzVnJJbVVkY256b25EbWdxMU5mc28taUtXSTIyZlkxcnB4N3NCSmhWVE9KTjdxTjZYRmpqTDI4d0ZHTVltQUhXcDJ3TE1Za2s1ZWVjcU15eHc0OTExeDl6UWVxc1pVS21sdlJpVUhlMU1iWjE5c3kzRlhUaDNsNVJsanR2c19jQnFCcC1EMA?oc=5",
+   "norm": "easing supply concerns knock crude oil prices lower",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T19:43:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a1b832199e650b56",
+   "impact": 5,
+   "line": "Crude oil prices fell due to easing supply worries and an increase in U.S. inventories.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTBmYnJZWm1lXzhzSmZxSUhyR2FzZU91MktmdFJKSk85NnV1TFpmeXBTOWJRNTZQVVVqUmhkeUlSZ1Y3YWZiYjJaMWtRVTJIbE9VZWJTa2NjamdtRUxVS2ZJVmQ0Y0V5S2RsSG45alVweDk4QWFCWV81S1N4OTdyNXNvbmM3Q1ZKWF9Ra1Nzb2tzUnl1Mng3bnZOLTE?oc=5",
+   "norm": "crude oil dips amid easing supply concerns u s inventory increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Dips Amid Easing Supply Concerns, U.S. Inventory Increase - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T19:36:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "35037048bc44a6b5",
+   "impact": 5,
+   "line": "Experts suggest India must ease trade taxes and labour rules to unlock free trade agreements.",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPX3NMNnBaWFZQTG5FVGk0U2NyM1ZDU3NUZXZqNXpiWlR5aHBFdHN5X1hHU3JLNXBfdzg0MGFVNUlSU0RzZEZRT190cjNIdGNSbnVscGRoV1VSZzVHSm5Xb3RCRk5HT3RvaE05RGFEc3hlLVI1MVU3eThaU2s5cjVvcy1lWkZPT3JLWkpxc2hmNUtxT1FHZ09wT1UzbmxrTGFzVWhZRHRXSlptU0FjUmJ1dnBXU1YwMV91eFZMNS11dXJSQzNkQ1NJV2hfQzRydXFyd3lmY1dkZ2ZUZk1NVG8ySk5IbjUzZjV5c0kxX0tBMF96RmpHWkNZWjh0UUdLRVl5N3dLdktiVi1jR2lEbnNyZWdwM1NhWEQ1NHfSAZ8CQVVfeXFMTzBQSl96bGZsT3B2bUt6ZENvTHRyTDlDRzE1OEZDOEt0dFFkbE4wSERLaldhQW9MeUJOVkRmcjNfQUc1cmJaQUMzb1ZxcnpUaDEtdTFaMXJYLW1SSVJpdTNFOWI1VTFQNVAyc2dCSjIzOGQ2VThRTU1RNWJmejFnLVdpSXYyc1lBQ3QyWjlrTm0zQ281eG9EM0pvbDVYZlRYWDdZUWZvSFAxUWYzbHdONDZPdm5uMERScmJncHJLRHE5Zkg5YjVCVTdnOFJRd2NKaFpidFEwbDhfVDdHVlJ0U2V1dWMyT05uR3I3UHVSU2VacDBxeFA0XzlMdjh3dHQ5eDlXajlOQ1M5alFjN2VxeGJFd2VLcGYtTHdlNTdxUnM?oc=5",
+   "norm": "xmaximise wishes to unlock ftas india must rationalise liberalise its tariff regime reform its labour",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Xmaximise wishes: To unlock FTAs, India must rationalise & liberalise its tariff regime, reform its labour - The Economic Times",
+   "topic": "Trade and Tariffs",
+   "ts": "2026-12-24T19:45:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -11350,10 +11372,6 @@
   }
  ],
  "seen": [
-  "06a1d04f6fe51c46",
-  "acefa52a64feda75",
-  "6650016032e44c72",
-  "faccf172e70dcfcd",
   "223df603d695e618",
   "726e6ac62209b67e",
   "53c0c21d58d6c049",
@@ -15349,6 +15367,10 @@
   "1f3ee3283b733524",
   "31d295b66894c753",
   "e1e6bb7cefd2eb15",
-  "0a6eeb4f2aa424e7"
+  "0a6eeb4f2aa424e7",
+  "ec1d03b9391fb843",
+  "7cfd3899f6655645",
+  "a1b832199e650b56",
+  "35037048bc44a6b5"
  ]
 }
