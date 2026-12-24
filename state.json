@@ -149,61 +149,19 @@
    "ts": "2026-12-24T19:15:53.389858+00:00",
    "verdict": "negative",
    "why": "Global investors watch US interest rates very closely because they decide where global money flows."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVVLcFM5c0Q3RDhqV2JXNGRqT256SWVZT2lwSV9Da3AwemkxUE95WTk4Z1dSNHByZmlKakg2WVlzT18wSllBOTl6aFVZWEZPXy1jWXViT25oYWNIdUM0OVR0Y3Q4VVk5dTBYcWUzVndjcTdDUWhKMnV4b2drOXBkcG5sSFZiNUJJa3UyVjlYMkZEbVk?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "Foreign investors put 30,684 crore rupees into Indian stock markets in December.",
+   "ts": "2026-12-24T19:31:11.958802+00:00",
+   "verdict": "positive",
+   "why": "Markets care because money coming in from large foreign funds increases demand for shares and supports overall market growth. It also helps strengthen the Indian rupee against foreign currencies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7bf6c6808e947dc8",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell for the second consecutive day.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1M1elpiSkxfVWFiVUxSS3NxV1I3WjdCZEpEdE80ZEk1MGtPZVY4NmdrdDZBbm0zVHh6SFpaUGU5RjdqM3RkWVdpLUZMVGxiRDZBVmd1amdRTmtXSlRZNHVTWjY0aDJmMklOejBrYy1Xak5iNHVXdTFicVl5ejBrbGhuVDB5eUxnbFpvT3lOdG5CaVl4YTlLOE9QUk1lRnpUenRlQzgtM1VyaXlUWUhmTnpraUlEOTFKMUROZTRBUdIBxAFBVV95cUxPbXo0bWNxLXRVSUZSaTRkX3VnNjA5a1JuLVhxVGdFOG5QTkY2U1NkNF9FZk5XcktJdFQxc1NxVzFQdUtrcXJxVm5FSldDN3dTWjYySmdHWXVmVUVIbHNSQ3FxQ00ydWp0UlI2RUh2X2ltcHM4NWtyR3Buci1aaDNEOEc4SnBnMlg0d1g3TllhYUxQU0xDa2hpWmg5ZktpX3V1R2M1WDRrT0hMY0k0RXp6enNjcEw1a2lCNnhiRXlEQlV6Q3ZP?oc=5",
-   "norm": "sensex nifty extend losses for second day amid rising crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices impact market sentiment and costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Sensex, Nifty extend losses for second day amid rising crude oil prices - Telegraph India",
-   "topic": "crude oil prices",
-   "ts": "2026-12-22T11:06:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4207a121ba6d4345",
-   "impact": 7,
-   "line": "Indian stock markets fell as crude oil prices rose near $90.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2swTE10d2c0ZldueER4eTlVTGVZeVBTTHBzNjA0ZmxVNG9SdXJUampvMXRiRzFVMFVZTzBPRUFzWW14SFhKeU1UenNzR1pJNDQ4azh2cEc2NWducEp3VTBOUXlFcXJlSXhMSENDNmVPMTVsTVFnXzZkdEc0UWFrN0I0RHkzZUcwR2EteVVGcWdnZ0ZmVS0xaQ?oc=5",
-   "norm": "sensex falls 446 points nifty below 25 500 as crude oil nears 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and falling broader markets weigh on sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "IBTimes India"
-   ],
-   "title": "Sensex falls 446 points, Nifty below 25,500 as crude oil nears $90 - IBTimes India",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T11:40:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10428,6 +10386,58 @@
    "ts": "2026-12-24T16:01:51+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "999e61b32f10d861",
+   "impact": 6,
+   "line": "Foreign investors put 30,684 crore rupees into Indian stock markets in December.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVVLcFM5c0Q3RDhqV2JXNGRqT256SWVZT2lwSV9Da3AwemkxUE95WTk4Z1dSNHByZmlKakg2WVlzT18wSllBOTl6aFVZWEZPXy1jWXViT25oYWNIdUM0OVR0Y3Q4VVk5dTBYcWUzVndjcTdDUWhKMnV4b2drOXBkcG5sSFZiNUJJa3UyVjlYMkZEbVk?oc=5",
+   "norm": "fpis invest 30 684 crore in indian equities in december",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Foreign money flowing into equities often supports large cap and infrastructure companies.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "FPIs invest ₹30,684 crore in Indian equities in December - News On AIR",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-24T19:14:36+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "fa105a8c693d5cc2",
+   "impact": 3,
+   "line": "India has released detained bulk Scotch shipments even though a tax dispute remains unresolved.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVFOWVZjT2I4U0NhejB1bTJwelRFbkg3ZjlneDZLbUpkbGh1UmJUWHpUcDFKQ01nTXZEeEF3QWJtZDBDVWNEWU5ua1Y1dFZPV3U1RVprWGhfZ0lMLUY3QU5WMmhtQk9nWjRyQ1VsUWJOZ1dZekJWdnllOHh4Q2RDek1qZWNDdGY0anFPOUFmd0g0MmxJU2NJb1R1UFVTNTJCRGNGcnY2bGhtWVFBeE5wa3AyTHE5dk4zb3h5QUd0Wm5TdjjSAcgBQVVfeXFMUG4ycEtUbkhMZGt3YnJUejAwN3FWLXpUOVV5NnRnaGk3YmpCc01FUFVRWTN1ZkFTYUo4MXR4UV9FNVNRVnZFdkZSb21ZdVdLRDU3VkdHSGd2Wk5zblN3MFVJZUtldFpTRW5Od0hxdllQalFfTkdQS3F0TEJfWEFvbUpoRFA4RVlWRDRsQjV1WjlSbEx2WjRMcWF4Q2VUOEVxZUI2Vjh2RFVKVVFQLXozRU1RcFRncjI1cFdWWWZnSW9OMUN6d1UxVk8?oc=5",
+   "norm": "india releases detained bulk scotch shipments without resolving tariff dispute",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Release of detained shipments eases supply for beverage distributors.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Releases Detained Bulk Scotch Shipments Without Resolving Tariff Dispute - Vinetur",
+   "topic": "Scotch shipments release",
+   "ts": "2026-12-24T17:39:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11340,14 +11350,6 @@
   }
  ],
  "seen": [
-  "0c0f23236389c59c",
-  "7e3317241e2b4a1f",
-  "a5803b8bcb1aaf12",
-  "cac4621a8f8c3b72",
-  "47365b1d664ccd24",
-  "70ada13824b4ed8c",
-  "0bd6b94435224cb0",
-  "75eac87f92951ee7",
   "17627b1596fb33cf",
   "9e0fb4d23bf2ea75",
   "5a0ddf003ba0e753",
@@ -15339,6 +15341,14 @@
   "93137390f4716b13",
   "598fa9dc80e5b0c0",
   "c977ae69257cd844",
-  "f34a583f14fee6f1"
+  "f34a583f14fee6f1",
+  "d751ae7fa7501a5b",
+  "f882ce9b70cd0038",
+  "d84414cbcee4cb90",
+  "1a476cf8aba2de2c",
+  "68655fe962d0dd60",
+  "91208eace7ac0c6e",
+  "999e61b32f10d861",
+  "fa105a8c693d5cc2"
  ]
 }
