@@ -55,32 +55,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "7dc01b5097aec38b",
-   "impact": 5,
-   "line": "Global oil prices remained steady above $90 a barrel due to ongoing attacks on ships carrying goods.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTVFRjlaTHI4clluamo2QTNmSVgwOC1tREdPMFFBVm9oLWdON3d1TmFMeGpSVFVncnBLTXB1TkVjSXNWc3lITVFQbDFyWS1EenMwTUUySkVYZUNMdUQtREhRUmp4aGlQbVpnWGI5TGpkNGUxMGNETVZFaE1RSXN0Z21oLWFzbllrMDg2SktWVDM1UVZYNF9NVXN1NzUyeXB0V3p5RjJnZ25zeUI1WXc?oc=5",
-   "norm": "oil futures brent steadies above 90 b as shipping attacks continue",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices increase revenues or valuations for energy and oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "Oil futures: Brent steadies above $90/b as shipping attacks continue - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T07:41:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "a988460239b0c2be",
    "impact": 3,
    "line": "Kazakhstan's crude oil share in total exports dropped below half between January and October 2026.",
@@ -10343,15 +10317,30 @@
    "ts": "2026-12-24T12:10:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e80b8e3154dae081",
+   "impact": 3,
+   "line": "Gold prices went up because the US dollar weakened, while worries about US interest rate hikes remained.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "norm": "gold rises as dollar eases fed rate hike concerns linger",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - Reuters",
+   "topic": "Gold and dollar",
+   "ts": "2026-12-24T10:29:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T12:01:26.655123+00:00",
@@ -10380,6 +10369,8 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a24817ea5c897d69": 1,
+  "a4ca174161dee4b8": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11240,18 +11231,6 @@
   }
  ],
  "seen": [
-  "fbc8ad1f6cdc6464",
-  "1c956e849f45cea5",
-  "a65645f71a20ccb1",
-  "88494287e16bb81e",
-  "118cf7a20865d7fb",
-  "4aa4723da59cb27e",
-  "1a1dd7886e1008d2",
-  "8596e1a686d0b08a",
-  "23e21883c13ee9cf",
-  "dabf9ac6eabda0e7",
-  "75760706996abaff",
-  "811af2b433b294f3",
   "2a4252d67ac3bc8e",
   "b27e00cbe4653733",
   "597901e5b601f2b4",
@@ -15239,6 +15218,18 @@
   "16f7ceec5b97fd87",
   "63cf54d4b52abc93",
   "fdf1f885cb4e59eb",
-  "2162f60a3e83670e"
+  "2162f60a3e83670e",
+  "1f8e91c3cc45147b",
+  "1db704d23f793d0a",
+  "f542e1209f278007",
+  "4caf2981c69f477c",
+  "bc160f2a43ace248",
+  "50e0457d72410e8b",
+  "6a63f90463340f7a",
+  "b2d38ed6b8b3320e",
+  "86d65bea478a7db3",
+  "e80b8e3154dae081",
+  "58f6dad2b50338a0",
+  "0ddafa03691efe0b"
  ]
 }
