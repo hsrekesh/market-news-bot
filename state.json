@@ -55,32 +55,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "3a0a01aa0ae80e3b",
-   "impact": 5,
-   "line": "Crude oil prices fell slightly while remaining high due to ongoing political tensions.",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3UF9Mc0x1Qnpia3YzT0lCS3hRbEFXQVBvSHR3dF9oU0FDbG1zNnM0aGFHNEdkemVMRUlkNUZxeHZDdEl3TXpCeGhsai1ZajBzaEI2UTFhZXNReG8?oc=5",
-   "norm": "azeri light falls below 97 as brent holds above 90 amid geopolitical tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly affect oil companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "AzerNews"
-   ],
-   "title": "Azeri Light falls below $97 as Brent holds above $90 amid geopolitical tensions - AzerNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T07:03:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "7dc01b5097aec38b",
    "impact": 5,
    "line": "Global oil prices remained steady above $90 a barrel due to ongoing attacks on ships carrying goods.",
@@ -9828,7 +9802,8 @@
    "sentiment": -2,
    "sources": [
     "marketscreener.com",
-    "Investify"
+    "Investify",
+    "The Economic Times"
    ],
    "title": "INDIA RUPEE-Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - marketscreener.com",
    "topic": "Rupee weekly fall",
@@ -10342,10 +10317,41 @@
    "ts": "2026-12-24T12:41:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2162f60a3e83670e",
+   "impact": 3,
+   "line": "Retail investors are watching three oil stocks as global crude prices fluctuate.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWViTlpPUWU0NURldHFaTmhaLW9CUjctMy13Q3NiNnFET1FCQ0xzZWhEMl9QOHI0S0d2UDNPaVBmbnYyQi1QM2FadWctSXdpOHd3eEtkcjA0LU1oN0hiQ2VaU1JlM0FqZ0x3UGRsWVNCTmkzaHRjbGxxc2EyMERydmNZSHgwUHBPdEZwQnNlYw?oc=5",
+   "norm": "3 oil stocks retail investors are watching as brent prices swing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude price swings directly impact oil and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing - Yahoo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T12:10:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T12:01:26.655123+00:00",
@@ -10356,7 +10362,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2162f60a3e83670e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11235,22 +11240,6 @@
   }
  ],
  "seen": [
-  "86beb1ccaf0bc1a4",
-  "1736e3985daff928",
-  "e9b8ffe65d66af17",
-  "eadf94298a99dc83",
-  "b3e94dbc617395ef",
-  "0afd76b3ca8b4ef3",
-  "b5aec55703092590",
-  "4dca2de48ce05c91",
-  "d03068793bcdac5f",
-  "7eedfe1acc3df941",
-  "6a950102d056bf1e",
-  "719ab61626e49dfe",
-  "97009fba888faf1b",
-  "3138a6c28e0a6c2c",
-  "787ea2a48a6ba20c",
-  "05f7183eb2554ea3",
   "fbc8ad1f6cdc6464",
   "1c956e849f45cea5",
   "a65645f71a20ccb1",
@@ -15234,6 +15223,22 @@
   "b347374b6e155512",
   "9e7b329abb68963b",
   "70d575b3310eb236",
-  "f4d050230718ef2e"
+  "f4d050230718ef2e",
+  "47daef1bbe7d1ab5",
+  "e68e2fd9414b2eb6",
+  "d9d669a2999ade2b",
+  "f1e4500319e39cb8",
+  "0f9ed8df0f090b2f",
+  "7fb39364638f76f0",
+  "407e942fdfcbb167",
+  "7d9016bacf0309f3",
+  "5f8151fda0384f26",
+  "5eb93cb2f0dfb860",
+  "6f52c33cc8e40cdc",
+  "3a8c63e9a2e5f27e",
+  "16f7ceec5b97fd87",
+  "63cf54d4b52abc93",
+  "fdf1f885cb4e59eb",
+  "2162f60a3e83670e"
  ]
 }
