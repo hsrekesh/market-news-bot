@@ -59,35 +59,19 @@
    "ts": "2026-12-24T06:46:06.925910+00:00",
    "verdict": "positive",
    "why": "Markets care because massive buying by foreign investors brings in foreign currency and pushes up stock prices, reflecting strong outside confidence in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaHJwZDJQY2pYdm0wc2FSLWlnLUpFYVRzRGJwT3pyMmsxTC1HSzV4bGVyY3VXai1YOGhOVE01aEYtMWVVT3lqUW9iQkQ4Smc4RzQ3ZFE5UkIyT0tveWdCNmVfOTBKOHM4dTRQMTlQc2hXMUMtMXItVDhxbGttVER6V1VuckR6QW1MN1lUQm12V0tHWXM1Y1BfVzZQakVzYzF6SkRYbTBJZU1PM1l6bTdlb3FqbWZXcXdxc05acTBnbXBBOFRwOFpNVW9QaXpyS1REdUdfTUFNbGtpNTJJOVhfUDRERkM3VjQ1VEtHb9IB8gFBVV95cUxNamJDZXI0MVFWNVhLX2RLQTN5UVpLdmNGMS0wM2VmUldSTnAzV2d2MF9GcXJhZmFqTXM3VWFVcVRoNFB2WlFnSlJxMDZ1aFZ1RmhyM2tnUF9uR0duYW4wR1pRWWZVTFNUTkEyYWFLenlVelBUVXZ1ZDNLb3BFdVBQYTZlNzNmVjBRdzVJQTQtM1J0ZUNDdl9TcENxOFdJcG9xSHhrOVBlNWowUWtKOUJRU2EwVUtaeFRFQmY4SFhQZDFoajRnQXRZN0RESnhkZTNXUm13MHk3WXJVeUlJUnBCWmEzXzNHLUo1U0pmWjlhd1N2Zw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "The Indian rupee faces pressure to lose value due to a strong US dollar and high crude oil prices.",
+   "ts": "2026-12-24T07:15:53.130336+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee and expensive oil increase import costs for the country, which can fuel inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "9f0f6b571dc423b4",
-   "impact": 3,
-   "line": "The US dollar strengthened against the Japanese yen to reach 161.78.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qV0Z5eFNDbE5kRzNubXZDNW9BcERSVWR3UXZXSjFRbl8tdFhSMDVvVXJxUlpYemU5NXE0WVlWUURZSVg4cXU4aXVhcFNhamR2ZWdtSW1VYk8wczVhYVZkNV9Lanh4d0VJU2NHdzJNMlpWX3F6ZGc?oc=5",
-   "norm": "dollar yen rises to 161 78 supported by crude oil surge and higher u s yields market awaits u s pce",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil surge supports the sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Dollar-Yen Rises to 161.78, Supported by Crude Oil Surge and Higher U.S. Yields; Market Awaits U.S. PCE - BigGo Finance",
-   "topic": "Dollar Yen movement",
-   "ts": "2026-12-22T01:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10369,6 +10353,32 @@
    "ts": "2026-12-24T06:32:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "7d21bbe71e1b31ad",
+   "impact": 6,
+   "line": "The Indian rupee faces pressure to lose value due to a strong US dollar and high crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaHJwZDJQY2pYdm0wc2FSLWlnLUpFYVRzRGJwT3pyMmsxTC1HSzV4bGVyY3VXai1YOGhOVE01aEYtMWVVT3lqUW9iQkQ4Smc4RzQ3ZFE5UkIyT0tveWdCNmVfOTBKOHM4dTRQMTlQc2hXMUMtMXItVDhxbGttVER6V1VuckR6QW1MN1lUQm12V0tHWXM1Y1BfVzZQakVzYzF6SkRYbTBJZU1PM1l6bTdlb3FqbWZXcXdxc05acTBnbXBBOFRwOFpNVW9QaXpyS1REdUdfTUFNbGtpNTJJOVhfUDRERkM3VjQ1VEtHb9IB8gFBVV95cUxNamJDZXI0MVFWNVhLX2RLQTN5UVpLdmNGMS0wM2VmUldSTnAzV2d2MF9GcXJhZmFqTXM3VWFVcVRoNFB2WlFnSlJxMDZ1aFZ1RmhyM2tnUF9uR0duYW4wR1pRWWZVTFNUTkEyYWFLenlVelBUVXZ1ZDNLb3BFdVBQYTZlNzNmVjBRdzVJQTQtM1J0ZUNDdl9TcENxOFdJcG9xSHhrOVBlNWowUWtKOUJRU2EwVUtaeFRFQmY4SFhQZDFoajRnQXRZN0RESnhkZTNXUm13MHk3WXJVeUlJUnBCWmEzXzNHLUo1U0pmWjlhd1N2Zw?oc=5",
+   "norm": "rupee likely to face depreciation pressure as strong dollar crude oil above 90 weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil staying above $90 increases costs for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "Rupee likely to face depreciation pressure as strong dollar, crude oil above $90 weigh - Business Today",
+   "topic": "Rupee depreciation pressure",
+   "ts": "2026-12-24T07:06:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11234,13 +11244,6 @@
   }
  ],
  "seen": [
-  "3a4eef1e456a77d4",
-  "3dd30a6b011e2e91",
-  "9c3976d7a1ca4410",
-  "2254f2708ef48c31",
-  "739c6bbfc90741ae",
-  "eb7af4bc9aa171ca",
-  "644de48f0e42f01b",
   "af0ff8970286155e",
   "7e7bb64a6772f9e7",
   "f14852a9d2970dde",
@@ -15233,6 +15236,13 @@
   "1554ac97d150256d",
   "ca8fd0942a7b1219",
   "ebe1de92cbaed79c",
-  "98184a9011e5bfe6"
+  "98184a9011e5bfe6",
+  "bbd02336c740d8a8",
+  "a78cf30900e43176",
+  "5b79cdaf27128588",
+  "5577f4df06df3c7f",
+  "f5a51222ad2b6e73",
+  "0680ea1199b44bd9",
+  "7d21bbe71e1b31ad"
  ]
 }
