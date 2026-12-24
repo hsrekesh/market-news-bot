@@ -29,35 +29,19 @@
    "ts": "2026-12-24T03:15:54.193453+00:00",
    "verdict": "positive",
    "why": "India imports a vast majority of its crude oil, so lower global oil prices help reduce the import bill and ease inflationary pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzRQX2NzV1JCUkpSbk5ocFFNS1FQMllGd1hSWFIxTmx5eXZkSEdSM0dNRFBCbXRFY3pwdVZoam5XakFpZUV1cWxWazY5TTJIMDNQR1RIeFlqcUc3OHBvM2hkTzhDTVNSUzdIb1g3VG8yQW9VMUNTQlVTWndRYUhsY1hYMm5FbUNMMm4xMlVZOHg2N0J1aUJheU5mOUJJZXJpMV9GaU9fRll6V3dBTlQwWUdEZFZ4TFQ5dlJqVU42SGw3SE0ySl9Odll6b3bSAdIBQVVfeXFMUEFkNVJhQUhGSkF5dU0zd3R3NFk1SE9rM19TbjlGcWE4aGRKMHdmOTBLQXcxS0tRbC1memxWVTRqLTBiSWgtSWNneVJQYU9vNVZxeENNOVAxNzI5QnhjRUhjc25XZ3lvOWlJRV9NRTVKNFA5TlJPSE0yYWpkUEhOXzhVZm9sREkwaHpqSWpldG0xUWpHUms4Vk9sLWVaT3lwRXoxUFlYanFRbWtVNkdrS1JBcHRXOTJxX1NGajc1dTBwdS1IVmI2ckE1SWNoT3ZPa0h3?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Donald Trump stated that the US Federal Reserve, due to rate hikes, is a bigger problem than China.",
+   "ts": "2026-12-24T03:45:50.728044+00:00",
+   "verdict": "mixed",
+   "why": "Global investors watch US interest rate policies closely because they dictate where large amounts of money flow across the world, including India. Comments from major political figures regarding central banks can create sudden shifts in market mood."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8f1c761dc85b869f",
-   "impact": 3,
-   "line": "Crude oil prices have fallen, affecting oil-related financial products.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BmT3hER2thWFRQTFNLdmh1b3FiY1VERTdXcGozZ2d4VUFSb0VvZng4MGVVVWdFRWt3Zkpxbk82ODAyX2llVmJDVXM0dnZta0RQNEJ2R3hrLVR0cWFjMmhVWDhRTHRPWGYtbGU3aFZCRzhlTzZoZDJhVmhtdzhUam83eTllbHBR?oc=5",
-   "norm": "update on the sco etf as crude oil falls nysearca sco",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices affect energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Seeking Alpha"
-   ],
-   "title": "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO) - Seeking Alpha",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T18:18:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9016,7 +9000,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Coinpaper"
+    "Coinpaper",
+    "CryptoRank"
    ],
    "title": "Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027? - Coinpaper",
    "topic": "Crude oil supply",
@@ -10355,6 +10340,26 @@
    "ts": "2026-12-24T00:22:14+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a1a1321eed99f93e",
+   "impact": 5,
+   "line": "Donald Trump stated that the US Federal Reserve, due to rate hikes, is a bigger problem than China.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzRQX2NzV1JCUkpSbk5ocFFNS1FQMllGd1hSWFIxTmx5eXZkSEdSM0dNRFBCbXRFY3pwdVZoam5XakFpZUV1cWxWazY5TTJIMDNQR1RIeFlqcUc3OHBvM2hkTzhDTVNSUzdIb1g3VG8yQW9VMUNTQlVTWndRYUhsY1hYMm5FbUNMMm4xMlVZOHg2N0J1aUJheU5mOUJJZXJpMV9GaU9fRll6V3dBTlQwWUdEZFZ4TFQ5dlJqVU42SGw3SE0ySl9Odll6b3bSAdIBQVVfeXFMUEFkNVJhQUhGSkF5dU0zd3R3NFk1SE9rM19TbjlGcWE4aGRKMHdmOTBLQXcxS0tRbC1memxWVTRqLTBiSWgtSWNneVJQYU9vNVZxeENNOVAxNzI5QnhjRUhjc25XZ3lvOWlJRV9NRTVKNFA5TlJPSE0yYWpkUEhOXzhVZm9sREkwaHpqSWpldG0xUWpHUms4Vk9sLWVaT3lwRXoxUFlYanFRbWtVNkdrS1JBcHRXOTJxX1NGajc1dTBwdS1IVmI2ckE1SWNoT3ZPa0h3?oc=5",
+   "norm": "biggest problem isn t china it s the fed says trump over rate hikes",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes - Business Standard",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-24T02:03:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11208,16 +11213,6 @@
   }
  ],
  "seen": [
-  "74bcef8d4d3b72e2",
-  "5ead19fb55bf1713",
-  "4bea861e8417f8c9",
-  "9eae78cff76fba04",
-  "8c7c61bdb95aced9",
-  "ea6c974ba3de9d23",
-  "7690f2fdd570c782",
-  "125fbb14517675c5",
-  "4ecceae401332566",
-  "3ed1d17ca38c0514",
   "3f440039d89cdef7",
   "8a98fe0ff6f561ba",
   "b61eba37636be2a6",
@@ -15207,6 +15202,16 @@
   "7bf39e8d80be9b91",
   "ca9a108e22477863",
   "03b443571ceb5b47",
-  "3f730d59c5378dda"
+  "3f730d59c5378dda",
+  "91e8679d9e70b48b",
+  "f48cb0997824237e",
+  "26123ab33fe9e67e",
+  "e5fbd92603822cee",
+  "5676e2c77db0c22b",
+  "60986094b932f231",
+  "2ce1bdae854f7083",
+  "6e737f1ae3cc162e",
+  "de339e0973c45164",
+  "a1a1321eed99f93e"
  ]
 }
