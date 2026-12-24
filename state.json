@@ -99,113 +99,39 @@
    "ts": "2026-12-24T04:45:50.441530+00:00",
    "verdict": "negative",
    "why": "Markets care because actions by the US central bank dictate where global money flows. Higher rates abroad usually mean foreign investors pull money out of Indian stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Global oil prices dropped after Trump eased worries about Iran.",
+   "ts": "2026-12-24T05:01:38.701819+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce import costs and inflation risks for energy-dependent economies like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcXBvaEduaW81OWFlTk0wUlZwUG05aDlRQXU3S0Jlc05nMkFldXg5T0Vpb0VlcEJ0d19xczR0eG1sSnlKMHlaZ2M1a2tmc3FmQjM5Rm1JbjVhbk42elk0eHdBS2pZN3hjT3QzUy1nMzdoTFNnTFlxRnZJUEY3UkhxajVYOHBIamxLa1VNYUJPY2NLaGI2czlXbFNRbWhTeERwNGF4dlRqQkRlZ2N6cnZkQnlKampxSm5OaWJBVF9pWnNxaEJzdjRnNmEtX0NJLVk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Gold prices rose and crude oil prices dropped after Trump delayed military action against Iran.",
+   "ts": "2026-12-24T05:01:38.701819+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in crude oil prices affect energy costs and inflation, while gold movements show how worried investors are about global events."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQm5qNUlfQmlMS3NVeDhUa0RXOF96eHRPa05XU1VxYVh1UUhHYlpEUGkxd1hYNlBKR3dfb2Qwdm96MjRpVkFYSWJUa0E1cWZUMktBUU5SckpucXZMWk9ENjVEOHU4OXdhN0t3VXNESXJTN29qR1lHVDdkVUJFZ3ZfbnhqeFoyU2g5anh5XzJleFh6V1J4ZF9ZcnJEUkVqN0J3SGExLUhnMUprYWdaXzhRR1Q0UXByd2ZCVTRiaGxBeWhWNURyM01yc21UTHdBTWs?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices fell after Trump ruled out immediate US military action against Iran.",
+   "ts": "2026-12-24T05:01:38.701819+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its crude oil, so lower prices ease pressure on the country's import bill and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ba5d91bb38dc1e07",
-   "impact": 5,
-   "line": "Crude oil prices settled higher at $81.67 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzlyUENfZmQxNFVuR2Z5QVBrMWdPYmhVeGdiR25HckdTWEpudUNUS2xsREUxako4T01ZOE9rQS0zTWFqVU54aUdrRHpnN1Y1MExDdTV4SEdnN1MzWVVNTmFjbWpXR2xhVWNhMW5GcnZCYkY5eHpwWUp1RVU2MUdWUmpIdUdHaDhrNWJOYWVxSVNIMlpnNG0tTlhaXy1Wd1pHV2hvNkktVGI1T1NLRnlweWxR?oc=5",
-   "norm": "crude oil settles higher at 81 67 buyers maintain the technical advantage",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage. - investingLive",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-21T20:24:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "68c1e5b711708c16",
-   "impact": 3,
-   "line": "Trading in ICE Brent crude oil options reached a record 95.8 million contracts in the year 2026.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1AycTZpakxqb3BUQW5FbmNveXpVWnZnZXVsYzRzRjY2REZHd0lHMXdzZkNvb053OC1jTHV6enVhRGF5azJJdm9fLUh1cVlVbVpvUWRnU3IwbjZFLWw5cmJ4MjN6U1hsNVVHamQzdGk5YnVpTHBQU1hoQkhCNl85M2x6UkEtSnJlbGJLdHdaZTRESl96eFlIaUZRckszZVJPX1FZRFplS2ZVNzZaWC1BT05n?oc=5",
-   "norm": "ice brent options hit record 95 8m contracts in 2026 by investing com",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher trading volume in oil options reflects increased activity in managing crude price risks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "ICE Brent options hit record 95.8M contracts in 2026 By Investing.com - Investing.com India",
-   "topic": "Crude oil options",
-   "ts": "2026-12-21T15:49:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2b5d6dd8e37bca96",
-   "impact": 3,
-   "line": "Gold prices dropped as traders waited for US inflation data and thought about future interest rate cuts.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZllFR0dYZmNSMDVENlhoeGl3VHFmVGZYc0RoQzVHckdNZ0xmMzZzSkZITWRMVU1yN3NCM1ZzZXlYTHRqNV9FV01sams0LVBDZ0w5d1d6VlN0RWdfMmNGTzZoR0ZBSEd1cmtsci1qTlNjV2VfQjc0SGI0N2M5c01PYTZsV1ZQYkhDZlR4VTF3aTRFb1Zfb2tNYmxROEFKdWdGZmZZQ2xuUF90Zjhmam81ZVo2TmdqazdhVlk1MFI2SmwySE1ZUENTc3FSd3ZPMzdUd1BCSUZSMllib2g10gHiAUFVX3lxTE9aVEtLUlVHV0p3cC1CbDVjVDI5bzFiVWdxOFVSaE54cnFna2N5RF9FX3dFcTVvbE1iZ081Znl3ZTVEYkxhX2NiOC1YLWlGSHdUazJMOTdDc0h6VDFFWXF3dUlMYW1jTl9mclJHR0JEVUM3djVBaVZXQ0V6a3ZVNm0xX1pkOTRyTHBjVU5MeHlrVlk0eUpxTmdJazd1UE9GLXZraDZQQnF4MGFVc180LS1NbVJsMl9KaFpSeldjdVlFczd5RlNrNWdXN19QQllmWmZzenA1QVk3ZGQ1R252NXNjckE?oc=5",
-   "norm": "gold falls ahead of us inflation data as traders assess fed s 2027 rate outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global gold prices have dropped.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Gold falls ahead of US inflation data as traders assess Fed's 2027 rate outlook - Moneycontrol.com",
-   "topic": "Gold price movement",
-   "ts": "2026-12-21T19:39:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "b000a712a8e6177f",
-   "impact": 4,
-   "line": "The US Federal Reserve has frozen capital requirements for major banks through 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel95azlYQktsV3JzNjZWSHl0ZzhiNTZjUkJHTFNpVmRiNXc2dVR3eVJmUjBGVEkwRVhidE8tM0Q4aGxjTTZmNXQ2bzlCTFFxVHliYzkyd1UwSk9JcjlPTnllZlRRNVM2Um51QXg1UklpSDZ1emxUUEhxVHg5ZVFwRkRXVmx4SjdGUllORUpCekNMc2FTRDJOMFVkRzVNVEtUWGxRNTJlR3A5ZlVIeUZmWnh5bw?oc=5",
-   "norm": "federal reserve freezes capital requirements for major banks through 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Relief from stricter savings rules can help large financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FF News"
-   ],
-   "title": "Federal Reserve Freezes Capital Requirements for Major Banks Through 2027 - FF News",
-   "topic": "US bank capital",
-   "ts": "2026-12-21T22:08:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10382,7 +10308,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "DT Next"
+    "DT Next",
+    "The New Indian Express"
    ],
    "title": "Markets decline in early trade amid rate hike fears by US Fed - DT Next",
    "topic": "US Fed rate fears",
@@ -10415,6 +10342,115 @@
    "ts": "2026-12-24T04:29:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "921821219b6e6ec8",
+   "impact": 5,
+   "line": "Global oil prices dropped after Trump eased worries about Iran.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5",
+   "norm": "oil price forecast wti and brent slide as trump eases iran fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T04:54:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "831af17d055192aa",
+   "impact": 3,
+   "line": "Silver prices rose due to short covering while global crude oil prices fell sharply.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFNHS09aYTZjZ3R3TW9Na3hzRF9LWWxUZ0V5MU04RmRKQ2hXeWFwcld6bnVuQWhrVzlIVnYwbUppVHkxQkZOdFdtZVVvWXhPamRkd3ZETWNvNjI0UW5jUndTcEhHTWxUdk1uTjJiTy1BbUIwUWliR1dwVWVMV29WVk9tRGVydkp6Q3hJY1VZcFNGR0R1ejFJQU5jNk5pQTNwOGpRNmFRMmZsS25aY1Brc1V2cFV1a3RLUDRNU2RhRUZhLWQtd25jSU9remtBZw?oc=5",
+   "norm": "silver gains on short covering amid a sharp decline in global crude oil prices by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Silver prices gained due to market covering.",
+     "sector": "Metals"
+    },
+    {
+     "direction": "down",
+     "reason": "Global crude oil prices declined sharply.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Silver Gains on Short Covering Amid a Sharp Decline in Global Crude Oil Prices By Kedia Advisory - Investing.com India",
+   "topic": "Silver and Crude",
+   "ts": "2026-12-24T04:57:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "73d10ffb18edefee",
+   "impact": 5,
+   "line": "Gold prices rose and crude oil prices dropped after Trump delayed military action against Iran.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcXBvaEduaW81OWFlTk0wUlZwUG05aDlRQXU3S0Jlc05nMkFldXg5T0Vpb0VlcEJ0d19xczR0eG1sSnlKMHlaZ2M1a2tmc3FmQjM5Rm1JbjVhbk42elk0eHdBS2pZN3hjT3QzUy1nMzdoTFNnTFlxRnZJUEY3UkhxajVYOHBIamxLa1VNYUJPY2NLaGI2czlXbFNRbWhTeERwNGF4dlRqQkRlZ2N6cnZkQnlKampxSm5OaWJBVF9pWnNxaEJzdjRnNmEtX0NJLVk?oc=5",
+   "norm": "gold gains as crude oil plunges after trump defers military action against iran by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices plunged after tensions eased.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Gold Gains as Crude Oil Plunges After Trump Defers Military Action Against Iran By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T04:58:41+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "35800a939eac87c6",
+   "impact": 5,
+   "line": "Crude oil prices fell after Trump ruled out immediate US military action against Iran.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQm5qNUlfQmlMS3NVeDhUa0RXOF96eHRPa05XU1VxYVh1UUhHYlpEUGkxd1hYNlBKR3dfb2Qwdm96MjRpVkFYSWJUa0E1cWZUMktBUU5SckpucXZMWk9ENjVEOHU4OXdhN0t3VXNESXJTN29qR1lHVDdkVUJFZ3ZfbnhqeFoyU2g5anh5XzJleFh6V1J4ZF9ZcnJEUkVqN0J3SGExLUhnMUprYWdaXzhRR1Q0UXByd2ZCVTRiaGxBeWhWNURyM01yc21UTHdBTWs?oc=5",
+   "norm": "crude oil falls as trump rules out any imminent us military action against iran by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices fell, reducing values for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Falls as Trump Rules Out Any Imminent US Military Action Against Iran By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T04:57:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10422,7 +10458,7 @@
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T02:31:13.673042+00:00",
- "last_risk_check": "2026-12-24T04:01:25.367478+00:00",
+ "last_risk_check": "2026-12-24T05:01:38.701819+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11269,36 +11305,13 @@
   {
    "score": 41,
    "ts": "2026-12-24T04:01:25.367478+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-24T05:01:38.701819+00:00"
   }
  ],
  "seen": [
-  "fc03ae6e422abb39",
-  "85e9ef9e6b36e164",
-  "816b808f23c98f06",
-  "02921a9057da2b8c",
-  "7ae1cc62ee870519",
-  "5500da7b4a1208e0",
-  "1d97fef6148ccd9e",
-  "b15c0eac8af2ce90",
-  "83e90eb64c8a4e8d",
-  "a54dd8cf390711fe",
-  "6b6f9e83c0def96a",
-  "72b0c2571904694f",
-  "910ba3a32cd84ddd",
-  "799e95a32de8a8d2",
-  "0eccf647d14dfc7f",
-  "3be2fb78f59be808",
-  "b36daeaea91621b3",
-  "98dfd9b1bd257865",
-  "a81fbcd1ca34c567",
-  "e98b1d652780e1da",
-  "63ff889f07eac495",
-  "a9857365f6aeffde",
-  "46b699dbeb770c11",
-  "6ce6786d70ed703b",
-  "6015fda69113f0e9",
-  "936e150b3502b66f",
-  "12b724b8d2ce8afa",
   "618958d0bc8f1c70",
   "b9f03af4c50bcca7",
   "7dbf2888e63121c2",
@@ -15271,6 +15284,33 @@
   "e79b2b24f3186c78",
   "c1499742f0e42397",
   "d56f93e0bc77bb4f",
-  "2f99fe37d4f2f018"
+  "2f99fe37d4f2f018",
+  "0edab4345a311363",
+  "324bd3262307f6a3",
+  "7edd6ef1548b01d9",
+  "17e82c68794ca8c3",
+  "7fc8cb9d3efe8d54",
+  "387d53fd98dd9b02",
+  "fe99cd958c33b5b7",
+  "0387f9d7d2792b2e",
+  "594313be7fb5439b",
+  "3c07d0b668d96966",
+  "51d0db7e51ea9616",
+  "68cef1fbfdd4bf5a",
+  "9276cc53f0ce474a",
+  "593d0318d0c1b7d9",
+  "739717d2b2f73e3a",
+  "2f9ffab873a7f298",
+  "99c42db100817cb8",
+  "da3d126c60b6d8ef",
+  "65ad138efbdf55f4",
+  "93d54f697f04e923",
+  "1378302f72865f9c",
+  "921821219b6e6ec8",
+  "831af17d055192aa",
+  "73d10ffb18edefee",
+  "d2c136f289564736",
+  "35800a939eac87c6",
+  "3326306c4c6596a1"
  ]
 }
