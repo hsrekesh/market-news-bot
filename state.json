@@ -99,29 +99,19 @@
    "ts": "2026-12-24T17:01:24.922493+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade taxes can increase profits for companies that export goods to the United States."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWG9Bb0R4WW12UWtYQ2RQdkZqU2U3b2pmanRjVmtqUnNtclhSNlF5eVZVb21DLVRnckEzZnFOR0t5NVJXcU12dm9yRHFmeHRxTlVpanVPWXVoRW1LYjljZ2NrbDBBVFltS0k0OXRqbW5PbUZBOU5OQTQ3cUxoUkd0QkhUSk1lYXJFci1rUkdTSTZDbFR4QjZPT0NNNF8yemhyd3lUeHJ2TQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "The Sensex dropped sharply by 786 points due to worries about interest rates.",
+   "ts": "2026-12-24T17:31:14.059244+00:00",
+   "verdict": "negative",
+   "why": "Markets care because worries about interest rates can make borrowing expensive for companies and trigger heavy selling by investors."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "63e319c4b0396fb5",
-   "impact": 4,
-   "line": "State governments raised over 35,600 crore rupees by selling securities through an RBI auction.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
-   "norm": "result of yield price based auction of state government securities",
-   "official": true,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "topic": "State Government Securities Auction",
-   "ts": "2026-12-22T10:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10196,7 +10186,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Dollar Falls on Stock Strength and Crude Oil Weakness - Barchart.com",
    "topic": "Dollar and oil movement",
@@ -10395,31 +10386,36 @@
    "ts": "2026-12-24T15:38:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6091aa8e13f02b28",
+   "impact": 7,
+   "line": "The Sensex dropped sharply by 786 points due to worries about interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWG9Bb0R4WW12UWtYQ2RQdkZqU2U3b2pmanRjVmtqUnNtclhSNlF5eVZVb21DLVRnckEzZnFOR0t5NVJXcU12dm9yRHFmeHRxTlVpanVPWXVoRW1LYjljZ2NrbDBBVFltS0k0OXRqbW5PbUZBOU5OQTQ3cUxoUkd0QkhUSk1lYXJFci1rUkdTSTZDbFR4QjZPT0NNNF8yemhyd3lUeHJ2TQ?oc=5",
+   "norm": "sensex plunges 786 points as interest rate concerns weigh on indian markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Interest rate concerns typically pressure banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex Plunges 786 Points as Interest Rate Concerns Weigh on Indian Markets - INDIA New England News",
+   "topic": "Sensex market drop",
+   "ts": "2026-12-24T16:34:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -10438,7 +10434,6 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "6091aa8e13f02b28": 2,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6fc88b75c2f58060": 1,
@@ -11325,14 +11320,6 @@
   }
  ],
  "seen": [
-  "9ebc467dc393815b",
-  "d57892f089716b13",
-  "8a8b291cf89dc315",
-  "8aaafaa8853e136e",
-  "590be1c60dcd7002",
-  "97fe89a672935f7b",
-  "88115911afbed093",
-  "069c9b58233b355d",
   "dd30e56b7965285c",
   "3aa9f192ea18b552",
   "b1694473f0f8e8eb",
@@ -15324,6 +15311,14 @@
   "616c8e0f1fae853f",
   "3c11e5c1b577bf83",
   "ca90c624c32f37f4",
-  "058aa9db57367f94"
+  "058aa9db57367f94",
+  "e5a01d5b215f046c",
+  "ae1f06d83993a6b3",
+  "514672562dfe53ba",
+  "0bc8cb5e4ef521fa",
+  "efee89a78a8f048a",
+  "6091aa8e13f02b28",
+  "b8b5f5970b215c42",
+  "dcd6c9d5fc7f27a5"
  ]
 }
