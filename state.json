@@ -129,88 +129,29 @@
    "ts": "2026-12-24T11:01:29.194059+00:00",
    "verdict": "negative",
    "why": "Investors worry when prominent auto sector companies drop sharply and global financial conditions tighten, as it affects overall stock market health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Scottish Financial News)",
+   "title": "US inflation data suggests the possibility of an interest rate hike in January.",
+   "ts": "2026-12-24T11:31:11.764313+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in US interest rates influence global money movement, affecting foreign investments in India and the strength of the Rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JQnhkNFozZlRZWG8tMHh1UE56RGs1Mm1MSkRQei1DcWFycExGUExYY01GZDFFRkJMUEo3Q1B0aTg5QVFET280TC10Z0xqWnpjVTJpcHEtbmlZWWJPSnVMMzNCcVJnZGxJSkhyU3VBMF9ScUNCR29ldkFiV19LUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Power Peak Digest)",
+   "title": "SECI discovered a tariff of Rs 6.12 per kWh in its latest FDRE auction.",
+   "ts": "2026-12-24T11:31:11.764313+00:00",
+   "verdict": "positive",
+   "why": "Markets care because renewable energy pricing sets long-term cost trends for power generation and corporate power purchase agreements in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "94efe0b4739a82ea",
-   "impact": 5,
-   "line": "US oil reserves hit a record low while Brent crude watches support levels.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORktFOTZMYmp1THRIT0FNeE9UVmhkNnVFN045c3kwb2tIMDdXSXEwYW1rRTlERWZIRlJJMjNXU1MwSXFpUUpTRkNZc3RtcE1Lb05QQ3NoamFTZ1gxcWtFajZWYmhiUEVJOTJjS1l0OUx4U1ZzVl9jNkZiNktHMkhsZVVkcWNyblVzZjRYU3l2T0JUUU9hV3p3aE5hbDBMRG1tWjg4M2tCLU41UTBaVkExRm1iLVZBc0RvNTlQMl9nWWdFV1ZqVF9HQV8tOA?oc=5",
-   "norm": "natural gas and oil forecast us oil reserve hits record low can brent hold 89 28",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global crude oil prices directly impact oil exploration and refining companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas and Oil Forecast: US Oil Reserve Hits Record Low, Can Brent Hold $89.28? - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T06:27:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "06f2a91576f948d6",
-   "impact": 5,
-   "line": "Analysts are warning about potential trend reversals in WTI crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFhvUGQwbzE2RlJrMHNUUWVQT2dZRXFjNDBpeGNZbDdYTXVsVEN6T244SUR6VVRIM0ZTS3lmSzV5dkRKOG9kcTVQMVJqaEZYSXU1VnROTllZSnFpMEpxWng5NndLSnJVM1JrOW5jZHNqaUZwS0tGSFhDMVZYWmI5WTg2a3NtUXhQZ3N1b2JHMXNDc19UclQ3eTBIUW40YUV1ZjNv?oc=5",
-   "norm": "wti crude oil forecast 21 12 reversal risks loom",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price shifts directly affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Daily Forex",
-    "Mena FN"
-   ],
-   "title": "WTI Crude Oil Forecast – 21/12: Reversal Risks Loom - Daily Forex",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T06:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5c0af342d4abd070",
-   "impact": 3,
-   "line": "Global oil prices remained steady as supply worries were balanced by higher exports from Saudi Arabia.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40Rm5XWDNSbV9ncnhsSWU2VldFaGRqaWR6NTdxb0R0NHgzRmNnQXkwYjVsemNaMkNqRmxjVmlGTl9YMlRzZ2dGcEpCY2Z3ajdNcGx0OVdFb3Y3WWJHS3FPQUhVRGpPcUNJR1BOMEEtTkt1RGgwNkE?oc=5",
-   "norm": "oil prices trade in narrow range as strait of hormuz supply concerns vie with rising saudi exports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Supply concerns and higher exports balance each other out.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Oil Prices Trade in Narrow Range as Strait of Hormuz Supply Concerns Vie With Rising Saudi Exports - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T02:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10433,6 +10374,84 @@
    "ts": "2026-12-24T10:41:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "046114635f37568d",
+   "impact": 5,
+   "line": "US inflation data suggests the possibility of an interest rate hike in January.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
+   "norm": "us inflation data raises prospect of january interest rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US rate changes can influence global technology spending and currency values.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Scottish Financial News"
+   ],
+   "title": "US inflation data raises prospect of January interest rate hike - Scottish Financial News",
+   "topic": "US interest rates",
+   "ts": "2026-12-24T11:19:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f20f83713836f7b8",
+   "impact": 4,
+   "line": "Global oil prices slipped as concerns over war risks eased despite a fresh attack on a tanker.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjB2WWlHQUJLUFBKLUpYT0tFSDhudGI5ZFQ5YWV5S1htVzlTQUdBM2VISWpwMzRURVlfUGlhMmUyalNSNzZNaFlaQjF3enlYNFVQOHZ3RUlndnd3TmlKUm1jdldOUEVmeTNJSHBkdko1ZUh3RDFjaHBEMXNrdmNud3lCaGk1THdja1JOWkx0N1VmS1NQLVl0QUsyU0J5MW1GclJiRDNodXhwWWtJbXhpV2ZCOUdHVWN5QlJHNkt3dmxHc0ZFNmc?oc=5",
+   "norm": "oil news wti and brent slip as war premium eases despite fresh tanker attack",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices reduce revenue for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil News: WTI and Brent Slip as War Premium Eases Despite Fresh Tanker Attack - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T11:08:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "df4aba344c090b6f",
+   "impact": 5,
+   "line": "SECI discovered a tariff of Rs 6.12 per kWh in its latest FDRE auction.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JQnhkNFozZlRZWG8tMHh1UE56RGs1Mm1MSkRQei1DcWFycExGUExYY01GZDFFRkJMUEo3Q1B0aTg5QVFET280TC10Z0xqWnpjVTJpcHEtbmlZWWJPSnVMMzNCcVJnZGxJSkhyU3VBMF9ScUNCR29ldkFiV19LUQ?oc=5",
+   "norm": "seci s fdre auction discovers rs 6 12 per kwh tariff",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Auction discovery sets pricing benchmarks for clean energy providers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Power Peak Digest"
+   ],
+   "title": "SECI’s FDRE auction discovers Rs 6.12 per kWh tariff - Power Peak Digest",
+   "topic": "Renewable Energy Auction",
+   "ts": "2026-12-24T09:48:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10471,10 +10490,8 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "df4aba344c090b6f": 2,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
-  "f20f83713836f7b8": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11323,26 +11340,6 @@
   }
  ],
  "seen": [
-  "7eaff5c9d1a15eca",
-  "f9110a4b53cda0e8",
-  "b5a49e15aaaf338c",
-  "7f5a7a6e5248fff7",
-  "4a29109156bcb6fa",
-  "2c355955bbcdeff0",
-  "5d1350cefa797232",
-  "fd215ad708d3063f",
-  "0c20738830f6baac",
-  "94ca85347acf71ec",
-  "eb8baa78d04594c2",
-  "5fe8a46156a5d6f6",
-  "6424c44e33fcf1bf",
-  "cc7614300a272076",
-  "d068347e4102842a",
-  "cf9472f485802995",
-  "d7b70e06ba447abf",
-  "889c1b25a4994177",
-  "90b224e60431c413",
-  "03a4b3062996e846",
   "3f11d89b96cdbf70",
   "53aea3af1c827753",
   "48b0e554d5208b28",
@@ -15322,6 +15319,26 @@
   "22462f11c18174eb",
   "045dd9adf8ea7d4c",
   "815f401357218c22",
-  "1c24bbb8da4a440c"
+  "1c24bbb8da4a440c",
+  "92d4078cd9e40abd",
+  "7bbe4331758f455c",
+  "843c30be590b968e",
+  "6bf9b86a1af625fa",
+  "045ced559a93c464",
+  "af709ed424aa3c81",
+  "8510f051a20a1037",
+  "abf9f0fc086bc765",
+  "b2dfd1b505085fb8",
+  "5e39853e95c59a7b",
+  "eb46fca74b5502cf",
+  "cf9a576a832c9a8c",
+  "bb0c321849901320",
+  "a22db9c6ebd6022f",
+  "046114635f37568d",
+  "f20f83713836f7b8",
+  "4857f7bdee85e7aa",
+  "eb5b261a4f1e33da",
+  "9fffbbbbdb9cc20f",
+  "df4aba344c090b6f"
  ]
 }
