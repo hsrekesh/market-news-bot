@@ -364,32 +364,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "73f761f1443a6bfa",
-   "impact": 5,
-   "line": "Trump used tariffs to pull India away from Russian oil through a US-India interim trade deal.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3FMb1VxUS1lNERHd1pCT2JfVzFmd0piN0pZZ2l0WFVsMVN4SUFueVhrX2VJbXZ0SVRkdjJKWUhrZGRPMXJIUERBN2pEX0pDaFl0emNxNzc0VzZwVHJwM3ZQMTVnUGhwbWczNGlGNnRCdlVTcGtKellXUEZJMmprWXNWNHR3dktFbGpMTVlTVm55eW9DUVhCM3l1b1JMdEZQSHJvaFVmWkxud2pzdUMxWF84LTBpV28z?oc=5",
-   "norm": "how trump used tariffs to pull india away from russian oil us india interim trade deal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifting away from Russian oil affects oil procurement strategies and costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Friday Times"
-   ],
-   "title": "How Trump Used Tariffs to Pull India Away from Russian Oil | US–India Interim Trade Deal - The Friday Times",
-   "topic": "US India trade deal",
-   "ts": "2026-12-21T14:03:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "2fe31561bec8189a",
    "impact": 5,
@@ -10689,7 +10663,8 @@
    "sectors": [],
    "sentiment": -1,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "NST Online"
    ],
    "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
    "topic": "US interest rates",
@@ -10725,6 +10700,26 @@
    "title": "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market] - Shanghai Metals Market",
    "topic": "Global Commodity Prices",
    "ts": "2026-12-24T00:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "cfebba79f26a1dbb",
+   "impact": 4,
+   "line": "Gold prices fell because traders believe the United States will increase interest rates further.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2drdVRTc0hwcU93S1gyMW9CejRzajBvOEEtamRnMWJQMzV6MGdXc1BTNXJCdEY4NlhTekhSOGllalhtZWNlUnJYdVdoMW12MU9QOWkxaUV5QXB3S0MwdXhuRGhrUUFEWGhhc3g4TWZNTmo1RU5yemlZYmtJejFZOG9FcTBfQQ?oc=5",
+   "norm": "gold slips as traders expect further us rate hikes",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Finimize"
+   ],
+   "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
+   "topic": "Gold price movement",
+   "ts": "2026-12-24T00:47:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -11569,9 +11564,6 @@
   }
  ],
  "seen": [
-  "1e657b825c0fa26e",
-  "230fbfe5f12b82a4",
-  "1bf8e3eabe66e111",
   "ff1dfd38bc8f91cf",
   "6981bee194b941d5",
   "2e0e70a7d183cd8c",
@@ -15568,6 +15560,9 @@
   "dcec26abb8a4eaa4",
   "ac3e4815446ebc9f",
   "a0edd1f379d40717",
-  "70635afa9b349f82"
+  "70635afa9b349f82",
+  "8b0fb2b822bae9c8",
+  "db8ad26f9efef2e8",
+  "cfebba79f26a1dbb"
  ]
 }
