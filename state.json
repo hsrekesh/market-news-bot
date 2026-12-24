@@ -64,58 +64,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "d173dc9c94b1bc91",
-   "impact": 5,
-   "line": "Public sector bank shares dropped because a bill to raise foreign investment limits faced political opposition.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzR0X3JjcmFVNThrYkRBWWRBa2F5d2w0UXRmbmEyWGl5dXlfRngzdGhIWmFzQmNwUUx6aE5CYzF2dWJTSkZ0ZllZVXFhaUFhUVdiaGJRUXVYYkhFdWZNU2V0VnUyN3hmTjNPWkNyR1JkT0tPZTZZUXhZTkJuUlpheDZiZjFjel9PQ25aRHZkZE8xSF93c0kxcXVtaXFUc3lod19pOEVKU0ZQcGVOUjBPWTNfTlIxa3NSdkpHZUkxc0JleFNINkdWdThn0gHKAUFVX3lxTE9fNHRfcmNyYVU1OGtiREFZZEFrYXl3bDRRdGZuYTJYaXl1eV9GeDN0aEhaYXNCY3BRTHpoTkJjMXZ1YlNKRnRmWVlVcWFpQWFRV2JoYlFRdVhiSEV1Zk1TZXRWdTI3eGZOM09aQ3JHUmRPS09lNllReFlOQm5SWmF4NmJmMWN6X09DblpEdmRkTzFIX3dzSTFxdW1pcVRzeWh3X2k4RUpTRlBwZU5SME9ZM19OUjFrc1J2SkdlSTFzQmV4U0g2R1Z1OGc?oc=5",
-   "norm": "psu banks fall as fii cap hike bill faces opposition",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "FII cap hike bill facing opposition",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "PSU banks fall as FII cap hike bill faces opposition - The Economic Times",
-   "topic": "PSU banks FII cap",
-   "ts": "2026-12-22T01:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "439bc4e12a3e0d7c",
-   "impact": 5,
-   "line": "Brent crude oil prices stayed steady near $82 per barrel due to Middle East events.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYmtiVjI3cmp3RjZHX3N4TmZqLTNOVlNycjZ1Z2pUMERjTmFRUG82N196MU43cGRZYjV6czlNYkdEZEFrclNkbmJzQVJhQlVfazZFMWd1Mnlfc191V3pRbFAxLTdfci0wRjgwY0xCMWpIN3ZOdHJkNzVsRTRfdW0zelNHRF9QZnVDMDBoLURnTk81UjkwOUk5VFlFODFTNTQ0UE1SVDdXOEprYWRwa0ZRQUZKNkRZVjlMM1BIcTBud0RkRjBjUnk1ZDRwTVRvTG40bWR4QnZGR3pHUmtVWW90MdIB6AFBVV95cUxObkN4ZWtkVWJ5XzJlOUNoZjhGanBmY2t5TXZRREVmWEQzVWZ0d1FsSnBUdEo3TlduY09uWW5RdVpTLXJmQWh2NEJGaTJwcHdNSG55SE9kYlNpR2ZkbzVnS2p0eXRhYVppQkFrS3dOb1F2RG51N0ludDFWd2lCaU56R1dscm5wcHZ6cnVWQk1fMTgtYjJwajVncXZpM09DeHNRR0tOOXpyZ1FHV0VLaGhZcnl5aWxXTTR2V0tSdGU1Uk8zNFpYQVdXbm9pM3k0eVNvTWdPU0YyWFd6UXFQSURLV3lGd3ZJMXA4?oc=5",
-   "norm": "oil prices today brent crude steady near 82 as middle east ship attacks trump eisenkot meeting in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices remaining steady near $82 impact oil companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Oil Prices Today: Brent Crude Steady Near $82 As Middle East Ship Attacks, Trump-Eisenkot Meeting In Focus - NDTV Profit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T01:26:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "9f0f6b571dc423b4",
    "impact": 3,
@@ -10370,6 +10318,57 @@
    "ts": "2026-12-24T03:08:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ebe1de92cbaed79c",
+   "impact": 3,
+   "line": "Gold and silver prices rose on the domestic exchange while crude oil weakened.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzZFdnUtN2tGaXF5anM5U0VDcWRqNHpIa2hGQ2FwOEJBVVJVMXF3ckJTV0xWN182SE9ZTWNRaVFuTVJlNU1ncXFIaThYUVRodGRDVFFmUVllR0lWaWJvRFNkUnYwMVAyaGRWYmRtM1ZJRG5TTWlDbzdzNEVLeklQTGk4RTl3UVVqMzloOQ?oc=5",
+   "norm": "gold and silver edge higher on mcx as crude oil weakens base metals trade on mixed note",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Precious metals rose while base metals showed mixed trading.",
+     "sector": "Metals"
+    },
+    {
+     "direction": "down",
+     "reason": "Crude oil weakened during the session.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Hindusthan Samachar English"
+   ],
+   "title": "Gold and Silver Edge Higher on MCX as Crude Oil Weakens; Base Metals Trade on Mixed Note - Hindusthan Samachar English",
+   "topic": "Gold and Oil Prices",
+   "ts": "2026-12-24T06:18:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "98184a9011e5bfe6",
+   "impact": 3,
+   "line": "The US and China have extended their tariff truce for another six months.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGhFSS1ZQWZVdjV5NURFRDYwUFpIQ19jYS1lQ21MNGtwNVM5NE9ocHQwYTRsRFR3QjE3REp3OFBLTE42Rm9FYkF2TDlUR2ZTTko5SkhOcUlUR0dhOVFtUGdvTUtpSmhfdXVfdXJEQzlXZi0zOGJxOWJZbWdhRjdiZnYxRklFb3N4R3JaWlcwR2VZN1dSanl5Ym9HeURqSGxuVWJnUHB6SWVKWk5UempiQnZZSFd5aE9icVHSAccBQVVfeXFMTjZUdG5pMExiZFFhd0hfaDVMMlVJZ2JYMU9ZTFh3RUN1WTUzb2VuSmRHWFFJcFpXRXVVMG9WWDJ1dGVIVjRpdUVPaFBydThzWjZfTzRFR3BjMUxmVUxta2lHUWJxdng1alU3VWpZekNWN29mUFQ0OUFQbURZSDdEWEgxQ29Gb3ViZUlJcndfSU5qa05jQklZRllMWHZ6cGtNTF9Nbm5kcFM2c1FkR2JXZl9Xa1VVZXdsWEw4ZDBEMXBINTFETEJ4TQ?oc=5",
+   "norm": "us and china kick tariff battle down the road with six month truce extension",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Fortune India"
+   ],
+   "title": "US and China kick tariff battle down the road with six-month truce extension - Fortune India",
+   "topic": "US China tariffs",
+   "ts": "2026-12-24T06:32:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11235,23 +11234,6 @@
   }
  ],
  "seen": [
-  "647745d36ae689d0",
-  "887459bd7b0f27ad",
-  "a8c8c765f3320b2d",
-  "0c2a9f11e8d59737",
-  "e9c7e19c37b3fb46",
-  "25c65ae36f108cf1",
-  "42ff612962caecd9",
-  "bcb6de1cb7c08b05",
-  "910b723a059fa8f3",
-  "fb6777b6ece5e738",
-  "020b9851b1504256",
-  "815890cc7baf5b80",
-  "33cbdc1d6368375d",
-  "7edc943425ee645e",
-  "cdaeec374c775fa9",
-  "b03d72c7467c6111",
-  "6ef5d7367281e6e1",
   "3a4eef1e456a77d4",
   "3dd30a6b011e2e91",
   "9c3976d7a1ca4410",
@@ -15234,6 +15216,23 @@
   "151439f123db3795",
   "d7297bd0eb206d82",
   "d6383394dd1a7edc",
-  "055246e5656856bd"
+  "055246e5656856bd",
+  "0f16c5e6a8d02d80",
+  "f2184de4cf49de80",
+  "24759a862d13e113",
+  "150bb7ec17a785cd",
+  "d0d465553468fc04",
+  "9598840be1bee248",
+  "08b4e74ed55f38fe",
+  "0c4d583efa4f1693",
+  "2318e07bc291085a",
+  "de2b9cc1473e3796",
+  "ba9a064eb398e80c",
+  "c8bbae9c44a32c54",
+  "391a2611a3829d04",
+  "1554ac97d150256d",
+  "ca8fd0942a7b1219",
+  "ebe1de92cbaed79c",
+  "98184a9011e5bfe6"
  ]
 }
