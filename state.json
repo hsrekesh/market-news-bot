@@ -1,84 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PSU Watch)",
+   "title": "Indian stock markets fell by nearly 1 percent due to worries about US inflation and crude oil prices.",
+   "ts": "2026-12-24T06:15:53.523310+00:00",
+   "verdict": "negative",
+   "why": "Markets care because global inflation worries and high crude oil prices can trigger foreign investors to pull money out, reducing stock values and putting pressure on the Indian rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVZKZnBzcG05NUY2cldnd1pZTTZEZVhXSUhBOXRlZGZKb1hiWU9Gd3dvSTNsMlhxLU5QdWxQVHlTTVR6RUE2VEZtS0tRN0NmNHdaeXlhZ19mQnM1bmlmMXhMY25oYnpPdGJTMjlOUndvYWxad1dHd2RUNWlsQTVCNWZ3aWVaVl9XdTdTR0pIaVFFMEhWc1BEaFRranJBWmt4dzBaQWhRdWs1MFpsOVlqWWluYnJUc0kyTGR2Ni1FMWlQQjY3V1hYbVNqc3E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Oneindia)",
+   "title": "The Indian rupee rose to 92.71 against the US dollar following a fall in oil prices.",
+   "ts": "2026-12-24T06:15:53.523310+00:00",
+   "verdict": "positive",
+   "why": "Changes in the rupee value and oil prices affect the cost of importing goods into India. This influences overall inflation and currency stability."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4329e91268007b69",
-   "impact": 5,
-   "line": "Traders discuss whether Brent crude oil prices can hold their gains amid ongoing geopolitical tensions affecting global supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZremF0NnBmcVVUcjdCSW9qcE1haVZXMjhQMlFCQV92NVJFQUxxR1hKRlFFcEx3eDh2WmJQNE9KMlJaUEFXdEExWnEtcDVpcy1EOGJxUmZCcUZpd2lIQUtoazcyRXVQU2lYbjVLVlNONnZvNUR3cnJxN2dTczgxdE9Lcm5vT3NGUlE?oc=5",
-   "norm": "can brent crude oil maintain gains as geopolitical tensions challenge global oil supply",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil supply tensions directly affect energy companies and fuel pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Can Brent crude oil maintain gains as geopolitical tensions challenge global oil supply? - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T23:32:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9df04683f2a71f0d",
-   "impact": 5,
-   "line": "OPEC is shrinking amid the shadow of war.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTFB3ZG5fci1OUGRrYUFVVGFWMm5XVkVfX01kQ2x1Y0p5T1NIN3FZSkV4Ml8zeXJiUUpDRDFfZzFfWTFrSXMyTWJ5YjdEQkRFb1FXa0pmLV9ud19ELVR5STBuZzU4RVpnVzFoUFRuMDFheVNXM3hj?oc=5",
-   "norm": "opec shrinks in the shadow of war",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "OPEC updates directly relate to oil and energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Inderes"
-   ],
-   "title": "OPEC shrinks in the shadow of war - Inderes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T18:50:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "7d7c036d45ac59cb",
-   "impact": 3,
-   "line": "India has drafted a trade amendment that could lower taxes on certain British spirits.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmozU3VXbENFcG94NmNUMjZRZG9tYUdoM2F3QzVDQ0ppOVZqVmVyZkQxRmlPYmh4cDhFVlBjWXhDZ19pcGdHeElmVjRqRVhJTG5oUDlQSTBMVUJVb0dTLUF4UGZUamRkZk5RaGtNVjdqak5yNEVKTEY2UjByLVcwM2Z6aEVzTThZcENmWjNheVBTcDZoenhOUVVMRUNaejVVMGxudGVIa1hkZDVUT0R0SUpzMEdMLW84Y3gzUnpKcFNSUdIBxwFBVV95cUxQdWxCSGpqZVN4SkxBaGRGdXA4aExPWXJYWjgyZFZubF9jZjZrWHExMnVEZTA3UXk5eGJ1MnpqVXY0eEdBNU9LbHhoQS11UkN0WjZSNTRRZ3plYlJjWHR3dTl5NUpMM3djT2FHWTk0aTBaRW1hY3ZaYWZRQWFaME5XZHhUak1ROW82SjJqQTlqQ3R4WHRsNk5pek9QcUZ3aTRyb3JweldBTENybkRoT2k3X2NTWkxZQ1JEdHJlRXlrUkFCeEdqWkg4?oc=5",
-   "norm": "india drafts trade amendment that could lower tariffs on more british spirits",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower tariffs on imported spirits could alter competition dynamics for consumer goods and beverages.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vinetur"
-   ],
-   "title": "India Drafts Trade Amendment That Could Lower Tariffs on More British Spirits - Vinetur",
-   "topic": "UK India trade",
-   "ts": "2026-12-21T21:53:36+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -9932,7 +9875,8 @@
    "sources": [
     "DT Next",
     "The New Indian Express",
-    "Deccan Herald"
+    "Deccan Herald",
+    "The Hindu"
    ],
    "title": "Markets decline in early trade amid rate hike fears by US Fed - DT Next",
    "topic": "US Fed rate fears",
@@ -10333,19 +10277,92 @@
    "ts": "2026-12-24T05:28:31+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ce1cc52dc1276063",
+   "impact": 7,
+   "line": "Indian stock markets fell by nearly 1 percent due to worries about US inflation and crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5",
+   "norm": "sensex nifty fall nearly 1 as us inflation concerns crude oil weigh on investor sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil concerns weigh on energy market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "PSU Watch"
+   ],
+   "title": "Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment - PSU Watch",
+   "topic": "Stock Market Fall",
+   "ts": "2026-12-24T05:37:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "5b8e97ce0f3c517b",
+   "impact": 5,
+   "line": "The Indian rupee rose to 92.71 against the US dollar following a fall in oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVZKZnBzcG05NUY2cldnd1pZTTZEZVhXSUhBOXRlZGZKb1hiWU9Gd3dvSTNsMlhxLU5QdWxQVHlTTVR6RUE2VEZtS0tRN0NmNHdaeXlhZ19mQnM1bmlmMXhMY25oYnpPdGJTMjlOUndvYWxad1dHd2RUNWlsQTVCNWZ3aWVaVl9XdTdTR0pIaVFFMEhWc1BEaFRranJBWmt4dzBaQWhRdWs1MFpsOVlqWWluYnJUc0kyTGR2Ni1FMWlQQjY3V1hYbVNqc3E?oc=5",
+   "norm": "indian rupee rises to 92 71 against us dollar trump s iran remarks trigger oil price fall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil prices fell due to Trump's remarks on Iran.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Oneindia"
+   ],
+   "title": "Indian Rupee Rises To 92.71 Against US Dollar; Trump's Iran Remarks Trigger Oil Price Fall - Oneindia",
+   "topic": "Rupee and oil",
+   "ts": "2026-12-24T05:50:55+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "eccde93786c8052b",
+   "impact": 4,
+   "line": "The OPEC leader is visiting Venezuela as the country reports oil production of 1.3 million barrels per day.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XZWhhNHRtUDJiVFJsZ2ktZ3pSZnotLXhFcHl3V2w2eTBfcjloeUNxTHlyMHc0OEJneGZ6eUlHbXFXQWg1bUdmcWVsNjl1cFphUE5rUGhTWVpVa3ZlNlNLSmZnNWRXV1BnQ0VXN3pKMWF6MkxKSHc?oc=5",
+   "norm": "opec secretary general to speak in caracas as venezuela reports output of 1 3 million bpd",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil supply updates directly impact energy companies and fuel pricing trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Oil & Gas Middle East"
+   ],
+   "title": "OPEC secretary general to speak in Caracas as Venezuela reports output of 1.3 million bpd - Oil & Gas Middle East",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T05:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T05:45:51.364385+00:00",
- "last_risk_check": "2026-12-24T05:01:38.701819+00:00",
+ "last_risk_check": "2026-12-24T06:15:53.523310+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10358,7 +10375,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5b8e97ce0f3c517b": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -11197,23 +11213,13 @@
   {
    "score": 45,
    "ts": "2026-12-24T05:01:38.701819+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-24T06:15:53.523310+00:00"
   }
  ],
  "seen": [
-  "9f47382c42a54a14",
-  "291da1e59eeb032d",
-  "0bff1c549fb37784",
-  "4e81c486d5dd5565",
-  "3d74d23c3506e080",
-  "823a528537b4280b",
-  "49dfdb6b569eaff1",
-  "0a923b8cc29bda6c",
-  "c972ad004a0ac7c1",
-  "b4b49abfd55efcb2",
-  "4c05fe61b9b4a287",
-  "1c252161eb4cb6e7",
-  "e19e8a3ff3aa3a4c",
-  "b90acd1d8535c05b",
   "bfa06537f285e8eb",
   "678922eb5ee2f674",
   "bc1542bb7cb3fe2b",
@@ -15199,6 +15205,20 @@
   "a66e1bc4beb8c75e",
   "948dfb5f62d72e37",
   "08668445103d7ec4",
-  "261d5ea329c5215d"
+  "261d5ea329c5215d",
+  "96e2f803b4ccc14c",
+  "d3845c92e3545007",
+  "12a087047197390f",
+  "e3c711fef7e3b946",
+  "98018104e5cc3c30",
+  "b3753058f4766231",
+  "9c433fb7280f0c28",
+  "f5198eb6b86e2c6c",
+  "d529c11b7804243c",
+  "85025d937dd5a268",
+  "ce1cc52dc1276063",
+  "5b8e97ce0f3c517b",
+  "f6b3d47397719f65",
+  "eccde93786c8052b"
  ]
 }
