@@ -139,35 +139,19 @@
    "ts": "2026-12-24T08:15:51.040134+00:00",
    "verdict": "mixed",
    "why": "Markets care because a mix of strong growth, high inflation, and currency pressure influences central bank policies and corporate earnings."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXpkV3lyUHVUTkhlX3RYcDZuVG4tUU14NFFReTM4T1BKN3F2aUJQdTdpbWp3TFljLUo3SmVndTNrRTlhcEx4NV9rWFlMbklOZFZ6UVZLNXdLMXZWMjZBQXp2VlRDZzNJSFRsTE81eHc4ampyendETVc1Rzhob0FSWmVKYnJKd3VSVmNIdVBVYzNCMnczM29GdjRQRlpfZkJnVFlDOC1iX2VNQ0R0WlZEWEp0Yw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "The Reserve Bank of India has eased rules for foreign portfolio investors investing in debt.",
+   "ts": "2026-12-24T08:31:27.404076+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because removing limits and simplifying routes can increase the flow of foreign money into Indian debt, affecting currency values and bond yields."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ee56c1a8a362fcb2",
-   "impact": 4,
-   "line": "Indian stock market indices Sensex and Nifty opened flat as crude oil prices stayed around $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOU03bFhzVGlCTGJiTjBGN3ZqUGZybXJSdnZKVDNkVE1xZVlONmJsYlU2S2RBNFRQczVvdXZQX1dyS0hzNlUtNXBzTENjNm92X3hiaGdFU2w0WGkxb2x0R1pPbnR0UjJjdEN5S3VDOTlwQV93eEtLNUNDdFl5eGpSS201d2M0YmJQVjVGbk14bURmQ0VwbVN3dTdHT1BVQmZmNTZRdll2S1k3c3VJWmtHVXM2NTl4SEtZNm1aYURGZTBmTkFZZXlSd2V30gHPAUFVX3lxTE5qbXpCSHFyb3ZhMEZjNGg0Ml8zNnR6MFNHWmtqaktwS1hFbm43c3pEbDlvUzlsTUJEbWF2ZkVfVHN2TWo0am4xX0p3empFbDJYdW9hOXFUaFhoVy1JLUpkMFNiRDRhVk0xV0ZqMEF2d195WVQzWXpLWlNURGlJMlR3MXd0emgxTVJhdHB4eGZlaXBTeXYzdWlnazFVYlUwd05Zd2twU3NOdkhuZURyaHhEcERjNlFtTHp0bXlkTnFqNk9mc09iZ3hBRVdGSENyMA?oc=5",
-   "norm": "sensex nifty open flat as crude oil prices hover around 90 per barrel business news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil hovering around $90 per barrel impacts energy companies and overall market costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Hindustan Times"
-   ],
-   "title": "Sensex, Nifty open flat as crude oil prices hover around $90 per barrel | Business News - Hindustan Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T03:46:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10046,7 +10030,8 @@
    "sectors": [],
    "sentiment": 0,
    "sources": [
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "cfo.economictimes.indiatimes.com"
    ],
    "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs - bfsi.economictimes.indiatimes.com",
    "topic": "Stock Market Flat",
@@ -10450,14 +10435,45 @@
    "ts": "2026-12-24T08:00:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ae074562ff47f186",
+   "impact": 6,
+   "line": "The Reserve Bank of India has eased rules for foreign portfolio investors investing in debt.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXpkV3lyUHVUTkhlX3RYcDZuVG4tUU14NFFReTM4T1BKN3F2aUJQdTdpbWp3TFljLUo3SmVndTNrRTlhcEx4NV9rWFlMbklOZFZ6UVZLNXdLMXZWMjZBQXp2VlRDZzNJSFRsTE81eHc4ampyendETVc1Rzhob0FSWmVKYnJKd3VSVmNIdVBVYzNCMnczM29GdjRQRlpfZkJnVFlDOC1iX2VNQ0R0WlZEWEp0Yw?oc=5",
+   "norm": "fpi debt investment eased by rbi single route and no limit",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier foreign debt flows can benefit banking and financial institutions handling capital flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Univest"
+   ],
+   "title": "FPI Debt Investment Eased by RBI: Single Route and No Limit - Univest",
+   "topic": "FPI Debt Investment",
+   "ts": "2026-12-24T06:42:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T05:45:51.364385+00:00",
- "last_risk_check": "2026-12-24T07:31:10.771999+00:00",
+ "last_risk_check": "2026-12-24T08:31:27.404076+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10490,6 +10506,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fe0621c525e5bf38": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11316,20 +11333,13 @@
   {
    "score": 49,
    "ts": "2026-12-24T07:31:10.771999+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-24T08:31:27.404076+00:00"
   }
  ],
  "seen": [
-  "7693bec4657637e5",
-  "9cf6efff44190dab",
-  "bd841c7463c9b1af",
-  "b6e68a8280d9d34f",
-  "7886b3a0f8a358c9",
-  "b4e9d060394771fb",
-  "6f4098ff94e9e255",
-  "7ce530d21e0e4072",
-  "74b7b942ca00d734",
-  "a0004f214e4f2549",
-  "23f7a1ba13d8328b",
   "2282e986c81d6eb6",
   "09fde80615506cdf",
   "a5a3e82f2fe9bd37",
@@ -15318,6 +15328,17 @@
   "8a857f395251f685",
   "b4097508fdf8751f",
   "1b9ee736e58b1e1e",
-  "2b16ccc2690bb843"
+  "2b16ccc2690bb843",
+  "3a8bbe1de7fa646a",
+  "d4719814322911bd",
+  "d8502dcea72b0ade",
+  "1d13a85dbfe3721d",
+  "bcadadbaa8583f9b",
+  "ca04c005026b0438",
+  "ff5f17c9114bf574",
+  "29b9afca7b762594",
+  "5c951cdca1b931a3",
+  "ed5acf7a6034d9b0",
+  "ae074562ff47f186"
  ]
 }
