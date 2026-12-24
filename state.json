@@ -179,35 +179,19 @@
    "ts": "2026-12-24T20:01:29.517985+00:00",
    "verdict": "mixed",
    "why": "Markets care about trade agreements because they can boost exports and bring in foreign investments. Changes in trade policies affect how easily companies can buy and sell goods globally."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "Indian stock market indices Sensex and Nifty fell for consecutive sessions as people waited for the RBI policy decision.",
+   "ts": "2026-12-24T20:31:14.952303+00:00",
+   "verdict": "negative",
+   "why": "Markets care about RBI decisions because interest rates set by the central bank directly affect loan costs for businesses and individuals, which in turn impacts company profits and stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "49ac039f6d5d26ff",
-   "impact": 5,
-   "line": "Brent crude oil prices increased due to ongoing attacks on oil tankers and Saudi Arabian ports.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX25iSG9DQjVmOUI0NGpJN0Fyb2pDQmt3SmpUZFd0Nk00YXVsT1VnR29pODBJYVdaQ3FJa21Rb19fVnZxUkE3cXBqaFRwbHRyWmVobVNWZmgyLXd4djhtYUVLSGsyVzlrbnByd2g2YWItbGQzc0V1R3E5Mnp4N19pNl9fTzRSNDZoR2xpNXBNSTNaLUY0WjlFSg?oc=5",
-   "norm": "brent gains as attacks on tankers and saudi ports persist",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies but increase costs for users.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "https://www.engine.online/"
-   ],
-   "title": "Brent gains as attacks on tankers and Saudi ports persist - https://www.engine.online/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T09:49:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10455,6 +10439,32 @@
    "ts": "2026-12-24T19:45:49+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "93898de0f08a1090",
+   "impact": 6,
+   "line": "Indian stock market indices Sensex and Nifty fell for consecutive sessions as people waited for the RBI policy decision.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
+   "norm": "sensex nifty extend losing streak ahead of rbi policy decision",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Market caution ahead of central bank policy decisions often impacts banking stocks negatively.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex, Nifty Extend Losing Streak Ahead of RBI Policy Decision - INDIA New England News",
+   "topic": "RBI policy decision",
+   "ts": "2026-12-24T18:45:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11367,13 +11377,6 @@
   }
  ],
  "seen": [
-  "4dca276d12f91739",
-  "c83d0c77a88656d8",
-  "579af38a90684ba0",
-  "cb3048b79a7abe2c",
-  "b488084cdee7a6b1",
-  "f7694c8ca9e2f82e",
-  "b7e396c03e218233",
   "1698bc430be9fd6e",
   "731d339d074a0717",
   "cdf5fca93392cd85",
@@ -15366,6 +15369,13 @@
   "2d9630e3cde44b92",
   "b768f7659d382209",
   "1b4b2f4d5177544c",
-  "aee23716338f3675"
+  "aee23716338f3675",
+  "0cc1f8888d94709e",
+  "fbbd8aaad61ca87a",
+  "42d60e6034215d6a",
+  "fce04405ac29fc45",
+  "ff09ba8c012bac39",
+  "8a64d4c6b99968f9",
+  "93898de0f08a1090"
  ]
 }
