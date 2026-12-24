@@ -119,66 +119,19 @@
    "ts": "2026-12-24T18:01:26.548849+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports a vast majority of its crude oil, meaning higher global prices can increase inflation and pressure the country's trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWNsUnYyNF80N280RW52cmRrQV84RDUxd3VteDloZTZWMG1qTjJjemN4c0hQTTZoSHFpZ3lzU00wMUNvdEo0LUFJZy00bTRuWTl3cE1UMUFGVzdwbGprQ19YR0tkLUx3cjFFYnF2N0dfd29qTzZSTUY0aWRObG1DNTcyTkpTZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (oEnergetice.cz)",
+   "title": "Global oil prices continue to drop due to lingering fears surrounding the coronavirus.",
+   "ts": "2026-12-24T18:15:53.464052+00:00",
+   "verdict": "negative",
+   "why": "Markets care because changes in crude oil prices impact inflation, national import bills, and overall economic stability, especially for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "8d7b420d5723fb12",
-   "impact": 5,
-   "line": "US stock futures fell due to curbs on computer chips and rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5",
-   "norm": "us markets today nasdaq futures fall 1 as chip stocks slide on china curbs crude oil fuels inflation worries",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tech and chip stock weakness can weigh on technology shares.",
-     "sector": "IT"
-    },
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly affect energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "US Markets Today: Nasdaq futures fall 1% as chip stocks slide on China curbs, crude oil fuels inflation worries - Livemint",
-   "topic": "US markets and crude",
-   "ts": "2026-12-22T10:56:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "3e37f3ced0b7250c",
-   "impact": 7,
-   "line": "The Indian rupee fell by 39 paise to reach 92.79 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM0h1YXU5NHVVZnNqeXAzc3Q4WmZOQkdBQklkZzBLWFZFMlF0NkdoRzR2eEFiRlE0amlFNy00ZHdPSU1xZ09RWEpmX0VUM0lGZVlkcVVXdmFIYkxGeHQ5bTNJQ2Ffbk5pZy1nR1d3NHY4UmE5dGtZS2FrRlhtVVA1V3UxaVpxbTFGM0c2UnhSdzI1ZnB6WmhqYV9WUHBlTjlZYV9SWjhQWUw5WUUzRllzVDlRSi1ZSnBGbDlVSkZWdWQ1YW1jRUpXZGVRb1NITWYyNXV0V9IB2gFBVV95cUxNaERSRTVTaFFRWXFBR05ETXZXQ2VMU05qNWlUVEt3eUplR3k3bE1XZ1ZwNDZmOUUwLWl5TVM0Y3VJSnp4VXotNVJRaDk1eV9kcXd0dXAtcEtkVjZVcWVKcXQycDY4cVAwV1llaGFiWFQwQzg5T1RDbUlqcFk4UWZNNkF4Zy1BSk4ydDd3NThVLUdSbWpTNG43RC1lUVhkd1RKanFDS29qTFMzV19nMnJkeDBoNFYtRnU4Q3B6NnBpbDN1SXJDVmdIRG0zekZDR2V1UVJMLXdjQ1U0dw?oc=5",
-   "norm": "rupee sinks 39 paise to 92 79 against us dollar crude oil rally fuels fifth straight day of losses",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Rupee Sinks 39 Paise To 92.79 Against US Dollar, Crude Oil Rally Fuels Fifth Straight Day Of Losses - Free Press Journal",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-22T10:49:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10295,7 +10248,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East - Barchart.com",
    "topic": "Crude oil supply",
@@ -10416,15 +10370,67 @@
    "ts": "2026-12-24T14:14:05+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "265eb28af05ffbea",
+   "impact": 3,
+   "line": "Crude oil prices edged lower while shares of XPLR Infrastructure saw a jump.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0xLT3BWRVl0UmR2MUhDNUhXSU03SUU5NFA2d1RpQ2t0ejBlVnozVHdUdWQyR1IweXVaTUY4d1ZtSGhwaTlEUXlsdGV5NUhxRk4xOHhZTnlUNDJrVUdQTk1KN3JQdlc2RGMweVNKNjlVcXdLZ01sdk5rSW94ckhVbFF2SVJROUZWQXhocHFmWXNLOU8wVWhkVG9aWUJBSXV4ZUZCQmxLWTNNUDJtcUdYMzN3WXdqckk?oc=5",
+   "norm": "crude oil edges lower xplr infrastructure shares jump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices edged lower.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "XPLR Infrastructure shares jumped.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Edges Lower; XPLR Infrastructure Shares Jump - Benzinga",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-24T18:02:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c6a7ab66119d373c",
+   "impact": 5,
+   "line": "Global oil prices continue to drop due to lingering fears surrounding the coronavirus.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWNsUnYyNF80N280RW52cmRrQV84RDUxd3VteDloZTZWMG1qTjJjemN4c0hQTTZoSHFpZ3lzU00wMUNvdEo0LUFJZy00bTRuWTl3cE1UMUFGVzdwbGprQ19YR0tkLUx3cjFFYnF2N0dfd29qTzZSTUY0aWRObG1DNTcyTkpTZw?oc=5",
+   "norm": "oil prices keep falling coronavirus fears persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling oil prices directly impact energy sector revenues and sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "oEnergetice.cz"
+   ],
+   "title": "Oil prices keep falling, coronavirus fears persist - oEnergetice.cz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T16:09:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
@@ -11333,19 +11339,6 @@
   }
  ],
  "seen": [
-  "ea190b4d628282ef",
-  "8a446ea5fae2b154",
-  "8e66c8bad29c901b",
-  "7535d31ead78d3c2",
-  "ce27703ec0bbd4e6",
-  "a3351e34fee4ea04",
-  "bb6f049fb914df3a",
-  "ed8efa235726602f",
-  "c2a1f5f63ce36224",
-  "3daf711ee07f3811",
-  "d2f4ab9fb46a1431",
-  "40db98e97dc79561",
-  "d1d63d83c63504ea",
   "1e24472cd0955415",
   "0bf5cc4d6e31c4ea",
   "4d7667242e349b0f",
@@ -15332,6 +15325,19 @@
   "1f4154d2cb71fe61",
   "2e4f72450c631c2b",
   "bd27d2e4513d3b8e",
-  "a6d611d9c739c2ff"
+  "a6d611d9c739c2ff",
+  "41ac9265f5600d31",
+  "ddba9cd3a083a24d",
+  "170f622388f118f5",
+  "1e27a06d12af727c",
+  "ae10ea640f7adfab",
+  "3ae4b508e4180835",
+  "2e75dfe1b3221d92",
+  "d62089879f10a1a5",
+  "1b2a5c9b7674e40f",
+  "ff2c3b297b02fb3a",
+  "265eb28af05ffbea",
+  "c6a7ab66119d373c",
+  "8f1b2ec200a29eb0"
  ]
 }
