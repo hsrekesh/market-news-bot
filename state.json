@@ -49,55 +49,19 @@
    "ts": "2026-12-24T12:45:55.429101+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence import costs and inflation for countries heavily dependent on foreign energy, like India. A drop in crude prices helps lower overall economic stress."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTNmZzcwUDN1LW5iWFNVampObm9pVGZROGRHLWZUZEs2OE1Bb0lCVDZFeG5EWUdQZXpEelhhd0tVaW8wOGZ2eWVROUF5cnR3MHZ0T3RqMXJpaFFaRktzU3Z2ZU1wSTFQdlZMajlzaTZBRnBmazduUkt5ZWF4OGdHNE10QkgxT1B0WncxV0F5S29sUE5PcWVWRXFPTGI4akJyZXVLcmVvX2I?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Quantum Commodity Intelligence)",
+   "title": "Global crude oil prices dropped as Brent fell below $90 per barrel.",
+   "ts": "2026-12-24T13:31:11.548318+00:00",
+   "verdict": "positive",
+   "why": "Global energy markets care because falling oil prices signal changes in supply and demand balances."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a988460239b0c2be",
-   "impact": 3,
-   "line": "Kazakhstan's crude oil share in total exports dropped below half between January and October 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LbzJqMmREXzROejBJYXRmVnRjVU5neVp0QWlUNFF2Z2Q3ejMwaF9LUVVzZDhZSlBIQVRkZVl2ZGN4MHpUaGhGTk41TE5aZlhLdlNPWlVHMHNSb0FGUWQ4?oc=5",
-   "norm": "kazakhstan s crude oil share in exports falls below 50 in jan oct 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in crude oil export shares affect global energy supply trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Trend News Agency"
-   ],
-   "title": "Kazakhstan's crude oil share in exports falls below 50% in Jan-Oct 2026 - Trend News Agency",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T06:51:24+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "85b7b7071042f72f",
-   "impact": 5,
-   "line": "Analysts discuss how a strict Reserve Bank of India and future US interest rate hikes could affect the Indian Rupee.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQXlidlFGd2NXcDZkeUZLUWJUQVpvWUk4bklrUXJiU3ctOHJwOVJtVzJVeE53RGdsQ09rSlhQTFUzWDRCODAzNzFHVlFwMW5zbTdXRnRlenF0WkVyODVrbmZFYW16WmFZTk9QVmJnTTNXUU9CZ21Ka094M2N5Wkg2UDBnekpVUmxKdklQclg1dUx4bHY1Nlk1bWNrUHhmSDkwMnIxcDVPaXloQnk0MEQtYVk5RzdreTlSN1N4Z09iU2dTSUV2bWVBMUpEZXk0WHhRNTNqNElMVEFBVkU3bnozcGtCVlE?oc=5",
-   "norm": "what a hawkish rbi and more fed hikes in 2027 mean for the indian rupee",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "What a hawkish RBI and more Fed hikes in 2027 mean for the Indian Rupee - FXStreet",
-   "topic": "Rupee and interest rates",
-   "ts": "2026-12-22T07:31:17+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10337,6 +10301,58 @@
    "ts": "2026-12-24T10:29:30+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c83f31ae41845bd9",
+   "impact": 3,
+   "line": "The Reserve Bank of India announced an auction of state government securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+   "norm": "auction of state government securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks invest in state government securities to meet regulatory requirements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of State Government Securities",
+   "topic": "State Government Securities",
+   "ts": "2026-12-24T13:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "02f9c9b2f62d2892",
+   "impact": 5,
+   "line": "Global crude oil prices dropped as Brent fell below $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTNmZzcwUDN1LW5iWFNVampObm9pVGZROGRHLWZUZEs2OE1Bb0lCVDZFeG5EWUdQZXpEelhhd0tVaW8wOGZ2eWVROUF5cnR3MHZ0T3RqMXJpaFFaRktzU3Z2ZU1wSTFQdlZMajlzaTZBRnBmazduUkt5ZWF4OGdHNE10QkgxT1B0WncxV0F5S29sUE5PcWVWRXFPTGI4akJyZXVLcmVvX2I?oc=5",
+   "norm": "west of suez brent falls below 90 b lsgo cracks hit fresh lows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent falls below $90/b, LSGO cracks hit fresh lows - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T13:18:19+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10344,7 +10360,7 @@
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T12:01:26.655123+00:00",
- "last_risk_check": "2026-12-24T12:15:56.910795+00:00",
+ "last_risk_check": "2026-12-24T13:31:11.548318+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10369,8 +10385,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a24817ea5c897d69": 1,
-  "a4ca174161dee4b8": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11228,23 +11242,13 @@
   {
    "score": 41,
    "ts": "2026-12-24T12:15:56.910795+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-24T13:31:11.548318+00:00"
   }
  ],
  "seen": [
-  "2a4252d67ac3bc8e",
-  "b27e00cbe4653733",
-  "597901e5b601f2b4",
-  "3ce351bc7bd83ab2",
-  "4c6c378c57e44b79",
-  "56e8bd96ed29ab66",
-  "8fb2bfb2a5e1240d",
-  "c87a231b7e7cd6d8",
-  "97332425a984570a",
-  "434d943eebdaedb6",
-  "0ce5879b0ef52fd8",
-  "8164295cd857c225",
-  "0bb0c151aca2b9dd",
-  "c9fb05df1401316c",
   "3f794ece300c0288",
   "6edf7332cbb07a92",
   "e4d899247523ef77",
@@ -15230,6 +15234,20 @@
   "86d65bea478a7db3",
   "e80b8e3154dae081",
   "58f6dad2b50338a0",
-  "0ddafa03691efe0b"
+  "0ddafa03691efe0b",
+  "30b74b66ee305ff3",
+  "efbe4f8b351b3b0a",
+  "ccce16f9dd12c965",
+  "342825d98876a492",
+  "d28269df317d9f0c",
+  "dc706813e2d9b6c2",
+  "187fa90c6f4b5b24",
+  "d99e4b1cbd629ae7",
+  "3c4b2e38a4b9e15b",
+  "c83f31ae41845bd9",
+  "a24817ea5c897d69",
+  "a4ca174161dee4b8",
+  "02f9c9b2f62d2892",
+  "689b874f7e97320a"
  ]
 }
