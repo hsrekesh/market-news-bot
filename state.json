@@ -349,88 +349,19 @@
    "ts": "2026-12-23T23:45:52.126969+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence import bills, inflation rates, and trade deficits for oil-importing nations like India. Lower crude prices are generally welcomed by markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent crude oil prices stay above $90 per barrel despite signals of easing tensions with Iran.",
+   "ts": "2026-12-24T00:46:10.992258+00:00",
+   "verdict": "mixed",
+   "why": "Higher oil prices increase import costs for countries like India, which can lead to higher inflation and pressures on the national currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d0be6187a007f719",
-   "impact": 4,
-   "line": "The Reserve Bank of India announced a 28-day loan auction to pump money into the banking system.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232",
-   "norm": "rbi to conduct 28 day variable rate repo vrr auction under laf on december 22 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks can access short-term funds from the central bank to manage their cash needs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
-   "topic": "RBI liquidity auction",
-   "ts": "2026-12-21T13:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a470a5af754ea87c",
-   "impact": 6,
-   "line": "Foreign forecasters expect the US central bank to raise interest rates in January and March.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2VwbHhWT2NSSnIydjZhRGRhUjlreWlWQ0RPLWx6dGpQbjdPZnZYVXhTUDkzbHlUZVFtU3llbmVtMFhEUF9qc1Y0cDdkbVpCLWcyMjRhU2lxN1pYdGdLeEZzc01MWk5VUTE0T3EzbHJRNFF0TUZJeXQ2YnZkWTBsRlRIZmU1SGxrLXlSdXpZWmNFS0pjZFB4LVVlTGZqMTB2X01jNGNVcVVNS1RkM0kzMmhORQ?oc=5",
-   "norm": "federal reserve rate hikes expected in january and march td securities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global bond yields can lead to tighter financial conditions in India.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXStreet",
-    "www.tmgm.com"
-   ],
-   "title": "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
-   "topic": "US interest rates",
-   "ts": "2026-12-21T13:32:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "09d72ecc0a51be7d",
-   "impact": 7,
-   "line": "Foreign investors sold shares worth ₹9,430 crore as Indian stock markets hit a one-month low.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUlZaZlZKVE9LaGNXNS1hSkVYZ29HeDdsVW9jT0JLQTJ3b0R2Q1Z3YlBld3Q1SWE3MjJoQXRZa3JXRWR4OFRNWG5GQUMtaHR4RE5aSEN5aWVqbEpLY0UyVWttU0dqQ0xIaXViZlRtT2diVnYyRnk1WHE5d0hBVEM3MVlKMlR2dzgyWnB4M2p0elRKeUhTcGdBT3JSUHEzODBycUQ4QXo4aHZZTjRIWlROQjZxTjRYeFVUc1VvVU55Vm5OVjBjei1TU2YtR3dqbzk4YVMyYkJYSVAxQ2vSAeABQVVfeXFMTkU5aXlha1F2b1hUaWVuTGIwbjJXc05uVXFMc0FMZzZtbkdBSVpCdVh2NlM4ak4yMnVJY1oxTWxoWlg3cml2bHEzazg5ZjJvSU8yTVZWdnZ0NUVoZHB4cXgwSjNNNUJXZGNpVGdlRkY3eTN6cWM0LVh3SmJYaXZhNWlQcEdRcklRbnRhWk8zaGRmRlI2eXBpN0swbkhqd21nQmxyNU9jRlJNandrTXBBM3NuRXRTT1IzX0pOREltcXc1N0Fhak50azBYSHZZMFc2SW9WVHQtaGFkZmplRHlPcEo?oc=5",
-   "norm": "fiis turn net sellers at 9 430 crore diis buy 7 655 crore as sensex nifty end at one month low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Public sector bank shares faced sell-offs as markets dropped.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "FIIs turn net sellers at ₹9,430 Crore, DIIs buy ₹7,655 crore as sensex, nifty end at one-month low - CNBC TV18",
-   "topic": "Foreign investor selling",
-   "ts": "2026-12-21T13:18:29+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10719,6 +10650,83 @@
    "ts": "2026-12-23T19:52:48+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ac3e4815446ebc9f",
+   "impact": 5,
+   "line": "Brent crude oil prices stay above $90 per barrel despite signals of easing tensions with Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+   "norm": "oil prices today brent holds above 90 despite trump s iran de escalation signals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies while increasing costs for downstream firms.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T00:39:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a0edd1f379d40717",
+   "impact": 4,
+   "line": "Gold prices remained low because US inflation data increased expectations of interest rate hikes by the US Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHJKdGh0cEstX1cyemNvemx5aGNReU5FS01qTDUyQnRxQll5QmtER3FDU2JsalNjd2ZQZzFucjF2WFZTQUIwWFdpQXJVNndwNFFYXzFHZmJYbjRWMGhZUjQ0TnRGVHJsMWxjX09Objk3NXpUMVdwN0hKVlh3cDcza2dXRlJvQno2LVVpdEVISGswU3pyV3M2aDdfelhfYjRNeUppQ3psUXZGeE11Y2hvYQ?oc=5",
+   "norm": "gold subdued as us inflation data fuels fed rate hike bets",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
+   "topic": "US interest rates",
+   "ts": "2026-12-24T00:42:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "70635afa9b349f82",
+   "impact": 3,
+   "line": "Global commodity prices showed mixed movements overnight with crude oil and some metals dropping while silver and coal rose.",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSndVS2VBV0F3Wno4X2k3N3V6Ukp4S3dlS2FaNFpEeTBMaERpSXhqMTlULWhwTjlfaHpweTh0cE1NOEZkaHFsQ05Lei1wczQwVnJuaGZ0TXphcXJxWFlOcU1iRVg5SDVnRHh3SjhqSnQxTm9VTFBJZUlUQ3lxUXdZaV8zOTduZDRmUnJUZUxRV0lnRGFEU1JqVTNacVRRNVlyWFo1LTA2T3NpWDE4VnFfM3FublZGeF9yVVFrbHNaci1IUFhxTDFFdUc5LW5UYnVPa0tkUXN3YldXN0NyYjluM3NWcmgwN3M1WlNSODctRHlTNlJNbl9CNDlkXzNzUmgwV3I3eGkza1ZxZ3RuT2hyXzZQdWdDMnBzSjFHY3BKTzJOZFFCbmtoOERvcXEzdkF2alpid1NWcVp5VkU5ZzRWWkZn?oc=5",
+   "norm": "crude oil drops metals mixed lme and shfe aluminum cast aluminum and alumina weaken ny and shfe silver coking coal and coke rise overnight market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices dropped overnight.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Aluminum weakened while silver and coal prices rose.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Shanghai Metals Market"
+   ],
+   "title": "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market] - Shanghai Metals Market",
+   "topic": "Global Commodity Prices",
+   "ts": "2026-12-24T00:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11561,22 +11569,6 @@
   }
  ],
  "seen": [
-  "b749ebfbc77387c0",
-  "0df706e45be0b92b",
-  "1cd94ef52295937e",
-  "106c4cc62c165683",
-  "5b628b83bd04313a",
-  "4f4ab19bf998b861",
-  "75b1f3af94f0f385",
-  "43d28e8f56d82d13",
-  "2cc1399fd7485498",
-  "1c661c2de2c06e19",
-  "78d739d95cb7c289",
-  "d0d2365a1c6ed8d2",
-  "9640ab277bba7c2d",
-  "5e7bc6e6f2bbe7da",
-  "e0dbb2bca5a2a6ed",
-  "5a5e1a7e578abb38",
   "1e657b825c0fa26e",
   "230fbfe5f12b82a4",
   "1bf8e3eabe66e111",
@@ -15560,6 +15552,22 @@
   "09e13d8122064e03",
   "718060e07ab6f3ae",
   "09dabac0ae830778",
-  "2f077a0a94b207e6"
+  "2f077a0a94b207e6",
+  "4e4e381486247ea0",
+  "283514b01960a879",
+  "d6a049ad5853911c",
+  "1125ed1988348602",
+  "1d6f783f5cf3e159",
+  "552b316817a64c61",
+  "7b85c3bc52635d0f",
+  "3f921c949328839f",
+  "eab62dd32ebca36a",
+  "6a4da1b1c342c8b1",
+  "94fb7c1cafa03cbf",
+  "739ba7ce669a0163",
+  "dcec26abb8a4eaa4",
+  "ac3e4815446ebc9f",
+  "a0edd1f379d40717",
+  "70635afa9b349f82"
  ]
 }
