@@ -79,35 +79,19 @@
    "ts": "2026-12-24T16:15:56.052699+00:00",
    "verdict": "positive",
    "why": "India imports a vast majority of its crude oil, so lower global prices reduce the country's import bill and ease inflationary pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWE0YXlIUERjSnFvS2tSUWJZakdNYktJTzUwQUpWS09sOG9CSmV5ZFJYMm1zbjd4RWp2RWtaaGM1UFg4RTg1Yk8wZF9PTXdkck9NbjJZcUZLaWlMdXJabmF3c2xrbjdiSGFwcjFzR1g0YUQ2RVVDRGpaN2RONmk4YmdCR19DNjh1V2RiRXlBendKXzJfakVocXNReGJDMjdQRGdwU21UZnZwdERCSjQwMXJuZ1RNWjJ2MjdjUVdDRGsxOVQzZWZUWVVSNnhUclhkWlBZ0gHaAUFVX3lxTE5iemNOa085NUt2b0hPSVZRc3djMEpic1RaaTNuTkNTaEt5bTBFX1RLNmFnVU1QazJCMjRjdTJ6TFdLaFBncUktZjlSdEpLTF8tZFlWVjJSa3p3N2FSc0FYMHBrVXZhZnV4a19mU0VkZVpBd0FLZmZHR3lhTlFZOWc1WWY4SmFLRVpkWXlrcXRpV1lrVFAwdFB6cXZsWWlNZVkxQnI0S1NhS3JVN1k5TjVWUm9CWHhTcFpFUzdtelhmMHBEM0c2Ti0yeHpwdWtNM2xocUloVFhxVkhB?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (The Hindu)",
+   "title": "India's net foreign direct investment rose to $9.6 billion between April and October, while foreign portfolio investments also picked up.",
+   "ts": "2026-12-24T16:21:34.208771+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because steady inflows of foreign money help stabilize the rupee and provide liquidity to Indian stocks and businesses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "8e0dc33af0ee4a24",
-   "impact": 4,
-   "line": "The Reserve Bank of India updated governance rules for rural co-operative banks to strengthen risk management.",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-   "norm": "reserve bank of india rural co operative banks governance second amendment directions 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Stricter governance and compliance rules apply to rural co-operative banks to improve safety.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
-   "topic": "Rural Co-operative Banks Governance",
-   "ts": "2026-12-22T10:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9897,7 +9881,8 @@
    "sentiment": 3,
    "sources": [
     "Moneycontrol.com",
-    "TradingView"
+    "TradingView",
+    "LinkedIn"
    ],
    "title": "Net FDI inflows rise to $9.6 billion in April-October; FPI inflows rebound sharply in November - Moneycontrol.com",
    "topic": "Foreign Investment Inflows",
@@ -10367,6 +10352,32 @@
    "title": "Oil prices plunge to lowest since 2017 - oEnergetice.cz",
    "topic": "Crude oil supply",
    "ts": "2026-12-24T16:09:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6a33f26b5115d1b5",
+   "impact": 5,
+   "line": "India's net foreign direct investment rose to $9.6 billion between April and October, while foreign portfolio investments also picked up.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWE0YXlIUERjSnFvS2tSUWJZakdNYktJTzUwQUpWS09sOG9CSmV5ZFJYMm1zbjd4RWp2RWtaaGM1UFg4RTg1Yk8wZF9PTXdkck9NbjJZcUZLaWlMdXJabmF3c2xrbjdiSGFwcjFzR1g0YUQ2RVVDRGpaN2RONmk4YmdCR19DNjh1V2RiRXlBendKXzJfakVocXNReGJDMjdQRGdwU21UZnZwdERCSjQwMXJuZ1RNWjJ2MjdjUVdDRGsxOVQzZWZUWVVSNnhUclhkWlBZ0gHaAUFVX3lxTE5iemNOa085NUt2b0hPSVZRc3djMEpic1RaaTNuTkNTaEt5bTBFX1RLNmFnVU1QazJCMjRjdTJ6TFdLaFBncUktZjlSdEpLTF8tZFlWVjJSa3p3N2FSc0FYMHBrVXZhZnV4a19mU0VkZVpBd0FLZmZHR3lhTlFZOWc1WWY4SmFLRVpkWXlrcXRpV1lrVFAwdFB6cXZsWWlNZVkxQnI0S1NhS3JVN1k5TjVWUm9CWHhTcFpFUzdtelhmMHBEM0c2Ti0yeHpwdWtNM2xocUloVFhxVkhB?oc=5",
+   "norm": "india s net fdi rises to 9 6 billion in april october fpi inflows gather pace",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher foreign direct investment provides more capital for long-term projects and business expansion.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Hindu"
+   ],
+   "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace - The Hindu",
+   "topic": "Foreign investment inflows",
+   "ts": "2026-12-24T16:12:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
   }
@@ -11273,12 +11284,6 @@
   }
  ],
  "seen": [
-  "dcb64be91db21f1d",
-  "e188b1d73d5e6942",
-  "fc20ea7e21dea3e7",
-  "6e31877524073c04",
-  "b9c40cafef6d178a",
-  "5c895d07f4ea07cf",
   "6ffc7161f632d74d",
   "1588ecd59943a666",
   "6432ac39391058c9",
@@ -15272,6 +15277,12 @@
   "186310e405c88422",
   "9434a3fd884b14a0",
   "114c39b650b19f39",
-  "2ae2e8833cab8c3a"
+  "2ae2e8833cab8c3a",
+  "830b4173d71da36f",
+  "f6d42a2d9dc87736",
+  "0ef8425a498fd400",
+  "c668fe9527c5c860",
+  "6a33f26b5115d1b5",
+  "1b2d7fd40727d672"
  ]
 }
