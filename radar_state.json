@@ -29,7 +29,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798126275.6329265,
+ "last_results_check": 1798128103.2831376,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -2177,7 +2177,7 @@
    "date": "2026-12-23",
    "verdict": "WARN",
    "overall": 75,
-   "status": "waiting",
+   "status": "open",
    "style": "breakout",
    "regime": "uptrend",
    "created": "2026-12-24",
@@ -2186,7 +2186,9 @@
    "zone_hi": 938.58,
    "stop": 879.26,
    "t1": 991.36,
-   "t2": 1058.62
+   "t2": 1058.62,
+   "fill": 920.0,
+   "fill_date": "2026-12-24"
   }
  ],
  "card_log": [
@@ -2854,7 +2856,7 @@
  "alerts_sent": {
   "TECHM.NS|move|down": "2026-12-24"
  },
- "last_evening": "2026-12-23",
+ "last_evening": "2026-12-24",
  "results_history": {
   "500182": [
    {
