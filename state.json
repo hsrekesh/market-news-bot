@@ -379,72 +379,19 @@
    "ts": "2026-12-24T01:15:53.248319+00:00",
    "verdict": "positive",
    "why": "Global markets care because stable trade between the US and China prevents supply chain disruptions and keeps overall business confidence steady."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmV1NWdsSy1UdVd2LUtPZEsydnljSTU0V2Q5a3czSjVpYnhwSlJVV3NMU3Y4NGkwZjV0TUR6Q1JaWExWRVA0Mm1wSmo3Mk1VMk9FWUdiLXRJWm9UbC1LdFc5SE50dE9UZTd5aUdWbGUyblZwR01MZ3A5MkZGU0wzT2tFLUk3bmRw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (BBN Times)",
+   "title": "Brent crude oil prices fell 3.5 percent to $90.65 as Trump cooled fears regarding Iran.",
+   "ts": "2026-12-24T01:31:10.189010+00:00",
+   "verdict": "positive",
+   "why": "Markets care because India is a major importer of crude oil, and lower oil prices reduce overall economic pressure and import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e0efa1410fb45512",
-   "impact": 7,
-   "line": "Indian stock markets fell as global crude oil prices crossed 90 dollars.",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JQTh2U3Z4b1gtRXltQnZ1YnZ0UU92R1dqUFQwNzZmbm1LMlZFb3FSZ0c5QVVFX21hT3oxU3I3R3drRTBKc2RwLXlxaWx3d09fUjdNYW05S2g0MTFSQ0RBd0dJV01jdlJ0UU81QUpyNkV4cUpiZkk0Z3hxdjk?oc=5",
-   "norm": "sensex falls 377 points nifty drops 166 as crude oil tops 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil costs create cost pressures.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce consumer vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "alivenews.co.in",
-    "National Herald"
-   ],
-   "title": "Sensex Falls 377 Points, Nifty Drops 166 as Crude Oil Tops $90 - alivenews.co.in",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T15:09:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "6b78ce3277e069ca",
-   "impact": 7,
-   "line": "Indian stock markets fell as high crude oil prices and foreign investor selling dragged indices down.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNay1uek9kdS1hYV96OC1kX3phWThrMjBmS3BsaUw0ZFo1ejIwOUNRMkNhZS0zSW55SWJMTnZtcFM2R1E3TjhLbnBHZE1hTDNPb2hvalljRzJaZmJVMjFnemdfdGZKa19IcmgwQThvOGplLUhlcTN6NVBSSWRmb29pZDAydFpBOUlkYmtOR25JZUhObGJ3Wmp2THRFT01VUmZaZVlzMDN2QzFGbjdndElGQTNQLVM1NDZ5MEtmcQ?oc=5",
-   "norm": "dec 21 sensex falls 377 pts nifty slips below 25 600 as crude oil near 90 weighs on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "SBI was among the top losers as markets declined.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Elevated crude oil prices create cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Indian Awaaz"
-   ],
-   "title": "Dec 21: Sensex Falls 377 Pts, Nifty Slips Below 25,600 as Crude Oil Near $90 Weighs on Sentiment - The Indian Awaaz",
-   "topic": "Stock market decline",
-   "ts": "2026-12-21T16:28:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10627,7 +10574,8 @@
    "sentiment": -1,
    "sources": [
     "marketscreener.com",
-    "NST Online"
+    "NST Online",
+    "The Edge Malaysia"
    ],
    "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
    "topic": "US interest rates",
@@ -10737,6 +10685,57 @@
    "ts": "2026-12-23T23:17:48+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c219ed4f76683cdf",
+   "impact": 5,
+   "line": "Brent crude oil prices fell 3.5 percent to $90.65 as Trump cooled fears regarding Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmV1NWdsSy1UdVd2LUtPZEsydnljSTU0V2Q5a3czSjVpYnhwSlJVV3NMU3Y4NGkwZjV0TUR6Q1JaWExWRVA0Mm1wSmo3Mk1VMk9FWUdiLXRJWm9UbC1LdFc5SE50dE9UZTd5aUdWbGUyblZwR01MZ3A5MkZGU0wzT2tFLUk3bmRw?oc=5",
+   "norm": "oil price today brent falls 3 5 to 90 65 as trump cools iran fears what it means for petrol prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil producing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs benefit vehicle usage and transport economics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "BBN Times"
+   ],
+   "title": "Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices - BBN Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T01:24:23+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "90ca05e5df6b9d0b",
+   "impact": 4,
+   "line": "Donald Trump stated that the US central bank is the country's biggest problem and demanded the lowest interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlQ2STF6QmhuT2k4YlEzM1Vrd242aEJ2X01PWThUSDBxaGpCV0JLSWlCWFFiLW0xeTdwMHNoTXdxOTB0cWsyaXpGemVCRVRxR1llOG5hTkJqSWZUalpQLWIzeGlaTl9NSGxrZFlOMmNuVVBrNFE2cm9hTUFtTm41ZHV2X3RjckF5V0VPRTh0bjBIZ0w4MzNBUHptT2ZOTWgzWk8xU9IBqgFBVV95cUxPUk9FVm1XcGoxRGF4YTBvTC1ySzJwOEt3al92Zkg5Wm1Ha3hHd2lVYlUxbzBLZENFZWhWRUlWVWMtU1otQ3hDdXlHR0x6UmEzSGc3Z2U4c1E1YXNUVEV2ekpDYWhYSDBvTmhFb2ltNWZueEJ3YjdRU00zb3phREliQmN3cF93WGxkcEpSRWt3M25xM2gyNHNWejYydExQOTJCWDlQdWdzd3M3QQ?oc=5",
+   "norm": "trump says fed not china is us biggest problem calls for lowest interest rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Firstpost"
+   ],
+   "title": "Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates - Firstpost",
+   "topic": "US interest rates",
+   "ts": "2026-12-24T01:21:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11579,16 +11578,6 @@
   }
  ],
  "seen": [
-  "3432b40d28f1b1fe",
-  "066fd4089d449eec",
-  "c5a7dfc0a27e4c9a",
-  "4e6673674756098c",
-  "61fcb47cb27c6092",
-  "58e22b8f3d629e69",
-  "62a06f2c97834cf8",
-  "f760d7a9b97b4ff1",
-  "6cab965068bc53db",
-  "831fb599fca6b7a5",
   "5bd40a5eb835b98c",
   "d33ca388fe8fbb2b",
   "14136eebf7ad093b",
@@ -15578,6 +15567,16 @@
   "a14dafd4defc1470",
   "92bbe75b8eb9ca4e",
   "1bb21cc4d7cb4e93",
-  "d070774ca26a1d02"
+  "d070774ca26a1d02",
+  "394ec49679705fe1",
+  "6406d7c37f1f208a",
+  "d40b6b79af4f926a",
+  "647182bf68da4337",
+  "ca16d234c504685f",
+  "77662e5711f7db24",
+  "c219ed4f76683cdf",
+  "dbcba6bdfea723d9",
+  "da4973863dee1e67",
+  "90ca05e5df6b9d0b"
  ]
 }
