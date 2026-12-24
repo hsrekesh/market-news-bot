@@ -39,67 +39,29 @@
    "ts": "2026-12-24T03:45:50.728044+00:00",
    "verdict": "mixed",
    "why": "Global investors watch US interest rate policies closely because they dictate where large amounts of money flow across the world, including India. Comments from major political figures regarding central banks can create sudden shifts in market mood."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeE04ajNiVjF6MW1UbGNQZy1HWnZqYm0zWERrdm45dWRnbFdPNENfS005V0hjRzBVQV8xTmt2dTVVZVctcWpoWWFTcEpQalJmZDk4MGZPWFVvMjhiN3Z5X2hfTUFIZzNIMUl4elk3TU90bG1DbGtkb2xSLWg1UnI1NlZjZWpXeWZzYm1tYXhfWEpTUFZObWpURWczaGQtdXZESlFrOGpB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "The Indian rupee opened stronger against the US dollar at 92.81 as global oil prices paused.",
+   "ts": "2026-12-24T04:01:25.367478+00:00",
+   "verdict": "positive",
+   "why": "Markets care because currency strength affects import costs and overall economic stability in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXE1SmpXbXc5MnYyQVBtcUF3S3U3QzJLQ0ZucHNfVU5uOHptNHYteDE5MUZzMENYVXlNQVk5MHZvanZ3UFdkQVY0aTZQTzRqNjg1QVJsSFV5d2NHMnM5ZWJJdzJLMEFsUnV4VXFyVTZsOGp0VEdlaGpPMnVOZFpQLXZVX05mdWxKUlpXRDRacXFWcnJQZndHWTV4dlZSZUdJcXNSMUFQZmVGUHMzcFhGbmlCN3N4c244dnRPYnBmYlBYSWRlMzdMYWFZS1JfSl9nRGJqR9IB2gFBVV95cUxQOFV3VFN4S29TZlVGTlpKTjdzOEJrMkMwajVqbl93dE9HZllxaGtIYTJWZW9BcTJRR2dybmRRRXhWZlhINmlMUl9VWEpTejhtSFdxUlBLX1RLY1FzSHIydzBJb2V6QlRTNmFZQVZlcVUwMlhPQlNiR1NkMjhqZVk3dnJydmlSTDRKanR5TlhQS0V3ck40TmR4R2hsRUMzLXNOYVBkYlhxWHUxVU5OdWlQN2k5S0g5SVBEaTAtdHRaM3lUVmF0UHdNWGpYU0NxeVAzWnV4Q3hnN1RwUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (News9live)",
+   "title": "Indian stock market indices Sensex and Nifty opened lower despite supportive factors like falling crude oil prices and a stronger rupee.",
+   "ts": "2026-12-24T04:01:25.367478+00:00",
+   "verdict": "negative",
+   "why": "Markets care when major indices move against expected positive economic cues like cheaper oil and a stronger currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3cea2a3cb0a4048d",
-   "impact": 5,
-   "line": "Gold prices dropped because crude oil prices rose and the US Federal Reserve kept a strict stance on interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5",
-   "norm": "gold tumbles amid advancing crude oil prices hawkish fed outlook",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are advancing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook - Nasdaq",
-   "topic": "Gold and oil prices",
-   "ts": "2026-12-21T18:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0f2b60ee6f68b072",
-   "impact": 3,
-   "line": "Diesel prices dropped because crude oil values fell.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWVOdFA1cldBR1B0emg2Y0FYSGdnUWY5U1lSb09ab2pocmdUdF9BUjAtSFBxMHpUb1NVeWJacGpQRFVXSTVQd2ZuTjRib255UXVKc09VeE56cHgydnRZNy00Yk45emtiRTF0SjJmRldyMkhxVWxuM29DT2tiOVctNXQ1bVREVklsVW8xZC1JX2ZrX2s?oc=5",
-   "norm": "diesel prices respond to falling crude oil values",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil values reduce fuel prices.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can benefit transport and vehicle usage.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Canadian Cattlemen",
-    "Manitoba Co-operator"
-   ],
-   "title": "Diesel prices respond to falling crude oil values - Canadian Cattlemen",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T17:00:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10183,7 +10145,8 @@
    "sources": [
     "Reuters",
     "Livemint",
-    "TradingView"
+    "TradingView",
+    "marketscreener.com"
    ],
    "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Reuters",
    "topic": "US inflation rate hikes",
@@ -10360,14 +10323,73 @@
    "ts": "2026-12-24T02:03:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "036fca2cd85a073f",
+   "impact": 5,
+   "line": "The Indian rupee opened stronger against the US dollar at 92.81 as global oil prices paused.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeE04ajNiVjF6MW1UbGNQZy1HWnZqYm0zWERrdm45dWRnbFdPNENfS005V0hjRzBVQV8xTmt2dTVVZVctcWpoWWFTcEpQalJmZDk4MGZPWFVvMjhiN3Z5X2hfTUFIZzNIMUl4elk3TU90bG1DbGtkb2xSLWg1UnI1NlZjZWpXeWZzYm1tYXhfWEpTUFZObWpURWczaGQtdXZESlFrOGpB?oc=5",
+   "norm": "indian rupee opens stronger at 92 81 as oil prices pause",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Paused oil prices reduce immediate cost pressures on energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Indian rupee opens stronger at 92.81 as oil prices pause - NewsBytes",
+   "topic": "Rupee exchange rate",
+   "ts": "2026-12-24T03:44:43+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a90cadccfb01a899",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty opened lower despite supportive factors like falling crude oil prices and a stronger rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVXE1SmpXbXc5MnYyQVBtcUF3S3U3QzJLQ0ZucHNfVU5uOHptNHYteDE5MUZzMENYVXlNQVk5MHZvanZ3UFdkQVY0aTZQTzRqNjg1QVJsSFV5d2NHMnM5ZWJJdzJLMEFsUnV4VXFyVTZsOGp0VEdlaGpPMnVOZFpQLXZVX05mdWxKUlpXRDRacXFWcnJQZndHWTV4dlZSZUdJcXNSMUFQZmVGUHMzcFhGbmlCN3N4c244dnRPYnBmYlBYSWRlMzdMYWFZS1JfSl9nRGJqR9IB2gFBVV95cUxQOFV3VFN4S29TZlVGTlpKTjdzOEJrMkMwajVqbl93dE9HZllxaGtIYTJWZW9BcTJRR2dybmRRRXhWZlhINmlMUl9VWEpTejhtSFdxUlBLX1RLY1FzSHIydzBJb2V6QlRTNmFZQVZlcVUwMlhPQlNiR1NkMjhqZVk3dnJydmlSTDRKanR5TlhQS0V3ck40TmR4R2hsRUMzLXNOYVBkYlhxWHUxVU5OdWlQN2k5S0g5SVBEaTAtdHRaM3lUVmF0UHdNWGpYU0NxeVAzWnV4Q3hnN1RwUQ?oc=5",
+   "norm": "sensex nifty defy lower crude and higher rupee to begin in the red see gainers laggards",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "News9live"
+   ],
+   "title": "Sensex, Nifty defy lower crude and higher rupee to begin in the red: See gainers, laggards - News9live",
+   "topic": "Stock market opening",
+   "ts": "2026-12-24T03:54:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  },
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T02:31:13.673042+00:00",
- "last_risk_check": "2026-12-24T02:46:01.849883+00:00",
+ "last_risk_check": "2026-12-24T04:01:25.367478+00:00",
  "last_wrap": "2026-12-23",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11210,24 +11232,13 @@
   {
    "score": 42,
    "ts": "2026-12-24T02:46:01.849883+00:00"
+  },
+  {
+   "score": 41,
+   "ts": "2026-12-24T04:01:25.367478+00:00"
   }
  ],
  "seen": [
-  "3f440039d89cdef7",
-  "8a98fe0ff6f561ba",
-  "b61eba37636be2a6",
-  "696e9818f6396d1a",
-  "3b7a393245c55757",
-  "8e7fb596a8a19709",
-  "4d556e3f70a4dfac",
-  "d3b9827ef2eacbcc",
-  "4a4bce1ecbc0ef69",
-  "09a45aee9591347c",
-  "c856ed297ac5e8cf",
-  "ab569d24ff361af9",
-  "37e76a719ce747cb",
-  "5e0ecc2cf0763a8c",
-  "76d38744b747c77f",
   "4675700ca0beaa95",
   "8c88c68234886072",
   "8075514dfc2a5174",
@@ -15212,6 +15223,21 @@
   "2ce1bdae854f7083",
   "6e737f1ae3cc162e",
   "de339e0973c45164",
-  "a1a1321eed99f93e"
+  "a1a1321eed99f93e",
+  "deb56c663ff292b9",
+  "dd98eba87cab33da",
+  "a36c69acf05c31bd",
+  "0eafda9ed9836f79",
+  "81b1bf86bdcc53da",
+  "09af67e5a74d94cb",
+  "4c0cb4d8c3258a95",
+  "7b520b1567acd061",
+  "8edb3dffada01ddf",
+  "f58268a794653ac4",
+  "d28944c40193f2c2",
+  "036fca2cd85a073f",
+  "d4d0ca2bcb9e1da4",
+  "7aa06690718b5ea7",
+  "a90cadccfb01a899"
  ]
 }
