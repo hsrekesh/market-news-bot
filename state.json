@@ -65,32 +65,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "f989c3338fb93f09",
-   "impact": 5,
-   "line": "Crude oil prices fell due to fears of an oversupply, despite tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2NlRWp0b2RYc3Z0RWNpb0lZaXpFQ1kyeE5KTzVaM0F4ZTBiX19hTHdod01jWXA2WHFlLV9QeVBqZkRCLVE2eWFOR0xqZHBkdUtEai1JSlRpRTBuUTVsVVJ2TUZ6SGhvT192WlpIOFV3ZzF6czVXam1FUUMzWUFWMmFoaXJtVTFoWWc5SmozR21PbE9kWUp3S0xGVVVXRW9KZy1lODFqdy1rQ29lR19ibjVDWWpxVVlYeEFTUQ?oc=5",
-   "norm": "crude oil slips as supply glut fears outweigh middle east tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "APAC Media"
-   ],
-   "title": "Crude Oil Slips as Supply Glut Fears Outweigh Middle East Tensions - APAC Media",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T17:22:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "0e8fca13de04989c",
    "impact": 5,
    "line": "Oil prices have increased due to ongoing tensions in the Middle East.",
@@ -10369,23 +10343,36 @@
    "ts": "2026-12-24T03:54:43+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "35d76c17687c86e6",
+   "impact": 3,
+   "line": "Brent crude oil prices are currently searching for a higher low level in market trading.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDhWZlYzbjRvNUJPSVZvdWVHQkZBTjUwSDh2aUQ4NlFVQVFSZkFEWEpvQXFwejVGUEN6N2FWX3FENzVlU3J0ZUk4R2IzSThlLTlSTzZ2bnVjaUw4M2pTTFlTWm9rUTlFRjR1UEdlMjNDVEd5U2s0M25QaDBYWjRBZi1zTnpOR2J6RDdHM0VTOVpnZXR6LWE2YmNpLVVzbllqQjhkMGUzRHZXNmluckVtdHJ2VkZKQzdrLWpyWEJNRF9xZlhPc2hkQ0lHS1UzUzI3QURmWnFabEdLTlg4?oc=5",
+   "norm": "brent crude oil searches for a higher low analysis 24 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price trends directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Brent Crude Oil Searches for a Higher Low – Analysis –24-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T03:13:51+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-24",
  "last_digest": "2026-12-24T02:31:13.673042+00:00",
@@ -11239,29 +11226,6 @@
   }
  ],
  "seen": [
-  "4675700ca0beaa95",
-  "8c88c68234886072",
-  "8075514dfc2a5174",
-  "828f4de253b54450",
-  "8e2c33c162e12ec4",
-  "3d14d6c80b06791f",
-  "91db46beeac8dd11",
-  "815135143221eaee",
-  "58a9e16dc5f829a1",
-  "8388481cd55a900d",
-  "c10eb3eabdd3496f",
-  "0d060256c2701738",
-  "9ac06c3adbecbe46",
-  "585ac0384ed676c4",
-  "b30b946f471cdbe9",
-  "0739b1ff78557a14",
-  "1abe687a6e8d3a2d",
-  "80732f82cfae6897",
-  "b8a55c6e1fcf2313",
-  "f731e9305d6dfdc5",
-  "bcd71f469fde4e71",
-  "64b22a9c6085c7d4",
-  "873b6c1d564ce5b1",
   "94f47adbccc3005e",
   "736367b4b01ca59f",
   "58183b24decc741c",
@@ -15238,6 +15202,29 @@
   "036fca2cd85a073f",
   "d4d0ca2bcb9e1da4",
   "7aa06690718b5ea7",
-  "a90cadccfb01a899"
+  "a90cadccfb01a899",
+  "c449e5bddbcc589b",
+  "1e8814ad12e2faf9",
+  "6451579c5b29b5c3",
+  "d73a73bca7dc9a9d",
+  "4852218ad5b071e2",
+  "d5acee14355e23e0",
+  "49ad7d80670fc8b7",
+  "d451aa98265084fe",
+  "cab07e4b5d96ca89",
+  "2faedf5176691086",
+  "a25e498216127852",
+  "cf15c885e5915f74",
+  "4ead0f6056c81ae4",
+  "6f6b7ecc2f746f9d",
+  "3890d487d556b914",
+  "e65a64d1c31d4116",
+  "d4415f9a846bc7f7",
+  "c65c400304fcf896",
+  "b7bfd970d9eeb304",
+  "69a42038af8230ef",
+  "9011dd144b6989ea",
+  "35d76c17687c86e6",
+  "335dfa85915554f8"
  ]
 }
