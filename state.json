@@ -119,88 +119,39 @@
    "ts": "2026-12-24T14:31:11.964483+00:00",
    "verdict": "positive",
    "why": "Markets care because foreign investments bring in foreign currency and support economic growth. Higher capital inflows strengthen the rupee and provide liquidity to financial markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "US inflation remaining high has restarted discussions about the US central bank possibly raising interest rates further.",
+   "ts": "2026-12-24T14:45:52.801853+00:00",
+   "verdict": "negative",
+   "why": "Global markets care because US interest rate decisions influence where global money flows, affecting currency values and stock prices everywhere."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0pTZ0VPQndKN01FVHlEQ19JeEdUSUtBRnp3TDJTLTJpaWFETl9rOHR4c0pHYXNhc0t6NWtZeDJ0dFpUVmNyUUxDd3VFSmxKb2I3R3M0SzM5UzBiN2xYOVlSSklPMEZfNGNmTkJCRnAwdEFUZ1ZEZ0FkWVE5c04xRVJ3MnVRaUFfel9URm9ENjJ3Z0FVYS1hTGZvYTVySS1VQ3lfX2tic0Rzemp0aXNhag?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Indian Masterminds)",
+   "title": "The Reserve Bank of India stated that the Indian economy remains resilient despite ongoing inflation and global funding risks.",
+   "ts": "2026-12-24T14:45:52.801853+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the central bank's views on inflation and economic strength guide future decisions on interest rates and borrowing costs."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOVJuTlItOGpFdHI1RkFZVjBrZld4VmlObGlPRzNIblZHQkFwZXh6ZkU1UmdwdndPUS1UM0Fmc1d3d2ZIYk96YjQtdENuUjFuY3NxTmRGa0NZMmxTQ3l5b3kxZXhwRy1yM19MSmlpeXZkV1oweHh6M1FZY0tIUQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices stay above 90 dollars due to tensions in the Middle East.",
+   "ts": "2026-12-24T14:45:52.801853+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3f25fb7c8a67ab86",
-   "impact": 7,
-   "line": "Indian stock markets fell due to rising US bond yields, a surge in oil prices, and foreign investor selling.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemlFNkxaYzVVcEFtX29ZamxaMzhMZlNzX2oyMFNOVjlKelVrQUdPcG9mUFVPMFA4UlBvcE1zTGY1V0pqNXU1THdZcU1zd21VNEcyNDZWUVdzVU5xYm9JcHpFU1hkVE1jVW9LckNDUWJYZGNvcVdpeTQ5VGZaenpLeDJPanFQUnNsdktsVU52MzZFZzdlSnoxUnBwbXBPR3Q5V2NfYkVSWDJRLTZZcjZPMmhOVVBDNkhsLTl1c1JaWEk?oc=5",
-   "norm": "why indian stock markets fell today us bond yields above 5 oil surge fii selling hit sensex",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Surging crude oil prices create cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "KalingaTV"
-   ],
-   "title": "Why Indian Stock Markets Fell Today: US Bond Yields Above 5%, Oil Surge & FII Selling Hit Sensex - KalingaTV",
-   "topic": "Indian market fall",
-   "ts": "2026-12-22T07:54:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a1360e85067a3126",
-   "impact": 5,
-   "line": "Asian Paints and IndiGo shares fell by up to 2.4 percent as crude oil prices stayed above 90 dollars.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFdjVlJUcGlIN0Vmd3l3SHl2cDI3SWRETVU5Z2lOTHBiZXh0NkEydGxMallvTHlmQTNTSTVDMUx4OWQ5TjFxNXhwLUctRFVpdEhiWW1PdnQydUljSFlVaFZhMTFkdFpreGViVWtSNUd1UUU5OFhNZDM0RDBnUzk2Ui0zWVZicFZWeHlLVUtVbTJET0t1R0liS1hKV2xpdnpPMWRiRTctVkdOMEQ2X1QteExoMFNXcWppSmgxeVlSNW40eDJ3VDZPcWtMT3UtNWg0SEcycHJJSElHdTFKeGVBeHVobnhCQ3FrYkJPZE9ZZU5Nb051?oc=5",
-   "norm": "asian paints indigo fall up to 2 4 as crude oil holds above 90 paint tyre and aviation stocks slide",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Tyre makers face higher raw material costs when crude prices rise.",
-     "sector": "Auto"
-    },
-    {
-     "direction": "down",
-     "reason": "Aviation and transport companies face higher fuel costs.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingView",
-    "Moneycontrol.com",
-    "LinkedIn"
-   ],
-   "title": "Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide - TradingView",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T08:16:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "ca75079697a75d12",
-   "impact": 5,
-   "line": "Morgan Stanley warns that US tariffs in 2027 could bring fresh inflation risks and test global markets.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeHZRbVVEazA3eXQ5eUpVS2h2VGhYOVc2U1oxVEk5N1ZuZUlRb09iOTRFVDdGZ2hpUW1SU3oxTHRuM1Z1T1hLYUFwRGpYSXp2RERkNkNMTDh3aDRIYVl0TmJzVy1HbW5qUmM2NkFPRWU1cW83SURnWGVRTVlrSG9MN3B0M2xwWHp6Z05CZzdmX1Fic1dNSUNnWmx2b3E0bS1DdjdHaExmQm9lUHF2Y0I2Tk1Dc1phd1hyUEdtaWRHR254X3o5MVRHdNIBzgFBVV95cUxQSkFORGNMQVlPUHlvSVFYQVU2bzNUeVF5R29VUWhqNXh5dWlYT0U5cGx1NmswbE5vQlUxOG53dmg1UkMwVVc0c2tHNFNlakJTOERJc2pUek85M3BNeFBpdmFjcnBEZFp6MlVpVmZsaTJ6MkRLckdFUWRjNUNXZUp2U2FhRUlQMUR5Y0lpT2dTR1d2QW1Wa01HV0dZckdBcWRmcllfRnVyTXUtRmdoaS1UeC11Nm5TQnB5UmFWV203VWVlc1p2d09wUEltY3NpUQ?oc=5",
-   "norm": "us tariffs set to test global markets in 2027 morgan stanley flags fresh inflation risks",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "US Tariffs Set To Test Global Markets In 2027, Morgan Stanley Flags Fresh Inflation Risks - Free Press Journal",
-   "topic": "US Tariffs Inflation",
-   "ts": "2026-12-22T08:24:49+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10342,7 +10293,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "24/7 Wall St."
+    "24/7 Wall St.",
+    "Yahoo Finance"
    ],
    "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.",
    "topic": "Crude oil supply",
@@ -10401,6 +10353,89 @@
    "ts": "2026-12-24T14:16:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "94765569b4f21fe6",
+   "impact": 5,
+   "line": "US inflation remaining high has restarted discussions about the US central bank possibly raising interest rates further.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
+   "norm": "sticky us inflation reignites debate over further federal reserve rate increases",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US economic shifts and interest rates directly impact earnings and sentiment for Indian technology companies relying on American clients.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-24T14:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "63d325ebb5588f0e",
+   "impact": 5,
+   "line": "The Reserve Bank of India stated that the Indian economy remains resilient despite ongoing inflation and global funding risks.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0pTZ0VPQndKN01FVHlEQ19JeEdUSUtBRnp3TDJTLTJpaWFETl9rOHR4c0pHYXNhc0t6NWtZeDJ0dFpUVmNyUUxDd3VFSmxKb2I3R3M0SzM5UzBiN2xYOVlSSklPMEZfNGNmTkJCRnAwdEFUZ1ZEZ0FkWVE5c04xRVJ3MnVRaUFfel9URm9ENjJ3Z0FVYS1hTGZvYTVySS1VQ3lfX2tic0Rzemp0aXNhag?oc=5",
+   "norm": "rbi bulletin flags persistent inflation and global liquidity risks says indian economy remains resilient",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Inflation and liquidity trends directly influence bank lending rates and credit growth.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Indian Masterminds"
+   ],
+   "title": "RBI Bulletin Flags Persistent Inflation and Global Liquidity Risks; Says Indian Economy Remains Resilient - Indian Masterminds",
+   "topic": "RBI economy update",
+   "ts": "2026-12-24T14:35:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "75348d42506704a0",
+   "impact": 6,
+   "line": "Brent crude oil prices stay above 90 dollars due to tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOVJuTlItOGpFdHI1RkFZVjBrZld4VmlObGlPRzNIblZHQkFwZXh6ZkU1UmdwdndPUS1UM0Fmc1d3d2ZIYk96YjQtdENuUjFuY3NxTmRGa0NZMmxTQ3l5b3kxZXhwRy1yM19MSmlpeXZkV1oweHh6M1FZY0tIUQ?oc=5",
+   "norm": "brent crude holds above 90 amid middle east tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit energy producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can hurt vehicle demand and margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude holds above $90 amid Middle East tensions - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T13:10:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10413,6 +10448,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "17a44c3c8f25a728": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -11301,26 +11337,6 @@
   }
  ],
  "seen": [
-  "1b3f36ab3d2ca8d3",
-  "d212c22eea33f77f",
-  "32c3df05183a4c38",
-  "7cd3f7c196f44421",
-  "235d1d4d5217c841",
-  "f7475329fb8ce799",
-  "1eb7a516539ccb50",
-  "ae16714775118002",
-  "d95edf1f2d357da1",
-  "51d81828506fd993",
-  "21767e5358678f1b",
-  "1018006be5b9414f",
-  "4071ea652196b839",
-  "13a867b90a31caae",
-  "d01fe3e3767fcf2d",
-  "621d57696618ea38",
-  "aa65b221d9fe3e8e",
-  "5306c2d86f404b3d",
-  "dcd27905a14f89a9",
-  "cfd996b9ab66987b",
   "f0a2be3d6e6f2820",
   "72ce94e3d8997d39",
   "670e20b4175ef4a9",
@@ -15300,6 +15316,26 @@
   "d6757bd5d3ffac08",
   "ec02be49208a81a4",
   "b3b508ed1dce9f72",
-  "538e05fd7188e158"
+  "538e05fd7188e158",
+  "fc749f1ca2e531b8",
+  "c6091a6508c8cbba",
+  "76e35a8a62445471",
+  "852f7329519697b1",
+  "ae45f3b6ac3dbcaa",
+  "e3f92271facec1d0",
+  "adf0d29062d1dde4",
+  "41ec65843d556b96",
+  "7fb34731d779997b",
+  "310c855b75cd4e56",
+  "b3c9fb13c7b6b832",
+  "858dd485b7de8c69",
+  "1e08c300eb511e5e",
+  "0e285172ed6ef90c",
+  "f71212e44df447c8",
+  "4d08c888fe3ecfb5",
+  "94765569b4f21fe6",
+  "63d325ebb5588f0e",
+  "75348d42506704a0",
+  "6eebf1edfa45e160"
  ]
 }
