@@ -19,124 +19,19 @@
    "ts": "2026-12-24T03:01:28.276283+00:00",
    "verdict": "negative",
    "why": "Markets care because actions by the US Federal Reserve influence where global money flows, which directly affects Indian stock prices and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "Global oil prices fell after Donald Trump ruled out immediate military action against Iran.",
+   "ts": "2026-12-24T03:15:54.193453+00:00",
+   "verdict": "positive",
+   "why": "India imports a vast majority of its crude oil, so lower global oil prices help reduce the import bill and ease inflationary pressures."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b73d775cc43d7ce9",
-   "impact": 5,
-   "line": "Attacks on Middle East shipping support crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSnlIRGpvTk0zdVMyNDBQUVcyUFFrSmZqTnAxaGloMGJFekIzMFdCUUhKR0c2QUhjTUtaWFVKWlRoSGtENTNCSS1nRkVSMmJrRkFCazczeXRfQU1xODJNUDcxQ0xXNFFDdFZBcnRkV1BQTDJZb0xjT2k4QTF2eGhXNl81TndhcEEzUlEwNXhlUQ?oc=5",
-   "norm": "attacks on middle east shipping underpin crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Supported crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Nasdaq",
-    "Barchart.com"
-   ],
-   "title": "Attacks on Middle East Shipping Underpin Crude Oil Prices - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T18:07:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "603ba05602b8e470",
-   "impact": 4,
-   "line": "The Reserve Bank of India's sub-committee reviewed risks to the financial system, focusing on weather and world tensions.",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbGFhZlJ4SHdMRkkyV3I4QWxQLVVjWVU4c2drVFU3aG04SDFSWGhiYWpjdS1hSGdLU1B0dHlNamFWaTQxLUdLdWU4S1BRODhoeHFvYmtrUnNreEVTTy1iOGZBRHk5TnFISWtLcDZLMXVlY1ZjU29ZN293ZWdrdURLc1N4aUpscUxGTmpRNm85dWstVGNJaTNMZHRWYm1QNERBOGNHX25oTXJtTWwxMVVXN3cxZGRyT3cxRnZ0QVVteWxWVXBEYWZDZkluV2hFNTh5OTFTWTZTc2pUZUpTUl9IaVl6OTVtQ3k0ckVpZjF3SlB4WkwzMFJxMW5VcHBUQ3lPUGI2UnlSSXlRUdIBjgJBVV95cUxPTTdlcjVRXy0zT0JKV2l0U2pCYTVUd2JfUmNJTXpYSldjQ2I2QVRoRHBKeFQ4U1QxVzY5OF94TFlVbUkzU2ZkandWeVBhemt3V0VZRy05OE4teWkzYUpISG1pR2F5UnFhbk9aeVpSU21mVThKdlg3dUV4T19sY3JicWRzZVhjTGlRS0ZjeVM4azhaSGdvN2F0Rmh0TE0xWE9WN2w3ZWs0X2sycHZ1SEwwQmFiQnVvTVlzOWRmNHpfWklETFhfNDFHS3h1ZHZTbW9MYUNYZ1MzM3lvbGRLMHFOY2JaMGo5SGlqcmhDeWhHclpkTFk4M1ctX0JJWERHdXVmOWU3YkNMQXBTbHRBR2c?oc=5",
-   "norm": "rbi governor led fsdc sub committee reviews financial stability risks stresses monitoring of weather uncertainty geopolitical tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "General financial stability monitoring affects overall banking health.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Tribune",
-    "bfsi.economictimes.indiatimes.com",
-    "cfo.economictimes.indiatimes.com"
-   ],
-   "title": "RBI Governor-led FSDC Sub-Committee reviews financial stability risks, stresses monitoring of weather uncertainty, geopolitical tensions - The Tribune",
-   "topic": "Financial Stability Risks",
-   "ts": "2026-12-21T14:58:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5e288db3a5932782",
-   "impact": 5,
-   "line": "Saudi Arabia's crude oil exports reached an eight-month high in October.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUE5TWElkM0dOdl9CTkpTS09YOVRRZ3N1b1NZc2VVVm10azQzNHFCSWgzVGZmZVJuTWY2MFNGbDJzTWdsRVZfUUN0YzE2QjU1T0M1VWE3dkRWVW1vQ0pkWlZWMl9VTDVuYjdjemQxUFA2SGlVTDJNa2JuNldvZDh4bldlMDZiWFFxY0pfRi0tYkc2UmtONFhnQ3ZBd2ZFaHZ1WjBmSWpPM1BmUEdxWkV0QUptTFUtTlNTeUZYTzdZekh5Y1FqM1dYaUZKanRBZnRlZlE?oc=5",
-   "norm": "saudi crude oil exports hit eight month high in october data shows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher Saudi crude exports affect global petroleum supply and energy market dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView",
-    "Reuters",
-    "Business Recorder",
-    "Forbes Middle East"
-   ],
-   "title": "Saudi crude oil exports hit eight-month high in October, data shows - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T15:02:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4789b90c87a7a4c6",
-   "impact": 7,
-   "line": "Global oil prices rose after strikes in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXpzUEptZ21zdTR5SXYyQW5UbUE5Vm9OM2lMcGZmY2VuWklRelZLQ19Ea2lfamtPeXVzZklTeWJfNGxKVjFLekdEeGViLTQ5YkFYblplMmJ4UTlHMzZOak1mVUY3dEQtV19KVjJIeEhBY1VoVi1XcFdTVXlCX3pRX0hZbjJpZExhT2xGRzFVMVVNY3JkV0hZVThlcVVvNFVqRDc4VmFnc0ZoQm1DVjRkTnpIdU1yQ0dLV3U5dHljOE1MZw?oc=5",
-   "norm": "oil price forecast brent tops 90 53 wti 81 74 on hormuz strikes 94 90 and 85 16 in play",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can hurt vehicle demand and company margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast: Brent Tops $90.53, WTI $81.74 on Hormuz Strikes; $94.90 and $85.16 in Play - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T17:50:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10354,13 +10249,112 @@
    "sentiment": -2,
    "sources": [
     "Reuters",
-    "Livemint"
+    "Livemint",
+    "TradingView"
    ],
    "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Reuters",
    "topic": "US inflation rate hikes",
    "ts": "2026-12-24T02:33:08+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ad574b76853ccc2f",
+   "impact": 4,
+   "line": "Trump criticized the US central bank, calling its interest rate hikes absurd.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTjZMVGJjbHk2WS1rYldvc0M4ajNjTHpTRWVJZGMwY2dHU2lWN3FRNmZXWG42RlZlTW5EWmJaQkNSNUpCUU1OdGd3YUVhYUJDMGtDaWhzYjk3eEZ4UUtpRjd4d3FJa0F6UzhsdE9wS0E5OUlFenVaRTJhdWRxbVpwQ2FORWtFTjZ5eFdyZDlDZTJJQXNrOUxqR0pDajEtWXNX?oc=5",
+   "norm": "trump lashes out at the federal reserve again calling it the biggest problem in the us and labeling rate hikes as absurd",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd. - 富途牛牛",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-24T03:01:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9f8547e05d037fdc",
+   "impact": 4,
+   "line": "Crude oil prices may test a support level at $89.79.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDhtUHhEdjJCOTVnTUZWVFQyT2VzU3VxX0FIUmhwY1dvU3pfaWVuVER2VE51U0oxcktMTThTZ0dQbHRZSlc5UkN4SVZoQ0Q2Umx3TGZtX1lMMlhKckszeC1yRTlGNS1QYlBXMWxEV25meEJYakE5ZldzRDhHT0E5WFVsR3hGdHZVWk5hYXNaVFBoSmNKNmpYWXY5cGdNeExBQmp0dWVZTHc?oc=5",
+   "norm": "brent oil may test support at 89 79",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Brent oil may test support at $89.79 - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T00:44:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f617e1a8ca889f96",
+   "impact": 3,
+   "line": "Crude oil prices are showing some positive price movements based on recent market analysis.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0h3WHFLRGpMYXhuMDM4ZTJMM2g2VVdpY2VlQ0xTYmtjcHd3aGlmWmdKNnpZU0toVmFJYnl3bFNmVDRINnphRW1YRy1iVFlRVXpjNXI0S21iaENhVFZkdkhfY094Slg2dTZQYk5JZU1UaUc5a0RuNzExVkw2SFpCazNmWnBrSTFCcWZfVDNqSnVGY0ZfSFRTNjA2WW5FZ3NIbmNtRDF0Ti11d3JIS1Q2UFhjZHQ1U0JRLVlRREFocHpvT0w2cHVuSEYzTjZWQQ?oc=5",
+   "norm": "crude oil shows new positive signals analysis 24 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Shows New Positive Signals – Analysis –24-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T02:46:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0c7dabd7cfff0a8e",
+   "impact": 5,
+   "line": "Global oil prices fell after Donald Trump ruled out immediate military action against Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "norm": "oil prices drop as supply fears recede after trump rules out immediate iran action",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for upstream oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T01:52:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10373,7 +10367,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "0c7dabd7cfff0a8e": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "3b91dd4d724aa70c": 1,
@@ -11215,23 +11208,6 @@
   }
  ],
  "seen": [
-  "6a8dfaf7e16f303b",
-  "6f2d8b0c53c5ca3b",
-  "4ee2f6f1768a5e0b",
-  "e76e1c6fde3632ee",
-  "19b72f1bc53efcf0",
-  "e2cdb36f6ed3ee58",
-  "7368211f9aac5245",
-  "8818c87bb76f551a",
-  "273eacf2a291dbb7",
-  "41e2a1b85e03fda6",
-  "77dd7ab1fa928c81",
-  "8ba940cc667d9c02",
-  "4a80d64c0b440da6",
-  "ffff786da3aed29e",
-  "213d0e116e1155cb",
-  "d1f72bf670704e9a",
-  "0978fb0faef63e9a",
   "e56ad48db27a492b",
   "ef22ba0eaed5cd28",
   "bc61b8d5fd91416a",
@@ -15214,6 +15190,23 @@
   "2e2ecae696028818",
   "e9e0a9a3b8ed172f",
   "cf1fd40a62514c3a",
-  "3dfa8213c337b7e6"
+  "3dfa8213c337b7e6",
+  "e7a5352cabe0a649",
+  "bd1723a28e2c9084",
+  "a55407c8efdd3d33",
+  "f235c0759b2b1e34",
+  "6ecb546ff78efe1b",
+  "9a86b1549a76fd4c",
+  "9c4e90c15fe74989",
+  "a16d9e34a8aa3160",
+  "537d18bfd9d12520",
+  "9ccdc7355ad4fbff",
+  "d7d715da0d1fe5b1",
+  "ad574b76853ccc2f",
+  "21b1b81876ed35f0",
+  "226dc78cba508dba",
+  "9f8547e05d037fdc",
+  "f617e1a8ca889f96",
+  "0c7dabd7cfff0a8e"
  ]
 }
