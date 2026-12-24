@@ -69,35 +69,19 @@
    "ts": "2026-12-24T13:45:53.977553+00:00",
    "verdict": "negative",
    "why": "Markets care because central bank actions and oil prices directly influence business costs and borrowing expenses. This shapes overall investor confidence in the stock market."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnl4VHZNcGVKZW1PYkpsQlNYTDhEQmhhZktITFFUNF9Wckd6a2tYRWxMQWpFc0dhQ0RGY3lFSGdvUHFtYjVZSGhfSThwXy1oM3hPREZWQk5XUUdIWFdiMG9oa1FFRlNJV3hLOWllQjR6SXBHaXB2XzVaUlh1RTR0Z0pNWElLV1pYZVJ1UWFaY25SbWpvUHJkSnFlMWFVNWpq?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Indian stock market indices rose sharply ahead of the Reserve Bank of India policy announcement.",
+   "ts": "2026-12-24T14:01:26.503275+00:00",
+   "verdict": "positive",
+   "why": "Stock markets watch central bank announcements closely because interest rates and monetary policies influence overall economic growth and company borrowing costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "5f343f949c148e3f",
-   "impact": 6,
-   "line": "US Treasury yields surged past 5 percent and gold fell as bets on US interest rate hikes increased.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEpvTkJyZTRNR0xPT3ZmUm50dTYyajdrbjhtSUpNZmRxdk9iZkZvZUJrMnZBRWdydkFaQ1FMX3hWMG14cWdOM0I5Ujg0M1RfZTBBbC1xTWdLTjdDUGVhYmVLWFE?oc=5",
-   "norm": "u s treasury yields surge past 5 fed rate hike bets mount as gold falls to near three week low and heads for worst year since 2013",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign funds moving out of emerging markets can pressure local financial sectors.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - BigGo Finance",
-   "topic": "US Treasury Yields",
-   "ts": "2026-12-22T02:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10368,6 +10352,26 @@
    "ts": "2026-12-24T12:32:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "59d4f3238c905456",
+   "impact": 7,
+   "line": "Indian stock market indices rose sharply ahead of the Reserve Bank of India policy announcement.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnl4VHZNcGVKZW1PYkpsQlNYTDhEQmhhZktITFFUNF9Wckd6a2tYRWxMQWpFc0dhQ0RGY3lFSGdvUHFtYjVZSGhfSThwXy1oM3hPREZWQk5XUUdIWFdiMG9oa1FFRlNJV3hLOWllQjR6SXBHaXB2XzVaUlh1RTR0Z0pNWElLV1pYZVJ1UWFaY25SbWpvUHJkSnFlMWFVNWpq?oc=5",
+   "norm": "sensex surges 685 points nifty reclaims 22 750 ahead of rbi policy outcome",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Sensex surges 685 points, Nifty reclaims 22,750 ahead of RBI policy outcome - DD News",
+   "topic": "RBI policy outcome",
+   "ts": "2026-12-24T10:47:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11264,36 +11268,6 @@
   }
  ],
  "seen": [
-  "d39194fe33474ef7",
-  "09ee6fd7b2e5c700",
-  "e934961554028e9c",
-  "cc8dd84db1934881",
-  "c1466f4c5c2d0d8e",
-  "2c741af1dcaf4162",
-  "c97fb23baea75e8a",
-  "397d8778e6c2571d",
-  "0b4e49c6c0e0da5b",
-  "36dad93d317c7181",
-  "7d0cf0b232220dd0",
-  "7e676871cf32c100",
-  "de3692390ac02561",
-  "14b647c65b12f5fb",
-  "cb39fb096a1f8b68",
-  "ca8c6f5efa136270",
-  "0af1346680f381c7",
-  "b79d5a54298b3e0b",
-  "950eab60c601910e",
-  "2210e86007cbd03a",
-  "ac14aa581fd2d8c4",
-  "96c256c7bb8c3a2d",
-  "50902c41e0ddc164",
-  "5d443e489b51f8fe",
-  "f310d63a15c35aae",
-  "4319dfa1e029d973",
-  "f53f3360bd8d729d",
-  "a4144a1a373a59f2",
-  "72583d02519b0ec9",
-  "c0f89167e0aab521",
   "ba88140af6fefcf6",
   "555d623639d01638",
   "47e478348feacaf9",
@@ -15263,6 +15237,36 @@
   "da6f7a2a8b218cd6",
   "ade76db06f0f22c1",
   "0ac452f91d7d202e",
-  "494f8d2be03e7309"
+  "494f8d2be03e7309",
+  "16903fd632a2e0cf",
+  "d438d7677040abda",
+  "4ef9ea4ec306db04",
+  "1ca5d91c831dfcf6",
+  "32e4ce219941ff7c",
+  "0927e0aae946bbf5",
+  "1bca0234ef4f2280",
+  "0c9b570e41c45176",
+  "22615be92695cf66",
+  "c05dc89cecdc1441",
+  "588fb42cf3435074",
+  "659b154807c14aea",
+  "8d3be2c92bec8b62",
+  "26d7aa1ddbb332d8",
+  "b88b510605ec927f",
+  "1d32699389f3f0d8",
+  "2e3539af7c7b8799",
+  "e8bcebd5d26d3dfc",
+  "bc009a6c067b1462",
+  "fa91db3f22b33616",
+  "917a2bea8f20fe95",
+  "fba80137ba5712db",
+  "020ccec28900316e",
+  "8d7df34c933bc448",
+  "9a07abb7410b89c2",
+  "a4f3dd03d5d497c4",
+  "8a6cd38485a47811",
+  "46bc7b2af1053919",
+  "2c73fb57242c2804",
+  "59d4f3238c905456"
  ]
 }
