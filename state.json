@@ -34,58 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "e801deff7c889446",
-   "impact": 5,
-   "line": "The Reserve Bank of India is preparing to announce its repo rate decision while global tensions continue.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5",
-   "norm": "rbi set to announce repo rate decision amid geopolitical tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Interest rate decisions directly impact bank lending and borrowing rates.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "DD News"
-   ],
-   "title": "RBI set to announce repo rate decision amid geopolitical tensions - DD News",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-21T15:03:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7f857d8f0cf7beed",
-   "impact": 3,
-   "line": "Saudi Arabia's crude oil stocks increased in October even though their exports went up.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGZWY3NVNWVCU1F2bUNmcUhGeVlNeFBnVENTN0NmeGVMUFVuaTRYQVlCYTdMaURDZjd3bTFGVWpiNlRWMWNycTMtYVA1RmYxa1NPTklPNU5tMVNSQ0E2cXlWN2JtLWpyTTJ5c3JxbUJBXzNYa0NqczJ2ajdlQXozTkthdE5jdDE5b1J2RVFtdzNwRkY5czhpVDRGcGw1M0VrUWg2ZHlkMmQ?oc=5",
-   "norm": "saudi crude oil stocks swell in october despite rising exports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Saudi inventory levels affect global crude oil supply dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "Saudi crude oil stocks swell in October despite rising exports - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-21T13:43:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "8f1c761dc85b869f",
    "impact": 3,
@@ -10355,6 +10303,58 @@
    "ts": "2026-12-24T01:52:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "03b443571ceb5b47",
+   "impact": 3,
+   "line": "Houthis claim attacks on two Saudi oil refineries, but global crude prices remain steady.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcnQ3NXExaG54VUR1cFhvbV9iYW9ncHBiRXN4T2kxOVdhZFhDbDhmQlRKODdzeFZqRjdvbUpSMUJvMG4wWmtlMEZKWTYzM2I4ZGhxUUhBWnhFbkRTbE1mZjdrR3ZYV1VEbFBDYTRodVFveVVUWmRNODVoTHZIMDFYbUZMTjBEYXNROGgweGpFb2MyaFZrOW1pek1tbUhyS18zY0dtal9QZmg2ZkUy?oc=5",
+   "norm": "houthis claim hits on two saudi oil refineries but brent barely moves",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices remained steady despite reported attacks on refineries.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Houthis claim hits on two Saudi oil refineries, but Brent barely moves - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T02:49:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "3f730d59c5378dda",
+   "impact": 3,
+   "line": "A temporary Russia-Ukraine Christmas ceasefire has taken effect until December 26.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbDFCWWF6S09GMVRHUElOcUFxYl9oM1ZQdXdRYU1McndRRnZhMUpRcDNlUW0yMkdRZmM0c05iWHVKSGZNcmNVYlFvRVdkYzZqMEFJLU04RW1OOWNuTFUwdVpPbU83UWVwR1ZlSGdfN2pHLWJ1YzYtTHNvRzg0OVcwMFZIUWFkb2dwZEdLblpxSXhxRWIySmhhT2ZMcU03cEFzN01oVEN4dFM1WVNFaThsOXJYVUtPb21qSUpRNnh1ak9FbkdpNWpmbW5VV0ljMlk4YUNCQmxnVUJILXRpMEHSAeIBQVVfeXFMTmx2cjFTbGduY01TRmhJakhTdE1IcHZ3OGtmSDlqbk81QWxtcjVnMDlZVlZqM1RQNVpMRUN5Y2RUdElLZ3BJRGkxU1doZ0xVNnhZUHVlM0ZZNkVEVk43UUJQUktfdi01NlA5ZXNOM2JteWNXSEpKemc1NTAzYWhnMmRYZktkaVZCNUdmeTJjWjhmOWVUcE9rMkpiQW1rTDJ2eS1DLW82bjdfRzF3WnBEcjVzVExJNHBoX0dOQ1M5MU8zODRlLW0wSFRYYkgycmhwRXUwNXR0U2RuX2wwb1FkYXF1dw?oc=5",
+   "norm": "russia ukraine christmas ceasefire takes effect till december 26 trump hails it as longest holiday pause",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical pauses can sometimes influence crude oil sentiment, though this is temporary.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Russia-Ukraine Christmas ceasefire takes effect till December 26; Trump hails it as longest holiday pause - The Tribune",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2026-12-24T00:22:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11208,19 +11208,6 @@
   }
  ],
  "seen": [
-  "e56ad48db27a492b",
-  "ef22ba0eaed5cd28",
-  "bc61b8d5fd91416a",
-  "425016caf89ce776",
-  "b85cd48d4bafadff",
-  "176d9455ed3b94f8",
-  "f3f12e5241b31181",
-  "2237f85c6481989a",
-  "fdc59cf90892c4ad",
-  "59f489ec0a6feb22",
-  "331a1fec57bc1685",
-  "35934fdd9f70d742",
-  "b354acfbe654beaa",
   "74bcef8d4d3b72e2",
   "5ead19fb55bf1713",
   "4bea861e8417f8c9",
@@ -15207,6 +15194,19 @@
   "226dc78cba508dba",
   "9f8547e05d037fdc",
   "f617e1a8ca889f96",
-  "0c7dabd7cfff0a8e"
+  "0c7dabd7cfff0a8e",
+  "17ddc4ad21b8c07d",
+  "e5c22156e1fe6ca4",
+  "f6169bb920edd65b",
+  "66663caf510ab5c4",
+  "2e0ac3fcf5a24565",
+  "bff4941ea147487c",
+  "23bcf34c06e69b55",
+  "0677f0c866f047d6",
+  "1e069c644c69e5da",
+  "7bf39e8d80be9b91",
+  "ca9a108e22477863",
+  "03b443571ceb5b47",
+  "3f730d59c5378dda"
  ]
 }
