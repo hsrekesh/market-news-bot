@@ -84,37 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "69c227ddca48cc4e",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open positively based on early GIFT Nifty trends.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMFR1NEFxcWJldDE0UGhOd215UmlrS2NvU0dRRDQ0bVNQMDZ4czgxQi1jTFljSFNoWVRxZjRzRHV6UUdtd3lHREYwZm95SUs0U2RYbDk1ajVVa2VjTEs3anNmWUQ3aC1rZXRFMmRaU0dYdEp5cTV6WmJxaE52NUdKNkdaSmVyQzFvbWw3X3llbVBma3Mwcm91UTQtbG1EbVd4ZFBSVEliMV9KT3RJX3BYX1BHQjZaQ1FyNGY1ZXluRUdUaVlENnBfSVpaeGNrLUhRRHJiam5VX1BaQjZLVXZ3SHNDeDU?oc=5",
-   "norm": "pre market 23 december 2026 gift nifty indicates positive start us tech sell off and rising oil prices in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are rising.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "US tech sell-off may weigh on technology stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Pre-Market 23 December 2026: GIFT Nifty Indicates Positive Start; US Tech Sell-Off and Rising Oil Prices in Focus - Kotak Neo",
-   "topic": "Pre-Market Cues",
-   "ts": "2026-12-23T02:31:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "8af2f6ab79dd2742",
    "impact": 4,
@@ -10331,6 +10300,32 @@
    "ts": "2026-12-25T17:49:48+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f4bb11be82be4b37",
+   "impact": 3,
+   "line": "A U.S. signal regarding Iran helped keep global crude oil prices stable.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWROY3czaWNBSzFWY3lscWI3NnpQTUF3X0ZKMk51QWJqbEJpN2dXYklrRnpBazVkX0I4T0E4MWZSSU04em1VS05zS3NVQXFDTHp4ZWRFTEZjM2JsR2kwZ2xVdEctblhHV1pFTlJEV1A4Mm5ocnpzTGpNTXhfdFF2N0cycWI5cFhN?oc=5",
+   "norm": "u s signal on iran supports brent crude stability as traders monitor supply route risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Stability in crude oil prices supports energy sector planning.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "U.S. signal on Iran supports Brent crude stability as traders monitor supply route risks - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T21:48:31+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11320,9 +11315,6 @@
   }
  ],
  "seen": [
-  "d755bab5c5e38a4b",
-  "669dcb15811b7624",
-  "bd7e28484758df7f",
   "94efe0b4739a82ea",
   "06f2a91576f948d6",
   "5c0af342d4abd070",
@@ -15319,6 +15311,9 @@
   "04a37db1a7c303c5",
   "7e53995b39b17264",
   "78bdbda3250d1064",
-  "907004bfaf2e9e47"
+  "907004bfaf2e9e47",
+  "a89ea0670a8d36bc",
+  "60d409ce33965c26",
+  "f4bb11be82be4b37"
  ]
 }
