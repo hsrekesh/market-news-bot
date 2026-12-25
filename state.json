@@ -59,36 +59,19 @@
    "ts": "2026-12-25T17:46:03.651909+00:00",
    "verdict": "positive",
    "why": "India imports most of its oil, so lower global crude prices can relieve economic pressure. Markets track oil supply closely because it influences inflation and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1F1TG1qVVJOSmhoU1NmVDNrT2JnMjlMbERGdDJvUEt2TERKQWpyNF9POWxzdkJSMExQeF8zd2J3Nl9uaktmbDJmM1RpYXNCcVZFcTdlY2FNcmpDOVZtVkt6VmdSazBaMXpFNm9VUk5FY1FjR256bVpFOUxsaUQ0NFF5ZGhXLWtrRnpTUmhn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "The U.S. Energy Information Administration forecasts Brent crude oil at $85 per barrel.",
+   "ts": "2026-12-25T18:01:24.897832+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices affect import costs and inflation in countries heavily dependent on foreign energy, such as India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6b849896d37135f1",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open flat as high crude oil prices hurt investor sentiment.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3hSSHJ5U0tMNVMxYjhXTG9GMTdrMkN0RWd1LTlULTJFLTVDY08yYkpaYXE1NFFPQUY2VXF2Vkw1dnhmblVEYUNGSjVXblZPUEpoX0laUWtoNGJuTWIzdzdlU2ZQRWZ5LTh1MzBIX1NVSmFyMEprWmFFWmdVcTl0d1ZJYlhrSzFtYS1tSWF3ZWRUNk5XODlCUUdSamkteFQtZmxjdEd2TndEb2F6dWhxNXBjam9lajVkUWJQNmh4bUtVd1lpdVHSAcwBQVVfeXFMT3pzS2JUSk9KZ3k3WC1nTDd0dEVveEpNUzVvekR4dFRxZHBxcDFMY29JLTZxUEZNRlhXdTBXU1dCM2RGV1hFZE1zSjhZblp5Zkk3bWFmS0hQWFctdWdBMkZjUEFBRk1PRjk0TzFjS2FXRjdkX1ladUQwSDRsMDFpTDZjNEZjaWFVdFVNSXFSbU9VQUp2Ul9xdEpLbmEzTk5vNFFVU3poa0szbUZZYzBIQ1RSMmpuUDk0R1JfU280Tm01aWRXV3BOOThJQXZv?oc=5",
-   "norm": "sensex nifty seen opening flat crude oil at 94 dents sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High crude oil prices can create cost pressures and dampen market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "BusinessLine",
-    "TradingView"
-   ],
-   "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T02:34:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10312,6 +10295,32 @@
    "ts": "2026-12-25T17:31:52+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2fa2f6a007628538",
+   "impact": 5,
+   "line": "The U.S. Energy Information Administration forecasts Brent crude oil at $85 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1F1TG1qVVJOSmhoU1NmVDNrT2JnMjlMbERGdDJvUEt2TERKQWpyNF9POWxzdkJSMExQeF8zd2J3Nl9uaktmbDJmM1RpYXNCcVZFcTdlY2FNcmpDOVZtVkt6VmdSazBaMXpFNm9VUk5FY1FjR256bVpFOUxsaUQ0NFF5ZGhXLWtrRnpTUmhn?oc=5",
+   "norm": "the eia forecasts brent at 85 per barrel in 20",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global oil price forecasts directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "The EIA forecasts Brent at $85 per barrel in 20... - Pluang",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T17:44:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11297,15 +11306,6 @@
   }
  ],
  "seen": [
-  "8940459ad43e84d7",
-  "ceb0e69411649fd3",
-  "9e4cf461c2d3c413",
-  "94f1ee64a0569ac6",
-  "c2c3a299d4c8b51d",
-  "c5c6cbba52737718",
-  "f24ed683a285e010",
-  "2d4852f23193db8d",
-  "793553f6420e2ceb",
   "b4f77b5293cf3536",
   "521abfcf552f1708",
   "cb252157da65801f",
@@ -15296,6 +15296,15 @@
   "0bea7695c1756119",
   "9012bf1cac40f2bc",
   "7fbfcbad57cf56ad",
-  "231445692be4b521"
+  "231445692be4b521",
+  "642fc461d8093be7",
+  "e46b8d5e28be97a6",
+  "d1cbf108be206070",
+  "1b9822f1154aba96",
+  "d617bbc05a25c864",
+  "5ffc22fa7bba2c84",
+  "fa7414c987254801",
+  "91dd114b97f791fa",
+  "2fa2f6a007628538"
  ]
 }
