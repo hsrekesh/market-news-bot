@@ -3,58 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "other",
-   "id": "10bb242ca2741477",
-   "impact": 5,
-   "line": "People in India are searching online about a stock market crash, high oil prices, and interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5",
-   "norm": "google trends market crash 90 oil 6 repo rate lead india searches",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Public focus on high oil prices affects energy sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Financial Express"
-   ],
-   "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
-   "topic": "Google search trends",
-   "ts": "2026-12-22T14:02:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b242cc1e6461a77c",
-   "impact": 5,
-   "line": "Higher oil prices and Treasury yields stopped the US stock market from rising.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTdnYU5CWWduY1Y0SUozWXpkN19YTGdLZk8tMVlVcUY0c21rNFg3dGtjcDBKSkhuRXMwbnphajVnVVNrVWpHVDNOSTNFc1gxY0N0a0dPTUtUSWhvYkFEVXNuS3NybUwxWW9yWDJ4RThCd3puc0djS1FpVzhnQVZseUJOcHVmTFdpSE9v?oc=5",
-   "norm": "rising oil prices treasury yields help stall s p 500 santa rally",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investor's Business Daily"
-   ],
-   "title": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally - Investor's Business Daily",
-   "topic": "Oil and yields",
-   "ts": "2026-12-22T15:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b921547cdbcedbfd",
    "impact": 5,
@@ -10273,6 +10221,58 @@
    "ts": "2026-12-25T01:30:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "978cda09f9dbff6f",
+   "impact": 4,
+   "line": "Citibank expects the US central bank to lower interest rates in the second half of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WjhFd0NJOWV4b3I5UmM5azh4S09ad0VKSFVRa1Vha3Myem8zWHJtU25meVN6NjRUNGxWSzAzcWk2T1JXV2YxVTNUVXYyWWZKaTNoWnBnRXR2aUJZcHBKYzV6S19aWnFJdU1lU216dWowNkItdGc?oc=5",
+   "norm": "citibank expects federal reserve to pivot to rate cuts in h2 2027 with ai investment slowdown as key variable",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "AI investment trends and US interest rate expectations can impact technology companies over the long run.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance",
+   "topic": "US interest rates",
+   "ts": "2026-12-25T02:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1ac3c04261d430fc",
+   "impact": 4,
+   "line": "US President Trump announced a 100% tariff on anthracite coal imports to boost domestic coal mines.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNjRsUTZkNklLUWQyVFdQNzU4ODY3TGJaNzBRdF9SdGN4SURtRzU3NWdrbFhBS3lBaTRCTGVnVG9VU01RODlydmY3dVRfaUgzLThHcHFnWjJObUNjbUg1MHkyOXd2dmtnMDRQekZxY1FlYmppbWxBTXJYZjFDY083NHFFeFpGRmxsendDRlQ4bGUxc3NPWHRUamtoYnNPNWJpRUZpdjRqWHA0MktWSWx6VE0xajYyaVI4alpzb0dXX0FhS3c4ZzdNUlJn0gHOAUFVX3lxTE40bGNwV3Zuc1E1UDB3OExfMnZtdnFJYjNBSG5FMWRoMURIeFJJMlluWGsyaTJRQjJ4NXBwVlR4d21BbG5GMnVpVmNhNEtQNWgwYzBPakQ1aDdQS0hSLWdfVXB5cU1PWHNqU1dKWnFaS21zcVViZnZSYzhIMHZILVJiQnJGTC1XUmo1NDJqZXVFZkRGOXdONnhIeHREQVBvTmNGXzZBQ3A5c2hCZWI1QzNwMHJvQ1AtNFNZaXpQc00tb2JpSllQdEFuRUdmRzZB?oc=5",
+   "norm": "will make our coal mines boom trump says 100 tariff imposed on anthracite coal imports",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US tariffs on coal imports shift focus to local mining, impacting global energy trade flows.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Will make our coal mines BOOM: Trump says 100% tariff imposed on anthracite coal imports - The Tribune",
+   "topic": "US coal tariffs",
+   "ts": "2026-12-25T00:47:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10280,7 +10280,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T02:31:11.484363+00:00",
- "last_risk_check": "2026-12-25T01:42:22.199991+00:00",
+ "last_risk_check": "2026-12-25T02:45:56.759221+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11195,24 +11195,13 @@
   {
    "score": 43,
    "ts": "2026-12-25T02:01:39.855742+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T02:45:56.759221+00:00"
   }
  ],
  "seen": [
-  "fb27f895d7dd11a0",
-  "6c43f83075d6fc03",
-  "d461ff3a4db62327",
-  "15c05b72de1a1f6e",
-  "c075ac7e021ca735",
-  "b27e02c1ec0c93e5",
-  "25adc9584f2ed450",
-  "dd6bb09751891640",
-  "d85624c349c1db3e",
-  "482f79d6062cb83e",
-  "12f23d01d1d9c376",
-  "2fe31561bec8189a",
-  "314839b3b4b331c0",
-  "9b3d07d25d35909d",
-  "9640f26f69f3f406",
   "5f36829565a25827",
   "58a9369bd6282fa1",
   "e0efa6bbcb5d1e41",
@@ -15197,6 +15186,21 @@
   "857875f6cc1b382b",
   "cd72d9cfe281890f",
   "e7e2e9efac8a5bbe",
-  "cafedad0c50d395b"
+  "cafedad0c50d395b",
+  "f7bd6f16d1e3734a",
+  "cd9855be3bd9a446",
+  "12e54ddb1e7c8bb7",
+  "6e34a815ac436bdd",
+  "64cc1cd5d8d74eec",
+  "fe6e133c5f83f9e0",
+  "bb07c8ec35619fde",
+  "b5b94bd5a234cd12",
+  "ce145c745a3a3498",
+  "f47b2c3a0d09410c",
+  "cd0bf0f39d8a7225",
+  "2fd1f620b650af2d",
+  "9b9452ae2f7750da",
+  "978cda09f9dbff6f",
+  "1ac3c04261d430fc"
  ]
 }
