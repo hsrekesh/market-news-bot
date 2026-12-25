@@ -45,58 +45,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "4ba605cd28a6d75e",
-   "impact": 3,
-   "line": "Global oil prices rose because of tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHRHTVBqdnUtMFQ3YnlNaDd4WkFIU0luRFVHVTlYcEtDNE4yMG92OGprZzFwN2h2QWF6SmFWZE9LLW95aGZWNzk3Rk53eGVEYTZxVlI5SHpVMkJJVnNzUmsxd0RsUTdKZndaVXVqbkVQTDVOZ1JGM2ZJSUJlanNRNzlEWmV6QTBDMHRJMVFxcmZqRkNmVXlyXw?oc=5",
-   "norm": "west of suez brent lsgo higher on mideast tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies while increasing input costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent, LSGO higher on Mideast tensions - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T17:48:36+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9fe7316a07904d72",
-   "impact": 3,
-   "line": "European stock markets increased during late trading sessions as the price of Brent crude oil went up.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDgwVGlLUWdVN1FsaW52Y0Z1VnhpWDdTU1ozUEthc3ZxNkZjYkszVWJmMGhXa3cxeG5sbFdKNnR4NGFfOVZza3NPSkJrUkR3amVNVlBxVElaWjhfNWNuX05JemlYazN0RVA0TTh0WVVRS3NaeEhSdWtNTEtqeEktR2RpNkpHbEhLX0c1dEM1UU5ZQ0tfYkp5X2FuLUxnRVlXck5WTzNPbw?oc=5",
-   "norm": "european stocks rise in late trading as brent jumps",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude prices jumped.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "UCapital"
-   ],
-   "title": "European stocks rise in late trading as Brent jumps - UCapital",
-   "topic": "European stocks Brent",
-   "ts": "2026-12-22T18:06:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "1ba9a14b8efc3425",
    "impact": 5,
    "line": "Crude oil prices rose sharply with Brent settling above 91 dollars a barrel.",
@@ -10292,6 +10240,58 @@
    "ts": "2026-12-25T10:10:47+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bca4d2f76a2a1684",
+   "impact": 3,
+   "line": "US crude oil inventories rose by 800,000 barrels against expectations of a decline.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW9WSGhEdzRsNG9QMGRBSFZYZEZEOEd3eWFYcE9GYllEOWJOdGVFb0pVRWNEWGJnclBXS1ZWb2E4TGFkSUFTWmZRQzhUaGhubV9vOGZ4MDgxQTlzX0JucmdYWVBVNUcxMUdjYS1WVUZBUmJWbjlzQ1JxWl9XS1U0RnA2Vjl2N1dkQi1Ga3gzcVB1TVpuS05tR1B4aHlueHY0eGwtZ2pVdkZOd3lGWmpHUW1WcmdkcWIzNWc?oc=5",
+   "norm": "us crude oil inventories rise by 800 000 barrels despite expected decline new turk post",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US crude inventory levels affect global oil pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "نيو ترك بوست"
+   ],
+   "title": "US Crude Oil Inventories Rise by 800,000 Barrels Despite Expected Decline — New Turk Post - نيو ترك بوست",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T07:57:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "a4c68d0a19e7618e",
+   "impact": 3,
+   "line": "China announced it will maintain a moderately loose monetary policy.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQak5xbEYwSzliaUdPd21tZkJvcmJxMjdKRTJTRHVzVmhYa05WSzRsLV82M1hHR0FWQkY4MXNCWWlYLVBlQV9sa21OdFNVZUw3V1ljaWJ6eThjZEJxNTRqUUlObHR3ZHlnOXctVXgzQTRkbXZIX0NuUTVaMEg0ZDBWeUFB?oc=5",
+   "norm": "china to maintain moderately loose monetary policy",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "An easier monetary policy in China can sometimes boost industrial demand for metals.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "China Daily Global Edition"
+   ],
+   "title": "China to maintain moderately loose monetary policy - China Daily Global Edition",
+   "topic": "China monetary policy",
+   "ts": "2026-12-25T11:16:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10299,7 +10299,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T08:53:18.286044+00:00",
- "last_risk_check": "2026-12-25T10:31:07.790149+00:00",
+ "last_risk_check": "2026-12-25T11:31:09.383790+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11251,19 +11251,13 @@
   {
    "score": 47,
    "ts": "2026-12-25T10:45:50.325847+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T11:31:09.383790+00:00"
   }
  ],
  "seen": [
-  "91cfe2f302280fb5",
-  "57575ba746dc9c50",
-  "02b89bff33e41576",
-  "f3426e1abfbcf445",
-  "160bbf609c5433e9",
-  "da33c807c85d7de7",
-  "e9c03463000156af",
-  "2053fff668b60ae9",
-  "a2f3742374d762aa",
-  "1379cd2887a4e720",
   "b3bc89232560089c",
   "db83b5be14f07e90",
   "0039536974e29154",
@@ -15253,6 +15247,16 @@
   "c3f087448c7a75b8",
   "f79c3df6edcde403",
   "e48d184558277a6b",
-  "2585203042f28912"
+  "2585203042f28912",
+  "51d9454059fe1382",
+  "6d39466bb8d7b99a",
+  "c66f598951d6dd44",
+  "c16e6da5cdfecbcd",
+  "c59452a073fb5642",
+  "885280fb8d59d5ba",
+  "716616500d416822",
+  "72afceb7ac4c3c53",
+  "bca4d2f76a2a1684",
+  "a4c68d0a19e7618e"
  ]
 }
