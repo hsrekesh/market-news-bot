@@ -1,46 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "other",
-   "id": "010939c6b52ff0c7",
-   "impact": 3,
-   "line": "Finance Minister Nirmala Sitharaman defended budget planning, the rupee, and inflation against opposition criticism.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0lHbDEySDBUVkZUTTZfMFhraW5iRm8xeWMyZUczUU5nYkRoNnh0RHo1eTNmSVJjV2x5eFJZN2YwUWphdHJyVmh2dmpsS21Ub09lV0lGY2tvSE00NVZET05nVklONHAwOFJwdmtMU2h4VkFzbDZkWHFDYlg5aml1M291OVQ4UHQwY0pxX0JHeXh2YXZONkJrV3Q2R1YzN0x2dTJoTW1TaUhZV0R3OEFqWGNzUDl0d0d4ZUM1ZW1HMW1ZQVdyOGdlSDN1emVJS2dzdFhIU2VlcXZLU0xqV01TQ01aX0dCM1pCOXVwWmg5WC11WnF20gH7AUFVX3lxTE1KaWhRa0NpME5hZkNvVDJPWkVxdGExTnlHeHVnOHRMWm5vcFAxcEVQcC16bGlXXzlsSmRJYUxEaGxuWDZ5N2Z5R0MxMWJiYnNaNFZMVGQ1cElEaFEtS1R0NFpuZ1BlZWlmMGpHaUt1TGxxZE9TdktMbTIyR0RFM0Y1Y29YcEtIM0M5NGJIZGVpdEFZd3J3ZjN2bm83RUE0MHhBUUhKdjFieUdWQ3hxZHdRRW9Lem8yZ2FlV0VRWXotdVE4em54YUxIbGhzRHR4VDctclZEZHpQc0x1RDN4TkdVWW1BMjVwUVMxMjRfa3l2ckRRbHdIVzNOVnhv?oc=5",
-   "norm": "fm sitharaman takes on opposition on budget planning rupee inflation and measures for poll bound states",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The Hindu"
-   ],
-   "title": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States - The Hindu",
-   "topic": "budget planning debate",
-   "ts": "2026-12-22T17:40:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "035081d9d886dd18",
    "impact": 5,
-   "line": "Traders and experts shared new predictions and outlooks regarding US Federal Reserve interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5",
-   "norm": "us fed interest rate predictions traders global brokerages federal reserve experts make outlook project",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project - The Economic Times",
-   "topic": "US Fed interest rates",
-   "ts": "2026-12-22T22:11:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnNucnFrZXp3LXV6dWlOYVVqbE1MNGRDMEw1ZFRGeVg5bWxQcE0tYTIzc3ZkbGFHWXgwQ3NNSWxrUjdJUEotTGRIR0x3eUpZUS13RG0zNzNINi04VGtuSm4td2hDT3hmU09rX19HVDdjZ2RUM0Z1YkxxX0FTbGVwNFRoeVZJTEctR3lsRWlybE1JMGpldEZWa0ItV2VKVkFMMHI5bVNuMW94RHRNMFNxSWk1clFRQWhqZmRMX2loQm1zZnZCZEVqblNtdjRfYkNldWtSOVZ2R1dHaGPSAeIBQVVfeXFMTTJsVVJZMVV1YXp5T0hMMDdIX3htWWl6Smt6RVdIanJUYkJOUUFuNVJMWE5MNldTakhZVUsyUVl3RGpIVmw4S2tzeElyaDBFemFTY1ZfUjNIWmpaX3h4WC05VXlsV2RRM3BlY3V2YUpWdUxnVDVobVBoMXA3X05lS1BpZ0U1TkZaQXJSRUZ5dDJzRk9tMmYzYUk5RUdfYmZtNDNlLWFDdGxuc29RWGtQWFA1WEdEUW02dVVtMWc0dFBESkcybmVEZHlJc2xzTmRJQkpteWlqbkJsaWRNU0hnMkxSQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "OPEC projects India's oil demand to grow by 410,000 barrels per day in 2027.",
+   "ts": "2026-12-25T14:15:50.720908+00:00",
+   "verdict": "mixed",
+   "why": "Energy markets and policymakers track oil demand forecasts because higher consumption affects India's import costs and trade balance."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10251,10 +10222,67 @@
    "ts": "2026-12-25T11:55:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e71dbb15ed7b0371",
+   "impact": 3,
+   "line": "Crude oil prices showed mixed movements as worries regarding Iran lessened.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Rb3BhaVV4SlJ0V0ZpNUhqNGM2LU5SeGlWcmhma3RubVdJUk5kcDVHRXlkV2hKN3RfSW1fcDloWDlIVnhyMDdCWVhRSDZKZkJ4Uzc0Qkd4cmFqTWlMNGpid3ZmSjNQUWVMc3VpUE9VRUpMX0IyLWkwUGVoTmIyUkE?oc=5",
+   "norm": "crude oil prices mixed as iran fears ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices showed mixed movements as worries eased.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Post Nigeria"
+   ],
+   "title": "Crude Oil Prices Mixed as Iran Fears Ease - Business Post Nigeria",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T13:54:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7fd55e8783f56342",
+   "impact": 5,
+   "line": "OPEC projects India's oil demand to grow by 410,000 barrels per day in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnNucnFrZXp3LXV6dWlOYVVqbE1MNGRDMEw1ZFRGeVg5bWxQcE0tYTIzc3ZkbGFHWXgwQ3NNSWxrUjdJUEotTGRIR0x3eUpZUS13RG0zNzNINi04VGtuSm4td2hDT3hmU09rX19HVDdjZ2RUM0Z1YkxxX0FTbGVwNFRoeVZJTEctR3lsRWlybE1JMGpldEZWa0ItV2VKVkFMMHI5bVNuMW94RHRNMFNxSWk1clFRQWhqZmRMX2loQm1zZnZCZEVqblNtdjRfYkNldWtSOVZ2R1dHaGPSAeIBQVVfeXFMTTJsVVJZMVV1YXp5T0hMMDdIX3htWWl6Smt6RVdIanJUYkJOUUFuNVJMWE5MNldTakhZVUsyUVl3RGpIVmw4S2tzeElyaDBFemFTY1ZfUjNIWmpaX3h4WC05VXlsV2RRM3BlY3V2YUpWdUxnVDVobVBoMXA3X05lS1BpZ0U1TkZaQXJSRUZ5dDJzRk9tMmYzYUk5RUdfYmZtNDNlLWFDdGxuc29RWGtQWFA1WEdEUW02dVVtMWc0dFBESkcybmVEZHlJc2xzTmRJQkpteWlqbkJsaWRNU0hnMkxSQQ?oc=5",
+   "norm": "india s oil demand likely to grow by 410 000 barrels day in 2027 opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher domestic demand increases business volume for refiners, but higher overall consumption can strain import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC - BusinessLine",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-25T14:05:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T12:01:24.632887+00:00",
@@ -10291,7 +10319,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e71dbb15ed7b0371": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11226,16 +11253,6 @@
   }
  ],
  "seen": [
-  "58215452a7a6984e",
-  "33489b1a45fc698a",
-  "6c4ac01fe850f69b",
-  "407a92cb76df9856",
-  "d173dc9c94b1bc91",
-  "e6edd5aa34e624aa",
-  "abf5ab2f73b0810b",
-  "694d0ac7aaac7f85",
-  "62c75b3f1df4f4de",
-  "02733605a943d91a",
   "439bc4e12a3e0d7c",
   "398a9bd035a7a691",
   "9f0f6b571dc423b4",
@@ -15225,6 +15242,16 @@
   "b5d073c81257b804",
   "23e9de1e46c8c4d5",
   "5e0ecc2cf0763a8c",
-  "83084e09f71b29a3"
+  "83084e09f71b29a3",
+  "996280070855168d",
+  "5926b248c87f036b",
+  "4ba53b1050db0c27",
+  "7151562380549e9f",
+  "812fbda3f89137da",
+  "dfb2286bcc6d60ec",
+  "8f339608e09c06c5",
+  "67889874be074021",
+  "e71dbb15ed7b0371",
+  "7fd55e8783f56342"
  ]
 }
