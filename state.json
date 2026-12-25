@@ -19,40 +19,19 @@
    "ts": "2026-12-25T07:15:50.549563+00:00",
    "verdict": "negative",
    "why": "Global financial markets care because higher US interest rates draw money away from developing countries like India, affecting stock prices and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94WlJqRC1CdERzWUFBN3ktRngtRmtvWVdfYUY4dlpNYWxCbklwajRWMlBxbjNlTERXRExEMEswelpEbzlSQkVMN2tzaFl3Q3FYWVJLMThua0tYT2JrbTNIWFFjTy1STS1oWFNTRm9ZbWpOZ1Nocmc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Analysts expect crude oil to drop to the seventies next year, but diesel and jet fuel could stay expensive.",
+   "ts": "2026-12-25T07:31:08.588743+00:00",
+   "verdict": "mixed",
+   "why": "Energy costs dictate the price of moving goods and running factories, which directly affects overall inflation and company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "654eded7142176b3",
-   "impact": 5,
-   "line": "Crude oil prices surged by 2.9 percent to reach their highest level since December 3.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNk9tcEN5M1NrSkd6X1FhblV6NWZYcDB1VjdyTHluUGJCT0ItbXNiUV90WnhwTWFmRUVGaDNmWnM4RE9mTjFTYjdpd0hrT0pjV3ByNEtLRV9iek9fODhqZE55S1RnUWthSTBHdnA2dDZON21yMjNwR0o5S0RrSjNJNlZ0anBiRFlXMmZyT2xlUnhHY3NsRVEyQnpGdlZwZw?oc=5",
-   "norm": "crude oil surges 2 9 to its highest level since december 3",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can reduce vehicle demand and squeeze margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil surges 2.9% to its highest level since December 3 - investingLive",
-   "topic": "Crude oil surge",
-   "ts": "2026-12-22T19:27:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10265,6 +10244,37 @@
    "ts": "2026-12-25T05:04:21+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fc6ce19ae6a0c54e",
+   "impact": 5,
+   "line": "Analysts expect crude oil to drop to the seventies next year, but diesel and jet fuel could stay expensive.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94WlJqRC1CdERzWUFBN3ktRngtRmtvWVdfYUY4dlpNYWxCbklwajRWMlBxbjNlTERXRExEMEswelpEbzlSQkVMN2tzaFl3Q3FYWVJLMThua0tYT2JrbTNIWFFjTy1STS1oWFNTRm9ZbWpOZ1Nocmc?oc=5",
+   "norm": "wall street sees brent crude returning to 70s next year but diesel and jet fuel may climb higher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices contrast with higher expected costs for specific refined fuels.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Transport and logistics costs depend heavily on diesel prices.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Wall Street Sees Brent Crude Returning to $70s Next Year — But Diesel and Jet Fuel May Climb Higher - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T07:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11211,13 +11221,6 @@
   }
  ],
  "seen": [
-  "1fdc560d3a71cd38",
-  "3b9908ccf12cb036",
-  "4dfb0d489db064ab",
-  "95f82ce931d476dc",
-  "a1e2fdaf54fbd556",
-  "3cea2a3cb0a4048d",
-  "64fdbf34273ce168",
   "49872f34604a7e3f",
   "e84af8d9b024f75f",
   "212ef499ab3249da",
@@ -15210,6 +15213,13 @@
   "d4524b0013eaf439",
   "1c835304810d2ec5",
   "f72cf37deae111d6",
-  "31eb5d6d787e22a8"
+  "31eb5d6d787e22a8",
+  "85ed3ecdf723f6e7",
+  "b0f5c16dc543288f",
+  "47d05531c37f6d62",
+  "37fdb075188bdf60",
+  "c2d205555232b113",
+  "bae171b8c0c04e75",
+  "fc6ce19ae6a0c54e"
  ]
 }
