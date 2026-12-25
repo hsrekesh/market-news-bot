@@ -24,42 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "b81cb359d32bec4c",
-   "impact": 7,
-   "line": "Indian stock markets fell as major indexes dropped due to rising crude oil prices, foreign investor selling, and higher US bond yields.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWDY5dnlzVkY5WmFJd0puYWlVb2dFdmxOVjdrUWpPaXRqODljQmhUTGlqcGp6ZFRyZkdyc0F0M0EzZkdBSlkzZ0taU1B5dUdqLWZ5aXgwM2U5WGtVbEktT0JyRUl4YkV1VVRlWERnT0luSzVTZ0hlRDZnZjVQSXZZcHVlYTd3Nl9VQXdCeTdja01ZVnlQbTdxOFFwTEZkbVBGS3A1YVlPY05JWHI1ME9JeXlncnE0WGl3LW1EdUIxNA?oc=5",
-   "norm": "dec 22 sensex falls 446 pts nifty closes below 25 500 as crude oil fii selling weigh on markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "State-run banks dragged the market down during the session.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Pharma shares fell and weighed on index performance.",
-     "sector": "Pharma"
-    },
-    {
-     "direction": "down",
-     "reason": "Crude oil nearing $90 added pressure to energy-related sentiments.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Indian Awaaz"
-   ],
-   "title": "Dec 22: Sensex Falls 446 Pts, Nifty Closes Below 25,500 as Crude Oil, FII Selling Weigh on Markets - The Indian Awaaz",
-   "topic": "Indian stock market fall",
-   "ts": "2026-12-22T16:09:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "9bf615a030a91571",
    "impact": 3,
@@ -10288,6 +10252,32 @@
    "ts": "2026-12-25T01:14:39+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e15c0846250aac0f",
+   "impact": 3,
+   "line": "The world's first methanol dual-fuel crude oil tanker has started its first voyage.",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ajRDNzlYUGtNZVVTTkZ6RjFJWlVGTUdxNnlhNmtia0tkRnFENWpQMElhMExNTWFEbC0xR0NiTGN1RXdfcGJucVJHaXlXRXc?oc=5",
+   "norm": "world s first 114 000 dwt methanol dual fuel aframax crude oil tanker fu neng bei jing embarks on maiden voyage",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Gradual shift towards cleaner fuel alternatives in shipping.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "iMarine"
+   ],
+   "title": "World's First 114,000 DWT Methanol Dual-Fuel Aframax Crude Oil Tanker \"Fu Neng Bei Jing\" Embarks on Maiden Voyage - iMarine",
+   "topic": "clean energy shipping",
+   "ts": "2026-12-25T02:19:07+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11221,9 +11211,6 @@
   }
  ],
  "seen": [
-  "5545eec014a8811e",
-  "9b019a6da342d374",
-  "d89cd23627b05f16",
   "09f343c4a2cab2e0",
   "9c8d1b2442b007ab",
   "92869a0061cafc21",
@@ -15220,6 +15207,9 @@
   "6d616e04d713b428",
   "203567778affda9e",
   "2cb3ea1cd12331df",
-  "17f71debcdb7d530"
+  "17f71debcdb7d530",
+  "38f889372876b002",
+  "ff9da65ee276cda6",
+  "e15c0846250aac0f"
  ]
 }
