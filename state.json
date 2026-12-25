@@ -19,49 +19,19 @@
    "ts": "2026-12-25T10:15:50.331282+00:00",
    "verdict": "negative",
    "why": "Global markets watch US inflation closely because US interest rate decisions affect money flow across the entire world, including India."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGU1ekdxR3ZRM1MxbUFCVHlyOWZjS3h4S2FuX2lXM3FrcjEyd0dwLWx5WENvQlUtZloySy1MRmNGZ3dxNVhZT2x0WXA3T2JYNU5sdktFQjdhREEtclJPOURRNG9xZjhXbm5JZ3B5ZzZoUlZ6YUtySUthZUl4MzhrXzV3bXd3cThoemJOZVpScjZwemo4eDhXVllLVFdrUWFRQkRlcXItU1FzaVE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "The Indian stock market jumped sharply by over three percent following a ceasefire in Iran.",
+   "ts": "2026-12-25T10:31:07.790149+00:00",
+   "verdict": "positive",
+   "why": "Stock markets hate wars and political instability because they disrupt global trade and push up oil prices. A ceasefire removes a major cloud of worry, causing investors to celebrate and buy shares."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "72ac0a7f2b7b532d",
-   "impact": 3,
-   "line": "US inflation data keeps interest rate expectations by the Federal Reserve in focus.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
-   "norm": "us inflation keeps federal reserve rate expectations in focus",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus - kalkine.ca",
-   "topic": "US inflation rates",
-   "ts": "2026-12-22T15:42:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "58090550ab1425fe",
-   "impact": 5,
-   "line": "Market regulator SEBI has relaxed rules for foreign portfolio investors to bring more clarity.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEFNTHVtWHBxeFJKZ3paYVdERXlTbVUwY0lYRUk3cjBHVFZmVjlKOURfWTdZeXNmQkpibE1qdlZ4RTdtVjQxTVloN2E0cnlxUmE5VHI1QTlvMXlCak9VVTVtWDI1aUxHb2lRZHBhMFk5Wnp3YUdpSGFIa0lJcUR3bmVSSFJ3Nm5TYWtTY1dRNWVrVVJUemJ5OHN5eTV5cG_SAaYBQVVfeXFMUHhqMm9KR0d1V2xfeFREN3hzU29FUjk4c01UNDRaSXUxaU1Xb2lEX3RHSlpTQ08zSU04enBnRzFLc0FpZl9RT2xYb0YxQlVUc3MybThhTU04V2V5bThIX3FaR2haeHhlYWNSMElYV2ktcVJSOWhNOTR3ZlU1WVFPX2QzQUJRQ3owQ2puM19aZ3hFbHV1RHBRNEI0V1owOWFMZTRpOTBEUQ?oc=5",
-   "norm": "sebi eases fpi rules signals regulatory certainty",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "SEBI eases FPI rules, signals regulatory certainty - The Financial Express",
-   "topic": "SEBI FPI rules",
-   "ts": "2026-12-22T15:41:17+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10259,6 +10229,52 @@
    "ts": "2026-12-25T10:00:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "15f97ac0501c876e",
+   "impact": 8,
+   "line": "The Indian stock market jumped sharply by over three percent following a ceasefire in Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGU1ekdxR3ZRM1MxbUFCVHlyOWZjS3h4S2FuX2lXM3FrcjEyd0dwLWx5WENvQlUtZloySy1MRmNGZ3dxNVhZT2x0WXA3T2JYNU5sdktFQjdhREEtclJPOURRNG9xZjhXbm5JZ3B5ZzZoUlZ6YUtySUthZUl4MzhrXzV3bXd3cThoemJOZVpScjZwemo4eDhXVllLVFdrUWFRQkRlcXItU1FzaVE?oc=5",
+   "norm": "indian stock market surges over 3 pc over iran ceasefire sensex jumps 2 775 points",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Ceasefire in a key oil region eases supply worries.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 5,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Indian stock market surges over 3 pc over Iran ceasefire, Sensex jumps 2,775 points - DD News",
+   "topic": "Iran ceasefire markets",
+   "ts": "2026-12-25T05:18:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "e258ecf2b5677545",
+   "impact": 4,
+   "line": "India and US relations improved after resolving a tariff dispute.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM2IxYVZkQ1VUcU9DZkdlODd1b1JodFIwWHI0dVFjbzl2V3pwN29tYTVqWjlyaVViZW5WTTh4S0hQLXM0SG80bDc0WXBybldHWkRqZTlBOHFpMEhzZzk5NlpFOUk5MGhNRjdxZzVWWTlxSVYxTWcyNnBHOXRCbEs1NjJJb21rWXZrX0VsMHZCQ1llbjRKY1N3MDJuWVhGOWJ6djBpLVoyOFFFV3p6bXhFRVR6SlBDRGdTM3ZCSlVB?oc=5",
+   "norm": "ians year ender india us ties turn a corner after tariff row",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "IANS Year Ender: India-US ties turn a corner after tariff row - The Hawk",
+   "topic": "India US relations",
+   "ts": "2026-12-25T10:21:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10266,7 +10282,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T08:53:18.286044+00:00",
- "last_risk_check": "2026-12-25T09:15:54.881299+00:00",
+ "last_risk_check": "2026-12-25T10:31:07.790149+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11210,14 +11226,13 @@
   {
    "score": 47,
    "ts": "2026-12-25T09:15:54.881299+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T10:31:07.790149+00:00"
   }
  ],
  "seen": [
-  "46bbffa28a5a93f3",
-  "1ccf6f2a69a89d81",
-  "f098efc675f736fc",
-  "5e4c66dc6e383955",
-  "86b482b5c4f5766e",
   "7920206cbe91e92b",
   "9e8889679d3c95ca",
   "91b4de7e798e205b",
@@ -15212,6 +15227,11 @@
   "7138ff11ec4333b3",
   "a67677cd0359d648",
   "355613ed321c9bc1",
-  "aee2b1a042d9aa82"
+  "aee2b1a042d9aa82",
+  "1c2da2163de35af4",
+  "c76bd3ea8e8761d1",
+  "29f065df6f78d22f",
+  "15f97ac0501c876e",
+  "e258ecf2b5677545"
  ]
 }
