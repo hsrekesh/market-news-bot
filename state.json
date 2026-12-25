@@ -49,35 +49,19 @@
    "ts": "2026-12-25T17:01:30.893043+00:00",
    "verdict": "positive",
    "why": "Markets care because Indian drug companies make a large share of their revenue from selling generic medicines in the U.S. market without tax burdens."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices face a weaker outlook for the year 2027 as global supply is expected to be higher than demand.",
+   "ts": "2026-12-25T17:46:03.651909+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower global crude prices can relieve economic pressure. Markets track oil supply closely because it influences inflation and import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3a983ddaf86ceb78",
-   "impact": 5,
-   "line": "Brent crude stayed below $94 as continuous attacks keep supply worries alive.",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOT20zVHpGRWJWX3FtU0lCWlZkWDU5VnlGVkpZMlRaaGFKYldNLWRSMVlnd2gtU0V3QlZRV3oxNlFwa3puY25FZTdQaDNndnJmN1hSWDVPRV9sQzgwS25EMUZtNXh3V2x3OHdTT2R6Ylc2MnBfaTVZVW1XNEJDQjlTWDFiZWZzeE4wZGpZcnQ0VUVlVzBEcGxrc3VPRjRPZGVjbllBVG9mUU9jZm11TFBqaEUwaUhOY1BCdmo0R0drTlktcHZTNjFqSzFoamFPZWtOSjd5czFfODFhUWVCdGJ0Y3hkX3lhdEZON1NPTURlOUZtMFQtT25pTUFqVEJKMDhFRjQ2UmRGUEhHWmZEaHRBV0doUEpaclJsSF96cXFrdXfSAaYCQVVfeXFMT0YyTnVMd2Jsd2xTbzg1cGdmZjJSc1h1LW5FcDNGWTNwNjJwOWhCMHhGckU3WWxjRklmb2xXdDBXNzRsczk2eUpiUTZDa2dFeHRGVzlwQ3RYQmpZY2UxaUdVZkdRNlpVVjc2Q0hjMmVHa2g3blVMNFVPa3IxWVJNVVQyWGtmMkdOSkM2M1NSamRSYS0yMWVzbTZORmJyUlpDUk1RNzRQUXNGYUlZVjBhNnVkODZUdjlyV1N6d0JOdmJhSGoyTU5nSEprc2ZIcEtJWXFzUElYOTNES0ZPMm50SkRXLXJObjFHcEpjQ2tUWThKX0dGTjg1cS1WVlgxWWVWbkZ6c0ZpQzZ6TW16bGh1THFvNlZRSGlFWGNpT3dTUmVsOFZObm13?oc=5",
-   "norm": "oil price today december 23 brent crude below 94 but relentless attacks raise supply worries what are",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil supply worries directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Oil Price Today (December 23): Brent crude below $94 but relentless attacks raise supply worries. What are - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T02:25:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10302,6 +10286,32 @@
    "ts": "2026-12-25T15:35:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "231445692be4b521",
+   "impact": 5,
+   "line": "Crude oil prices face a weaker outlook for the year 2027 as global supply is expected to be higher than demand.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5",
+   "norm": "crude oil faces a bearish 2027 as supply outpaces demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices typically reduce revenues for oil producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T17:31:52+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11287,12 +11297,6 @@
   }
  ],
  "seen": [
-  "54b956e6b206bce4",
-  "8cab9d6629ef3c15",
-  "ae028a6da3db93f1",
-  "a44784093df82e3f",
-  "2c0ca1921564b9de",
-  "4cf454757ed3ed4d",
   "8940459ad43e84d7",
   "ceb0e69411649fd3",
   "9e4cf461c2d3c413",
@@ -15286,6 +15290,12 @@
   "4338f391cfd74439",
   "6e1eba2d8200f17b",
   "bd6a3b60fbcbdcd9",
-  "24f72e7eb663c334"
+  "24f72e7eb663c334",
+  "e801deff7c889446",
+  "2a67c3a81b10c148",
+  "0bea7695c1756119",
+  "9012bf1cac40f2bc",
+  "7fbfcbad57cf56ad",
+  "231445692be4b521"
  ]
 }
