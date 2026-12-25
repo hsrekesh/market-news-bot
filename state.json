@@ -4,68 +4,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "ebdf75509feb7ed1",
-   "impact": 8,
-   "line": "Global oil prices surged as conflict in Iran and attacks on tankers intensified.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
-   "norm": "opec loses its grip on oil markets after iran war",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T21:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ff67289c39552183",
-   "impact": 5,
-   "line": "The US central bank might raise interest rates or keep them steady in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMlI0TjB4N21Zb2ZETDRTQmYtSmhnVmFGREZHUjNzamM5aDBmWkNHMGVzVVJxbXlIR21aTDJSZFVnM3NIT0ZFZjBMSEVEZ2p6U1o3emJvOVliVl9mWWw2R0N0UjlLa3BFaTQwWTNzYjkzeFFMNTNXVVVpcjlkT09jRmNkb09xOG9Fd1d2Yk5wekNBS2JsMXFXNndTNzJKV2c0aDZxekR4bjI0anUyUG55UGFsSXBRSEdvZlE?oc=5",
-   "norm": "federal reserve may hike 75 bps or hold steady in h1 2027 as conditions evolve while doves replace hawks on fomc",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global interest rate trends influence borrowing costs and foreign fund movements.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "US interest rate shifts can impact American business spending and tech budgets.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kitco"
-   ],
-   "title": "Federal Reserve may hike 75 bps or hold steady in H1 2027 as conditions evolve while doves replace hawks on FOMC - Kitco",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-22T21:01:41+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "41c5c3e47dea6cb3",
    "impact": 6,
    "line": "Attacks on oil tankers pushed global crude oil prices to nearly three-week highs.",
@@ -10243,6 +10181,63 @@
    "ts": "2026-12-25T06:38:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4c54234b8ab3d8c9",
+   "impact": 3,
+   "line": "Traders analyze technical signals to see if WTI crude oil prices can avoid deeper losses.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2h3ZWNVcUNiUGtLSldHMy1OZG5zT3JuZDFORnN5UWJyeHBvYzdaOTdLVmptSlNvMXlWNVZ6X1VSZ2tIc0hOcGNQVnZCQlhDSUFJRkNXRkJyNWQtVHhtMC0yaHk2VmhTazVjbmE1ekQyZDJfOURUdEpMVnNmb1p1ckF6TlVWdw?oc=5",
+   "norm": "will wti crude oil avoid deeper losses amid mixed technical signals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Uncertainty in crude oil prices creates mixed signals for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Will wTI crude oil avoid deeper losses amid mixed technical signals? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T09:30:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "2f4261cf456605fa",
+   "impact": 3,
+   "line": "Trump praised an ongoing holiday ceasefire between Russia and Ukraine, hoping the truce holds.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEN2R0o2b2VtTUk2Y0tZdmdyeUd1aXQ2STRDUlRmN1RHSGp5YS1uTGJoN3pRcEhRd3hTVklyVXJhSWY5TlJMSW9aRWZsVkRMaWw5S01obWZrX0VtOGJSREtoX3ZMX0RoR0ZfWGFjT2QtOGdkYzY5REZ4YnlPNGNPZDB0bnhIY0M2ME14ZUNfZmY4dGpaU0xfLTBpVU1PZUh3MlZSSks2TmdJeHNoV2oxX190VkEzUXR4a3VHV1JpSFpaV3VDRHBfajJzSExPekt5VldrUkk4Z2F1dnl1dngwZHo4NHpYM1BRY3l4ZjJuMm5id9IB8gFBVV95cUxQVEN2R0o2b2VtTUk2Y0tZdmdyeUd1aXQ2STRDUlRmN1RHSGp5YS1uTGJoN3pRcEhRd3hTVklyVXJhSWY5TlJMSW9aRWZsVkRMaWw5S01obWZrX0VtOGJSREtoX3ZMX0RoR0ZfWGFjT2QtOGdkYzY5REZ4YnlPNGNPZDB0bnhIY0M2ME14ZUNfZmY4dGpaU0xfLTBpVU1PZUh3MlZSSks2TmdJeHNoV2oxX190VkEzUXR4a3VHV1JpSFpaV3VDRHBfajJzSExPekt5VldrUkk4Z2F1dnl1dngwZHo4NHpYM1BRY3l4ZjJuMm5idw?oc=5",
+   "norm": "hopefully it won t be broken trump hails ongoing holiday ceasefire between russia and ukraine",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Ceasefire hopes can cool crude oil prices, reducing exploration gains but easing refiners' input costs.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable crude oil prices reduce running costs for vehicle buyers.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Hopefully, it won’t be broken: Trump hails ongoing holiday ceasefire between Russia and Ukraine - The Tribune",
+   "topic": "Russia Ukraine Ceasefire",
+   "ts": "2026-12-25T09:22:07+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10258,7 +10253,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2f4261cf456605fa": 1,
+  "2c086774abb30c31": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10271,7 +10266,7 @@
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
-  "7138ff11ec4333b3": 1,
+  "7138ff11ec4333b3": 2,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
@@ -11199,14 +11194,6 @@
   }
  ],
  "seen": [
-  "bda3e1a9231a890f",
-  "18d7e4545ec7ccb2",
-  "2495d0bea50fd6c7",
-  "dad01e24bc6a4b5a",
-  "a18cfa69ab1419f7",
-  "6722dad5b91d41b9",
-  "c491946f05495415",
-  "fc3ae4ac388458fc",
   "27beb5c4a0832cdc",
   "dfc7b2df7e7bbff0",
   "acbccbf233736e60",
@@ -15198,6 +15185,14 @@
   "64980a7108709e3e",
   "3bbe1b746547e9b7",
   "7b15c195a5e40aa3",
-  "0e834bca93a40e2b"
+  "0e834bca93a40e2b",
+  "728e12ad6fd82599",
+  "a2b6b6e6c80c85c3",
+  "f286f604221385e5",
+  "268ee057486b6ef4",
+  "81d08227c4e7727f",
+  "b97fa62441c41f3e",
+  "4c54234b8ab3d8c9",
+  "2f4261cf456605fa"
  ]
 }
