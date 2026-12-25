@@ -209,57 +209,19 @@
    "ts": "2026-12-24T23:31:15.726537+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil because high crude prices increase import bills and stoke inflation, impacting the broader economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFo2OEk4bktjRGlCN1ZZNnJ5WmoxOGdmLVcySEI5bENTMzZpdC1Wcm1mWU9seVFwVFhuNkFhbVZmVDRHNUZmd1MzeFVRLUs5c3NJUGNpaTNVVl9rT0FQVjBTSXgxS18zLVU5VGlsbUllUTNKYUNlQVR4U2hCUEdvS0EwcWRZcHRtX0ZyWklNY1dubng4SkVHLXRxdnlYa2Y4Y29ITHUwOU1ZeEpHLUdV?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moomoo)",
+   "title": "Trump has ruled out immediate military action against Iran, keeping crude oil prices elevated.",
+   "ts": "2026-12-25T00:15:57.901076+00:00",
+   "verdict": "mixed",
+   "why": "Higher crude oil prices increase import costs for countries like India, which can lead to higher inflation and impact the domestic economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "769fcb27a574662f",
-   "impact": 7,
-   "line": "Indian stock markets fell for the second consecutive day as crude oil prices stayed above $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5",
-   "norm": "stock market today sensex falls 446 points nifty slips below 25 500 as crude oil prices stay above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices put pressure on the broader economy and markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Indian Express",
-    "Hindustan Times"
-   ],
-   "title": "Stock Market Today: Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T13:22:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "88da0ca43bd418b3",
-   "impact": 5,
-   "line": "Foreign investors sold shares worth ₹2,534 crore while local investors bought shares worth ₹3,331 crore as stock markets fell.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX0dVS3puSjdzQ1NJS2pTRmxaWTRNQzhFX1VzT0EzOG1nNG1nOC1yek5WTXVxSU5zQ0J0R0RZUVp4U0hwUzVESE1tVkRhQlB4clRUR1c5QjJPdExJcWR5akFtcXd4bXI4UmpjZHAtZ0UyT0x5aVpPTFZkTmN2YTlKQVUxSVBMakQyUEsxZ05rMk1xOGdkZ1E0ZDVlTFkxQkJ1SVdMNV8yQUt6cjdqRGJ0R25GLTJST25QcVNYQlY1XzF6OENaNUplMnNaZ1lQek5SYmNv0gHYAUFVX3lxTE9peE5ySWNDazlybUswSWw2RnA2Vl9SQ2hyWkp0VzBSOWRlRWw4cFdfem1MdFh6UUY2RG1TZU9TSGVWOG45cU1pUlQyTkRveHlqZkdUSWVZQV9OVG14N05OcUhFRUhKa1FmRVJveElsMHM1dWoxaUlrZjdzNjY2LWhZQlBjVDhHeEpuNGE5dzdvT1BTYlVjVnlHcjg1bVY1X2JMR254cGMtZlJ5eU44Z2JlMmM0Q2pIbkVCY0sySE54WVpuTmRTV0huT09ULVdYOHVVcFJOc010UQ?oc=5",
-   "norm": "fiis sell 2 534 crore worth of equities diis buy 3 331 crore as sensex nifty extend losses",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "CNBC TV18",
-    "LinkedIn"
-   ],
-   "title": "FIIs sell ₹2,534 crore worth of equities, DIIs buy ₹3,331 crore as Sensex, Nifty extend losses - CNBC TV18",
-   "topic": "institutional investor flows",
-   "ts": "2026-12-22T13:17:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10480,6 +10442,58 @@
    "ts": "2026-12-24T19:29:07+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6e4ffc75c085c958",
+   "impact": 4,
+   "line": "Gold prices paused for the second day as the US Federal Reserve posed risks to their gains.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ19UWUQ5cXE0T01UcXZ2cWUyanRtZ1NQVTl3U05aNlpUWkNKS21yYkJkQzZPX0F4d1JnTVhqdkpocDBtcGdpZ3hPRS1uN1R1M2hxWHRFaUFJclV5Q3ZyQmQ3Qmt0RUtibm53clp0bmNmYkw1dlJtb2l0bnNGLVJhZmd6WVdwLTRtRzJONUI5NEctdG8zbWdOdWJuUkFqOHFudHl2bnVCcHNUb1pZWkRnbWh3aUcwZmdhVlZNSU5HWTZZeW9tMTBfWHBCN0dQTTQ2MlZESlk5TmpQajRKcnNOcjhUME9kYVRKZWk3LVRR?oc=5",
+   "norm": "gold prices catch their breath for the second consecutive day and the federal reserve threatens gains",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Pressures on gold prices can impact precious metals sentiment.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "المتداول العربي"
+   ],
+   "title": "Gold prices catch their breath for the second consecutive day and the Federal Reserve threatens gains - المتداول العربي",
+   "topic": "Gold price trends",
+   "ts": "2026-12-24T19:20:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a9133f9d17d617a8",
+   "impact": 6,
+   "line": "Trump has ruled out immediate military action against Iran, keeping crude oil prices elevated.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFo2OEk4bktjRGlCN1ZZNnJ5WmoxOGdmLVcySEI5bENTMzZpdC1Wcm1mWU9seVFwVFhuNkFhbVZmVDRHNUZmd1MzeFVRLUs5c3NJUGNpaTNVVl9rT0FQVjBTSXgxS18zLVU5VGlsbUllUTNKYUNlQVR4U2hCUEdvS0EwcWRZcHRtX0ZyWklNY1dubng4SkVHLXRxdnlYa2Y4Y29ITHUwOU1ZeEpHLUdV?oc=5",
+   "norm": "trump rules out immediate military action against iran brent crude holds above 90 amid lingering supply disruption risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "High crude oil prices above $90 benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moomoo"
+   ],
+   "title": "Trump rules out immediate military action against Iran; Brent crude holds above $90 amid lingering supply disruption risks - Moomoo",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-24T23:04:43+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10504,7 +10518,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6e4ffc75c085c958": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
@@ -11393,15 +11406,6 @@
   }
  ],
  "seen": [
-  "6e86d64f1765bc5e",
-  "bd6ec62e49a6ee95",
-  "d0be6187a007f719",
-  "3b1376ab4f0416a4",
-  "e26bda236ea49cdb",
-  "a470a5af754ea87c",
-  "09d72ecc0a51be7d",
-  "6daf5bb27b47bee2",
-  "b21ee2c2850677cb",
   "9304c830ce99b52c",
   "830df74aab202afc",
   "2d3e8f787a395919",
@@ -15392,6 +15396,15 @@
   "c51075d3a6dc6522",
   "b8c781c58aa869d2",
   "ed35a26d257c03a1",
-  "25e956a154672f14"
+  "25e956a154672f14",
+  "f68dcd0665e5ad8e",
+  "8fdfbb6483fbcedc",
+  "8a8812f3f2e57887",
+  "ec8ade8feaeb6456",
+  "04b3237d4949dfbe",
+  "6020093c52edbfad",
+  "6e4ffc75c085c958",
+  "a9133f9d17d617a8",
+  "a40949ac619e46f8"
  ]
 }
