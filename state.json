@@ -4,32 +4,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "6e8de85af9a7b3da",
-   "impact": 3,
-   "line": "Norway's crude oil production dropped by 9 percent in November compared to the previous year.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qcjVoX0MyaU9LOHl2MERoSlVySzRkRXpPM1dOWUdDTjVILUlEMEk5c3hqV3B3QmE4VVYyYzRvM3BsdmhwWFZyb1B0ME5oSDdRQ0RrQnlQX1Y?oc=5",
-   "norm": "norway s november crude oil output falls 9 from year earlier",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude oil output from Norway impacts global supply dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "Norway's November Crude Oil Output Falls 9% From Year Earlier - www.tokenpost.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T16:21:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "ebdf75509feb7ed1",
    "impact": 8,
    "line": "Global oil prices surged as conflict in Iran and attacks on tankers intensified.",
@@ -10243,6 +10217,32 @@
    "ts": "2026-12-25T04:18:17+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6fc0e8d01eafb717",
+   "impact": 3,
+   "line": "The price of Azeri Light crude oil fell by 1 percent to reach $96.30 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxOTBfYkxqN09FcnJwS2dPTEFPeGVhTWpSNUV3VHNwMXlTVkE2V0k5dXBEeV9CcHlPMkJiSlVVemtEVXVKRWd2X1d2TnVwV0E0OEpjeVVvTkFFZWs?oc=5",
+   "norm": "azeri light oil price falls 1 to 96 30 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices reduce the revenue of oil producing and exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "AzerNews"
+   ],
+   "title": "Azeri Light oil price falls 1% to $96.30 per barrel - AzerNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T06:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11193,12 +11193,6 @@
   }
  ],
  "seen": [
-  "c8521f6886e6bef8",
-  "2661cf5d086c7f15",
-  "dda0c7c83e13e3e3",
-  "f7e497ebbaf8c94e",
-  "29c8d11e9d827463",
-  "7417a529d037d3aa",
   "2de80a4e822baf9f",
   "deff340cd6a6398a",
   "e86ab36d0b82078e",
@@ -15192,6 +15186,12 @@
   "bfb7229e5dc77455",
   "0c6f04201413b9c4",
   "5cba1c3ba85d41ee",
-  "66da60f19ef15b7e"
+  "66da60f19ef15b7e",
+  "147b576394d78cc3",
+  "bfc0bcd65d7128f5",
+  "ae8c9aa4e2256139",
+  "4c2b35d2afc415af",
+  "6fc0e8d01eafb717",
+  "9aac868f7fe04bc5"
  ]
 }
