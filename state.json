@@ -69,35 +69,19 @@
    "ts": "2026-12-25T18:01:24.897832+00:00",
    "verdict": "mixed",
    "why": "Oil prices affect import costs and inflation in countries heavily dependent on foreign energy, such as India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG5VckY2MXVzUXI2QjMyLUJnX09IbFZJR2FDRTRXdUFiS2pTQm1teWRuTlhQMFhmZjdtbklyQ2VYOUVmQldRaWZ2Y2FxbUo4ekMwODNNNWhqLXN6M0M3NWJIVVhyREk1Rm9FaWhKNVdhcjBIWE80R0MzY0M5ZUtySkNGano5TUt5VlFZVWgwblVtbTRrVEJUNkFFQ2w5dFlKeUlMVVNTRlhQalF2a3l5MVlhUG9ZTDQ?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Kalkine India)",
+   "title": "Foreign investors heavily sold shares on stock exchanges in 2026 while steadily buying in new share issues.",
+   "ts": "2026-12-25T19:01:25.827619+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because foreign investor flows directly impact stock prices and overall liquidity in the Indian financial system."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "5eb3d436a2ac4d4a",
-   "impact": 3,
-   "line": "Indian stock markets are heading for a weak start as global cues remain mixed.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSHJNWGZPM3J4TUFjZFZHUHh3ZERhWkVGRGhMUDc4cFlLNTdoU1VUbUVmWmRtaWI4SHc2bUJIMThLMkRJeVJ4dzJUNW80V1lONGdOU1BwNWFOcmREMXpqMWg4cXVWUmxVOUlia2VHellZYlFHdWRtS0RwNHo2aklUblI5cG1IRTBwRVdaTHViMVhFWHpWaXpFT0VVSHJfNWV2Z2ZSa0N2T180MDY1Q0QwbEJ0RVdMbWhSaGI3RUZ2MGVjTEc3M2tuSG5ZNFZlR054aVhZOHFmQmJpbkhVdU1MVU8xbXdrYWdqMFJoWHo1MGRXbzNp0gH6AUFVX3lxTE5saExqdV9wTjVpM1ZrcE1QUk1nNXVWTERfd0VKY0N5eElnR0ExeG1rQ2c0U25WRmF2ZVpaUEZFbl9iYVltNG1zVVo3UkttZXVVb0FOUjhVTE1HNmIyTmZ1cXRid3pXQmxUcjZfRnhadzF2ZkVEQVRveTAzdnhmTXBCN0dac2tLRmpjeW9tMDV2VGtPcW5GVU8zLTlwYXZHakN4b214ZFVMb091Q3JvX3lzX1o1UjZyQTIwOW9QV3FyejA1MDdsLU8xMERRV2x4dUZ1VVM4MFdPT0xXZ2ozN01jTHlHNUdlNl9UUk1leGJUUmhGbXJOMllYc3c?oc=5",
-   "norm": "gift nifty marginally down signals weak start for sensex nifty asian markets mixed brent above 93",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are staying above $93 a barrel.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty marginally down, signals weak start for Sensex, Nifty; Asian markets mixed, Brent above $93 - Moneycontrol.com",
-   "topic": "market opening signals",
-   "ts": "2026-12-23T02:19:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10321,6 +10305,32 @@
    "ts": "2026-12-25T17:44:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2216ea60793b76cb",
+   "impact": 5,
+   "line": "Foreign investors heavily sold shares on stock exchanges in 2026 while steadily buying in new share issues.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG5VckY2MXVzUXI2QjMyLUJnX09IbFZJR2FDRTRXdUFiS2pTQm1teWRuTlhQMFhmZjdtbklyQ2VYOUVmQldRaWZ2Y2FxbUo4ekMwODNNNWhqLXN6M0M3NWJIVVhyREk1Rm9FaWhKNVdhcjBIWE80R0MzY0M5ZUtySkNGano5TUt5VlFZVWgwblVtbTRrVEJUNkFFQ2w5dFlKeUlMVVNTRlhQalF2a3l5MVlhUG9ZTDQ?oc=5",
+   "norm": "fpis in 2026 heavy selling on exchanges steady buying in new share issues",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New share issues and exchange selling affect capital availability for companies.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Kalkine India"
+   ],
+   "title": "FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India",
+   "topic": "Foreign investors activity",
+   "ts": "2026-12-25T17:23:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10335,7 +10345,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "2216ea60793b76cb": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11311,16 +11320,6 @@
   }
  ],
  "seen": [
-  "fe86ccc239b9fc53",
-  "26847a16d0767847",
-  "e67085421c2c33bd",
-  "ae016f73385ab23e",
-  "de492e7b2dd012e4",
-  "5f56597972982611",
-  "96113ac688dd6739",
-  "a048a893ad83fad1",
-  "fa0dede7f580d074",
-  "de9bedee4adb4297",
   "660410c7849d76e7",
   "309dd5db7c5343ef",
   "3c12c10c2465cdae",
@@ -15310,6 +15309,16 @@
   "0f17cc9eb43a5995",
   "5d71eb5850545edf",
   "27c154f6f9713b4d",
-  "4927ad06a3fcfe11"
+  "4927ad06a3fcfe11",
+  "97fd152e7ee10832",
+  "902cf1c3beb2b2d1",
+  "31b4ec4e3dffe0d0",
+  "ef3682d7de50edf6",
+  "476f38f003c7cc2c",
+  "dd118f37e1edc507",
+  "18587fea51b1b750",
+  "fffb41b716f4b1bf",
+  "93598330f9b2c817",
+  "2216ea60793b76cb"
  ]
 }
