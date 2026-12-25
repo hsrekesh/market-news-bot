@@ -39,29 +39,19 @@
    "ts": "2026-12-25T16:45:53.042317+00:00",
    "verdict": "positive",
    "why": "Markets care about the US Federal Reserve because its actions dictate the flow of global money into emerging economies like India. Decisions on interest rates abroad can shift foreign investments in and out of Indian stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhrWGRfbmF4VTVmRzRvX2E3OEpibnhKVkpiOFREX29ZRTY1MTRDYU1vZlpCQ09SN3J1OEVLRUZjbEtuX29EOG1hZUxHSFZWMDFtQ0d4ZVdiTGd4RjZoa0x3R3c4M3hKMTBQMTA3QnJaMU1sby15eDE3b0w1d0F3VTZLakRYa19sN1BJVWFEVHZzSjNkVjFTVHFVVzRnckwxWTdHNUtwTUFYNGlPU2tv?oc=5",
+   "sec": "Pharma",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "The U.S. will keep tariff-free access for Indian generic drugs under a trade agreement.",
+   "ts": "2026-12-25T17:01:30.893043+00:00",
+   "verdict": "positive",
+   "why": "Markets care because Indian drug companies make a large share of their revenue from selling generic medicines in the U.S. market without tax burdens."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "c17c0f54a359063b",
-   "impact": 3,
-   "line": "The stock market faces direction on December 23 from factors like Gift Nifty, foreign investments, and gold rates.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeWdkZGhCYTJyM1hoUWxjMGRFNWF5bUNQQ3l2NjF6NGs3d1czY0dsdWxzUlpVUnhpLXlPMVBRMWVFOTBLWldmNlhVLVJ6WnNpVU5zTEhmcDZnVVptZHpFMmgxUmg3Wmd1dl9ZUUQ2dTQwdW94N1phTmhleUpjMGxVc3JQQVJ3SzZVaFo4by1WSHA4U1pVbmR3ZlJ4dUtpLTl6ajQxbDk0dWFoTUVWNjc1NmJoWFRTZWUwMlNfcDFNbVZhTWxVWVBxRFZTSEFJYnQ4cTZ2aU5kT2s5ZjEtaTB0MklDUHRrWVRDbkg3MG1n0gH2AUFVX3lxTE1QOFdHNTZ2MzAxT0ZwWC14ZmZHRkp3VmN5X2xHZ2gtWTNJa0k5cmZxZnpKM2lmSTRIN3JqZE5qYU1iOVZ2RzdKTmJuOXF6RHNvNDQ5MDQ3NkFKS0o4enh2NmpPNWlxZTlqZHRTZUVfSy1JcThVYjZRc29oazJjN1dsVE02cHlqd19DNS1oREcxOHFTck5oWHVpZVY4UmQzTGtmZEdJSHdQYURjUUJHaDhMMTJGSFdfbXZXUzdiTDJRMTM3ZC1tWXc3MHRMODF4RTBUNjI0Ums5SUZNUjlKci1wUGJtOHdRWGFXUldoZWJxeGpPbjRWUQ?oc=5",
-   "norm": "stock market today gift nifty fpi inflows to gold rates five key factors that may drive sensex nifty 50 on dec 23",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 23 - NDTV Profit",
-   "topic": "Daily Market Factors",
-   "ts": "2026-12-23T01:48:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10290,6 +10280,32 @@
    "ts": "2026-12-25T16:01:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "286e0e1d5e2245c8",
+   "impact": 5,
+   "line": "The U.S. will keep tariff-free access for Indian generic drugs under a trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhrWGRfbmF4VTVmRzRvX2E3OEpibnhKVkpiOFREX29ZRTY1MTRDYU1vZlpCQ09SN3J1OEVLRUZjbEtuX29EOG1hZUxHSFZWMDFtQ0d4ZVdiTGd4RjZoa0x3R3c4M3hKMTBQMTA3QnJaMU1sby15eDE3b0w1d0F3VTZLakRYa19sN1BJVWFEVHZzSjNkVjFTVHFVVzRnckwxWTdHNUtwTUFYNGlPU2tv?oc=5",
+   "norm": "u s to maintain tariff free access for indian generic drugs under trade agreement",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Continuation of tariff-free access to the U.S. market benefits Indian medicine manufacturers.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement - INDIA New England News",
+   "topic": "US Pharma Tariffs",
+   "ts": "2026-12-25T15:39:13+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10304,7 +10320,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "286e0e1d5e2245c8": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11272,13 +11287,6 @@
   }
  ],
  "seen": [
-  "7244f11f4f8c394c",
-  "986074eebc80d055",
-  "6eb2adcab66ebd4b",
-  "ffae80151762604f",
-  "275d01aded199c72",
-  "aa57c74c79f2f33d",
-  "21bad0eac37b306d",
   "9fad1ca528569977",
   "cb20429cb6dbf101",
   "30e1796ce47c071d",
@@ -15271,6 +15279,13 @@
   "cda93e7d45a6f90c",
   "41af09136029aa55",
   "acdb34c66c686b1a",
-  "ac267febcbd24e02"
+  "ac267febcbd24e02",
+  "f82e3138186e6235",
+  "532dc3e4672ef318",
+  "97200db0487f3671",
+  "176ff28dd857934d",
+  "85515c37c3a034f1",
+  "877449d2ed4b7f65",
+  "286e0e1d5e2245c8"
  ]
 }
