@@ -25,32 +25,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "8f6f3436bca7e08c",
-   "impact": 7,
-   "line": "Indian shares dropped to a one-month low as crude oil prices rose above $91.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaVRzNDM0a2VJdF9rSTJLVDJkeHV3eHdXQjlHbHBSM1g1Yy16SzZJeHNrUkhLZkRDSWpjbS16UUl2Q3NKNkctMEF4UVU0X1NRQUNWUXRxbW1kQUZjVW5qZ1dpZ3VNeWtEMmlRSlhHM2lBajlmTFQyQU1UM2lZNHhpendQaWlMQmdKOFRvc0pNODlkZEpxNFJOVll1MEN0VTlUSFpHZC1SeklUekczZ1p4bXc4Q3JrS3RtOWVKV2ZR?oc=5",
-   "norm": "indian shares fall to one month low as crude oil climbs above 91",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil costs impact overall energy market dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Indian Shares Fall To One-Month Low As Crude Oil Climbs Above $91 - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T15:01:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "c11bd906f72e660d",
    "impact": 6,
    "line": "Indian PVC prices and Brent crude oil prices have risen following attacks on ships in the Middle East.",
@@ -10294,6 +10268,32 @@
    "ts": "2026-12-25T02:57:47+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "7dd68fda1e775af8",
+   "impact": 3,
+   "line": "A Christmas ceasefire has started between Russia and Ukraine, with calls to respect the truce.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jcFFHTlRscWNvQUJkVkVPWEgwblNydU83NENLOXV3d3FZNlpvanB3V2FiQW53VWlPY0NyREpnRHlBeFhScExGSVpnTEpfZlhQbDZqNEZmMWZIWlhVaFBxSU13?oc=5",
+   "norm": "russia ukraine christmas ceasefire comes into effect trump urges both sides to honour truce",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Reduced conflict fears can sometimes lower oil supply risk premiums.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Russia-Ukraine Christmas ceasefire comes into effect; Trump urges both sides to honour truce - The Economic Times",
+   "topic": "Russia Ukraine Ceasefire",
+   "ts": "2026-12-25T00:38:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11223,13 +11223,6 @@
   }
  ],
  "seen": [
-  "9b1b3c95378043ea",
-  "32b07a06a7f9d350",
-  "ff22da84df581c23",
-  "548a5eea0c443dcb",
-  "25ac67d4f61f2640",
-  "e7de2ff455d545ea",
-  "795c36d65f071245",
   "31747d16a84dcc7b",
   "4bab2f256fc9e26b",
   "0f5ace85388008d8",
@@ -15222,6 +15215,13 @@
   "9f9d81431dee47fe",
   "c6d98a5e9acc7fa0",
   "c7ac002e3b3cdd7c",
-  "7662487b7a374b4b"
+  "7662487b7a374b4b",
+  "0e1a940486f161de",
+  "1f00ef082ceb72bc",
+  "8a41c8b1f43d10a0",
+  "08e503394778e8e3",
+  "d8e15bf72d34b2df",
+  "4462b58bfa16aa0b",
+  "7dd68fda1e775af8"
  ]
 }
