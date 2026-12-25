@@ -229,29 +229,19 @@
    "ts": "2026-12-25T01:01:26.519626+00:00",
    "verdict": "mixed",
    "why": "Markets watch crude oil prices closely because they influence global energy costs, inflation, and import bills for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXRGLUtJNkhGVWptUzRHcWpJeHdJc0lNTXprYjVTNmZkcFNmVFpwSHczYVJhRTZtQnU5SXlWUjRaSkgxa0FyRDd0QmJCVTZTcTRUQ3lVbnVvUndLeG85MF92TlU3c3c3WFBBUnpHanhGWl9JYWFjdjZoUmlIZm90WjBISDhqcXdOUjVjVm95cUZfRVlTdE95aGtOLXhqOWdUUENPVHdtY1dQZkVuZ3VPM3ExYV9LaFcxWERicTVONGY4YWl6SG5YSklQR2RwN0JKOXYtcDB5Y3lLOTlwODFmN0ZwbFN0V2tfQVhHb29B?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Decode Civils)",
+   "title": "The Reserve Bank of India injected short-term money into the system because borrowing costs for banks rose.",
+   "ts": "2026-12-25T02:01:39.855742+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because a shortage of cash in the banking system can push up overall borrowing costs and affect the smooth flow of money in the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1504b9bd79c70d7d",
-   "impact": 5,
-   "line": "Market regulator Sebi has made it easier for foreign investors, reduced SME public issue sizes, and tightened corporate governance rules.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9obDI3aWdISXpienlQVHhTakRLaGhFeEV5OVJQOGpZX2w4TjFNOXlHTldRQzQzOGNOYjRxVnZjOTY4TjNTOFJ2QXhsNndveElHT3JHSGt6UjVFUlVTekU0Z1lkQkVqdGZFbXVJNGYyQkYyc21CR3BubjV4NENxQlJsUlUtWlphdklwenJEUTJ0SnVheV9BYVRUXzlaVFBqc0swc2otdXdWRWUxSUxN0gG0AUFVX3lxTFBRSUNPLXBFZDVNZWtNRUxlNFAtRjluMmdIRDA3VkMwYkk4SFduWWFsY2xpUGMzWFNYWU56dVBGZjJHbnJVcDFHYkZYZGJtQnpWOThINDZxV1hUcXIzQVpxQW56MENDWUo1aUFtaUpUa2NWY25fNVRhZ3dxM2Jqa2IyUDhuVEljckJNdVZJYkF0R093d2M5dFJwVWxPZzlZN3FKUG9nV2dwU1lMaG9samkzcm5nLQ?oc=5",
-   "norm": "sebi eases fpi rules cuts sme ipo size tightens governance",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Sebi Eases FPI Rules, Cuts SME IPO Size, Tightens Governance - Rediff Money",
-   "topic": "Sebi market regulations",
-   "ts": "2026-12-22T12:49:57+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "other",
@@ -10498,12 +10488,38 @@
    "ts": "2026-12-25T00:47:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "316d2a235d76cfa2",
+   "impact": 5,
+   "line": "The Reserve Bank of India injected short-term money into the system because borrowing costs for banks rose.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXRGLUtJNkhGVWptUzRHcWpJeHdJc0lNTXprYjVTNmZkcFNmVFpwSHczYVJhRTZtQnU5SXlWUjRaSkgxa0FyRDd0QmJCVTZTcTRUQ3lVbnVvUndLeG85MF92TlU3c3c3WFBBUnpHanhGWl9JYWFjdjZoUmlIZm90WjBISDhqcXdOUjVjVm95cUZfRVlTdE95aGtOLXhqOWdUUENPVHdtY1dQZkVuZ3VPM3ExYV9LaFcxWERicTVONGY4YWl6SG5YSklQR2RwN0JKOXYtcDB5Y3lLOTlwODFmN0ZwbFN0V2tfQVhHb29B?oc=5",
+   "norm": "rbi injects short term funds as call rate climbs above repo rate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks face cash tightness, requiring central bank intervention for short-term funding.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Decode Civils"
+   ],
+   "title": "RBI injects short-term funds as call rate climbs above repo rate - Decode Civils",
+   "topic": "RBI short-term funds",
+   "ts": "2026-12-25T01:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-24",
+ "last_brief": "2026-12-25",
  "last_digest": "2026-12-24T15:01:32.752863+00:00",
  "last_risk_check": "2026-12-25T01:42:22.199991+00:00",
  "last_wrap": "2026-12-24",
@@ -11416,12 +11432,13 @@
   {
    "score": 43,
    "ts": "2026-12-25T01:42:22.199991+00:00"
+  },
+  {
+   "score": 43,
+   "ts": "2026-12-25T02:01:39.855742+00:00"
   }
  ],
  "seen": [
-  "6ce1bf9d3304ae6f",
-  "ba63cd39c64f41d7",
-  "937f964dd37eb69a",
   "f44fd5344cb5d5a6",
   "a928cbe5564fc35f",
   "619b4edf2563a31d",
@@ -15418,6 +15435,9 @@
   "96a088373b23e110",
   "192ef97c7d3b6f35",
   "4ab64047f4c839b6",
-  "cf4c22b2b1d34ad8"
+  "cf4c22b2b1d34ad8",
+  "7fa26347ec1a95f1",
+  "a70e64d087abbe0c",
+  "316d2a235d76cfa2"
  ]
 }
