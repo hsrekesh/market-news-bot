@@ -9,61 +9,19 @@
    "ts": "2026-12-25T06:01:22.053265+00:00",
    "verdict": "positive",
    "why": "Large inflows of foreign money provide strong backing to share prices and show that global investors have confidence in the Indian economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVl0Q1B4bWNjbjAzS0p4YkdJazRWczAteEdTeDZGVHhVM0IxTlZfRkVwZjFRWkV2LUU1QnZFYV9mM3dzMXlFRHpfQ3c1RTluOVVuYnR1eF95WjRvdlc4YU9qWjJjQ0hGQ09TVFgxZHp3SjItN25NRHpYcmt3bnc5S3o0T2s2UnhaTjZmdFRGT3pVY0xIeElRWkZKb3A?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "Rising US inflation suggests the US central bank may increase interest rates further in early 2027.",
+   "ts": "2026-12-25T07:15:50.549563+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets care because higher US interest rates draw money away from developing countries like India, affecting stock prices and currency values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "21ba3e8f8d3f7503",
-   "impact": 3,
-   "line": "Analysts expect a weekly drop in U.S. crude oil supplies.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSE9BMlotWk90a0Y0cXNjLThHeXFNOUJ6Y1NBc0Q1UUR2M0FQajZDd0pxeHNxRzZMbEJESy1oUjh2czI1d0NGT0tnem9JNGM0VkF3LUFzTy10RXp6UTJBUnhvRDFZQm12U081dkdNQ0hpUTl4WWZzbGxTcVM5eHRCUDdtNW1kaVpVQUhYbkhFdjdxNG9ob2t2d0pHN0FEMUFIQnlYajFEUW5aWG5yY3c?oc=5",
-   "norm": "analysts see weekly decline in u s crude oil inventories",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in oil inventories affect crude prices and energy company stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "Analysts See Weekly Decline in U.S. Crude Oil Inventories - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T17:45:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f2322bd51edaaa93",
-   "impact": 6,
-   "line": "Crude oil prices jumped significantly in international markets.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28zei1OcURYYm01eG54SnNVMEtBMXVrNzl5NzNLaVN5SDZGUE5ORGYyYUs4OHYyQlpmVDdWaGh5NnB5YlVGbm1oUzJpaUM0elJ3dEJwc2xFcFJDWHdXWmN3bmJkbFlvNlQtZElranZtbGZzNkl4VWdIZWNtb09sNHhqWjQ3Xzk2Qmg0X0JNa2NLekM2blZVSWdDSC1jNkRMcjNNUGdtUHE5VWpTbEtXUlNrUG5SNTh0dFBmNFRzSHJDaFVWcGtiVzc4dGZidGl4VWw0cFVFd3ZNeWhTelBPSw?oc=5",
-   "norm": "february wti crude oil contract last seen up 2 74 or 3 4 to 84 41 per barrel february brent oil last seen up 3 17 or 3 5 to 93 78",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy producer revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "February WTI Crude Oil Contract Last Seen Up $2.74, or 3.4% to $84.41, per Barrel. February Brent Oil Last Seen Up $3.17, or 3.5%, to $93.78. - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T19:46:10+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10255,19 +10213,66 @@
    "ts": "2026-12-25T06:30:09+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "1c835304810d2ec5",
+   "impact": 5,
+   "line": "Rising US inflation suggests the US central bank may increase interest rates further in early 2027.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVl0Q1B4bWNjbjAzS0p4YkdJazRWczAteEdTeDZGVHhVM0IxTlZfRkVwZjFRWkV2LUU1QnZFYV9mM3dzMXlFRHpfQ3c1RTluOVVuYnR1eF95WjRvdlc4YU9qWjJjQ0hGQ09TVFgxZHp3SjItN25NRHpYcmt3bnc5S3o0T2s2UnhaTjZmdFRGT3pVY0xIeElRWkZKb3A?oc=5",
+   "norm": "us inflation strengthens case for two more fed rate hikes in early 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can lead to foreign fund outflows from Indian markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "US Inflation Strengthens Case for Two More Fed Rate Hikes in Early 2027 - Tekedia",
+   "topic": "US interest rates",
+   "ts": "2026-12-25T02:10:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "31eb5d6d787e22a8",
+   "impact": 4,
+   "line": "Indian Minister Piyush Goyal spoke with his Kuwaiti counterpart following a regional ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVdjelVWQUc4SVRNZElYaWFUdHNFZjhJWkFqakFQZlhtY2VWX2w4N08yT09mUTRramdRTlRUSjEwZWpWRGx3X2NVak50TmJ2X3E0STd3Ykd0R2tBQWpSTkRxUzc5cU83cjNycDNDdDFSbnBabTk1dERnbXJXRU5aOFU5WG5wMDJvNHZtOElKMUhJdVh0b3plcU5STUtKVUJtZjBoNVhPNA?oc=5",
+   "norm": "piyush goyal talks to kuwaiti counterpart post ceasefire declaration in region",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Regional peace and ceasefires help stabilize supply lines and trade in the wider region.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Piyush Goyal talks to Kuwaiti counterpart post ceasefire declaration in region - DD News",
+   "topic": "Kuwait ceasefire talks",
+   "ts": "2026-12-25T05:04:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Oil and energy": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T05:45:49.304221+00:00",
- "last_risk_check": "2026-12-25T06:15:49.962463+00:00",
+ "last_risk_check": "2026-12-25T07:15:50.549563+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11199,20 +11204,13 @@
   {
    "score": 48,
    "ts": "2026-12-25T06:15:49.962463+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T07:15:50.549563+00:00"
   }
  ],
  "seen": [
-  "ce6f2f60d5f9a67d",
-  "a666b63c152f517c",
-  "9239dd84a8c0c912",
-  "fc4f9961597612db",
-  "4789b90c87a7a4c6",
-  "e801deff7c889446",
-  "fb33dfa1945b4415",
-  "52c9e009bf834d16",
-  "7f857d8f0cf7beed",
-  "a262ebc680e59bc1",
-  "8f1c761dc85b869f",
   "1fdc560d3a71cd38",
   "3b9908ccf12cb036",
   "4dfb0d489db064ab",
@@ -15201,6 +15199,17 @@
   "06825289556bdb3f",
   "5e338573738792d4",
   "b1959b0a67c8f7fd",
-  "ce91ddea18dc2e32"
+  "ce91ddea18dc2e32",
+  "7fb84080da093cfc",
+  "2a49593dc97428d4",
+  "d0fd49654cbb275b",
+  "6c1af0374c830f25",
+  "5ff614c35579db91",
+  "f7ad7a15fc5a9ff0",
+  "7a372c92c1f9d67f",
+  "d4524b0013eaf439",
+  "1c835304810d2ec5",
+  "f72cf37deae111d6",
+  "31eb5d6d787e22a8"
  ]
 }
