@@ -39,114 +39,29 @@
    "ts": "2026-12-25T05:15:51.541738+00:00",
    "verdict": "mixed",
    "why": "Markets track commodity prices closely as they influence inflation trends and business costs. Changes in oil and metal prices directly affect major sectors in the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFJDOGRuTnFSYlZMT2xnbXRxWlV1T2twcEhnWGFzeDVoNGtLdXh4LVY0b0VNWmlzRnhua0ZpbFNkSE1VMi0xbDVOQWtoVEx0cm9INkVhajFpVU80RUhISTdST0pVV3NyTFpUQ05XQ05ZVjhGX3MySjNRQVAza3dpV0ltY0EtSFUyQmVyaWEyenNNVXN5dWVzN2lYV29pSjdkUk4xUzVtajhDeURB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "Crude oil prices have stabilized because recent Iranian attacks had a limited effect on shipments through a key waterway.",
+   "ts": "2026-12-25T05:31:09.181450+00:00",
+   "verdict": "mixed",
+   "why": "Crude oil prices directly influence fuel costs, shipping expenses, and overall inflation in India, making any news about supply routes critical for the economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHBEQTdoUE1KUG9LSjl0dHBITDdUNGp1N2xFektRVmJwUVJyODZkZkRWVGxDTFdfR19IdWRtVWx5aHlJd3ZrYjQ5SkhlUzRaSk93bFdMX3RVMU9relBBeV90VUd5Z2VUR1dGZEV0MW9IdVY5eHo5YUNickNpaWtFS0RycUl2X2xqa3ZYbjBtcjczVnVNamlJY0F6eHp4RkFsb01hZEx5dzl5WTFMMkRia21MX3YzZEI1bDhJQVlXdGdVd0drSVBOMHczdDZwMzFz?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Zee Business)",
+   "title": "Foreign investors sold Indian shares worth Rs 13,805 crore during Christmas week, but local institutions stepped in to buy.",
+   "ts": "2026-12-25T05:31:09.181450+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because heavy selling by foreign investors can pull down share prices, though local buying helps cushion the impact."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e346bc795f23f43d",
-   "impact": 5,
-   "line": "Attacks on oil tankers in the Persian Gulf are keeping global crude oil prices supported.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZTJ4R2FuMUM3YVRSMko1eGN2TlJmOTZFMXkxZ3EzVnlwRGNibnFaclo3V0RuUW0yYk44bVlKcEtnOVhwYVB5NzNYeG1IS0FTYldTMjdhSDRNWUVZNnhEdWJvN29oSU4zWU9iR0JoTWQ5clVrZmM5S1p1ZXBIMmpMdUVkbXozZWY3cDgxV2g1Q2p2eEtaV1JOVzliUHY?oc=5",
-   "norm": "escalation of tanker attacks in the persian gulf supports crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally support energy sector revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Nasdaq",
-    "Barchart.com"
-   ],
-   "title": "Escalation of Tanker Attacks in the Persian Gulf Supports Crude Oil Prices - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T18:08:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8ee249602a3d3463",
-   "impact": 7,
-   "line": "Global oil prices jumped due to fires near the Hormuz shipping route.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1dfQjBnUWw4akVlYk5HN2lUQm5ubk96ZTkxcHJiZ2d1dUQ3VFFUWFE4SDEwTlhOU3VUbkZ6c3I2SGQtaGdEckp3WktWNjI1T0NJTU5CajAyYVdlSHo0WDBRcDljZFJJMWVVUm8wNnEyY1BBbS1SR3I2MGljdnEwLTUxWGdpTk9Dd0NOUTFNVGxUSGFOanNhamFXdXpDX2p4aDV2VzdJRWFLV3lzTGNwYnRwdENUZw?oc=5",
-   "norm": "oil price forecast wti 84 49 3 5 86 89 brent 93 43 3 1 96 55 upside targets on hormuz fires",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "TradingNEWS"
-   ],
-   "title": "Oil Price Forecast — WTI ($84.49, +3.5%) $86.89, Brent ($93.43, +3.1%) $96.55 Upside Targets on Hormuz Fires - TradingNEWS",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T17:55:06+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c01d72f532447321",
-   "impact": 5,
-   "line": "Crude oil prices rose with Brent reaching $93.56 and WTI hitting $84.36.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTlzM21FQXZ6cDR4U1JjV1lZUkg3VXhVSWY3Slo3SUxZSlRxQkZab0ItN0V5ZmI1TDVFUXduNTd3cWR0Nl9VTEhWUUR3VjdXaW9aUDBTblFXT2tOeVRRUmhoQUd1ZkNCS2VIWTJPV051dU9qZFNsaW5LdmpERHlhVw?oc=5",
-   "norm": "oil prices today brent climbs to 93 56 wti hits 84 36",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Arbiterz"
-   ],
-   "title": "Oil Prices Today: Brent Climbs to $93.56, WTI Hits $84.36 - Arbiterz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T18:01:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "81942e068699760e",
-   "impact": 5,
-   "line": "Gold prices fell because crude oil prices jumped, raising expectations of US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
-   "norm": "gold slides as crude oil price surge accelerates fed rate hike expectations",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices have surged.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
-   "topic": "Crude oil and rates",
-   "ts": "2026-12-22T18:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10042,7 +9957,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "The Tribune"
+    "The Tribune",
+    "The Times of India"
    ],
    "title": "Will make our coal mines BOOM: Trump says 100% tariff imposed on anthracite coal imports - The Tribune",
    "topic": "US coal tariffs",
@@ -10294,6 +10210,104 @@
    "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
    "topic": "US Coal Tariffs",
    "ts": "2026-12-25T05:02:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "65545c58144719ac",
+   "impact": 3,
+   "line": "Gold prices went up slightly after weak job reports in the United States lowered worries about interest rate increases.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
+   "norm": "gold prices edge higher as weak u s jobs data eases federal reserve rate hike concerns",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
+   "topic": "Gold and US jobs",
+   "ts": "2026-12-24T23:53:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3223a1e584fab6fb",
+   "impact": 5,
+   "line": "Crude oil prices have stabilized because recent Iranian attacks had a limited effect on shipments through a key waterway.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFJDOGRuTnFSYlZMT2xnbXRxWlV1T2twcEhnWGFzeDVoNGtLdXh4LVY0b0VNWmlzRnhua0ZpbFNkSE1VMi0xbDVOQWtoVEx0cm9INkVhajFpVU80RUhISTdST0pVV3NyTFpUQ05XQ05ZVjhGX3MySjNRQVAza3dpV0ltY0EtSFUyQmVyaWEyenNNVXN5dWVzN2lYV29pSjdkUk4xUzVtajhDeURB?oc=5",
+   "norm": "crude oil prices stabilize as iranian attacks have limited impact on crude shipments through the strait of hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Stable oil prices reduce supply shock worries for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Crude Oil: Prices Stabilize as Iranian Attacks Have Limited Impact on Crude Shipments Through the Strait of Hormuz - 富途牛牛",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T05:21:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "58a9e16dc5f829a1",
+   "impact": 3,
+   "line": "Nigeria increased its crude oil production by 1.72 percent, continuing its steady output streak.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tOYWlMd1RSTnZVZGxTbXRTc2E3cmp4SFFvdEg3OGNVY2NtRHVLdkh4dGc0YklPaFBKbWg4cE9hVmhpbGVXbFdxdncwNktxWTdzWlVKb00xMkhvUEtjRDdEUG45VEItQkx5N3luVEZndERvVU0tbzFuY0d3WUc4alNpV3lyOVR0eGxYZ29kbU0tNHRmUktoNU1Jc29ndWNX?oc=5",
+   "norm": "nigeria extends opec quota streak to seven months as crude output rises 1 72",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global crude output affect overall oil supply and international energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "LEADERSHIP Newspapers"
+   ],
+   "title": "Nigeria Extends OPEC Quota Streak To Seven Months As Crude Output Rises 1.72% - LEADERSHIP Newspapers",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T01:47:58+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e7289ebc5769ba96",
+   "impact": 6,
+   "line": "Foreign investors sold Indian shares worth Rs 13,805 crore during Christmas week, but local institutions stepped in to buy.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHBEQTdoUE1KUG9LSjl0dHBITDdUNGp1N2xFektRVmJwUVJyODZkZkRWVGxDTFdfR19IdWRtVWx5aHlJd3ZrYjQ5SkhlUzRaSk93bFdMX3RVMU9relBBeV90VUd5Z2VUR1dGZEV0MW9IdVY5eHo5YUNickNpaWtFS0RycUl2X2xqa3ZYbjBtcjczVnVNamlJY0F6eHp4RkFsb01hZEx5dzl5WTFMMkRia21MX3YzZEI1bDhJQVlXdGdVd0drSVBOMHczdDZwMzFz?oc=5",
+   "norm": "fii dii data fiis sell rs 13 805 crore in christmas week highest in 2 months diis step in",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Affected by overall foreign selling countered by local institutional buying.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Zee Business"
+   ],
+   "title": "FII-DII Data: FIIs sell Rs 13,805 crore in Christmas week, highest in 2 months; DIIs step in - Zee Business",
+   "topic": "Foreign investor selling",
+   "ts": "2026-12-25T05:16:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -11235,25 +11249,6 @@
   }
  ],
  "seen": [
-  "47b60655b72b1f4e",
-  "2f3f0784531c59b5",
-  "3f7d3ad4e07ed92a",
-  "0aa9d5ef2eb3feb3",
-  "b8967f70e72e7364",
-  "4e57b519bcd65582",
-  "074a0939d8eb3a33",
-  "432333a935b5f26a",
-  "2656fa3896f5bb40",
-  "c13a063929774efd",
-  "bdb305c271199989",
-  "6a977d7449687921",
-  "3d418ecb51e094cf",
-  "9a316c90b2d7e49c",
-  "ff0065b2bc5e8b62",
-  "a73241053fd47102",
-  "69215c08a524a85b",
-  "f9f58d4c43fc039c",
-  "c62d441e5ce2162e",
   "b8227fc047aeb623",
   "185a42bf727731f4",
   "3478d7d74141e31a",
@@ -15234,6 +15229,25 @@
   "bc8727220601a62a",
   "b771a4d1e3b09035",
   "948f536caefc9e53",
-  "0bc0968c89674a68"
+  "0bc0968c89674a68",
+  "9eaee4cabc2c9daf",
+  "588e0d4ba115e578",
+  "a90ad85098fa2055",
+  "609179bc24b5a9eb",
+  "b0f3bd4b80b96f1b",
+  "554dc5f77dca2751",
+  "b95e55a179a491d0",
+  "bd5590ed50b1ff02",
+  "0b5f890cc5330769",
+  "3cde9eafa9418995",
+  "2cd4ef7cc9a41ee2",
+  "6c5fc83adfd2b5db",
+  "777ce01d42944064",
+  "65545c58144719ac",
+  "3223a1e584fab6fb",
+  "58a9e16dc5f829a1",
+  "c535067b5aebede3",
+  "e7289ebc5769ba96",
+  "ae7863ab01e9ba71"
  ]
 }
