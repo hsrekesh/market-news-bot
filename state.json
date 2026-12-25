@@ -1,52 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZC13Unl2bk5vRXFoenlOZDFOUUt3bzlwZFJCejMyQXVrQjdoRmtDOV9mNlc2YjJrcEwzNEV1UldnM3IzZ056VElHUTlCaGRUQjIta3ZsdFR1ZFRzb2RsZUl3S1JQeHpFWXo4X3JPMzMwV3V3akh5Y0RjaEQzSWUzZ2JuVExidmNnazRkSXNrdG5Cc2hLU25OTUR3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Foreign investors have invested Rs 38,971 crore into Indian stock markets in just one week.",
+   "ts": "2026-12-25T06:01:22.053265+00:00",
+   "verdict": "positive",
+   "why": "Large inflows of foreign money provide strong backing to share prices and show that global investors have confidence in the Indian economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "71917a14bd7771cc",
-   "impact": 6,
-   "line": "Attacks on Saudi energy sites push crude oil prices up for the fifth consecutive day.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1FuTVBHTlk2aVcxNGtkRlBEc01qcVpTcU15LTVteHAzdGJnZVJrcmthNkJOVVRNMDkwQzEwQzBxb05wVzZndnpnQXhiYTJQRlJuOXgzdTF3bmNtWHN1RGY5UGVucUgyb1BCa1lZb05rRzVBM3ZqTERRVGFCTlBzQ0Mybmd5cXl5Y2dfWWhtSEd0N2JFa1Vvd1ZVdkRwTFdKY0p2d2J3?oc=5",
-   "norm": "attacks on saudi energy sites lift crude oil for a fifth day",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are rising following attacks on energy sites.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Attacks on Saudi energy sites lift Crude Oil for a fifth day - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T16:42:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7938d1036b20d50a",
-   "impact": 5,
-   "line": "Market regulator SEBI approved rolling back foreign investor disclosures and lowered the SME initial public offering entry limit to one lakh rupees.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb3ZWOW00ZXZhR3Z3am9UTGpmQUF3SlpxU3JKaUVzQ0t2VncxVE5RWkpZVU8tOVZpd0lzaGJoclBhMFI3Ny15WmFIV3BBekl6M2VVQng2NnZwTXh2aHVoaU9SWHhNRHBWQU50eGhNSDV5cXljNEN0N1BPdnBFYjVBUVR3?oc=5",
-   "norm": "sebi board meeting dec 22 fpi disclosure rollback approved sme ipo entry cut to 1 lakh",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "NiftyTrader"
-   ],
-   "title": "SEBI Board Meeting Dec 22: FPI Disclosure Rollback Approved, SME IPO Entry Cut to ₹1 Lakh - NiftyTrader",
-   "topic": "SEBI board decisions",
-   "ts": "2026-12-22T16:00:48+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10118,7 +10083,8 @@
    "sectors": [],
    "sentiment": 0,
    "sources": [
-    "MEXC"
+    "MEXC",
+    "www.mexc.co"
    ],
    "title": "US Inflation November 2026: CPI, PPI and What the Fed Does Next - MEXC",
    "topic": "US inflation November",
@@ -10249,6 +10215,52 @@
    "ts": "2026-12-25T05:16:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0507eb6c195bd8aa",
+   "impact": 3,
+   "line": "An official suggested India seek a 10% tariff parity with competing economies in a US trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUJwMnk0X2VsUndDSE5DM193M0Q1R1Itd2tjc0c3X3loZmZ1QWUxZzRaZUFnM2dLRlNHRXkyVXg1b0FtM2hFY3RISGk0S3dURTA2blFPY2h5TjJCQjZ5UDF6ajZKOWhyalJwLWRGZVlOaWJsVjRJSVRacms2MFdUOWZ1RGJwcVhRU0VMVmlqZGhMbk1zX3pyeVNoMjMxMlVjN1lYbHZIRVFDdXNtZk1oWm1sUkpLMVZVZG41SWs0eWlRMHBDWFg1Wlg1QzBHYmVFaW82eU5RNzJ0bXdpYndjQzVQLTFpWnFLSEZF0gHrAUFVX3lxTE5ZQnAyeTRfZWxSd0NITkMzX3czRDVHUi13a2NzRzdfeWhmZnVBZTFnNFplQWczZ0tGU0dFeTJVeDVvQW0zaEVjdEhIaTRLd1RFMDZuUU9jaHlOMkJCNnlQMXpqNko5aHJqUnAtZEZlWU5pYmxWNElJVFpyazYwV1Q5ZnVEYnBxWFFTRUxWaWpkaExuTXNfenJ5U2gyMzEyVWM3WVhsdkhFUUN1c21mTWhabWxSSksxVlVkbjVJazR5aVEwcENYWDVaWDVDMEdiZUVpbzZ5TlE3MnRtd2lid2NDNVAtMWlacUtIRkU?oc=5",
+   "norm": "india should seek 10 tariff parity with competing economies under us trade deal iift vc",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "India should seek 10% tariff parity with competing economies under US trade deal: IIFT VC - The Tribune",
+   "topic": "US India trade",
+   "ts": "2026-12-25T05:52:33+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8ebaad4d3fa5c1e7",
+   "impact": 7,
+   "line": "Foreign investors have invested Rs 38,971 crore into Indian stock markets in just one week.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZC13Unl2bk5vRXFoenlOZDFOUUt3bzlwZFJCejMyQXVrQjdoRmtDOV9mNlc2YjJrcEwzNEV1UldnM3IzZ056VElHUTlCaGRUQjIta3ZsdFR1ZFRzb2RsZUl3S1JQeHpFWXo4X3JPMzMwV3V3akh5Y0RjaEQzSWUzZ2JuVExidmNnazRkSXNrdG5Cc2hLU25OTUR3?oc=5",
+   "norm": "fpis return to indian equity markets invest rs 38 971 crore in a week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Foreign money often flows heavily into large banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "FPIs Return to Indian Equity Markets, Invest Rs 38,971 Crore in a Week - DD News",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-25T04:59:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11187,12 +11199,6 @@
   }
  ],
  "seen": [
-  "33be7d46a0818b32",
-  "cdf3c63d0995f085",
-  "ac0390759d559cef",
-  "16c821b559a5b7a3",
-  "3a21b914394e9557",
-  "8f033a5ecfd42c75",
   "0cc16d6a582a9271",
   "17c0b956dd79ef17",
   "d37680a784ec4620",
@@ -15186,6 +15192,12 @@
   "54347ad7ba43bd86",
   "d39363bebbb7b2f0",
   "cd00b41c3a8ad731",
-  "212c64e9b8c8e3d9"
+  "212c64e9b8c8e3d9",
+  "024c2340e5f5f15f",
+  "bc3b89616fa8f093",
+  "27b033b7456d3e7a",
+  "0507eb6c195bd8aa",
+  "6176828cf1e43cf8",
+  "8ebaad4d3fa5c1e7"
  ]
 }
