@@ -9,35 +9,19 @@
    "ts": "2026-12-25T10:01:20.906045+00:00",
    "verdict": "negative",
    "why": "A full-year loss on the benchmark index signals prolonged market weakness. It indicates that external pressures like fuel costs and conflict are overpowering market gains."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (kalkine.co.uk)",
+   "title": "A surprise rise in US inflation has sparked talk of interest rate hikes by the US central bank in 2027.",
+   "ts": "2026-12-25T10:15:50.331282+00:00",
+   "verdict": "negative",
+   "why": "Global markets watch US inflation closely because US interest rate decisions affect money flow across the entire world, including India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f9b4f5407d332a59",
-   "impact": 3,
-   "line": "WTI crude oil futures went up for the fourth time in five sessions.",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZXdWZTB5WEtESnJRWEdJc1RscEN3VTVfTHAwWGU3anFBbFJITlVtUU5VTWE0NXpha3dWWEZybElYY1Ffenhrai1uc05OYkViSVRDcDZzTEpoaVo3UnhSU0djck1aNnBoUm1QMXVNdzgxVEVyZWVTTVJJaWtKdmxwUHFQSHpkWEoxbG83dWNLMHlTZ3FVSmxQZ04zZmRmMFczLVU0VnJ3WHVxbDVuRWVLeFNQaUE1WFVnTUVYWXdwSUhnU3hmVk5rbkNMaEVPSzFKYjVLN1J1Y2xxMC16Yk5FN3JBRFBmZFp5Wk5OLWJBQXdNNjJ4ZVYyekhrZDNjY05EZnVBeDdNWVJnb0x0UEZGWFl1NHV6LUZEaTJPZGZB?oc=5",
-   "norm": "cme wti crude oil futures posted 4th gain in 5 sessions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "CME : WTI Crude Oil futures posted 4th gain in 5 sessions. - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T21:08:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10249,6 +10233,32 @@
    "ts": "2026-12-25T09:21:25+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "aee2b1a042d9aa82",
+   "impact": 5,
+   "line": "A surprise rise in US inflation has sparked talk of interest rate hikes by the US central bank in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
+   "norm": "us inflation surprise keeps federal reserve rate hike expectations in focus for 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US interest rates can reduce spending power and tech budgets of US clients.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.co.uk"
+   ],
+   "title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027 - kalkine.co.uk",
+   "topic": "US inflation surprise",
+   "ts": "2026-12-25T10:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11203,8 +11213,6 @@
   }
  ],
  "seen": [
-  "839402b378644ffd",
-  "01c8dbc1df655dbf",
   "46bbffa28a5a93f3",
   "1ccf6f2a69a89d81",
   "f098efc675f736fc",
@@ -15202,6 +15210,8 @@
   "11793997f0e9d5ba",
   "2c086774abb30c31",
   "7138ff11ec4333b3",
-  "a67677cd0359d648"
+  "a67677cd0359d648",
+  "355613ed321c9bc1",
+  "aee2b1a042d9aa82"
  ]
 }
