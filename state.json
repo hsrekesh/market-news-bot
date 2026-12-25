@@ -39,87 +39,39 @@
    "ts": "2026-12-25T11:15:51.510826+00:00",
    "verdict": "negative",
    "why": "Markets care because a drop in major stock indices reflects declining investor wealth and confidence. External pressures like oil and US yields can trigger foreign money outflows from India."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India released its weekly statistical supplement detailing money supply, bank credit, and foreign exchange reserves.",
+   "ts": "2026-12-25T11:45:52.062945+00:00",
+   "verdict": "positive",
+   "why": "Financial markets monitor these weekly updates closely to gauge system liquidity, credit demand, and the health of the banking sector."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXdPX25DM1lzYnRjTVNGVjNfYVQ3SkpLOThROW1iOWowWTBCU3Y0WnJ2YzFjYldGZDFvZjQ0TWlfNUZBMDBnOWRtNHNwQmFkTDR6SEo4S3AySEJJTW1WV1U5eUhFdlNNVmpWVkd3dS1lX1dDWmdFcXVsb0x1aU52ajJYcTJqRktCMng4LVNNUTRyU1c0dGVPa1p1UzFlMlJvaEh3dHdVVWg1dk9NRGtwWFdTRUU1UnNEQ0JnQU1OaVhrQjJScHNLb0ZWZS16RmNyUDV3ZFI0MnQtM1hFTTI3MWgzSDDSAeoBQVVfeXFMTWtISHVULWd3OVVpbTByVXJJc21EUnRXbUxfdVRGSDJleGZmLXM0cGlrSnI1NWpGLXkwRmZ6RklPWUgxNzdFd2p6andvWU8tdGkzallSeURvUmhuTUpCOHRVUk1RZTdLYUJXVm45Y2ozWDVORE1LaVY2TU0ya1ByR3pqOUN3akJsT2ZULWdpbWZDUEdIOVdvaExXRWVEVGp0RThKZFNMSGx0NzNLZXRRRWNKV0lpVl9PM2k5bFRBbl9aR2xkRTZhb0s4RWZTRGE0dkZTbVNOYWZzaVpFSmNqZGZOTjFWYk9tQjJ3?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Reserve Bank of India officials warn that inflation is becoming deeply rooted, signaling more interest rate hikes.",
+   "ts": "2026-12-25T11:45:52.062945+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising interest rates increase borrowing costs for companies and consumers, which can slow down business growth and economic activity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVdjT2h5YzlPd2E2dkxKRVRYUG5nUTFKV1dnT1BURTdnY0JwY2tTaFBKV1lnNmQ4QVN5R0gtbTh1bXdwZlMtdjNLMDIzQ0J3dGpnaTdidHdhVzM5Z3RJdVFOMlpaRFJkM2hNalhpMFNocEpORVAycjJURkhoVGd1MVRXR3d2U0xCckx6b1gyZG9FNGRrMm9hcUN4TXM3U0ZwUzJBNWJMMVNCN1XSAbABQVVfeXFMTktnWG1uWTFmaGFTQW9RaXNoLTFRU2phdU92WmtITEV6Q1dKbHh2WlYwM3htNEpRUW9jSkVtY1dQUlVCU1d5VUgyVnVuSmRnMkNlV1VpUXdGaDBPMUJ3eVc1cGxPd2NHYkdRTEhKSkJncTVFUU41UENxcjltbzlHSkE1MWpZdTFpLUdISGpGYm1FM2JEd0pZMlRtVFBxM3BGMlBDV05ldk14bmhxQk1ka1A?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ThePrint)",
+   "title": "The US trade office stated it could cap tariffs on Indian imports at 17 percent if a trade deal is reached.",
+   "ts": "2026-12-25T11:45:52.062945+00:00",
+   "verdict": "positive",
+   "why": "Markets care because predictable and lower trade tariffs can boost export revenues for Indian companies selling goods to the US."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1ba9a14b8efc3425",
-   "impact": 5,
-   "line": "Crude oil prices rose sharply with Brent settling above 91 dollars a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbjdvNC1fbHlzVUt3dUp2bjBYTGNUNFpBQjlnWnpYOTM5RW8xSmhKLWR3TDBTczh5Z3d6elk3cFFrQUNzWWItbklHdmJucUI4WG9RTUhqbFJRZVFYTGtYeWVPR0xBZWJpMWJSYVQ2NTFlSk5tdUR2OXlfODU2RWR2QWxZems3U0ZNcTN0VjV6VV8?oc=5",
-   "norm": "crude wrap wti g7 settles usd 2 67 higher at 84 34 bbl brent h7 settles usd 2 75 higher at 91 34 bbl",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices raise revenues for oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "CRUDE WRAP: WTI (G7) SETTLES USD 2.67 HIGHER AT 84.34/BBL; BRENT (H7) SETTLES USD 2.75 HIGHER AT 91.34/BBL - Newsquawk",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T20:04:58+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "763a65b0bebe9ae9",
-   "impact": 5,
-   "line": "The US central bank plans to increase interest rates further in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
-   "norm": "federal reserve to deliver more tightening in first half of 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Tight global liquidity can increase funding costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Financial Times"
-   ],
-   "title": "Federal Reserve to deliver more tightening in first half of 2027 - Financial Times",
-   "topic": "US interest rates",
-   "ts": "2026-12-22T16:30:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0a896cb6dead0472",
-   "impact": 6,
-   "line": "Foreign investors brought record money into Indian stock markets, marking a turnaround, though risks are expected in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmZONGQzQ3pvLXFZSGx2Y0tsZDBQNWN4UUwtcmxHZHJkYjlzelA5VVM0T0dBU21pRTJvVVF4aFRlaVlTUWg2SmdHazY4a3puNGRqaWpESUR1RVppMDhDWnVxaU9YZUd4U182Y2hHV1R3WE8xdzFfeUlwb2NGamdyODY2VWg3dGdCRzVvSS1XZ2tKV1AxanQyV0RzeFFTNGhjX3hfYnBTUW5wMkdYYXNYcnF2dk5ma1QwckHSAb8BQVVfeXFMTUF1T2YzU2JkS3dkVGVBZklyeEpuaVVraU12dm45ZFdBSE9XT1dubnNLUGtsT0dTb0pPWllfWjdyamRUU01sT0JJcmlnZjlfZjdzZzNFRmxBdzJmMm1zWjJxaGtZTlM3QzF5RXIzWHVkQTRtSF9RNHpNZEQ2bHZpOGdKQm9zUmRFb2FOTmNKRzU0M2hzZEt3clBCXzJCR2YxdXpqOEt3QXVqSVJLOG84Xzl0VWxtOU1PVEZvVlZaWUk?oc=5",
-   "norm": "record fpi inflows mark a turnaround for dalal street but risks remain in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign inflows usually boost large financial stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Record FPI inflows mark a turnaround for Dalal Street, but risks remain in 2027 - CNBC TV18",
-   "topic": "foreign portfolio investment",
-   "ts": "2026-12-22T18:30:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10292,6 +10244,83 @@
    "ts": "2026-12-25T11:16:30+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0e950fc107273d5c",
+   "impact": 5,
+   "line": "The Reserve Bank of India released its weekly statistical supplement detailing money supply, bank credit, and foreign exchange reserves.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+   "norm": "reserve bank of india bulletin weekly statistical supplement extract",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Steady credit growth and deposit figures indicate ongoing banking activity.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "topic": "RBI weekly data",
+   "ts": "2026-12-25T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "1c21581e03c7a202",
+   "impact": 7,
+   "line": "Reserve Bank of India officials warn that inflation is becoming deeply rooted, signaling more interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXdPX25DM1lzYnRjTVNGVjNfYVQ3SkpLOThROW1iOWowWTBCU3Y0WnJ2YzFjYldGZDFvZjQ0TWlfNUZBMDBnOWRtNHNwQmFkTDR6SEo4S3AySEJJTW1WV1U5eUhFdlNNVmpWVkd3dS1lX1dDWmdFcXVsb0x1aU52ajJYcTJqRktCMng4LVNNUTRyU1c0dGVPa1p1UzFlMlJvaEh3dHdVVWg1dk9NRGtwWFdTRUU1UnNEQ0JnQU1OaVhrQjJScHNLb0ZWZS16RmNyUDV3ZFI0MnQtM1hFTTI3MWgzSDDSAeoBQVVfeXFMTWtISHVULWd3OVVpbTByVXJJc21EUnRXbUxfdVRGSDJleGZmLXM0cGlrSnI1NWpGLXkwRmZ6RklPWUgxNzdFd2p6andvWU8tdGkzallSeURvUmhuTUpCOHRVUk1RZTdLYUJXVm45Y2ozWDVORE1LaVY2TU0ya1ByR3pqOUN3akJsT2ZULWdpbWZDUEdIOVdvaExXRWVEVGp0RThKZFNMSGx0NzNLZXRRRWNKV0lpVl9PM2k5bFRBbl9aR2xkRTZhb0s4RWZTRGE0dkZTbVNOYWZzaVpFSmNqZGZOTjFWYk9tQjJ3?oc=5",
+   "norm": "more rate hikes loom as rbi officials warn inflation is becoming entrenched and broad based",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher interest rates can slow down loan growth and increase borrowing costs.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher interest rates make home loans expensive, which can reduce housing demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "More rate hikes loom as RBI officials warn inflation is becoming entrenched and broad-based - Business Today",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-25T09:37:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7c06ca9c12d3de2f",
+   "impact": 5,
+   "line": "The US trade office stated it could cap tariffs on Indian imports at 17 percent if a trade deal is reached.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVdjT2h5YzlPd2E2dkxKRVRYUG5nUTFKV1dnT1BURTdnY0JwY2tTaFBKV1lnNmQ4QVN5R0gtbTh1bXdwZlMtdjNLMDIzQ0J3dGpnaTdidHdhVzM5Z3RJdVFOMlpaRFJkM2hNalhpMFNocEpORVAycjJURkhoVGd1MVRXR3d2U0xCckx6b1gyZG9FNGRrMm9hcUN4TXM3U0ZwUzJBNWJMMVNCN1XSAbABQVVfeXFMTktnWG1uWTFmaGFTQW9RaXNoLTFRU2phdU92WmtITEV6Q1dKbHh2WlYwM3htNEpRUW9jSkVtY1dQUlVCU1d5VUgyVnVuSmRnMkNlV1VpUXdGaDBPMUJ3eVc1cGxPd2NHYkdRTEhKSkJncTVFUU41UENxcjltbzlHSkE1MWpZdTFpLUdISGpGYm1FM2JEd0pZMlRtVFBxM3BGMlBDV05ldk14bmhxQk1ka1A?oc=5",
+   "norm": "us to cap tariff on indian imports at 17 if trade deal reached says ustr",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "ThePrint"
+   ],
+   "title": "US to cap tariff on Indian imports at 17% if trade deal reached, says USTR - ThePrint",
+   "topic": "US India trade",
+   "ts": "2026-12-25T10:54:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11258,21 +11287,6 @@
   }
  ],
  "seen": [
-  "b3bc89232560089c",
-  "db83b5be14f07e90",
-  "0039536974e29154",
-  "6c634db5789c4232",
-  "0da95a0d3d88035a",
-  "e7b210f5f88eff0f",
-  "083a3ac3f531b266",
-  "b09231c779e66d1e",
-  "851ced4ddbd8bebd",
-  "4e82ffb687b7ae03",
-  "ccd04d466d92c65a",
-  "863515f6f2265b6e",
-  "159b274806771056",
-  "527fb8d24887d7a4",
-  "8658f8c80a02709b",
   "9ac2b7274ca8788a",
   "2064d4455f3951c1",
   "fdea83f9efc7d6ea",
@@ -15257,6 +15271,21 @@
   "716616500d416822",
   "72afceb7ac4c3c53",
   "bca4d2f76a2a1684",
-  "a4c68d0a19e7618e"
+  "a4c68d0a19e7618e",
+  "8c9609166de2dbb6",
+  "516233d7de21b10d",
+  "d4a7e055eb22d79a",
+  "a2f3742374d762aa",
+  "2ba9a3e1aa3d5deb",
+  "2ce849a7ae338f4f",
+  "57bc712f9d68d7c8",
+  "6c1322d193a17c21",
+  "d3facc7a242a6e82",
+  "b6757e49de2c7f5c",
+  "e9e04725293a4cb5",
+  "0e950fc107273d5c",
+  "1c21581e03c7a202",
+  "7c06ca9c12d3de2f",
+  "275c156babb6b726"
  ]
 }
