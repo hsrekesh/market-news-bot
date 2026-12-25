@@ -9,107 +9,19 @@
    "ts": "2026-12-25T14:15:50.720908+00:00",
    "verdict": "mixed",
    "why": "Energy markets and policymakers track oil demand forecasts because higher consumption affects India's import costs and trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVTNCbGZlbkJBVEkzNVRHcXRTdU90TXFweThGNmRQUmNvMHNzM3ZGTmRya1ZyMjdRaHB4NHc0T2JaemM1VzVHLUhBaWlrYXAzNnZuYmtOU1JpaXdlMkdFOTc1RWF0Vk00bFhBVGRXR1BGeEV5ci1GSmpBNjNaOU5GemxBYkRrTlpnVW1UZElPcEE2V2d6Z041XzF4UG5MbUFZaTEzb0plTXcxNFowNmlldlBjVlVidV96NlBveEExa0pTeHpZcllvbmFqM2E1WWVaeXM5X3kzdzF0ODVM?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ANI News)",
+   "title": "Experts expect foreign money flowing into Indian markets to improve in 2027.",
+   "ts": "2026-12-25T14:31:09.855160+00:00",
+   "verdict": "positive",
+   "why": "Markets care because foreign and local investment flows directly determine the overall direction and stability of share prices in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "99c9baa5acdf2cf0",
-   "impact": 4,
-   "line": "A private survey reports an unexpected increase in crude oil supplies instead of a drop.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORi1VRW1GSmVUQjlqN1RGRzFPMlpabDNsSmRZbHpLWEFrSmRxcWNjWktCM0hDYTVnU3R3elJTYWY3OVAtMmpwWEZoYWgwSkZHTDhXU1ppUy1Cb3NKc2lURC1UQmpwajNQYjc1NWpGUVlVTU5Wa2dnUGRmQ2ZiWU9LNk8yRlhOcEJpLURCNE9aTklRNk0zN2pBYXp2Nll6QW1maGZFVXU4SE1FUlNRVmRsSXBiMG96cDRSc0c2TTBnak1Nc1V3NDdN?oc=5",
-   "norm": "private survey of oil inventories shows a headline crude oil build vs small draw expected",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil inventory data directly affects energy companies and oil refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Private survey of oil inventories shows a headline crude oil build vs. small draw expected - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T22:16:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f1567464848314b1",
-   "impact": 5,
-   "line": "India faces a 17 percent US tariff under an interim trade deal, which is lower than its rival countries.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV05IcG80eDlUczlod1BWbENWaERfTW9PdFliNGppeTBDWWEwY3IzbF9HQTNQNW5qMlc5UG5TRk8tQlBaUkFrcldhdEFhbS1tVi01LU5KV2RpZ0V3NG5xNHVCNjRDTGdvYWlMOHd1Vl9NQTViVkxNU3ZITGs5U01DdC1LbWczM19IRTBpQg?oc=5",
-   "norm": "india faces 17 us tariff under interim deal below rivals",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "JournalArta"
-   ],
-   "title": "India Faces 17% US Tariff Under Interim Deal, Below Rivals - JournalArta",
-   "topic": "US Tariff Deal",
-   "ts": "2026-12-22T22:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "55871faa3bb3f973",
-   "impact": 7,
-   "line": "Brent crude oil prices jumped 3.63 percent due to attacks in the Middle East, continuing a five-day price rally.",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OWHJFb2h0WlJ5Nll6Ym04cWwzaUNSbmpfR0g3eWU3ZzhyR1BPTmRzVHFEMzlGMmV3dHhnQUszRUFoWTZtN1dvdk1QSDE4bjB5RXQzVVNEQXU?oc=5",
-   "norm": "international oil prices brent crude jumps 3 63 as middle east attacks fuel five day rally",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit upstream energy companies but strain downstream refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "파이낸셜뉴스"
-   ],
-   "title": "[International Oil Prices] Brent Crude Jumps 3.63% as Middle East Attacks Fuel Five-Day Rally - 파이낸셜뉴스",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T21:46:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fb07c5c98f219e38",
-   "impact": 5,
-   "line": "Brent oil prices rose over 3% on Tuesday due to increasing geopolitical tensions.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1Mxc3R5UjhqeTFwY0p5N0k0X3owWFFIVVVLZmotamNUN01YQ0I5c3JfSWV1eDZZVEppNjhHclV1bm9RTnVEOGZDVlhJTXVYM2lzWDZKM19kajV4SFlpajZxTklENkFpNFJyRkcwS0E2bXZRRlRpY21wek5sMS11UUlnSS1zbGlSejJhb0NIVDNueFRUaTRTQ2dQNDFjSFQyWGRTMTN1cTlsN3hGOE9nYWFBcjhVN2lyU1U3NXdfcWlrVDUxR0puZnl6X3RGeFcta2FFZ0V2dmpuWko4SkdKcUlxMDdrRTlXZU5qT1JJM1NtaWYtbG5za19WalE?oc=5",
-   "norm": "brent oil gains over 3 on tuesday on rising geopolitical tensions key resistance zone under pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Action Forex"
-   ],
-   "title": "Brent Oil Gains Over 3% on Tuesday on Rising Geopolitical Tensions; Key Resistance Zone Under Pressure - Action Forex",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T23:56:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10274,15 +10186,108 @@
    "ts": "2026-12-25T14:05:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "865a2ab0cca0335f",
+   "impact": 3,
+   "line": "Crude oil prices for WTI and Brent are testing short-term resistance levels.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaHdTdVJRbUpQZ0xFVFdlV0lFV0E2U1hZZXRub2Ewd3REaGJBd0VMSjJra1FIVTJGV1JYMmZOTm5YZHZ6VEo2NWhFSF9fYjRWSzdhVTNUWDEzU2hXemhpdmtYYUlOTjFZbGwzTy03VWUxcFBvY0hZcEtfa1VIS1RxWXRONHh0dl9xTXdrS1R4aGJROU5hblZxYzVTakhZLTRNTV9LN1R4emttMmtKdnBxbjRn?oc=5",
+   "norm": "crude oil weekly outlook wti and brent test short term resistance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Forex.com"
+   ],
+   "title": "Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance - Forex.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T13:11:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "50d7252a588d09e1",
+   "impact": 4,
+   "line": "OPEC projects India's oil demand will reach 6.1 million barrels per day.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOG44dzM3UTNOQ05lV3hsb3MzczFPa0RBajUzRTgxVHZhVHdkUWdURmtFeURUczZtdG1XVG9zQWdKaGRIaUlmNjg0NUM1aThHbUl6UDQ3bUZQQjJNX0pnVXJXZm1tUGd2bUVFd0VBZHpWd2s5VEVKa0ZNd1FnTEh4bGduTXhlX0lSVUZWQnp6YmN5eUplRUVXMHBIZ2cyWGZLWVVF?oc=5",
+   "norm": "opec says india s oil demand will reach 6 1 million bpd",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher demand affects oil refiners and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "OPEC says India's oil demand will reach 6.1 million bpd - NewsBytes",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-25T14:27:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "31fa8020ba2bc05c",
+   "impact": 4,
+   "line": "The Gulf Cooperation Council announced that crude oil reserves in Gulf countries have crossed 518 billion barrels.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2l6ZkwtWF9Td3c1cEFmWm5rWkFrMWxtUDZneXVhS1FCX2pIVEJTWmtpRVJYU3dCZHM1Y0x4SWNHazd5NU1oS3Q0R1R2aWxudDh6QjUxdzB5M2M3NW9waUU4cHo3bUZQSzQwejlqamt3RVk5NUtIT1ZDU2FmUUxwSVg0MDlxZVFTQ2w0MlA0WDZ2RW1FbGRCM1FQbW56NkxuNXFLc0pJV2Utc09USm5SUldUUmE5SnFC?oc=5",
+   "norm": "gulf countries crude oil reserves exceed 518 billion barrels gcc head says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Large and stable crude reserves confirm long-term supply availability for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "وكالة الانباء الاردنية"
+   ],
+   "title": "Gulf countries' crude oil reserves exceed 518 billion barrels, GCC head says - وكالة الانباء الاردنية",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T11:01:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0dd2fb5ee69b0f71",
+   "impact": 5,
+   "line": "Experts expect foreign money flowing into Indian markets to improve in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVTNCbGZlbkJBVEkzNVRHcXRTdU90TXFweThGNmRQUmNvMHNzM3ZGTmRya1ZyMjdRaHB4NHc0T2JaemM1VzVHLUhBaWlrYXAzNnZuYmtOU1JpaXdlMkdFOTc1RWF0Vk00bFhBVGRXR1BGeEV5ci1GSmpBNjNaOU5GemxBYkRrTlpnVW1UZElPcEE2V2d6Z041XzF4UG5MbUFZaTEzb0plTXcxNFowNmlldlBjVlVidV96NlBveEExa0pTeHpZcllvbmFqM2E1WWVaeXM5X3kzdzF0ODVM?oc=5",
+   "norm": "fii inflows likely to improve in 2027 sustained dii buying to cushion foreign selling experts",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "FII inflows likely to improve in 2027, sustained DII buying to cushion foreign selling: Experts - ANI News",
+   "topic": "Foreign institutional inflows",
+   "ts": "2026-12-25T14:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T12:01:24.632887+00:00",
@@ -11253,18 +11258,6 @@
   }
  ],
  "seen": [
-  "439bc4e12a3e0d7c",
-  "398a9bd035a7a691",
-  "9f0f6b571dc423b4",
-  "2117e6e29d23cdcd",
-  "de1568b6a9ce0e81",
-  "a1589c5f8bfefdde",
-  "2bb1117d140f1d43",
-  "9685404692351a7a",
-  "6b57a3b54724d857",
-  "2ec39af93954eda0",
-  "d657a6c1c6a1f9e5",
-  "dcee006cfc85a563",
   "7dd8b4d5a489f1da",
   "59cb7d9cd2b65b26",
   "97297834888dc581",
@@ -15252,6 +15245,18 @@
   "8f339608e09c06c5",
   "67889874be074021",
   "e71dbb15ed7b0371",
-  "7fd55e8783f56342"
+  "7fd55e8783f56342",
+  "dee115939c52c079",
+  "86eb816532011d76",
+  "d6d6395eb253816c",
+  "b8f4f950b438596b",
+  "5fc702bca46c61e8",
+  "a46eb5daebfd932b",
+  "ae93dda4ad8340ab",
+  "e3394b5b10f00be3",
+  "865a2ab0cca0335f",
+  "50d7252a588d09e1",
+  "31fa8020ba2bc05c",
+  "0dd2fb5ee69b0f71"
  ]
 }
