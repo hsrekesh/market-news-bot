@@ -49,35 +49,19 @@
    "ts": "2026-12-25T07:45:50.034827+00:00",
    "verdict": "positive",
    "why": "Markets care because massive foreign fund inflows provide strong support to share prices and show that global investors trust the Indian economy."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPck5ocENlbUktUTJzbzZZTldxMGFBZk1sMHhEVjA3WE1ac2dabmlNM0VWckhoY1hudThPZFUtUVVQWWJ2ZWU2dlF0VFZuNjc2RVE3cHBfOGk1TVYySkdJQ3lrSDRjOUVDV3FLZy1HQTFlNDNWRTZWTEFtdHlXRmQzN2NqVGhqZEU4dXRhak1hR2t0SHVZR0tES21aQWlhWDF4REtuZ0Q0OWxibnc1?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (The Hawk)",
+   "title": "Foreign investors sold Indian shares worth Rs 13,800 crore this week.",
+   "ts": "2026-12-25T08:01:23.434709+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by foreign funds reduces stock prices and shows lower confidence from overseas investors, which can pull down the wider stock market."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a023d83e8373fecf",
-   "impact": 8,
-   "line": "Brent crude oil closed higher at $93.90 per barrel as attacks on oil tankers spread.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0t5TDV5V2lucDVhV2J6ckdQRV9vVFFzYWk1SVBqQldUWmVtUzJCMHZZMUJ3OXlVZWFJeTc1R25DMk1uZnJoZWRMVlVSNXRRdlM3Ty1CZm5XQWZnYm9CR3dLMzFLcE5CbjNIdFROeWtWM0ZLZFVNNEpOWF9uNDJrckpPZE5xNzVkOGEwbm1wZTh5ZFMtcUE?oc=5",
-   "norm": "brent crude price 93 90 close as tanker attacks spread",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "globaloilshock.com"
-   ],
-   "title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread - globaloilshock.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T20:21:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10294,6 +10278,32 @@
    "ts": "2026-12-25T07:34:13+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3236962663ffa811",
+   "impact": 6,
+   "line": "Foreign investors sold Indian shares worth Rs 13,800 crore this week.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPck5ocENlbUktUTJzbzZZTldxMGFBZk1sMHhEVjA3WE1ac2dabmlNM0VWckhoY1hudThPZFUtUVVQWWJ2ZWU2dlF0VFZuNjc2RVE3cHBfOGk1TVYySkdJQ3lrSDRjOUVDV3FLZy1HQTFlNDNWRTZWTEFtdHlXRmQzN2NqVGhqZEU4dXRhak1hR2t0SHVZR0tES21aQWlhWDF4REtuZ0Q0OWxibnc1?oc=5",
+   "norm": "fiis turn net sellers worth rs 13 800 crore this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Heavy foreign selling puts downward pressure on large-cap stocks.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "FIIs turn net sellers worth Rs 13,800 crore this week - The Hawk",
+   "topic": "Foreign investor selling",
+   "ts": "2026-12-25T04:18:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10309,7 +10319,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "3236962663ffa811": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11241,9 +11250,6 @@
   }
  ],
  "seen": [
-  "963c337da4757bf4",
-  "138821957dc44ef1",
-  "25437e6f7c6f1e7d",
   "4c604c5a1d1aeaf9",
   "12fabb2b1f171f77",
   "abe79a4266ae76a7",
@@ -15240,6 +15246,9 @@
   "9db2cbd031462553",
   "48fb7cb5a58d5c29",
   "acc07d8b6bb9208e",
-  "40233f02f6feb2f1"
+  "40233f02f6feb2f1",
+  "46a4a927c9e9bdd0",
+  "cf1bd181c98a0fc1",
+  "3236962663ffa811"
  ]
 }
