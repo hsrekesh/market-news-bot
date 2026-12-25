@@ -19,35 +19,19 @@
    "ts": "2026-12-25T15:45:53.350696+00:00",
    "verdict": "mixed",
    "why": "Markets watch oil prices closely because changes directly influence energy costs, inflation, and the cost of imports for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUl4amJJT09GckhTbFVjRzZhWC04dUlBSGx1SjVxZjBjSnk0OVlpZFpPYm1LZlNtdHhZT25xMTcyZHdENFlla2dxSUpSWVJMQWNzbHRzb3FES25PNHRVRnAwT1U0djJjRVdWdkEwdk5tZkVKM2doNkRDSVJKSExZdTAyVHJWZGhlbk5BcVBtRzBMeFNjaERCWFd2R3NYQVZ5X1REWko4d1poZTR2cWJXX3Q2czBCRTdRdTZjbi1ESmpyQTlvMzZRaUJ4dURDcnZxdXp1NWx5cmZyTmM?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (Business Upturn)",
+   "title": "UBS forecasts gold support at $3,500 due to expected US rate hikes in 2027.",
+   "ts": "2026-12-25T16:15:52.613382+00:00",
+   "verdict": "negative",
+   "why": "Global gold prices affect local bullion markets in India, influencing domestic retail buyers and investors who hold gold as a safe-haven asset."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "612b68747d666f65",
-   "impact": 5,
-   "line": "Brent crude oil prices jumped by 3.7% while European gas prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EV1Vvb0JHaDAtdDlYemFDMWJfRjJ2QmZUemhDbTdJN0k1NDdpSzVHYmQ3RVhZVEVZS2NzM1ZkdUJlckZKTFNwMGdMeDJ1TEw4RnQ3cldqLWNQU1RzbU1OeUVqY1ZqUl9xbUNhMnJOUk1IcmZhenRJcEhzdTFmUQ?oc=5",
-   "norm": "brent oil jumps 3 7 but european gas prices tumble",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Mining.com.au"
-   ],
-   "title": "Brent oil jumps 3.7% but European gas prices tumble - Mining.com.au",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T00:56:15+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9916,7 +9900,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "China Daily Global Edition"
+    "China Daily Global Edition",
+    "cwibc.co.id"
    ],
    "title": "China to maintain moderately loose monetary policy - China Daily Global Edition",
    "topic": "China monetary policy",
@@ -10280,19 +10265,40 @@
    "ts": "2026-12-25T15:24:16+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2cf749f0c27990b0",
+   "impact": 5,
+   "line": "UBS forecasts gold support at $3,500 due to expected US rate hikes in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUl4amJJT09GckhTbFVjRzZhWC04dUlBSGx1SjVxZjBjSnk0OVlpZFpPYm1LZlNtdHhZT25xMTcyZHdENFlla2dxSUpSWVJMQWNzbHRzb3FES25PNHRVRnAwT1U0djJjRVdWdkEwdk5tZkVKM2doNkRDSVJKSExZdTAyVHJWZGhlbk5BcVBtRzBMeFNjaERCWFd2R3NYQVZ5X1REWko4d1poZTR2cWJXX3Q2czBCRTdRdTZjbi1ESmpyQTlvMzZRaUJ4dURDcnZxdXp1NWx5cmZyTmM?oc=5",
+   "norm": "gold price forecast ubs sees 3 500 support as two more fed rate hikes threaten bullion in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower or pressured gold prices can weigh on metal and mining segments.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Upturn"
+   ],
+   "title": "Gold price forecast: UBS sees $3,500 support as two more Fed rate hikes threaten bullion in 2027 - Business Upturn",
+   "topic": "Gold price forecast",
+   "ts": "2026-12-25T13:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T15:01:44.318496+00:00",
- "last_risk_check": "2026-12-25T15:01:44.318496+00:00",
+ "last_risk_check": "2026-12-25T16:15:52.613382+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11259,15 +11265,13 @@
   {
    "score": 47,
    "ts": "2026-12-25T15:01:44.318496+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T16:15:52.613382+00:00"
   }
  ],
  "seen": [
-  "289fa2cb46165c51",
-  "587f499eeff2a28b",
-  "afed7b63b47c755d",
-  "9973607628ba3f2d",
-  "d52dd18e6021695b",
-  "8424569aa0f5ba80",
   "43b4406e567b357f",
   "0b371956bee0d468",
   "9a80a188d8d0d67f",
@@ -15261,6 +15265,12 @@
   "818a7108dbd0d856",
   "424e1991fcd68fbb",
   "5a2673af68b21a2e",
-  "fec4422655fdf946"
+  "fec4422655fdf946",
+  "184c831bf8d7c385",
+  "750a4c85939ede97",
+  "0ecf941d5a794cd0",
+  "759b28b4b1265361",
+  "2cf749f0c27990b0",
+  "33a6c27b88ef9606"
  ]
 }
