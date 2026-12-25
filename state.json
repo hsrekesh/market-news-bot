@@ -84,32 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "currency",
-   "id": "fb8b2bd424523720",
-   "impact": 5,
-   "line": "Rising oil prices are challenging the recovery of the Indian rupee.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONnRYYlNiWnlrRXp5d25aX1V1MEt4V0UxZDYySVhmXzkxNmNEWHlZU056LXF0aE9SNnRKMXNjY0F4ZFNkV0c1MC1OQmJ5bE5oTUZDbEJfQzdvWmdPc0JOeTktNnotSHM5aUFIOGUtVXJxdXdQeHNHLTRhVm9Zd1NnSHE5MUFsb3NaN3c?oc=5",
-   "norm": "rising oil prices put the rupee s recovery to the test",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements directly impact energy companies and import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "Rising Oil Prices Put The Rupee's Recovery To The Test - Finimize",
-   "topic": "Rupee and oil",
-   "ts": "2026-12-23T02:38:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "69c227ddca48cc4e",
    "impact": 4,
@@ -10331,6 +10305,32 @@
    "ts": "2026-12-25T17:23:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4084e808278e7b7b",
+   "impact": 3,
+   "line": "Nigerian oil ministers praised workers for an increase in crude oil production.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUhGTEJKSHplR3NKVDBuQmVkd28wejVmSEtNdGtka3lwcDh6SUFzTnVsSDIyRThrTy1LNG5yRlpNeHhvM2ZOWTg1aHlaN2xDTlJMWDhfa19DVnVSOFB3NkFrb1d1N1oyaVhieWFmMVVkWWZmbUZwZ2JzSHZkOXd2X3pNNkluZkNKdklpamM1S1FnbWhsOXAwTWhJMUZWVDRfUEloRWFMbGw?oc=5",
+   "norm": "nigerian oil ministers hail contributions of workers to rise in crude oil production apanews",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rise in crude oil production affects global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "APAnews - Agence de Presse Africaine"
+   ],
+   "title": "Nigerian oil ministers hail contributions of workers to rise in crude oil production - APAnews - Agence de Presse Africaine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T17:49:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11320,14 +11320,6 @@
   }
  ],
  "seen": [
-  "660410c7849d76e7",
-  "309dd5db7c5343ef",
-  "3c12c10c2465cdae",
-  "cd093247ee1143b0",
-  "feccf11309001d6b",
-  "f065599319fcd483",
-  "40dd3466060c4983",
-  "9d44ae563c005a83",
   "9e8ebcfb2db538c3",
   "1d1bd78a3273427e",
   "fe34534e7b3c8f61",
@@ -15319,6 +15311,14 @@
   "18587fea51b1b750",
   "fffb41b716f4b1bf",
   "93598330f9b2c817",
-  "2216ea60793b76cb"
+  "2216ea60793b76cb",
+  "2f53ff990547d275",
+  "120170879bb50fc5",
+  "157ec8ae91265744",
+  "dddc44acfe224205",
+  "59edd41be4c7eddc",
+  "bb1df0e139acc2d0",
+  "d2829e80c07ffff6",
+  "4084e808278e7b7b"
  ]
 }
