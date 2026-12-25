@@ -234,32 +234,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "58f19ecd1dc58c9f",
-   "impact": 5,
-   "line": "Crude oil prices went up because of new attacks on ships in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5",
-   "norm": "oil prices climb as renewed middle east shipping attacks raise supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are rising due to supply concerns.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Climb as Renewed Middle East Shipping Attacks Raise Supply Concerns - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "1504b9bd79c70d7d",
    "impact": 5,
@@ -10498,6 +10472,32 @@
    "ts": "2026-12-25T00:49:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "a400974158bef343",
+   "impact": 4,
+   "line": "Russia and Ukraine accused each other of breaking a Christmas ceasefire brokered by Trump.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUkJfSzFIWVdlc2ppZjV0X2NvTHY2TW5HWV9xMHY2M1N1RXlpVG5tODlhMFAwQmRtNEwtZU9oTEZLazU3MjNVOVRhRC16enM3WGFreHFjZ3dmb01FOHB5UzZtVGhJVDBBQ05qbk55R3hUNXpZY2Z5WURQa1laUjRCWlVsNEJuTkk4aU41TmdXZm5KTjEyaERvc3p1M0VGM3hGNk5veUNaWnl0VVBpaXBEMUh3MUVuaDE3YjhtWDJYaDRPRDE4ZHZEMzZkSkI3NVlRUzNkbXpzR2hmZk5WaloxbjU2NkVZVTM1ektMUE5IcGl2eDFJTWNIZGxxQmRhRW9v0gGGAkFVX3lxTFB4UWV3cFdWZHlHZVQ5d2VGVTAzNmNXeldlb3pEUEt4XzZnZl9fcE5VRzY0bzlwQUlkSDdVb0VxM1FkbkZMc0JEWFZWNklwU2VON0xVaTFKZGlCa2FHY3RsTnQzZDlrUGJUcXNucWNTaGhnc0VwaXJfQzR3aFY5Qmc2Y3R5c08wU241YlB1N0xiYVhvdlp6S08xMmRNQjhiQ29UbC15ZThMNkgyb2F1aFdodDJ4Y25tWWp2YzB4Mi1Uc2pjSkdjVmdxNzRpc3o5bEtSdThIVGc1NkdiV096UWhwbmhOZjFBT1hkWExLZGV6WUk5d05yTDRWNm43R000NnluRC16RlE?oc=5",
+   "norm": "guns not silent russia ukraine accuse each other of violating trump brokered christmas ceasefire",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions in Europe can impact global oil supply fears.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "‘Guns not silent’: Russia, Ukraine accuse each other of violating Trump-brokered Christmas ceasefire - The Times of India",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2026-12-25T00:47:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11415,12 +11415,6 @@
   }
  ],
  "seen": [
-  "f12d6e0e517f7864",
-  "79adb5cecbbe4940",
-  "cf7874b929c990ac",
-  "d001b606e55cad01",
-  "3a170c18f7cbd717",
-  "56a6e6782f14928b",
   "6e5b2dc8e909a98f",
   "73f761f1443a6bfa",
   "2877d884aabfaf0c",
@@ -15414,6 +15408,12 @@
   "99aeb176fe467319",
   "12413530e4852e0e",
   "13478924c16a400e",
-  "ae8359becca0fce3"
+  "ae8359becca0fce3",
+  "adb42a7550f80c1b",
+  "16116baf9a9c5f4b",
+  "6dbf843be9327901",
+  "6606ef496451039c",
+  "1e6b07ed420f1eb7",
+  "a400974158bef343"
  ]
 }
