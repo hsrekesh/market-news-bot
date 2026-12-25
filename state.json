@@ -29,55 +29,19 @@
    "ts": "2026-12-25T10:31:07.790149+00:00",
    "verdict": "positive",
    "why": "Stock markets hate wars and political instability because they disrupt global trade and push up oil prices. A ceasefire removes a major cloud of worry, causing investors to celebrate and buy shares."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGVnelg4dXhNd2xFY2VYdFh2ZDEtdEtHVTVNWnlZbU9NTUZjdDlxdW5aZHJ1X3lYQWF1X2g4aWRQYndmaDN6LVJfY3E4ZnJHM2FXSnkxb0pZUXExY1VSaUlyTXlKRnJMampzaTRXWU1lWXB3eTc0S3YxZDktREtwelg3ZXE4X3JSOUg5cTJKandwZHFfV09VTklpTnR0d1FnYzZreTZrOA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BBN Times)",
+   "title": "The BSE Sensex fell by 446 points to close at 82,831 due to pressure from oil prices and US bond yields.",
+   "ts": "2026-12-25T11:15:51.510826+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a drop in major stock indices reflects declining investor wealth and confidence. External pressures like oil and US yields can trigger foreign money outflows from India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a895128259cc96ce",
-   "impact": 5,
-   "line": "OPEC is trying to regain control over the oil market following challenges like the Iran war and the UAE exiting.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnVMSHlub3ZFTnhaTVRja1ZnTl92ajdSLTRfXy0zRFRVXzdNS0JjUzExYmpjd3g4eWpqNmw1UDZYbVVZdWQ5eEVJNUdocDA3OHl1alVRblljYVB6X3dEUFpUbEhiRzhjell4R0xYWmlDVVkwdy1mcFZYOVp4QzNIRS1TNGhyemxBV0JWbGJCbHQtdXpoU19MUjZ2c3VuYlBCWWxZ?oc=5",
-   "norm": "opec fights to regain oil market influence after the iran war and uae exit",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in OPEC influence and oil supply dynamics impact energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "OPEC fights to regain oil market influence after the Iran war and UAE exit - PrimeXBT",
-   "topic": "OPEC oil influence",
-   "ts": "2026-12-22T21:02:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "f6a0a0049fe7502b",
-   "impact": 3,
-   "line": "Russia and Ukraine attacked bridges ahead of a planned Christmas ceasefire.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdlV0THM0VjlsOXJzOTdoWTJrU2lzUTUzSFptVlJQMWtqN1FqLUw3ZGllZVJFVllwNHRUWGJmcVFtTDFhU0VvTG93Xzd6M3ktbGdmRndjM0RCbWtNUF9zZFg5aDdvWFJTMkNUUnVuU3l6QTUwMHd2YV9PVmhYWmwwR013d1lIaWRkMkljZGMxWlF6WWhVaXJ2M1hSS3VVYU9EcUdHN0x6SF9wUVRfSmxVc19rcTNmdjFpMUN3ZTJqQkE0T3Y0UFI3NXBkcUNLQVNtUGfSAdcBQVVfeXFMTjFtWFNqeFVtUk8wMVJEUk1FZFRpd01iajZwUGpsVGNDSTJqVkl0Qk1taVN4NmNBRG9tSjRLR0xqZWpmS2h6bnAzN2lJYzg1STM2NTcyTjdFUTlGNjhfMk91NjhrcUR4ZXVuTzVKeWtiYnJ2WWVUUzRrTDBGYll0ZUlGa0w4WURpQWNjMHJaLUhsZ2FoWWlCVm5NNGotMkVJTjlPMkYxSUVLV1FkNVJhUXFTYkp3ZVRJTTNHS2g4aEx3YVRWUTI4eFRlLUJxd0FXOEVzcjhEVXc?oc=5",
-   "norm": "russia ukraine launch barrage of bridge attacks ahead of christmas ceasefire",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "Times Now"
-   ],
-   "title": "Russia, Ukraine Launch Barrage Of Bridge Attacks Ahead Of Christmas Ceasefire - Times Now",
-   "topic": "Russia Ukraine conflict",
-   "ts": "2026-12-22T18:40:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10248,7 +10212,8 @@
    "sectors": [],
    "sentiment": 2,
    "sources": [
-    "The Hawk"
+    "The Hawk",
+    "IANS LIVE"
    ],
    "title": "IANS Year Ender: India-US ties turn a corner after tariff row - The Hawk",
    "topic": "India US relations",
@@ -10275,6 +10240,58 @@
    "ts": "2026-12-25T10:31:46+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f79c3df6edcde403",
+   "impact": 4,
+   "line": "China's central bank decided to continue a loose money policy to keep plenty of funds available in the economy.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPRW82UFFaSnFZQkRsQUx2bWlHdVJrWEFfb08xc2dPTFE2Y3ZuM0FNLVZZNkhvTE95UVJZaU40RWRXeXBlWENudlB6OVV5ZllZZi1LSDlaeW5qV1I2cmdNU3hmT3NCdUdWOUdfNHkxOWp4WXZTZGc?oc=5",
+   "norm": "china s pboc monetary policy committee sets tone for q4 continue moderately loose monetary policy keep liquidity ample",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "More money in China can increase construction and industrial demand for metals.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "China's PBOC Monetary Policy Committee sets tone for Q4: continue moderately loose monetary policy, keep liquidity ample - BigGo Finance",
+   "topic": "China monetary policy",
+   "ts": "2026-12-25T11:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e48d184558277a6b",
+   "impact": 5,
+   "line": "The BSE Sensex fell by 446 points to close at 82,831 due to pressure from oil prices and US bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGVnelg4dXhNd2xFY2VYdFh2ZDEtdEtHVTVNWnlZbU9NTUZjdDlxdW5aZHJ1X3lYQWF1X2g4aWRQYndmaDN6LVJfY3E4ZnJHM2FXSnkxb0pZUXExY1VSaUlyTXlKRnJMampzaTRXWU1lWXB3eTc0S3YxZDktREtwelg3ZXE4X3JSOUg5cTJKandwZHFfV09VTklpTnR0d1FnYzZreTZrOA?oc=5",
+   "norm": "bse sensex falls 446 points to 82 831 as oil and us yields weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil price pressures weigh on energy-related market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BBN Times"
+   ],
+   "title": "BSE Sensex Falls 446 Points to 82,831 as Oil and US Yields Weigh - BBN Times",
+   "topic": "Sensex market drop",
+   "ts": "2026-12-25T10:10:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10315,7 +10332,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e48d184558277a6b": 1,
   "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11238,15 +11254,6 @@
   }
  ],
  "seen": [
-  "cef017e9a6a4a1cb",
-  "8fc1d45ad8d76b56",
-  "98ed1bbfb17f6e30",
-  "88af4ce4c96b2888",
-  "b8fc91df92329926",
-  "b000a712a8e6177f",
-  "6eafeae10c1e638b",
-  "b7e0727d5e10edf4",
-  "9f6db41e3d2469cd",
   "91cfe2f302280fb5",
   "57575ba746dc9c50",
   "02b89bff33e41576",
@@ -15237,6 +15244,15 @@
   "8872d61bab032494",
   "ccff9f803b95e6fc",
   "246b260b4f3a072b",
-  "f496653c6370c7f3"
+  "f496653c6370c7f3",
+  "4222de20f3b0391c",
+  "c6fb0aab853fbcea",
+  "69b38cb0331036be",
+  "44904cf3d2523c91",
+  "c7251dfbbbfafe32",
+  "c3f087448c7a75b8",
+  "f79c3df6edcde403",
+  "e48d184558277a6b",
+  "2585203042f28912"
  ]
 }
