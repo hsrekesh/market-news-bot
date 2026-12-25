@@ -215,32 +215,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "5b4f651a290f6819",
-   "impact": 7,
-   "line": "Indian stock markets fell for the second consecutive day as crude oil prices crossed USD 90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmlLVE8tVktqRTFZRDJ6VmpwSDNDSGNyeDg5Y1FrZ1BiNVBQMDBoa2o1cTMycjNsM2JnVGI5Q3c1QW9OYU5vSEdzVDZ6dFZfRkN3UGNNVTlld29fdmFXUm1BdW45RWdPbjQ1MDAxdUpHdkxNN0VvamlzU3lyQWN5OUQ1cWRsbEI0eVJtNzlsZlFzbmptdnpMR3Fld1JBMHBXeFhYZl9UbFd5NTlFbHQ3bEdDVGZGS2I0VXJ1Yjk2bEhIZV9pUno2azRlZE_SAdIBQVVfeXFMTTQxampNUUpqMTg1eFNkQnFacUdSd1pjUnFjMGNEcDRwNjZNY0JoRTM1cU5wM2FlS1d1MjdkckJVb1JiLVhrcktPSXZicDlDaDZLOTE1VjFRVHJVRG1Iekx3YzJNdFlVX0xsMjdaYW9WYXJOOHV6dUZENWVKMDZqelJWMWxZcEg1a3kyb1B3YkdCN3BJcXBGQWVYYjBTRDZYSDBVb0NNMHRNdTRnUllxUHZLVFJHbTVhb1JwR19EQnRHMGhkT25SbkJmekRvaW4zX2lB?oc=5",
-   "norm": "markets fall for 2nd day as crude oil tops usd 90 sensex down 446 points nifty ends below 25 500",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and falling broader markets weigh on sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "ThePrint"
-   ],
-   "title": "Markets fall for 2nd day as crude oil tops USD 90; Sensex down 446 points, Nifty ends below 25,500 - ThePrint",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-22T11:49:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "769fcb27a574662f",
    "impact": 7,
    "line": "Indian stock markets fell for the second consecutive day as crude oil prices stayed above $90 per barrel.",
@@ -10480,6 +10454,32 @@
    "ts": "2026-12-24T23:25:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "25e956a154672f14",
+   "impact": 3,
+   "line": "An article discusses crude oil price predictions and key levels for December 28, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOalFDZ3RLZlI5aTM3a242QXlkS3pKZWxNQ21FSlhMSEZYMmVNWTJ1OEpGR2l5ZV9ZcEFubEtzQThGNzNNWXdWbG0yUHVreG5RTmdGZzhoYlhWYzdQR0I5bDZPRkUzSE0weWNZUTRsUmlEMzRvWGVWN3FaNjk1dFM1M1VzYWYzUQ?oc=5",
+   "norm": "crude oil price prediction for monday key levels for 28 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price predictions directly concern energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Crude Oil Price Prediction for Monday: Key Levels for 28 Dec 2026 - Univest",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-24T19:29:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10504,6 +10504,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
+  "6e4ffc75c085c958": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
@@ -11392,10 +11393,6 @@
   }
  ],
  "seen": [
-  "d49b858911eafe68",
-  "507bde98cac56523",
-  "c14871c13d200039",
-  "dac866cead6b22f9",
   "6e86d64f1765bc5e",
   "bd6ec62e49a6ee95",
   "d0be6187a007f719",
@@ -15391,6 +15388,10 @@
   "4525a26321e76429",
   "49b2d45c06b59e23",
   "83ea5e49c11eaa59",
-  "ee99da501f8547bd"
+  "ee99da501f8547bd",
+  "c51075d3a6dc6522",
+  "b8c781c58aa869d2",
+  "ed35a26d257c03a1",
+  "25e956a154672f14"
  ]
 }
