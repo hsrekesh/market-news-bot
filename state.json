@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5f67ac2b18297ec9",
-   "impact": 6,
-   "line": "Crude oil prices stayed near $94 a barrel after jumping 4 percent due to tanker attacks that raised supply worries.",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPc002bkJkYjctaEJZSE1pM3NCbDVzZGNpbnR0MXVnWURFV09yRTI0UzF2SXUxVnhMWVlDVnlYMzJIMmtVU1JvbHdPWTVvYWtWbVRoeUxQeHFKZkN6aU1RWU8yMXg1Z3VGcU9leUN2Z1FGQjFfY0FlbXFSTWx3b2dHU3BveUZhLXctMUlYb1hUN1dMYW9RQlU3REpUR3RrbS1zMl9aS1preHNrZXkyWVNSOEc3aFVoUVRTV082R1E5ZFdGUTAzSVNfWDBVbzljRHlRWl9JRTBTZ19VaW5kOG1UMHdicVVJd1dST3QyWUtnSEc2S1hKa2M4eGk3dnNHVzh6T2cyTGVQeXpoREV4enfSAZYCQVVfeXFMTm9IajNQS25rZmE5VVA4TDdWTHhjN2VORHl3aUdWQ1o0b29qTlVLT3A1WVcydlh5dTBJTmtaclJXLXZBa0FjWWtoTFc5cTh2aWNoSjRRV0xLZmItMTV4TTdpekJocnl5ejhaVXB4cW5ONUMyMTl5OVplTi00WHpLMHNCTFZtOFgyTWdNdU9Jd1NoQlNSVW5MazkzUXhqRnpOSlNHdnJxYnozc0R3dEE3S24xRGtHN3B4NmlPZ1RZY1pUNU5ac21XanRyU2hOeUlVODJrRWxTMDBBQXRYa1lZYlVmdGR0dmNNWTQ2amFRZWdyeU1fYUphTEFYNlhGWG1Cc2xjdHc4ZmxyOVZpWTJXVlYxREMyMGc?oc=5",
-   "norm": "oil prices today brent hovers near 94 after 4 rally as tanker attacks keep supply risks in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies involved in exploration and production.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Oil Prices Today: Brent Hovers Near $94 After 4% Rally As Tanker Attacks Keep Supply Risks In Focus - NDTV Profit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T00:40:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkpjSnJJMVZfTmppX200b1IwMHRsT1NqQkVOMDVYeDFqc3VmWWF6Sm9LbVBta3RpbF9VOTBxUG1vWktRcUxyN1NzTVVPdmEzbE10ZGtFRXRmU0JmalloN1Z4ZjEzZnVlaXhOS1hqUF9haVIzZk1fZnluVUdlMC0ybXJCa0pmbkpGUXFfeWtLNW1Nay1hSV91MGNnaHYwYWxOVEo5c0ZVOWJIUlJvWjUzR0xxN0dvbjJkOTZhQm9YbDFqODlaR2JkaC1VVVlUZ9IB0wFBVV95cUxQd0wzY1dRaVlWVjU1NDFKX2UzVUVvQ3o3VnpmWjdocG9RNURGdmd5eldQUU1Ia3RTYk1zd0hXa0MzeFNEWDlLdVVUSnl4Q00tX08zTl9LYW9fbWpqWUVRWTE1WHJhOS1pTkxpd3RWYi1TekFUcmdQSnAtRV9yYUlUckZFejJZSWlMYkNPQkpucGtxcGctYmx2Q3BHTjE2cnZYWFNqZWlFeDFXeFJRQ2tETzcyNmVCRk5TQzdkVUs3LWFSUW81eUQ4bHcycGhNVmxkSVJR?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Asianet Newsable)",
+   "title": "Foreign money is expected to return to Indian stock markets in 2027.",
+   "ts": "2026-12-25T15:15:52.942955+00:00",
+   "verdict": "positive",
+   "why": "Markets care about investment flows because money coming in from overseas and local sources helps drive up share prices and boosts market confidence."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10269,6 +10254,26 @@
    "ts": "2026-12-25T14:42:59+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9c866bc6118c5e2e",
+   "impact": 5,
+   "line": "Foreign money is expected to return to Indian stock markets in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkpjSnJJMVZfTmppX200b1IwMHRsT1NqQkVOMDVYeDFqc3VmWWF6Sm9LbVBta3RpbF9VOTBxUG1vWktRcUxyN1NzTVVPdmEzbE10ZGtFRXRmU0JmalloN1Z4ZjEzZnVlaXhOS1hqUF9haVIzZk1fZnluVUdlMC0ybXJCa0pmbkpGUXFfeWtLNW1Nay1hSV91MGNnaHYwYWxOVEo5c0ZVOWJIUlJvWjUzR0xxN0dvbjJkOTZhQm9YbDFqODlaR2JkaC1VVVlUZ9IB0wFBVV95cUxQd0wzY1dRaVlWVjU1NDFKX2UzVUVvQ3o3VnpmWjdocG9RNURGdmd5eldQUU1Ia3RTYk1zd0hXa0MzeFNEWDlLdVVUSnl4Q00tX08zTl9LYW9fbWpqWUVRWTE1WHJhOS1pTkxpd3RWYi1TekFUcmdQSnAtRV9yYUlUckZFejJZSWlMYkNPQkpucGtxcGctYmx2Q3BHTjE2cnZYWFNqZWlFeDFXeFJRQ2tETzcyNmVCRk5TQzdkVUs3LWFSUW81eUQ4bHcycGhNVmxkSVJR?oc=5",
+   "norm": "market outlook 2027 fii inflows seen recovering as dii support persists",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Asianet Newsable"
+   ],
+   "title": "Market Outlook 2027: FII Inflows Seen Recovering as DII Support Persists - Asianet Newsable",
+   "topic": "market outlook 2027",
+   "ts": "2026-12-25T15:00:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10309,7 +10314,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ed3180bfd9da32bd": 3,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11247,12 +11251,6 @@
   }
  ],
  "seen": [
-  "5a3cffabdaf7db93",
-  "6d813855c55e7a1e",
-  "d72e231ef546a4fb",
-  "83439c5cb6b60034",
-  "1d88f05be49af589",
-  "bd926c2a76de4596",
   "4ae96a249cb41b11",
   "7be912470458c08c",
   "d3b923d0c09771a3",
@@ -15246,6 +15244,12 @@
   "a0c6cd83dcc697a7",
   "78d41b3a17ac5233",
   "1a847a9c7c5b5bde",
-  "43a9824f0dc60b5e"
+  "43a9824f0dc60b5e",
+  "afc250b5edeaa479",
+  "051ed2dfeb21f676",
+  "5d66ce67c3daed23",
+  "94451e50955791af",
+  "ed3180bfd9da32bd",
+  "9c866bc6118c5e2e"
  ]
 }
