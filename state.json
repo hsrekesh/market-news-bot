@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "41c5c3e47dea6cb3",
    "impact": 6,
-   "line": "Attacks on oil tankers pushed global crude oil prices to nearly three-week highs.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOenpKQU5CRkpaZ0ZvWGU4ZS0wcUZfeV8xbTJVV21ETVctazhMMDA4WFkxQnhPb2JqUDI0dWVKc3JudlQ0YllBNkZvX01rM0lVc3FZejlDdEk5Z1Uta3dIa255dXBfd1FvZ1JWV0lrU2w4OE5GV1ZubDQ3M1RtYnc4QndrcndUT2VFQS02aUdZaHB0VVBxcGo2SFUzcXBFajk2UUM4Q00tUGlUcFVPT2E3STduUG4zdXZ4T0xSbmlVTGtUZw?oc=5",
-   "norm": "oil news tanker attacks send wti brent futures to nearly three week highs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil News: Tanker Attacks Send WTI, Brent Futures to Nearly Three-Week Highs - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T21:21:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjFGNzBoMWc4WXF2WXlaR0RQRzNLS2RobmJzYzBiRjdvcGszWllNTXluQ3pIOFpvalgtS296SjNHWHpUSTUyNW9ROWdteUJLQzltRlFkcW55VGpBV2E5eVJWanVJeElQY29RdXd4TXBKSGJ6QTZzZGh1SS1FOGQ3Sk44aTNBSDRORWVYWnpUQTZleThzcVM3X193ZS04b0dvTHFnWXJteWo3bFpGbU1QWFNHX2Z4X1E4bmtsaTZmdC1sQdIBzwFBVV95cUxNSjNFZWtOSVpYU1JqUTNCTDRNeURiRFRkZWNZdTV4YUkzMUt6U29kYnlnSFN3VVZtWHNLTlhESjB6b2hsa2hIbmZXOWx1eU04ckJqaWlxbWY3SFpoeXUyWjZYTzlmTDhNcE1MMXMyRjg2end6MkNpcUkxWlo5NXY0WVViLTFWdWE0UHZ6N2dVVmN6cm12RmJkMHR6YUxBck85M1JTQjNwNWg3cjV3Mzc1S3NnVUNGVWhGM0ZqZWZYcWthaEFpMzQtWmJ0SzlpX1E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (National Herald)",
+   "title": "Crude oil prices and geopolitical tensions are pushing the Nifty towards its first yearly loss since 2015.",
+   "ts": "2026-12-25T10:01:20.906045+00:00",
+   "verdict": "negative",
+   "why": "A full-year loss on the benchmark index signals prolonged market weakness. It indicates that external pressures like fuel costs and conflict are overpowering market gains."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10238,6 +10223,32 @@
    "ts": "2026-12-25T09:22:07+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2c086774abb30c31",
+   "impact": 6,
+   "line": "Crude oil prices and geopolitical tensions are pushing the Nifty towards its first yearly loss since 2015.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjFGNzBoMWc4WXF2WXlaR0RQRzNLS2RobmJzYzBiRjdvcGszWllNTXluQ3pIOFpvalgtS296SjNHWHpUSTUyNW9ROWdteUJLQzltRlFkcW55VGpBV2E5eVJWanVJeElQY29RdXd4TXBKSGJ6QTZzZGh1SS1FOGQ3Sk44aTNBSDRORWVYWnpUQTZleThzcVM3X193ZS04b0dvTHFnWXJteWo3bFpGbU1QWFNHX2Z4X1E4bmtsaTZmdC1sQdIBzwFBVV95cUxNSjNFZWtOSVpYU1JqUTNCTDRNeURiRFRkZWNZdTV4YUkzMUt6U29kYnlnSFN3VVZtWHNLTlhESjB6b2hsa2hIbmZXOWx1eU04ckJqaWlxbWY3SFpoeXUyWjZYTzlmTDhNcE1MMXMyRjg2end6MkNpcUkxWlo5NXY0WVViLTFWdWE0UHZ6N2dVVmN6cm12RmJkMHR6YUxBck85M1JTQjNwNWg3cjV3Mzc1S3NnVUNGVWhGM0ZqZWZYcWthaEFpMzQtWmJ0SzlpX1E?oc=5",
+   "norm": "crude oil geopolitical tensions drag nifty towards first annual loss since 2015",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Directly linked to crude oil pressures noted in the text.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "National Herald"
+   ],
+   "title": "Crude oil, geopolitical tensions drag Nifty towards first annual loss since 2015 - National Herald",
+   "topic": "Nifty Annual Performance",
+   "ts": "2026-12-25T09:21:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10253,7 +10264,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2c086774abb30c31": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10266,7 +10276,6 @@
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
-  "7138ff11ec4333b3": 2,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
@@ -11194,12 +11203,6 @@
   }
  ],
  "seen": [
-  "27beb5c4a0832cdc",
-  "dfc7b2df7e7bbff0",
-  "acbccbf233736e60",
-  "0776e48406657fbd",
-  "765375473dcd5700",
-  "e58ca7b5f625921d",
   "839402b378644ffd",
   "01c8dbc1df655dbf",
   "46bbffa28a5a93f3",
@@ -15193,6 +15196,12 @@
   "81d08227c4e7727f",
   "b97fa62441c41f3e",
   "4c54234b8ab3d8c9",
-  "2f4261cf456605fa"
+  "2f4261cf456605fa",
+  "bb0b333b59deb831",
+  "b55c585690b4774a",
+  "11793997f0e9d5ba",
+  "2c086774abb30c31",
+  "7138ff11ec4333b3",
+  "a67677cd0359d648"
  ]
 }
