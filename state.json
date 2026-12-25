@@ -54,37 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "e93876932ec8ea22",
-   "impact": 4,
-   "line": "Indian stock markets are expected to open on a positive note today.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLWZFWjdVNWFiLW9tNDhTZ0VnZkdoQkVPNERwMXVlbTdtcFh5ZnpsNWQxbG5SQ3pYU0NFQ2ZUazk3cFZCVDlQYU9LbVNXSkpqLW5HT2YyTGJ5ajE1Nk1pZWRna2xNaUJ1ZnJSczJUZVBZbFNRdHBBaURwaTFGZklZc01vMDRHMGZXbGVNY3c2SUVCanF5a2lxQ2NENTBuRHNWVjVZZ1lUOEVGYlBJTXlTY1VEbC1aX1FNWURQSzUtSkxCNTdwTkNJcXdYTllPcnAtdGpoX1RaSkIzSkI2cHhLU25mcXJ3YUJ4?oc=5",
-   "norm": "pre market update gift nifty signals positive start sebi ipo rules crude oil and global tech weakness in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tech weakness is in focus.",
-     "sector": "IT"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are being monitored.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Pre-Market Update: GIFT Nifty Signals Positive Start; SEBI IPO Rules, Crude Oil and Global Tech Weakness in Focus - Dalal Street Investment Journal",
-   "topic": "Pre-Market Update",
-   "ts": "2026-12-23T02:14:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "3a983ddaf86ceb78",
    "impact": 5,
@@ -10124,7 +10093,8 @@
    "sentiment": 2,
    "sources": [
     "ANI News",
-    "The Tribune"
+    "The Tribune",
+    "Lokmat Times"
    ],
    "title": "FII inflows likely to improve in 2027, sustained DII buying to cushion foreign selling: Experts - ANI News",
    "topic": "Foreign institutional inflows",
@@ -10306,6 +10276,32 @@
    "ts": "2026-12-25T15:39:13+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d8e99f5725fcf43c",
+   "impact": 3,
+   "line": "China's central bank meeting hints at potential rate cuts and economic support measures.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zOFpyaEtrWGlSc3BkU3ZsZ2RySEl4TXlfSFFCR09XVl9DVTNMRjNlaHNlTFJWTTJEanZWUVZOcEx2YllSQmI2cy1xb3M4SmVmbDdzd1g2aU9CQXd3VGw4dzIwZEFjdml5eWJORDJzaXFjQXl5N0E?oc=5",
+   "norm": "china s pboc monetary policy committee meeting first flags reserve requirement ratio and market stabilization mechanism fueling rate cut expectations",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Economic support in China can boost demand for metals.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "China's PBOC Monetary Policy Committee Meeting First Flags \"Reserve Requirement Ratio\" and \"Market Stabilization Mechanism,\" Fueling Rate-Cut Expectations - BigGo Finance",
+   "topic": "China monetary policy",
+   "ts": "2026-12-25T15:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10313,7 +10309,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T15:01:44.318496+00:00",
- "last_risk_check": "2026-12-25T16:15:52.613382+00:00",
+ "last_risk_check": "2026-12-25T17:15:53.317009+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11284,21 +11280,13 @@
   {
    "score": 47,
    "ts": "2026-12-25T16:15:52.613382+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-25T17:15:53.317009+00:00"
   }
  ],
  "seen": [
-  "9fad1ca528569977",
-  "cb20429cb6dbf101",
-  "30e1796ce47c071d",
-  "261926d38efde201",
-  "bd6a3b60fbcbdcd9",
-  "0667e8e52205657c",
-  "2f2547df5c878b65",
-  "eaea19bb8e565c0d",
-  "cce5d63bd1b5c1a3",
-  "43b28887e469fd30",
-  "cb0806a518760f4f",
-  "5a0df96ce8025f05",
   "e1f782d95aa68663",
   "05cfa1a4ca6295da",
   "fc7b447d5a69fbed",
@@ -15286,6 +15274,18 @@
   "176ff28dd857934d",
   "85515c37c3a034f1",
   "877449d2ed4b7f65",
-  "286e0e1d5e2245c8"
+  "286e0e1d5e2245c8",
+  "29edbde908b9dd7d",
+  "b5e2b16ee52ad64c",
+  "22a40d9371b25066",
+  "e7e0e8039bbea4cc",
+  "b622d020f48367dd",
+  "f75105891a0fe649",
+  "08df8241ee0e545e",
+  "4ce86dd74eed2eab",
+  "c784d0f3a8b0c37c",
+  "8f95d342acfd5882",
+  "d8e99f5725fcf43c",
+  "7a0bb3f13327702c"
  ]
 }
