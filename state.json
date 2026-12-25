@@ -219,61 +219,19 @@
    "ts": "2026-12-25T00:15:57.901076+00:00",
    "verdict": "mixed",
    "why": "Higher crude oil prices increase import costs for countries like India, which can lead to higher inflation and impact the domestic economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tei1kWkxYSHVlS0dLeWF3NXlLSzNHejJPTElCc2RhTHF2aWpickRQd2hDM1BDVFgyN0FZakwxaVp3S1c5MG0taG1yaHk0SlNkVlhxWGEtM05XQ1FiOUVJ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Brent crude oil prices steadied at 90.80 US dollars a barrel on Christmas Eve.",
+   "ts": "2026-12-25T01:01:26.519626+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch crude oil prices closely because they influence global energy costs, inflation, and import bills for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "dcdef6fc542852c6",
-   "impact": 5,
-   "line": "Gold prices dropped below $3,600 and silver fell by 2.5 percent as US borrowing costs rose.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTdrV2Rmd2ZROXhWQTVWQkZ5WUNmVmVidVRmVWpMY3J1UnNqWVNEcXBsSlBWRXZna20yaUg0VmpySzkzX2IzeGlmdkZoTjdsWlgwSkdIZ183TXFBejVPaXQxX1Z3UzVQRnkwcmRPTWdRb2htS3VKb3hwN01nbmt2MjBoMkRMVG1MMXlTZUJjZGVHQUNpSm03ZnZOOTlFRkRpSzE2QzFmTUk5dkpHZUIyb3FERDdjS29pblZrSg?oc=5",
-   "norm": "gold breaks below 3 600 silver sheds 2 5 as treasury yields climb fed rate hike bets persist kitco am report",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global prices for precious metals negatively affect the market valuation of commodities.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Kitco"
-   ],
-   "title": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report - Kitco",
-   "topic": "Gold and silver prices",
-   "ts": "2026-12-22T13:51:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cadd54e3c8b4e9e9",
-   "impact": 6,
-   "line": "Oil prices jumped to a two-week high after ship attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMmp1N0ZoRGdkbGIxT0N5VHF1Y1ZKNzZfWmptd281d2taZFhSaVRRcmc0amNjX0VtNDZjMTBfUnRJLVF6LWNHZUdfZE5QRDl1WVpoemVhdUpBNTRKQmt5VmRlTi05WjMyZlVNMlFpSlRVblZ5R1E?oc=5",
-   "norm": "oil surges after string of ship attacks in middle east brent futures hit two week high of 91 6",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally boost energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Oil Surges After String of Ship Attacks in Middle East; Brent Futures Hit Two-Week High of $91.6 - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T12:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10494,6 +10452,52 @@
    "ts": "2026-12-24T23:04:43+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "13478924c16a400e",
+   "impact": 5,
+   "line": "Brent crude oil prices steadied at 90.80 US dollars a barrel on Christmas Eve.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tei1kWkxYSHVlS0dLeWF3NXlLSzNHejJPTElCc2RhTHF2aWpickRQd2hDM1BDVFgyN0FZakwxaVp3S1c5MG0taG1yaHk0SlNkVlhxWGEtM05XQ1FiOUVJ?oc=5",
+   "norm": "brent steadies at us 90 80 a barrel on christmas eve",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price stability directly impacts energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent steadies at US$90.80 a barrel on Christmas Eve - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T00:14:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ae8359becca0fce3",
+   "impact": 4,
+   "line": "The EDB has pointed out that non-tariff barriers are a major hurdle for entering the Indian market.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNk91NU43NG9hRk9nTjhKdHhYdC1KN2pWUFlPV2ZyM3ZrNWFDSDhiakczZVRfVVhDR21lWjhMclp4RVlhQU5rMFdlZEVBcmNWTnppaVp1Q2NfWWZMSmlFc3ZHTW5xc1RKTlNndDAtTFJJVllGVFprNUpxZkR0aWZYLUxBNnVGSFB5N3JpYVRtN1duX24yWm5IN2dITWJjbVZq?oc=5",
+   "norm": "edb flags non tariff barriers as key hurdle to indian market",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Daily FT"
+   ],
+   "title": "EDB flags non-tariff barriers as key hurdle to Indian market - Daily FT",
+   "topic": "Indian market barriers",
+   "ts": "2026-12-25T00:49:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11411,11 +11415,6 @@
   }
  ],
  "seen": [
-  "f7e4a40a79229ba9",
-  "c53b531a2eec8171",
-  "1cf13658e872ee18",
-  "236fa9bdd9176cac",
-  "a024c8a740dd9dce",
   "f12d6e0e517f7864",
   "79adb5cecbbe4940",
   "cf7874b929c990ac",
@@ -15410,6 +15409,11 @@
   "c17bb693b2e859d3",
   "e2382818600334ed",
   "dce999e4b5983fac",
-  "aac3600cad9474c1"
+  "aac3600cad9474c1",
+  "c23d917a29fb88bd",
+  "99aeb176fe467319",
+  "12413530e4852e0e",
+  "13478924c16a400e",
+  "ae8359becca0fce3"
  ]
 }
