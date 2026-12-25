@@ -3,32 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "corporate",
-   "id": "60b6e5bca3b10682",
-   "impact": 3,
-   "line": "A financial report discusses Tata Steel and other Indian metal companies with low exposure to import taxes.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc0hIQmNqZzZSZ3hqQ2tuclZlQk1PczA5bWdHVFQ3LUg2Z3lQVF9DOGFmN1NYT194dVlUVkVBWTJ4elBfSC1NaVVYaHBnZ0ltMmotaVhuTkY5VVlLejV6cEpkWjduRFNwYjN0eEY2OGg2Mk93MkZMQ25XRUppa0dWUWdqWmhVOGdsbkI4WV9vd2c0UUUtbE95cHE0Um5wRVMxUnN6TnMwTVdBdUh6eUtTSXAzeGxIMkdaWkpGaUZPRm4wVWpqaXo3U3pIXzM1VXNpMnQweFB6NklGeHk5R2d4OU9B0gHnAUFVX3lxTE5VNWRqNUEtSHRpMm9jSlUzMWNLd0NDSkI1Z0xBSVdxcWhNWmh4dTJuZ1BLdEJMVWc4QVRKOWMwMlpuanpMWmtvdmw0QjFBeTlPMHRPVERISWFCS2RwYWFQZVpFSXhuS1pnVi16VFVzaXZMdURHZThfS2h0Qmk4cVVsdDFRanFnNUp1elh0N1FabFQ3QWt5M3Q3TEhtb21teGhDMVJFQWxXbU5HYUpJbXRNVGVEZTZPUFQ2Yi1fU09GU1prMTJMY3ZuLWQtWFV5UHU5WkZ2cU9Ha3FIODRGTExhOGt6WlZVOA?oc=5",
-   "norm": "tata steel stock and 2 indian metals plays with lower tariff exposure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Analysis highlights tariff exposure for metal companies like Tata Steel.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Simply Wall St"
-   ],
-   "title": "Tata Steel Stock And 2 Indian Metals Plays With Lower Tariff Exposure - Simply Wall St",
-   "topic": "metal tariffs exposure",
-   "ts": "2026-12-22T20:08:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "other",
    "id": "010939c6b52ff0c7",
    "impact": 3,
@@ -10251,6 +10225,32 @@
    "ts": "2026-12-25T10:54:29+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7296cd932662d0a7",
+   "impact": 3,
+   "line": "Nigeria's bid for a higher oil production quota faces uncertainty as a decision is delayed.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejVUVlNxU0oybHpGbW5jY0Etek13bHpyR1JiZ1B5MjU0QkZfLWw0aUs1ZzR1T01jUGduN3YzbUdHRWpBYkphSTdna2Utd0tUR3ZMcm9UYllTdDRMd2tEeVN5bTB3aWYwcDJ3d2l0Uzg3OGZ5VXF3bXdmbXp1VGxVeXJuNkVKRkVFdk53aWVqOF9KR0tsVHl5WlZ1a3ZzT1pxTVl5ZzU0QQ?oc=5",
+   "norm": "nigeria s bid for higher opec quota faces uncertainty as opec delays 2027 decision",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Uncertainty in oil production quotas affects global crude prices and energy company margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "LEADERSHIP Newspapers"
+   ],
+   "title": "Nigeria’s Bid For Higher OPEC Quota Faces Uncertainty As OPEC+ Delays 2027 Decision - LEADERSHIP Newspapers",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T11:55:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11221,13 +11221,6 @@
   }
  ],
  "seen": [
-  "413e1e10b6ebd29d",
-  "8fb14e688f5f07b8",
-  "840fcd4043dd2a83",
-  "262ae919e8940257",
-  "56a8548b464d7be1",
-  "bb0eb62a17489805",
-  "5dc267ab02388e31",
   "87bf37b896d31ece",
   "2733e8fb87cc9604",
   "545a0a6d02c2841a",
@@ -15220,6 +15213,13 @@
   "2ca0672197d56041",
   "29301978b2043640",
   "2d2e54707498d19e",
-  "f018f398a0d0ebed"
+  "f018f398a0d0ebed",
+  "3b1b359e6b3808e9",
+  "a3202e0fa9816ffd",
+  "ecd6260562a6fe39",
+  "c508dbad68764047",
+  "bf1b34e963de3a49",
+  "b4918a671e484aa0",
+  "7296cd932662d0a7"
  ]
 }
