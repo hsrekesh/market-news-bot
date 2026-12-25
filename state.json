@@ -24,32 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "c11bd906f72e660d",
-   "impact": 6,
-   "line": "Indian PVC prices and Brent crude oil prices have risen following attacks on ships in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbjQ2SE5US1pIQkRESFNXMEtETmY3bmxVOFh1aDVXNGFBN2VDZ3B2d1piVlQ3NVdzWWNPc0ZZRWpVNzd2Y24zaHM0dDVZb1BrS2tIV29UTFN4WWhkREF2bU5Bbkx2eFU1LURxenVqLS13Rmw5bWxDa0lZT1RsNzJQRS1JV2JwOWF1d242NVc5YzB4MmxoTzdLUC1Ec0tuYWlTTE1TaVBEM202eWhtYzdYV0dhbnVvZ0FQYUttS3UzNlBOQm9QeTFzbzZ1dGNrZzVtU3JadmVOdkxxelBadjNTWg?oc=5",
-   "norm": "daily round up indian pvc prices rise brent crude crosses 90 barrel amid middle east shipping attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices have crossed $90 per barrel.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "BigMint"
-   ],
-   "title": "Daily round-up: Indian PVC prices rise; Brent crude crosses $90/barrel amid Middle East shipping attacks - BigMint",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T13:19:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b81cb359d32bec4c",
    "impact": 7,
@@ -10294,6 +10268,26 @@
    "ts": "2026-12-25T00:38:21+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "17f71debcdb7d530",
+   "impact": 3,
+   "line": "India has cut tariffs, which could change the positive outlook for Deere stock.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3dJVm1SYndvUDJTTDJuaGxqc1d0WmNKUVZic2x5eWt0UHYxNGxRYkM2Vk92UFdvMndMakEycUt3a0JyelUxVW44TFRfSXpuRHhZZ3lzVkRuY2c4VVlYMTlla2twVVZQaVMtVHc3SnkyTHJlazNSVDZBcUJsTzJERjJLNEZ0ck14OGlSaEk3V29OdXhYRHRDdG1xLWs0UUU2SUFyTGpvaDE5N2RFbTlId04xZ3dzQmJIX2ljd2hrcHBiamvSAcgBQVVfeXFMUHFsUm9xOFJZNlQ4LXFmMmpvbHFPT0NUMVNEYUk4ZFJweVUwd3hZREFVbjA4NVlnZ1dzNThHeDlKWHhybFNXV3VoQVQ3RWNmTGFyZ0hxTkUwVDlHNVEwSkFNZk12OGF0MlRiVHh6NnVvNjZRWG1ScDllT2xYak9xS0lWX2EtSDBFcE9VNkpDc1JTbUhSS2M4bm96YVU3S2ozVWhZVFVoRjU2Ym16NTgwUjRNR1JfZGFYallac2wyRkNIYmZ2S01KNTQ?oc=5",
+   "norm": "learn why the bull case for deere stock could change following india tariff cuts",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Simply Wall St"
+   ],
+   "title": "Learn Why The Bull Case For Deere Stock Could Change Following India Tariff Cuts - Simply Wall St",
+   "topic": "India tariff cuts",
+   "ts": "2026-12-25T01:14:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10301,7 +10295,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T02:31:11.484363+00:00",
- "last_risk_check": "2026-12-25T02:45:56.759221+00:00",
+ "last_risk_check": "2026-12-25T03:46:06.828351+00:00",
  "last_wrap": "2026-12-24",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11220,15 +11214,13 @@
   {
    "score": 47,
    "ts": "2026-12-25T02:45:56.759221+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-25T03:46:06.828351+00:00"
   }
  ],
  "seen": [
-  "31747d16a84dcc7b",
-  "4bab2f256fc9e26b",
-  "0f5ace85388008d8",
-  "f0401cb729fb7aed",
-  "8727e60da0829cbd",
-  "887144bc3ed2eea2",
   "5545eec014a8811e",
   "9b019a6da342d374",
   "d89cd23627b05f16",
@@ -15222,6 +15214,12 @@
   "08e503394778e8e3",
   "d8e15bf72d34b2df",
   "4462b58bfa16aa0b",
-  "7dd68fda1e775af8"
+  "7dd68fda1e775af8",
+  "668b6606f91d9ab8",
+  "b0e715f7fcef3892",
+  "6d616e04d713b428",
+  "203567778affda9e",
+  "2cb3ea1cd12331df",
+  "17f71debcdb7d530"
  ]
 }
