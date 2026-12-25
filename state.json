@@ -1,26 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "b921547cdbcedbfd",
    "impact": 5,
-   "line": "Market regulator Sebi has approved relaxed disclosure rules for foreign investors and lowered the minimum application size for small company share offerings.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNnhfTGF1SlRVcmdTcGN6WTU0Q3EzLVB1eGNrdTl0c19Yb3ljaDJ2SXpFd1oxeGJOWkY4OHhhSHk2bTdjOGFpbmFyTnNubl82cEFSSC1MU1ZCVlZZTGN6aE9SUkk2ZXFzNzBBODA5SVlISGNlYlFBUWk3U0FBZWF4QmFCcGJndmdzME1zYXU4NFFXVmNzWTlHcWNlTlZjM3NMY1VVMWcxUGV4b3J2OGVmQkYtQW5Nc1IxcVRrUWpKeHdQeE0tMU5iNllxeGY1cm5xWFlqeF9fVlh4U0xfVWxDbS1Nd9IB6AFBVV95cUxQMF9UX1V6NXhoZWdpLWNUdXJPOHd1Q05UMng1SmhkTE9YWDF1NDd5Mm9rME50NjNvdXdwT3I2bWdnLWF3ZTZpdFVOb2s4eV9lc1pWelJib2htVlNKRjVjQ2pRUXpjQ1JXMllINHVraXUxc24xOWh6dS05ZEEyY19GdTRjMGo4ZERCWVJSaW93Y3lrVm9RZHFjUF9Mcm1zRmtZaVhjYlluQTBWd2hJd1VhNWdodHNac1FLT1BndERJdnduYWQwM1JBTHlOX2RLYUwwSG1GN2IzN05sUzRZcWYtZUpsVXRKSEMx?oc=5",
-   "norm": "sebi board clears easier fpi disclosure rules cuts sme ipo application size to rs 1 lakh",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Sebi board clears easier FPI disclosure rules; cuts SME IPO application size to Rs 1 lakh - bfsi.economictimes.indiatimes.com",
-   "topic": "SEBI market regulations",
-   "ts": "2026-12-22T13:34:30+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZ0ZFpPLS1lcXEtUHFVTGZZWldUWm1xQmExLTVVRDRCaUpKRlU2WUEybTVlb3VfZnJzSm5oX3lSeFRYcTYtOVBGYVpyYnlvWjRTanRuSlRTX3dKajk1SHk5X0RlUnJsdnlvLU1sbUUwNU1ZTy15TUFiNTJFYzRJSzN0c0hfSFFpT3FENUtCNFNJNkY3Y0x6QWU0eXI0WGYyZFpBTmYxRmFFeUlicUJHRC1yTHFoVktNc3dMTEdrOGg4V01EbmcwS2pSc2RCQVFkSnBudmF5dGFfanlSeEgwcXU5NGVLeUZQRHVFZmZ5QlpIV0gzQmfSAfsBQVVfeXFMUFhVaUdaaE9IamNDUUxtN2EyUmlyOTdFM3o5SUxZSFYtaTlReHF3LUF3MFhWVnJKZ2RkUWNkcFZoQ1FkRWZfekpvRkNyZEtzd25RNG9iUEpiQjFVOXhkTDNmUFVjMVc4T1RUdnREeXBhTXhXc01wYWV0bi0tXzFsbnB3ek5LQzlHMDJuVFVuWGo5VlVtMFNvQ0hmamxnLU4tcUw0bWcwZ2dwRHJqUWhsWEkzdlhyZXdkdjhfMER4TGdweGdUczhEWDhSbUtLcklXYzQ2ZG9BZElHWkFYclZCREVaanZ2eUVfaE0zLW9pSWt3SENOc0xNX2JPeEE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Upcoming stock market movements will depend on government budget expectations, global signals, and foreign investor money.",
+   "ts": "2026-12-25T03:01:24.238917+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because budget expectations and foreign money flows directly dictate share prices and investor sentiment. Global cues also influence how safe investors feel about putting money into Indian stocks."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10273,6 +10264,26 @@
    "ts": "2026-12-25T00:47:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "32065c64659838e8",
+   "impact": 5,
+   "line": "Upcoming stock market movements will depend on government budget expectations, global signals, and foreign investor money.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZ0ZFpPLS1lcXEtUHFVTGZZWldUWm1xQmExLTVVRDRCaUpKRlU2WUEybTVlb3VfZnJzSm5oX3lSeFRYcTYtOVBGYVpyYnlvWjRTanRuSlRTX3dKajk1SHk5X0RlUnJsdnlvLU1sbUUwNU1ZTy15TUFiNTJFYzRJSzN0c0hfSFFpT3FENUtCNFNJNkY3Y0x6QWU0eXI0WGYyZFpBTmYxRmFFeUlicUJHRC1yTHFoVktNc3dMTEdrOGg4V01EbmcwS2pSc2RCQVFkSnBudmF5dGFfanlSeEgwcXU5NGVLeUZQRHVFZmZ5QlpIV0gzQmfSAfsBQVVfeXFMUFhVaUdaaE9IamNDUUxtN2EyUmlyOTdFM3o5SUxZSFYtaTlReHF3LUF3MFhWVnJKZ2RkUWNkcFZoQ1FkRWZfekpvRkNyZEtzd25RNG9iUEpiQjFVOXhkTDNmUFVjMVc4T1RUdnREeXBhTXhXc01wYWV0bi0tXzFsbnB3ek5LQzlHMDJuVFVuWGo5VlVtMFNvQ0hmamxnLU4tcUw0bWcwZ2dwRHJqUWhsWEkzdlhyZXdkdjhfMER4TGdweGdUczhEWDhSbUtLcklXYzQ2ZG9BZElHWkFYclZCREVaanZ2eUVfaE0zLW9pSWt3SENOc0xNX2JPeEE?oc=5",
+   "norm": "markets next week budget expectations global cues and fii flows among key triggers for d street",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street - Business Today",
+   "topic": "market triggers and budget",
+   "ts": "2026-12-25T02:40:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11202,12 +11213,6 @@
   }
  ],
  "seen": [
-  "5f36829565a25827",
-  "58a9369bd6282fa1",
-  "e0efa6bbcb5d1e41",
-  "ecd219244e95bd38",
-  "4456ebc3b32fdbc3",
-  "e6ac28d2b1276d6f",
   "e67ec046e7a19e0a",
   "941749f03c38a960",
   "6bc38c1bd25473d8",
@@ -15201,6 +15206,12 @@
   "2fd1f620b650af2d",
   "9b9452ae2f7750da",
   "978cda09f9dbff6f",
-  "1ac3c04261d430fc"
+  "1ac3c04261d430fc",
+  "eb0d0262e8ca9008",
+  "8c1271b29339800d",
+  "eab0a96a1c7de1fa",
+  "1993bba563e1ba3b",
+  "e52acebdfeec44b6",
+  "32065c64659838e8"
  ]
 }
