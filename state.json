@@ -9,40 +9,19 @@
    "ts": "2026-12-25T15:15:52.942955+00:00",
    "verdict": "positive",
    "why": "Markets care about investment flows because money coming in from overseas and local sources helps drive up share prices and boosts market confidence."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURwWV9GNURQOVN1alVKZ3gyVG8yRmM2VnpfNThMTWo3aUlTQmhwMlZEZ1pxS1R3SFhCUzk1NXRQYWFobmFqdVl3TnhzYlFYekZ1dGxBRDVyeS1ocEcxdUwxYWE1T1hkQ2x2aWJQMWI0NlZDczd4S3dIM3EzakFmeHRTbGptb0M0UjV1TmJYUmtQTzEyMGpPLVNwNzBacG9weFE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Coinpaper)",
+   "title": "Brent oil prices rose 48 percent in 2026 but could drop to $77 next year.",
+   "ts": "2026-12-25T15:45:53.350696+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch oil prices closely because changes directly influence energy costs, inflation, and the cost of imports for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "06460eadbddc2a6d",
-   "impact": 7,
-   "line": "Indian stock markets fell for the second consecutive day as crude oil prices crossed USD 90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaW5pam1wcnE2YXU0R1BmQmVTQTY3UmhESkdCTkF4VHVtSnAzYnZMdHBxVEpxazE1aEVVd3pQemstaVk2RDZESjBDWXRTVDlxeDF1OHBqeE5NNkI5d2VnMDZEanlxcUctVXM0aHJ1c093cHlGRVFBT3NYWVlTME4xLXpMRUhoNFRPb0hib1dqZWtWYnZOc3lQWg?oc=5",
-   "norm": "markets fall for second day as crude oil tops usd 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs and market drops hurt automobile demand and stocks.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "The Shillong Times"
-   ],
-   "title": "Markets fall for second day as crude oil tops USD 90 - The Shillong Times",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T01:06:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10274,6 +10253,32 @@
    "ts": "2026-12-25T15:13:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "df616ab60aa033b2",
+   "impact": 5,
+   "line": "Brent oil prices rose 48 percent in 2026 but could drop to $77 next year.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURwWV9GNURQOVN1alVKZ3gyVG8yRmM2VnpfNThMTWo3aUlTQmhwMlZEZ1pxS1R3SFhCUzk1NXRQYWFobmFqdVl3TnhzYlFYekZ1dGxBRDVyeS1ocEcxdUwxYWE1T1hkQ2x2aWJQMWI0NlZDczd4S3dIM3EzakFmeHRTbGptb0M0UjV1TmJYUmtQTzEyMGpPLVNwNzBacG9weFE?oc=5",
+   "norm": "oil price forecast brent gains 48 in 2026 but could fall to 77 next year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price volatility affects energy companies and fuel retailers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Coinpaper"
+   ],
+   "title": "Oil Price Forecast: Brent Gains 48% in 2026, but Could Fall to $77 Next Year - Coinpaper",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-25T15:24:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10314,7 +10319,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "df616ab60aa033b2": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11252,15 +11256,6 @@
   }
  ],
  "seen": [
-  "d3b923d0c09771a3",
-  "4933fcc6d5efcfbb",
-  "d75153fa6c1f6579",
-  "d975dff5ced4d80f",
-  "84bb4815f59c1e93",
-  "bc00c4c0b0d6f848",
-  "02b7fb7231054092",
-  "e394520687682867",
-  "2a8b1b49324193e1",
   "f7a9db970aa88204",
   "85002df2ab4a7725",
   "08ba9193a9e6e4ec",
@@ -15251,6 +15246,15 @@
   "ed3180bfd9da32bd",
   "9c866bc6118c5e2e",
   "e2071cc5bb8c3376",
-  "44976ec7ea0e8473"
+  "44976ec7ea0e8473",
+  "9640f26f69f3f406",
+  "770e3843c014b8f3",
+  "c1b4c1e924091706",
+  "d2cb410bc5d917be",
+  "6623fe6a2a2c2d79",
+  "325da0f1ec20bbe7",
+  "bd8dade964a4462b",
+  "b3964d757ed1787d",
+  "df616ab60aa033b2"
  ]
 }
