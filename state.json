@@ -25,37 +25,6 @@
   {
    "alerted": false,
    "category": "global_macro",
-   "id": "df96303b643b36d0",
-   "impact": 5,
-   "line": "US stocks dropped with the Nasdaq falling 1.74 percent, while crude oil prices went up by 3 percent.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3VnMUc4aFNmbHdBT3J6QUswTmVySGp3S0VqMnBQdDZSSXczVThNNmZHTHFuRjFOUk0yekJTN1VSem1aRGNDN2tsUzY0OHRCcWlGaVJUZHdieWVia0pKa0lsUFBjWFQ4UjhtTGUwNG54MGxzSkRZYU1jZnBnbGRPeHpGTXFyVUFsYTNiOURYM3dzOEFfR25Uamw0SXRwemxGcVlmSGxIQQ?oc=5",
-   "norm": "us stocks fall as nasdaq drops 1 74 crude oil rises 3",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose by 3 percent.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "US Nasdaq fell by 1.74 percent, which can weigh on technology stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "scanx.trade"
-   ],
-   "title": "US stocks fall as Nasdaq drops 1.74%; crude oil rises 3% - scanx.trade",
-   "topic": "US markets crude oil",
-   "ts": "2026-12-23T05:50:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
    "id": "003cdfbe8dfd52d8",
    "impact": 4,
    "line": "The US tech stock market dropped and oil prices rose, which can affect global sentiment.",
@@ -10240,6 +10209,32 @@
    "ts": "2026-12-26T16:36:30+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "67f7d041f4072772",
+   "impact": 4,
+   "line": "Russia has resumed military strikes against targets in Ukraine following the expiration of a ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHllWnhBWk1vNzVhS05SYlZOTkNWSENZdFN5VlFSUnEtSm1ZUUFJOHh2MHktTjhPUmJpVFBlTEc5SE1jQzFNaGx5dW1VaTExOWV3cGhuSlFPUU9jWUcyTlZseW56cDAzZzlReVoyUHBGbEFrWmg4ZG5QVFMweTlGTVQ4UDdYYzdnVFpGT091UlpSTm5wcUhSaWs1RF9nSXNwMUZhMngzbFgwX21MVTRDVHlsenBBWVBrSFE?oc=5",
+   "norm": "russia resumes strikes against ukrainian targets after ceasefire expires",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions can create volatility in global oil and energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "Russia resumes strikes against Ukrainian targets after ceasefire expires - The Hawk",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-26T17:46:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10279,6 +10274,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "c94c8f4b6074508b": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11289,11 +11285,6 @@
   }
  ],
  "seen": [
-  "4e5b7eea6a6c0291",
-  "98de6f5fda32ba58",
-  "76775eca5f449092",
-  "644a833f0ddfd6a1",
-  "31ea6dfc44e5310a",
   "330266e719545599",
   "5861a81a6a9fc981",
   "1d14eaab19cca575",
@@ -15288,6 +15279,11 @@
   "07cb41983cf9323f",
   "7ea5a182e00424da",
   "1df16ae48526b386",
-  "165e4490fb3c20f3"
+  "165e4490fb3c20f3",
+  "102959353331c195",
+  "8f3176da621c7387",
+  "967958bddc9f5954",
+  "4a4f9eb7d40363ab",
+  "67f7d041f4072772"
  ]
 }
