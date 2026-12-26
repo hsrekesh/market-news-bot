@@ -24,37 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "003cdfbe8dfd52d8",
-   "impact": 4,
-   "line": "The US tech stock market dropped and oil prices rose, which can affect global sentiment.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFQxcEtIeTRxQlhMR1N6MldGMnJ5b0JjMDRqZmlEajNKYVNDYWp5b0lOY3dXb2U4Q2ZJbjVKVEJVWmdOdW16cUlfVGdUc0FxaFdDTzJGc1UxNHd6ZEFkRFhTdE45WUEyZHFPQW1VcWdYTFlOWlBsb21wY1NkZEJxcUZ0YzJ5Mk5fcHMzcVF6Ry0?oc=5",
-   "norm": "nasdaq falls 1 1 as chip stocks slide and brent reaches 93 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tech stock weakness can weigh on sentiment for Indian technology companies.",
-     "sector": "IT"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Rising crude oil prices impact energy costs and company margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "Nasdaq falls 1.1% as chip stocks slide and Brent reaches $93.90 - Goa Chronicle",
-   "topic": "Global tech and oil",
-   "ts": "2026-12-23T05:30:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "corporate",
    "id": "23274141c6a0d095",
    "impact": 5,
@@ -10235,6 +10204,32 @@
    "ts": "2026-12-26T17:46:29+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0914a80de0961dc7",
+   "impact": 4,
+   "line": "Brent crude oil is priced at $90.80 while domestic petrol prices remain unchanged.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHNnZ2g2c05mU2J1YlZuVVdXYnhxdEdHeGJQSzZISDJQWTJPUjA0M2ViS1Ixb0E1S2pMQlZldUdDOTF1R0JXNTBxRENWVDhDUlQxbUFnY2xnNEx5SU9ZRDdlNnc3emFwSlBPeG9uTG5xTWRVLUNHalJYVGZ4T21BWUpOYjJMU3JsQnVwVmZqX1dUN1k1VHJrN1Jhb2V3YnRzTXVKeEo1TWpSNzJjaHZENW1JQnBXd2dJc3FYY2JRdUVvLW1JeDFnem9NNS00SWZ1SG9ESzJUdw?oc=5",
+   "norm": "crude oil prices brent at 90 80 petrol prices unchanged",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil is at $90.80 while retail prices remain steady.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Crude Oil Prices: Brent at $90.80, Petrol Prices Unchanged - HDFC Sky",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-26T20:24:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11284,8 +11279,6 @@
   }
  ],
  "seen": [
-  "b242cc1e6461a77c",
-  "b921547cdbcedbfd",
   "1d9893e80868a6c0",
   "8f6f3436bca7e08c",
   "c11bd906f72e660d",
@@ -15283,6 +15276,8 @@
   "528faf12082c4dee",
   "53d4c92ae1100b46",
   "b717384f1b0ce5b0",
-  "e7eae3e67a0460e5"
+  "e7eae3e67a0460e5",
+  "0914a80de0961dc7",
+  "c55ad56fb6dd5d5f"
  ]
 }
