@@ -39,35 +39,19 @@
    "ts": "2026-12-26T09:45:49.815039+00:00",
    "verdict": "negative",
    "why": "Markets care because trouble in oil shipping routes can raise fuel costs globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dE1Xb3BVeGZzYXVHM3JJLVRUc2puNjlHZllJUWxSbk5WTHBHZmNVS1A2emp1M0tod21maVpJX3VkUmZSVDdZMUNIakhtR3pxN2pOVG5wTmF6RTZNNVNKSXNaVFZLSXQ5eFE0RFhGWVhTZkN0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (MarketForces Africa)",
+   "title": "Crude oil prices are staying steady at $90 per barrel.",
+   "ts": "2026-12-26T10:31:10.779657+00:00",
+   "verdict": "negative",
+   "why": "Markets care because oil prices influence inflation and import bills for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "89e78f1a37010803",
-   "impact": 5,
-   "line": "Crude oil prices dipped after Trump ruled out an immediate attack on Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdC13UE8tb1A0MUVmMjBQbFR0Ml9fRDVaVjdBbXNkOUtxZVpHRkIxX1RCREwzT0ExekJ5RS1BR3FwSlp4TVNjR0xjXzdZbFRsRkIwVjIxNXB6cXpIM2FZMEVJbldWQS1yNmljVF9TYzlFS3k3eUJjcUNYLTAtNmVYdmhsVmdIclJ0V0JDcUR6VzlraWtDSmtCQ1BsczRkOVlJY21nbXlWNlJvb2xoZ1hLa1pPMklaRTFxOHI5RW9sd0RpSFNoUDFOanowZDVfeGpVNWNYQUFRZ0twQm5XTklzdXNMWkpoeTJOV0VINGdvNFNJSEXSAfoBQVVfeXFMT3VONm95UFlITXhwU3VYbnZQWHNXcllGMGdPNFRBM2RhM05KU3ZsbDZJQ2hjSkxKNHVXODZDQS1OaVA0bmVsdmNsUHQ5TFBOV1JTNWNmM2pMY3E0US1teW50a1Z1d0JXdVk0MDRjd1JpYjNZMVlzTUx6NUszak5mcUtlM2dmVXFiaGhBZmNRbzNHSGtFeW1EWG5DZUdCN3ladjVtV0RGLUNZV0QzZGZLd2lyUWhmckJ3eUxyZ3RLNGdWb0FZVHVNRGxSamRpMFBIeUVGZFIxRk9jV2JwVUhJWXBMckhFRlBOZjkwbWxjbGR3c25oTlNmVFJUdw?oc=5",
-   "norm": "crude oil prices dip as trump rules out immediate attack on iran",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil prices dip as Trump rules out immediate attack on Iran - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T04:56:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9617,7 +9601,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "India Today"
+    "India Today",
+    "India News Network"
    ],
    "title": "Kyiv hit by missiles after 48-hour Christmas ceasefire ends, mayor says - India Today",
    "topic": "Ukraine missile strikes",
@@ -10269,6 +10254,32 @@
    "ts": "2026-12-26T08:30:08+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "425977067435233a",
+   "impact": 5,
+   "line": "Crude oil prices are staying steady at $90 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dE1Xb3BVeGZzYXVHM3JJLVRUc2puNjlHZllJUWxSbk5WTHBHZmNVS1A2emp1M0tod21maVpJX3VkUmZSVDdZMUNIakhtR3pxN2pOVG5wTmF6RTZNNVNKSXNaVFZLSXQ5eFE0RFhGWVhTZkN0?oc=5",
+   "norm": "crude oil prices hover at 90 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "MarketForces Africa"
+   ],
+   "title": "Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T10:16:09+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10302,6 +10313,7 @@
   "799f776d73fd8439": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9eda1c030affb3e5": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
@@ -11298,17 +11310,6 @@
   }
  ],
  "seen": [
-  "cfe382ea742aeacf",
-  "9ee3b95e6f73339d",
-  "403e35c2ebf51ed8",
-  "dc556f654af455b2",
-  "6b5a679a9110eb03",
-  "c280aabd9fa91057",
-  "764873e174cb526c",
-  "cda011b2d7ed8139",
-  "c117f0e53852f418",
-  "a42b54b5304cd09b",
-  "e66a600dd39b4826",
   "e267b0bfe511e9b9",
   "7957cc93218d5e04",
   "59d7f152a5f0d34c",
@@ -15297,6 +15298,17 @@
   "d155ad8852cdbbd4",
   "4daebfe4506a8e56",
   "a03038917fad8e9d",
-  "9523a6d3da37d6fc"
+  "9523a6d3da37d6fc",
+  "74452abccc2611a1",
+  "aa7cc85a0c4d9d7c",
+  "88938d268136e131",
+  "a3a09d80c28d1611",
+  "496c917d1c96af61",
+  "256f3a826c6f52e0",
+  "b8b2d8aefc048e85",
+  "5f036ce5d480ddb7",
+  "37a9f0e866e27e99",
+  "425977067435233a",
+  "cc591457b34f8002"
  ]
 }
