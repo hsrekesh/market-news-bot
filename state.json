@@ -24,32 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "corporate",
-   "id": "23274141c6a0d095",
-   "impact": 5,
-   "line": "A news roundup highlights record foreign investments, a Vedanta buyback, an IIFL-Blackstone deal, and the PM Surya Ghar Yojana.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFIwcVBFajgyMGhFQW12TWtHWGpIZ3VpeWFnODA1em9qbEJNM3JxaHZfbUlBZWZLdXR2OG14NDRfRWNFcENfRTl4UkJ0QkpnY1RyLTF4SzZqNGo1cF9naXZ2dHJDWERPM21OTlZDRU9XSEVjcVVLbDNkZnFsbE1VSXBnU3lFcFRNX1JKN0Y4Wjc1em1SdWtGSFBpVEpnUXJ1ekRmMmNiUElWMnREeDlwQmllYTM?oc=5",
-   "norm": "11 11 record fpi inflows vedanta buyback iifl blackstone deal pm surya ghar yojana and more",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Mention of PM Surya Ghar Yojana relates to the solar and energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "LinkedIn"
-   ],
-   "title": "11:11 | Record FPI inflows, Vedanta buyback, IIFL-Blackstone deal, PM Surya Ghar Yojana and more - LinkedIn",
-   "topic": "Market updates and deals",
-   "ts": "2026-12-23T05:30:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "e27b9683438bd552",
    "impact": 4,
@@ -10230,11 +10204,31 @@
    "ts": "2026-12-26T20:24:53+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b4b0f25b65b63f60",
+   "impact": 3,
+   "line": "Investors are watching foreign and local fund flows along with global cues in the final week of 2026.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUXNlM21mWEpBVzA4TnBKSnB1Wjc0Mk5kSUxZRlNYWFRoc2ZvajBBOFVnM0VLem1lMjB4V1FGb0pwMWMwMDZqeGFBOXluMW1QRVBvTm0tNEd2czZhTlpRZ2xpdkVsRVQ2YThDbWZzRkRuc2VlMUdHOUVUMW1QRWt4WGJVUQ?oc=5",
+   "norm": "stock market triggers fii dii flows and global cues to watch in final week of 2026",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "theopenpress.in"
+   ],
+   "title": "Stock Market Triggers: FII, DII Flows and Global Cues to Watch in Final Week of 2026 - theopenpress.in",
+   "topic": "market flows watch",
+   "ts": "2026-12-26T20:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
-  "News: Indian markets": {
+  "News: RBI and rates": {
    "error": "HTTP 429",
    "fails": 1
   }
@@ -11284,13 +11278,6 @@
   }
  ],
  "seen": [
-  "c11bd906f72e660d",
-  "3fb66676a56fb968",
-  "d50abe12515189cf",
-  "1631925151de107a",
-  "55b09432e3808c1e",
-  "d34a96afb7dfddf4",
-  "aaa7a869d9610267",
   "0b3d7ff0c798306a",
   "84a6291df4f1199e",
   "b5acb1235db57159",
@@ -15283,6 +15270,13 @@
   "0914a80de0961dc7",
   "c55ad56fb6dd5d5f",
   "4e31217697dbdf1e",
-  "6bd27ea905c57c0b"
+  "6bd27ea905c57c0b",
+  "82dc64d61a80d8c5",
+  "4ba9e7cea2195151",
+  "89e43ea6b5da91b3",
+  "9468cd12255838e9",
+  "e3115a38df2e3222",
+  "1bda9606be2112b2",
+  "b4b0f25b65b63f60"
  ]
 }
