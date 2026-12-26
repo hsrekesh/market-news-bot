@@ -1,37 +1,6 @@
 {
- "digest_queue": [
-  {
-   "impact": 7,
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
-   "sec": "Infra",
-   "src": "UNCONFIRMED - single source (Multibagg AI)",
-   "title": "Indian stock markets fell sharply by 1.74 percent as foreign investors sold shares worth Rs 13,805 crore.",
-   "ts": "2026-12-26T13:45:56.861971+00:00",
-   "verdict": "negative",
-   "why": "Markets care because heavy selling by foreign investors removes money from the stock system, pulling share prices down rapidly."
-  }
- ],
+ "digest_queue": [],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "42a2d1a2143ed2ec",
-   "impact": 5,
-   "line": "Gold prices fell more than 16 percent in 2026 amid worries about US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
-   "norm": "gold rates already crashed over 16 in 2026 can upcoming us inflation data ease fed rate hike fears buy sell or hold",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
-   "topic": "Gold price crash",
-   "ts": "2026-12-23T06:23:41+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10230,13 +10199,39 @@
    "ts": "2026-12-26T13:00:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7cb240bfc9d798ac",
+   "impact": 5,
+   "line": "LPG and crude oil prices create financial challenges for oil companies, raising questions about potential borrowing.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX2ROcGtvZnhaRVYwNXhDMGtWN2dId2pZMHBxRDZjREF6UG9rb0ZuczlJLUE1Q280ZnFrNWlRMjMwWkZqQjM0VFJfcGxXQ2NoX3I5aVpWdXJyOU5aSzJma2FRbzE5Z1dFdHdpdnlWUlpoWGtGLWZuWmd4aTVEbUJtMERPQ2JPRnFwRldDOS1aaWJwc2J5Z3FlYUhidENQV3lvTEJiMzN3WWREd1d6cDN5YXV2bXV1c21PQ0JrY2dXSzFGNmFFM0M4SFZBOUZ2d29CcXZfZi1qOTBBOXQ1UUFEMmxBVVBpanpBRFJwN2ZvdWRDZEQ0Yi1fRzJrSU1IZw?oc=5",
+   "norm": "lpg and crude oil pose challenges will oil companies be forced to borrow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Challenges in crude oil and LPG put financial pressure on energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "LPG and Crude Oil Pose Challenges; Will Oil Companies Be Forced to Borrow? - Dailyhunt",
+   "topic": "Crude oil challenges",
+   "ts": "2026-12-26T14:31:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
  "last_brief": "2026-12-26",
- "last_digest": "2026-12-26T11:45:50.147686+00:00",
+ "last_digest": "2026-12-26T14:45:53.719341+00:00",
  "last_risk_check": "2026-12-26T14:15:53.019478+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
@@ -11275,13 +11270,6 @@
   }
  ],
  "seen": [
-  "d5f0a1c131e9ce4b",
-  "3913836707c20d4c",
-  "1e0f9c7b472391bd",
-  "a243967c1fe521c6",
-  "7c93effd2943e129",
-  "363d7b3fa62aa802",
-  "bb83ce389fdcfdde",
   "e2faf60a13177715",
   "f90765c1fb13ed24",
   "2df1190e85bd3655",
@@ -15274,6 +15262,13 @@
   "ef157940e06c8ff8",
   "b6948e0a4b743e99",
   "fa34db123fabfd1a",
-  "cdb4cf11e6ad6680"
+  "cdb4cf11e6ad6680",
+  "b65e0e6ead824ec1",
+  "b04d0677115ce83c",
+  "873b6c1d564ce5b1",
+  "7601b3ee655a646d",
+  "7e4af4e2a208aa55",
+  "7cb240bfc9d798ac",
+  "7426ea380f902eb0"
  ]
 }
