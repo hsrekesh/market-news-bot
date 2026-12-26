@@ -114,32 +114,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "164d51408e440b82",
-   "impact": 4,
-   "line": "TRAI has removed price caps on leased circuits, affecting India's digital infrastructure.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcjd6VTU4NjNCZkRvR2luZVhuOFBneEFMSnRXRFYxdEgxRGJ5Y09OYXJjQmZhanVEUG9GVmRfWkJVMzZlQkxZRExIeGlYNTlTcFZ1TnlTZXZrSll0THVmS3hmY2xPMTZmOWNCTWw5Qzg2Nlc0emNmbjQzMnVfM0JCWVQ4LUlGU1ZLZmVHR1hZX0NoWjRzcWRybEJObUdWVkNfN3VPaHFRWldtN2lWd1RENERQZWN5Ti05YWNFZEl3NnFwVVRBRXJCb1RRdEl0MGNJMDV3b2dKSWZrMEZ1ZnZuV1BXbGgtNVdfcXp2OUtHRndjTkliUkdQRHRoT05YNW_SAYQCQVVfeXFMTlNqZDF5U1dzakNSdWRkRWJrVFQzelpBbWFkNEpTVGVLWWpjczVoZXpSZEVtU3lRS0x0X1paMmQ3Vl9pSENNeTBPLUpfSGk4T2dnX3piRDNQVEVmTi1ycFJQdFV3a3lxZHEtbC1LckQySXEyU3Z2ODM4QndjdlZJUVFndUhQU0xuSW94S1lHZmRLeE9ITmNDWXdaRmphSzlNRzNHeHYyRmxKR2dhLWs5Y2FIQUpNeW54TlM2TlY5SmJwTGhUN25iOWI1MENFOFFNRlROY2RCMUMwWlc4bmQ5dUlxLXhsS2hvd281RVZvQUoyVHVzQ0MyeERFQ1V6OTQtUENkeTA?oc=5",
-   "norm": "trai ends ceiling tariffs for leased circuits what it means for india s digital infrastructure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in leased circuit tariffs affect digital infrastructure providers and corporate users.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "ET Government"
-   ],
-   "title": "TRAI ends ceiling tariffs for leased circuits: What it means for India’s digital infrastructure - ET Government",
-   "topic": "Telecom tariff regulation",
-   "ts": "2026-12-23T03:11:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "836ba6cd379c6d85",
    "impact": 4,
@@ -10344,6 +10318,32 @@
    "ts": "2026-12-26T01:18:54+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "774c29997a798a71",
+   "impact": 4,
+   "line": "Russia's oil and gas earnings dropped to a six-year low even though oil prices went up sharply.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3Y1UE9oOWRMWF9jMXdoazlhaEVKR1dna25UWTRjeVRGa2lrd3RkRW5sQi1kVEd5N1lNY2hnRkxoOEtzVi1DaGdEaVJ5a25IVm90UWdKVUNYcl9Ja19uZ3hiTXBsX2FacjhWQk16Z2czd3AwSmhRMGFpS1pSOWZBbzdUS1VmcXNLTHJYaTRCNUlEdmhv?oc=5",
+   "norm": "russian oil and gas revenues fall to a six year low despite sharp oil price increases",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global energy revenue changes can influence market sentiment for oil and gas producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Russian oil and gas revenues fall to a six-year low despite sharp oil price increases. - Vietnam.vn",
+   "topic": "Russian oil revenues",
+   "ts": "2026-12-26T01:21:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11345,9 +11345,6 @@
   }
  ],
  "seen": [
-  "485ba120e20cfa77",
-  "017c375513fdee2b",
-  "8c3e695ec4eb4700",
   "5c69cb08d4248f23",
   "db4dcc2c229bf29a",
   "681919878974400c",
@@ -15344,6 +15341,9 @@
   "dce9a43b837082d9",
   "3bfd81a1f1b919a5",
   "5d5b436d2e69b673",
-  "1f6ae879515d89f6"
+  "1f6ae879515d89f6",
+  "dc8dee10164b1815",
+  "b6a8a18205c1591f",
+  "774c29997a798a71"
  ]
 }
