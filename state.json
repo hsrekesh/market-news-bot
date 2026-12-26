@@ -105,32 +105,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "6bbc1ab102d8b05a",
-   "impact": 7,
-   "line": "Brent crude oil settles at $93.90 as tanker attacks widen.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKZlMtc0pCNXUyZ216YjM4MUNmRk50cGwzbW5jZ1ZMc1BXRWV4RXhCTURSQWV1akJlRWN5MVlxbEtQNGlsb05rVkdVS0NGYndYSXlvZC1TT1BfV3JDUHhtVWZweTJ3MlRCVURjeFdSS1plbm5lZFN6QXNFa3FGUQ?oc=5",
-   "norm": "brent crude settles at 93 90 as tanker attacks widen",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High crude prices hurt market sentiment and increase costs for oil companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Oil & Gas Middle East"
-   ],
-   "title": "Brent crude settles at $93.90 as tanker attacks widen - Oil & Gas Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T03:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "ef78a4515295eb40",
    "impact": 7,
    "line": "Middle East attacks push crude oil prices up by over 3% to reach US$93 a barrel.",
@@ -10340,6 +10314,32 @@
    "ts": "2026-12-26T00:30:19+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "74538a416e16c270",
+   "impact": 3,
+   "line": "Russia resumed military strikes on Ukraine immediately after a Christmas ceasefire ended.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMHMtSEttQXUxX2o2czRsdm1RMllFcVc5bGJnOGpfMThqempoaXFPUUU4QldZNXozTEo4eGNiaURQOFBCbWNPQlI4bFJHbjgya1gxaF9MT1lPaS1iSm5KeFp4ZTVaeFRiT2MtUTRKX2JMdHIzUEk3Mk5HX1NlZUVQc0FuYmYtbXZpTjV1eDFGM0FaWnhXYm5SOE5WVktEZ0oyUTYtckV5UWxaVTJuZ3M1SDlnbDRHeUpxZnpfTU9JeEVKVzBtendYSHQ2NlRkUjJGdVp2Nmc4eTlnTHg4clo1S0NZVjUyd0py0gHuAUFVX3lxTFBKOG1ZS3Z4M3ZaUGZ3THJzRFBYWE9SeUI0S3Z6ajM2Y3MxTWhNaUppY0lrUmdlQ3RhM0lvTGc0MjRGSHNIeWZ0Nk1hdVJzUkRDQ3dkRnFWdkpBWkI5TDZkZ3kySGl1LXJBUUFaQk5faG9VZExMYWcxNmNLZWVIejA1Yk1PS0dUVlZVT1VoTEdnaFFndDU2MVRwZ0Y2U2xpYVk2dEJvWlZneUloNVVlOWZTc0R6dzhuQU5MY0tXaUtYa1VjVTFxemctdXd2MkNuYUh5RDhIMDhKYUttQm5UUWRuYzlUTEFTQ05pblhFNVE?oc=5",
+   "norm": "russia resumes strikes on ukraine within an hour of christmas ceasefire ending",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions can create sudden movements in global energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Russia resumes strikes on Ukraine within an hour of Christmas ceasefire ending - The Times of India",
+   "topic": "Russia Ukraine war",
+   "ts": "2026-12-26T00:47:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10347,7 +10347,7 @@
  "initialized": true,
  "last_brief": "2026-12-25",
  "last_digest": "2026-12-25T15:01:44.318496+00:00",
- "last_risk_check": "2026-12-26T00:31:11.783435+00:00",
+ "last_risk_check": "2026-12-26T01:31:13.138726+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11330,19 +11330,13 @@
   {
    "score": 48,
    "ts": "2026-12-26T00:31:11.783435+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-26T01:31:13.138726+00:00"
   }
  ],
  "seen": [
-  "3d3937804fca8f7f",
-  "23f98b0b3ba25cc4",
-  "d185c1a59375b8db",
-  "6daa37561c062a15",
-  "7c4e8c6022ba4e90",
-  "ed8e1b44d7071266",
-  "4b0ef760d02c4148",
-  "8e3aee3d18c9b0b1",
-  "d0be32f2d343aaf4",
-  "4c67c9b9992ace46",
   "f0543df87ace575c",
   "0cffd293e6f1e3d2",
   "29207a10fd32295d",
@@ -15332,6 +15326,16 @@
   "fe5cd3bc8c71716c",
   "a9c8c18f08592c03",
   "a8f4d90b6b258798",
-  "ec82b0b0098ba7b3"
+  "ec82b0b0098ba7b3",
+  "9fa6270e63381424",
+  "6cd42ede6ae2dcdb",
+  "7c331418308f4600",
+  "3af10e4eda5a8f55",
+  "d12e91b025974bf8",
+  "ed403e591d5daecf",
+  "9d48a97cda826b56",
+  "8b299385d6d66390",
+  "74538a416e16c270",
+  "0a1282276ee81474"
  ]
 }
