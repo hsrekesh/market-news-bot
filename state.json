@@ -19,92 +19,19 @@
    "ts": "2026-12-26T06:45:51.059962+00:00",
    "verdict": "mixed",
    "why": "Markets care because heavy selling by foreign investors can pull stock prices down and create uncertainty for investors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzdEY3haUU1udnlxa1RxVWZnemRLWWVURmVlOHRLdDRwd2VWOS1Yb3dHaEp1QWkyOWRrRllyOTVGYVJvdWtyYnVuQW00SFNtQ2dwbENQaTFjTEFFX182MktVS1ZBcU1scmpBSVB3NTE3UDBibURMUEFVc081S2wyOEdWclg0NVBHMVNIcjh0WVBBdFZsaVpYU1hVUXFNU0hDS0FoQUJsRFBSTmZZU1FnNXZmS0k3WjFsYlQ4WVpR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Indian stock markets fell for the second consecutive day due to rising crude oil prices and pressure on Tata Group shares.",
+   "ts": "2026-12-26T07:15:49.651415+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising crude oil prices increase costs for the country and businesses, while selling pressure on major conglomerates like Tata impacts overall market confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1f97f1bcca0da9c9",
-   "impact": 6,
-   "line": "Indian stock markets opened lower because crude oil prices crossed $93.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1UzcnR4MEd5Z2J5NGhpY1Jmd284cDNKVm9BY2c5c3VxTkRyNnR4bnpVSXgwZXJXQXJ0MnFiYnBWMWVOQ21wd2t1Xzg4M0tIaEhqcTM3RUV3SnJjLURpbWRhSEhFd3JsXzlzekhGNzVfaVB2Q2xHaWJxWFRCcExxUFhLN3NCblFPYV9aOHdSZ1E4SzBxaVhlNTFkeDNhcVQ4WWM1VmN5VDljMmQ0XzdXcGd2QklraHPSAbwBQVVfeXFMTlQ4YnJOLVZHWHR4Rm90djFQTUhKWG5tQUd6R0l6OHJqNXQzdHRqdXFNcW1XemhRMVFBZ29uN0FQMTh4Sm5NZnZ6OE81Y2J4ZFBlS01rNDhtYmQzY0R1ajBHLUQzWFFJWFI0ZzJUSnRBNWdNdlNOT1pvbmVZUXFyQjJ3X3FjRWhqVUpuY1pmY0xNMEpQNEsyZ1B3R3NwTTluMnNsaHhiWUZtaERfT0pVemJMeVlsNmItWFhmOGk?oc=5",
-   "norm": "sensex nifty open lower as oil above 93 dents sentiment business news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices negatively impact overall market sentiment and energy costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Hindustan Times"
-   ],
-   "title": "Sensex, Nifty open lower as oil above $93 dents sentiment | Business News - Hindustan Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T04:05:59+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "414abdcf1a508540",
-   "impact": 8,
-   "line": "Brent crude oil prices crossed USD 93 a barrel due to the ongoing Middle East conflict.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnIxUjZOaDJhREo2YmVqVnRVY1BZUW9vR0hMaHlNbkxsb0IyUFpMbmttbmc1U1d4aU9mb1pUUll1dXV3RU9wdU5VY1J6c05VZENwU0ZFWE82cWNXaEZWQzJhMVY2M0tYdmdmZ3BBandCTXg1R2FRX0xWUmNaWmk4NFRiMzZpNW9vOUdJamxqNGJ3bkxOWVQybVFtd2l6Z19vd3ZoQnVpYmV1My1v?oc=5",
-   "norm": "brent tops usd 93 a barrel as middle east conflict drives prices up",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil companies benefit from higher crude prices",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices and negative market sentiment hurt auto stocks",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "IDNFinancials"
-   ],
-   "title": "Brent tops USD 93 a barrel as Middle East conflict drives prices up - IDNFinancials",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T02:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b22a126bfb7cd6b8",
-   "impact": 5,
-   "line": "Crude oil prices have risen in Iran as reported on December 23, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUxYZUJUcG0wMVBfM3VOZmFJeHI1aUc3TUdxWHBOdXZlc3FNUGU1cWlvZGFSeDhNNnJDR0JNS3NEOE1wZllJTGJTU1lrODNOUVVtZWJnM09jcEk2R1hWajlOV2psZjRKbGtLS2ZlS1NYSWRpTmppbGJJQ09jdzRXZ0doM2xsTHNpUWc?oc=5",
-   "norm": "crude oil prices rise in iran 23 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally relate to the energy sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise in Iran, 23 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T04:05:03+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10265,6 +10192,83 @@
    "ts": "2026-12-26T04:28:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "11f46addc71d57ef",
+   "impact": 4,
+   "line": "Indian stock markets fell due to high crude oil prices and selling in government-owned banks.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9UekpveWV6WENtUjdzazIzNk5raVhfazFsU2FnV0FYbmhnYzFMT3MyQlBlRktVMFNDQUFVSDlHYkRySHExQ2F4TVV5QlVBczlFblVwS19kUjNjWlM5c1hMYjdIMWhJV3d4MExZdVFyWUMxdXVhYXpRR3lNcm5hTzJpZVFqaWdHZmVwWGREVzlsQTdZWUdWNFZnTTZfZkU4?oc=5",
+   "norm": "stock markets decline amid elevated crude oil prices selling in psu banks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Heavy selling in public sector bank stocks.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Elevated crude oil prices impacting sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks - DD News",
+   "topic": "Stock market decline",
+   "ts": "2026-12-26T03:43:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "614f9a02c0d6ecbe",
+   "impact": 5,
+   "line": "Indian stock markets fell for the second consecutive day due to rising crude oil prices and pressure on Tata Group shares.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzdEY3haUU1udnlxa1RxVWZnemRLWWVURmVlOHRLdDRwd2VWOS1Yb3dHaEp1QWkyOWRrRllyOTVGYVJvdWtyYnVuQW00SFNtQ2dwbENQaTFjTEFFX182MktVS1ZBcU1scmpBSVB3NTE3UDBibURMUEFVc081S2wyOEdWclg0NVBHMVNIcjh0WVBBdFZsaVpYU1hVUXFNU0hDS0FoQUJsRFBSTmZZU1FnNXZmS0k3WjFsYlQ4WVpR?oc=5",
+   "norm": "stock markets decline for 2nd day amid rising crude oil prices tata group stocks under pressure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices and market pressure",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Stock markets decline for 2nd day amid rising crude oil prices; Tata Group stocks under pressure - DD News",
+   "topic": "Stock market decline",
+   "ts": "2026-12-26T04:11:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "ff0065b2bc5e8b62",
+   "impact": 3,
+   "line": "The head of India's central bank met the US Federal Reserve chief at a G20 meeting.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGl0a1hiVEs0alJsUlJ4VFZyUDI5b0lpemlJRVViNU9kZ2MxR2J6QUk0Y21fckd2cG1Eejk0bGVXYW8tcnN0SW40M2xHeFk5S19yYlNYZ2plYmRxenBMZG9Cb2pRdncxOFVVeTVuVXVKbjA4R0hyYzBnd18yMWc4Yi1zRV9odDRh?oc=5",
+   "norm": "rbi governor meets us fed chief kevin warsh at g20 meet",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "DD News"
+   ],
+   "title": "RBI Governor meets US Fed chief Kevin Warsh at G20 meet - DD News",
+   "topic": "RBI US Fed meeting",
+   "ts": "2026-12-26T04:10:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11282,16 +11286,6 @@
   }
  ],
  "seen": [
-  "a8da13b5087769ea",
-  "0f54c065a2ab3700",
-  "f4b998f8b6c3fb60",
-  "2e484d6e26fcb525",
-  "9a06ca13340766be",
-  "9e16187f267bfcbf",
-  "04e387b174b08d9d",
-  "63e319c4b0396fb5",
-  "6b5a47b309725ba9",
-  "606889f397b3971f",
   "66e5836125521323",
   "7c7facdd7a92430d",
   "a20741b21206308c",
@@ -15281,6 +15275,16 @@
   "5ea6691f0aaf0a6c",
   "b5f7c8b21553a65d",
   "4da18346cef53875",
-  "2de91aee4eb52d0d"
+  "2de91aee4eb52d0d",
+  "f8188008a0a08c64",
+  "d53b479aca76a3b5",
+  "f24ed683a285e010",
+  "4e176c2ec7b38826",
+  "9e7cf9902cda0836",
+  "67e9cd2f9ee8cbc5",
+  "9c858a988a700281",
+  "11f46addc71d57ef",
+  "614f9a02c0d6ecbe",
+  "ff0065b2bc5e8b62"
  ]
 }
