@@ -99,35 +99,19 @@
    "ts": "2026-12-26T00:45:51.561004+00:00",
    "verdict": "positive",
    "why": "Markets care because massive selling by foreign investors can normally crash share prices, so having a large domestic cushion protects the local stock market from severe drops."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yNjNiSlBmcHRONzlTRFc4aTdDQWVwNk1YUTdKX25DQTR4RGNHaURNWmctV0RUQWVodFpOWHZQVnMyR2E4ODE0OG83RG50c08xY2R6UG0ySUw3MXNkODJrZXVLWGx3R1FoNWExMFhxTElXZnBELXNCWUR0SQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "Analysts are discussing whether gold prices in Chennai might drop due to global factors like US interest rates and China's buying strategy.",
+   "ts": "2026-12-26T01:45:51.421818+00:00",
+   "verdict": "mixed",
+   "why": "Gold is a major asset class and a safe-haven investment globally and in India, so shifting price trends affect investor sentiment and household savings."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ef78a4515295eb40",
-   "impact": 7,
-   "line": "Middle East attacks push crude oil prices up by over 3% to reach US$93 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0dGVlRTN21FME1ZSndkNEhLcWx2OTNrZzFELUtoN1ZKclE3Z0tlUlZRb1d5RE9ScDZjd2M0b3ZONjhEQXY4VVdqa0ZOeENSUFd5dXp3YVpTTFZObG1KcDFzYUlLektlOWdpaUNtZXNjdTRmZlRVLUJmX3NqSUJzOUpCVDIycXpKc0dubm9GUUw0dUhLTlFlcGpvR1lhc2pid043RW96WQ?oc=5",
-   "norm": "middle east attacks send crude oil futures up more than 3 to us 93 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "联合早报"
-   ],
-   "title": "Middle East attacks send crude oil futures up more than 3% to US$93 a barrel - 联合早报",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T03:13:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10340,6 +10324,26 @@
    "ts": "2026-12-26T00:47:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "8e8f8d2138958ab2",
+   "impact": 5,
+   "line": "Analysts are discussing whether gold prices in Chennai might drop due to global factors like US interest rates and China's buying strategy.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yNjNiSlBmcHRONzlTRFc4aTdDQWVwNk1YUTdKX25DQTR4RGNHaURNWmctV0RUQWVodFpOWHZQVnMyR2E4ODE0OG83RG50c08xY2R6UG0ySUw3MXNkODJrZXVLWGx3R1FoNWExMFhxTElXZnBELXNCWUR0SQ?oc=5",
+   "norm": "gold price forecast will 22 carat gold fall to 90 000 per sovereign us interest rates and china s buying strategy under focus gold rate today chennai gold price forecast 2026 22 carat gold rate gold price fall gold rate prediction gold price 9",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9 - LiveChennai",
+   "topic": "Gold price forecast",
+   "ts": "2026-12-25T21:44:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11337,9 +11341,6 @@
   }
  ],
  "seen": [
-  "3eafd40cadbe9a25",
-  "833fd5927d55591a",
-  "5b448c9c7d693b1c",
   "2e16379e592c3e57",
   "084d9d24c3731824",
   "f856a8a81b736451",
@@ -15336,6 +15337,9 @@
   "756e9a2578730ead",
   "e21aa2cf71b3cad0",
   "a2a93878455ca788",
-  "dc5ab6726bcc77f8"
+  "dc5ab6726bcc77f8",
+  "835004fba75d6ed2",
+  "59955aa214813707",
+  "8e8f8d2138958ab2"
  ]
 }
