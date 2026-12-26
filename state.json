@@ -19,35 +19,19 @@
    "ts": "2026-12-26T17:01:23.837493+00:00",
    "verdict": "negative",
    "why": "Markets care because a sudden heavy pullout of money by large foreign investors causes stock prices to drop rapidly, affecting overall market wealth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (rancakmedia.com)",
+   "title": "Kevin Warsh is linked to potential 2026 US Federal Reserve rate hikes and a focus on inflation.",
+   "ts": "2026-12-26T23:31:12.494234+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates influence global financial conditions and foreign investments in Indian markets. Markets monitor US central bank leadership and policy directions closely."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "59da9ac0249db673",
-   "impact": 5,
-   "line": "Brent crude oil prices have rebounded by nearly 14 percent over the course of a week.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2QxX2NNM3hKV0NCRWQwN1hESm5JYnpJdzBvWEJ6aU9tUE81NGxfczN4dkNLLTNlNUdDbVlOVFF3cnYyQ2NVckFOUnZ1b0tRLUJOeFFCcWU3bUg2X05tT3hTdXJpelBJeDY4V0J2SzlYSEMzZVNHbjRxWlVBSW45T2VhTW1wMUtqa3Q1MVExZGlvNGFGMWs3bWQ5ZloxSjJFQXhHRUhFNkVQTkVGRlNVUi1MUXBwUko5cUlYQWFR?oc=5",
-   "norm": "brent crude rebounds nearly 14 in a week is 100 oil back on the table",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices directly boost energy sector values.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Invezz"
-   ],
-   "title": "Brent crude rebounds nearly 14% in a week: is $100 oil back on the table? - Invezz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T06:46:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10230,6 +10214,26 @@
    "ts": "2026-12-26T20:56:49+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3b5156001a069451",
+   "impact": 5,
+   "line": "Kevin Warsh is linked to potential 2026 US Federal Reserve rate hikes and a focus on inflation.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
+   "norm": "kevin warsh fed policy 2026 rate hikes and inflation focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "rancakmedia.com"
+   ],
+   "title": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus - rancakmedia.com",
+   "topic": "Fed monetary policy",
+   "ts": "2026-12-26T21:04:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10245,7 +10249,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "3b5156001a069451": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11280,15 +11283,6 @@
   }
  ],
  "seen": [
-  "69d6ca55e045b371",
-  "241669319e183a95",
-  "3f2d230eeea59175",
-  "fb03e4425f45a848",
-  "aeacb544afda4a97",
-  "0446a6927c064770",
-  "b81cb359d32bec4c",
-  "96039c0696aebde0",
-  "9bf615a030a91571",
   "51de701c59ddd975",
   "b4de2e08830bb87e",
   "576fd242ced1e313",
@@ -15279,6 +15273,15 @@
   "380779eda82b7f77",
   "c025e841118bc56a",
   "0bc548d18391c74b",
-  "4a4f0b7de345887c"
+  "4a4f0b7de345887c",
+  "a8a58b12ffdb0415",
+  "c27402c8ac365ca8",
+  "a86769bc1d09c030",
+  "66e78d7785e83aee",
+  "33ccef4754ecab50",
+  "c80f7e52aa5a8fbe",
+  "8bef71dd94a3f356",
+  "3b5156001a069451",
+  "5d21606a3d7b7bbc"
  ]
 }
