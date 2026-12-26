@@ -19,35 +19,19 @@
    "ts": "2026-12-26T02:45:50.994994+00:00",
    "verdict": "positive",
    "why": "Markets care because heavy selling by foreign investors can drag down stock prices unless local buyers or cushions absorb the impact."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXp4MGZXalMxeW01NmxsYjFWbVBlQ18zZzJJbDh4Zm42NkYxbnZhb0l3WVQ1MU1OZ0hkM0xWMWUwOGNQLUlSY1hBNDBCa0dYSkp3bTU3cUZ0dFk2MDN5bWtkTkVITmIzZFFVZW52azh5bjlqTjNOSUhseDBhb2F4SFJlQzJrVFhwbFFRM19HWVJSb2ZhX0ItcE1oVQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BW Businessworld)",
+   "title": "OPEC projects India's oil demand will increase by 410,000 barrels per day in the year 2027.",
+   "ts": "2026-12-26T03:45:48.665269+00:00",
+   "verdict": "mixed",
+   "why": "Energy markets and policymakers closely watch oil demand forecasts because India is one of the world's largest energy consumers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "93c365b46980cf1e",
-   "impact": 8,
-   "line": "The Indian rupee has fallen to a record low of 92.79 against the US dollar due to rising oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3F2MWQyOFFId2t2dnJxeXktZGZfMzcxc2lsWjBnTTE1NjRtNE1GZEhNRG9FSERDWHVReGpJUjhZcFdNaXNyYTVhT1ZXSVczNnJHdDdOcnB1WnhYankyYnF6TG9DbUIyRjVyM0JSLUVQdlpsTVVJdzhXM2NaNGYtd2xINHNOT0dyaU9TcHhiTHF2eExZNnhjeFBwd0xSZnFoMnhxem5UQlYxbFdLVGQ0NGhmaw?oc=5",
-   "norm": "rupee at 92 79 against dollar why rising oil prices could make india pay more",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Open Magazine"
-   ],
-   "title": "Rupee at 92.79 against dollar: Why rising oil prices could make India pay more - Open Magazine",
-   "topic": "Rupee and oil prices",
-   "ts": "2026-12-23T03:36:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10248,6 +10232,32 @@
    "ts": "2026-12-26T02:33:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f3028d0d839e2d37",
+   "impact": 5,
+   "line": "OPEC projects India's oil demand will increase by 410,000 barrels per day in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXp4MGZXalMxeW01NmxsYjFWbVBlQ18zZzJJbDh4Zm42NkYxbnZhb0l3WVQ1MU1OZ0hkM0xWMWUwOGNQLUlSY1hBNDBCa0dYSkp3bTU3cUZ0dFk2MDN5bWtkTkVITmIzZFFVZW52azh5bjlqTjNOSUhseDBhb2F4SFJlQzJrVFhwbFFRM19HWVJSb2ZhX0ItcE1oVQ?oc=5",
+   "norm": "india s oil demand to rise 410 000 bpd in 2027 opec",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher demand affects refiners and oil companies, though import costs depend on global prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BW Businessworld"
+   ],
+   "title": "India's Oil Demand To Rise 410,000 Bpd In 2027: OPEC - BW Businessworld",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-26T03:25:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10289,7 +10299,6 @@
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f3028d0d839e2d37": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11254,16 +11263,6 @@
   }
  ],
  "seen": [
-  "4d91d040d48197b8",
-  "b2b286c6f7b85dbc",
-  "2c35960ae9cea9fd",
-  "fee9aab44d09fa9c",
-  "06f3a5272e0b8df7",
-  "86b94276f4ad7cf4",
-  "64dd4ff43d058016",
-  "d0a9676c0c9ad762",
-  "e096c1198c0f1008",
-  "170c7656c5398c76",
   "a2e07fb57155457e",
   "60862662965d604f",
   "f5535876f5b5be90",
@@ -15253,6 +15252,16 @@
   "58a93d860fd20fda",
   "be739b8b7ebb4ae6",
   "3c4d5b3321996081",
-  "e053fa1671bfe5af"
+  "e053fa1671bfe5af",
+  "9d5f4af621e24f10",
+  "acaa1d11ef2761a6",
+  "71c23b8619ba0093",
+  "6ae1121577b64bf2",
+  "0d5e8e1e0f6d2712",
+  "b2b6a5bfdd7410ad",
+  "8b179bd6757ac0a7",
+  "79c90ec86ecffb25",
+  "024b7a1dda1e71a5",
+  "f3028d0d839e2d37"
  ]
 }
