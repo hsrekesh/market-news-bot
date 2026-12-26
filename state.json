@@ -25,32 +25,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "3e9acf251eb16cd1",
-   "impact": 6,
-   "line": "Indian stock market indices opened lower as crude oil prices jumped significantly.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXhjUkZVczJwNDFTcUM1RVNVb1haUkhESGlpWXd0WjhsQU9telFvZmowWWxYM2RoeG1XRUdGcXlEMWktcmtJbjdVNzV1X3Mxdm5ETFFtLTZwbUhYX1JfaFd0XzV1SXFWbkphWmRtOVdTRy1VMDBDTU1LbWVQU2ZkTUpZSmxvMFdKS0ZkNDA5bHU0Y1hZNUVRcGtRRVR3N0VNNUxraWxMU1lGbG14NEhMZE9nQkRnRUtackxEcG5VRXdHTnUwVk11OVdab3VwRzNBUlp2SFdfcw?oc=5",
-   "norm": "nifty50 and sensex open in red oil sensitive stocks lose as brent crude jumps 4",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil-sensitive stocks lose ground when crude prices jump.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Upstox"
-   ],
-   "title": "NIFTY50 and SENSEX open in red; oil sensitive stocks lose as Brent crude jumps 4% - Upstox",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T04:05:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "1f97f1bcca0da9c9",
    "impact": 6,
    "line": "Indian stock markets opened lower because crude oil prices crossed $93.",
@@ -10265,6 +10239,32 @@
    "ts": "2026-12-26T06:42:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b5f7c8b21553a65d",
+   "impact": 4,
+   "line": "Crude oil futures went up because of global market trends.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTjRuWGoyQUNMSlFheHZrcXhJSkR3RHlVYXNfT2ktUDNSNmwydjRfSXFCS29ON3hmNi1ydWtxVmZBVnZ5TG5hUUNETS11MnZTaTVDSGtJRjJwTUxCQzM2bm9FZm1mOUt0ZnVvWHRmMHVrUUVUV0lUdWp3WnZ1UQ?oc=5",
+   "norm": "crude oil futures rise tracking global trends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil futures reflect rising global prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Crude oil futures rise tracking global trends - DD News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T04:28:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11282,13 +11282,6 @@
   }
  ],
  "seen": [
-  "5ab55011c718f8e8",
-  "cd7a04d1eb28aff1",
-  "41b40c75263f2b49",
-  "a2703160007ded4f",
-  "d8769925c2610c91",
-  "dd98e107d7281063",
-  "cf6244dea1ef02b7",
   "a8da13b5087769ea",
   "0f54c065a2ab3700",
   "f4b998f8b6c3fb60",
@@ -15281,6 +15274,13 @@
   "1f83e2208fcfe9e8",
   "c7eada4df3deb78f",
   "dadd7e165fb0c327",
-  "dc6cbbeed0b23a30"
+  "dc6cbbeed0b23a30",
+  "2b1619ba368d58bd",
+  "611555865824bb09",
+  "8a9cc4ae59ce304a",
+  "5ea6691f0aaf0a6c",
+  "b5f7c8b21553a65d",
+  "4da18346cef53875",
+  "2de91aee4eb52d0d"
  ]
 }
