@@ -25,32 +25,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "67f59d7db356d886",
-   "impact": 3,
-   "line": "Brent crude oil prices fell back at $91.61 after a surprise increase in American oil stockpiles.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObjNsbnJYdWhmLTMzOEthMkpyMDg3eTBjdENRT2NmVlQxSHhfSDhTVTRqeGZ4XzU5bzRHRHE3MFpoX2MzV0FiMHRqSGlvTlRZZ21FbkZyVFE3YVdnZkdlVl9uVldJNHJodU52MmVXdVBNcG5KbFNqVGxKWFFwSldqQ2FRODFBNlpsRGktWXEwdWdwU2pEN01GVnpvSEpsaHl2djdhZVNwc0ZlVnNMVDRIcWdqb0pDRmZRTUJPT0lHQVgzUG5WQnF3VDMwYVdoZw?oc=5",
-   "norm": "natural gas and oil forecast brent turns back at 91 61 as api shows surprise build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices and surprise supply builds impact energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas and Oil Forecast: Brent Turns Back at $91.61 as API Shows Surprise Build - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T06:55:06+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "59da9ac0249db673",
    "impact": 5,
    "line": "Brent crude oil prices have rebounded by nearly 14 percent over the course of a week.",
@@ -10230,6 +10204,32 @@
    "ts": "2026-12-26T20:52:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "535e2a09dd7b5df0",
+   "impact": 3,
+   "line": "Russia and Ukraine have started a two-day Christmas ceasefire brokered by the US.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUVsa2V3cVEtSHBCdUhvdXJqSUE3Vkh2SWtHTGtBYk5lQ1pVQmFaVF9EdkNncjdXRnZlV0pSQndKOXpSaWpOUmtzS2I5dHpNX0NQTllHSXUwR1RWU1VEZHFVWEpISmtqV2hJc2F0QmU5aWpZbWlObFpYN1ZYVTgzTXFTVFRWM1lKcG1FdHNVOEdtMzhZQ3prNE5JUmpoanpJSVdMNWpKQ2pmR3BkWWx2UA?oc=5",
+   "norm": "russia and ukraine begin two day christmas ceasefire brokered by us mid day",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Temporary ceasefires can influence global sentiment around oil supplies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Mid-Day"
+   ],
+   "title": "Russia and Ukraine begin two-day Christmas ceasefire brokered by US - Mid-Day",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2026-12-26T20:56:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11279,8 +11279,6 @@
   }
  ],
  "seen": [
-  "87aee3482bd7c950",
-  "95c9a6f897204c9a",
   "d8204cee86f88278",
   "7be9b5b6dff939c3",
   "2ea9371171babb22",
@@ -15278,6 +15276,8 @@
   "88b81a988b39223f",
   "7a531675b7de4212",
   "01c9f6469ba0714f",
-  "8274250d11c1900e"
+  "8274250d11c1900e",
+  "0a0489fe05bd1afc",
+  "535e2a09dd7b5df0"
  ]
 }
