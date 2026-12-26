@@ -1,72 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU53RktWVDVwVWFCb0ZGeTV3SjBKWFR5Unk0NE5vYmFod3NXR1dxaXliVHo2ZkRSdWxrZnNnVF93bTA4akVOWVlsU0o1ZVd3bTJ4REkwcldqV1lMZ3VCNmZXdUtpeFBSWHdVQktjbDh1S29oVHhjY3R1djFEYVNEXw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (WE News English)",
+   "title": "Global oil prices ended the Christmas week near $91 per barrel following a midweek drop.",
+   "ts": "2026-12-26T06:45:51.059962+00:00",
+   "verdict": "mixed",
+   "why": "Markets track crude oil prices closely because energy costs directly influence inflation, manufacturing expenses, and the country's import bill."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93QVkyVjdrWVMtX2hGVW9wZ2l3NW9jSWxfRERfdnh6SktsRGlGNUpLeTZ2S0F2NEVZM2VXcjRXa2VNQk40c1RtSXozNzJDaUdHUnlHOTJtbmpBcTFLRDRhS1UzaExPdGFmcEE?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Daijiworld)",
+   "title": "The usual year-end stock market rise in India looks uncertain due to foreign investors selling and worries from other countries.",
+   "ts": "2026-12-26T06:45:51.059962+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because heavy selling by foreign investors can pull stock prices down and create uncertainty for investors."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "549a1b453d793c34",
-   "impact": 5,
-   "line": "The US 10-year Treasury yield stays above 5 percent as markets wait for new inflation data.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmtYVXpRMWZsa3NiNzlTbGxPOVc3SEFDTG4wcFgtT0h0SThCVUhpa2p1QjJ6MlVHbnl1QjRrWmR0X1FBMklsQW5tcUxRZjRhdUlHb0p2dTNINTNSR3VoSzFodmFxOFduSTM4ajl1RjgxdUJTRkhZdGlOQWlibWwzMjVzM2pWNUVyMTRCcmNlR0hXQmVjUmxEa05VWUFXUF9xMll6TjZkck5QRUFUeW5YWTVYd0k5MzF0R2VmNXZkbG5XSVZ3a2JFVS1qT3NVeVQ1TEIxVzFVZVR4R29WMGtQQmhqN2tJN3hmTVZaTjNUanhvQdIB9wFBVV95cUxPUVpJdkdDeUZlNUQtMFczUENRcHZBOEN6aG40ZEtZOEg0Nzg5dmxJM0lMbVh3VmszSTl2QjNkMzE3bUZ4UFBBV3RUSi0zcy04cGxwTDA2LWFfd0kxUEtlTmFrNHVKLVlPa05Ua0RJQkFXdFBYa21pTGZZeFZTMkN0a0J0eFB6RkVIaW9ZS2xhUEMxY1VrNnhJUXdlNkVLMVJnWEZuV0k0WkUxdDU3cTRJRURHY01jWEo1WUVMdVBBWTB0UlRiUzJpWFdSSDJsZlF4Ukd2bGt5MGZaOVNzM19sNkFKaWhIRUNHZTFSbnVHLTdLYzJzMTAw?oc=5",
-   "norm": "us 10 year treasury yield holds above 5 what upcoming inflation data could mean for fed rate decisions",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "US 10-year Treasury yield holds above 5%: What upcoming inflation data could mean for Fed rate decisions - Livemint",
-   "topic": "US Treasury yields",
-   "ts": "2026-12-23T03:41:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "ddcefa7d63311a1e",
-   "impact": 3,
-   "line": "Gold prices remained steady near $3,600 as traders wait for US inflation data to guess future interest rate moves.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5",
-   "norm": "gold holds steady around 3 600 as traders look to us inflation data for fed rate cues",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Gold holds steady around $3,600 as traders look to US inflation data for Fed rate cues - FXStreet",
-   "topic": "Gold price trends",
-   "ts": "2026-12-23T03:48:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "76ffbde641f4f734",
-   "impact": 5,
-   "line": "Brent crude oil prices have fallen to $93.3 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVUVLTTlKWE9HN2pOSkhQYktvWDhhYWtCY1ZSSmFrdDhrTmNqa3F5OEtGcHJ3dWhSRWRieXkydUJZUm1sOHlrZnlsWWJndGRNemF0SjhxZWlWazdaRDRwS2c5d1ZpQm1XS2tjWk9OS3ZjZlZ1c0dYWDVsZG1tSkdDOExQU3EybVE0SXpZblREX0ZJVmQ4SWVYUHVBdDlBb1VaYnNoSzMwdDVSTWQ0alFheEVNUjMxbDRGR2N1bXVqckpLcmFoSXp4Q0J1SDVaR0NNdFdyYUdVTDFqSWxZcVBSX3BPUTY4RWVnVWJ6NmZyVzVVMTQ5cHNVTQ?oc=5",
-   "norm": "crude oil prices today brent falls to 93 3 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices reduce revenues for exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Crude Oil Prices Today: Brent Falls to $93.3 a Barrel - HDFC Sky",
-   "topic": "Crude oil price",
-   "ts": "2026-12-23T04:05:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10232,6 +10187,84 @@
    "ts": "2026-12-26T01:55:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "1f83e2208fcfe9e8",
+   "impact": 4,
+   "line": "Trump questions a major tech law, while oil prices drop and markets wait for US inflation data.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
+   "norm": "futu futures daily report trump questions the chips act boosting sentiment in u s stock index futures crude oil surges then retreats with brent crude falling below 90 watch for the release of the u s pce tonight at 21 30",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent crude falling below $90 affects oil-related companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
+   "topic": "US policy and oil",
+   "ts": "2026-12-26T05:14:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c7eada4df3deb78f",
+   "impact": 5,
+   "line": "Global oil prices ended the Christmas week near $91 per barrel following a midweek drop.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU53RktWVDVwVWFCb0ZGeTV3SjBKWFR5Unk0NE5vYmFod3NXR1dxaXliVHo2ZkRSdWxrZnNnVF93bTA4akVOWVlsU0o1ZVd3bTJ4REkwcldqV1lMZ3VCNmZXdUtpeFBSWHdVQktjbDh1S29oVHhjY3R1djFEYVNEXw?oc=5",
+   "norm": "oil prices end christmas week near 91 after midweek fall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices fluctuate near $91 after a midweek fall.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "WE News English"
+   ],
+   "title": "Oil Prices End Christmas Week Near $91 After Midweek Fall - WE News English",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T06:30:51+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "dc6cbbeed0b23a30",
+   "impact": 5,
+   "line": "The usual year-end stock market rise in India looks uncertain due to foreign investors selling and worries from other countries.",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93QVkyVjdrWVMtX2hGVW9wZ2l3NW9jSWxfRERfdnh6SktsRGlGNUpLeTZ2S0F2NEVZM2VXcjRXa2VNQk40c1RtSXozNzJDaUdHUnlHOTJtbmpBcTFLRDRhS1UzaExPdGFmcEE?oc=5",
+   "norm": "year end rally on dalal street uncertain amid fii selling and global concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "General market uncertainty affects financial stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Daijiworld"
+   ],
+   "title": "Year-end rally on Dalal Street uncertain amid FII selling and global concerns - Daijiworld",
+   "topic": "Year end rally",
+   "ts": "2026-12-26T06:42:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11249,24 +11282,6 @@
   }
  ],
  "seen": [
-  "2b1619ba368d58bd",
-  "beb94026ac1ed9c3",
-  "8f431b1a3171b034",
-  "04bb4e6820ef0ef3",
-  "9453d6742ae5c379",
-  "5eede2fc1594151e",
-  "250a1bb5d34205d2",
-  "80c99e0d2396e614",
-  "b3e96e1bb1691cf4",
-  "6ce2aa757ce543eb",
-  "eb4968cec3165acc",
-  "5eee40210708408c",
-  "b6a938eaf09c04a9",
-  "66d5ce0a22206993",
-  "2e58fe453e4a874f",
-  "e3fd2f9a9dabfd34",
-  "a80b370aa2c0df76",
-  "496c917d1c96af61",
   "5ab55011c718f8e8",
   "cd7a04d1eb28aff1",
   "41b40c75263f2b49",
@@ -15248,6 +15263,24 @@
   "4d7eb34b21e5e072",
   "e18cb115b8285d31",
   "f78956f4066f441c",
-  "a823cd8161367030"
+  "a823cd8161367030",
+  "21dd9be8d9a648e1",
+  "a19c5aefd4afe0ea",
+  "9c37300f37620244",
+  "8ab07b4cc1d8b49f",
+  "b5ce71be73a4f2bb",
+  "30543fd330293a9b",
+  "2bae5fd095e3790d",
+  "d079ee75c19910cb",
+  "9606f2837bdac977",
+  "91fbccbcaa116e70",
+  "4f52bed48d14ddef",
+  "47b4018498242322",
+  "4dfe9d66ece01bcd",
+  "45547e5195b4d6ba",
+  "1f83e2208fcfe9e8",
+  "c7eada4df3deb78f",
+  "dadd7e165fb0c327",
+  "dc6cbbeed0b23a30"
  ]
 }
