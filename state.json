@@ -34,32 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "79fe00f387cd4a7b",
-   "impact": 5,
-   "line": "Brent crude oil prices rose for five days in a row due to ship attacks in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbUdyX05haC1sYUg0blhOOVVEWmMwNVZURmVzanNENTFlRTQtV2FFR2IxLTBNT0RKYWFVRW10LS1ITEpGdlhwMHN4dEd5NTBqeFZGSHJLSTJpZXFyUmNCUVUwTVFVSVN6X2dQb05CTFc5SFhGM1lBaFBGSHM1WnladV96WjBwb0NEY3NRaVRNR1NLUnRMYmtJbVpZcmRuY3h4VTdlRHktYVNlY1FBRVA4X3gxNU9DTDU1NDE5RTBITzE?oc=5",
-   "norm": "brent set for 5 day win streak amid mideast ship attacks eyes on trump eisenkot",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Brent set for 5-day win streak amid Mideast ship attacks; eyes on Trump-Eisenkot - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-22T21:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "6899b4bac08917dd",
    "impact": 5,
@@ -10258,6 +10232,32 @@
    "ts": "2026-12-26T03:25:22+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e6143d1395e12fb2",
+   "impact": 3,
+   "line": "A news report asks if United States crude oil reserves will drop to 255 million barrels by December 25, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NT0ZWSW5QSk5YWUlra1ZjSkw2eVRIeWVvaERydUxiY3JzQ2JLa3g1WUZ0amFnaENjSUFhMjZvZ2dBejh6QW82dnRmTGRyNThpcmhOTQ?oc=5",
+   "norm": "will us crude oil reserves fall to 255m by december 25 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Speculation on future United States oil reserves affects global energy market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Arkham"
+   ],
+   "title": "Will US crude oil reserves fall to 255M by December 25, 2026? - Arkham",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T02:21:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10265,7 +10265,7 @@
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T02:31:09.761760+00:00",
- "last_risk_check": "2026-12-26T02:45:50.994994+00:00",
+ "last_risk_check": "2026-12-26T04:01:26.271630+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11260,19 +11260,13 @@
   {
    "score": 47,
    "ts": "2026-12-26T02:45:50.994994+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-26T04:01:26.271630+00:00"
   }
  ],
  "seen": [
-  "a2e07fb57155457e",
-  "60862662965d604f",
-  "f5535876f5b5be90",
-  "d50b159e0a54cc5a",
-  "9a56965105340304",
-  "6900ce0489265500",
-  "672b9ccde960f4a1",
-  "cba13a45be947646",
-  "a403b2ffcac97947",
-  "e6a0553cea8af36f",
   "665e6d8e8ff8532b",
   "0c0db3b1f0c2e3c1",
   "a53362997d95851c",
@@ -15262,6 +15256,16 @@
   "8b179bd6757ac0a7",
   "79c90ec86ecffb25",
   "024b7a1dda1e71a5",
-  "f3028d0d839e2d37"
+  "f3028d0d839e2d37",
+  "b3a0a42d583934e9",
+  "697d06a2838be8d1",
+  "bfb1b50d7c62693c",
+  "fc567876548ae5d4",
+  "f00e140a943d458a",
+  "f28b1dbfe69dceb3",
+  "e8fa24cbeac97863",
+  "749a462bdbb57fae",
+  "62c48575d6c2b35b",
+  "e6143d1395e12fb2"
  ]
 }
