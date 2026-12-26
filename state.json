@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "11fa27f58f402e64",
-   "impact": 4,
-   "line": "The Reserve Bank of India lent 45,590 crore rupees to banks for 14 days at a 6.01 percent interest rate.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-   "norm": "result of the 14 day variable rate repo vrr auction held on december 23 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks secured short-term funds to manage their daily cash requirements.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 23, 2026",
-   "topic": "RBI liquidity auction",
-   "ts": "2026-12-23T04:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Indian stock market indices Sensex and Nifty recorded their sharpest weekly drops in two months.",
+   "ts": "2026-12-26T09:01:26.886855+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by foreign investors and global pressures lower stock valuations and reflect jittery investor sentiment."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10215,11 +10200,32 @@
    "sectors": [],
    "sentiment": -4,
    "sources": [
-    "www.thehawk.in"
+    "www.thehawk.in",
+    "SME Times"
    ],
    "title": "Nifty, Sensex post sharpest weekly loss in two months after FII selling resumes - www.thehawk.in",
    "topic": "foreign investor selling",
    "ts": "2026-12-26T08:41:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "71ff94316cb50904",
+   "impact": 7,
+   "line": "Indian stock market indices Sensex and Nifty recorded their sharpest weekly drops in two months.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5",
+   "norm": "sensex nifty log steepest weekly losses in two months amid fii selling rising us bond yields",
+   "official": false,
+   "sectors": [],
+   "sentiment": -4,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields - Moneycontrol.com",
+   "topic": "Indian stock market fall",
+   "ts": "2026-12-26T08:44:28+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11247,15 +11253,6 @@
   }
  ],
  "seen": [
-  "4c1ae41a785e438c",
-  "5ba04ce3673aa673",
-  "d133d93ae45df592",
-  "2524999164352b10",
-  "e50d60ac02e32eff",
-  "8005df78b6ecd7b1",
-  "6601e03138109c56",
-  "a8c072d17f53d723",
-  "993613c6ba0ef3ea",
   "e9c3e2682c692c7d",
   "2b54879db3d539c7",
   "fe46fe142d67639b",
@@ -15246,6 +15243,15 @@
   "cf1c26d6fa337722",
   "579064e2946150c9",
   "f966c6ac3fa057f9",
-  "dde11ce20a82d82c"
+  "dde11ce20a82d82c",
+  "b0a90ae0bbd14e28",
+  "29b97297c188941e",
+  "e20cb6ea7fa0c4be",
+  "7f0e8cb917994d9c",
+  "c938b5b0c0f0431a",
+  "153bd56390c6bb9e",
+  "71ff94316cb50904",
+  "9f05e3749f1565fa",
+  "a4bf2aa49f834f06"
  ]
 }
