@@ -114,32 +114,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "79a34cd18865bb24",
-   "impact": 6,
-   "line": "Global oil prices stayed above $93 a barrel due to supply fears from Middle East tensions.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGRJOUl3ak1DNUpabGpjeWRhUGhtbjdITlZ2S3JGQXd0a05RWmV3RmU2YU5ETktxSTV6czQ1aXB1dWFiWHhIcTRwNGFkUElTU05TWTdoT2lyMnRsczhhbENGSEpERGVpVXRKaEhpa3E0WUNpRnJYZ3B3ei0zSWZSYjh5UFJ0dHl1aXN4MHR3aEQ0T252Ty10dGc4S2pnS09lUmNIVENsTTRJZU04dTNJ?oc=5",
-   "norm": "oil futures brent holds above 93 b mideast tensions threaten supply",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices generally benefit energy producers but raise costs for consumers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "Oil futures: Brent holds above $93/b, Mideast tensions threaten supply - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T02:30:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "164d51408e440b82",
    "impact": 4,
@@ -10344,12 +10318,38 @@
    "ts": "2026-12-25T21:44:58+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "1f6ae879515d89f6",
+   "impact": 3,
+   "line": "Missiles hit Kyiv after a temporary 48-hour Christmas ceasefire ended.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXRGQTNUYlppWFI1R1R0ZC1Xdm1EeUV0SDcxdDJpSTlZS0lZWXR5N1VwMjlYQVpqUC1aaFRZcDl2QWFPLVdUVTJ6Q0JTMmRGZHFxVk5ZZEFPTmhRM3M3b3RDLWhiRlM1cE5QZHhYLXBHS05sY1FIN0xuZmRrSHJSTlY4MkN1M1VsNjY1OXlXcVVjOWRjTi1aZE13WXY1OHZubVhmVWxYeTFZOGZwRVdMbmZzV1FZb050SmVWUlVCWm9vV1BDal9zaWFYZWpGSEQzWGFn0gHYAUFVX3lxTE11eXpfYnRKUlV1emlIdzBaY1ROTXpxNzNYd2xIWXliMEJkcTN2LWNKQkpwdUVaeExoRzE1T3VZZUFWUjd6X2tUSU82ZDRHelNvbkNieFpuQWM1YWxEV0xReHJpcGVrTzdMVTJDQlRyS3I3aFltbzZDSl9IYmhlaWVLNzdVR1FBTjFjdDAtaG5wRmpodU9nNU4xbTFwWkVOUkxrMlZ5eHQtdXlhN041MlBTUkFWaWktTW5XMDZnd25ScFlxbVFDcWZhdWhmUmdtYl9TWlNkc1Q2YQ?oc=5",
+   "norm": "kyiv hit by missiles after 48 hour christmas ceasefire ends mayor says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical conflicts in key regions can cause volatility in global oil and energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "India Today"
+   ],
+   "title": "Kyiv hit by missiles after 48-hour Christmas ceasefire ends, mayor says - India Today",
+   "topic": "Ukraine missile strikes",
+   "ts": "2026-12-26T01:18:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-25",
+ "last_brief": "2026-12-26",
  "last_digest": "2026-12-25T15:01:44.318496+00:00",
  "last_risk_check": "2026-12-26T01:31:13.138726+00:00",
  "last_wrap": "2026-12-25",
@@ -11338,17 +11338,13 @@
   {
    "score": 48,
    "ts": "2026-12-26T01:31:13.138726+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-26T02:01:19.834222+00:00"
   }
  ],
  "seen": [
-  "2e16379e592c3e57",
-  "084d9d24c3731824",
-  "f856a8a81b736451",
-  "b114ba56df10db94",
-  "7a913580edd26abf",
-  "a13c3d880ff69b2d",
-  "3f6345e41019778e",
-  "ebebbb20b6bc0c22",
   "485ba120e20cfa77",
   "017c375513fdee2b",
   "8c3e695ec4eb4700",
@@ -15340,6 +15336,14 @@
   "dc5ab6726bcc77f8",
   "835004fba75d6ed2",
   "59955aa214813707",
-  "8e8f8d2138958ab2"
+  "8e8f8d2138958ab2",
+  "c7f7cbd79dc8b9df",
+  "2456180a2b6848ac",
+  "6d4d20da8507e6b7",
+  "9fabd22c39fa1f97",
+  "dce9a43b837082d9",
+  "3bfd81a1f1b919a5",
+  "5d5b436d2e69b673",
+  "1f6ae879515d89f6"
  ]
 }
