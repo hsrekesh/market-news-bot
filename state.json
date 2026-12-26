@@ -9,36 +9,19 @@
    "ts": "2026-12-26T16:15:53.482583+00:00",
    "verdict": "negative",
    "why": "Financial markets closely track US interest rate expectations because they influence global money movement and currency values."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRhcldpeUFobEVkTFJ1UEsxa0V4a2YxM3k4emdNOU9zTjZObnFBNUw0T3JIWFU3NGNrdmZqRlhEdFZ2Q2VhTEo4SVczWWk0d1FfMlR0TFpvTG9HLW9ENDFiZnZ3Q203MkVGVkFTY1g2bWFzUFRaRTdndTZDcGljRjFta3JYU0lC?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "Indian stock markets dropped 1.74 percent because foreign investors pulled out huge amounts of money.",
+   "ts": "2026-12-26T17:01:23.837493+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sudden heavy pullout of money by large foreign investors causes stock prices to drop rapidly, affecting overall market wealth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7ab41921cf89dc73",
-   "impact": 4,
-   "line": "Crude oil futures fell due to weak demand.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDhwNU00c3hyYV9EUEtFUFlBcG5NdElleXNiZzFqb1lvZWdGMWkzTUhWbi14clJoX1BGLWJOcUJUVElyb0R5UklISVFiUi1DemFXNkhSNWRQNjAxSEJKTmMxbkpJNU9XVy1uZ1lrcnV1OWpvdHJjalhmSW9UUUtKNTdRWnltRzBPOTh4cHVnak5XMVFQY29z0gGcAUFVX3lxTE5PYkJ5UFIxTVV0M2ttZTNjOXRDZER2b01icTFBS28xY0tPNVRic3Vmak1zTzBxc3BNN0x0UzVaaUxoTThid0VYczhxLUw0X0hIYXVHczF5dVliQ0FUcERZdEVnMzZVN2dKTHJrY3VzalczSTdSUkpldk5ZbnFBbnJtWmxEX3llZTloelR2RUw0QXVvS2wxcWdwNDNsMg?oc=5",
-   "norm": "crude oil futures fall amid muted demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the revenues of oil-producing and refining companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff Money",
-    "Rediff MoneyWiz"
-   ],
-   "title": "Crude Oil Futures Fall Amid Muted Demand - Rediff Money",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T06:02:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9757,7 +9740,8 @@
     "Madison Courier",
     "AOL.com",
     "The Cumberland Times-News",
-    "Richmond Register"
+    "Richmond Register",
+    "The Washington Post"
    ],
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Seattle Times",
    "topic": "Federal Reserve minutes",
@@ -10236,6 +10220,26 @@
    "ts": "2026-12-26T12:15:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "34244f8608065a46",
+   "impact": 7,
+   "line": "Indian stock markets dropped 1.74 percent because foreign investors pulled out huge amounts of money.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRhcldpeUFobEVkTFJ1UEsxa0V4a2YxM3k4emdNOU9zTjZObnFBNUw0T3JIWFU3NGNrdmZqRlhEdFZ2Q2VhTEo4SVczWWk0d1FfMlR0TFpvTG9HLW9ENDFiZnZ3Q203MkVGVkFTY1g2bWFzUFRaRTdndTZDcGljRjFta3JYU0lC?oc=5",
+   "norm": "indian equity markets fall 1 74 as fiis sell 13 805 crore",
+   "official": false,
+   "sectors": [],
+   "sentiment": -4,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "Indian Equity Markets Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
+   "topic": "foreign investor selling",
+   "ts": "2026-12-26T14:00:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10248,6 +10252,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "07cb41983cf9323f": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
@@ -10270,7 +10275,7 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a3ed4e700722f268": 1,
+  "a3ed4e700722f268": 2,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11286,18 +11291,6 @@
   }
  ],
  "seen": [
-  "72d425495ea813e3",
-  "6a1efca2c39b4e7a",
-  "6ad4dfb46a10b5de",
-  "e959b5bfd0c03b58",
-  "790b87d12aac6ca8",
-  "c481032a7b61cde0",
-  "a4b8b5fd59c6bb92",
-  "1062d8e8a6145660",
-  "fc0205cc9eb783b2",
-  "78b9d5cb0e61b4a1",
-  "f4c6228ebf65ee7d",
-  "8d79ef8a912dd923",
   "93bff92aa2d8513d",
   "4421214c4cb51556",
   "a41b819a175edb9b",
@@ -15285,6 +15278,18 @@
   "f4bbaa43a2a66389",
   "1d72b6879279b8ab",
   "68473c9fb37d544e",
-  "1f3223ce1db6b4b5"
+  "1f3223ce1db6b4b5",
+  "510083d4f340f830",
+  "5816053341de6a72",
+  "aeace3c01e12b697",
+  "4b984be32c09ff1d",
+  "d95408f2801182f6",
+  "f8994cac675d8f3b",
+  "9945b22e5f139d6d",
+  "07f418b1ae925de0",
+  "ee52239aa478cd24",
+  "2da9d784e663eebd",
+  "87e94aa5d2f1a89f",
+  "34244f8608065a46"
  ]
 }
