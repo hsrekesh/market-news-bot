@@ -10233,7 +10233,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T14:45:53.719341+00:00",
@@ -11279,8 +11284,6 @@
   }
  ],
  "seen": [
-  "1d9893e80868a6c0",
-  "8f6f3436bca7e08c",
   "c11bd906f72e660d",
   "3fb66676a56fb968",
   "d50abe12515189cf",
@@ -15278,6 +15281,8 @@
   "b717384f1b0ce5b0",
   "e7eae3e67a0460e5",
   "0914a80de0961dc7",
-  "c55ad56fb6dd5d5f"
+  "c55ad56fb6dd5d5f",
+  "4e31217697dbdf1e",
+  "6bd27ea905c57c0b"
  ]
 }
