@@ -24,26 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "e27b9683438bd552",
-   "impact": 4,
-   "line": "Countries in the Asean free trade group have proposed tariff rates to India.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWC03Y05FcGhIdmVxM254X2NGVDhyNTdscUdialRvSjd1YU1FTDY0SUhsUENWeU1oQU9idWo5bkVBZW9qaU1WUElYY1g2YVRJVVE0VU5PRnhTWTM5cTZEUF9meVZvWkNZUkx1SDB3Tkx2UEdjUkhqV3lDV2RySEdHOEFLbGI3SkxiOGRPSlZGXzFpa3RCT2RZRzRnS3pob2030gGuAUFVX3lxTE53TGtYTmt6LWw4Q1ZsLU5EVTdYdUpsRzZ5clF2bjZLR0hiVnRqbFh5R09veFRzQlFSRldrR085Z0NTX0pPQWtKUGxSM3RFSEh6TVdaamdQZndXX2IyeWNXOVZQRlo3WW51aXpsc3BWMzNnNFl1N2VqZ2VTcDRQQjlUbU5qZUVCeDllbFlSNmFfVkFfcWlYMzA0ZlEza2UtQWJUNjdwMFBhLXlURVJjZw?oc=5",
-   "norm": "asean fta members pitch tariff rates to india",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The New Indian Express"
-   ],
-   "title": "Asean FTA members pitch tariff rates to India - The New Indian Express",
-   "topic": "Asean FTA tariffs",
-   "ts": "2026-12-23T04:29:03+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "67f59d7db356d886",
    "impact": 3,
@@ -10224,6 +10204,32 @@
    "ts": "2026-12-26T20:05:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "c26109f9fbaa0ef9",
+   "impact": 3,
+   "line": "Zelenskyy warns of potential massive Russian strikes ahead of the new year.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc0puOWtPeVRQTkFOcW5vNG1sSGdRRGhfejZOVDBtQ2JvSDJMMUlyaTdfODdqZUZaalVjUDVONkZxYXdoeE9SUTZ4LW5qUERqV2tBblZWRFR6V3RkRDY3YlYxbVFnNTBsREFlRmlfZzVjMXBaZlpHdkFsSHFRLWZoVzRhOHowWXM1Q1BXYmJma2lCd0x4MXNTUlY4RG16ckY5VFhkZEtQT01FNTlYRUVuWTR1NE1tVXM1THcycFo0N2JWaEdiTnltb2JENnhnbnRIbWg3dllETzNLTmE0WWRxaEtscW56Y0FzMzZvYm1BdnR3VjFmdXMzYlgyVmc4bFRyVFHSAesBQVVfeXFMT3FCTmJsRUpNRFF2RDg2OU13cEh1ZS1pSkxESmJJc2lROVRkSnhvMExfQjhjbzlNUmVKeGhiZFFac19uRm4wY3ZCaWNfNWpDeGdrSDVlN1pkRFJMMTFSSEN1U2NibGZBWDdFVU9HSlhGVFVTaVRSOEJzQ3dCZ1VCLWlqcV9qeHUtVW9SQWVjY1lJc2Rqc3l1cjJjdzM1U0dlV1JycGhjSFVPQWtYVGgxdVlwZDhVTmNvSDUtVnIzS1R5TzhxdHo2VVZGckk1SWxXWlBvVnBvR2NTSkl1UUJPUlpEa3BBN0JEMHFoSQ?oc=5",
+   "norm": "zelenskyy accuses russia of using ceasefire to inflict pain warns of possible massive strikes ahead of new year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Wartime tensions can cause volatility in global oil and energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Zelenskyy accuses Russia of using ceasefire to inflict pain, warns of possible massive strikes ahead of new year - The Tribune",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-26T20:52:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11273,11 +11279,6 @@
   }
  ],
  "seen": [
-  "126dc0ed832ea65f",
-  "ca2b709a1c27d4e7",
-  "2c86c407aacb9c0d",
-  "e631c34996770436",
-  "5966b54c0340b39c",
   "94a0424564afbbb4",
   "e62bb2c99abfc625",
   "67f3631a288bc478",
@@ -15272,6 +15273,11 @@
   "550fe1fd840cb928",
   "acb2b5f52e0f9ac0",
   "e6dc9f3dd5aa69ec",
-  "a96ce3ca00d6f46b"
+  "a96ce3ca00d6f46b",
+  "b64961b667138579",
+  "8e096aa62ed994bf",
+  "9ee0668622229b79",
+  "f31d70a4ae3c068b",
+  "c26109f9fbaa0ef9"
  ]
 }
