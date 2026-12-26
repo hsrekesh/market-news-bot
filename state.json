@@ -10228,7 +10228,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T14:45:53.719341+00:00",
@@ -11274,9 +11279,6 @@
   }
  ],
  "seen": [
-  "1c010f509aabf7f8",
-  "3df2e541073e29fb",
-  "4d08be4ddab99079",
   "2ae8c8c6dff4f5b8",
   "2e50c71b176362e9",
   "a68fb3c8e30b889d",
@@ -15273,6 +15275,9 @@
   "9d81323f8e0388ab",
   "638821ce82d76ccf",
   "47b383638deb9f7d",
-  "125a21b7da1be6f2"
+  "125a21b7da1be6f2",
+  "6e197655efaaae91",
+  "2ce544cbb4209b23",
+  "020aa748d86feaa7"
  ]
 }
