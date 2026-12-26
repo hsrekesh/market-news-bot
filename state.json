@@ -74,58 +74,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "43275ba314703544",
-   "impact": 5,
-   "line": "Indian stock indices Sensex and Nifty fell for the third day in a row.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0JMeVE5LXZiR0RlM2VUazlVMmJ6ZkItMUhXdDVzbnZJNzRNdDlqcDNiZUVnazFBbVdaZmxZa281STdGUmpybWktWWNxQXBCNDEzSHp0dnFUNVpMVEdGMExEQ1MyV0hkM1JNMllfZGRVZEozRUNSMlZYSnVPQW8weXVyNU5ta29DV2xiR1doTmlSZVN1Q19tWElVVjBMR3V5RkFsVXlPS2l1WHUxRUtVVw?oc=5",
-   "norm": "sensex nifty fall for third straight session as crude oil prices and us yields weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil price pressures impact market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Telangana Today"
-   ],
-   "title": "Sensex, Nifty fall for third straight session as crude oil prices and US yields weigh - Telangana Today",
-   "topic": "Indian stock market",
-   "ts": "2026-12-23T05:18:53+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0bd2a6f27ee6473e",
-   "impact": 6,
-   "line": "Indian stock markets Sensex and Nifty fell due to rising crude oil prices and foreign investors pulling money out.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOGs0aG12N1V4cE5xTEhnelBnXzhpeGR4Z2lEYUZxejBySlZjVk1XTWtGLVBPeDZaX09neC1QbTN4SWZyMG55MWlmdFFTNDQ0MjdpdWFCVXdFOGxNbFBJRXFVdk9zb1lneTRoUG5neks2ak9ibmxhWFNUbkV0czVVWmZ4RmdVYWRUSjR5b2RsQU82LXZwSFZ2Sy1QMXVCTExqZDhWRjN6Ni1tZ254NktyZ1BldzVObVNpV0E1dmpMeU1hbHRCdWZ5ZHcyVklVU3FhM3N3VNIB1wFBVV95cUxNdFZjQncybGdfMHBMZ2FWOGNfSlhUWnMwVFFLSGNsX0xzdmZ5VkVZODlxX1VtWEN6VmJHcHlNWmFMR3lNZmhkQTlrYXdMQlN5c2xSZHlYNVBUalZkRTBvUXM1UlV2ZU1OeVdLcGJOOXRmZC1XVGtkaW1kVy1TaTNrR1JNeHdZZVhFbWFISTVaTVRzQU1aU2VYREQtc3lfcExKMk9lQTlEY3F5T2dPanVmbWlJNU5fZVdjWi1zUGpFWVhfQmthRVdMVTB5S0FpUEtSaDFiZDJ2cw?oc=5",
-   "norm": "stock markets today sensex nifty slip on high crude and fii outflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High crude oil prices negatively impact energy dynamics and market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "Stock Markets Today: Sensex, Nifty slip on high crude and FII outflows - Rediff.com",
-   "topic": "Stock Market Slump",
-   "ts": "2026-12-23T05:07:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "7b6250a4da13d15c",
    "impact": 6,
@@ -10120,7 +10068,8 @@
     "AP News",
     "The Boston Globe",
     "Toronto Star",
-    "Madison Courier"
+    "Madison Courier",
+    "AOL.com"
    ],
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Seattle Times",
    "topic": "Federal Reserve minutes",
@@ -10270,7 +10219,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Hindusthan Samachar English"
+    "Hindusthan Samachar English",
+    "www.thehawk.in"
    ],
    "title": "Weekly Currency Review: Rupee Faces Sustained Pressure from Rising Crude Oil Prices and Foreign Fund Outflows - Hindusthan Samachar English",
    "topic": "Rupee pressure",
@@ -10303,6 +10253,58 @@
    "ts": "2026-12-26T09:24:08+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f5ef0a4b6cf6515c",
+   "impact": 4,
+   "line": "Crude oil prices rose due to world tensions, while gold and silver bounced back from lower levels.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVlRmdWRuMVVVZDduU24xOTR0NDRMUW9jYVcyLVJ2X0dOX0Q5RlBGZTdSbGpWd2JUOXFIYUFKb0N1dW11ZFJDOTNnZDNITVRiUGpKUTVsUWN4bkxqWkdQZUgtNV90Q2tBTzlJeUlQSi1FcndydUtmaWQxZ0lZRUFXX1VkQlNQU2VGcHlndnU2NE9ORjQ4WEdFMGVrZ0V1SUVkbGVnWS1yZ25lTDhQeUgyQXNkVUd6ODV2ZmxxajQwVGtjVUk1aEZHY3M0NXloOHNVSGx3Y1pqVVFhUDJFT2hLclRYRUtvYnlDZ3p6ZHBnc0ZhRDhZZzJKX3N6YWM?oc=5",
+   "norm": "weekly commodity review crude oil gains on geopolitical tensions gold and silver stage strong recovery from lows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil gains benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Hawk"
+   ],
+   "title": "Weekly Commodity Review: Crude Oil Gains on Geopolitical Tensions, Gold and Silver Stage Strong Recovery from Lows - The Hawk",
+   "topic": "Commodity market review",
+   "ts": "2026-12-26T11:01:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b3e5fc35d6b2810c",
+   "impact": 3,
+   "line": "OPEC released its December 2026 Monthly Oil Market Report.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBydEV4Ml9fRlh0WXBhUmFqV2NwcS12bzJ2SHUtZG8wX2FLNVBMdlZfcnkyaFEydFp4UW1hZzBfbHZOYnFIdmVVajY3SlVYaEkyYzJQT202M3Z6RHl6d2UyQ1dYME1hTmkzRnRfWURkRkR2LWVFU2QwXzNLVQ?oc=5",
+   "norm": "opec monthly oil market report december 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "OPEC reports provide updates on global oil production and demand.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Peak Oil Barrel"
+   ],
+   "title": "OPEC Monthly Oil Market Report, December 2026 - Peak Oil Barrel",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T10:14:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11337,15 +11339,6 @@
   }
  ],
  "seen": [
-  "227c4597e05b6cfa",
-  "672663161148430d",
-  "9ed5afdd078433c0",
-  "a811e404584d3668",
-  "31040ef0eb427c0c",
-  "df9aa636ff76c416",
-  "180dd03e22fb3b92",
-  "dbea21294f0dc9ae",
-  "93bb8bfcb35db15b",
   "49e654822f8b5ba7",
   "18c7133ff56e88b6",
   "2702818a393aa811",
@@ -15336,6 +15329,15 @@
   "9eda1c030affb3e5",
   "00ebaed92175c5ad",
   "0587533055fa0d72",
-  "45ff8111e4f9a562"
+  "45ff8111e4f9a562",
+  "d13a05eeadf6d2db",
+  "e16de48330a409aa",
+  "e589ef2f61cb9ac6",
+  "9ba68d5014e4fec0",
+  "e0c2984a5bff2882",
+  "f5ef0a4b6cf6515c",
+  "b3e5fc35d6b2810c",
+  "aa8b2627d4f44a93",
+  "e0feac522ace1585"
  ]
 }
