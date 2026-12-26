@@ -1,38 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "currency",
-   "id": "95058539d532c924",
-   "impact": 8,
-   "line": "The Indian Rupee has slid towards 93 per US dollar due to rising oil prices and foreign investors pulling money out.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGxaanEzUDNEeHRqdUNlc3ZIUWdKR3lndWFJRmZrQ2pFZUlqM1hFTWlOZVVTWEZuOUZUOTdtdzMyeVJSQTZ4dWhWYXpZMFhYa0NiUzJIdjdXWWx5ZmNhYWptRXhEZHRnMzZjWDJpRUl6NGNaME53Wkc0WFgyZk1WVXlEZV9GVmFZczRBeDJ6OA?oc=5",
-   "norm": "rupee slides towards 93 per dollar as oil prices and foreign investor outflows intensify pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel and raw materials can impact consumer demand and margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Hindusthan Samachar English",
-    "www.thehawk.in"
-   ],
-   "title": "Rupee Slides Towards 93 per Dollar as Oil Prices and Foreign Investor Outflows Intensify Pressure - Hindusthan Samachar English",
-   "topic": "Rupee depreciation pressure",
-   "ts": "2026-12-23T05:48:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Multibagg AI)",
+   "title": "Indian stock markets fell sharply by 1.74 percent as foreign investors sold shares worth Rs 13,805 crore.",
+   "ts": "2026-12-26T13:45:56.861971+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by foreign investors removes money from the stock system, pulling share prices down rapidly."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "global_macro",
@@ -10224,6 +10203,32 @@
    "ts": "2026-12-26T11:04:21+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d55b618ca043e994",
+   "impact": 7,
+   "line": "Indian stock markets fell sharply by 1.74 percent as foreign investors sold shares worth Rs 13,805 crore.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
+   "norm": "nifty 50 and bse sensex fall 1 74 as fiis sell 13 805 crore",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Broad market sell-off driven by foreign institutional outflows.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Multibagg AI"
+   ],
+   "title": "Nifty 50 and BSE Sensex Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
+   "topic": "Foreign investor selling",
+   "ts": "2026-12-26T13:00:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11265,14 +11270,6 @@
   }
  ],
  "seen": [
-  "5f702adb8d060670",
-  "054b8821d8bac454",
-  "f7e9f04d7cd424c7",
-  "5b4f651a290f6819",
-  "c9c3db317a6a9c7c",
-  "c04e1103a4fcd722",
-  "be05ffd98173dfc3",
-  "0cb3b0f03bcf720c",
   "915cb7f109c4bab8",
   "3dc3e18806920428",
   "8cbe5fbdc1775709",
@@ -15264,6 +15261,14 @@
   "173f5d725221fbef",
   "ee1cab41910dba22",
   "86079cb71eea3f99",
-  "1f60dc1325a01fbc"
+  "1f60dc1325a01fbc",
+  "36fbd24c78a4a3c1",
+  "3d16a4d673764f1a",
+  "88b4f764adc9ec3e",
+  "98ff4ff4cf8561f5",
+  "770cf4a5595d2d64",
+  "d55b618ca043e994",
+  "22fd1a87d585a874",
+  "a847742c09c059d0"
  ]
 }
