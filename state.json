@@ -54,32 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "6fd0cc0e68260c04",
-   "impact": 5,
-   "line": "Crude oil prices are holding onto their strong market gains.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbml6RzU0SFBoclBSelBSajJaV0Zub2NSWXdTRlA4d3RGZ3VVVWR0dGpLV2d1bXFoaXVsNHVleHB6QlpVQ2lzX2ExNHBmWnVWN2pDUnVjem5jRUw4cS1icmFFTmtWazNGMTMydmFIVUsyN1U0VHAzZHJvZU4tbzdCZlVXVzdHdWxhWGZkRThKQ1F0ZHpWNVFEN3BtaVIwM0FEVWw1MGdVWUlZRzR5YUstT2NGTkFRdTN3LVE2VExGVjBiRXRyandIaUZsYjd5QQ?oc=5",
-   "norm": "crude oil maintains its strong gains analysis 23 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Maintains Its Strong Gains – Analysis –23-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T02:39:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "3f973daf2cf088cd",
    "impact": 6,
@@ -10276,6 +10250,32 @@
    "ts": "2026-12-26T04:51:08+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "29f03c43082387b3",
+   "impact": 3,
+   "line": "Russia launched a missile attack on Kyiv after a Christmas ceasefire ended.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTU4SEpBNTRZMlhkT01nR1RIMUlqMDJJaW4xb2xSUXRCUzFzRkdWUUpUaDExMGdYT1FTR0tUZ01SS3NSNlA5bHNacndtYjhpRlc2a0VFMDBIT1J1YXQ0UFZ0YVcxd1dpbnl2bmRWR2w4cFdlaVdhSTBpNDZzWTZpU3pxWlN4QWtPR2lxRXNiQmFyay1wRWdCejFWd1ZzM20zM3JVSw?oc=5",
+   "norm": "russia launches missile attack on kyiv after christmas ceasefire ends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions in key regions can create volatility in global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Deshsanchar"
+   ],
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire ends - Deshsanchar",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-26T01:55:57+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10283,7 +10283,7 @@
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T02:31:09.761760+00:00",
- "last_risk_check": "2026-12-26T04:01:26.271630+00:00",
+ "last_risk_check": "2026-12-26T05:15:49.296989+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10316,6 +10316,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "d6196fcbd8f5df9a": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11282,22 +11283,13 @@
   {
    "score": 47,
    "ts": "2026-12-26T04:01:26.271630+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-26T05:15:49.296989+00:00"
   }
  ],
  "seen": [
-  "f6683634def839ee",
-  "f7eed31cdc7130a4",
-  "819f8017ad284e2c",
-  "b41247b9bfc7142d",
-  "70ff7b7050d02acc",
-  "810cfa657484129d",
-  "5ff309e540a1c656",
-  "41e27e39685729aa",
-  "5e9691a792acfe7c",
-  "5323b63ed30444dd",
-  "1544093fa5c99847",
-  "89ce7a4e83ef0589",
-  "4d99bca72255f783",
   "36a6dadbfd479b35",
   "308d8cd50517b2d9",
   "68dbd08f21858fc7",
@@ -15284,6 +15276,19 @@
   "403249e2c6a7c9a6",
   "800ad76abe0a0383",
   "8d998878699e1956",
-  "d187f3d5f608e969"
+  "d187f3d5f608e969",
+  "7bdfbf094d69fc77",
+  "5c6155df0eb8f71f",
+  "29995fcfec8aba09",
+  "9fe6ba5c26e738e3",
+  "cad5c5d8c4776cef",
+  "32ab54663b6873db",
+  "d45d0bbc5e046822",
+  "c6fe9b95718dfead",
+  "324835c941feef7e",
+  "cf1812b8fe97a737",
+  "83b1f50c14123aad",
+  "4541f633db0d1228",
+  "29f03c43082387b3"
  ]
 }
