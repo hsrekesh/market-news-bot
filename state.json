@@ -3,58 +3,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "0b399b450121984b",
-   "impact": 3,
-   "line": "The Reserve Bank of India announced an underwriting auction to sell government bonds worth ₹33,000 crore.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-   "norm": "underwriting auction for sale of government securities for 33 000 crore on december 24 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks act as primary dealers and absorb government debt during auctions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-   "topic": "Government Securities Auction",
-   "ts": "2026-12-23T05:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "c46ce212250938c3",
-   "impact": 5,
-   "line": "The Indian Rupee fell because crude oil prices and bond yields went up.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnpvN002MmxqWnpNZmg3N01ILVdVOXFTUlpmM1pnNDZub245ZThVVEVydzhCZzdjNGdzTVU2VFJHaHRCZUhvRUEwVkR4WkRLclNjeTNteVdlblFReGZhVlU0a0ttaWF6R0tEZGM0U1Q4ZzZQMWtGQ2dzczlZX3F1dWd6dkZpekMtUGVJWk9tZXZQenJKSkY3ZXBQVVV4aHJzN29lV2d4WUJ1X0FKMzNjUElNTk5QdmNKRUlRSEV4V0cxYkU2N1hmYnJn?oc=5",
-   "norm": "indian rupee falls further as oil prices and bond yields climb",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are climbing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.tmgm.com"
-   ],
-   "title": "Indian Rupee falls further as oil prices and bond yields climb - www.tmgm.com",
-   "topic": "Rupee and oil",
-   "ts": "2026-12-23T05:47:48+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "95058539d532c924",
    "impact": 8,
@@ -10229,6 +10177,52 @@
    "ts": "2026-12-26T11:30:22+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3ffe8e4a368d5be0",
+   "impact": 4,
+   "line": "Gold and silver prices dropped for the third week in a row.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
+   "norm": "gold and silver rate today gold and silver prices fall for third straight week as fed rate hike fears grow",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Precious metal prices fell globally due to US rate hike fears.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "theopenpress.in"
+   ],
+   "title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow - theopenpress.in",
+   "topic": "Gold and silver prices",
+   "ts": "2026-12-26T12:46:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "cf9524d69e214e66",
+   "impact": 3,
+   "line": "The stock market is looking ahead to foreign and local investor activity, key index levels, and global updates next week.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeS11Wm12S1NNUTBlNmRfVXJSS2k0b09QUk5TM1hSWHBvSTd0LUtxODZsdDZUQWNIQ0JhSDlNejZfeWpwRkkxVzZsUERDYXlmYUVNbldtaTlINTBtWVByamFveTJfWWZua3lLYXg5YWVrRUVQNndpanFCVEE5WG8wd0wtc3NHdm55WWZWWnBPVi1BSElTR0JHV0wtdzNBaXhkMDB5dDNzZnh0cWdlNjB1dEYyS2dIQ1RpTjNSbDV4YURnY291azZWOHg1SlktcUcyTzJCeUdwdVczUdIB3wFBVV95cUxQc0FpazVtZ1FfZFZkSlhhcWRCZkszR0dfdlJRbnEyeDgzZUF3WnpJSU9xU2N0WDBMS1NnZTFnSHpibURBdzByRURFcXZTQUZLdDBfbU9IZEVteUdXcDVHNW5pelhlMkt6SUtBSEFwdUViNk1HRkJldDM0bWIyWFpkMUY2RjNrdFBtVVdfdnJrcFNLdlVsZXF1cWdsUUVvaWhUak1kU3RTNDY0dXBWb0xuSjFkb05ubkwtR18zUUNNQ21zeFlMTDhnb3pqRWh4ZTVBZmlHQ1gtOGRDMkh1MW1Z?oc=5",
+   "norm": "stock market triggers for next week fii dii activity nifty levels and global cues to watch",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Stock market triggers for next week: FII, DII activity, Nifty levels and global cues to watch - ET Now",
+   "topic": "weekly market triggers",
+   "ts": "2026-12-26T11:04:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10236,7 +10230,7 @@
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T11:45:50.147686+00:00",
- "last_risk_check": "2026-12-26T12:01:28.178671+00:00",
+ "last_risk_check": "2026-12-26T13:01:36.391589+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11263,14 +11257,13 @@
   {
    "score": 48,
    "ts": "2026-12-26T12:01:28.178671+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-26T13:01:36.391589+00:00"
   }
  ],
  "seen": [
-  "9bd5cedde4ec6ff5",
-  "9115f7f6fae95c22",
-  "26dae5fb6dfac459",
-  "036d846642e4f464",
-  "bd0831bf61a8b859",
   "435c6b886ce6abae",
   "5347a9bdd14e0775",
   "b9d5d0ed422cf40a",
@@ -15265,6 +15258,11 @@
   "1dc17d4c293d9c15",
   "fa4332e892fd63fd",
   "5b4cae6945ab310c",
-  "98488e967c880059"
+  "98488e967c880059",
+  "5a2bbd96e02b003d",
+  "fd2f110839d94b15",
+  "3ffe8e4a368d5be0",
+  "cf9524d69e214e66",
+  "71a4cbec733f4df1"
  ]
 }
