@@ -15,32 +15,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "80e0734af0d3e30d",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty opened lower as foreign investors continued selling.",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2Z6Z2NJWXNTZ3pRSGtPcDZfZkUwenhwUXNHQXo3MTl6VXZEMjVlcEVXOWlYSmpSejc4T1pXb3JCVEpMMkpqRUpha2xrSFdBS2pOMHZ1LTBJaDRVU2RSaXJ6VkcwU04yeGpnMHhZWTF5LXNsU0ZJRDliY2dWU0Jvd0p4TVRYTEh4OUN4aW1QN3Q2cHN3Rk9hVEVzWHloV0xfRG1DSElfSy1TMDZlX3RMTUtvTkt5WWdSNHNLU211QUJBdXl3S1puMXJ2SzV4d05YYS1KVGNKV1hCT1VVbVFKbzUzWkhKYWtYeHExSHBCMERKVUx1U3VV0gH8AUFVX3lxTE54RFY4REVzdmNqTS01emZmYTZEaGJwYko5R3dkc2tlSmNybTBCUmRpSTR4VzZMWHJrTHdIQ1duN2Vsd2t5emd6STZMaF9fcDlnbUV0bldhZFpfclpwT1FmVkhYUExoN0FUU1d2eDlMclI5VjctT1JqUHdfblEyVDlralc5RnNpTktPWW1fVFd3cEpwYU9iS3VRWkxjZnAzYTc4di1fRWJkZmcyVW05bkpnOVAwUXNxWXk3eGZHUVJTbDduNk5wOEhaUmdEcEVGaEJsU0lQa05vSUdxekdPZkxPMFUyaFRDLXJ0UWlyb2dVYnhiRE9LbWQ1SFZMQg?oc=5",
-   "norm": "23 december 2026 stock market updates sensex nifty open in the red as fiis remain sellers for second day",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market decline due to foreign selling",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "India TV News"
-   ],
-   "title": "23 December, 2026 Stock Market Updates: Sensex, Nifty open in the red as FIIs remain sellers for second day - India TV News",
-   "topic": "Stock market opening",
-   "ts": "2026-12-23T03:51:26+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "ce47460ced26b28d",
    "impact": 5,
    "line": "The stock market regulator SEBI has changed rules for small company share sales and removed certain foreign investor disclosures.",
@@ -10201,7 +10175,8 @@
    "sentiment": -4,
    "sources": [
     "www.thehawk.in",
-    "SME Times"
+    "SME Times",
+    "Ommcom News"
    ],
    "title": "Nifty, Sensex post sharpest weekly loss in two months after FII selling resumes - www.thehawk.in",
    "topic": "foreign investor selling",
@@ -10228,6 +10203,27 @@
    "ts": "2026-12-26T08:44:28+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "43d5927d1e369d13",
+   "impact": 3,
+   "line": "The US central bank released meeting notes about its inflation fight.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlVMcnk3d1Vlb1RoMUI1WkE3dkxiUWR1UFNUTWVhWDVhcjNRd1ZROTJSa3c5M3U2b1R1Q3lQOTdVZUQyWkNPTlhaVUNheFc4TlQxRmtqMzZfOEY0ZWFuU0otTXBFa1VGeURBbjVGNG02TXY1MnN1ZzVPNWdLWFE2VjVrOVBKdENWQVRyZTgzUS0yYUEzdXQyR0NvLXFPbE1ZUlkxSUNlM1BzVXdWMzE5YjRMdTZGZndyM1ozQ1RxSUE4aXg4VTFEbFZGMHRaU0NK?oc=5",
+   "norm": "federal reserve minutes dominate a holiday shortened week providing insight into inflation fight",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "The Seattle Times",
+    "WTOP News"
+   ],
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Seattle Times",
+   "topic": "Federal Reserve minutes",
+   "ts": "2026-12-26T09:01:03+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11253,12 +11249,6 @@
   }
  ],
  "seen": [
-  "e9c3e2682c692c7d",
-  "2b54879db3d539c7",
-  "fe46fe142d67639b",
-  "cc314e6d13e07e5d",
-  "bd00037b24ce20d7",
-  "97ef56ce32a6203b",
   "d4ff4c7dd631b0a7",
   "b00556d8427c6537",
   "5d877d850b07de76",
@@ -15252,6 +15242,12 @@
   "153bd56390c6bb9e",
   "71ff94316cb50904",
   "9f05e3749f1565fa",
-  "a4bf2aa49f834f06"
+  "a4bf2aa49f834f06",
+  "224a6a806a2abaad",
+  "b92d418754910f96",
+  "1fa26b9a933078b3",
+  "0ca216ebcebe8a04",
+  "43d5927d1e369d13",
+  "091b33a0b04f894a"
  ]
 }
