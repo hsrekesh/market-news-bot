@@ -39,35 +39,19 @@
    "ts": "2026-12-26T08:30:26.512199+00:00",
    "verdict": "positive",
    "why": "Markets care because lower trade taxes can increase business profits and boost total trade between two major global economies."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDVSQ0M3dDQtOUs3Y0QtTHVHbzBtVjlCMjBIRU1URi1UX0tTZWk4VVM2cWZjbkpzUjQ2TDh3UFdDV2hDNFFLQU51YVVKanRPdWd5ei11c2gxSGVvdFlPMkJtaTc1REowcE4xZzFnd0FvcUhZbjU1dnhEaXhSOE1IckNoelYxNmI0MVpJVU94VjUxcElYSE8tRDFjTEVTMGV3MzdGbk5zeWtNYWJaMUhkbzM3aw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Indian stock markets rose for the third straight day, with the Sensex crossing 81,900.",
+   "ts": "2026-12-26T08:31:14.750178+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a rise driven by foreign investments and cheaper oil shows strong confidence in the country's economic health."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "462c8d3cfd6c2751",
-   "impact": 5,
-   "line": "Indian stock markets fell due to rising crude oil prices and foreign investors pulling money out.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmhVaTJEU2U0U0M2VUh5bXFNd3JWRWVDZ2VMN1F1WklJRmh4c2J1WDd5dGxJaGVvN2I1YWZwTkZMdi0wdlh3bXNFbHVIVkpkbEZnNU5BTDVmbTc0Y2tlLWhoSlRjZFEwRHRHZWhBUVZ3NFVpa1Z5czFNaU0ybnNBQlcyNFhpT1dfUm40TDlTRF9XeUI4ZGU5bkZIVW9ZWW9IZDFRaNIBqgFBVV95cUxPN2FaSDhIM2FUZUFMU0dlTmVvV2JCNXV2ZTlPbmJpUWFTTFlfUjNqWml0YWQxUW1CQTlTVXFhdlV0NXFRX0Y3NzlQekVuVFM4MUdKNUhhVFFZemtqREtvMFpOanh1aV9CSmVfLXAxczJQN3VJdVR1WmpVZFhIU0xUV1BwbUZzd25vSmRtbjNjWVFIaDJMTmpfdXA0OUN2T2xUR01GY1phTDNHQQ?oc=5",
-   "norm": "stock markets decline crude oil fii outflows weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil pressure weighs on the sector.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Rediff Money"
-   ],
-   "title": "Stock Markets Decline: Crude Oil & FII Outflows Weigh - Rediff Money",
-   "topic": "Stock Market Decline",
-   "ts": "2026-12-23T04:26:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10269,6 +10253,32 @@
    "ts": "2026-12-26T08:12:51+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c7f90f770417424a",
+   "impact": 6,
+   "line": "Indian stock markets rose for the third straight day, with the Sensex crossing 81,900.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDVSQ0M3dDQtOUs3Y0QtTHVHbzBtVjlCMjBIRU1URi1UX0tTZWk4VVM2cWZjbkpzUjQ2TDh3UFdDV2hDNFFLQU51YVVKanRPdWd5ei11c2gxSGVvdFlPMkJtaTc1REowcE4xZzFnd0FvcUhZbjU1dnhEaXhSOE1IckNoelYxNmI0MVpJVU94VjUxcElYSE8tRDFjTEVTMGV3MzdGbk5zeWtNYWJaMUhkbzM3aw?oc=5",
+   "norm": "markets extend gains for 3rd day sensex ends above 81 900 on fii inflows lower crude oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices benefit energy-related sectors.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "DD News"
+   ],
+   "title": "Markets extend gains for 3rd day; Sensex ends above 81,900 on FII inflows, lower crude oil - DD News",
+   "topic": "Stock market gains",
+   "ts": "2026-12-26T04:11:15+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10276,7 +10286,7 @@
  "initialized": true,
  "last_brief": "2026-12-26",
  "last_digest": "2026-12-26T05:45:48.454411+00:00",
- "last_risk_check": "2026-12-26T07:31:08.000061+00:00",
+ "last_risk_check": "2026-12-26T08:31:14.750178+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -11287,14 +11297,13 @@
   {
    "score": 46,
    "ts": "2026-12-26T07:31:08.000061+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-26T08:31:14.750178+00:00"
   }
  ],
  "seen": [
-  "76ec0b9dbd326790",
-  "5bbaba6ef3a4e9d2",
-  "a83f5ddde6564e2a",
-  "7e87aa7071f912bc",
-  "f25bed21cce44bfc",
   "ee577e926e86b0c9",
   "ccd8910922b6764a",
   "f635fea75c258c5e",
@@ -15289,6 +15298,11 @@
   "6709a03a51fc3edf",
   "56b2932b731bfd72",
   "b17022d10a3a7054",
-  "156088211a01443c"
+  "156088211a01443c",
+  "3d43727339bc5385",
+  "bf47e61a455e2478",
+  "e58bc48dfb375a73",
+  "54f76ea6e12f906c",
+  "c7f90f770417424a"
  ]
 }
