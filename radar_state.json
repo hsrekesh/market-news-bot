@@ -29,7 +29,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798344109.253681,
+ "last_results_check": 1798345870.6454597,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -38,7 +38,7 @@
    "weights": {}
   }
  ],
- "last_heartbeat": "2026-12-20",
+ "last_heartbeat": "2026-12-27",
  "regime": {
   "mode": "uptrend",
   "since": "2026-12-14",
@@ -2774,7 +2774,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.39,
-   "nr1": 0.27
+   "nr1": 0.27,
+   "r5": 0.72,
+   "nr5": -1.48
   },
   {
    "sym": "SUNPHARMA.NS",
