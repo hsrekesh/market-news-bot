@@ -19,35 +19,19 @@
    "ts": "2026-12-27T17:45:54.495128+00:00",
    "verdict": "mixed",
    "why": "Investors watch major market indices like the Nifty and trends in new share sales to understand overall market health and sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLVY4Ql9WMTk4c1VYSjVqZ252bG5qdnFkMXcxeVJDZjU5aFFvSG1qQUJ0QWxuNWl2VEQyMVZUYXNldkFSaWRrRllMR1dhOUt5WW4xclF5RXNRZ29BWjA4Y09MNEE5NElUN3RmTEdISTFHWjlKa1hOU1NHNXFhcWxwUG5rdUZrV0YySTBmQUNXNXpncmNEZ29IMDNhU1dQckt0TEp2ZC1MVjlmdjVBaktfbDNvWU1hb3JYVzZXQjU0b0hCVXJwR0s5YVl5ak9uRnBMUVVFZUtQLU1ZbVFibFJwQUUtU0FEeVZDSlVVRmcwQl8xQWZf0gH6AUFVX3lxTE5WemdaLV9lQ2p5WDItQ0lQXzFZbm5aY01ra29xaE5vV1Q1dEtMbTF6bzl3MURKOHcyZm5FcWNzWmFKUmhaYTNGUndTR3pZak5oTkFyYmsyRHlMS2JfY0hlUGpzcnlUMlpBV3Z4U0pjb0Fxb2pvenZhTUlRMzR4QjZROVNSY1NFYVVMNmQ5QjU1THJYT0IwVHhselFBclJXSHRQMUJvVEJVY0otUnRaN3A1cXJUX3dUUFFJcV90VG4wQVpxRzRSNGJ6UllYclVFbEJHSmhRdkVoWVlyMmxXbGdORFBubkJ1UmZmWHE0TEZTYVQ4MDA0cDJwYnc?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Upcoming market events include FOMC minutes, auto sales, foreign investor mood, and contract expiries.",
+   "ts": "2026-12-27T18:01:27.694014+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about these triggers because they dictate the flow of money and overall investor confidence in Indian shares."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f83dd561ad8d0208",
-   "impact": 3,
-   "line": "Gold prices went up because cheaper oil balanced out worry ahead of US inflation numbers.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM1g1YS1td0VtVTljdTBEV3dtVjRtM1FZM3IzZnNJUmtmbndrTG5peFdjV1pDenl6TlUzcWZQVkF0QUIydG9BWlg5dkNGR2hyNC1HVjU2bTgySnRZRG44RzJCb2pHZGZiY25JaHdRM09oT1NSRF83cVo1aDNUS3pOQ1FkY3pmSE04WXdwTDU0Y3lFZzNrMEdUOTVLTkhTdXVXeDRzYWZLelA1SGpwTDNlNVJRM0lZeWg3TGFMZW96QzdJbUp3NzI3UjZtTm1yWDJNVzlNNDFn?oc=5",
-   "norm": "gold rises as softer oil offsets caution before key us inflation data",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Global gold prices rose.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Gold rises as softer oil offsets caution before key US inflation data - TradingView",
-   "topic": "Gold and oil prices",
-   "ts": "2026-12-23T11:09:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -9710,7 +9694,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "NewsBytes"
+    "NewsBytes",
+    "Rediff.com"
    ],
    "title": "FPIs pull over ₹1L crore from Indian equities in 2026 - NewsBytes",
    "topic": "foreign portfolio investment",
@@ -10155,6 +10140,32 @@
    "ts": "2026-12-27T17:27:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b9069f59872cede4",
+   "impact": 5,
+   "line": "Upcoming market events include FOMC minutes, auto sales, foreign investor mood, and contract expiries.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNLVY4Ql9WMTk4c1VYSjVqZ252bG5qdnFkMXcxeVJDZjU5aFFvSG1qQUJ0QWxuNWl2VEQyMVZUYXNldkFSaWRrRllMR1dhOUt5WW4xclF5RXNRZ29BWjA4Y09MNEE5NElUN3RmTEdISTFHWjlKa1hOU1NHNXFhcWxwUG5rdUZrV0YySTBmQUNXNXpncmNEZ29IMDNhU1dQckt0TEp2ZC1MVjlmdjVBaktfbDNvWU1hb3JYVzZXQjU0b0hCVXJwR0s5YVl5ak9uRnBMUVVFZUtQLU1ZbVFibFJwQUUtU0FEeVZDSlVVRmcwQl8xQWZf0gH6AUFVX3lxTE5WemdaLV9lQ2p5WDItQ0lQXzFZbm5aY01ra29xaE5vV1Q1dEtMbTF6bzl3MURKOHcyZm5FcWNzWmFKUmhaYTNGUndTR3pZak5oTkFyYmsyRHlMS2JfY0hlUGpzcnlUMlpBV3Z4U0pjb0Fxb2pvenZhTUlRMzR4QjZROVNSY1NFYVVMNmQ5QjU1THJYT0IwVHhselFBclJXSHRQMUJvVEJVY0otUnRaN3A1cXJUX3dUUFFJcV90VG4wQVpxRzRSNGJ6UllYclVFbEJHSmhRdkVoWVlyMmxXbGdORFBubkJ1UmZmWHE0TEZTYVQ4MDA0cDJwYnc?oc=5",
+   "norm": "dalal street week ahead fomc minutes auto sales fii mood f o expiry among 10 key factors to watch",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Upcoming vehicle sales numbers will show demand trends.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Dalal Street Week Ahead: FOMC minutes, auto sales, FII mood, F&O expiry among 10 key factors to watch - Moneycontrol.com",
+   "topic": "Dalal Street outlook",
+   "ts": "2026-12-27T17:44:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10162,7 +10173,7 @@
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
- "last_risk_check": "2026-12-27T16:54:25.315339+00:00",
+ "last_risk_check": "2026-12-27T18:01:27.694014+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10202,10 +10213,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-13T17:31:01.326086+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-14T00:30:57.519318+00:00"
@@ -11201,19 +11208,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T16:54:25.315339+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-27T18:01:27.694014+00:00"
   }
  ],
  "seen": [
-  "accf1a02d6fc9469",
-  "1fa46d986342b13b",
-  "4745f12d5e5ca51b",
-  "35fbe2562198437f",
-  "ad9d9fb8651aadd8",
-  "4099c7f5584fb0b4",
-  "e78d6f85cb66ef2f",
-  "aeae4e24fe0306d4",
-  "43275ba314703544",
-  "0bd2a6f27ee6473e",
   "7b6250a4da13d15c",
   "680dbe39cd812514",
   "3462ebd2a2f3a308",
@@ -15203,6 +15204,16 @@
   "2c57eec25cd9ae62",
   "50a6b162f8666e2c",
   "d037147b47bfe7a9",
-  "3430726b9fcbd65a"
+  "3430726b9fcbd65a",
+  "4533b3007dd9899f",
+  "7c0ef99632916899",
+  "c513a9ba46b8535f",
+  "a97b86dedf230426",
+  "15391c291f7ef465",
+  "f388394cd8db571a",
+  "e37a55d13bf8622d",
+  "8c9912cafc9f7659",
+  "b9069f59872cede4",
+  "deb5911b877dcc8e"
  ]
 }
