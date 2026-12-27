@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "180e7f91e8c4c027",
    "impact": 5,
-   "line": "Financial services lead foreign money inflows as Indian stock markets hit new highs.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUC1uVzNjSjAzekxobExZcDhMeU1TSmFuTkxzMVVVSWtleU9iN3BKdVphcmVZNGIyaENDZklWdFU3ekV3bW5Ka1c3Mkhha0dDaWVKOUFEalBsZi01MlYzaU5hQlJzRld2SWhzTzVYSHpqeUpDdzN0LXp1SEZneTFRSHhfUjFCajgzb3R4MlhmRzFYSmhuc2lFbTR0QTdESGpKcWtVQVZvSmNUaWVOSnNBdG1ONVlEd2xMWHdIMGN4Z0FhUzJvaGpINUxB0gHPAUFVX3lxTE1sYkNCLVBUSkRoWHBxaFhqT0ZENlBfMnlKS080bWlOZ2xYaWs2NGdwRm9zdzZvb1ljUUFDTko3NU56VjN3TTRTNkhtNUUtNGtySFBmcmdnUWE0dHhDZnhldUY5c2VGMkNUdnh0Yl9uTElLeEVETENFV09Fd1pva0dVclU0RFFIVzZqLVdWXzBpU1V4dkhaWk9aMG5sWm5DOU5fbWFLTXBIQUtxSktmcE9tQVBGNlFWUXFTc0tPTXNGcnRZVllzdm16am9pSE5JVQ?oc=5",
-   "norm": "financial services leads fpi inflows as indian markets hit new highs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Financial services are leading the foreign investment inflows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Asianet Newsable"
-   ],
-   "title": "Financial Services Leads FPI Inflows as Indian Markets Hit New Highs - Asianet Newsable",
-   "topic": "Foreign Portfolio Inflows",
-   "ts": "2026-12-23T11:00:07+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (SteelRadar)",
+   "title": "Reports suggest the US central bank may keep raising interest rates in 2027.",
+   "ts": "2026-12-27T12:01:56.503422+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising US interest rates can lead to foreign money leaving India, putting pressure on the Indian Rupee."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10163,6 +10148,32 @@
    "ts": "2026-12-27T07:57:03+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "09f01650cb91bc59",
+   "impact": 5,
+   "line": "Reports suggest the US central bank may keep raising interest rates in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
+   "norm": "the fed is expected to continue raising interest rates in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can tighten financial conditions and affect emerging market flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "SteelRadar"
+   ],
+   "title": "The Fed is expected to continue raising interest rates in 2027 - SteelRadar",
+   "topic": "US interest rates",
+   "ts": "2026-12-27T08:05:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10170,7 +10181,7 @@
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T11:46:02.497895+00:00",
- "last_risk_check": "2026-12-27T11:01:21.539828+00:00",
+ "last_risk_check": "2026-12-27T12:01:56.503422+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10210,10 +10221,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-13T11:45:45.449845+00:00"
-  },
   {
    "score": 37,
    "ts": "2026-12-13T13:01:13.981187+00:00"
@@ -11209,15 +11216,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T11:01:21.539828+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-27T12:01:56.503422+00:00"
   }
  ],
  "seen": [
-  "164d51408e440b82",
-  "c5a3fe643b1d77fc",
-  "f6d6c797cb710487",
-  "49e37ff717d811d7",
-  "b90f271743646688",
-  "c769b9d764cdf0bd",
   "0f9128772fed43b9",
   "90f73e220f693cad",
   "80561e5239dd0ccd",
@@ -15211,6 +15216,12 @@
   "c296f018f6ecd327",
   "def9467136e3f702",
   "1acb026cee7870a3",
-  "d832c849eea94d0d"
+  "d832c849eea94d0d",
+  "9a2950b7c1a0631c",
+  "edaf15513e4f88af",
+  "bef7bfb8cb95dd6b",
+  "a2eaaa6546f50a14",
+  "a7d295b3ba94567a",
+  "09f01650cb91bc59"
  ]
 }
