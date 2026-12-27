@@ -139,35 +139,19 @@
    "ts": "2026-12-27T07:45:52.358936+00:00",
    "verdict": "negative",
    "why": "Markets care because heavy selling by foreign investors can pull down stock prices and weaken the Indian currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNQTW4tcTR0RUtLTnFyVktYc3pnREQ5NllHcXpFUTBEUVEyQi0zTlFNWXpGWGpkSUZuMWl4TkpCSk41bEtWZ3QzQlNCTi1aNVBxWGxFaW9WV3ZKWnBCYmU2bWpkRTFQZmZOdVNVU3NZcFp3eHk2Vy1zRVNaYkVDamxhQTRrNWQ0S1RsMGpUZHh1cV9XMW9hR3dmYkJPOGczR01hV2NrQ1htSXhTUGo2bUtyRFc3S2vSAbwBQVVfeXFMT3hyN045VExsMENTQTR3MEZhVVd3WnAtWmgxMXlJMFl5ejJwREpQVXhkYU5jeWkzTzJ6S3YxTUZPTmFuOVU0akY3ZVh1UllxaVFXQ3BpRWlLNXhIRmp5ZzdYbjRFRkNDOGpLbWE1dHZZYTZySXV5Vmdsc0FBTHo1RHlVaFp6M3NkMGFpRnBxVWZmVWFuV1NQemZNZUxkY1JNRGJUZHNhZmZNRVRWS0dxOThfSWsySS13eXJxckU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "Reports suggest the ceasefire between Israel and Iran is breaking down, raising fears of renewed conflict.",
+   "ts": "2026-12-27T08:15:49.569285+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any conflict in the Middle East can disrupt oil supplies and push up global crude prices, impacting import-dependent countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9f45fc2da04aad98",
-   "impact": 3,
-   "line": "Gold prices stayed down for a third day as rising oil costs raised worries about inflation.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-   "norm": "gold holds three day drop as higher oil fans inflation risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Bloomberg"
-   ],
-   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg",
-   "topic": "Gold and oil prices",
-   "ts": "2026-12-23T03:36:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10326,6 +10310,32 @@
    "ts": "2026-12-27T07:24:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "ae184a395a9e5d44",
+   "impact": 5,
+   "line": "Reports suggest the ceasefire between Israel and Iran is breaking down, raising fears of renewed conflict.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNQTW4tcTR0RUtLTnFyVktYc3pnREQ5NllHcXpFUTBEUVEyQi0zTlFNWXpGWGpkSUZuMWl4TkpCSk41bEtWZ3QzQlNCTi1aNVBxWGxFaW9WV3ZKWnBCYmU2bWpkRTFQZmZOdVNVU3NZcFp3eHk2Vy1zRVNaYkVDamxhQTRrNWQ0S1RsMGpUZHh1cV9XMW9hR3dmYkJPOGczR01hV2NrQ1htSXhTUGo2bUtyRFc3S2vSAbwBQVVfeXFMT3hyN045VExsMENTQTR3MEZhVVd3WnAtWmgxMXlJMFl5ejJwREpQVXhkYU5jeWkzTzJ6S3YxTUZPTmFuOVU0akY3ZVh1UllxaVFXQ3BpRWlLNXhIRmp5ZzdYbjRFRkNDOGpLbWE1dHZZYTZySXV5Vmdsc0FBTHo1RHlVaFp6M3NkMGFpRnBxVWZmVWFuV1NQemZNZUxkY1JNRGJUZHNhZmZNRVRWS0dxOThfSWsySS13eXJxckU?oc=5",
+   "norm": "ceasefire in tatters is israel preparing for round two with iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Middle East tensions typically raise concerns about oil supply and energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Ceasefire In Tatters: Is Israel Preparing For Round Two With Iran? - Livemint",
+   "topic": "Israel Iran conflict",
+   "ts": "2026-12-27T08:05:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11375,10 +11385,6 @@
   }
  ],
  "seen": [
-  "eb983b25c2b16a8b",
-  "fb533a66f69220b0",
-  "f1567464848314b1",
-  "687894d4d74facce",
   "25fe013d3836bdb8",
   "43203aab8d318223",
   "a58c6d756cbc5ce0",
@@ -15374,6 +15380,10 @@
   "4b40f682020e785e",
   "a4a870ce289a837c",
   "da120833b727d6a7",
-  "75adbccbabd951eb"
+  "75adbccbabd951eb",
+  "a320ed23ad4e3613",
+  "9fc133d7f801ffb6",
+  "b9575b47ac42ed9b",
+  "ae184a395a9e5d44"
  ]
 }
