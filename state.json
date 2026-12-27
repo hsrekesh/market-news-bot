@@ -49,35 +49,19 @@
    "ts": "2026-12-27T19:15:54.250919+00:00",
    "verdict": "positive",
    "why": "Markets care because crude oil prices dictate import costs and inflation trends for energy-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Coinpaper)",
+   "title": "The US national debt is approaching 41 trillion dollars, raising concerns about the cost of higher interest rates.",
+   "ts": "2026-12-27T20:45:55.372217+00:00",
+   "verdict": "mixed",
+   "why": "Global markets care about US debt levels because they can influence worldwide borrowing costs and foreign fund flows."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "43757235896a86bc",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty bounced back as crude oil prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDE1bElXUXI4YUk1V195YTd1VUl0aFpPSVlwMW1aWkkxTmJTN0JQbElHdVJOS3VEVkduTFlnb180WVFJcmJJVnRqQl9lMUQwd3hqend0Uy1HNWh6TDhQRVRYVmVRY1RZa19aMTFUZ0tIN3Vjek5JWUUxRnVlM2lfVUNsdXFQZ3Z5a0R3ZTVsajZ0bm1kSkRKTzFvWU50VnpXNVk2WHZBWVA0NWIw?oc=5",
-   "norm": "sensex nifty rebound as crude oil cools wednesday closing report",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil cooling helps relieve broader economic pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Moneylife"
-   ],
-   "title": "Sensex, Nifty Rebound as Crude Oil Cools – Wednesday Closing Report - Moneylife",
-   "topic": "Stock market rebound",
-   "ts": "2026-12-23T12:29:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10211,6 +10195,26 @@
    "ts": "2026-12-27T19:13:03+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f2e123bfc68f470b",
+   "impact": 5,
+   "line": "The US national debt is approaching 41 trillion dollars, raising concerns about the cost of higher interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+   "norm": "us national debt nears 41 trillion what could higher interest rates cost",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Coinpaper"
+   ],
+   "title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? - Coinpaper",
+   "topic": "US National Debt",
+   "ts": "2026-12-27T20:45:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11260,8 +11264,6 @@
   }
  ],
  "seen": [
-  "fcebbd60ec56120d",
-  "7ab41921cf89dc73",
   "c13c107c03b42162",
   "df96303b643b36d0",
   "5ae000676a37b944",
@@ -15259,6 +15261,8 @@
   "73ae60a18345728d",
   "ac0390759d559cef",
   "495868d7426b62e1",
-  "abcc44279619a88b"
+  "abcc44279619a88b",
+  "c46f67a2b598a933",
+  "f2e123bfc68f470b"
  ]
 }
