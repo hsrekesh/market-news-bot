@@ -64,32 +64,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "f4a0a58d2b83970f",
-   "impact": 5,
-   "line": "Indian stock markets rose as crude oil prices dropped.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaHVGVjAxdGZWeTVaWUJ2UFNOemRnOHRsZnlrX0ZLWEpDQVEtbVctWUR6QmFjRnlBSjZSZWhYb2xYWlFBTzkwUW4tZVUxQUxrcnZ0Y3BCZXdTRDVvakQ0a3g0aDREcnhLTTFhWXAtTHd0VW1keDdWbHBnUm1ndmJIa0FoV09jVk9iZXd3Si1sY3p3UGJnMnBvTVBSdDlsWWtUVERCemY3YXlZQWwtSVVpU1lB0gG3AUFVX3lxTE02OENhbGRCMFRIWEVJeldXNEJsd2JFYXRIbUVtYnVLdUpOdzhvYlkyYTZNWEpycTIzQ2pWaktQYnJUSV9NcmtlNWZLaWs0TkY0eDRZOUVHUm5jeEIzUDd4UUFMa0k5R05VWGY2RWxUSFBRSGdwUXFCTnVaWlNQSGRqWXdWOFdNYXBOTDFUV0UzUHBfbTFGQU00Sy02czBpWnB5a0g3THVHay15R3ZBYWdsRUc5WDZWQQ?oc=5",
-   "norm": "indian markets snap slide as crude oil prices fall sensex up",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil prices affect energy market dynamics and overall sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Indian Markets Snap Slide as Crude Oil Prices Fall; Sensex Up - Rediff MoneyWiz",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T10:57:10+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "e6ca71675961177b",
    "impact": 3,
@@ -10218,6 +10192,32 @@
    "ts": "2026-12-27T09:58:42+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5f54f2080cebd019",
+   "impact": 4,
+   "line": "The Suez Canal authority will increase surcharges on crude oil tankers by 10 percent starting March 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmZTYlNBNDhuRWhpMlIxT045NVhxNl9LdmlVZHFlWUJuS1llT3pMV2Jhal9KM1JVUEM2WVNiWmdHZkJWMndUSG11WUxHc0R0SUk4bGRpM014RkFXWWY3d29QRmtiUmlIamtuTlUwbTdPWkpoczVMLTRybWlPQTYwdkx6ZFd2a3A5ZE53LWdSLU01YVVmMTBGekxtelZtbVNSR3pOU2RhR2YtQmRiR3NvQUlsVVNzNzJ6Q3ZnM3I4SnV2N1dhUnoxQUxibFdyQQ?oc=5",
+   "norm": "suez canal to raise crude oil tanker surcharges by 10 from march 2027 urban transport egypt",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher shipping surcharges for crude oil tankers can increase overall transport costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Ahram Online"
+   ],
+   "title": "Suez Canal to raise crude oil tanker surcharges by 10% from March 2027 - Urban & Transport - Egypt - Ahram Online",
+   "topic": "Suez Canal surcharges",
+   "ts": "2026-12-27T10:38:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11268,14 +11268,6 @@
   }
  ],
  "seen": [
-  "7d314d7dbfcf7fce",
-  "9204d0d6364f7370",
-  "7f94fdd8231f2d3f",
-  "1ea04c592b29ef4e",
-  "f624a6c84df9ccb0",
-  "9e7b7b53b799c4fe",
-  "4aad53049c7feb54",
-  "4bb1a4b6c14695d2",
   "372fa2e7bf27e650",
   "33464b0a20a2fdb8",
   "b35b6a7a7a7b155e",
@@ -15267,6 +15259,14 @@
   "99cb0d52bd6e0b36",
   "d0090d6f274daa2c",
   "bc02ef56f0eb9874",
-  "ffaac00d9b79d56b"
+  "ffaac00d9b79d56b",
+  "8c35873b18f9be98",
+  "4d6cc525b0ec9ec2",
+  "16e38a2eaa7b23fb",
+  "0b866742c0f2d773",
+  "0ae199ad9545ec44",
+  "6dac58f6c377a593",
+  "5f54f2080cebd019",
+  "0ec81cfc2009f8ca"
  ]
 }
