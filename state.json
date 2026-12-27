@@ -9,35 +9,19 @@
    "ts": "2026-12-27T16:01:41.573983+00:00",
    "verdict": "negative",
    "why": "Markets care because massive withdrawals by foreign investors can pull down stock prices and make the overall market weaker."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdm04dEh4WkhQYjNJNzRoXzRkcVZ0eGFlRTB2ajlqSGZnd3l3SThyanRFYlh6MmJ5MUNrQUt4VWs4TmFSN3Q2Nl9xbDBCSnF4TERya1RiSkNSMllJa1NzWDBYT3F1c3JDUmdMQzFiZU01VzJuNlZSZWRJWThEUkRFU1lTTEVCNVd0eHB4VHNEaDI3elFrMG5OTS1qTEVFYzVobjROaXYxOUNwSW1VWWk0OHFRc1phYmFvTVRfLTVRRDYyZGxxSThWSEtCUDR2N2ZTSDc1c9IB2gFBVV95cUxQY21HTHkya2xGQzhTQ1RPaUZKdHJaSEdJQ2hXN1hISmhzS1VIZGNXenBkX0R5WmhBN3hjWHE0VHRBZGN4X242SmctSkF1cEEzNTU0Ri1qZURHQkdqRHJ5RHlHcGlCdVhJZXVyN0ZBTjZqVEFtRk81eXJaSTM4cFJWUzU4TlZ1R2hGODdjWkU0ZXRQWkh4WVNxR3l5UlY5WXRrUllreEhKamNQaFNaSGpEN1BPdzZDNGs4YkZackhhUjQ1MXducTY2XzVHc3pDSVM2WTVWV01oMkdxZw?oc=5",
+   "sec": "PSU Banks",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "The headline mentions government-led IPOs, a fading gold rush, and the Nifty facing its first loss.",
+   "ts": "2026-12-27T17:45:54.495128+00:00",
+   "verdict": "mixed",
+   "why": "Investors watch major market indices like the Nifty and trends in new share sales to understand overall market health and sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f05013e342cf656b",
-   "impact": 3,
-   "line": "The Indian stock market rose slightly as lower oil prices helped push the Nifty up.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdi11SE5Qbnl3YUJlOGFpRFBreWtIWkpCdnFCeloyMjJIZEhYemJZTlZLRTVoTGZnT2lQMUJRYklSYlFxaGtTWDAzcGhSdXJpMHZaSnZpc2NlWGZwN09QYnVIbXVVaVhlNkZaZTdVTl9fMldWS1lOb204WktKcWJyYWFodHU?oc=5",
-   "norm": "sensex rises 146 points as lower oil lifts nifty today",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower oil prices supported market indices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Multibagg AI"
-   ],
-   "title": "Sensex rises 146 points as lower oil lifts Nifty today - Multibagg AI",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T10:35:48+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10145,15 +10129,36 @@
    "ts": "2026-12-27T15:43:51+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3430726b9fcbd65a",
+   "impact": 5,
+   "line": "The headline mentions government-led IPOs, a fading gold rush, and the Nifty facing its first loss.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdm04dEh4WkhQYjNJNzRoXzRkcVZ0eGFlRTB2ajlqSGZnd3l3SThyanRFYlh6MmJ5MUNrQUt4VWs4TmFSN3Q2Nl9xbDBCSnF4TERya1RiSkNSMllJa1NzWDBYT3F1c3JDUmdMQzFiZU01VzJuNlZSZWRJWThEUkRFU1lTTEVCNVd0eHB4VHNEaDI3elFrMG5OTS1qTEVFYzVobjROaXYxOUNwSW1VWWk0OHFRc1phYmFvTVRfLTVRRDYyZGxxSThWSEtCUDR2N2ZTSDc1c9IB2gFBVV95cUxQY21HTHkya2xGQzhTQ1RPaUZKdHJaSEdJQ2hXN1hISmhzS1VIZGNXenBkX0R5WmhBN3hjWHE0VHRBZGN4X242SmctSkF1cEEzNTU0Ri1qZURHQkdqRHJ5RHlHcGlCdVhJZXVyN0ZBTjZqVEFtRk81eXJaSTM4cFJWUzU4TlZ1R2hGODdjWkU0ZXRQWkh4WVNxR3l5UlY5WXRrUllreEhKamNQaFNaSGpEN1BPdzZDNGs4YkZackhhUjQ1MXducTY2XzVHc3pDSVM2WTVWV01oMkdxZw?oc=5",
+   "norm": "street signs govt tops 2026 ipos gold rush fades nifty set for 1st loss",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Mention of government IPO activity affects state-run companies.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Street Signs: Govt tops 2026 IPOs, gold rush fades, Nifty set for 1st loss - Business Standard",
+   "topic": "market trends 2026",
+   "ts": "2026-12-27T17:27:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
@@ -11199,14 +11204,6 @@
   }
  ],
  "seen": [
-  "bd94181b8826e7c4",
-  "378dfe434ac3b554",
-  "905a04b700b96dfa",
-  "ebbb2621af8a708e",
-  "05c602b174b88395",
-  "c4a9498341b4f147",
-  "e320cfcca3f82b45",
-  "9964fa9f35889132",
   "accf1a02d6fc9469",
   "1fa46d986342b13b",
   "4745f12d5e5ca51b",
@@ -15198,6 +15195,14 @@
   "032ac37c3bdab26a",
   "e16768b093cd5f41",
   "3ef9de9843c156eb",
-  "25c29ea2fca8a8c4"
+  "25c29ea2fca8a8c4",
+  "f0cd390621b837ea",
+  "8a0e1d27c982c9e0",
+  "56390316be60da1f",
+  "6d6891c26ee7e89c",
+  "2c57eec25cd9ae62",
+  "50a6b162f8666e2c",
+  "d037147b47bfe7a9",
+  "3430726b9fcbd65a"
  ]
 }
