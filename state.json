@@ -9,35 +9,19 @@
    "ts": "2026-12-27T03:15:50.189711+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil production quotas because steady supply helps keep crude oil prices stable, which dictates fuel import costs for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFVWdE44WXVBOTRDTmtybUdjYVR5Y19SbDJ3QmhRamdXVExRcWNZRlpQcU9ObVk0VUM0cC1vV0FWUy1zXzA0QkNmSE9idzUyRGdjRllENEc5cXM3bHJmMWcwdVE3RlJEZjBpWUFJTE5oT3ZiYmg2T1ZFTlllNmJjbFRiWUVWcHp2dGpmQ1REV2lnY2xpX3kzNGFfUkhiaEVNNE5lY0tJSXJXQThmbFRGRnE0ZURmd0p3LUMwbQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Laodong.vn)",
+   "title": "Brent crude oil prices have risen sharply by about 48% since the beginning of the year.",
+   "ts": "2026-12-27T04:45:50.880642+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs for India, which can spark inflation and put pressure on the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3fc79d006a1933af",
-   "impact": 5,
-   "line": "Global crude oil prices for WTI and Brent dropped by 2 percent during trading.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUGYteWc0WWdRaFdUU3M5YXlGYy1YeERZQlBMSTl3Mk9icnAwd18zbElvd09EMVhHWk9qeHVMNnpwTTgybWVUNGN6TU5yaEg5WnN4NHV4cUtBQQ?oc=5",
-   "norm": "wti and brent crude oil prices fall 2 during trading",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for upstream oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "WTI and Brent Crude Oil Prices Fall 2% During Trading - www.tokenpost.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T07:54:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10221,6 +10205,32 @@
    "ts": "2026-12-26T23:43:58+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "428f6ce5bc52f8e4",
+   "impact": 5,
+   "line": "Brent crude oil prices have risen sharply by about 48% since the beginning of the year.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFVWdE44WXVBOTRDTmtybUdjYVR5Y19SbDJ3QmhRamdXVExRcWNZRlpQcU9ObVk0VUM0cC1vV0FWUy1zXzA0QkNmSE9idzUyRGdjRllENEc5cXM3bHJmMWcwdVE3RlJEZjBpWUFJTE5oT3ZiYmg2T1ZFTlllNmJjbFRiWUVWcHp2dGpmQ1REV2lnY2xpX3kzNGFfUkhiaEVNNE5lY0tJSXJXQThmbFRGRnE0ZURmd0p3LUMwbQ?oc=5",
+   "norm": "gasoline and oil prices today december 27 brent oil prices have increased sharply by about 48 since the beginning of the year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly relate to the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Laodong.vn"
+   ],
+   "title": "Gasoline and oil prices today, December 27: Brent oil prices have increased sharply by about 48% since the beginning of the year - Laodong.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T04:32:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11270,16 +11280,6 @@
   }
  ],
  "seen": [
-  "654eded7142176b3",
-  "783bc6e7415937bc",
-  "282d756ceaaaf3a9",
-  "3e5511e7acf90b61",
-  "cb0a78e02f0caba9",
-  "b36d5e0833bb69b8",
-  "444337f3ad22cb32",
-  "f7e9fc5719f4d290",
-  "eb3b5efaecf83149",
-  "5d797a559435fa0d",
   "168431d9afbe04d2",
   "cb85ce132245a408",
   "c610ce5af0d78a70",
@@ -15269,6 +15269,16 @@
   "e612fd8347052226",
   "52516d427bd0036a",
   "c14dac16ed8ca555",
-  "fd6e085e37916f28"
+  "fd6e085e37916f28",
+  "1d14eaab19cca575",
+  "728717070c8b8c60",
+  "4cca833f95cea56c",
+  "b39a08adb5d3508b",
+  "29ee7c7a30324f32",
+  "dc8e7211e6be75f5",
+  "20c502600c9ba852",
+  "bfb371763b04616c",
+  "a3debcea73812d94",
+  "428f6ce5bc52f8e4"
  ]
 }
