@@ -109,113 +109,19 @@
    "ts": "2026-12-27T22:45:53.205088+00:00",
    "verdict": "negative",
    "why": "Markets care because foreign investors bring huge sums of money into Indian companies, and their exit can pull down stock prices and weaken the rupee."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1U4V2FaMTE3MzlMX01ZNlpKRHNYRWstT3h1dmk1amhPelR1R0VlSGRoYXFWejJoYV9HWjl5ejNwd01panM4SUE2LVhmcWJUNzJSTm9XTkRzQTVsaG5fRUhtTkRSWmxyYmQ3V1NodTFySVZLNWJ6RUJWdEtfc0tYWnR5QmxjT0tkVTZmMUdzUmw4UlVNMGhaVTNzVkw2YjBDTjBOYUhLUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Brent crude closed at $90.80 after a new oil tanker was hit in the Gulf region.",
+   "ts": "2026-12-27T23:01:32.239927+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks on Gulf tankers threaten global oil supplies and push up energy prices, raising inflation fears."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "577267164871cbe1",
-   "impact": 6,
-   "line": "Crude oil prices moved closer to $90 a barrel following remarks on Iran by Donald Trump.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGF3VHNQNWR3UzJRVE9Ha3RUTzNmUFB3VUd3em1Rd1lKdUQ1b0F3bzZyQk5EOXk2clhsbEJoeXRyalhWeF9VaWNZb2Y2bmE1SlFXWXNQSjd0ZFVrbWozNnFlbXB5d3JKRHRBbTBpdy1JeERMOVhEeC0tN2p2MnhGUGk3aHpQWlFkNGNjMnZHUW5PV09aa0VleTAtcTdMNV9jUjZQTF9EbkozRkU?oc=5",
-   "norm": "oil price today trump s iran remarks pushes brent towards 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit upstream energy companies but pressure downstream users.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Invezz"
-   ],
-   "title": "Oil price today: Trump's Iran remarks pushes brent towards $90 - Invezz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T13:44:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7b1307d349c8b258",
-   "impact": 5,
-   "line": "Global oil prices dropped after statements regarding Iran.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU5IVEVRV2VaQ0JFcHhxSDdqOHFDZ3VWak1yU3lJdVota0xIOHF0MERTMzdrS0NUV2d5a1dYbklKNUw5MjFRRzV1MjhPSFhBSE9wLWluZ0NnYWl2WDRZU1hIbmRkUmVsZ2h6TXU4eW83TDVoTURudUZDcW1teF9BZWNpX2d5aDlfemNqTFEtSlJ4a1JDUGdqSFAwN3FGWkU1MEFoMDZkU3JONy1XbkRpRDdEeW1xYW1RaTZ4d25jNA?oc=5",
-   "norm": "oil news wti and brent fall after trump says no new iran attack planned",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce the revenue of oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil News: WTI and Brent Fall After Trump Says No New Iran Attack Planned - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T13:27:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "bb4f6371e5754c4c",
-   "impact": 7,
-   "line": "The Reserve Bank of India has raised the repo rate to 6 percent.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWpYT1JCRE9UQlFSSHpPcS11eWZZUjU2ZWhCZWs1V1Z5QzVucm5wNjJoTGJWZ0tmblBnOUJfa1BodHBqZHRFTmZ4QWJvMDgzcmpyckc3MEVteHJOWl9BbXdFUWVnOGJ5dGR3LS1Nc1Nya1VUMl9KcDBnelhxZDhPZ2QyaWlYNklPM2swTUV6R0VkUVhLSV83VTJjQW5fR2ppOTBnX1o1S3kzblBSNmNabE5sZ25NSWlKeDQyaG1QQQ?oc=5",
-   "norm": "rbi just hiked the repo rate to 6 is this the right time to book an fd",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can improve deposit mobilization while potentially increasing loan costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Outlook India"
-   ],
-   "title": "RBI Just Hiked The Repo Rate To 6%: Is This The Right Time To Book An FD? - Outlook India",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-23T09:04:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "ece2f30fd97864c5",
-   "impact": 5,
-   "line": "Reliance Industries' share price saw its steepest annual drop in 15 years due to crude oil pressure and retail competition.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUR1QUM3RVdqZG1xRE5FaUtFUlF1UUY5WC1mUmRSR19tQjRfdGVMZHB1WWxHWUdXeWdUUVRaazRCb25OM2hRMlJGWE1Ya25KM2dqTDlXS25nQVhlSVRWdlJpTHRKWDlWM2xvSEhyNDB3VEk5enZQdVhfYUhRZXdiN1Q2aEtvTWNtcmNqeFNDaDNUczFOMjBqSHNSa1JXcUE0Tm8weGVFaDB3QnBVZ3hFUThEVFRRV1FTT1Zxa2FpbXc1QkZGV0p3R2gxcFRfWS1NZFNjcGp0S1NJTk9kVWswM0xpUjhhS2ZZM2tV?oc=5",
-   "norm": "reliance share price faces its steepest annual decline in 15 years crude oil and retail competition weigh on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil pressures weighed on sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo",
-   "topic": "Reliance share decline",
-   "ts": "2026-12-23T13:09:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10249,6 +10155,98 @@
    "ts": "2026-12-27T22:33:58+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "36264fba4c0025d8",
+   "impact": 4,
+   "line": "Trump has criticized the US central bank again over interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk9Gcnl4VjVPNXl6aDdWUDdCQ2lqZk82LVlhX0hQUjk1bWxJTG1GVmVuUTl5SnJnaGNVbGZYVTA4cGZtOUthUExNV2tnQ0ZYeU16em1zQXRiS29CRzZaVGNlYWcyWERKWE9HSDJ4MWpMY3ZrQ3NSYVBPQUhIbnR6b3ZkR1RUM3RsZGt0d1Q4QzlVekVoaTBKdDZLMVc2TGJKeVV5cnJn?oc=5",
+   "norm": "trump renews attack on federal reserve over interest rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Trump renews attack on Federal Reserve over interest rates - NewsBytes",
+   "topic": "US interest rates",
+   "ts": "2026-12-27T22:56:05+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "4fe493bb9dcfad8e",
+   "impact": 3,
+   "line": "Russia launched ballistic missile strikes on Kiev ahead of a planned Christmas ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4eHRWc3VfeXJLbmVpbXA3eU1WMnY3VTBwSHVtZzdzeGlqR3dMUk5XNDJKTE5IWXNrZUtBMWw2cUhNeHBhUV9VeVFmYmRWcldVbFVCVlZDNzI?oc=5",
+   "norm": "russia strikes kiev with ballistic missiles ahead of christmas ceasefire",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Geopolitical conflict in oil-producing regions often pushes energy prices higher.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TRT World"
+   ],
+   "title": "Russia strikes Kiev with ballistic missiles ahead of Christmas ceasefire - TRT World",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-27T21:53:27+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "56d598ac7cf17747",
+   "impact": 7,
+   "line": "Brent crude closed at $90.80 after a new oil tanker was hit in the Gulf region.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1U4V2FaMTE3MzlMX01ZNlpKRHNYRWstT3h1dmk1amhPelR1R0VlSGRoYXFWejJoYV9HWjl5ejNwd01panM4SUE2LVhmcWJUNzJSTm9XTkRzQTVsaG5fRUhtTkRSWmxyYmQ3V1NodTFySVZLNWJ6RUJWdEtfc0tYWnR5QmxjT0tkVTZmMUdzUmw4UlVNMGhaVTNzVkw2YjBDTjBOYUhLUQ?oc=5",
+   "norm": "brent crude price 90 80 last close new gulf tanker hit",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Brent Crude Price: $90.80 Last Close; New Gulf Tanker Hit - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T20:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "264b21c51b8b0c0d",
+   "impact": 4,
+   "line": "US leader Trump called the Federal Reserve the nation's most dangerous enemy and demanded the lowest interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
+   "norm": "trump calls federal reserve nation s most dangerous enemy renews demand for lowest interest hindustan times",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Hindustan Times"
+   ],
+   "title": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times - Hindustan Times",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-27T22:41:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11298,13 +11296,6 @@
   }
  ],
  "seen": [
-  "6775a7c01fc4ee3e",
-  "d730c34b083d05f2",
-  "cfc0266ae02cde63",
-  "b4a58e990073700c",
-  "3df34f2d2c43669c",
-  "47bf7c862dafa236",
-  "3c1f31ccec9db3db",
   "b62965aa24676101",
   "a7c2e1f80207367f",
   "a71c952e2be9867a",
@@ -15297,6 +15288,13 @@
   "70ea41fb363ca7f8",
   "716d7ff6e4baedb3",
   "16eec05c18050270",
-  "6a44e1547c01fb0d"
+  "6a44e1547c01fb0d",
+  "456c7cf4ecdbf2e1",
+  "97fcefeb75062f77",
+  "5f6e08fde28de4c5",
+  "36264fba4c0025d8",
+  "4fe493bb9dcfad8e",
+  "56d598ac7cf17747",
+  "264b21c51b8b0c0d"
  ]
 }
