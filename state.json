@@ -9,62 +9,19 @@
    "ts": "2026-12-27T12:01:56.503422+00:00",
    "verdict": "negative",
    "why": "Markets care because rising US interest rates can lead to foreign money leaving India, putting pressure on the Indian Rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Hürriyet Daily News)",
+   "title": "The United States central bank continues its efforts to control rising prices into the year 2027.",
+   "ts": "2026-12-27T12:15:55.115114+00:00",
+   "verdict": "mixed",
+   "why": "Global markets watch US central bank actions closely because they affect foreign investments and currency values worldwide. Changes in US borrowing costs can influence how much it costs companies and governments to raise money."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ac4c81b3a7068c13",
-   "impact": 4,
-   "line": "Indian stock markets rose slightly after falling for two days, helped by a sharp drop in crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkN3l5ZEJVaUhIaTBTVTc4QVFPV1dJdUpRM29xLXpreG84S2dkS2FFeDhyenZIazNyN0wzeW9MV1VZNTdXNlBQMUU5UFVvbEhHbFMydFhLX1BLUDJhMjB1VktVWUM0eHlaS2plNS1KaVlaS2JaTFJXUllNbE4wLXM?oc=5",
-   "norm": "markets snap 2 day slide amid sharp fall in crude oil prices sensex up 134 points",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can affect energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Deccan Herald",
-    "The Hindu"
-   ],
-   "title": "Markets snap 2-day slide amid sharp fall in crude oil prices; Sensex up 134 points - Deccan Herald",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T11:04:46+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "bc691500be682454",
-   "impact": 3,
-   "line": "World shares went up while oil prices dropped as people waited for US inflation numbers.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHdjV19JTkZNMHI0RHpid1R1VGswTExtUVIyczduZ3ZZa2lOYWhrS000dWVBTGJWU2pzQU5INmN1VU5zMlF3Q19aeklyaDhUUllMbEM3a3BxNzBPdXRPQzNGLTBURzd3MUVmaTI4a21aejNGRHhodWFqLUMwR0lMcWNEUnZrejktaEwtNTZIa20wYjZYQ0JsWGxMblVGc0YzOGlsVUkyREhHSTUzQmNqeDc1Y1Q4SnMtak1WMUdfbTg?oc=5",
-   "norm": "global stocks rise ahead of us inflation data as ai doubts linger but oil prices slip",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil prices slipped globally.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Straits Times"
-   ],
-   "title": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip - The Straits Times",
-   "topic": "Global market trends",
-   "ts": "2026-12-23T11:12:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10174,6 +10131,58 @@
    "ts": "2026-12-27T08:05:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "68c433b8a87d0337",
+   "impact": 5,
+   "line": "The United States central bank continues its efforts to control rising prices into the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
+   "norm": "federal reserve takes its fight against inflation into 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate trends can influence borrowing and lending costs globally.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Hürriyet Daily News"
+   ],
+   "title": "Federal Reserve takes its fight against inflation into 2027 - Hürriyet Daily News",
+   "topic": "US interest rates",
+   "ts": "2026-12-27T07:39:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2e14c397ddd3feb5",
+   "impact": 4,
+   "line": "A Nigerian oil union praised President Tinubu as the country exceeded its OPEC production quota for the seventh straight month.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2ZESGctU2s2ekloSVRTM01feTl0V1BJNFd5WV9oLVhyOHNMNFJMeDdORExUc2pfWF8zakZjcm5CR1I4bERlVkM0SUlQaXBmcEZLZEpjVlh6Rl9neS1kcFlpVDFKT0wtQ243UE9tZnFsSDZIQ29oQ3lwc3BYbUZUV29HandjUnRuZkYwQmE5aw?oc=5",
+   "norm": "nupeng hails tinubu as nigeria exceeds opec quota for 7th month",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global oil production quotas affect overall crude supply and energy market dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "LEADERSHIP Newspapers"
+   ],
+   "title": "NUPENG Hails Tinubu As Nigeria Exceeds OPEC Quota For 7th Month - LEADERSHIP Newspapers",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T07:30:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11223,16 +11232,6 @@
   }
  ],
  "seen": [
-  "0f9128772fed43b9",
-  "90f73e220f693cad",
-  "80561e5239dd0ccd",
-  "3844aad660f22001",
-  "bc6ef8346ecb6a01",
-  "80e21dae4744ffed",
-  "808c9a3d25f983d6",
-  "2c56a2b147c07585",
-  "836ba6cd379c6d85",
-  "fbf5dcc7eae15497",
   "10726c5a9ed10366",
   "93c365b46980cf1e",
   "79fe00f387cd4a7b",
@@ -15222,6 +15221,16 @@
   "bef7bfb8cb95dd6b",
   "a2eaaa6546f50a14",
   "a7d295b3ba94567a",
-  "09f01650cb91bc59"
+  "09f01650cb91bc59",
+  "18d53e1524e78b03",
+  "bfbb9b9dc9ac48d0",
+  "4f78c74103a9d7f6",
+  "4610609a03f4bf11",
+  "f52aea89d5ffe5ee",
+  "c76fd5b4cbecdc47",
+  "461f146a9184e126",
+  "68c433b8a87d0337",
+  "2e14c397ddd3feb5",
+  "207a4e8cad12698e"
  ]
 }
