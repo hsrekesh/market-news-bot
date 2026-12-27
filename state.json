@@ -89,40 +89,19 @@
    "ts": "2026-12-27T22:01:24.370756+00:00",
    "verdict": "mixed",
    "why": "Global markets watch statements about central bank independence very closely because stable interest rates and trusted institutions keep foreign investments steady."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXU0STZVbnlOMlc5LTROVGRBM0tFZXJJSlZEa0xZS2NRVUFIWW9ERGd4UVVHWDM2Y2xWdWUwWDhKQU03WkJtMXJoQlV0aHpKMXFwdktaSHYzRGJsX3o5elFjUllpSVFnNHludDRPamQyT0NoaTdLTWlhdW1GdnE4OWVPem51SU1yZ2Zpd0t2Zmk5YlpodlpSMENsNA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow)",
+   "title": "Financial firm UBS lowered its crude oil price predictions because oil is flowing better through the Strait of Hormuz.",
+   "ts": "2026-12-27T22:15:53.260677+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and inflation pressures for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "82ea7d334348a462",
-   "impact": 5,
-   "line": "Brent crude prices jumped while silver dropped significantly.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMjBOOHl6QWl3ZllfUDhYbmdORVVFaDFhTW9XVEZzeExZWnNLMXpXaGc3R2pWQkZKOXNvR0l0S0JBY0RuQ2pGZTdvTE9pVU5MQUdtU09wbXJ0QmI5VjFya0lmeVU3czlfUkhCRWlocy01OW1fTjlzcm5qQUFSUk9pU0x5R3lrNU1GRkE?oc=5",
-   "norm": "brent crude vs silver oil jumps 54 3 as silver drops 41 4",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude prices jumped significantly.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Silver prices dropped sharply.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Opening Bell Daily"
-   ],
-   "title": "Brent crude vs silver: oil jumps 54.3% as silver drops 41.4% - Opening Bell Daily",
-   "topic": "oil and silver prices",
-   "ts": "2026-12-23T12:45:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10239,6 +10218,32 @@
    "ts": "2026-12-27T20:27:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e1d1e8d3cea17790",
+   "impact": 5,
+   "line": "Financial firm UBS lowered its crude oil price predictions because oil is flowing better through the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXU0STZVbnlOMlc5LTROVGRBM0tFZXJJSlZEa0xZS2NRVUFIWW9ERGd4UVVHWDM2Y2xWdWUwWDhKQU03WkJtMXJoQlV0aHpKMXFwdktaSHYzRGJsX3o5elFjUllpSVFnNHludDRPamQyT0NoaTdLTWlhdW1GdnE4OWVPem51SU1yZ2Zpd0t2Zmk5YlpodlpSMENsNA?oc=5",
+   "norm": "ubs cuts brent crude price forecasts on improved hormuz oil flows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil price forecasts typically reduce revenue expectations for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "EnergyNow"
+   ],
+   "title": "UBS Cuts Brent Crude Price Forecasts on Improved Hormuz Oil Flows - EnergyNow",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T18:31:23+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11288,14 +11293,6 @@
   }
  ],
  "seen": [
-  "56457552c5ebd88f",
-  "17f62cf2388cff83",
-  "cf8341d1dc0b58a1",
-  "9029558bb8584311",
-  "e04430a39086285d",
-  "f861a9aad626171c",
-  "3db3ed000b85833a",
-  "ae7b543e29015b46",
   "b981127845789897",
   "6dd9625312d20f72",
   "d25db161c1916bc4",
@@ -15287,6 +15284,14 @@
   "268f61a50542c718",
   "c068e12fa713eff2",
   "8a1f7b05f6d44f49",
-  "4bade2ecc1ba3e55"
+  "4bade2ecc1ba3e55",
+  "7f94fdd8231f2d3f",
+  "34a2085e6fdd9d07",
+  "9aa38ac39863b2fe",
+  "09fffed7ec3ddfe1",
+  "8c36ef7891bbbeb8",
+  "fc9ba1490f667512",
+  "b6534379d6f0d24d",
+  "e1d1e8d3cea17790"
  ]
 }
