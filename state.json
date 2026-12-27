@@ -39,40 +39,19 @@
    "ts": "2026-12-27T13:31:14.535012+00:00",
    "verdict": "mixed",
    "why": "Markets care about regulatory changes and corporate payouts as they affect investor sentiment and specific company recoveries."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkY2SEhUdGdKdHl3YzhmNURrTlI4MmdlbWktdlVzbjcybmZFYjVEejhqd0pmWXB5S0lkamo2VEZhazlLTkRSUDRCUUhtcTNmZnlBUW1tYXM1MUNldEljenpyTEdCeFp4bzFfRW1XcENPNmNoNVowQk9pVUdXUk0tckJ5VGF4YWRMb1NuaGM0OENuQ0JYTmNyY2NzUUJBNmducGNNUm9WLXpZMUx0REVKTHE5QzlYbjdTano5b0NTR01EM3MxZUtOdDZ0dnBVVVVyRFJHR1VqYW5acnNKcXR2M3RTSmQyMFhQUVVj?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (www.thehawk.in)",
+   "title": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks in 2026 while investing in debt.",
+   "ts": "2026-12-27T13:45:51.070189+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because foreign investors moving large sums of money in and out of stocks can cause share prices to swing up and down."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2e2449c7949aba33",
-   "impact": 5,
-   "line": "Global crude oil prices jumped significantly over a short period of five days.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFhEU19WNklwSVpQWTJSajNCTVFQTGxCQ0FGTzhkQmlIdUtNNGt6WF9PWFVIS0VwNXAxU3IzYWw4TjAwUjktaVhJMGpUS2Uyc1k4TF9OSm5vTDNZbEVUblhoeDY1aXd3OWVxcUIyVldDdTVreWNrVkRaUGwwWEM4akNjVzFocUVwaXFJOTF5dWlXNkgwMHJDMGtRamdOUkkyb0pZZ3QzdGFJOUJCNVNLc1d2QTJWMVhHY202bURlTkdDaDN1WG5r0gHMAUFVX3lxTFA3bXdXXzVmZ1RZRUtyNWxFaTU2S2NjUFBmdk9RajdlVkNpR0VxWkhsb29SdFpaQ2laUEQzUzdHTXdFQ1JmVi1ud1UyNkt6b3BtZ1Nob0Q2V19HY2ZaNzJkNUVJdVQzcko5N3k3YVFWZkc0MTNQR0MxMEs5dzFwNk1hZy1SMUZQcU9pWnh0SEhwTTR0WWhWbEJHd3BvWnl0VkJLcjJ0WGhjNFdqN1lOUXZoQmhyMGlod0VUbV9fcUhxVnhaTVRTNE1hTFZ5Ng?oc=5",
-   "norm": "brent crude prices rise 13 in five days sectors that took a hit",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can slow down vehicle demand and increase manufacturing pressures.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "Brent crude prices rise 13% in five days: Sectors that took a hit - Business Today",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T11:18:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10185,6 +10164,32 @@
    "ts": "2026-12-27T12:26:43+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d4ad8aef57dd10d3",
+   "impact": 7,
+   "line": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks in 2026 while investing in debt.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkY2SEhUdGdKdHl3YzhmNURrTlI4MmdlbWktdlVzbjcybmZFYjVEejhqd0pmWXB5S0lkamo2VEZhazlLTkRSUDRCUUhtcTNmZnlBUW1tYXM1MUNldEljenpyTEdCeFp4bzFfRW1XcENPNmNoNVowQk9pVUdXUk0tckJ5VGF4YWRMb1NuaGM0OENuQ0JYTmNyY2NzUUJBNmducGNNUm9WLXpZMUx0REVKTHE5QzlYbjdTano5b0NTR01EM3MxZUtOdDZ0dnBVVVVyRFJHR1VqYW5acnNKcXR2M3RTSmQyMFhQUVVj?oc=5",
+   "norm": "fpis withdraw rs 1 06 lakh crore from indian equities in 2026 inject rs 65 450 crore into debt market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Foreign money leaving equities can impact overall market sentiment and large financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.thehawk.in"
+   ],
+   "title": "FPIs Withdraw Rs. 1.06 Lakh Crore from Indian Equities in 2026, Inject Rs. 65,450 Crore into Debt Market - www.thehawk.in",
+   "topic": "Foreign investor flows",
+   "ts": "2026-12-27T13:36:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11234,11 +11239,6 @@
   }
  ],
  "seen": [
-  "3e9acf251eb16cd1",
-  "25c963dd09b6d4b4",
-  "1f97f1bcca0da9c9",
-  "414abdcf1a508540",
-  "9debaccdf3d7f77f",
   "637ab52952e582ca",
   "52893835e8f4cb70",
   "49ed680b125117ce",
@@ -15233,6 +15233,11 @@
   "364c3f1c1fae3927",
   "a86b61b0fa4b9d3a",
   "dbe7ac31bb913531",
-  "31e8ddb228b2c37a"
+  "31e8ddb228b2c37a",
+  "4741f850837d58d7",
+  "9ffa42bce12c0fa4",
+  "0a6fd4692dc16827",
+  "17c1a75979478a66",
+  "d4ad8aef57dd10d3"
  ]
 }
