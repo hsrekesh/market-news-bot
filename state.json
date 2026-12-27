@@ -34,32 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "e66d70e16b362efd",
-   "impact": 3,
-   "line": "TRAI released a new order regarding tariffs for domestic leased circuits.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1dadllmTFVZU0lXc05hazdPU1dEMVI1NlQ2Y0JYbUtCTkRnbC1Oc3QtblNHZnNLWnlPTmo5a1lIZ1ZfMDY1ekdiT253c0p1ZUFPYk5CTjB6c0lsNTIxb0FKSFYySEVXci1fS180YVYzYVpCRW92bGhBdVZlZDExM1Z4RkRNX29CdVNBQmdZbHRhN1lZbXFOZDRLdGx1NFVQQTZFUE9NelkxMlQzMi1iaVZVVU56THlsV28zejdZRGVjN09ic2xxYzhDMmRGZW42OFZaeGdYS1M2c0VVdlpmbnJvN2FESFJ6Q2NWai1R?oc=5",
-   "norm": "trai releases telecommunication tariff 73d amendment order 2026 regarding tariffs for domestic leased circuits",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New tariff orders for telecom lines impact infrastructure and telecom service providers.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Indian Infrastructure Magazine"
-   ],
-   "title": "TRAI releases Telecommunication Tariff (73d Amendment) Order, 2026 regarding “Tariffs for Domestic Leased Circuits” - Indian Infrastructure Magazine",
-   "topic": "Telecom tariff regulation",
-   "ts": "2026-12-23T06:16:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "corporate",
    "id": "4683a96935f4f428",
    "impact": 3,
@@ -10235,6 +10209,32 @@
    "ts": "2026-12-27T00:06:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "4cd4b8e6a2807555",
+   "impact": 4,
+   "line": "Russia launched fresh attacks across Ukraine after the Christmas ceasefire ended.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT0tCTGdNcVhGMEg2R29icVNnYllhYWpVcFd2U1Jyc19wVzVqRjBvdUlINzNUcnRPVmJOZjI4Nk9DTEFaOTFIOVlhR0p6bk9aWXJYYWhkNUNOM243MGVsSHlWWVFVTndJbmRNcTlwX2JvWHp1VEZ5eHZMbkpaSHRJSkNjVHNKRTV0RWlIaTJuQWdsNnoxQ09XaDZjdlRpbXhmYTJSdjVqME1hbUpoUmdPcmMyR1VWVHVHbmZPblp6b2tMZmNJUHlYeVZGZFZZcHpjcXhRUWQ4aUs1MmxmQzI1UnlLLWMtcTh30gHuAUFVX3lxTE9ZSmhZaHJwdkRJVXhoLUF0Wlo0Q3lXOG1BTUdRRE5jWlJPUGR1NlJpR2xaSU1rNzY2NFFibWl6WmNlcURUOWkxWVBORS1NOS1iZFRuSFd5LUQ5QnZaVUd3Y2s4REZqZldSTEEyZTE2S0dvV0tkNHVuLTdYNEQ5eHNlZ3JrQ092ZjU4QzFZSGRhdU5kUDdGMGZnZDI2V1c0RlZYdEZUdFluVk1PQ2k5ZWFTWUE5Szh3TmtTSVhkTXA3eXo2OVREbEtaWTB1WXpRWlkwWEhGbjV2b3JSQ1pRMXBpR1Q3X3VoT3NibzRjWXc?oc=5",
+   "norm": "russia launches fresh attacks across ukraine as christmas ceasefire ends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical conflicts in key regions can create volatility in global energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Russia Launches Fresh Attacks Across Ukraine As Christmas Ceasefire Ends - The Times of India",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-27T02:08:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11284,9 +11284,6 @@
   }
  ],
  "seen": [
-  "0ed5d64e5578c515",
-  "987b9aa075d03d27",
-  "52385f9cdbf50de6",
   "f394d18665b8f3f9",
   "86f98b656bdf64a5",
   "b8e4eedaf910e5f7",
@@ -15283,6 +15280,9 @@
   "a5e55c406444a0ff",
   "d685d6621625bd75",
   "973c7801d446bf97",
-  "df5faf504bfbba92"
+  "df5faf504bfbba92",
+  "116cb283a9437dc6",
+  "b61c095d82fc3cb8",
+  "4cd4b8e6a2807555"
  ]
 }
