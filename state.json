@@ -99,40 +99,19 @@
    "ts": "2026-12-27T22:15:53.260677+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices reduce import costs and inflation pressures for energy-importing nations like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1aUhCdmk0SXRKdC1hNi1uWHY5TjgtWWJoU25PTkluMkNCYTlxVkRpMmdlaW1NUVByRzFob0NYWC1ZQUllSUVUeHNYbVhoR0hi?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (informeia.com)",
+   "title": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks during 2026.",
+   "ts": "2026-12-27T22:45:53.205088+00:00",
+   "verdict": "negative",
+   "why": "Markets care because foreign investors bring huge sums of money into Indian companies, and their exit can pull down stock prices and weaken the rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "23421c5f8d40ed9e",
-   "impact": 8,
-   "line": "The Reserve Bank of India reduced the repo rate by 50 basis points to 9.0 percent.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVlmVFNMTnVXclF3Qjl4eEp4Z2lFel9Kb0ZpeEg0X3phRmgxOFVhbXR5NzFzMGt4VHdkME5kWEJqZTdYWWVOY3BuS0JZMnNqYUE3eTlvWlhEZnB6dkxvR2NjdW8yUkVhMEl0N2s1SEY5SUs5bHhSNnNkTzFLcXd1R1RjZlZmaGI4QlJIUGhNNWxOVFRK?oc=5",
-   "norm": "repo rate reduced by 50 basis points to 9 0pc",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower borrowing costs can stimulate credit growth and loan demand.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper home loans tend to boost buying interest in the real estate market.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The Financial Express"
-   ],
-   "title": "Repo rate reduced by 50 basis points to 9.0pc - The Financial Express",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-23T12:24:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10244,6 +10223,32 @@
    "ts": "2026-12-27T18:31:23+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6a44e1547c01fb0d",
+   "impact": 7,
+   "line": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks during 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1aUhCdmk0SXRKdC1hNi1uWHY5TjgtWWJoU25PTkluMkNCYTlxVkRpMmdlaW1NUVByRzFob0NYWC1ZQUllSUVUeHNYbVhoR0hi?oc=5",
+   "norm": "rs 1 06 lakh crore fpis exit indian stocks in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Large foreign capital outflows generally hurt broad market sentiment and heavy sectors.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "informeia.com"
+   ],
+   "title": "Rs 1.06 Lakh Crore: FPIs Exit Indian Stocks in 2026 - informeia.com",
+   "topic": "foreign portfolio investment",
+   "ts": "2026-12-27T22:33:58+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11293,9 +11298,6 @@
   }
  ],
  "seen": [
-  "6dd9625312d20f72",
-  "d25db161c1916bc4",
-  "8bfbf2c810a3a910",
   "6775a7c01fc4ee3e",
   "d730c34b083d05f2",
   "cfc0266ae02cde63",
@@ -15292,6 +15294,9 @@
   "fc9ba1490f667512",
   "b6534379d6f0d24d",
   "e1d1e8d3cea17790",
-  "70ea41fb363ca7f8"
+  "70ea41fb363ca7f8",
+  "716d7ff6e4baedb3",
+  "16eec05c18050270",
+  "6a44e1547c01fb0d"
  ]
 }
