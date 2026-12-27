@@ -19,61 +19,29 @@
    "ts": "2026-12-27T05:45:50.646153+00:00",
    "verdict": "mixed",
    "why": "Markets care because these indicators reveal the overall health of the economy and dictate foreign investment trends."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEJrZk5PM0ZqUDItYjRGekZiblltXzJTYUhaS3BMSjk5Rnd3cFJzVldTaGpzeVhiYXV1ZXRlSGhIczNoOXVpTmRDbEtWT1c1LXBGc3dQcEhxNUR3OUd2LUtLTE5xa3p2NEZodWJNVm1KdGFGZWRSenBrZ3JfWEFMWmlyLXNWNWxJUS1PZjY5VW1ULVRwcHk0M3FSM3BLWFlfdEZjUA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Mathrubhumi English)",
+   "title": "Crude oil prices, foreign investments, and factory output data will drive the Indian stock market in the final week of 2026.",
+   "ts": "2026-12-27T06:01:21.110293+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch these key indicators to gauge the health of the economy and investor sentiment."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Foreign investors pulled out over Rs 13,000 crore from Indian markets in just four days.",
+   "ts": "2026-12-27T06:01:21.110293+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by large foreign funds can pull down overall stock values and affect investor confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "dad10a0f0633be8e",
-   "impact": 5,
-   "line": "Brent crude oil prices moved away from $94 as tensions in the Middle East grew.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3lfMk1LQ213MDBNUFVreVRJSkZ3d0Z4SW9xeWtGUEFWaHhqM1dKSHVUbV9Qc0FCbGtvd05fOVlfcEpDWDZSYVptSFB0MjI0R0Rmd3h2Y29BNFk3cF9yc3pSYm55Z3B5NGZvcjVKRVZ5dWZoWng3MnJaZ0FrLVNxSjhweFBfWlNCTnZxUnFwd3AtYWZ6Tk12dGI2MEZHZw?oc=5",
-   "norm": "brent crude oil prices retreat from 94 as middle east supply risks intensify",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price movements impact energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "EBC Financial Group"
-   ],
-   "title": "Brent Crude Oil Prices Retreat From $94 as Middle East Supply Risks Intensify - EBC Financial Group",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T07:57:52+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a515abd444d52cdc",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell due to high oil prices and foreign investor selling.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDNrMWQ5SklTb0M4dEZlM3IyakhEemJwRF9OTXVJV1AxbDMtcGdYZ2l1NUV3MVNMTEpSMXZER0xjYTVpMFRJVGRDd2k2b0tuTTdCNW9LdWFvS2xORUtraGFYdFlZQUN1RnRCT3pEVGVpTHYydW5XLTlXTDJiNGFRN2tsbzBjSkpYWkxnT0d6UzJCYmN6dEV2cWdsWmtyU1ZPb25yZHZzQWhaYmFjR2dPVkZ5bjZYVXdaRGF6T1R0V0JlWnV6dUVvckFwaWsxTHAwaW5SdTBtVFk?oc=5",
-   "norm": "market midday 23 december 2026 sensex and nifty fall high oil price and fii selling hurt sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "High oil prices create cost pressures",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Market Midday, 23 December 2026: Sensex and Nifty Fall; High Oil Price and FII Selling Hurt Sentiment - Kotak Neo",
-   "topic": "Stock market fall",
-   "ts": "2026-12-23T06:51:14+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10221,10 +10189,67 @@
    "ts": "2026-12-27T05:37:27+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b0ca53b89a5cd897",
+   "impact": 5,
+   "line": "Crude oil prices, foreign investments, and factory output data will drive the Indian stock market in the final week of 2026.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEJrZk5PM0ZqUDItYjRGekZiblltXzJTYUhaS3BMSjk5Rnd3cFJzVldTaGpzeVhiYXV1ZXRlSGhIczNoOXVpTmRDbEtWT1c1LXBGc3dQcEhxNUR3OUd2LUtLTE5xa3p2NEZodWJNVm1KdGFGZWRSenBrZ3JfWEFMWmlyLXNWNWxJUS1PZjY5VW1ULVRwcHk0M3FSM3BLWFlfdEZjUA?oc=5",
+   "norm": "crude oil fii activity iip data to drive markets in final trading week of 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Mathrubhumi English"
+   ],
+   "title": "Crude oil, FII activity, IIP data to drive markets in final trading week of 2026 - Mathrubhumi English",
+   "topic": "market weekly drivers",
+   "ts": "2026-12-27T05:37:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "25ee4f8ae9400d15",
+   "impact": 7,
+   "line": "Foreign investors pulled out over Rs 13,000 crore from Indian markets in just four days.",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB?oc=5",
+   "norm": "rs 13 805 crore selloff in 4 days 1 1 lakh short contracts why fiis are turning bearish on india again",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Broad market selloffs led by foreign funds impact large-cap shares.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times",
+   "topic": "Foreign investor selloff",
+   "ts": "2026-12-27T05:44:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: RBI and rates": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T05:31:16.841218+00:00",
@@ -11270,10 +11295,6 @@
   }
  ],
  "seen": [
-  "d72723d308e1a23c",
-  "a895128259cc96ce",
-  "f6a0a0049fe7502b",
-  "2cc137cf1f1330f4",
   "4ba605cd28a6d75e",
   "d414d465280c7de4",
   "dd762dc93893becf",
@@ -15269,6 +15290,10 @@
   "c3b3c9dde0bec10e",
   "abe54743c262be20",
   "4544418e13e4c7b3",
-  "abe97fed5854ba6d"
+  "abe97fed5854ba6d",
+  "4167afe4b629498b",
+  "378c5a13d4315e23",
+  "b0ca53b89a5cd897",
+  "25ee4f8ae9400d15"
  ]
 }
