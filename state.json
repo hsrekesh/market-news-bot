@@ -39,62 +39,29 @@
    "ts": "2026-12-27T09:15:59.336748+00:00",
    "verdict": "mixed",
    "why": "Global investors watch US interest rates to decide where to park their money. Changes there quickly shift money flows into and out of emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUZNZUtMMEJMRUNranJNTG15c0RLeUozQXE4OVNTbXFNV1VFN3Q5emt6aS1KSVdRUDNpMEZZX0NBNWt1SXI0YkVaUGRPbHRfMXNCdlBydzlBRWZmZU5NRUxaSUJUWC1MbWNOeDN1ZEx4UGF4Q3lIQ1dWME5PVUxoVzBhQ1hWMnVBRmUtVk1vUk5mNVJWWmt4SUl0RHo0cHB5UzdldkdEZ2QxQnZkVnVmRUFIU0NIQ3FUT0F6ODBfZngzZ2lhZ3ZlNS1jLXdpcU85NWZvQzR0Yk9mYV9WNW5QdTZYbXHSAewBQVVfeXFMUEFQQWJrWlF4WWFVNmZoc2hZMVp1VnVfQzBPWXVQNE0za3g0SkZjbFNKUTlEcklZTUJHdExFcHM4RTZDR1RFSUNDNWdDSGtGVm5DZ252c2lFSmNaLXRGcm53QXA2aVhtVVBFQU1ENmlUd1JFOGptX1FFc2dKbF9nMW5wbHVTdi1CbHpaaTJiNWF2N2JyZmIyUEpNdUV0WEV1aW4tY1FWQ3pva3ZqVzJ5eGdNSEVuWUdnRm5UTDFEdjZ1WXBsOW1PTWF6Ry1YVGNmWmowcWJKVkM5NTZ0c2d0RzRTc1ZsaGNaem0xNkI?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Analysts say oil prices, foreign investor trades, and industrial growth data will drive stock markets this week.",
+   "ts": "2026-12-27T10:01:20.803691+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices, foreign money flows, and factory output data directly shape investor confidence and broad market trends in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnM0ZWxDbloySzVEQ2lYcENEd2pPT29heXFiM2FHaW1yYkdsbDNSN2hJWFcyczRiM3RBelVEYmRKWXNkaF9sZVZBVFZ2QkNna0FiclpXWlpVdU1rWXgySEZnYWRuYjRmTHdVTUJjR1lmaUkxQ1VNclN1NnBINWVJZkIwTWo4dGxsVzE3SFE2RjJOVk55U2x1dkN3ZWc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "Foreign investors put ₹31,958 crore into Indian stocks during December.",
+   "ts": "2026-12-27T10:01:20.803691+00:00",
+   "verdict": "positive",
+   "why": "Markets care because foreign investments bring in large amounts of capital that can influence stock prices and overall market direction in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "dec565aac9b28ae2",
-   "impact": 3,
-   "line": "Brent oil prices remain stuck due to conflicting pressures from attacks and US stock builds.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbEdycjQ2MzhUWXkzNnJST2hqSURfUWNYWDhRY2FiN29fTW9LUldiNnJBWndUb2k3ZXQ5RV84MHBXRXg5d1R6cmU3OGw0U0JBS0pSZU5PN1FRY2pCNnpUNF9pOU9qNTZicTdEaWZONUVXMTYtdzN0Z1BYSWkxMFJWejczSnpBLVNUNllXY3N0RWJQT28?oc=5",
-   "norm": "brent in limbo amid houthi attacks and us stock build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are balanced between supply worries and stock builds.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "https://www.engine.online/"
-   ],
-   "title": "Brent in limbo amid Houthi attacks and US' stock build - https://www.engine.online/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T10:05:01+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1ee4b920d3af31c0",
-   "impact": 6,
-   "line": "Foreign investors put Rs 83,318 crore into Indian financial services in November 2026.",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNVWQ3TVVzbUZZTGdOT1RNemk0bmFrbnd6bkIydF96QTJuaGk2Yk1fbF9QWkRoajgtclF1bDRpaUJlb2FjdlJfeFM4RXA0UTNKZk9KWFQ0M21xX3lERlRLVTJYY043d09KN2VaaGx3c1NRZDdMZWdwcU9Wb1dSNUNwSFZqajUzNGlNYkloYXZoM0tkOE9mVWV5eGNXMGNYakVYMWR3TFU3a3B4cXE4amdHeXJCdU5NS2hLbm9ZUW9rZFl4ZjlKbmgxYzhiQkF1NmxwYndNYVZkeXA5TlkzSjJyUGdqZ2NYa1Y0WjlQTWoxaXU2N0g0OHUxWkd3ai1jZlJtc3ZIcktSbXliNHpWU3RNSTZFWEhneFJtMXVraUU4c0N5ZjhmemZiOTZ6UEFmcUxCQ1NTSG1pZVVjOGVqbTJ5ejhiclNQZ010RDRvSTZXTUJCUGVvRHA0MTVMWmFhQnRkSFdjY1ZUQkw2UQ?oc=5",
-   "norm": "financial services led fpi inflows in november 2026 with rs 83 318 crore sebi bulletin",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Massive foreign fund inflows into financial services directly benefit banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dailyhunt",
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Financial Services led FPI inflows in November 2026 with Rs 83,318 crore: SEBI Bulletin - Dailyhunt",
-   "topic": "Foreign Portfolio Inflows",
-   "ts": "2026-12-23T10:38:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10205,6 +10172,52 @@
    "ts": "2026-12-27T08:58:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c6eb8aa1d84e8e66",
+   "impact": 5,
+   "line": "Analysts say oil prices, foreign investor trades, and industrial growth data will drive stock markets this week.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUZNZUtMMEJMRUNranJNTG15c0RLeUozQXE4OVNTbXFNV1VFN3Q5emt6aS1KSVdRUDNpMEZZX0NBNWt1SXI0YkVaUGRPbHRfMXNCdlBydzlBRWZmZU5NRUxaSUJUWC1MbWNOeDN1ZEx4UGF4Q3lIQ1dWME5PVUxoVzBhQ1hWMnVBRmUtVk1vUk5mNVJWWmt4SUl0RHo0cHB5UzdldkdEZ2QxQnZkVnVmRUFIU0NIQ3FUT0F6ODBfZngzZ2lhZ3ZlNS1jLXdpcU85NWZvQzR0Yk9mYV9WNW5QdTZYbXHSAewBQVVfeXFMUEFQQWJrWlF4WWFVNmZoc2hZMVp1VnVfQzBPWXVQNE0za3g0SkZjbFNKUTlEcklZTUJHdExFcHM4RTZDR1RFSUNDNWdDSGtGVm5DZ252c2lFSmNaLXRGcm53QXA2aVhtVVBFQU1ENmlUd1JFOGptX1FFc2dKbF9nMW5wbHVTdi1CbHpaaTJiNWF2N2JyZmIyUEpNdUV0WEV1aW4tY1FWQ3pva3ZqVzJ5eGdNSEVuWUdnRm5UTDFEdjZ1WXBsOW1PTWF6Ry1YVGNmWmowcWJKVkM5NTZ0c2d0RzRTc1ZsaGNaem0xNkI?oc=5",
+   "norm": "stock markets this week oil prices foreign investors trading activity iip data likely drivers say analysts",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Directly driven by fluctuations in global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts - NDTV Profit",
+   "topic": "market weekly drivers",
+   "ts": "2026-12-27T09:22:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "bbbddd1b6631dd72",
+   "impact": 6,
+   "line": "Foreign investors put ₹31,958 crore into Indian stocks during December.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnM0ZWxDbloySzVEQ2lYcENEd2pPT29heXFiM2FHaW1yYkdsbDNSN2hJWFcyczRiM3RBelVEYmRKWXNkaF9sZVZBVFZ2QkNna0FiclpXWlpVdU1rWXgySEZnYWRuYjRmTHdVTUJjR1lmaUkxQ1VNclN1NnBINWVJZkIwTWo4dGxsVzE3SFE2RjJOVk55U2x1dkN3ZWc?oc=5",
+   "norm": "fpis invest 31 958 crore in indian equities in december so far",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "FPIs invest ₹31,958 crore in Indian equities in December so far - News On AIR",
+   "topic": "foreign portfolio investment",
+   "ts": "2026-12-27T09:58:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10219,7 +10232,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "24d5aeac91793c49": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11255,18 +11267,6 @@
   }
  ],
  "seen": [
-  "36bd2648b70b9a3e",
-  "c268fdb1c6b508f4",
-  "13616b835bd17d28",
-  "96e21281a4b61f0f",
-  "ba4f45f9fa689f93",
-  "c0272e68d2ff87f8",
-  "36489fd0aa4ca421",
-  "c17c0f54a359063b",
-  "e8647b3aa6097896",
-  "2d49890d9b4b4cb6",
-  "1c974ea34cb083ee",
-  "c303bb8b0f2a9d9c",
   "e93876932ec8ea22",
   "1a7c1833cbed422b",
   "b52f73f0ac6cf509",
@@ -15254,6 +15254,18 @@
   "c2b962e6a62a2e1f",
   "4803ab7133f7e8dd",
   "7f90d7c19492303b",
-  "84bfa3414fbb4d03"
+  "84bfa3414fbb4d03",
+  "255b963b0f2c2fd8",
+  "caad166c13bb0575",
+  "acf4857e68bbcb95",
+  "300a67a979f2c682",
+  "9e230f1c02e9545b",
+  "569a5e7f8eedb12f",
+  "125f451fcfffe763",
+  "690afb6bfe7ea125",
+  "0e00ef4b718ec6b3",
+  "c6eb8aa1d84e8e66",
+  "24d5aeac91793c49",
+  "bbbddd1b6631dd72"
  ]
 }
