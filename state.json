@@ -10148,7 +10148,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: RBI and rates": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
@@ -11194,8 +11199,6 @@
   }
  ],
  "seen": [
-  "2fa0ca1ddfa22ae0",
-  "41fc88be28f2f1aa",
   "bd94181b8826e7c4",
   "378dfe434ac3b554",
   "905a04b700b96dfa",
@@ -15193,6 +15196,8 @@
   "59c2d93cb8ce2dcb",
   "86038f4a58050784",
   "032ac37c3bdab26a",
-  "e16768b093cd5f41"
+  "e16768b093cd5f41",
+  "3ef9de9843c156eb",
+  "25c29ea2fca8a8c4"
  ]
 }
