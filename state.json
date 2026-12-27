@@ -1,122 +1,47 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR1RrSWtyRHE3UFpuc0JRNHhvSGJpOUpkY1d5YnE0Y0dPeDFvU0Jnc0cwVVJSbFJDME1rR3k1TFJWenVRZmtBZjFpR25KMlZQOWNYaFR0WFpwYS01M3FjMw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (informeia.com)",
+   "title": "Foreign investors pulled out Rs 13,805 crore from Indian stocks, dragging the Sensex and Nifty down by 1.7 percent.",
+   "ts": "2026-12-27T09:15:59.336748+00:00",
+   "verdict": "negative",
+   "why": "Markets care because foreign investors hold large stakes in Indian companies, and their sudden exit drains money out of the stock market."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS1RUemhXSW0yR3JyaW9DS2JPZFZsdUdPbFBlcTVFX2pmWUFCSUt2NW1VcHktUlh3Z0dYNHNVLTFzOVlOZy1scG5ZLWx2akxmb2paYzRPQ1dpdWFIZnk5UnJ2cmhlbEQ2c0pFYi0xT00ta1NNWDhiT3pESHdoR0c1enJyLU0yY0JlOUpXdFdrYk5sM05LR0R3NlZIckUyYkh4cDlPT2UxQVM4RjZ6WUJpNHlwdXBZd2FEQTFXYTRhcUFWdG92aV9zNmNJSGN0WG9NcmxjTE54RUQ1dkU0WDVRMF9TN3NMNjRXQVU3UVp0cnlGeUNGUWhvSHd2emZiUEZuTzF2dDAtTzZKWlhHRlFlNndBVUM5TVR5cEdqM1dB?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (Dailyhunt)",
+   "title": "Upcoming stock market triggers include the NIFTY50 monthly expiry, auto sales numbers, and foreign investor activity.",
+   "ts": "2026-12-27T09:15:59.336748+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about these regular updates because they reflect the health of businesses, consumer spending, and the direction of foreign money."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXdmZTkxQS1yX21UYncyZWpiT3Fmckd5T3FOUmNBMktEMGtPbTMyT2hvRzBDeGxhb0FtMkQyY3d0MjdnNWF2bGJ0TnRFczQ0VkM4aHozMHVBVnpJVy1BZzN5QXBkSE1BRUdqTDBYdkZCdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Report.az)",
+   "title": "Reports say Iran plans to stop selling crude oil.",
+   "ts": "2026-12-27T09:15:59.336748+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any potential disruption in oil supply can push up global crude prices, affecting import-dependent economies like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Business Times)",
+   "title": "Wall Street looks at the US central bank's notes and thinks about another interest rate increase.",
+   "ts": "2026-12-27T09:15:59.336748+00:00",
+   "verdict": "mixed",
+   "why": "Global investors watch US interest rates to decide where to park their money. Changes there quickly shift money flows into and out of emerging markets like India."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "067ac7084e0f0052",
-   "impact": 3,
-   "line": "The Reserve Bank of India released the full auction results for Treasury Bills.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-   "norm": "treasury bills full auction result",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks participate in government debt auctions for managing short-term cash.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Treasury Bills: Full Auction Result",
-   "topic": "Treasury Bill Auction",
-   "ts": "2026-12-23T10:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "feb464ec3eb5a556",
-   "impact": 5,
-   "line": "Shares of Indigo and HPCL fell after global crude oil prices surged 4% to $94.20 due to West Asia tensions.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3g3WVlhSGZyMWlLSmdleVpUVDluY0pHbFlLZHFwenNGcXczSTI3RUFmVWVraklFZVFyX3VfcF80QjFPNm9aUFNnWWhvRWM3czFIQS1XTHE3dFgydk84TklldFRJYzN0WnJrYTFMMkdhU1Z6WTZOSjlBQmljXzBjYzdHVExWQWhKMUs5UGR1VTMtTzcwb3ZjdnJpZ1o2RE5ZY3ZEelZXaWdWYmdLMFZJTVNXaVFCTnZqczVZa0tUelJqeS1OQ1h1Zzljc19acFhP?oc=5",
-   "norm": "indigo stock price hpcl share price fall as brent crude surges 4 to 94 20 amid west asia tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices negatively impact refining margins and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Indigo Stock Price, HPCL Share Price Fall as Brent Crude Surges 4% to $94.20 Amid West Asia Tensions - Kotak Neo",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T09:36:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7f40532d319d475d",
-   "impact": 4,
-   "line": "World shares are mixed after technology and chip stocks fell in the US.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTZGMzg4QTZBRGFfR2tEekZ2RER4R3lXRFhzaGNyRGQ5Y05za3VnY2s2XzJqTmhQckxvcXVWek50QkN5Q3B5TDV3MFhZZEpETm41NjM4S0JzU08yLTg3R1BwVGJ4emhpbFZRbktoOU1FMFdiTUw4c01tdHI0VmM5Znc2T2FZdDJXX3lUNHV3eHppX1ZzUWJTUHp0d01OcTRrWXhrSElyTHhhNWJiWFpIY0xnWDBabTR3bUpN?oc=5",
-   "norm": "world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Brent crude oil prices fell by three percent.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Chip stocks sank on Wall Street.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "KOB 4",
-    "WTOP News",
-    "Yahoo! Finance Canada"
-   ],
-   "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3% - KOB 4",
-   "topic": "Global Stock Markets",
-   "ts": "2026-12-23T10:02:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "f3cf622cfa7659ff",
-   "impact": 5,
-   "line": "Indian Railways has approved 289 new infrastructure projects covering thousands of kilometers since financial year 2024.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdHNzSGJQZjg4T3lBVmFnSW1venV3RjY1YTRVZlVqUnFCeWhpR2RURGtQTl9WU0l6a2NsdVRSaTN4VTR6UkhrbWpiTFYxaWxPdHkybnJNZFJTWUM0RmtvUTJRNkFrN2ZjcjVPeHhhajV5b0wxYXJKV2ZvNy0zVWQtR0R2Tm5GYzZCbEs1MVJ4cXg2NlA0WTk0SEpXV2tzSVZmb2lBQ0huMzB1YmlxZzh4NjdhOUtHVVN0bmJGZ09SMkZ1NnFjcHRpN1NBN0hNN2R3ZmVUcE5DeVR4Wlk0SkVHcTJwVlRwc2ZTS1NpMl9KMnhhSXRnbGfSAYYCQVVfeXFMUDN0YlJMZm9FQ1hEc0NxRWJhRzhEWUFDVVRVTnVSMGpQenJ5QlFiSDdUZHVoXzhVdVo3MEJGYjVDY2NRRlZ2VXpQbkRKWmdSaHJYX3dnRnFjbVlzbEs0MFBQMVJCQmtGWjFaM1UzNHMyTzZJRWxyTlZJckZfQXhxVnBIWU5rOUZBWG01MmlhRllpcUNqQjA1aW9wZEZFLTdIX29UU1JMQ3ZieGtZd2Iwci1xTlR6dUtTQlhMdEwyQ2xka1VwMWUzdmRiQXdrT2NBU0ZyYVI3MGRUWEE4OUY2UTFJcW8zOGFyYXRjWGt0bTF0cjJpQkZTcC1zdWpHeXdnWlo5QmxLQQ?oc=5",
-   "norm": "indian railways sanctions 289 infrastructure projects covering 16 637 km under pm gati shakti national master plan since fy24",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Sanctioning of large railway infrastructure projects directly benefits construction and engineering companies.",
-     "sector": "Infra"
-    },
-    {
-     "direction": "up",
-     "reason": "Railway expansion increases the demand for steel and other industrial metals.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Swarajya"
-   ],
-   "title": "Indian Railways Sanctions 289 Infrastructure Projects Covering 16,637 Km Under PM Gati Shakti National Master Plan Since FY24 - Swarajya",
-   "topic": "Railway infrastructure projects",
-   "ts": "2026-12-23T09:39:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10182,6 +10107,104 @@
    "ts": "2026-12-27T08:32:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e3204103e8828726",
+   "impact": 7,
+   "line": "Foreign investors pulled out Rs 13,805 crore from Indian stocks, dragging the Sensex and Nifty down by 1.7 percent.",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR1RrSWtyRHE3UFpuc0JRNHhvSGJpOUpkY1d5YnE0Y0dPeDFvU0Jnc0cwVVJSbFJDME1rR3k1TFJWenVRZmtBZjFpR25KMlZQOWNYaFR0WFpwYS01M3FjMw?oc=5",
+   "norm": "rs 13 805 crore fii selling drags sensex nifty down 1 7",
+   "official": false,
+   "sectors": [],
+   "sentiment": -4,
+   "sources": [
+    "informeia.com"
+   ],
+   "title": "Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com",
+   "topic": "Foreign investor selling",
+   "ts": "2026-12-27T09:07:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "58d5e0a1f7a1bd77",
+   "impact": 5,
+   "line": "Upcoming stock market triggers include the NIFTY50 monthly expiry, auto sales numbers, and foreign investor activity.",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS1RUemhXSW0yR3JyaW9DS2JPZFZsdUdPbFBlcTVFX2pmWUFCSUt2NW1VcHktUlh3Z0dYNHNVLTFzOVlOZy1scG5ZLWx2akxmb2paYzRPQ1dpdWFIZnk5UnJ2cmhlbEQ2c0pFYi0xT00ta1NNWDhiT3pESHdoR0c1enJyLU0yY0JlOUpXdFdrYk5sM05LR0R3NlZIckUyYkh4cDlPT2UxQVM4RjZ6WUJpNHlwdXBZd2FEQTFXYTRhcUFWdG92aV9zNmNJSGN0WG9NcmxjTE54RUQ1dkU0WDVRMF9TN3NMNjRXQVU3UVp0cnlGeUNGUWhvSHd2emZiUEZuTzF2dDAtTzZKWlhHRlFlNndBVUM5TVR5cEdqM1dB?oc=5",
+   "norm": "week ahead nifty50 monthly expiry auto sales us fed minutes and fiis activity among key market triggers to watch",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Upcoming auto sales data will show vehicle demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Week ahead: NIFTY50 monthly expiry, auto sales, US Fed minutes and FIIs activity among key market triggers to watch - Dailyhunt",
+   "topic": "market weekly triggers",
+   "ts": "2026-12-27T09:13:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ec26dd263c8e9811",
+   "impact": 5,
+   "line": "Reports say Iran plans to stop selling crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXdmZTkxQS1yX21UYncyZWpiT3Fmckd5T3FOUmNBMktEMGtPbTMyT2hvRzBDeGxhb0FtMkQyY3d0MjdnNWF2bGJ0TnRFczQ0VkM4aHozMHVBVnpJVy1BZzN5QXBkSE1BRUdqTDBYdkZCdw?oc=5",
+   "norm": "iran plans to stop selling crude oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil supply changes affect energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Report.az"
+   ],
+   "title": "Iran plans to stop selling crude oil - Report.az",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T08:59:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ebea82e092a8a9f2",
+   "impact": 5,
+   "line": "Wall Street looks at the US central bank's notes and thinks about another interest rate increase.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+   "norm": "us fed minutes in focus as wall street weighs another rate hike in january 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global interest rate trends affect foreign fund flows and borrowing costs for local banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Business Times"
+   ],
+   "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
+   "topic": "US Fed rates",
+   "ts": "2026-12-27T08:58:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11231,16 +11254,6 @@
   }
  ],
  "seen": [
-  "debe5ea0224ae1ad",
-  "f28689280df2d9b9",
-  "017d025efc449241",
-  "5960dc80e2b2e112",
-  "8db6cc6886023d19",
-  "0678bffa899f1ad0",
-  "5c09897ea88f261f",
-  "b375e4a21948dd99",
-  "87cd3c95eb352763",
-  "3310793dc5007bc6",
   "f9716aae98c7bbd7",
   "4c49c64de2b2d6bd",
   "06460eadbddc2a6d",
@@ -15230,6 +15243,16 @@
   "01e34fe063887a44",
   "3e2ff650797eb917",
   "79162a56bb3d1dda",
-  "560ba3d93b288e78"
+  "560ba3d93b288e78",
+  "5ab564df9133bd5d",
+  "ba473efd7e1dc93c",
+  "f12c7b02580ba46f",
+  "1bc77de1d36834e0",
+  "0a300fb2b5c70c0c",
+  "e12b3406b538fc7e",
+  "e3204103e8828726",
+  "58d5e0a1f7a1bd77",
+  "ec26dd263c8e9811",
+  "ebea82e092a8a9f2"
  ]
 }
