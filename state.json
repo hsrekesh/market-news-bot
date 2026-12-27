@@ -59,35 +59,19 @@
    "ts": "2026-12-27T20:45:55.372217+00:00",
    "verdict": "mixed",
    "why": "Global markets care about US debt levels because they can influence worldwide borrowing costs and foreign fund flows."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkF3aWpBMWs2Z19KeUk4N1dqNW92S1p5ODA2dG9Pakw3WWUySm9jMzJkVWU4QmpQdGNNU1h2Tm1EX0ZyeXowTUgwUnhmbExnNG5YRTVrVHBJbjFoZFh4WVY2Vmt1NmF0WkpwaGl4eUFBaURPQnNQdHhiZ3c0OVlPeFhrVkVSeE4tT1NGQlNEbGl0VjJWeV9aT2tta0EwbGlrR3JtLTlESXVINnh6X3BVUFlEVXN0c0VZTWZhYnFjSdIBuwFBVV95cUxPeXkzZlNTdElCRzRNelo2b2Y0bUhhMzROODI0Rm52WUtjb2kyTld4dXBjS1lqZzdjLS1JV0ZSRE1kMDdCcHd4LWx6QTR3RjBvSW04MlJwN0tveGlTUU1hbnlkZDNSSjNnMlB5RlNNZHF3U21IS1gybkZjYm0tSHBXQkJfU1RrUzBNUk9HaG5BUTBKbnFhUFhtRDZ2YnJHU3RLeXNpUkh0eTFLMC1HbDZxa2lSMmJVSjF3Zll3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (cfo.economictimes.indiatimes.com)",
+   "title": "The Indian rupee fell to a record low and government bond yields spiked due to rising oil prices.",
+   "ts": "2026-12-27T21:01:25.838033+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee and rising bond yields increase import costs and borrowing expenses for the entire economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2f9649884f089dd5",
-   "impact": 4,
-   "line": "The Indian stock market rose slightly after oil prices went down.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFd5enNnbDNOSjlibW9EMDBScnZEa19sb0FXZExyempDbzdXYWxnb0MxSGZEbHB1NS1hcGdlaGV1NEs3MGFoTVl0OXVFN200akdFVzc5MnRQR3VwUVVNcnVYTzY1MnVGSHhERi0xLUo3QXJLRHlZQVR1VVd6UmhYSWt6cEJQWWxhYzFld1dIQmEyVVJ0dTZLOWlkUmE2ZC1PTENyYk9faGtDWmZMSGRtQmRFRGZuNjJwRmZ5MW9BVHBscWNMXy1wMUJFUjB6UEdTNVJsSFpR?oc=5",
-   "norm": "sensex up 134 points after 2 day fall as oil prices ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower oil prices ease cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "Sensex up 134 points after 2-day fall as oil prices ease - Rediff.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T12:40:06+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10215,6 +10199,32 @@
    "ts": "2026-12-27T20:45:13+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "e973041ae9298102",
+   "impact": 7,
+   "line": "The Indian rupee fell to a record low and government bond yields spiked due to rising oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkF3aWpBMWs2Z19KeUk4N1dqNW92S1p5ODA2dG9Pakw3WWUySm9jMzJkVWU4QmpQdGNNU1h2Tm1EX0ZyeXowTUgwUnhmbExnNG5YRTVrVHBJbjFoZFh4WVY2Vmt1NmF0WkpwaGl4eUFBaURPQnNQdHhiZ3c0OVlPeFhrVkVSeE4tT1NGQlNEbGl0VjJWeV9aT2tta0EwbGlrR3JtLTlESXVINnh6X3BVUFlEVXN0c0VZTWZhYnFjSdIBuwFBVV95cUxPeXkzZlNTdElCRzRNelo2b2Y0bUhhMzROODI0Rm52WUtjb2kyTld4dXBjS1lqZzdjLS1JV0ZSRE1kMDdCcHd4LWx6QTR3RjBvSW04MlJwN0tveGlTUU1hbnlkZDNSSjNnMlB5RlNNZHF3U21IS1gybkZjYm0tSHBXQkJfU1RrUzBNUk9HaG5BUTBKbnFhUFhtRDZ2YnJHU3RLeXNpUkh0eTFLMC1HbDZxa2lSMmJVSjF3Zll3?oc=5",
+   "norm": "india rupee hits lifetime low bond yields spike tracking oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices increase costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "cfo.economictimes.indiatimes.com"
+   ],
+   "title": "India rupee hits lifetime low, bond yields spike tracking oil - cfo.economictimes.indiatimes.com",
+   "topic": "Rupee and Oil",
+   "ts": "2026-12-27T16:06:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11264,11 +11274,6 @@
   }
  ],
  "seen": [
-  "c13c107c03b42162",
-  "df96303b643b36d0",
-  "5ae000676a37b944",
-  "1cae9b965b0214b2",
-  "f5ea53bef8a9fc12",
   "085318780a20fd18",
   "f92d9d99a300c7a0",
   "f0e7efbb4c6ebe5c",
@@ -15263,6 +15268,11 @@
   "495868d7426b62e1",
   "abcc44279619a88b",
   "c46f67a2b598a933",
-  "f2e123bfc68f470b"
+  "f2e123bfc68f470b",
+  "55aeb84c824b1d66",
+  "b0d94fae0cf711c2",
+  "9c4a37d8c211b81b",
+  "c7776e4c95ff3e0b",
+  "e973041ae9298102"
  ]
 }
