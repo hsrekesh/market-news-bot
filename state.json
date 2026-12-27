@@ -39,29 +39,19 @@
    "ts": "2026-12-27T18:45:52.996335+00:00",
    "verdict": "mixed",
    "why": "Investors and businesses watch interest rate changes and record stock market listings because they signal shifts in borrowing costs and the appetite for new investments."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMERUakg0eGFDaG0zOThHQlZjX0F3Q0VBcjA4bEUtMUVTZFlia3M2aGk5a0t4M1NlZVNVX1MtemNzNWFUZFBIZG1RSVpvOTNzVzRjNV9JX2lVV2V3ejBUS1dmZHlKUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Morning)",
+   "title": "Crude oil prices fell by 3.5 percent because worries about tensions involving Iran started to fade.",
+   "ts": "2026-12-27T19:15:54.250919+00:00",
+   "verdict": "positive",
+   "why": "Markets care because crude oil prices dictate import costs and inflation trends for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1f25ae325878db73",
-   "impact": 5,
-   "line": "Foreign investor money flowing into India has jumped, raising questions about whether they will stay or move to South Korea and Taiwan.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVWVaaVY1SjBWTkdnWkc1MTNmNnhsaFg0UkxmQ2QyM1VfbTNMNDVwSXBrR0I1cTRZOXlCVVVmZGhjZlRjYS11QTlYVnN5akU0aTNwXzNaNEhaTmYwdEh1aVhwbzZSbFpKZmV3eDRabUM4MjlIeVJ6WHBXUDF5UmdsM3JVUUFWLWNIS1pmekJ5dVNRNmNvUTlsOHhWbjdueUM2TWl4Y1gteHFkSXZnSjJObTMzNnY1STNha2d6d2k5b054cTNJTXNYN1dMTWQ5SW1uZGlibF9BNmctS1FjRzE3VUtzcXZCekFSNU9ySG4tcy1VQ3NG0gH6AUFVX3lxTE9kQlVNVTB6SjY1X3ZMak1BQ2IyTGVnWGYwcXd3UEdQamJHZ2JVb01Ec2JCdEdUd2dqeUotakY2RXZyNHdhN1laVHE2NHZMY0FiN3J1T0ZwT1Y4ZGtRLUYxdGd5UzhqaldnMjJmQmd0MUxXSVJnQ1J3M1d4YWNfWERvVVFGZ2s5Q0Q5WWRtQnBBdWJrSlo1MHplanVMeWZEX0ZxZFJxcW93RlkzQ3E0ZEc2MEE3YUJMWGp2b0h1TG9udEpLcGNnMEV4Qjg0d05VWXppOUdKY3p6Y28wSGMxWGlhTnhyYmdkN0IzTE80cUw2R1AybnZ0TW90RGc?oc=5",
-   "norm": "fii inflows surge will foreign investors stay in india or shift back to south korea taiwan",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "FII Inflows Surge: Will Foreign Investors Stay In India Or Shift Back To South Korea & Taiwan? - Business Today",
-   "topic": "Foreign investor flows",
-   "ts": "2026-12-23T11:47:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10188,6 +10178,32 @@
    "ts": "2026-12-27T17:13:11+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d236119549e637ba",
+   "impact": 5,
+   "line": "Crude oil prices fell by 3.5 percent because worries about tensions involving Iran started to fade.",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMERUakg0eGFDaG0zOThHQlZjX0F3Q0VBcjA4bEUtMUVTZFlia3M2aGk5a0t4M1NlZVNVX1MtemNzNWFUZFBIZG1RSVpvOTNzVzRjNV9JX2lVV2V3ejBUS1dmZHlKUQ?oc=5",
+   "norm": "brent falls 3 5 as iran fears ease",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil benchmark prices reduce input costs or revenue measures for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Morning"
+   ],
+   "title": "Brent falls 3.5% as Iran fears ease - The Morning",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T19:11:55+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11237,10 +11253,6 @@
   }
  ],
  "seen": [
-  "b59398407766319a",
-  "4b6ee8b5949ee9b4",
-  "3c4824be7d8b525c",
-  "66561a971e55c263",
   "3b3c83d9ebda333b",
   "ae859f954588d1c3",
   "0d1d10e413e65bc1",
@@ -15236,6 +15248,10 @@
   "8632a9bac425c4d1",
   "5bc9babf80201a3e",
   "27267c4b9b649ae7",
-  "ce895f8dcbcc615d"
+  "ce895f8dcbcc615d",
+  "7b1b1aafada62904",
+  "c9c0eb632d03f079",
+  "c296f19ba5c5246b",
+  "d236119549e637ba"
  ]
 }
