@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a289c62db323d68a",
-   "impact": 5,
-   "line": "Financial markets expect the US Federal Reserve to increase interest rates by 60 basis points in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zTFhlbUJPd3Q5aHczcndHR1VEOTNBeFhXT0s5ZWpPVlFfUTBzZVFKejdwLTlHMlZqTXVKS1ctemMwb2twYXJQZklzVnJGVDVPekRVR240ME9tdw?oc=5",
-   "norm": "markets price 60 basis points of federal reserve rate hikes in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rate expectations can lead to tighter liquidity and foreign fund outflows from Indian markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TOKENPOST"
-   ],
-   "title": "Markets Price 60 Basis Points of Federal Reserve Rate Hikes in 2027 - TOKENPOST",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-23T11:31:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRjhkb29zNExTRHcyRjg4SWs3WjJjUmtXVXZZWVBNS093OEw5aWliN3Y0dlZLOUplaDJOMUNGUmMyaF83TzZvZ0dTNHAydTNGTFkxQXlTYlp1NXhRUE00WklESTQyNmtybVlSenlNWFlGbUwwM0YwRXBrZXNXOGM?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Bharat Fast)",
+   "title": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks during 2026.",
+   "ts": "2026-12-27T16:01:41.573983+00:00",
+   "verdict": "negative",
+   "why": "Markets care because massive withdrawals by foreign investors can pull down stock prices and make the overall market weaker."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10134,39 +10119,36 @@
    "ts": "2026-12-27T13:40:32+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "50bc8717ca47adfa",
+   "impact": 7,
+   "line": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks during 2026.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRjhkb29zNExTRHcyRjg4SWs3WjJjUmtXVXZZWVBNS093OEw5aWliN3Y0dlZLOUplaDJOMUNGUmMyaF83TzZvZ0dTNHAydTNGTFkxQXlTYlp1NXhRUE00WklESTQyNmtybVlSenlNWFlGbUwwM0YwRXBrZXNXOGM?oc=5",
+   "norm": "fpi outflow 2026 rs 1 06 lakh crore pulled out of indian equities",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign outflows weigh heavily on market sentiment affecting financial stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Bharat Fast"
+   ],
+   "title": "FPI Outflow 2026: Rs 1.06 Lakh Crore Pulled Out Of Indian Equities - Bharat Fast",
+   "topic": "Foreign Portfolio Investment Outflow",
+   "ts": "2026-12-27T15:43:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
@@ -11213,20 +11195,6 @@
   }
  ],
  "seen": [
-  "14e2a6a32df5de55",
-  "9f6a64744d7f77da",
-  "6ee57f3619d2e4a6",
-  "f865c7387d1caa54",
-  "5810b56793884129",
-  "2cfd6f5ccbbf40d2",
-  "01464128d021c68c",
-  "462c8d3cfd6c2751",
-  "5a10da0ae57df212",
-  "e3dad7c62d2b9f9d",
-  "36376da3ce95508b",
-  "1a5f619fd9e48c54",
-  "5de45295c2c0cc53",
-  "743ed615bd84d194",
   "81dc4918b183d100",
   "8cc7c2a5c266f5e1",
   "e4f6e35a180be031",
@@ -15212,6 +15180,20 @@
   "77a23e70855336b8",
   "a41b819a175edb9b",
   "cb542e3c82d16a42",
-  "222571b30ec1b4f7"
+  "222571b30ec1b4f7",
+  "0db36e3ebae08214",
+  "beff25285a2280c3",
+  "a5c15bee47ae72c2",
+  "ac95278517284eab",
+  "cbf38cfdfc23fe40",
+  "b389d4fc41179e90",
+  "b3b063a76d45ed99",
+  "e5e6075d36ac206e",
+  "2ee42d13ca492b59",
+  "d2df565a23c69035",
+  "e2f3e3ae6d7dd270",
+  "90616e86181449f0",
+  "020576e59c7319cd",
+  "50bc8717ca47adfa"
  ]
 }
