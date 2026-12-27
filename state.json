@@ -45,32 +45,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "b775b803f0f0a5d9",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell in early trade.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5janM0ZGIyNUJBNkxUeVkzbWc3QnFzNXdQMWlvaktycHlUdy1IaDJnYVNwNFl4QlNNTUN1Vk1VS29raW5fbjdraDZzZ2pCbHRjTDF1V2Jmay1yQ1FFX0lUR2N0UnUyRXhfLUNXWFVEUllCY0Rzdk9wb1VSMk8xQQ?oc=5",
-   "norm": "sensex nifty decline in early trade as crude oil prices rise fii outflows weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil price increases and broader market weakness",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Munsif News 24x7"
-   ],
-   "title": "Sensex, Nifty decline in early trade as crude oil prices rise, FII outflows weigh - Munsif News 24x7",
-   "topic": "Stock market decline",
-   "ts": "2026-12-23T12:05:36+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "1f25ae325878db73",
    "impact": 5,
    "line": "Foreign investor money flowing into India has jumped, raising questions about whether they will stay or move to South Korea and Taiwan.",
@@ -10188,6 +10162,32 @@
    "ts": "2026-12-27T18:36:32+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "27267c4b9b649ae7",
+   "impact": 3,
+   "line": "A news report discusses crude oil smuggling involving the Kurdistan region.",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUTXp5dm5jMVlld0x5T3VLVE93dVZqSmpwVWdvM0Y1S0VJSk1TSFRxMDlJUGJnbUIzWS00bUJzeE9TY2s4WW1qakRRSUt4UUdBUFliOWtUaDM4a3g0QW9vbzhBcUttTk5McmhlY1Vra09MNjYz?oc=5",
+   "norm": "crude oil smuggling",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil smuggling reports touch upon the broader energy and oil supply ecosystem.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Kurdistan24"
+   ],
+   "title": "crude oil smuggling - Kurdistan24",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T17:13:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11237,16 +11237,6 @@
   }
  ],
  "seen": [
-  "cb7a699cccbac293",
-  "23b047f3e63c8874",
-  "42dd35430318f5d6",
-  "00d7f35941c0dad2",
-  "d7d6fcbff9d06429",
-  "db2a16ef20d64d30",
-  "9a9d76d0ec450ec3",
-  "9a213e558bd63e08",
-  "3fd7dd656f653b52",
-  "136d8916c57e925c",
   "b59398407766319a",
   "4b6ee8b5949ee9b4",
   "3c4824be7d8b525c",
@@ -15236,6 +15226,16 @@
   "088da1ddf691459a",
   "3fbb984a316c1096",
   "c72d80b56585f8c8",
-  "91ec878bcba833f4"
+  "91ec878bcba833f4",
+  "91f49e42efd5835b",
+  "af7668da2b817c11",
+  "5cc78d1a6b169428",
+  "b592ff7bb47f05df",
+  "e5b590e8fbde6890",
+  "300e07e651c28cb4",
+  "8632a9bac425c4d1",
+  "5bc9babf80201a3e",
+  "27267c4b9b649ae7",
+  "ce895f8dcbcc615d"
  ]
 }
