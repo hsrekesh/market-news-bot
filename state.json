@@ -9482,7 +9482,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "Business Standard"
+    "Business Standard",
+    "BW Businessworld"
    ],
    "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard",
    "topic": "Foreign Portfolio Investment",
@@ -10193,7 +10194,12 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Oil and energy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T11:46:02.497895+00:00",
@@ -11239,8 +11245,6 @@
   }
  ],
  "seen": [
-  "637ab52952e582ca",
-  "52893835e8f4cb70",
   "49ed680b125117ce",
   "20367dfd495b66da",
   "87c35b26be409648",
@@ -15238,6 +15242,8 @@
   "9ffa42bce12c0fa4",
   "0a6fd4692dc16827",
   "17c1a75979478a66",
-  "d4ad8aef57dd10d3"
+  "d4ad8aef57dd10d3",
+  "953248045bf97fb6",
+  "216c8010f78d7ef6"
  ]
 }
