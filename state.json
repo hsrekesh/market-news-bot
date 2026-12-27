@@ -149,61 +149,19 @@
    "ts": "2026-12-27T08:15:49.569285+00:00",
    "verdict": "negative",
    "why": "Markets care because any conflict in the Middle East can disrupt oil supplies and push up global crude prices, impacting import-dependent countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Crude oil prices and foreign investor trading will guide the stock markets this week.",
+   "ts": "2026-12-27T08:31:14.464285+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in foreign fund flows and oil costs directly affect stock prices and overall investor wealth. These factors dictate short-term market trends."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8045c4b214d3887d",
-   "impact": 3,
-   "line": "International crude oil prices dropped due to selling pressure in the market.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE5IT3VHRXpZMXlDYnk3QlRINHYtSFNJTDUxSm9JTkpWVmpYWGRUUDI2ekItVmY5ZlRIdlpJQm1HYWUtSXIwdm9UaEFvTl8zWXZseS1SZGsxdWRYMG9Kc2xpSmVLeXJGYXRmMndNclNUT3dYY0FMTGY0djhMQ085eTBpaXB2LUVHNEZ3ZWY5b3BQdw?oc=5",
-   "norm": "brent crude falls amid intraday seller dominance and mixed momentum signals",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude falls amid intraday seller dominance and mixed momentum signals - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T09:19:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "681dad0fcabc68fd",
-   "impact": 3,
-   "line": "Traders are questioning if West Texas Intermediate crude oil prices will find support after recent downward movement.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFNvVlpxRHFMVWZJWWVwR19DcVNQYlZEOFRIbkRvak5HNi1ZUEo4S043N25EbTVJTFlSUzVXMjM5YjIteVlHVVJfUjM3LVgxV3A1Z1VjRnRhdTJ5YW16NmhjbTdnMVMxMzYzRWJCbkFwa1pLelBkV1lJbG1TUlRyTnlZNXBhWC1HY3EzYndpS3lyZw?oc=5",
-   "norm": "will wti crude oil find support amid ongoing downside momentum",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil price movements affect energy sector companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Will wTI crude oil find support amid ongoing downside momentum? - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T09:30:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10336,6 +10294,53 @@
    "ts": "2026-12-27T08:05:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "89b43c91b4a3399d",
+   "impact": 3,
+   "line": "Bond yields, currency values, and foreign investments will guide the upcoming stock market direction.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0NTQ1hzUXJBZ29kM3FYY01pMG00dFFrSkQydm5zcFp4cUQzeWxhcmJlbFZBZ2U4c3VmRGlrWElUbmRIQWFIbTRNMjdZS2lwMkFKa3JuUFhCM2YtTDR6QjVuY21Dc2Y3MjFJMlp3YUZnenBNZ0U2eVgwbzhITHA0ajZFVHBNZnJaNEI3QzBGZjdOcWJWSHFmOVJnZ3VZV0xOUzBBekF5QXJLbl9kV0psaTBzOHLSAbQBQVVfeXFMUF9DU0NYc1FyQWdvZDNxWGNNaTBtNHRRa0pEMnZuc3BaeHFEM3lsYXJiZWxWQWdlOHN1ZkRpa1hJVG5kSEFhSG00TTI3WUtpcDJBSmtyblBYQjNmLUw0ekI1bmNtQ3NmNzIxSTJad2FGZ3pwTWdFNnlYMG84SExwNGo2RVRwTWZyWjRCN0MwRmY3TnFiVkhxZjlSZ2d1WVdMTlMwQXpBeUFyS25fZFdKbGkwczhy?oc=5",
+   "norm": "stock market outlook bond yields rupee movement fii flows among key factors",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Social News XYZ",
+    "The Hans India"
+   ],
+   "title": "Stock market outlook: Bond yields, rupee movement, FII flows among key factors - Social News XYZ",
+   "topic": "Stock Market Outlook",
+   "ts": "2026-12-27T08:05:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "5305034993e48193",
+   "impact": 5,
+   "line": "Crude oil prices and foreign investor trading will guide the stock markets this week.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
+   "norm": "oil prices foreign investors trading activity may drive markets this week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Directly impacted by changes in global oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Oil prices, foreign investors' trading activity may drive markets this week - Business Standard",
+   "topic": "Market driving factors",
+   "ts": "2026-12-27T05:39:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10343,7 +10348,7 @@
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T05:31:16.841218+00:00",
- "last_risk_check": "2026-12-27T07:31:06.693179+00:00",
+ "last_risk_check": "2026-12-27T08:31:14.464285+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10383,10 +10388,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 36,
-   "ts": "2026-12-13T08:15:48.214925+00:00"
-  },
   {
    "score": 36,
    "ts": "2026-12-13T09:31:03.890474+00:00"
@@ -11382,22 +11383,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T07:31:06.693179+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-27T08:31:14.464285+00:00"
   }
  ],
  "seen": [
-  "25fe013d3836bdb8",
-  "43203aab8d318223",
-  "a58c6d756cbc5ce0",
-  "55871faa3bb3f973",
-  "9dc8f1a02f6e110c",
-  "945b2fdb1bf55d09",
-  "206ddb1b16b248ce",
-  "12f4d254f858a4f0",
-  "c472397fdfa8a3a7",
-  "65c27e66da3daa9b",
-  "d8ac8faa4ca0eda8",
-  "fb07c5c98f219e38",
-  "ad5ca0c98ba79a4f",
   "6b42a73c3240e6f8",
   "d196a15a1fee0da7",
   "d6bbff62143cad03",
@@ -15384,6 +15376,19 @@
   "a320ed23ad4e3613",
   "9fc133d7f801ffb6",
   "b9575b47ac42ed9b",
-  "ae184a395a9e5d44"
+  "ae184a395a9e5d44",
+  "35ef0c74ec9cc212",
+  "b1bc6f207ab0ac62",
+  "970e4e1fbff88c56",
+  "14636f75291522d8",
+  "e3964f48a000623e",
+  "f0113f2b0ce3ffda",
+  "0e2d897865f812ef",
+  "aa877a820f7d5e52",
+  "7c8d8201b301a9a7",
+  "19dad05995876b9e",
+  "89b43c91b4a3399d",
+  "d26c7f094a70c3b5",
+  "5305034993e48193"
  ]
 }
