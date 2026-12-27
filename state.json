@@ -10148,40 +10148,11 @@
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
- "last_risk_check": "2026-12-27T15:45:53.248331+00:00",
+ "last_risk_check": "2026-12-27T16:54:25.315339+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10222,10 +10193,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-13T16:15:48.328198+00:00"
-  },
   {
    "score": 37,
    "ts": "2026-12-13T17:31:01.326086+00:00"
@@ -11221,22 +11188,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T15:45:53.248331+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-27T16:54:25.315339+00:00"
   }
  ],
  "seen": [
-  "4f6436066569f50d",
-  "11fa27f58f402e64",
-  "463746f52431329c",
-  "80e0734af0d3e30d",
-  "ce47460ced26b28d",
-  "d1d1402dfa2e45bf",
-  "ae445cbbea39969c",
-  "75cdb2a50647df1b",
-  "a4c0ac811ea7ac2b",
-  "a712ec135ac35a78",
-  "19f53c85f52ec121",
-  "e57ba0530b74e703",
-  "21587b1be4c39b1a",
   "a9773eaed83938fb",
   "a9f1b6c02fdc9279",
   "ead9df511dcdadf3",
@@ -15223,6 +15181,19 @@
   "93a6e8a4bda95d7f",
   "6504968d100e399f",
   "fb9fa3e4cae9f626",
-  "565ccd0dc1b5795c"
+  "565ccd0dc1b5795c",
+  "1872a9012cd5b01f",
+  "7e87aa7071f912bc",
+  "abd77c60ff2ef6eb",
+  "41e31c83f2088b5a",
+  "048f3d71b7db7aff",
+  "60f3ffe402940f55",
+  "8507a4a8551eab0b",
+  "c7964491eb54fbc8",
+  "0626d4dfe1a329bf",
+  "a2788ef94fd777cb",
+  "8eb3dc7adf96d098",
+  "81bf33b4996242cc",
+  "d840063a44788b31"
  ]
 }
