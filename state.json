@@ -19,35 +19,19 @@
    "ts": "2026-12-27T12:15:55.115114+00:00",
    "verdict": "mixed",
    "why": "Global markets watch US central bank actions closely because they affect foreign investments and currency values worldwide. Changes in US borrowing costs can influence how much it costs companies and governments to raise money."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0ZGZ0I5X2gtS0VOaGtHQldSVERyWER0dHhWMUd2R1VJYkdLUk1xWXB4ZnNrQlFEWVFicUhPMFBWbENEMWJkQlhSR1llY3FrME1yZzhPUFN0bURJMHMtOVI2REppdDNjRXBLc2tCVnhfMG0tbXlpYVBxTWdFVjg2UGlWbC1HMS1sUEwwRnpITTdlSkRCNnVZSkxPaGZnWUVUSEZubGhnNUJtSjlvdF95RU0zeExsZ1VhMHZZVGhCVdIBxAFBVV95cUxOMGpzU2hBYnBHejFWRG56Yy05b0pVbTQ2NmZNbEVpdHdESW00a1dvV0x1a0x5dDlHdTNMZWJuWkFTOFotS2E1SjAxRzFHTHhTUnNKN09wM3JZVzBGUzRJMVZYaUJSWG41LThyTm14UXRNTXd1enpGRmpOUUVkVkdKUHhrbDFiVHlUdWk0XzRMN05WWjNfOF9UTW1nNUg1cHluTlZRbngxN1NDTTUzTmdkOWx4MEpQZTV5N0FDUndiSm4wYzZW?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Statesman)",
+   "title": "The Reserve Bank of India says India's export tax burden to the US may drop to 11.5% under a trade deal.",
+   "ts": "2026-12-27T13:15:54.371465+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower export taxes can boost profits and sales for Indian companies selling goods to the United States."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "559fbdd6115545ab",
-   "impact": 5,
-   "line": "Brent crude oil prices dropped by 2.6% after Donald Trump signaled there will be no action against Iran soon.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOU9lQ29OYW15Tm4zNzlxZ1duOEtYYmlsNUFqbERrbVVyUVVqdjlsLXRnbFU1QUxTTDQ2VUxOUVRIZWdmOEhUUWFhNUR0Z3BmRi11NkF6RUxlNGlOb0d6T3NkWV9Xcno1VGNTa0hNczlQZEtPYnY3STRBVTV4cGhPdjV1R0l1bDNSRUwySjV3NS1xUlJhdEFvM08yNFJ0ZEk?oc=5",
-   "norm": "brent oil falls 2 6 as trump signals no iran action soon",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce the revenue of upstream oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Forextraders.com"
-   ],
-   "title": "Brent oil falls 2.6% as Trump signals no Iran action soon - Forextraders.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T10:17:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10183,6 +10167,26 @@
    "ts": "2026-12-27T07:30:25+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "db0e96083f9002b2",
+   "impact": 5,
+   "line": "The Reserve Bank of India says India's export tax burden to the US may drop to 11.5% under a trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0ZGZ0I5X2gtS0VOaGtHQldSVERyWER0dHhWMUd2R1VJYkdLUk1xWXB4ZnNrQlFEWVFicUhPMFBWbENEMWJkQlhSR1llY3FrME1yZzhPUFN0bURJMHMtOVI2REppdDNjRXBLc2tCVnhfMG0tbXlpYVBxTWdFVjg2UGlWbC1HMS1sUEwwRnpITTdlSkRCNnVZSkxPaGZnWUVUSEZubGhnNUJtSjlvdF95RU0zeExsZ1VhMHZZVGhCVdIBxAFBVV95cUxOMGpzU2hBYnBHejFWRG56Yy05b0pVbTQ2NmZNbEVpdHdESW00a1dvV0x1a0x5dDlHdTNMZWJuWkFTOFotS2E1SjAxRzFHTHhTUnNKN09wM3JZVzBGUzRJMVZYaUJSWG41LThyTm14UXRNTXd1enpGRmpOUUVkVkdKUHhrbDFiVHlUdWk0XzRMN05WWjNfOF9UTW1nNUg1cHluTlZRbngxN1NDTTUzTmdkOWx4MEpQZTV5N0FDUndiSm4wYzZW?oc=5",
+   "norm": "india s us export tariff burden may fall to 11 5 under trade deal rbi",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Statesman"
+   ],
+   "title": "India’s US export tariff burden may fall to 11.5% under trade deal: RBI - The Statesman",
+   "topic": "US export tariffs",
+   "ts": "2026-12-27T12:59:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10190,7 +10194,7 @@
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T11:46:02.497895+00:00",
- "last_risk_check": "2026-12-27T12:01:56.503422+00:00",
+ "last_risk_check": "2026-12-27T13:15:54.371465+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10198,7 +10202,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "31e8ddb228b2c37a": 1,
+  "31e8ddb228b2c37a": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10231,10 +10235,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-13T13:01:13.981187+00:00"
-  },
   {
    "score": 36,
    "ts": "2026-12-13T14:01:18.859928+00:00"
@@ -11230,15 +11230,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T12:01:56.503422+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-27T13:15:54.371465+00:00"
   }
  ],
  "seen": [
-  "b88dad7298e4daba",
-  "a53bdf0f322ff9a3",
-  "6db71efa26227208",
-  "ad168ef6d88da0c9",
-  "a8f56d62d5b09e99",
-  "10728113ddfcfa5e",
   "92053a1e5e096542",
   "993262f067135524",
   "94d35e306f8e84de",
@@ -15232,6 +15230,12 @@
   "0cfb1ea78099d80f",
   "1d85b72be4dc084e",
   "bf9577a9bc25ec7b",
-  "bda6eb788249ee8b"
+  "bda6eb788249ee8b",
+  "39c39ce54270f3d5",
+  "7a8804b990fd219b",
+  "b1d37ddb5a62ff68",
+  "8687ebb8fb3949df",
+  "fb63f68740236520",
+  "db0e96083f9002b2"
  ]
 }
