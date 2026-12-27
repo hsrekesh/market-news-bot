@@ -34,32 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "d468c3126bcc8639",
-   "impact": 3,
-   "line": "European futures rose while Brent oil prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcE9oR0NFQnJwWEZoNUpPWXczSzlqVGRFOXYzUTFwUXhiTm1WVGJEdjhyWjk3RUtnTWhwMXJhOHVkZFNKbVQ0S3VxS3B2WU1vdGtPZFRBQmN5RzJ0Y1Rmb1lpSHR4cWpxZFRQQmJqWGRmVDZsemRmblBtSndJYlRLTjRMOTRBcDR0NGRqVW40WjljMG8?oc=5",
-   "norm": "european futures rise as brent falls",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Brent crude prices fell according to the report.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "European futures rise as Brent falls - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T07:21:20+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "e66d70e16b362efd",
    "impact": 3,
@@ -10235,6 +10209,32 @@
    "ts": "2026-12-26T22:34:54+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "af2df6501aff2b50",
+   "impact": 3,
+   "line": "World oil prices remained stable on December 27th as markets awaited year-end price adjustments.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOek5xQ3pPbzZta1VidFlYRVVadml3X0xwaXg5ZFFzVnhlYUFQOEN1SEZSWnZyc0RNN2N6THNWeU5paVdLM0M5Zzh3SWVOTy1HenpkRkhiQ3NWR0dFQVJMU3ZyMFNxNXV5VnR0QzVuY2piUjNkQW5fRVB4UVpNV05WazBIWlFwSVhWVi02QjVibnFWNlowYjNhS3UteWp3YnY0WUE?oc=5",
+   "norm": "fuel prices today december 27th world oil prices remain stable awaiting year end price adjustments",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude prices are holding steady awaiting year-end adjustments.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Fuel prices today, December 27th: World oil prices remain stable, awaiting year-end price adjustments. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T00:06:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11284,12 +11284,6 @@
   }
  ],
  "seen": [
-  "e346bc795f23f43d",
-  "74480aeae11b33ac",
-  "b1c97d208943ca8e",
-  "5ab494bc55bb827b",
-  "e67ae485b34247f7",
-  "12b2b0122f8c6bb0",
   "54c63735cd4dcbd5",
   "d57bd150160fb68b",
   "8ee249602a3d3463",
@@ -15283,6 +15277,12 @@
   "e7c5489628105a9c",
   "068005dd7012fcef",
   "66dd8ddba76ae428",
-  "1d622573047cf10e"
+  "1d622573047cf10e",
+  "d2aab00994a8b78b",
+  "9a89d700784fa856",
+  "8b5053c81717ffeb",
+  "dad6ddeb75de1052",
+  "af2df6501aff2b50",
+  "b56545c750f69f8c"
  ]
 }
