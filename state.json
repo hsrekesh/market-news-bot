@@ -1,63 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "824c5c5fbba1d114",
    "impact": 5,
-   "line": "Nayara Energy has reduced petrol prices by ₹5 and diesel by ₹3 per litre.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSndGMGpoWFdjakZod1dteWJ0VnkxVm9rVk9ZRjNSaVVSY1hSY3VVaUNaV1NUTkxzZTZmVml6WUs0Wk9lUFphUE12T0F0TnRLQ2ExRmhKVVFjbzl3bkJrQmtsN3liNlNFUmZ6bklZNDVfcUVYdDU2WVpja2toVjhxaUIxQ1ZPSU9DX1hXTExjQ0NBbDE0eDh3czVDb1hhTkg5dHVsdTlVclZha04wMHFsTUNENDUxZnZtX1lLcXBTei1mc2hpekJObzBDN2VSRXZpSUFRQzJMZUgtelI0OXdkUkdiY9IB6AFBVV95cUxOdE5YekRWV0RvU0cwRmxQQ3E3QkJ4VnhuU04tcUxMOTlMY05JdGw1cmZUZDZBS0c4M2NFcFVsYU5wVjZHYXlYLVg4cnhuVkI0VW9pel9RREVJd1pSb1lmdDBXMlhfaHZxT2hZb0xHZURTX3l2N1p5SndmMnd1WHNPVGJWcW9XRi0wYVp0dUpQU0FpTGFEdFF1WTZuZkxQVktmeEZqZ3ZEanZ4c1Fmekh4Q0t4ZmZ3T2YzRjlkb0QwSE1XSWVVNlZpNzNZVWZWUTVTR0lNMTlyMTZfRVhxU29GT0FuSXduQVhz?oc=5",
-   "norm": "nayara energy cuts petrol prices by 5 diesel by 3 per litre as crude oil eases",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower retail fuel prices affect margins while reflecting cheaper global crude costs.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Cheaper travel costs can support vehicle usage and sentiment.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "ET EnergyWorld"
-   ],
-   "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases - ET EnergyWorld",
-   "topic": "Fuel price cut",
-   "ts": "2026-12-23T06:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbkFpb0lxX1AwLTRaUUg4NG91el9hUzhOQ1JHVXpvdDhncTBCN011MjFOVm5ydnlxQ0h1bEVvdHBvbmZLeG9xS3JjWGpTd1hpb0UtYlpIeGFDYkNKNVI4dm1ERDFoY1Frd1I4akNQUmIzOFVTRkxvWU96ZDFvd01vQnNaMm9YV2dxdnMzSEItZmZveDRITnUtNGYxbGdkM1dtdjBwdWNfZmVDUW5QbnBKU2dDMEFyc0QzUUFqWW05MG5sZy1FZzRsQ3BwT1F3UdIB0wFBVV95cUxQc3pieVBvUkwyVi05aTRpNWx5UnU2bDdJY2ZaMFZ1WXpXeTQ4UnZFNngyNFp1YTZTRzQxOHotOEYzZ3FvZXZvVjZ6eVZhZUNZMGdLTGFuZHVTbzZPOWpKdENFQmZRZ0N4MERGY2RrX1lTU05sQzJ1SmFKZW1sT1VVd0I1c3VkWGRPU2huUnEwM3pkSnZYZG9lSFN4Z1M2U0xqUHpvME41QVVRcHBWcHp1aHFwblFaZ2tjVTYzS0U2MXR1NEY0OWthaDBEMTRxN3lpcnpv?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Free Press Journal)",
+   "title": "The final trading week of 2026 will be driven by stock market outlooks, crude oil prices, FII flows, and IIP data.",
+   "ts": "2026-12-27T05:45:50.646153+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about these combined factors because foreign investments, factory output, and energy costs dictate overall economic health and share prices."
   },
   {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "31209697331b9816",
-   "impact": 3,
-   "line": "Palm oil prices dropped slightly because related cooking oils and crude oil prices went down.",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fU01zeTJRcDZXOXNJRmRfTjRJczFpYWpmUU90eDA3WjJWR3NrWG5PclpsRk5CNjRKaUdWbUExTjFDSGhfcEdydzNaakV0d2NJVEZCN3lR0gFWQVVfeXFMT19TTXN5MlFwNlc5c0lGZF9ONElzMWlhamZRT3R4MDdaMlZHc2tYbk9yWmxGTkI2NEppR1ZtQTFOMUNIaF9wR3J3M1pqRXR3Y0lURkI3eVE?oc=5",
-   "norm": "palm inches lower on weaker dalian soyoil crude oil",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower raw material costs for edible oils can impact consumer goods companies.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Business Recorder"
-   ],
-   "title": "Palm inches lower on weaker Dalian soyoil, crude oil - Business Recorder",
-   "topic": "Palm oil prices",
-   "ts": "2026-12-23T06:06:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEJrZk5PM0ZqUDItYjRGekZiblltXzJTYUhaS3BMSjk5Rnd3cFJzVldTaGpzeVhiYXV1ZXRlSGhIczNoOXVpTmRDbEtWT1c1LXBGc3dQcEhxNUR3OUd2LUtLTE5xa3p2NEZodWJNVm1KdGFGZWRSenBrZ3JfWEFMWmlyLXNWNWxJUS1PZjY5VW1ULVRwcHk0M3FSM3BLWFlfdEZjUNIBqgFBVV95cUxOYk9OdnRLQ0xtYjBXVUFGNlJianNoYkxMbUZoUDU3TWhha2M5YThKOWp3cEdDMXlxOUZLYW4yTG5ESnJyV0ZYalVqcFBadGZneXUzRjl2TlQwby14VEpvTWlSeFhxREVIcVBTUkJUSEVqbi04bEU5eW9ocWFZaGZlVmxhaTlmVnJWR3lYR0FUdDI5TWljV1JEdkpZeW1oWmEtRFVrRU96djY5UQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Mathrubhumi English)",
+   "title": "Upcoming market cues for the week include oil prices, foreign investments, and factory production data.",
+   "ts": "2026-12-27T05:45:50.646153+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because these indicators reveal the overall health of the economy and dictate foreign investment trends."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10205,6 +10169,58 @@
    "ts": "2026-12-27T05:18:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "4544418e13e4c7b3",
+   "impact": 5,
+   "line": "The final trading week of 2026 will be driven by stock market outlooks, crude oil prices, FII flows, and IIP data.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbkFpb0lxX1AwLTRaUUg4NG91el9hUzhOQ1JHVXpvdDhncTBCN011MjFOVm5ydnlxQ0h1bEVvdHBvbmZLeG9xS3JjWGpTd1hpb0UtYlpIeGFDYkNKNVI4dm1ERDFoY1Frd1I4akNQUmIzOFVTRkxvWU96ZDFvd01vQnNaMm9YV2dxdnMzSEItZmZveDRITnUtNGYxbGdkM1dtdjBwdWNfZmVDUW5QbnBKU2dDMEFyc0QzUUFqWW05MG5sZy1FZzRsQ3BwT1F3UdIB0wFBVV95cUxQc3pieVBvUkwyVi05aTRpNWx5UnU2bDdJY2ZaMFZ1WXpXeTQ4UnZFNngyNFp1YTZTRzQxOHotOEYzZ3FvZXZvVjZ6eVZhZUNZMGdLTGFuZHVTbzZPOWpKdENFQmZRZ0N4MERGY2RrX1lTU05sQzJ1SmFKZW1sT1VVd0I1c3VkWGRPU2huUnEwM3pkSnZYZG9lSFN4Z1M2U0xqUHpvME41QVVRcHBWcHp1aHFwblFaZ2tjVTYzS0U2MXR1NEY0OWthaDBEMTRxN3lpcnpv?oc=5",
+   "norm": "stock market outlook crude oil prices fii flows iip data to drive final trading week of 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices will drive sentiment for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "Stock Market Outlook, Crude Oil Prices, FII Flows & IIP Data To Drive Final Trading Week Of 2026 - Free Press Journal",
+   "topic": "market outlook factors",
+   "ts": "2026-12-27T05:37:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "abe97fed5854ba6d",
+   "impact": 5,
+   "line": "Upcoming market cues for the week include oil prices, foreign investments, and factory production data.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEJrZk5PM0ZqUDItYjRGekZiblltXzJTYUhaS3BMSjk5Rnd3cFJzVldTaGpzeVhiYXV1ZXRlSGhIczNoOXVpTmRDbEtWT1c1LXBGc3dQcEhxNUR3OUd2LUtLTE5xa3p2NEZodWJNVm1KdGFGZWRSenBrZ3JfWEFMWmlyLXNWNWxJUS1PZjY5VW1ULVRwcHk0M3FSM3BLWFlfdEZjUNIBqgFBVV95cUxOYk9OdnRLQ0xtYjBXVUFGNlJianNoYkxMbUZoUDU3TWhha2M5YThKOWp3cEdDMXlxOUZLYW4yTG5ESnJyV0ZYalVqcFBadGZneXUzRjl2TlQwby14VEpvTWlSeFhxREVIcVBTUkJUSEVqbi04bEU5eW9ocWFZaGZlVmxhaTlmVnJWR3lYR0FUdDI5TWljV1JEdkpZeW1oWmEtRFVrRU96djY5UQ?oc=5",
+   "norm": "stock market cues this week oil prices fii flows and iip data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil prices are a key cue for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Mathrubhumi English"
+   ],
+   "title": "Stock market cues this week: Oil prices, FII flows and IIP data - Mathrubhumi English",
+   "topic": "Stock market cues",
+   "ts": "2026-12-27T05:37:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11254,10 +11270,6 @@
   }
  ],
  "seen": [
-  "72ac0a7f2b7b532d",
-  "58090550ab1425fe",
-  "6748931bb5851e63",
-  "6681ca9813e897c4",
   "d72723d308e1a23c",
   "a895128259cc96ce",
   "f6a0a0049fe7502b",
@@ -15253,6 +15265,10 @@
   "f7843603c405eef9",
   "96d7aef2bb739488",
   "17fd7889e0969fce",
-  "840d3c32b561e287"
+  "840d3c32b561e287",
+  "c3b3c9dde0bec10e",
+  "abe54743c262be20",
+  "4544418e13e4c7b3",
+  "abe97fed5854ba6d"
  ]
 }
