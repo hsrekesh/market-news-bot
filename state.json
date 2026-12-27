@@ -1,26 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "corporate",
-   "id": "4683a96935f4f428",
-   "impact": 3,
-   "line": "Kanpur's leather sector overcame a major US tariff shock in 2026 to achieve global gains.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWlJIRnh0aFBva0xpOGkwXzY5Nkc4dEtjeC1TbEpCNjFnU2hvN0xGMFVaeFROeDIyN2M4dEwyVGFwNlExRVRFWkt3U256U0toNEFXTG1rOGJWVFdmR29CTmVxdmthX3FnbTBnSjlKZXFrMzJNWldfNmx2aEN2V2MxTmNIZnpWMTNBV2F3bFVvTTNmMWMtcWhkUGJwRGpwaE9vd0R0b1E5Ml9VLU43VDB0VXZtTTJDRG8tYzUydkpHb3Bya2FsS1JRZHhqaGo5WW8tY3ZiX0dxZ0FjQVQ5VDZuTWZ5ZTBJRk8zMWc?oc=5",
-   "norm": "kanpur s leather sector stages historic 2026 comeback turning 50 us tariff shock into global gains",
-   "official": false,
-   "sectors": [],
-   "sentiment": 4,
-   "sources": [
-    "The Hawk"
-   ],
-   "title": "Kanpur’s Leather Sector Stages Historic 2026 Comeback, Turning 50% US Tariff Shock Into Global Gains - The Hawk",
-   "topic": "Kanpur leather comeback",
-   "ts": "2026-12-23T07:23:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUZoT1F3UlJZRWdkaHJ2ZlllR1VKS0NKX1NYRFZULVVFZC1kTWpmc3M5U2lNQmZDUkNlaG1UWm1ydmxPUkJQWDd6WGZZNkRQb25sUGpjVGxhNExyTHNyVXpWMjFhel9aZC1DYl9UYXU3TmpmZExhUGVVYlVVcFZFaUIyUHpYVTZFb1RJdXk0RmtMRmtLeEI3U2Uxa05jQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (News On AIR)",
+   "title": "Seven OPEC+ countries have decided to keep their December 2026 oil production quotas unchanged.",
+   "ts": "2026-12-27T03:15:50.189711+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil production quotas because steady supply helps keep crude oil prices stable, which dictates fuel import costs for countries like India."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10204,6 +10195,32 @@
    "ts": "2026-12-27T02:08:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "abd521052b160dc2",
+   "impact": 5,
+   "line": "Seven OPEC+ countries have decided to keep their December 2026 oil production quotas unchanged.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUZoT1F3UlJZRWdkaHJ2ZlllR1VKS0NKX1NYRFZULVVFZC1kTWpmc3M5U2lNQmZDUkNlaG1UWm1ydmxPUkJQWDd6WGZZNkRQb25sUGpjVGxhNExyTHNyVXpWMjFhel9aZC1DYl9UYXU3TmpmZExhUGVVYlVVcFZFaUIyUHpYVTZFb1RJdXk0RmtMRmtLeEI3U2Uxa05jQQ?oc=5",
+   "norm": "seven opec countries keep december 2026 oil production quotas unchanged",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Unchanged production quotas keep oil supply stable, influencing energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "News On AIR"
+   ],
+   "title": "Seven OPEC+ countries keep December 2026 oil production quotas unchanged - News On AIR",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T23:43:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11253,15 +11270,6 @@
   }
  ],
  "seen": [
-  "71917a14bd7771cc",
-  "7938d1036b20d50a",
-  "9ef86323dfcb259f",
-  "161265fbad2fb4e5",
-  "98266e9479fb3897",
-  "e2c0f1c6d7d173f4",
-  "836cbb76b9cd9c55",
-  "3e99bf136bd1e64b",
-  "4fa7a93d33010cab",
   "89503d9ef0f202e6",
   "82843c92786a99f3",
   "536a8056bfa0f8c9",
@@ -15252,6 +15260,15 @@
   "8bd2d0b822f866f9",
   "94982e60bc89ffac",
   "5d0eb26e48a3ab4e",
-  "09e53c00b8087870"
+  "09e53c00b8087870",
+  "555dff5221d4d1bf",
+  "0edfc8b6b4ff7f42",
+  "685318e561b6197f",
+  "ea3260903a8b1569",
+  "b0fb03d6d5176c68",
+  "d24c2635d5c0e64c",
+  "d86a454266b3324b",
+  "46ecff8404371b84",
+  "abd521052b160dc2"
  ]
 }
