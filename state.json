@@ -69,35 +69,19 @@
    "ts": "2026-12-27T21:01:25.838033+00:00",
    "verdict": "negative",
    "why": "Markets care because a weaker rupee and rising bond yields increase import costs and borrowing expenses for the entire economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Crypto Briefing)",
+   "title": "Donald Trump called the US Federal Reserve the biggest and most dangerous enemy.",
+   "ts": "2026-12-27T21:31:13.086531+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because political tension involving the US central bank can cause sudden swings in global currency and stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "976462e6b92fd095",
-   "impact": 5,
-   "line": "Global crude oil prices dropped by more than two percent.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUxNUENTRTdZODMtazRXVlNZY2lQTjV5X2FQVXM5a3pNQW81b3U0enRCN1ZYWG85OE0tTzY1YXNseEQyZDlubG8zU1ZYMU9MTXU3aks5VVVhSGp2d1lGWTU2N21vdTV2VlBaQ2xNWXJ0UDBVRnIwOHExWUJHUG4yM1MtYndMNmVnM1J0Wk9ZVGxEQXdkYWNldzMxQldmazN2SmMtVFJOVTFBR2ZQUktsVzMyb09xYlFTQTA1ejZEQlVMM2c?oc=5",
-   "norm": "oil prices fall more than 2 as trump eases iran attack concerns and u s crude inventories rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Fall More Than 2% as Trump Eases Iran Attack Concerns and U.S. Crude Inventories Rise - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T11:32:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10225,6 +10209,26 @@
    "ts": "2026-12-27T16:06:14+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "de27e65f8ee8127f",
+   "impact": 5,
+   "line": "Donald Trump called the US Federal Reserve the biggest and most dangerous enemy.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRDY2tIdHBlalgwZ21TYmV0ampIZmY1Njh3WHZZbklralg5VzUxMG1COFNmZnd5MnNIa2JpVjgyblVWSTVPMU42VVBHTVFrTmNfOXlGdmpZdEY3aG0ySkkwb28wejJRWGtpTlRfbmRZbk4xMnc1bGRvS19pVEpWaHowaXd0bHNfTkpzMEN3Y1U3Zw?oc=5",
+   "norm": "trump calls federal reserve biggest and most dangerous enemy",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-27T21:30:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11274,9 +11278,6 @@
   }
  ],
  "seen": [
-  "dad49a87bae7c3f0",
-  "f928c8e0564d279c",
-  "08a66d19b08b097e",
   "0b77b57ac7cdfcdc",
   "003cdfbe8dfd52d8",
   "528798608b034358",
@@ -15273,6 +15274,9 @@
   "148b66c989dd5637",
   "0863229f5fae365a",
   "f019d1dec2409a5b",
-  "4ea21276f77f055e"
+  "4ea21276f77f055e",
+  "b3247aab0232997b",
+  "6cccf1477836cd30",
+  "de27e65f8ee8127f"
  ]
 }
