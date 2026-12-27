@@ -34,33 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "currency",
-   "id": "8097c1ca00f39194",
-   "impact": 5,
-   "line": "The Indian rupee fell by 13 paise to reach 92.95 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQdIB_gFBVV95cUxOWE5kODhKZktlc0hvc2lTSkZPUDJZYkdtbXdxaTRIRmNrT0w4bjRkYTV5U1M2RHQ1QlJwcjBJZ29PZWNyNkxQWWZfNXBOdEgtVGhYckcwX0dfcWpMNVp0ZzhKbE9ZazVpMnVkbkVUREk0dmJKai1ZTlRoTnk5UjBIZHlBOUh2anJjYUMtSGh2TDlFRU90QXhnXzlQemZraDEtbTZFdXBESzZRVFUyUkFWdUVLamxFT25MSHR5LTJLLWFCWnk0QmhqZm1qWnQ2akNhZ0IwNnhXdlpuVmZHLUNrV0VUSldGSy11Qjg1cUhlMlFwNmY2bDRYTnpqUmtUQQ?oc=5",
-   "norm": "rupee falls 13 paise to 92 95 against dollar as fii outflows crude prices weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Times of India",
-    "Munsif News 24x7"
-   ],
-   "title": "Rupee falls 13 paise to 92.95 against dollar as FII outflows, crude prices weigh - The Times of India",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-23T05:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "d468c3126bcc8639",
    "impact": 3,
@@ -10235,6 +10208,32 @@
    "ts": "2026-12-26T21:04:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b91d37df75b28353",
+   "impact": 4,
+   "line": "Crude oil shipments from the Gulf rose to 25.2 million barrels daily in early December.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xXZUVZM1pFVjZQYloydjBzeGxldG1GcER0MXh6VTN0eUtJMHRoLVRlMlRlWGxnNWFjSWJ3OXJ5SjJLVkFuR09wUmF2VnczZGhuZGFlTmM2eFRfTGtIMk41WG1FOFlSS08wdmh4ZmN0MVZEaTI1dmpQemxnT3JHanRSR1dYbFdJRU9FYjhtQmVjRmxLeFdDTzQyelIzSEFULVJn?oc=5",
+   "norm": "gulf crude oil shipments rises to 25 2 million barrels daily in early december",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher shipments indicate active production and supply flow from the Gulf region.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "LEADERSHIP Newspapers"
+   ],
+   "title": "Gulf Crude Oil Shipments Rises To 25.2 Million Barrels Daily In Early December - LEADERSHIP Newspapers",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-26T22:34:54+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11284,9 +11283,6 @@
   }
  ],
  "seen": [
-  "be91b1336ab5a17e",
-  "110325264a17ff30",
-  "3be689f392ece5de",
   "81b37aebc2cf4888",
   "27030e82fc524e59",
   "dab7335dc2f4d583",
@@ -15283,6 +15279,9 @@
   "186742e4076ba69c",
   "03bc6bdb29036a6b",
   "09ff573697f01997",
-  "a327e6d29c516486"
+  "a327e6d29c516486",
+  "e74a6c0d2dca1972",
+  "b91d37df75b28353",
+  "45cdfb0c97096229"
  ]
 }
