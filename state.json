@@ -109,29 +109,19 @@
    "ts": "2026-12-28T04:31:13.157640+00:00",
    "verdict": "negative",
    "why": "Markets care because banks carry heavy weight in Indian indices, and foreign investor outflows directly reduce liquidity and share prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2c2YUZ6bzUtazRuLUw2QmhTTHlLcjQ4dnhYQlpMQjlDWUtoYUtOelRvckdsbzZON1Ntcnp3Qm5DaGREVk85NWUzTUo3ZjhlWXN0NV9STDRZNFVfS0pfRjZiVHlnY0IydkYzVlRsNVhfSTJ0b0JDLTNUajR5UHNtVXU3TEZEeTRUY1p5c010bjRCU1dXeEtEUnlNN0toRGlIcHBYSzh5ZVdFdEdSMkdxcW9PZEoyeHk2MmRZTEdnbjhzdw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NewsCord)",
+   "title": "Donald Trump criticized the US Federal Reserve as a dangerous enemy and demanded lower interest rates.",
+   "ts": "2026-12-28T04:45:55.629380+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the US Federal Reserve sets interest rates that influence global borrowing costs and currency flows."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "bc1c947a7fdcb446",
-   "impact": 5,
-   "line": "An India-EU trade agreement has created concern among traders in Pakistan over potential export losses.",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMUlVUjlKTWtiTVFiMnEzMlNQdktRYnJ4OHVqdzRPbTR6ZDdqc1U5Z01Qb19uUTB1ZzFhN2tpUTExc2NLWEkxQy1YY2tNOGRIQVRRYUJWMVRLQkRUSEF6VnlqT05idi0tU3RsbHRzaWJjU2RHNmFBUURoRFVsWEsySkJzeHhhR3JtUFFDUGdWSUNETEJfMXJuVHFtSFlNQmtEVWY2UTRnTEVQd0JoOHJnNDRwbVBTbWRkcTJhXy0wNWk5ZHcyYm5zcFk3QlExbWF3YjBKTTdhUzFLSW1BVjNLZDlFdm5mNUxORUlkZEpuYjl4RUw5WjYtN3lXM0ZuQ1h3QmVURTZsQdIBjAJBVV95cUxNaGtUaXM2RnNISm5BQnBaZlhNWTVZWHJxTTV5THJIazg4aTFoZ3JZdU96cVNMMVFOSi01SnNCNFVYQW0teDJFVjd4cGQ0LXhGVGhfQkpsUTJyMUliZHZRc3hKMVR0emVsNVRXU3ZKa1JwWmt6N2NmUnhaenFoOGw0NEg4a0lLMl93Q2dBSnBua3cyb09lZTltbjJzOXF0aXZERDdoZ3pXWHJQcFlaZDdIWGFGUm5LWGsycDVHN1FEOHZLc3NTSV9GdlplTWg4ZGJJbFVTYXZxVDFYSFV1YzBIT18xdlZ3cUNySHB5dF8wQmtTaXZ4Rm5ySmpyNUgtOXEtcU5BaWo5RU83Sy1Y?oc=5",
-   "norm": "india eu trade deal sparks panic among pak traders over 2 8 bn export at risk as tariff edge fades",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "India-EU Trade Deal Sparks Panic Among Pak Traders, Over $2.8-Bn Export At Risk As Tariff Edge Fades - The Times of India",
-   "topic": "India EU Trade Deal",
-   "ts": "2026-12-23T15:52:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10159,10 +10149,35 @@
    "ts": "2026-12-28T03:55:16+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "1e38a046b1a8b370",
+   "impact": 5,
+   "line": "Donald Trump criticized the US Federal Reserve as a dangerous enemy and demanded lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2c2YUZ6bzUtazRuLUw2QmhTTHlLcjQ4dnhYQlpMQjlDWUtoYUtOelRvckdsbzZON1Ntcnp3Qm5DaGREVk85NWUzTUo3ZjhlWXN0NV9STDRZNFVfS0pfRjZiVHlnY0IydkYzVlRsNVhfSTJ0b0JDLTNUajR5UHNtVXU3TEZEeTRUY1p5c010bjRCU1dXeEtEUnlNN0toRGlIcHBYSzh5ZVdFdEdSMkdxcW9PZEoyeHk2MmRZTEdnbjhzdw?oc=5",
+   "norm": "trump calls federal reserve us s most dangerous enemy demands rate cuts 21 outlets compared",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "NewsCord"
+   ],
+   "title": "Trump Calls Federal Reserve US’s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared - NewsCord",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-28T04:20:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T02:31:12.179755+00:00",
@@ -11208,11 +11223,6 @@
   }
  ],
  "seen": [
-  "425245332d4e1d4e",
-  "ca26d5a99b591b0e",
-  "e297200f0fbbc390",
-  "05d73d3e33c7c59b",
-  "8e34d0e1a6182710",
   "a7a7142256462292",
   "15e2b747ef946233",
   "d9292d4dd4dafe66",
@@ -15207,6 +15217,11 @@
   "8f5331650c5f8701",
   "f22f31fdad2dae32",
   "891c88599924f8aa",
-  "a2c9c288163719d7"
+  "a2c9c288163719d7",
+  "bb0e1c871c4e5da2",
+  "22c66916b648667e",
+  "45c73f44d71c84d8",
+  "b4976f203b3a2489",
+  "1e38a046b1a8b370"
  ]
 }
