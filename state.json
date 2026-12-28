@@ -79,63 +79,29 @@
    "ts": "2026-12-28T06:45:57.016619+00:00",
    "verdict": "mixed",
    "why": "Investors care because changes in foreign investment limits can alter stock demand and ownership rules for major state-owned banks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUDNLWEN3R2RpSng2OHNNMU1EeHBKQ0tlUXVBWmhKRUNFWmxMODAya0hXUWhfTnRSQmZZdmVNNVROWUdZYTU4Smp3WnRWRXpLVUJJYjZXdGI0OUYwZFB0MGQzNWltV3hJM20zTVZqM2R1T3V0bEkxaTdXZDFtM1U4ZnNSaXJ3dw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (UkrMedia News)",
+   "title": "Global oil prices remained steady near $91 per barrel for Brent as the year comes to a close.",
+   "ts": "2026-12-28T07:01:32.248836+00:00",
+   "verdict": "mixed",
+   "why": "Markets watch oil prices closely because high energy costs feed into inflation and squeeze company profit margins across many industries."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTdJNGY0NVdMLW1JRVdJdHRwckgybFZ6WnBpcklJMVdqSUhNRF9nZTFSLTFTaGxHZUhXY0ZiZUR1azkxVGdNaXYtUXBtN1dhZnl5MGpKOHJ6cjhraEtnX3Q3ZWF5ai1xUG4yWTQ5Sll3ckVUajhuUnRRdDZQcHM5eUhn?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (NiftyTrader)",
+   "title": "Asian stocks fell due to US-China chip rules, while gold dropped and crude oil stayed near $90.",
+   "ts": "2026-12-28T07:01:32.248836+00:00",
+   "verdict": "negative",
+   "why": "Markets care because tighter technology rules between big economies and high oil prices can slow down global growth and make things more expensive."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a0edd1f379d40717",
-   "impact": 4,
-   "line": "Gold prices remained low because US inflation data increased expectations of interest rate hikes by the US Federal Reserve.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHJKdGh0cEstX1cyemNvemx5aGNReU5FS01qTDUyQnRxQll5QmtER3FDU2JsalNjd2ZQZzFucjF2WFZTQUIwWFdpQXJVNndwNFFYXzFHZmJYbjRWMGhZUjQ0TnRGVHJsMWxjX09Objk3NXpUMVdwN0hKVlh3cDcza2dXRlJvQno2LVVpdEVISGswU3pyV3M2aDdfelhfYjRNeUppQ3psUXZGeE11Y2hvYQ?oc=5",
-   "norm": "gold subdued as us inflation data fuels fed rate hike bets",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "marketscreener.com",
-    "NST Online",
-    "The Edge Malaysia",
-    "The Economic Times"
-   ],
-   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
-   "topic": "US interest rates",
-   "ts": "2026-12-24T00:42:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "70635afa9b349f82",
-   "impact": 3,
-   "line": "Global commodity prices showed mixed movements overnight with crude oil and some metals dropping while silver and coal rose.",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSndVS2VBV0F3Wno4X2k3N3V6Ukp4S3dlS2FaNFpEeTBMaERpSXhqMTlULWhwTjlfaHpweTh0cE1NOEZkaHFsQ05Lei1wczQwVnJuaGZ0TXphcXJxWFlOcU1iRVg5SDVnRHh3SjhqSnQxTm9VTFBJZUlUQ3lxUXdZaV8zOTduZDRmUnJUZUxRV0lnRGFEU1JqVTNacVRRNVlyWFo1LTA2T3NpWDE4VnFfM3FublZGeF9yVVFrbHNaci1IUFhxTDFFdUc5LW5UYnVPa0tkUXN3YldXN0NyYjluM3NWcmgwN3M1WlNSODctRHlTNlJNbl9CNDlkXzNzUmgwV3I3eGkza1ZxZ3RuT2hyXzZQdWdDMnBzSjFHY3BKTzJOZFFCbmtoOERvcXEzdkF2alpid1NWcVp5VkU5ZzRWWkZn?oc=5",
-   "norm": "crude oil drops metals mixed lme and shfe aluminum cast aluminum and alumina weaken ny and shfe silver coking coal and coke rise overnight market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices dropped overnight.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Aluminum weakened while silver and coal prices rose.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Shanghai Metals Market"
-   ],
-   "title": "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market] - Shanghai Metals Market",
-   "topic": "Global Commodity Prices",
-   "ts": "2026-12-24T00:32:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -7370,7 +7336,8 @@
    "sentiment": 0,
    "sources": [
     "Daily Excelsior",
-    "BusinessLine"
+    "BusinessLine",
+    "The Shillong Times"
    ],
    "title": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts - Daily Excelsior",
    "topic": "Market driving factors",
@@ -10130,6 +10097,63 @@
    "ts": "2026-12-28T06:23:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dfb27a4e3bf970f5",
+   "impact": 5,
+   "line": "Global oil prices remained steady near $91 per barrel for Brent as the year comes to a close.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUDNLWEN3R2RpSng2OHNNMU1EeHBKQ0tlUXVBWmhKRUNFWmxMODAya0hXUWhfTnRSQmZZdmVNNVROWUdZYTU4Smp3WnRWRXpLVUJJYjZXdGI0OUYwZFB0MGQzNWltV3hJM20zTVZqM2R1T3V0bEkxaTdXZDFtM1U4ZnNSaXJ3dw?oc=5",
+   "norm": "oil prices hold near 91 for brent and over 81 for wti as year closes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Steady crude prices impact refiners and oil companies differently based on inventory and margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "UkrMedia News"
+   ],
+   "title": "Oil prices hold near $91 for Brent and over $81 for WTI as year closes - UkrMedia News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T06:53:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0cd720c838f362aa",
+   "impact": 5,
+   "line": "Asian stocks fell due to US-China chip rules, while gold dropped and crude oil stayed near $90.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTdJNGY0NVdMLW1JRVdJdHRwckgybFZ6WnBpcklJMVdqSUhNRF9nZTFSLTFTaGxHZUhXY0ZiZUR1azkxVGdNaXYtUXBtN1dhZnl5MGpKOHJ6cjhraEtnX3Q3ZWF5ai1xUG4yWTQ5Sll3ckVUajhuUnRRdDZQcHM5eUhn?oc=5",
+   "norm": "global markets today dec 28 asian stocks fall on us china chip curbs gold drops 1 brent near 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Brent crude near $90 boosts oil-related energy values.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "US-China chip curbs create headwinds for technology supply chains.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "Global Markets Today Dec 28: Asian Stocks Fall on US-China Chip Curbs, Gold Drops 1%, Brent Near $90 - NiftyTrader",
+   "topic": "global market trends",
+   "ts": "2026-12-28T04:53:22+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10137,7 +10161,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T05:45:54.672397+00:00",
- "last_risk_check": "2026-12-28T06:01:30.307917+00:00",
+ "last_risk_check": "2026-12-28T07:01:32.248836+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10177,10 +10201,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-14T07:15:48.715105+00:00"
-  },
   {
    "score": 44,
    "ts": "2026-12-14T08:31:02.728471+00:00"
@@ -11176,32 +11196,13 @@
   {
    "score": 48,
    "ts": "2026-12-28T06:01:30.307917+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-28T07:01:32.248836+00:00"
   }
  ],
  "seen": [
-  "e002f107f0120f89",
-  "c0434b01e9c3404f",
-  "3f83fc1eb6bedf61",
-  "fe6896268dedf8d9",
-  "c19aab92ea09fab9",
-  "fd2c227a91b4aca0",
-  "3ece54957d2903bc",
-  "512a1ecbb320e617",
-  "044fc65ecfb8d40b",
-  "23421c5f8d40ed9e",
-  "526e9d59e1d9d4f4",
-  "c8560d25aedfa0eb",
-  "14b9b5b70ddc5d1e",
-  "c1988bdd8bd60d90",
-  "00b519a104cee7e5",
-  "6c9572a2a7aa41d6",
-  "f1585ad4c6e1e12a",
-  "8c83a4e0eb3a18f5",
-  "833b405c6aeb8a0d",
-  "7cf770e7f8e1771b",
-  "ef2ad08162660247",
-  "3527003cd424a73d",
-  "efc427d8abe25029",
   "a49eeeea340e9133",
   "c6c93e8c959c6cda",
   "df4c314c0e6fe353",
@@ -15178,6 +15179,29 @@
   "e5d663452147a720",
   "6c0be2f0fc105932",
   "9d59209ccfd7f517",
-  "6d475dfa7b6b132e"
+  "6d475dfa7b6b132e",
+  "3acb7104a631b2c8",
+  "bbab2d7a6218a972",
+  "d22ef3b216d971fa",
+  "dd2dc4a35d18d335",
+  "1d3e28813c2a52e1",
+  "314874a6c0c47aca",
+  "23bd85690dfe1366",
+  "646f1602efa5df66",
+  "1e2d7e452c2592ef",
+  "6b5d1d405b32481b",
+  "958ac55d97cef12e",
+  "e413db63c15f2ca5",
+  "dbe9e02de7be8430",
+  "8f80f03056dc542c",
+  "d99e5dbd84c3a3ff",
+  "1b3dd754f42ac87c",
+  "90ff4b269649a35c",
+  "9c82915936da8113",
+  "208eb137862daa52",
+  "b7893dfc22434418",
+  "dfb27a4e3bf970f5",
+  "0cd720c838f362aa",
+  "fa44d4d1a59891ee"
  ]
 }
