@@ -124,63 +124,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "6e2245a24161fb94",
-   "impact": 5,
-   "line": "Global oil prices dropped because worries about tensions with Iran went down.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjFwemg3RXJudFZvNzJlNWU1S0RZakR1aFdJeHRJaG8tOU5IcGcyMTIxaWZKTTRDMFVteDI5LVEyVVNwZ0N3R05EQmV3akU4WFZmdTl4akR4WWVNNjNlOUNoS2V6NmVjVkZIZk1ZT1Q4bXRhS28yLXIzTlp1aloyQlA2cUlQd2FCcDg5OFJEdk1McWpHYVcwcmFpRU1LUzY2?oc=5",
-   "norm": "oil prices retreat as iran escalation fears ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce input costs and revenues for energy firms.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Prices Retreat as Iran Escalation Fears Ease - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T13:39:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d2d73be667d32424",
-   "impact": 5,
-   "line": "The Reserve Bank of India rejected bids for two short-term government securities as a cash crunch pushed borrowing costs higher.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR2VQSGtRWVdJeklZV2xjZHRaXzJCc1ZwYjNpM3JFbXJUYXljMlJha084cm5iaHVRQ0VObGtDOXVRVFJoSVhDOHc3MHp3SXJtTnU5Rk1OZ0R0QUtYMU5mX3ZPRTNpRjc5cTRBdDRFbTlqMVY3SlhZamh1ZzFQRHd4RzRXRnNIT3k4QzFzSGQ0ZGlOYXpOM1RWcDlfc3ZMalZzMU83M0hxMFNIbGZfVDB2amRkN3lEeGl5b2pkMVhiTTdDWDVwTnpfOExBQ1c3UkpSTW4zT2lOUdIB3AFBVV95cUxPejlEZC1sZExpbnc3TmZ5dnFYZWd6TUlFM19NMzBPRkhiTktDRlpMczlGU3otT0NlbXA4Skgxc0wtOGN0UTJSM2x2MkxCR0RUbUM5b2dRaVl2ekNNc2VtTGRLVUtDdUU2M2xuY0EzR1NIOU8tTFZieldTbGlUQXh2Z2R2aWRIbkc5MHdsLU5kcTVfRUlVakVmMUs5dks0U2JDaDh3RnZPMlk1bHZaNnRuZEJGZEEwT1AxQ2xXVFJyUzNNQU9SVHNYYzZVVDRHS0lhOFhIMTVpWF8xN3RI?oc=5",
-   "norm": "rbi rejects bids for two t bills as liquidity crunch pushes yields higher",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "A liquidity crunch and rising yields put pressure on bank funding costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Tight cash conditions affect government securities and state-run lenders.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "RBI rejects bids for two T-bills as liquidity crunch pushes yields higher - Business Standard",
-   "topic": "RBI T-bills liquidity",
-   "ts": "2026-12-23T13:46:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "51815e2303f9ee0a",
    "impact": 4,
@@ -10077,7 +10020,8 @@
    "sentiment": -2,
    "sources": [
     "Crypto Briefing",
-    "Howl.link"
+    "Howl.link",
+    "TOKENPOST"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10246,6 +10190,58 @@
    "title": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times - Hindustan Times",
    "topic": "US Federal Reserve",
    "ts": "2026-12-27T22:41:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "919dfe21e87709a6",
+   "impact": 3,
+   "line": "World oil prices are likely to fall on December 28.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdndjZzVqc0k1Q2hFWS0zVXRfSEZxUVhGQXo0a3NFZkpycTdTa28zamVyTm9YSTNsVXhISjR1VlRrVURvekpGTThlbVNrYzlzQk1nV0RGMTBGRjNqNWoyMk9XaUYwYnRVcWw2NlN0dmI5V2xkYWJHbWgwYWVZS2RrZGd5MjFsLVRUc2szeW9hQQ?oc=5",
+   "norm": "today s fuel prices december 28 world oil prices likely to fall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global oil prices reduce revenue for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vietnam.vn"
+   ],
+   "title": "Today's fuel prices (December 28): World oil prices likely to fall. - Vietnam.vn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-27T23:10:10+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "19cdf4423663a8ea",
+   "impact": 3,
+   "line": "Ukraine warns of renewed Russian strikes as a New Year ceasefire approaches.",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCWEstcVBFdFMwRHNBWW1sdU5JdWJ6bXRtVDlXUkgxOW5EMElTQWpncWotSFlrLUswZFNr?oc=5",
+   "norm": "ukraine warns of renewed russian strikes as new year ceasefire approaches",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global conflicts can create uncertainty in energy and oil supplies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Howl.link"
+   ],
+   "title": "Ukraine Warns of Renewed Russian Strikes as New Year Ceasefire Approaches - Howl.link",
+   "topic": "Ukraine Russia conflict",
+   "ts": "2026-12-27T20:59:12+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11297,9 +11293,6 @@
   }
  ],
  "seen": [
-  "13c0c56be9bda708",
-  "5a976e265d81ba6a",
-  "f24693c237d0367f",
   "ff7ee179266a802b",
   "d01b7ebd50736da4",
   "2efd96a02cd12693",
@@ -15296,6 +15289,9 @@
   "3e35dda1ab439c0f",
   "62d41a30a8daeca1",
   "08db3bc4f2095262",
-  "e1a5edc5f503e83c"
+  "e1a5edc5f503e83c",
+  "919dfe21e87709a6",
+  "19cdf4423663a8ea",
+  "5eb84f41cf396855"
  ]
 }
