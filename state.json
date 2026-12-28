@@ -89,93 +89,29 @@
    "ts": "2026-12-28T04:15:51.761492+00:00",
    "verdict": "negative",
    "why": "India imports most of its oil, so higher crude prices strain the economy and can push up inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZVpuaXprc0h3THF2UFE1d1VvaXQzZ2Y1azlZUlBnOW9lR05SLVEyUWdNLTZpajd0VTY5TzlhRHRxZXVDMVpWVFZvajdTanhxM0ZRNzlpQjVQaUo4U2RjTXYtVlZDc2FUUkoxWkM2eU56ZkVzRmdKLXRnUmk3NkMtbmlhaDdmdTNUR2RHYjFzejFSS0pqaTZPN2pmX24tNEVGLXNDckpTMnV3b2phTjA3U1Y3WmxnMk9haGRBTXVsaWFjYW1NUFdxLXZhNThneVBfZDVCSWk3cGVBdDZmRXBDNy1fWkpxS3ByY2tRaloybDlXZVlBWTFLbXg5QWlZYkJOV0huTA?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Brent crude oil prices have risen to $91.1 a barrel.",
+   "ts": "2026-12-28T04:31:13.157640+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can lead to higher inflation and pressure on the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1cwVTlDU1BnSUxfX096QXlENEJIcG02ckt6WTRTUFVXb0NOUk5ZYzRSZVlmUFAzY2IxUGtPeHF4VmdtdmFvc1dPd0N3NDF5RHR6MVc3WE9WZTgxVU5oNjR4OXRQbE94eFo0OUFudWRuQ1ZQWlEzSmNqNHJOMkxnRjY3N1VqRE4xakZVV1ZMUk91MTFtUlFfaURyUWoyZXhZUUxkOFF1VEhlczI3UVHSAbMBQVVfeXFMUEk0SnJYLURJOGc2aDFXXzd0UWVkOElIZXhoZnVoOEpGd01lS0Y3WmJzMERsdkNxQlVWNlZuX2dkMExleUk3VnJsYUk4cER2anU2cE5hOVBDcFJ6eWtaVVdXbGtkbnc4VmNYZXBXaS1BcF8zcWhFV3lFRnF4cDRCc0xMc2VzdldWYk85Zl9NazUwZy1JbE45U0gtS1VJY1VacWRrSlpqVjZxQVVQT3JkQ3hzWEk?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Indian stock markets dropped due to pressure from banks and foreign investors pulling money out.",
+   "ts": "2026-12-28T04:31:13.157640+00:00",
+   "verdict": "negative",
+   "why": "Markets care because banks carry heavy weight in Indian indices, and foreign investor outflows directly reduce liquidity and share prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9a1b0c83ca7ec453",
-   "impact": 5,
-   "line": "Crude oil prices fell due to easing tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVJodTVwRzVtQ1kyTkZmWHZlQVlJLUFjbFBOajFabGRIVFFzM3gyaU9yRUtJRGg2UG1tNUlqekJYZkU1OWRCMWpzNHk0dzhzUm4zODlFRlhUNFdFUWtTTHNxQVJFb2c1MGJSc29rYWZtb2tDUzhYNTFrX0lKc1VfNk43Z0dDSzZWS2xkaWg2MFFSVHRNOWwtaGFFbw?oc=5",
-   "norm": "easing middle east tensions hammer crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower oil prices can ease cost pressures and benefit transport.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Barchart.com",
-    "Nasdaq"
-   ],
-   "title": "Easing Middle East Tensions Hammer Crude Oil Prices - Barchart.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T20:14:59+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e34665079979bbf4",
-   "impact": 5,
-   "line": "Crude oil prices fell by 3.62 percent as selling pressure increased.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcHdibXVJX3d5dl9feHZSZlNERVowUUREaW1WbldZaDZTTF81b3ZEX2J4R2xjV1cwS1h6TGxBVkR6ejBnSG5YYWsycVh6VXhqTlozQmtuV2VlMXdCTDNCcWNONE1JbnJHU3ptcnY5WW5GdE1ndmtkWno0RTdxYnhvaWVyaDhMOFpfSXFseGM2aG92WXcwNy1Qb19jcFZKb2wtRk9uOV9qbWlrVGxVVjVMVzBCT21RSmtzSnc?oc=5",
-   "norm": "crude oil settles down 3 62 sellers regain the upper hand below the 100 hour ma",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for upstream energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Crude oil settles down 3.62%. Sellers regain the upper hand below the 100-hour MA. - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T20:00:07+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "5eb0cf3c94ff8b6f",
-   "impact": 3,
-   "line": "Palm oil prices fell in Malaysia on December 23, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3BhRXVKWXl0Yk9hQ2RPSUo2TFY5SkxKcGdfMEV0Z1BnUHlyRDkxT1FtcU9xT2ZsMEJNLV9WcGJWVHZPT2FYUXdEWl9MY19GRTU2MVBjZ05CWk00OEwtdmJYTjI0VEtodzNhbWxPenlkXzR6VHJaVl9UQURjdXZhajhyUUttUFZCdUZiYUZlLVZXNVN1X3ZtdXlQTGltZDRXU1Z0Qzl0Q1BhSHNv?oc=5",
-   "norm": "palm oil prices fall in malaysia 23 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower palm oil costs can reduce raw material expenses for packaged food makers.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Palm Oil Prices Fall in Malaysia, 23 Dec 2026 - CMB News",
-   "topic": "Palm oil prices",
-   "ts": "2026-12-23T19:04:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10140,6 +10076,89 @@
    "ts": "2026-12-28T01:29:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8f5331650c5f8701",
+   "impact": 5,
+   "line": "Brent crude oil prices have risen to $91.1 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZVpuaXprc0h3THF2UFE1d1VvaXQzZ2Y1azlZUlBnOW9lR05SLVEyUWdNLTZpajd0VTY5TzlhRHRxZXVDMVpWVFZvajdTanhxM0ZRNzlpQjVQaUo4U2RjTXYtVlZDc2FUUkoxWkM2eU56ZkVzRmdKLXRnUmk3NkMtbmlhaDdmdTNUR2RHYjFzejFSS0pqaTZPN2pmX24tNEVGLXNDckpTMnV3b2phTjA3U1Y3WmxnMk9haGRBTXVsaWFjYW1NUFdxLXZhNThneVBfZDVCSWk3cGVBdDZmRXBDNy1fWkpxS3ByY2tRaloybDlXZVlBWTFLbXg5QWlZYkJOV0huTA?oc=5",
+   "norm": "crude oil prices today brent rises to 91 1 a barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can impact vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Crude Oil Prices Today: Brent Rises to $91.1 a Barrel - HDFC Sky",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-28T03:51:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "891c88599924f8aa",
+   "impact": 5,
+   "line": "Indian stock markets dropped due to pressure from banks and foreign investors pulling money out.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1cwVTlDU1BnSUxfX096QXlENEJIcG02ckt6WTRTUFVXb0NOUk5ZYzRSZVlmUFAzY2IxUGtPeHF4VmdtdmFvc1dPd0N3NDF5RHR6MVc3WE9WZTgxVU5oNjR4OXRQbE94eFo0OUFudWRuQ1ZQWlEzSmNqNHJOMkxnRjY3N1VqRE4xakZVV1ZMUk91MTFtUlFfaURyUWoyZXhZUUxkOFF1VEhlczI3UVHSAbMBQVVfeXFMUEk0SnJYLURJOGc2aDFXXzd0UWVkOElIZXhoZnVoOEpGd01lS0Y3WmJzMERsdkNxQlVWNlZuX2dkMExleUk3VnJsYUk4cER2anU2cE5hOVBDcFJ6eWtaVVdXbGtkbnc4VmNYZXBXaS1BcF8zcWhFV3lFRnF4cDRCc0xMc2VzdldWYk85Zl9NazUwZy1JbE45U0gtS1VJY1VacWRrSlpqVjZxQVVQT3JkQ3hzWEk?oc=5",
+   "norm": "indian stock markets down banks fii outflows drag indices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Bank stocks dragged down the indices.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Indian Stock Markets Down: Banks, FII Outflows Drag Indices - Rediff MoneyWiz",
+   "topic": "Indian stock markets",
+   "ts": "2026-12-28T04:29:42+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a2c9c288163719d7",
+   "impact": 4,
+   "line": "Indian stock market indices Sensex and Nifty opened lower despite positive signals from falling crude oil prices and a stronger rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUttQ3VnZlZmZ1RCT0c3SGhscGZDMktpWWJTSWhYSUNTR1pNU2w3Tkp1dG5qdFdZT2xoOXAwQmIwTGh4dVZTSEp6QWlvcE8zeG5hT2hMdjFQUnphRzEybFN2T05XNFA1a0NrWVo5T0N1WEp6MjQwQTRsN09WWkxkclZsUExzc2hPeE9UdXVMMTFBMjVHTDl5bmcya2J6OFpvTTBjV3R6azZrWXhBNUhJcmh4SXZNNlRLZE1YY19WdTlkVU5XNm5VOWF2dDNsRng5UmpXSFN30gHbAUFVX3lxTE5LWXl5T2ZMSm1HZndHdVBpNXNjdG9ZajhHb1d3b25keERidC1kaU52eHg3enlzdlpNa3BQN0llX0hzUkNhQnZieG9CUGZpTHNDbjl6ZUZtTTBoWmdaNnNMa3FpOHRScGF1WjhuOWVIcGJiUlkzR2cwSE5icEFDMmNZV1ZnVF8xS3BBSnBDV0JyN01XTjd5OFFMR3pXUk14VVdSUmkxbE8tbHkwRFlOTHdfckJHLWFWcnU0U2QxUTc5SmR1MlVzSlJGa2wwdE9HY1BLSzJhcXI5emdGVQ?oc=5",
+   "norm": "sensex nifty open in the red even as crude slips and rupee rises it stocks among gainers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "IT stocks were among the gainers at market open.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "News9live"
+   ],
+   "title": "Sensex, Nifty open in the red even as crude slips and rupee rises: IT stocks among gainers - News9live",
+   "topic": "Stock Market Opening",
+   "ts": "2026-12-28T03:55:16+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11189,22 +11208,6 @@
   }
  ],
  "seen": [
-  "78090947f714465a",
-  "c8f483a763639c4c",
-  "e4253cc5f68d435e",
-  "52ecbce267399556",
-  "d83d30a2ffd04a59",
-  "e6ca71675961177b",
-  "7bd11cc44e27ad8e",
-  "180e7f91e8c4c027",
-  "493e64dd7980c2f9",
-  "e6dca1974946ec94",
-  "936c04995e0ee7e6",
-  "dbeb3cbcc4497189",
-  "14820b350fd05128",
-  "f752d9894a87e712",
-  "5290a45b626fb448",
-  "f05335e4dec301bb",
   "425245332d4e1d4e",
   "ca26d5a99b591b0e",
   "e297200f0fbbc390",
@@ -15188,6 +15191,22 @@
   "f4aa28614dbb6bc4",
   "10a52cc2e6c21173",
   "c9aa9b7c50bb3ee2",
-  "f324a09844d8f7ab"
+  "f324a09844d8f7ab",
+  "e7d99348ebcf2118",
+  "45687b3af2a331b3",
+  "7927e3fc3d1155d1",
+  "eeed1fb57bbcf8e8",
+  "958ab4f338c4ea6f",
+  "783b0f949eb2ebaf",
+  "68a71bb8e1f76b4f",
+  "363e0d6994603afd",
+  "9247fbfa10a60725",
+  "229877a76861795e",
+  "a98858ebf7036cca",
+  "0f99fd52aab3d04a",
+  "8f5331650c5f8701",
+  "f22f31fdad2dae32",
+  "891c88599924f8aa",
+  "a2c9c288163719d7"
  ]
 }
