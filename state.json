@@ -15,32 +15,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "b3f7fc9bcad1d687",
-   "impact": 5,
-   "line": "The US central bank is expected to raise interest rates two more times in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5",
-   "norm": "us fed seen raising interest rates twice more in early 2027 as inflation stays elevated",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten liquidity and push up domestic borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "US Fed seen raising interest rates twice more in early 2027 as inflation stays elevated - The Economic Times",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-24T08:34:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "c7558dab90853a81",
    "impact": 5,
    "line": "The US central bank is expected to raise borrowing costs in early 2026.",
@@ -10082,6 +10056,32 @@
    "ts": "2026-12-28T14:53:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "990ca8d1765b3f6e",
+   "impact": 3,
+   "line": "Crude oil and gold prices dropped in early US trade following a US strike on Cuba.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHVabGExOGZWdHFVbHVuNENGY1FTMDNXYmN3czZGQWFUQ1EyN2ZWZ2UwX09VdEtFVHJ6ZUt6VVNDdDZWTUpyWXFVU3lTOGhTbzI4TVRDZ1FxZ2N2dERlZGt3bzNXajJpdDItbkpfYW1iaS1COVNJa3hCUzZESG5sejU3eC1UUGF4blhzeG1WRVo5M2doSzNFR3NVa3VldXcyck1GNGZscy1QLUdVX1c0bUVuaHZqSi1aY0xDdmZpd1ZGbzRQVWNFVVNTbVFDZmg0M3c0cWlBZENYUTDSAd8BQVVfeXFMTjFHd0NNdDcxQ0VvODRiVU5RMkJwWG5xZVNNakdEbm9CWXFLenM1cEgyM0NoXzhQZl9vZHBqY2gtVko5Z3ZoUXNOUGpYd25OYkJQNGkyWmNmQWZRMml1Z3o1X09wRkhCdkE1YWYwTEFJRm1UaWxHZXluVUpDMmhEWWJFMXJlemJtS1NGcTRPd2diYkVTc213dGtwMGY3T2RmdnZqd1pOUFp6aVRiZmJ5MkFxWjFuMWFXTThtREdMWUlkaE0tY2pBWlVES0F2T3puWmFJMGMtYThYUXAtX2x2VQ?oc=5",
+   "norm": "crude oil gold prices fall in early us trade amid geopolitical tensions following us strike on cuba",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices fell in early trade.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba - The Tribune",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-28T15:27:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10094,6 +10094,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
+  "06f4fbc7960e23b0": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1b7303e753432365": 1,
@@ -10118,7 +10119,6 @@
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "990ca8d1765b3f6e": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10126,7 +10126,6 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "c346263e782ad3bf": 3,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11137,20 +11136,6 @@
   }
  ],
  "seen": [
-  "70f1e30670f47be1",
-  "e6c213b28394d520",
-  "0ae3c7a08db159c7",
-  "222b3fae1fd3eb71",
-  "3ed03503f4192737",
-  "e79b2b24f3186c78",
-  "c1499742f0e42397",
-  "d56f93e0bc77bb4f",
-  "2f99fe37d4f2f018",
-  "0edab4345a311363",
-  "324bd3262307f6a3",
-  "7edd6ef1548b01d9",
-  "17e82c68794ca8c3",
-  "7fc8cb9d3efe8d54",
   "387d53fd98dd9b02",
   "fe99cd958c33b5b7",
   "0387f9d7d2792b2e",
@@ -15136,6 +15121,20 @@
   "63de19256c9d9a92",
   "6e3121682ddfbc34",
   "97ae76b166a030ab",
-  "50d118f418b04a31"
+  "50d118f418b04a31",
+  "abe82305b306ebc3",
+  "fc515974d017345a",
+  "de0def51c6e6c044",
+  "819862a9598d9861",
+  "931fd3607c70db03",
+  "c346263e782ad3bf",
+  "a868c7a7ab143203",
+  "f31a7d4a2d6f72f5",
+  "9a9520736c1ca1de",
+  "cf7697225addae33",
+  "8661ccba88d1d0a7",
+  "ee05447b45eb63c2",
+  "8869988fcc42262a",
+  "990ca8d1765b3f6e"
  ]
 }
