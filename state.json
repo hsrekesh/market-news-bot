@@ -49,40 +49,19 @@
    "ts": "2026-12-28T03:15:52.375751+00:00",
    "verdict": "mixed",
    "why": "Markets care because oil prices dictate the cost of energy and manufacturing, which can stoke inflation and hurt corporate profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (CNBC)",
+   "title": "Donald Trump called the U.S. Federal Reserve the most dangerous enemy of the U.S. and demanded lower interest rates.",
+   "ts": "2026-12-28T03:31:11.081624+00:00",
+   "verdict": "negative",
+   "why": "Global markets watch U.S. political pressure on central banks closely because it affects global money flows and currency values. When the U.S. economic setup faces political friction, it creates nervousness worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6f6d9ec0bd83aeb3",
-   "impact": 5,
-   "line": "Crude oil prices fell by more than 3 percent.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWE54cU5LWm1DNURzakZlRVliVk80WHJUTkFTSUhDMTdmOHJHcDNnaFA0WmFQRW5Ua0JnTmRkRXl1ZE4yYzF3ckppcFc1NGZ4S0hWYWtSaXlCNmNQS3F6Zkp5WFNhU3A2c2dKblpEdFdqZlduWjZQS1hRY0FsMHo4d3lhSkRIcFVyZHA1emE1aHF0blVpajduYnh1UTNXQmx2ZlVaZFJtdXZzR0M5SlE?oc=5",
-   "norm": "crude oil down over 3 medicinova shares plunge",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices dropped over 3 percent.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "MediciNova shares plunged.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Benzinga"
-   ],
-   "title": "Crude Oil Down Over 3%; MediciNova Shares Plunge - Benzinga",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T17:16:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10092,6 +10071,26 @@
    "ts": "2026-12-28T02:32:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4ac4e6398994b219",
+   "impact": 5,
+   "line": "Donald Trump called the U.S. Federal Reserve the most dangerous enemy of the U.S. and demanded lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+   "norm": "the federal reserve is the most dangerous enemy of the u s trump says calling for lower rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "CNBC"
+   ],
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+   "topic": "US interest rate",
+   "ts": "2026-12-28T02:28:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10115,6 +10114,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "612886ba199fb28b": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11141,17 +11141,6 @@
   }
  ],
  "seen": [
-  "243956035df783d6",
-  "6793cd97cceaa958",
-  "31ab32fb4a4f2633",
-  "eafa474d18973d2a",
-  "6e913d866f4f390d",
-  "6b59fabd85c3f6e1",
-  "908de0175b300842",
-  "2f5f31da29f1f20d",
-  "067ac7084e0f0052",
-  "eed946631723b798",
-  "ed6064cc291e6bcd",
   "116698ddac554804",
   "6dbada58e8f5c05e",
   "4a7cf8e01b6d34f5",
@@ -15140,6 +15129,17 @@
   "2dc933a75cef7af4",
   "ddffaa08c58f19cf",
   "818820e7e245bf87",
-  "213d0e116e1155cb"
+  "213d0e116e1155cb",
+  "060c2eea23ae1939",
+  "7d7a80b9b2ffe508",
+  "f161344de7d4309c",
+  "6723d647835123e7",
+  "f0eb37fc03f8896a",
+  "cc3622b00fd49a39",
+  "3690f7b7b07b3c07",
+  "178e54e413816cd9",
+  "8c1b889d594316cc",
+  "4ac4e6398994b219",
+  "bb5aa7ff7fb2f224"
  ]
 }
