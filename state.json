@@ -119,114 +119,19 @@
    "ts": "2026-12-27T23:01:32.239927+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks on Gulf tankers threaten global oil supplies and push up energy prices, raising inflation fears."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVm5FMFo0eDBIMXFSRUktUnhnUnJsVGg0clBpbjNfNkFfM1pmbHN0OXp5VlAxWHJYSl9EcE1tMm85ZTRXdTM2M1BlRFlUOFZfMjI4aHd2RVMyTThaMzl4NFY4SnJia2V4X2FWZjFnT21uRl9jSmN5cnpPMFFRdlYzX1g4N0MtVGlSblhOWTVTVTY1aldpdHhKbnVLNEhBc0NVT2dyUTBIQjVPZ0xuNlZuaEpMdEpPSFFqTEJ5c1dRR3JIeHdLMG5hbVhzVTVqQnVjbVdHb1YtUzJJQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXLeaders)",
+   "title": "Crude oil prices drop and the outlook for next year turns weak due to supply and demand issues.",
+   "ts": "2026-12-28T00:31:17.757204+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices directly influence inflation, government import bills, and corporate costs. Lower oil prices can sometimes ease economic pressures for importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "51815e2303f9ee0a",
-   "impact": 4,
-   "line": "Palm oil prices in Malaysia dropped because crude oil prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWM1NF9lOUJFWjE4YWxudVdEM0J3U20zWWRva28wUXo2b3U3WE5fR2EySnhLVFEwR3JodGZ3R1drS2VyeUl5QXRRNlhOalEyOHNxd0k4WHY5LVZRSWpaSUxGVWVjZ3V2eC1oMkhPejhDY2Q3amR5a3dvZzEwbkJ5Q0tXSUNtenFjUjladTFPN3RQOGZtenBVY0cxcThxVWdDcUE?oc=5",
-   "norm": "palm oil prices in malaysia fall amid declining crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower raw material costs for edible oils can improve profit margins.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "УкрАгроКонсалт"
-   ],
-   "title": "Palm oil prices in Malaysia fall amid declining crude oil prices - УкрАгроКонсалт",
-   "topic": "Palm oil prices",
-   "ts": "2026-12-23T14:33:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "20831288fbb4f9f2",
-   "impact": 5,
-   "line": "US inflation came in higher than expected, pointing towards further interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tUUZRSkE4WGJMY0hmSzZ3X0dVTlZGRFhIMjBMcEdVU3lSanVkUUcxR2dGTFA2a1ZFQmMzaTlWbWhMSHVnYUdIOU1jbWNtakpwRVVCUTB2TEV6WEVlZjhrOWxaSQ?oc=5",
-   "norm": "us inflation exceeds forecasts as robust gdp growth reinforces january fed rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US interest rate trends influence global tech spending and currency exchange rates.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kaohoon international"
-   ],
-   "title": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate Hike - kaohoon international",
-   "topic": "US interest rates",
-   "ts": "2026-12-23T14:48:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "95b3267fe7ffcf90",
-   "impact": 5,
-   "line": "US inflation rose to 3.8% in November, which keeps the focus on potential US central bank interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2RLUlV1b0RPNDdTcW9idGlRWUd1dzNGZ2pleEpQQ0xpSlkxeVNfT0pXR3FDaXh1ekNFUGFpSnNxR1N0TWRqcEdSRkFNdEkyeEhKRkc1RGFUNHRiQjBvSFdJLWZtbWpLWTEwdjN4YWhkRUFyNGcyYTU1Yzl3NDcxM1ZtZTI2VmU0dmYtOEZyWnl4NFlnUDRqZTU1RGpGNFZIc3lSVzd1ZEpnNWtfamEySw?oc=5",
-   "norm": "us inflation rises 3 8 in november keeping fed rate hikes in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US interest rates can reduce tech spending budgets in the US.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Invezz"
-   ],
-   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
-   "topic": "US inflation rate",
-   "ts": "2026-12-23T15:09:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "900d215cb0b98b0a",
-   "impact": 5,
-   "line": "Stubborn inflation in the US keeps the American central bank on track to raise interest rates in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "norm": "sticky us inflation keeps fed on track for 2027 rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global interest rate pressures can increase borrowing costs everywhere.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Reuters",
-    "Virginia Business"
-   ],
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-   "topic": "US interest rates",
-   "ts": "2026-12-23T14:25:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10021,7 +9926,8 @@
    "sources": [
     "Crypto Briefing",
     "Howl.link",
-    "TOKENPOST"
+    "TOKENPOST",
+    "Anadolu Ajansı"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10244,19 +10150,106 @@
    "ts": "2026-12-27T20:59:12+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c2e712c113cc0659",
+   "impact": 5,
+   "line": "Crude oil prices drop and the outlook for next year turns weak due to supply and demand issues.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVm5FMFo0eDBIMXFSRUktUnhnUnJsVGg0clBpbjNfNkFfM1pmbHN0OXp5VlAxWHJYSl9EcE1tMm85ZTRXdTM2M1BlRFlUOFZfMjI4aHd2RVMyTThaMzl4NFY4SnJia2V4X2FWZjFnT21uRl9jSmN5cnpPMFFRdlYzX1g4N0MtVGlSblhOWTVTVTY1aldpdHhKbnVLNEhBc0NVT2dyUTBIQjVPZ0xuNlZuaEpMdEpPSFFqTEJ5c1dRR3JIeHdLMG5hbVhzVTVqQnVjbVdHb1YtUzJJQQ?oc=5",
+   "norm": "wti and brent crude oil prices slip and 2027 outlook turns bearish on supply demand and geopolitics",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Falling global crude oil prices negatively impact revenues for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXLeaders"
+   ],
+   "title": "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics - FXLeaders",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T00:20:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "5aa5da97f5460916",
+   "impact": 4,
+   "line": "Gold prices fell because US inflation keeps the possibility of interest rate hikes alive.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFMZi15a1VPdnJtQmFTbVI2eWJ1NmJMOUJJeHNmSVRkcTVNaEVvOEMwbHVYV3M4QmRoaWQxSlhvU01tUHl2c0NvSVZ4dlctbEFySjVtb0NPMEJTdGZSMUV1OHNlQXBzMGFJRm1CTUpHWHdXZS1jZVZsUk1mLU52ZDJKcFF0dWpGM1ppR3VjY2VmYVk5TXgwYnRTVTV6NWVORU1UWl9mUG02UQ?oc=5",
+   "norm": "gold weakens as us inflation keeps rate hikes in play",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Bangkok Post"
+   ],
+   "title": "Gold weakens as US inflation keeps rate hikes in play - Bangkok Post",
+   "topic": "US inflation and gold",
+   "ts": "2026-12-28T00:04:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "896db267cca35455",
+   "impact": 4,
+   "line": "The stock market in the last week of 2026 will focus on IIP data and crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5",
+   "norm": "stock market in the last week of 2026 keep an eye on iip data crude oil and these factors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "News9live"
+   ],
+   "title": "Stock market in the last week of 2026: Keep an eye on IIP data, crude oil and these factors - News9live",
+   "topic": "Weekly market factors",
+   "ts": "2026-12-28T00:07:33+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0a4a83a229b09865",
+   "impact": 3,
+   "line": "Gold prices dropped by 0.5 percent to $3,619.62 per ounce globally.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5",
+   "norm": "gold falls 0 5 to 3 619 62 ounce amid stronger dollar and rate hike expectations",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Sahi"
+   ],
+   "title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations - Sahi",
+   "topic": "Gold price fall",
+   "ts": "2026-12-28T00:29:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: US Fed and global": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-27",
  "last_digest": "2026-12-27T15:01:27.905209+00:00",
- "last_risk_check": "2026-12-27T18:01:27.694014+00:00",
+ "last_risk_check": "2026-12-28T00:31:17.757204+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10296,10 +10289,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-14T00:30:57.519318+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-14T01:31:02.319476+00:00"
@@ -11295,18 +11284,13 @@
   {
    "score": 50,
    "ts": "2026-12-27T18:01:27.694014+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-28T00:31:17.757204+00:00"
   }
  ],
  "seen": [
-  "1188f448f15c6041",
-  "6cbf8c5d6374e6ed",
-  "e09a297cd142451b",
-  "23c2dc81581f9325",
-  "4c854aa5decfb21a",
-  "e1cc7b42f19f15ba",
-  "17ce15f423aac07a",
-  "1398df549cc1ea70",
-  "67f59d7db356d886",
   "98821d65995311ec",
   "cef493c8a28b0ede",
   "0cf31f97fd589c10",
@@ -15297,6 +15281,15 @@
   "6d7ad8707352a531",
   "76fe4ff2fa22c3f5",
   "20741e48680a53e4",
-  "af14d65469b238bb"
+  "af14d65469b238bb",
+  "4b3d573a4410f653",
+  "5fd470cd72c13959",
+  "487b3f6262faa495",
+  "43cc14fe6c5348d9",
+  "c2e712c113cc0659",
+  "5aa5da97f5460916",
+  "896db267cca35455",
+  "0a4a83a229b09865",
+  "82abaa5134c1727d"
  ]
 }
