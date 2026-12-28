@@ -1,103 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India announced an auction of Government of India dated securities.",
+   "ts": "2026-12-28T12:31:15.495052+00:00",
+   "verdict": "mixed",
+   "why": "Bond auctions influence how much interest the government pays on its debt and affect overall liquidity in the banking system."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWVGeGVTZ0N4dGdISlNycDVReWNhbFVPc2J2S3VDRTYyT2d3Y3ZfQlcwXzJySnczQ3JhS1h4WHZ6SF8wMEoyajJUQXNHRS1FYlYtYzY5YUdVclc4eGloRzFfOGVDRVIxN0labUp4R1BKUUxacndsc19iRDNLQWNuZ0w0and4QUVCR21aOW8xZTBpeS1mMDNhcUZhNXhWMWlsM1pXUmF1LWQxY1N3NEZtZFlLaVhtcThUQVR5M1NaenZWQ1V0QXc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigMint)",
+   "title": "Global crude oil prices are expected to drop to $85 a barrel in 2027.",
+   "ts": "2026-12-28T12:31:15.495052+00:00",
+   "verdict": "positive",
+   "why": "Crude oil prices dictate import costs for India, which heavily influences domestic inflation and the overall economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d6383394dd1a7edc",
-   "impact": 3,
-   "line": "Bangladesh Bank lowered its key lending rate by 50 basis points to 9 percent.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JbV9KSHlUTDlwcUhLNkNlOTdYdEhTalBxa3ZWeGlWdk10WG5ldnBLUmlQYUFpWHJvNEtTNmJsdmRBRlpvcm9KX09DdFp6cUJMdk42Wnplc0JQajZOTkNyaA?oc=5",
-   "norm": "bangladesh bank cuts repo rate by 50 basis points to 9 en bd pratidin com",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "en.bd-pratidin.com"
-   ],
-   "title": "Bangladesh Bank cuts repo rate by 50 basis points to 9% - en.bd-pratidin.com",
-   "topic": "Bangladesh interest rate",
-   "ts": "2026-12-24T03:52:46+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "055246e5656856bd",
-   "impact": 7,
-   "line": "Foreign investors put Rs 1.65 lakh crore into Indian markets in November.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0g0LUFISDRjMTVUeXhITkMwMElPQlBqUGlqTDVfRzZvN0VXWllLZDZIeUk1RnpzcDFCb3pwQVNoVnVpTV9NRVlkb1R1MnozVFZhbms0YUpySGFIUHFJcVkxM2ZiNlJFa2Vtak1ycmtzUGZ0VkFtanhQNklzZXRTUmtER2otRnpzTWFucHBXOGdYMThpaUJRV2lwNzhfb2Rj0gGuAUFVX3lxTE9PNmhVLVNNY1JkT1J4Q2xyOEZZQkFta3dtVDdNdE9lRHRVdWNIcTMxZ2dkYjhoQkFHVlMtUHZYQjU0Sk02VTdOencwcnNPTkRtOEJJSGIzQ2RkeXd2VlhaN0p3XzYyc3VfaVRDWjMwa1ZoOGdmQ0pybU5sdDBTdEhSd0lWazZ6bjltR0ZyQ2pjWDgyTGhsRXJOemJQbW80UXBmN3RCVEZEYnJQdWtEdw?oc=5",
-   "norm": "fpis pump rs 1 65l cr into markets in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Large foreign inflows typically benefit major financial stocks and banks due to heavy buying.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The New Indian Express"
-   ],
-   "title": "FPIs pump Rs 1.65L cr into markets in November - The New Indian Express",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-24T03:08:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ebe1de92cbaed79c",
-   "impact": 3,
-   "line": "Gold and silver prices rose on the domestic exchange while crude oil weakened.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzZFdnUtN2tGaXF5anM5U0VDcWRqNHpIa2hGQ2FwOEJBVVJVMXF3ckJTV0xWN182SE9ZTWNRaVFuTVJlNU1ncXFIaThYUVRodGRDVFFmUVllR0lWaWJvRFNkUnYwMVAyaGRWYmRtM1ZJRG5TTWlDbzdzNEVLeklQTGk4RTl3UVVqMzloOQ?oc=5",
-   "norm": "gold and silver edge higher on mcx as crude oil weakens base metals trade on mixed note",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Precious metals rose while base metals showed mixed trading.",
-     "sector": "Metals"
-    },
-    {
-     "direction": "down",
-     "reason": "Crude oil weakened during the session.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Gold and Silver Edge Higher on MCX as Crude Oil Weakens; Base Metals Trade on Mixed Note - Hindusthan Samachar English",
-   "topic": "Gold and Oil Prices",
-   "ts": "2026-12-24T06:18:56+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "98184a9011e5bfe6",
-   "impact": 3,
-   "line": "The US and China have extended their tariff truce for another six months.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGhFSS1ZQWZVdjV5NURFRDYwUFpIQ19jYS1lQ21MNGtwNVM5NE9ocHQwYTRsRFR3QjE3REp3OFBLTE42Rm9FYkF2TDlUR2ZTTko5SkhOcUlUR0dhOVFtUGdvTUtpSmhfdXVfdXJEQzlXZi0zOGJxOWJZbWdhRjdiZnYxRklFb3N4R3JaWlcwR2VZN1dSanl5Ym9HeURqSGxuVWJnUHB6SWVKWk5UempiQnZZSFd5aE9icVHSAccBQVVfeXFMTjZUdG5pMExiZFFhd0hfaDVMMlVJZ2JYMU9ZTFh3RUN1WTUzb2VuSmRHWFFJcFpXRXVVMG9WWDJ1dGVIVjRpdUVPaFBydThzWjZfTzRFR3BjMUxmVUxta2lHUWJxdng1alU3VWpZekNWN29mUFQ0OUFQbURZSDdEWEgxQ29Gb3ViZUlJcndfSU5qa05jQklZRllMWHZ6cGtNTF9Nbm5kcFM2c1FkR2JXZl9Xa1VVZXdsWEw4ZDBEMXBINTFETEJ4TQ?oc=5",
-   "norm": "us and china kick tariff battle down the road with six month truce extension",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Fortune India"
-   ],
-   "title": "US and China kick tariff battle down the road with six-month truce extension - Fortune India",
-   "topic": "US China tariffs",
-   "ts": "2026-12-24T06:32:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10068,6 +9992,110 @@
    "ts": "2026-12-28T11:46:34+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d7b0ac850dfed54f",
+   "impact": 5,
+   "line": "The Reserve Bank of India announced an auction of Government of India dated securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+   "norm": "auction of government of india dated securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Government bond auctions affect banking liquidity and bond yields.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Auction of Government of India Dated Securities",
+   "topic": "Government bond auction",
+   "ts": "2026-12-28T12:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8beaf5eb4cf4a599",
+   "impact": 3,
+   "line": "Several state governments have announced a conversion of their securities worth ₹14,050 crore through an RBI auction.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+   "norm": "conversion switch of state government securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks participate in government security auctions which can impact their treasury portfolios.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Conversion/Switch of State Government Securities",
+   "topic": "State Government Securities Switch",
+   "ts": "2026-12-28T12:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2ecaf4abfeb248ed",
+   "impact": 4,
+   "line": "Global oil prices stabilized following US strikes on Cuba and potential talks with Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
+   "norm": "oil prices stabilize after u s strikes on cuba as prospects for iran talks offset middle east supply risks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices stabilized due to offsetting geopolitical factors.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T11:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fb28318342bc90da",
+   "impact": 5,
+   "line": "Global crude oil prices are expected to drop to $85 a barrel in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWVGeGVTZ0N4dGdISlNycDVReWNhbFVPc2J2S3VDRTYyT2d3Y3ZfQlcwXzJySnczQ3JhS1h4WHZ6SF8wMEoyajJUQXNHRS1FYlYtYzY5YUdVclc4eGloRzFfOGVDRVIxN0labUp4R1BKUUxacndsc19iRDNLQWNuZ0w0and4QUVCR21aOW8xZTBpeS1mMDNhcUZhNXhWMWlsM1pXUmF1LWQxY1N3NEZtZFlLaVhtcThUQVR5M1NaenZWQ1V0QXc?oc=5",
+   "norm": "global brent seen easing to 85 bbl in 2027 as supply returns hormuz risks persist",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can reduce revenues for upstream energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "BigMint"
+   ],
+   "title": "Global: Brent seen easing to $85/bbl in 2027 as supply returns; Hormuz risks persist - BigMint",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T12:13:12+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10083,7 +10111,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2ecaf4abfeb248ed": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10102,7 +10129,6 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "8770d6c3026de17f": 1,
-  "8beaf5eb4cf4a599": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10111,6 +10137,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e925356ad7f67788": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11120,34 +11147,6 @@
   }
  ],
  "seen": [
-  "b414b4052b2fbec1",
-  "fb1c887c342a62c5",
-  "c4aba0b5567e15e2",
-  "b6187b8173589816",
-  "6c13301d0dc3cd2b",
-  "6895f156026a4c08",
-  "804b737e481be5b4",
-  "7b8be37f57e69df2",
-  "eaf976e828df0767",
-  "bdebea8ca0d21b8c",
-  "9cfe0512a0fd43c5",
-  "ebe28279f018b1ee",
-  "e38f07050574143b",
-  "3d933cc114364e68",
-  "4446b2ea674a75b4",
-  "78196facfbd75638",
-  "3b5204a5a52d9233",
-  "2a8e21035d0dbfce",
-  "b1c3e1924880d07a",
-  "e498f63dc638a8ec",
-  "2b9c422e01b7c6da",
-  "1c00ecd1753d974c",
-  "972c174f3121ec07",
-  "aa2fb2b41a053f17",
-  "20d0cc96e2cbb05b",
-  "b9bee83f863e7022",
-  "9caf33f853163e8c",
-  "bce2c8d5828e24ed",
   "09e13d8122064e03",
   "718060e07ab6f3ae",
   "09dabac0ae830778",
@@ -15119,6 +15118,34 @@
   "4e408f63f93cafeb",
   "8ffc813b9cb29c5e",
   "a1f279f0563cf3b4",
-  "5b6ad9afb9ffcf21"
+  "5b6ad9afb9ffcf21",
+  "d61677588919991c",
+  "caa73e1799f1caef",
+  "6d8051c3c7988445",
+  "d24caa49a61af39c",
+  "f3bd63257c7cf48c",
+  "ebcaed419ee148d3",
+  "32a92cbe626afb15",
+  "916abe37911fd1fe",
+  "d7f1e30dedcd55fd",
+  "b124f3d7a7bef48c",
+  "1ea8688039b26065",
+  "1c9fa2b0407d8414",
+  "384a8f8dd1a20191",
+  "318ba4cb5bf8888f",
+  "aef6541c8afbbe10",
+  "1689abdcb6d130d6",
+  "1fcd78026179eda5",
+  "f0b4a6a96784a9a2",
+  "39602cc4c3550e0f",
+  "987536aad4d9132b",
+  "c13db9c8051ca4fe",
+  "2002ed44f416d4f9",
+  "5910e9dab8c42c33",
+  "d7b0ac850dfed54f",
+  "8beaf5eb4cf4a599",
+  "2ecaf4abfeb248ed",
+  "7d63ad7eb2e64825",
+  "fb28318342bc90da"
  ]
 }
