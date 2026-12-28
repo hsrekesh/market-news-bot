@@ -29,35 +29,19 @@
    "ts": "2026-12-28T16:16:05.804673+00:00",
    "verdict": "positive",
    "why": "Investors watch earnings and price hike trends to gauge the profitability of telecom companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeE45TFV1aV9uQVk4ZWxibk9KMVl3SnVMRExJRS1RSEMzUlU5SHVnN1JsRFFMV2hMTFA1ZDJIZEFnYUZYaWNWalBjWUl1WWZ5Z0R1MTRIRWtUMnhZelRldkkxU2ttMUllQnhuaEozQ1dPdkJZMTd0ZVd4aHBjMjhvZW1SY3ZidDY4SDdMZ3NUUUc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Barchart.com)",
+   "title": "Crude oil prices fell due to hopes of peace between the US and Iran.",
+   "ts": "2026-12-28T16:46:02.310041+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices can lower import costs for countries like India and help keep inflation in check."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1fa99fd5694c334d",
-   "impact": 5,
-   "line": "Wall Street experts expect a supply glut of oil after the Middle East war, pushing Brent prices to $75 by the end of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15RE5xWEF0NXlDRm5KblJKOGVNa2VmbG0zMldUNGkxeTBxejBtTmZ3TDhYWjhxMW9SUFljSGVjOGFmbk02Q1NjaUlZNl83azhIclhHeA?oc=5",
-   "norm": "wall street sees oil glut after middle east war brent at 75 by end 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices can reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "bloomingbit"
-   ],
-   "title": "Wall Street Sees Oil Glut After Middle East War, Brent at $75 by End-2027 - bloomingbit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T09:58:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10092,6 +10076,32 @@
    "ts": "2026-12-28T15:41:15+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "25b13956ee4c7252",
+   "impact": 5,
+   "line": "Crude oil prices fell due to hopes of peace between the US and Iran.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeE45TFV1aV9uQVk4ZWxibk9KMVl3SnVMRExJRS1RSEMzUlU5SHVnN1JsRFFMV2hMTFA1ZDJIZEFnYUZYaWNWalBjWUl1WWZ5Z0R1MTRIRWtUMnhZelRldkkxU2ttMUllQnhuaEozQ1dPdkJZMTd0ZVd4aHBjMjhvZW1SY3ZidDY4SDdMZ3NUUUc?oc=5",
+   "norm": "crude oil prices dip on us iran peace hopes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices generally reduce revenues for energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Dip on US-Iran Peace Hopes - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T16:28:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10107,14 +10117,13 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1b7303e753432365": 1,
-  "1ba2252be81dba38": 1,
+  "1ba2252be81dba38": 2,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4720627317fdcf06": 3,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11147,14 +11156,6 @@
   }
  ],
  "seen": [
-  "560a209d8d4f011b",
-  "3ff22bb5bf8a1c55",
-  "facc757bf0371b8e",
-  "5b069194ba39dcd8",
-  "07e8ac4a217a4132",
-  "564b8adf2ec4a68a",
-  "3c943f87cc119a9c",
-  "078d52bf57eb60cd",
   "bebaa8fb043944ff",
   "f67a60142e31c486",
   "8796d92087928898",
@@ -15146,6 +15147,14 @@
   "b19b32faf3601bed",
   "4aca6748f1bc8c00",
   "40c7544db59b0aed",
-  "b41119273209ebf7"
+  "b41119273209ebf7",
+  "2c3606ca8234966f",
+  "00784f6806807669",
+  "c6f326e6c7e1407f",
+  "d9ddd12fe1057011",
+  "721e6c06e2302065",
+  "4720627317fdcf06",
+  "4e1b2a10f024ddc8",
+  "25b13956ee4c7252"
  ]
 }
