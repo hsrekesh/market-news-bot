@@ -39,89 +39,19 @@
    "ts": "2026-12-28T03:01:25.831863+00:00",
    "verdict": "mixed",
    "why": "Financial markets care because political pressure on the US central bank creates uncertainty about future borrowing costs and currency values globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZGs1MDFaMlVHcUhmWS1uaVZmd2hPel9wNzJLQklKZWo2TUNBSU5sSm9QZlQyUjZtcWJJNFdtdUt4bFZYNWRiTDctdXRjaHphTnNLUjMxMjBLb1YzTUZERW9naEJZbHBMMmY0dlFJR2dHejhEY1Y5X3VWZDJ5MGNVVV9UTFNOMG9uRnBaZEdXcE1KSjEwVk0wRE9FcV9VX2NPU0o5eGJnXzl6RjhTZHd6eWNtZWpyUUg2cVdyZUluYS1RWDI4cGdZQnVzbXNsdHppTVEyWUZoemN1aGJ2N2pTT25CY3hxczIyR3hMbG9RNWhHR3FTaVHSAfsBQVVfeXFMUFdEd0NkN2c2TmZRcDhjcGxKSzh0QkRrTVdadkVHNlNCSE83VXlIdll3ODB2UGkxaWVuQ05XRVFMQVUxVTU1RW5UY1dzMlEtcllKQUJ3RExTTDY5RFA2Vk5lVVhpeVpTRldrM3B0aGlBRFdXXzVVUnZjQ0YtS0JKOFZNSGFlWHZjSWY0ZUJWUk1WOS1RdnYtdGktZU5BcTVMd3B3Z3QzMUduMHhPTktPQTdTQWhVSmdNdGVKVTMzTGZLTTdIQ1hDN0MzYnFkUUdpLTVwQmVVclk5S3lQbVhCZURmVE5GM0dzamp6Qm5TdVMtT2Y1U0ZvNVhhR00?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The article discusses the ongoing cost of Brent Crude and WTI oil after ten months of Middle East conflict.",
+   "ts": "2026-12-28T03:15:52.375751+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices dictate the cost of energy and manufacturing, which can stoke inflation and hurt corporate profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "815c37cbfcba0456",
-   "impact": 4,
-   "line": "Tensions between the US and Iran have eased, lowering worries about oil supplies for traders.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUJDTDdSV183X2o1Y0JBRk5ENENtb3NXZ2Q1Umo3cjN1RTBJQ3VHSEFtVDg0Ul9mM0FuWjRrT2NLdm53VF80c0k4amdEWmxCanFkMEpPdmtwdjQ1aUtxNTlqbnU4emJtNDVvWXZ1OW5tWnl1Z0lLaUlkOWJrcXNNWlhaSGVjNWdrU3c?oc=5",
-   "norm": "us iran restraint eases middle east oil concerns for brent crude traders",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower geopolitical tension reduces oil supply risks, leading to steadier crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "US–Iran restraint eases Middle East oil concerns for Brent crude traders - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T17:29:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8cebd2117f168ee1",
-   "impact": 3,
-   "line": "Official data shows US crude oil inventories increased by 800,000 barrels.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1WTUpNNThkZjI4Sk1lSmp1WWNhbWo2dUFCNHAtMDR0QnRoem5NNHJUMjVJRTB1R2tNQVRUSzRTNEZ2NXl0UldXdTNTVzNPbjZGSE1jcXRqcU5rYllYSXVCLVprVEtyQVpHSkd1dFhlY2V1cW9JQVJ4WXNyV1NqaXNVTlFsbTFQa0lBX2hEVUR3RUhBQVBpYmxfV2Z4RWc0UkQ0LXJXRXZCQnpEeWtrNQ?oc=5",
-   "norm": "eia us crude oil inventories up 800 000 bbl",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude supply shifts affect oil marketing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Oil & Gas Journal",
-    "Forex Factory"
-   ],
-   "title": "EIA: US crude oil inventories up 800,000 bbl - Oil & Gas Journal",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T18:32:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5070c7da415a55c6",
-   "impact": 5,
-   "line": "A news report questions whether Brent crude oil prices could drop by another 15 percent in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeU5UNHhKX1k1QUxJWEozZ0t4azRpc2tyR01aQ2Nma2tteWJ3M3BWQ2JFbUFCc294NmhDNnh5Smw0T3V6dUZ2NXRfV1VTa0pkYXJtX00wZWNiT3RjbHFWUV9RdjJhWVNxRXZLRW9PdWs5STNYRmJ3YmVQaURaZWZLMXFyX2hMVlU3V3BlUnZOUk96NXQ5Wlpz?oc=5",
-   "norm": "oil price forecast could brent crude oil fall another 15 in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Coinpaper",
-    "CryptoRank"
-   ],
-   "title": "Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027? - Coinpaper",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T18:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10090,6 +10020,78 @@
    "ts": "2026-12-28T01:03:46+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "bedd975b286ea9a0",
+   "impact": 3,
+   "line": "Indian stock markets are expected to start cautiously due to global factors and crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVlVna2gyS1JHaVNwcmNXeFpvYkd2djRTZmtWVnFIcTMtMEU4SkUwRkM4VFhaQWVqTlRQT0JqbVZyUWpMYWROTkdDbm5lUjN5THhqU0xTV1QzUnFwbUxrLWtIWkc0X1ZpYS0yRDI2TndWc3RDVHhBbDd1aEIwLXUxcm9OT1Q2cmI2UGIzVFhOLXRITmx2VXg3OGdlMU4xX2tLVHZQVGhwRTg3ZFlpak1CVFNhZ21NeHk5QVRYZzF1Rnd4U0E5Wm1nOGdqYkF0R1hMVXZJUE85LWw3bzNydUJMYUVQUkphS3Vt0gHoAUFVX3lxTE5WVWdraDJLUkdpU3ByY1d4Wm9iR3Z2NFNma1ZWcUhxMy0wRThKRTBGQzhUWFpBZWpOVFBPQmptVnJRakxhZE5OR0NubmVSM3lMeGpTTFNXVDNScXBtTGsta0haRzRfVmlhLTJEMjZOd1ZzdENUeEFsN3VoQjAtdTFyb05PVDZyYjZQYjNUWE4tdEhObHZVeDc4Z2UxTjFfa0tUdlBUaHBFODdkWWlqTUJUU2FnbU14eTlBVFhnMXVGd3hTQTlabWc4Z2piQXRHWExVdklQTzktbDdvM3J1QkxhRVBSSmFLdW0?oc=5",
+   "norm": "stock market today gift nifty signals cautious start global cues crude oil prices in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are in focus.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "News18"
+   ],
+   "title": "Stock Market Today: GIFT Nifty Signals Cautious Start; Global Cues, Crude Oil Prices In Focus - News18",
+   "topic": "Stock Market Opening",
+   "ts": "2026-12-28T02:58:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2dc933a75cef7af4",
+   "impact": 3,
+   "line": "Trump launched a fresh attack on the US Federal Reserve, calling it a dangerous enemy.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUkJRRmg0Zlp3QkprdFNkV0NTdW1JcVhmNGliS184ampVUHlpTjZ3T1JFVGtYSU0xZWF3Q2E4WElKMFBkOEdSYlE4d3BlQThad1J0bUptcUgtVmZLSm4xYWZKNVdRSEVKTmx6N3RkcjZfVkljUVBYdjhYNUY2LVZReU42ZHpxZjNzNGxWanh6RDlNLUt4b2ptQ3ZibVliTTllYXBxNE1CWldiR1JmdFBSLUYxVEhJODFZZ1o1RExSc9IBxAFBVV95cUxOaEV0R0RYdk40SGZhY3p0eDR6MWNrQmhscGRSZVk5cWdTeWU3WDhSZ1NJT2hHVWdsQUtEM2kza1ViQjlpZ3dDYllDQUxxeDBSWHR1RllEUUtpQ1RTaExlX3hjOE8tdzdHT0hyb1FjZURhSXNMOWtoOWFndWQtSjZHMjVJb043Q2Qzbkk0U2xEa3hFUldqTnB0bkdBUE10Zmhid2ltZlFzS1JER2VheXpfNWlVdnBvLUtkS2t5dlJLTVdiM0Iw?oc=5",
+   "norm": "biggest and most dangerous enemy trump s fresh attack on us federal reserve",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "News18"
+   ],
+   "title": "‘Biggest And Most Dangerous Enemy’: Trump's Fresh Attack On US Federal Reserve - News18",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-28T02:29:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ddffaa08c58f19cf",
+   "impact": 5,
+   "line": "The article discusses the ongoing cost of Brent Crude and WTI oil after ten months of Middle East conflict.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZGs1MDFaMlVHcUhmWS1uaVZmd2hPel9wNzJLQklKZWo2TUNBSU5sSm9QZlQyUjZtcWJJNFdtdUt4bFZYNWRiTDctdXRjaHphTnNLUjMxMjBLb1YzTUZERW9naEJZbHBMMmY0dlFJR2dHejhEY1Y5X3VWZDJ5MGNVVV9UTFNOMG9uRnBaZEdXcE1KSjEwVk0wRE9FcV9VX2NPU0o5eGJnXzl6RjhTZHd6eWNtZWpyUUg2cVdyZUluYS1RWDI4cGdZQnVzbXNsdHppTVEyWUZoemN1aGJ2N2pTT25CY3hxczIyR3hMbG9RNWhHR3FTaVHSAfsBQVVfeXFMUFdEd0NkN2c2TmZRcDhjcGxKSzh0QkRrTVdadkVHNlNCSE83VXlIdll3ODB2UGkxaWVuQ05XRVFMQVUxVTU1RW5UY1dzMlEtcllKQUJ3RExTTDY5RFA2Vk5lVVhpeVpTRldrM3B0aGlBRFdXXzVVUnZjQ0YtS0JKOFZNSGFlWHZjSWY0ZUJWUk1WOS1RdnYtdGktZU5BcTVMd3B3Z3QzMUduMHhPTktPQTdTQWhVSmdNdGVKVTMzTGZLTTdIQ1hDN0MzYnFkUUdpLTVwQmVVclk5S3lQbVhCZURmVE5GM0dzamp6Qm5TdVMtT2Y1U0ZvNVhhR00?oc=5",
+   "norm": "10 months of middle east conflict how much brent crude wti cost today",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are directly linked to energy sector dynamics and refining costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "10 months of Middle East conflict: How much Brent Crude, WTI cost today - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T02:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10105,7 +10107,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2dc933a75cef7af4": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11140,20 +11141,6 @@
   }
  ],
  "seen": [
-  "4bd61f30fb5804a8",
-  "6acbf4840c86e0b6",
-  "7807fc893e551158",
-  "0fa9c98eaadc7cf3",
-  "337cd3e9f23986c3",
-  "530aea1b1689c39b",
-  "f88698ef0978f5e0",
-  "a64efb33515e34a2",
-  "4ff4e4b3e6123b01",
-  "05c39dd4408824ae",
-  "e6239e37fe88726a",
-  "59f1b1d365d37561",
-  "6e69d417a17b786f",
-  "efedd75e82cdf569",
   "243956035df783d6",
   "6793cd97cceaa958",
   "31ab32fb4a4f2633",
@@ -15139,6 +15126,20 @@
   "ed4f59b95bf27fcd",
   "90185154fe43c839",
   "7775c7b6d2ac1d39",
-  "e4d2c21224da0ce8"
+  "e4d2c21224da0ce8",
+  "fc39ea1aba071c53",
+  "1ea1277d867faaa2",
+  "c2e22207c6de7854",
+  "72be0c5b3f8a5bb5",
+  "b025ac770662236b",
+  "14360d593f761eaa",
+  "431bebd9322a3124",
+  "d0af7111c578b347",
+  "755f1a09856da1f2",
+  "bedd975b286ea9a0",
+  "2dc933a75cef7af4",
+  "ddffaa08c58f19cf",
+  "818820e7e245bf87",
+  "213d0e116e1155cb"
  ]
 }
