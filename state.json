@@ -19,35 +19,19 @@
    "ts": "2026-12-28T09:01:27.784056+00:00",
    "verdict": "mixed",
    "why": "Markets care because political attacks on the central bank raise questions about the future stability of interest rates and the US dollar, which guides global investments."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmFJR1NpSlVCdlFWYVFvRTBVcXdPRllocmoyUXRod0llRGpnZ0s3ZnM1X2hadFdGcElnYk1vMjg4dHFXWjBsYU1ZQmROV1VRd2ZWdXZsNFhzWEIxbjJ1VUhSVzFPQ2Y0aGpzV0FndXRUckZCWFVNai12MlpPZ2RJd2JWRWhoYkMyMkFtemdPMXdUc1RYUHk4WA?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "A business group survey expects India's economic growth to be 7 percent in the fourth quarter.",
+   "ts": "2026-12-28T09:16:05.452908+00:00",
+   "verdict": "positive",
+   "why": "Financial markets closely watch growth and interest rate projections to understand the health of the economy and future borrowing costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "8f93f21248541e74",
-   "impact": 7,
-   "line": "Indian stock markets fell as major indices Sensex and Nifty dropped due to worries about US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5",
-   "norm": "sensex falls 400 pts nifty below 25 400 us fed rate hike concerns among key factors behind market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market fall driven by global rate concerns.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Sensex falls 400 pts, Nifty below 25,400: US Fed rate hike concerns among key factors behind market... - Moneycontrol.com",
-   "topic": "Stock Market Fall",
-   "ts": "2026-12-24T04:18:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -5962,7 +5946,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Peak Oil Barrel"
+    "Peak Oil Barrel",
+    "Seeking Alpha"
    ],
    "title": "OPEC Monthly Oil Market Report, December 2026 - Peak Oil Barrel",
    "topic": "Crude oil supply",
@@ -10108,6 +10093,37 @@
    "ts": "2026-12-28T08:33:13+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "d8c72c4a9cc9ee70",
+   "impact": 5,
+   "line": "A business group survey expects India's economic growth to be 7 percent in the fourth quarter.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmFJR1NpSlVCdlFWYVFvRTBVcXdPRllocmoyUXRod0llRGpnZ0s3ZnM1X2hadFdGcElnYk1vMjg4dHFXWjBsYU1ZQmROV1VRd2ZWdXZsNFhzWEIxbjJ1VUhSVzFPQ2Y0aGpzV0FndXRUckZCWFVNai12MlpPZ2RJd2JWRWhoYkMyMkFtemdPMXdUc1RYUHk4WA?oc=5",
+   "norm": "ficci survey projects q4 gdp growth at 7 repo rate at 6 25 by march",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate expectations directly impact bank lending and borrowing rates.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable or lower interest rate expectations can support home buying and real estate demand.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "FICCI survey projects Q4 GDP growth at 7%, repo rate at 6.25% by March - FlipItMoney",
+   "topic": "GDP growth survey",
+   "ts": "2026-12-28T08:59:43+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10115,7 +10131,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T08:49:56.425467+00:00",
- "last_risk_check": "2026-12-28T08:15:53.218977+00:00",
+ "last_risk_check": "2026-12-28T09:16:05.452908+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10123,6 +10139,8 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
+  "2d032885d2bec1f4": 1,
+  "3516aa56cf5378c3": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10146,21 +10164,18 @@
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
+  "be54414d4b0f3f03": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "d8c72c4a9cc9ee70": 1,
   "ee73408efaa7668b": 1,
+  "f026b45658ec839d": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-14T09:31:04.669902+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-14T10:45:42.162984+00:00"
@@ -11156,27 +11171,13 @@
   {
    "score": 50,
    "ts": "2026-12-28T08:15:53.218977+00:00"
+  },
+  {
+   "score": 49,
+   "ts": "2026-12-28T09:16:05.452908+00:00"
   }
  ],
  "seen": [
-  "d9ec7eea2cb84a22",
-  "44aaf0330c45898c",
-  "3a9e2390f1e50fe2",
-  "9e0e070a9f9526c6",
-  "c87f9519f8e5c755",
-  "f7b79b26aaf68a86",
-  "4cd11bcbd18ca40f",
-  "ea1989b786b2169c",
-  "7f13ba4dffddb62b",
-  "b1905450930e9740",
-  "d8363353d5718048",
-  "059db53eab5e0edb",
-  "fb85d54829e77e7a",
-  "c79ab75d6886f164",
-  "833826f84562829c",
-  "589be996c0d653ee",
-  "802ec1429de5b172",
-  "2103cda150bd8547",
   "036f37d0bf784724",
   "fbb0d31a657b5c5f",
   "86575a6d2078d222",
@@ -15158,6 +15159,24 @@
   "3bfa92988b0a00f7",
   "fe3f8a159c395232",
   "4e0a873f4cb52aaf",
-  "2b4baa9df90e3459"
+  "2b4baa9df90e3459",
+  "6a90c9a8e8b5d791",
+  "50423e19f6991b85",
+  "02ffe7258137572a",
+  "d18d153e16f52031",
+  "b8f7d3a99b95f476",
+  "4b50ef54cd5b5dc6",
+  "3f5f95d3b83c34e7",
+  "b67a05c106f535de",
+  "5629b4974e83b22e",
+  "c901e001b13c632d",
+  "658bd8d761ea85c3",
+  "1309938f643cc0ae",
+  "56f4f1387c0d22f5",
+  "211a58f14f730d9a",
+  "9b5a82c07693181c",
+  "b0404868a4890832",
+  "d8c72c4a9cc9ee70",
+  "937831c9852305ee"
  ]
 }
