@@ -54,32 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "662c0808b8f25d14",
-   "impact": 5,
-   "line": "Global crude oil prices dropped by 3.5 percent to $90.65 a barrel as worries about a strike on Iran faded.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHM4eHBLeVhYbkdDbmtOeW1BYkxReVZjMHRLejdPVHNrLUNNZ3BRbHhpekxuUmY4cVFPMWZrOFlZMi1hbnQ4OGkxVmhhS3pyTzl1NlhpQjZJMHpRQnlFQnk4UHUxZFVXWHliMXczMzhnVnRVUTRrQ29adVBLb1FqVmI5VEY4aE1BMmlnR0dOV2FZYnYzS1pMQjdzNmZvTjNFcnVLS1RPTQ?oc=5",
-   "norm": "brent crude slides 3 5 to 90 65 as iran strike fears ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue values for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Garowe Online"
-   ],
-   "title": "Brent Crude Slides 3.5% to $90.65 as Iran Strike Fears Ease - Garowe Online",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-24T07:43:50+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "b4097508fdf8751f",
    "impact": 7,
@@ -10110,6 +10084,37 @@
    "ts": "2026-12-28T13:07:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2c49d73a3226b9da",
+   "impact": 3,
+   "line": "Gold and silver prices dropped on the MCX exchange during evening trade, while crude oil saw gains.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVg1Z1RVU3E2aW00WEc4MTNpWk5TOUc3OFlYdUZ0SUJxZkpqTF9BMDNFcXVtanB1dHdGaF9Ua0pONU5HMzNDdzJHODg4eEQ2Sk9TR1ZUbVBOOHg3MTVVN0ZLRG1JaTg1MThfcEI3Qml5V0h0b1lzbmFOS0VBeTk3SA?oc=5",
+   "norm": "mcx gold and silver fall crude oil gains in evening trade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil gains in evening trade.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Gold and silver prices fell on MCX.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "alivenews.co.in"
+   ],
+   "title": "MCX Gold and Silver Fall, Crude Oil Gains in Evening Trade - alivenews.co.in",
+   "topic": "Commodity Prices Evening",
+   "ts": "2026-12-28T13:18:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10134,6 +10139,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5e268c1bf72bda31": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -11162,20 +11168,6 @@
   }
  ],
  "seen": [
-  "742e22bb5ae30ca3",
-  "c2aee566cce900ae",
-  "2e66f8ef7c02d2e8",
-  "c32b72bc3c2bc9f8",
-  "1f6e3296bf64dc97",
-  "e1dbb4d7b49e041f",
-  "0e2b1ec2ef2608bb",
-  "96a39f63836da94d",
-  "39cd325a67b13c24",
-  "62c47305a7211bf1",
-  "70ea4732d586f349",
-  "e2bf9a97bdc4ec54",
-  "48d10963489e3c1e",
-  "2a5cb35865c8f786",
   "495d5c901eded67a",
   "599329291c15e68e",
   "d4dc0de33c1b7919",
@@ -15161,6 +15153,20 @@
   "df99964a99f1fc10",
   "5964f78a3059ca1d",
   "8d43c05d11b1e183",
-  "30debf51379255f9"
+  "30debf51379255f9",
+  "3cd9e897c809e9e7",
+  "4e0abc88ce04d0c7",
+  "baf3d7b3b15502ba",
+  "9413c2d0fbd24e1f",
+  "87372db25407e406",
+  "66b015462773012f",
+  "c60d8f8f591f88a7",
+  "0f55354fd0e9dccb",
+  "22d857bc8c851c48",
+  "e71f5af47cbea7d6",
+  "704d47e48aa3605c",
+  "d637771e9570bf3a",
+  "ca504fa866713801",
+  "2c49d73a3226b9da"
  ]
 }
