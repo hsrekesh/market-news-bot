@@ -64,59 +64,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "174ec9bff24e1e7c",
-   "impact": 3,
-   "line": "A trading platform published trade ideas for a specific crude oil futures contract.",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZDRGeUtPWGZBQVNkOE5kMnEwdFZ1UFRqaFp4aHl1Mmo5ZjM4VDRHdUc3RHNySV95MUNGLUw3djRWTlhjNU5DeC1ObXpyZ1NITTJQQ0JmaUd6UkpTTkZfYkdKY3pFRkdZc0MybVFxZUx1ZEZkOTNTa3FnRFBDR28?oc=5",
-   "norm": "mini dubai crude oil platts balmo futures mar 27 d17 trade ideas nymex dbt17h2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Relates to crude oil futures contracts.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Mini Dubai Crude Oil (Platts) BALMO Futures (Mar 27 D17) Trade Ideas — NYMEX:DBT17H2027 - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:14:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "689ca8af394f56f9",
-   "impact": 5,
-   "line": "Crude oil prices fell by 3.8 percent, stopping a five-day price increase.",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNem1rdUZkX1NEVHZkRnFFUVVwdGlnQUlUVGxhYS0yT2xrVXVQYnlPZ1daRUw3WlFJRFNQWFROZkh5YVoyYVpwSkVURVZ2eHZKLUQ0bWZpeFNJd2hqRWZCa2xEbTZFbDdyWGpIdFdzalZKRTJCMG03Yzl5ZVl5dGFtLUpPcm9tc0duQ3FRRkZLOG5TRGYxdzgxYXlYR185Ul8zYjRUMEJoSndtNFFmblRCS1ZDS0xrQ2Q5bHVvY2lfR1lWVjZINzJiYnRGNTN6T3Y4VVNkV2d3ZzNyWjJORmJ6dnJFSTNnVXotVm1zTFZsOE9talNWNXc0UW11a0t3eDh1VEJ2SmVCaVljdzItVm93Uk1MM0dfSWRWSGJkenBB?oc=5",
-   "norm": "cme wti crude oil futures fall 3 8 snapping 5 day rally",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil futures prices reflect a drop in oil valuation.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "www.marketscreener.com",
-    "CME Group"
-   ],
-   "title": "CME : WTI Crude Oil futures fall 3.8%, snapping 5-day rally. - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T18:19:09+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "209bf995830b54b6",
    "impact": 3,
@@ -9155,7 +9102,8 @@
     "TOKENPOST",
     "Anadolu Ajansı",
     "Newsweek",
-    "UA.NEWS"
+    "UA.NEWS",
+    "Oz Arab Media"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10091,6 +10039,58 @@
    "ts": "2026-12-28T02:28:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "612886ba199fb28b",
+   "impact": 4,
+   "line": "The Reserve Bank of India released data on money market operations and liquidity positions as of December 24, 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+   "norm": "money market operations as on december 24 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Routine liquidity adjustments and cash reserve positions affect short-term bank funding costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Money Market Operations as on December 24, 2026",
+   "topic": "RBI Money Market Operations",
+   "ts": "2026-12-28T03:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "12867b573e0c6926",
+   "impact": 3,
+   "line": "Crude oil prices found support near a technical average price level.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOE1BcUl0RmZORWk1Z1hhY1AxTlktaEFocjF6Wm9mZUhWV0VPaUstUEFXbko1emFzRHd4dVpKQnJEdVYyQWJFc21vVERNN3NDZ0xGcTRYS2lFQW8zTEtHY05oNUpEclFVV3pjNHNuZ1piM0VFNWJheEsyWm5VNDFFRHJibThzckl5ay15WDVpOVhVZHJhWWJpZHZMdE9Rdk5EanR6aTdQWDdMMWs0enJxOWpralBTMGFpaERmMS1PQm83LTVfOTZVTWZUWFU5LVRuX0RjY1RIS0lvMFd3SUNabVFQa18yT0hOTUgw?oc=5",
+   "norm": "crude oil price finds support at its simple moving average analysis 28 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price support levels directly influence energy company stocks and refining margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Price Finds Support at Its Simple Moving Average – Analysis –28-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T02:23:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10114,7 +10114,6 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "612886ba199fb28b": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11141,25 +11140,6 @@
   }
  ],
  "seen": [
-  "116698ddac554804",
-  "6dbada58e8f5c05e",
-  "4a7cf8e01b6d34f5",
-  "da03d94b8c2fd1d6",
-  "389b6788c6e42d77",
-  "180397a76faf4407",
-  "afe406ebbfb16465",
-  "15b2628c010fe2e5",
-  "76067bf4a350f42b",
-  "37ea3e85c20905bb",
-  "f37f1935d680d587",
-  "feb464ec3eb5a556",
-  "7f40532d319d475d",
-  "f3cf622cfa7659ff",
-  "8147aa6ae5fdaa89",
-  "6abf01cd564064ea",
-  "5a53c96bdcf44662",
-  "7aea119df9fd404f",
-  "0e4ee5e740e056a7",
   "4903d34e2368fa97",
   "05528bff11f24ebd",
   "9adfb9ebff97ded7",
@@ -15140,6 +15120,25 @@
   "178e54e413816cd9",
   "8c1b889d594316cc",
   "4ac4e6398994b219",
-  "bb5aa7ff7fb2f224"
+  "bb5aa7ff7fb2f224",
+  "f53fcdc7f29b963b",
+  "14c4a01a7342fb0c",
+  "aef2f24f7bf269df",
+  "7fc0f22a21753fb5",
+  "89977d9fed20717c",
+  "2497075048a91878",
+  "be8091eb556796b0",
+  "118b15070af1b34b",
+  "a3e61c71a1eaa4d4",
+  "e31e6298b0fc4812",
+  "02b765190b1c1cae",
+  "1da3343c85b54f8f",
+  "624b5023a75b8e3c",
+  "0f967ace8f0063c3",
+  "f9c317d59166fac8",
+  "612886ba199fb28b",
+  "12867b573e0c6926",
+  "41f856de8e4b7f96",
+  "ddcf250eaeaba408"
  ]
 }
