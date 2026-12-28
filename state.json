@@ -174,32 +174,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "9153a2c11ae9707d",
-   "impact": 3,
-   "line": "UK stocks rose as oil prices fell and trade tensions eased.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZnMwNDdfRHhUTHdrdGxLYWM3YU1xLUFBdHJONXZtQV9sdjZ2ZjFwUHBCTlpRRXJxdk9CakhOMVZWeHNqcUNsRzRTaGotUGR2RUxrTkoyRmtybVhfc2t1bTAwVF9lRG1UWlllck5uVUREczFEaXBBcHhJMkFUb2ZScTE0T2FUdzkzalRfWG9zRmdJVV92Z3M5bzYybw?oc=5",
-   "norm": "u k stocks extend gains as brent crude retreats trade tensions ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Brent crude prices retreated.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "U.K. Stocks Extend Gains As Brent Crude Retreats, Trade Tensions Ease - Nasdaq",
-   "topic": "global market trends",
-   "ts": "2026-12-24T11:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "0b1a5df417173acc",
    "impact": 5,
@@ -10193,6 +10167,32 @@
    "ts": "2026-12-28T22:04:30+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0956daf776cb2bc5",
+   "impact": 4,
+   "line": "Iraq faces a large budget gap that challenges its threat to leave OPEC.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNhaWRFQkJxN2dDeDJUSEpibDhCeFZkWWg2QUcyRUVTR3hyLTFGVnZqbERJTW1XT3p6RlZYLWducF9NRmtHR0t2Wk9heXlKMnFnLWc0c3E3eElTc29fTURsMWk3UHFpMTNhcDdEdEt1bWtqZVJrQ0RKT0VPd1pvaEl4THI3YXg3cHQ4?oc=5",
+   "norm": "iraq s opec exit threat runs into a 28 billion budget gap",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "OPEC updates and budget issues can influence oil market sentiments.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Iraq’s OPEC Exit Threat Runs Into a $28 Billion Budget Gap - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T23:02:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11244,11 +11244,6 @@
   }
  ],
  "seen": [
-  "ffa6afbd072b7366",
-  "b251794ddad66098",
-  "dba57ee0c2750a8c",
-  "21b4831a07533161",
-  "07b23df84f1ff67e",
   "3d75d8194750d924",
   "662c0808b8f25d14",
   "c27ca9cc25f74aa8",
@@ -15243,6 +15238,11 @@
   "59f2d79f112d9d78",
   "bb19d2d1416ef6f2",
   "1b507cf0f24909f8",
-  "f4c59cee3c2019db"
+  "f4c59cee3c2019db",
+  "91c8582c979c0a23",
+  "4b04999e9dd45df3",
+  "80f7c18525f61098",
+  "3e648b72238b7389",
+  "0956daf776cb2bc5"
  ]
 }
