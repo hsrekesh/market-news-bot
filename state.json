@@ -119,36 +119,19 @@
    "ts": "2026-12-28T11:01:26.026890+00:00",
    "verdict": "positive",
    "why": "Oil prices dictate the cost of importing fuel, which heavily influences India's inflation and trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGSzJucXNrMFdPSU9GTWhhSEptem9hSk1JVUx6UGxCZ2lCS3d0MHRrRl91X0hiallhbmdRSFk4NTJnRUNjWnVZcFdOYVJfcWVXNFU5ajlLMnh1ZllPMnFneFdBM0VFNWE0YWtEam9Ta2Q?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FinanceFeeds)",
+   "title": "Brent crude oil prices started the final week of 2026 near $91 per barrel due to talks involving Iran.",
+   "ts": "2026-12-28T11:15:53.078456+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher oil prices increase import costs and inflation pressures for net-importer economies like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "307baeb1831663c0",
-   "impact": 3,
-   "line": "The Indian rupee gained 8 paise against the US dollar due to lower crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzlJZzltN3djNUdjWmdnSWIyWEtQbFQ1Q1JSM3RGSk0wYlVNMHZ2RUV5Smx6d1lmOHNSbk5NdGxlemRWa05MRjJqV0M1S1pPMTZXYnZuT0VPOG94YXBoUi1Nb1UtUXZDcjJ2WGxkY3U3MWhtOXk3RTVCYWFSTEMzZ0NUZVhSUVFhRzRWcEtUa0lROVk5QkNzQ1lhZ3cxNGgtOEtZSUhmbEhPTVZ0LXR6b2hueVJHcVBzTWVkeEkxVUo5S09zZGVwb2ZXONIB0AFBVV95cUxQWmhGaHpRQ0FyLVJqY2R0R3Z1bnpaU2tYMVhpb0xXakxhN0NWdXh1WUhWb2UtZTNBbExobmdhU0NaTXpSSnJmZ213OWhNWE0tV01MWUMweTZGNlBEZ0tzQzFRYzhUYzFsYWFMbndkRWZPRVo0VUNfOXdNdEVLNWt1N2I4MWRLTU8yaWU5aGVjUUxBS0hCTGxaR2tBZjZHNnItTlJncVozNk5lNEZKelZlWWM4T3JGZ3hrQldLWXdwR2Z0b3NuQzlVRGh4SXlQRS0w?oc=5",
-   "norm": "rupee gains 8 paise to 92 71 against us dollar as brent crude prices fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower Brent crude prices affect energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Deccan Chronicle",
-    "APAC Media"
-   ],
-   "title": "Rupee Gains 8 Paise to 92.71 Against US Dollar as Brent Crude Prices Fall - Deccan Chronicle",
-   "topic": "Rupee and crude",
-   "ts": "2026-12-24T05:21:59+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10180,6 +10163,32 @@
    "ts": "2026-12-28T10:33:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f55c56c52e3876b7",
+   "impact": 5,
+   "line": "Brent crude oil prices started the final week of 2026 near $91 per barrel due to talks involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGSzJucXNrMFdPSU9GTWhhSEptem9hSk1JVUx6UGxCZ2lCS3d0MHRrRl91X0hiallhbmdRSFk4NTJnRUNjWnVZcFdOYVJfcWVXNFU5ajlLMnh1ZllPMnFneFdBM0VFNWE0YWtEam9Ta2Q?oc=5",
+   "norm": "brent crude starts the last week of 2026 near 91 as iran talks hang over supply",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices directly affect energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FinanceFeeds"
+   ],
+   "title": "Brent Crude Starts the Last Week of 2026 Near $91 as Iran Talks Hang Over Supply - FinanceFeeds",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T11:03:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10195,13 +10204,12 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2aac6561d6c12ecc": 1,
   "36d53a6d58c9165a": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4720627317fdcf06": 1,
+  "4720627317fdcf06": 2,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10227,7 +10235,8 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "faa09b770698c089": 1,
+  "faa09b770698c089": 2,
+  "fe15c03d46ad6914": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11233,22 +11242,6 @@
   }
  ],
  "seen": [
-  "d2a998ed1226158b",
-  "756b56e73028caaf",
-  "4ee15b42f3022b90",
-  "d4d2d152e46530dd",
-  "ce4b0c26ac671572",
-  "a01200d150d14cfd",
-  "b84e512d99643c78",
-  "9a1b0c83ca7ec453",
-  "e34665079979bbf4",
-  "5eb0cf3c94ff8b6f",
-  "4947d4a260c3289a",
-  "bc1c947a7fdcb446",
-  "8838ace8e4c7a3fa",
-  "f28a64e4b7cbd6da",
-  "de26841bdf74644b",
-  "ad3052544786d734",
   "edbb5d5c1c283f0c",
   "f39c2ad8ebe423ed",
   "ad1d4e9c6733702a",
@@ -15232,6 +15225,22 @@
   "1979811559489eac",
   "cb229a9436c43e3f",
   "2822b42f35d59e2e",
-  "8953a6958f3eeb28"
+  "8953a6958f3eeb28",
+  "823c7363fd050b5c",
+  "312f244c077a96e4",
+  "67023c98086e340f",
+  "3cd59312236c9a49",
+  "889ca89dc0922499",
+  "855fd9fa8652a152",
+  "2f612a8f7db51b07",
+  "42991599295aa922",
+  "1e7fe7139a13fab4",
+  "5507d43fc50c4ca4",
+  "9b8981ec9981cda1",
+  "fd29a311439c151b",
+  "c15c3fd77f872c2f",
+  "2aac6561d6c12ecc",
+  "35eba7ddfe79fbdc",
+  "f55c56c52e3876b7"
  ]
 }
