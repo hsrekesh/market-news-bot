@@ -129,113 +129,49 @@
    "ts": "2026-12-28T11:15:53.078456+00:00",
    "verdict": "mixed",
    "why": "Markets care because higher oil prices increase import costs and inflation pressures for net-importer economies like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "sec": "Banks, PSU Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India reported that banks and financial institutions remained strong and healthy during 2025-26.",
+   "ts": "2026-12-28T11:31:10.797773+00:00",
+   "verdict": "positive",
+   "why": "Markets and investors care because a healthy banking sector means lenders are safe, profitable, and ready to fund business growth without major risk."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Howl.Link)",
+   "title": "Economists expect the Reserve Bank of India repo rate to be between 6 percent and 6.25 percent in 2027.",
+   "ts": "2026-12-28T11:31:10.797773+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the repo rate dictates borrowing costs for banks, which directly influences loan EMIs [Equated Monthly Instalments] and business investments across the country."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2Y5X3Z1LVN2eV9qVGZ6dWVyUnVBMzFfMDJKQTY1Y3FsazQ3TkItemttSUMxVmZNYWlXdjNuRmJHandZM0xEMy1VRUlvUlFsdVhmZVlvdm9Ccy1TejUtczNTa1JYc3ptMUl4Q1JBbGs3c2xybk1RcG54TkJlZ2p6aXlpVUtxUFZJVEpoQlh4MWdBUGs?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Daily Voice Of Asia)",
+   "title": "Brent oil stayed close to $91 per barrel and is on track for its biggest annual gain since 2021.",
+   "ts": "2026-12-28T11:31:10.797773+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import bills for India and can stoke inflation, hurting company profit margins and consumer spending."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNWR0k1V3B5YTFaZG9iZWtRQTdaTmZUZkdvNS1TOElUc1FqZkJ5Y3oyU2JpdmJSazExZlNUNkpjRkszYXhnVHRjS3pzN3d2SV9QQjF4OWYzSEEyaU4yeHdBRUFKbU5US1RlZGM5OUVkU2p3QXNKWkpKYjRwb3lRUXgtVGc1RnZieGtmank5REJRY19XSWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (https://www.engine.online/)",
+   "title": "Crude oil prices went up because of rising conflicts in the Gulf area.",
+   "ts": "2026-12-28T11:31:10.797773+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation and put pressure on the country's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e3714a8a2c3bcbbf",
-   "impact": 5,
-   "line": "The international price of crude oil has gone down.",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZVFoNEYta2VjNFNSaktPdDR2bmlzc1d2UVF6SVpmU05tdmtjd3I1c29KU1g5b00taHN2WVc4Z2VaV3h0Nmw1a0RwTUJ0el9LRnQ5TTU1R1R3MVZwQXhZdWZYMzZqZE1tNTBR?oc=5",
-   "norm": "brent crude prices decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices generally reduce revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TodayPress.tv"
-   ],
-   "title": "Brent crude prices decline - TodayPress.tv",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T05:22:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "998805e8a9a09062",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty opened lower due to rising worries about inflation in the United States.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbTNXWUVqcVhySFRvVVY3RkpTWVIwMHFWOWVhWVNQcGthSmRZYnBLajRHUFRVQUlVajZQdEExVnp0R3FIZS1LR0c4OXd4Rk9NVFJhYjIyRE1fZXhrQjA5RFNOakVFZ2RlUDZkOF9hUjVSOXU5MUVpUjJhWTJ2Y0VIQUdtd3VZbm1SZHg1Mzc1cDNsUXRUVW01aXhrSzNXbUFzTzVhMUM5aw?oc=5",
-   "norm": "sensex and nifty open lower as us inflation worries rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Often sensitive to US economic shifts due to heavy reliance on American clients.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Sensex and Nifty open lower as US inflation worries rise - NewsBytes",
-   "topic": "US inflation worries",
-   "ts": "2026-12-24T05:28:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ce1cc52dc1276063",
-   "impact": 7,
-   "line": "Indian stock markets fell by nearly 1 percent due to worries about US inflation and crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5",
-   "norm": "sensex nifty fall nearly 1 as us inflation concerns crude oil weigh on investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil concerns weigh on energy market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment - PSU Watch",
-   "topic": "Stock Market Fall",
-   "ts": "2026-12-24T05:37:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "5b8e97ce0f3c517b",
-   "impact": 5,
-   "line": "The Indian rupee rose to 92.71 against the US dollar following a fall in oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVZKZnBzcG05NUY2cldnd1pZTTZEZVhXSUhBOXRlZGZKb1hiWU9Gd3dvSTNsMlhxLU5QdWxQVHlTTVR6RUE2VEZtS0tRN0NmNHdaeXlhZ19mQnM1bmlmMXhMY25oYnpPdGJTMjlOUndvYWxad1dHd2RUNWlsQTVCNWZ3aWVaVl9XdTdTR0pIaVFFMEhWc1BEaFRranJBWmt4dzBaQWhRdWs1MFpsOVlqWWluYnJUc0kyTGR2Ni1FMWlQQjY3V1hYbVNqc3E?oc=5",
-   "norm": "indian rupee rises to 92 71 against us dollar trump s iran remarks trigger oil price fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil prices fell due to Trump's remarks on Iran.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Oneindia"
-   ],
-   "title": "Indian Rupee Rises To 92.71 Against US Dollar; Trump's Iran Remarks Trigger Oil Price Fall - Oneindia",
-   "topic": "Rupee and oil",
-   "ts": "2026-12-24T05:50:55+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8870,7 +8806,8 @@
     "アラブニュース",
     "101 WIXX",
     "PrimeXBT",
-    "Ammon News"
+    "Ammon News",
+    "Investing.com"
    ],
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
    "topic": "Crude oil supply",
@@ -10189,6 +10126,120 @@
    "ts": "2026-12-28T11:03:17+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2d2fc5907db9db7c",
+   "impact": 6,
+   "line": "The Reserve Bank of India reported that banks and financial institutions remained strong and healthy during 2025-26.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "norm": "report on trend and progress of banking in india 2025 26",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower bad loans and strong profit margins reported by the central bank.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Overall commercial banking health benefits public sector lenders too.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Report on Trend and Progress of Banking in India 2025-26",
+   "topic": "Banking Sector Health",
+   "ts": "2026-12-28T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e3b7e6681dbf192d",
+   "impact": 6,
+   "line": "Economists expect the Reserve Bank of India repo rate to be between 6 percent and 6.25 percent in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5",
+   "norm": "rbi repo rate forecast 2027 economists see rates at 6 to 6 25 amid inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate forecasts directly impact lending rates and profit margins for banks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Property buying depends heavily on home loan interest rates tied to the repo rate.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Howl.Link"
+   ],
+   "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation - Howl.Link",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-28T10:53:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "178e1df577fe8598",
+   "impact": 7,
+   "line": "Brent oil stayed close to $91 per barrel and is on track for its biggest annual gain since 2021.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2Y5X3Z1LVN2eV9qVGZ6dWVyUnVBMzFfMDJKQTY1Y3FsazQ3TkItemttSUMxVmZNYWlXdjNuRmJHandZM0xEMy1VRUlvUlFsdVhmZVlvdm9Ccy1TejUtczNTa1JYc3ptMUl4Q1JBbGs3c2xybk1RcG54TkJlZ2p6aXlpVUtxUFZJVEpoQlh4MWdBUGs?oc=5",
+   "norm": "brent oil holds near 91 set for biggest gain since 2021",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Daily Voice Of Asia"
+   ],
+   "title": "Brent oil holds near $91, set for biggest gain since 2021 - Daily Voice Of Asia",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-28T11:16:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "faa09b770698c089",
+   "impact": 5,
+   "line": "Crude oil prices went up because of rising conflicts in the Gulf area.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlNWR0k1V3B5YTFaZG9iZWtRQTdaTmZUZkdvNS1TOElUc1FqZkJ5Y3oyU2JpdmJSazExZlNUNkpjRkszYXhnVHRjS3pzN3d2SV9QQjF4OWYzSEEyaU4yeHdBRUFKbU5US1RlZGM5OUVkU2p3QXNKWkpKYjRwb3lRUXgtVGc1RnZieGtmank5REJRY19XSWc?oc=5",
+   "norm": "brent gains amid escalating tensions in the gulf region",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "https://www.engine.online/"
+   ],
+   "title": "Brent gains amid escalating tensions in the Gulf region - https://www.engine.online/",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T10:31:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10235,8 +10286,6 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "faa09b770698c089": 2,
-  "fe15c03d46ad6914": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11242,27 +11291,6 @@
   }
  ],
  "seen": [
-  "edbb5d5c1c283f0c",
-  "f39c2ad8ebe423ed",
-  "ad1d4e9c6733702a",
-  "05665c1da265e0da",
-  "992e870580af6716",
-  "0cd1e218ffc61992",
-  "60476fd4089b7eb9",
-  "bd23c7b1a42d68c0",
-  "08a6265d84b8a702",
-  "122c26923c0d0e63",
-  "00bb1581224f5099",
-  "f931fc8851a00d58",
-  "67d146a7930ddcb9",
-  "4a23168181ac5507",
-  "89b780f67a6141eb",
-  "5c72021d15544651",
-  "1da0c6d197848278",
-  "aa978902c46bee53",
-  "11478f321c47344b",
-  "f5324312025e29b3",
-  "50b34685570cfb8b",
   "e598aef4bc8732ab",
   "f56b433afcb8aa03",
   "2737120b2ccf5006",
@@ -15241,6 +15269,27 @@
   "c15c3fd77f872c2f",
   "2aac6561d6c12ecc",
   "35eba7ddfe79fbdc",
-  "f55c56c52e3876b7"
+  "f55c56c52e3876b7",
+  "bd4edcc799e4efc7",
+  "8d7ead9b8e99ae34",
+  "35e0dfd1a158dee2",
+  "a86bc938462c8e3b",
+  "deb269c737d555de",
+  "3d03b2ba55b0acd8",
+  "78242155fecebacf",
+  "aacbc28b7f0c08f9",
+  "59a8036bde03c28c",
+  "8d3b918c4ed7eff7",
+  "b56c264236af6191",
+  "d1161ae8704adeeb",
+  "5400082d90f95e6e",
+  "8a214422588b1231",
+  "a58e1b5b7b11331c",
+  "2d2fc5907db9db7c",
+  "e3b7e6681dbf192d",
+  "86bf16e8359427e3",
+  "178e1df577fe8598",
+  "fe15c03d46ad6914",
+  "faa09b770698c089"
  ]
 }
