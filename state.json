@@ -139,87 +139,29 @@
    "ts": "2026-12-28T20:16:09.885978+00:00",
    "verdict": "mixed",
    "why": "Markets care because tensions involving Iran and the US can affect crude oil supplies and shipping routes in the Middle East. Any threat to oil flows can cause energy prices to swing, impacting importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0ljTU5xNDFRekFkMFdpUmNldWJjeVoyZGNydmNiSHJqSzh4Z3N3aHU4NFZtX09POTBYMFVCQVJQdWlybDFXbm1RZW1CYV83aWtFRi1TTDNMbnMyMVZ6Qk9lQzdKMC1BTlMzRnJOSmRXZnE0Ym00ajhPRFZyVGxVUndlM2dvczl5dm55NmotV2thNUg1MlpnSV9rVm1ZZlR3eXpBSnpBQjhBZnRLWTVVRg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Barchart.com)",
+   "title": "Crude oil prices fell due to hopes of peace between the US and Iran, alongside a stronger US dollar.",
+   "ts": "2026-12-28T20:31:17.931257+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import costs and inflation pressures in importing nations like India. Lower oil prices generally help ease economic strain."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaklTbXF2RWZ3VktkcWIyM3otMFZqalRGaXY1aFg5WC1fa1dxZWlpNEJRSWRSaTIxOC1qUkJRNGpJUnRTWThyTTlRbjdLenZaTXNwU2FnUzIyTWlyV0hqbTd0V0ZZV3ozTzd1MFFYcHhJSWdRU0MzTm1FMkhYRUN6MzFfQjhKXzRuQ1k3VktoZ2Rzdk5GTDB3Q2tkeUJCSU11OG5fbWFTR09HS3hi?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Daily FT)",
+   "title": "Local apparel exporters gained a US tariff advantage, while India's upcoming European Union trade deal is approaching.",
+   "ts": "2026-12-28T20:31:17.931257+00:00",
+   "verdict": "mixed",
+   "why": "Changes in trade agreements and tariffs alter the export revenues and global competitiveness of clothing manufacturing companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "046114635f37568d",
-   "impact": 5,
-   "line": "US inflation data suggests the possibility of an interest rate hike in January.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
-   "norm": "us inflation data raises prospect of january interest rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US rate changes can influence global technology spending and currency values.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Scottish Financial News"
-   ],
-   "title": "US inflation data raises prospect of January interest rate hike - Scottish Financial News",
-   "topic": "US interest rates",
-   "ts": "2026-12-24T11:19:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f20f83713836f7b8",
-   "impact": 4,
-   "line": "Global oil prices slipped as concerns over war risks eased despite a fresh attack on a tanker.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjB2WWlHQUJLUFBKLUpYT0tFSDhudGI5ZFQ5YWV5S1htVzlTQUdBM2VISWpwMzRURVlfUGlhMmUyalNSNzZNaFlaQjF3enlYNFVQOHZ3RUlndnd3TmlKUm1jdldOUEVmeTNJSHBkdko1ZUh3RDFjaHBEMXNrdmNud3lCaGk1THdja1JOWkx0N1VmS1NQLVl0QUsyU0J5MW1GclJiRDNodXhwWWtJbXhpV2ZCOUdHVWN5QlJHNkt3dmxHc0ZFNmc?oc=5",
-   "norm": "oil news wti and brent slip as war premium eases despite fresh tanker attack",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil News: WTI and Brent Slip as War Premium Eases Despite Fresh Tanker Attack - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T11:08:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "df4aba344c090b6f",
-   "impact": 5,
-   "line": "SECI discovered a tariff of Rs 6.12 per kWh in its latest FDRE auction.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JQnhkNFozZlRZWG8tMHh1UE56RGs1Mm1MSkRQei1DcWFycExGUExYY01GZDFFRkJMUEo3Q1B0aTg5QVFET280TC10Z0xqWnpjVTJpcHEtbmlZWWJPSnVMMzNCcVJnZGxJSkhyU3VBMF9ScUNCR29ldkFiV19LUQ?oc=5",
-   "norm": "seci s fdre auction discovers rs 6 12 per kwh tariff",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Auction discovery sets pricing benchmarks for clean energy providers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Power Peak Digest"
-   ],
-   "title": "SECI’s FDRE auction discovers Rs 6.12 per kWh tariff - Power Peak Digest",
-   "topic": "Renewable Energy Auction",
-   "ts": "2026-12-24T09:48:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10182,6 +10124,72 @@
    "ts": "2026-12-28T16:52:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3aa58a036e63144b",
+   "impact": 5,
+   "line": "Crude oil prices fell due to hopes of peace between the US and Iran, alongside a stronger US dollar.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON0ljTU5xNDFRekFkMFdpUmNldWJjeVoyZGNydmNiSHJqSzh4Z3N3aHU4NFZtX09POTBYMFVCQVJQdWlybDFXbm1RZW1CYV83aWtFRi1TTDNMbnMyMVZ6Qk9lQzdKMC1BTlMzRnJOSmRXZnE0Ym00ajhPRFZyVGxVUndlM2dvczl5dm55NmotV2thNUg1MlpnSV9rVm1ZZlR3eXpBSnpBQjhBZnRLWTVVRg?oc=5",
+   "norm": "crude oil prices decline on us iran peace hopes and dollar strength",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T20:17:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "876ee45fc6f62665",
+   "impact": 4,
+   "line": "India reached a record 8.46 billion dollars in seafood exports, but faces a US tariff threat on shrimp.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQks4YlU3NlJpcm9KQW95bDRnNzNBcnZ0NXB2ZEV3TzViQ29LVGEwd1NPNURTQndvcS1ITjlvMGFnU0NDcVFDS2hwdndqdGFGLVJ2TWlBeTFiQWhRZXpQeG04d1phVFhCLW4xd1ZmelUzUkZQMExMY3RyNUFJRkowU1BOVVFUZ0N5SGVPLUxGb183R2dUU0VGN3BlbnV1MnNrQWhVejVUOV9hdzFPSUhzM0xBcjIxUjFyb3plaG5rNFBqWjFXYWJ5ZG9zb0ktYTNuU0J6YQ?oc=5",
+   "norm": "indias seafood exports hit record 8 46 billion but us tariff threat hangs over shrimp core",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Seafoodnews"
+   ],
+   "title": "Indias Seafood Exports Hit Record $8.46 Billion, but US Tariff Threat Hangs Over Shrimp Core - Seafoodnews",
+   "topic": "Seafood exports",
+   "ts": "2026-12-28T19:28:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "65efc49c63980bfa",
+   "impact": 5,
+   "line": "Local apparel exporters gained a US tariff advantage, while India's upcoming European Union trade deal is approaching.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaklTbXF2RWZ3VktkcWIyM3otMFZqalRGaXY1aFg5WC1fa1dxZWlpNEJRSWRSaTIxOC1qUkJRNGpJUnRTWThyTTlRbjdLenZaTXNwU2FnUzIyTWlyV0hqbTd0V0ZZV3ozTzd1MFFYcHhJSWdRU0MzTm1FMkhYRUN6MzFfQjhKXzRuQ1k3VktoZ2Rzdk5GTDB3Q2tkeUJCSU11OG5fbWFTR09HS3hi?oc=5",
+   "norm": "local apparel exporters gain us tariff edge but india s eu deal looms",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Daily FT"
+   ],
+   "title": "Local apparel exporters gain US tariff edge, but India’s EU deal looms - Daily FT",
+   "topic": "Apparel export competition",
+   "ts": "2026-12-28T20:23:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10215,7 +10223,6 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
-  "876ee45fc6f62665": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11234,11 +11241,6 @@
   }
  ],
  "seen": [
-  "391a2611a3829d04",
-  "1554ac97d150256d",
-  "ca8fd0942a7b1219",
-  "ebe1de92cbaed79c",
-  "98184a9011e5bfe6",
   "bbd02336c740d8a8",
   "a78cf30900e43176",
   "5b79cdaf27128588",
@@ -15233,6 +15235,11 @@
   "b29f32197c0157fc",
   "ed25bc2d209b2a5a",
   "d609997c26750232",
-  "a1611c99cc882735"
+  "a1611c99cc882735",
+  "9d09e975f9d5fb49",
+  "e1ab153c63356b12",
+  "3aa58a036e63144b",
+  "876ee45fc6f62665",
+  "65efc49c63980bfa"
  ]
 }
