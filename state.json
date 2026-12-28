@@ -29,35 +29,19 @@
    "ts": "2026-12-28T09:16:05.452908+00:00",
    "verdict": "positive",
    "why": "Financial markets closely watch growth and interest rate projections to understand the health of the economy and future borrowing costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkJ5TVI2bms2OHQ2eVRDWkdabHBMRmV3a3FBTUNBYmFySi1lcWEwVEZoakw5TjhmNmVEb2xQdjBFTFY3a2ZKUHZsaktRendNM1JMT3NqYkFEWlg2cXpqNVhybnVFOTl4RDhvcjFwMXFFR0pES3NWN3BSOUtzTWxsNFA5bHdaNl9qdlgzN1BEeDZFMnZZTERfT2ktTQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Crypto Briefing)",
+   "title": "Oil prices dropped after the US sought direct talks with Iran to lower tensions.",
+   "ts": "2026-12-28T09:31:13.910672+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so falling crude prices help lower the country's import costs and ease inflation pressures."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a54ff2f5a0e13f4c",
-   "impact": 5,
-   "line": "The United States and China agreed to a truce until July and set a tariff case for January.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2d0emJPSzJuVkppSkczN1hQSWhvQl9JQWtjckZzQlVQWGRsQURFZTRPc2UxQmZIMExOZkJWR2kzVTFDb2cxOF8teEc4ZEJBV1h3RWhtTU1laWNOVGNJckhvbm9wU1NwUm5wU2k4Wk1EVXF1T3ZNNnZVOWRMa1dsN0VHR1poaFN0MTB4Y2s1REtuVk1yZVdNejdBcVJsYmoxUVRHZGJjdldfajF4?oc=5",
-   "norm": "us china truce to july tariff case to january",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global trade rules impact metal demand and prices.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Business Upturn"
-   ],
-   "title": "US-China truce to July, tariff case to January - Business Upturn",
-   "topic": "US China relations",
-   "ts": "2026-12-24T04:19:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10124,10 +10108,41 @@
    "ts": "2026-12-28T08:59:43+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "be54414d4b0f3f03",
+   "impact": 5,
+   "line": "Oil prices dropped after the US sought direct talks with Iran to lower tensions.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkJ5TVI2bms2OHQ2eVRDWkdabHBMRmV3a3FBTUNBYmFySi1lcWEwVEZoakw5TjhmNmVEb2xQdjBFTFY3a2ZKUHZsaktRendNM1JMT3NqYkFEWlg2cXpqNVhybnVFOTl4RDhvcjFwMXFFR0pES3NWN3BSOUtzTWxsNFA5bHdaNl9qdlgzN1BEeDZFMnZZTERfT2ktTQ?oc=5",
+   "norm": "oil prices fall as us seeks direct talks with iran to ease tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "title": "Oil prices fall as US seeks direct talks with Iran to ease tensions - Crypto Briefing",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T03:36:26+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Trade and geopolitics": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T08:49:56.425467+00:00",
@@ -10140,7 +10155,7 @@
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
   "2d032885d2bec1f4": 1,
-  "3516aa56cf5378c3": 1,
+  "3516aa56cf5378c3": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10164,7 +10179,6 @@
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
-  "be54414d4b0f3f03": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
@@ -11178,28 +11192,6 @@
   }
  ],
  "seen": [
-  "036f37d0bf784724",
-  "fbb0d31a657b5c5f",
-  "86575a6d2078d222",
-  "a6700a1cd38a7943",
-  "409f93b83d4a2ff2",
-  "5abc9ab7902fad06",
-  "4b391277425813c4",
-  "d551550d24d0a783",
-  "bc18141818915129",
-  "068501d6891b2bd1",
-  "26697757fedfd769",
-  "9d4c1d126ffb6005",
-  "e55f87e8c4b0e47e",
-  "96ec0c0b9ef0fe05",
-  "ef5cea2a53aa7507",
-  "7c02e636ee31522b",
-  "d1c431064812db78",
-  "e83fa1667842c4f1",
-  "fde9bd472fc146fb",
-  "90641be291cd5dec",
-  "ca6b1f915741fcdd",
-  "ad5139a8dc7471a7",
   "6222bd63ca07c849",
   "50ccac6027c48250",
   "2505d93ea3e5eea6",
@@ -15177,6 +15169,28 @@
   "9b5a82c07693181c",
   "b0404868a4890832",
   "d8c72c4a9cc9ee70",
-  "937831c9852305ee"
+  "937831c9852305ee",
+  "f137e657df434bb7",
+  "9f7bef81bfb49e31",
+  "189b8ce925dd0ad5",
+  "35bc7f25cf490ed9",
+  "905a63ed16441e83",
+  "a2c85272c90f7958",
+  "e4472d8c0701a25e",
+  "2890f18a445218ba",
+  "532c69aa3e79b388",
+  "502321d300e7a2ce",
+  "82bf33c0140a4d43",
+  "8c32525bc28d1a73",
+  "892fcdfec664a87c",
+  "542b22a1ea8e03ec",
+  "c43407d424b310bf",
+  "7e4545b67b04cd2c",
+  "fe2c0bde4b29dcf2",
+  "a76b33f57a5c4d9e",
+  "c908a8f62119d1fa",
+  "be54414d4b0f3f03",
+  "e6951e32a4e3bdcc",
+  "7707c3fa2f1db5bf"
  ]
 }
