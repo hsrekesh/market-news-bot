@@ -129,66 +129,29 @@
    "ts": "2026-12-28T00:31:17.757204+00:00",
    "verdict": "mixed",
    "why": "Markets care because oil prices directly influence inflation, government import bills, and corporate costs. Lower oil prices can sometimes ease economic pressures for importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTnd0NEFEdkJfZVcwUVBBejRmUUpDQ0xuQkFqcWI1Tjd2QjJJRTJkencwTG9xQm5Wb3dBVjJqZWkwUWhReDI1b1ZDRFYwaHhFbVZEWFZGSXZ5b2hyX3BoaGt0aEVDZEczbmJtNjBjd1dUNlZRdzZEdmdhMXgtS25KMmFSd0tnNlo2cnVwRGVLYkFjXzQyaEdZYWVPVFNsSU9MT0lTUHQybHRCYkNfd2Ezc1BPVGlGSkdzVEZTLXVudlZmN1lOSHpaR0kwSkROTVJLWkRrQVQ4UmlmZDlqbHhVajdWVGFSV1ZjNl84Ukx5OXNhM2pEbXpDTmRxU1BfeUlQT01GQTJybU1iZ2hnc2RaXzVyd9IBmwJBVV95cUxPNl9GX3hfbU5nRlZCcVQ1cDFDcHJWTEtFUTJzd05Kck5VQkYzTnp4ZU5DSkk4eHJCT2k2S3laZk9fNTBMbTZXN3pEZXpIWExzbXFHb0hPWUhDNzIwQTN3aFI2aDdzN2hJcFBoX0NpeE9QNmw4UGN0WG5acmhqMFB3NmZWTUFfRlp1aUoySW1ZWkgxYXYtYURTaEdnYjVUWXZ1LXpxa2JtVFVKZnNfTVZLakt2TjZuS0J0NkRxbFh0aTMwWnYwUHNybUVFd2lja2oxYVVwaGR0d1phbHl3Tm5BMXBIZlF0dV96UHpRMDhPSzcxeTlacmFpaXNtVkVXbk5qT3MxRm1UeGhnaU1nT3NzT1hwVkJKOWNsS1ZR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent crude oil prices fell below $90, but attacks on ships in the Middle East kept supply fears alive.",
+   "ts": "2026-12-28T00:45:53.961029+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil prices heavily influence inflation and the cost of imports for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJnOWFKTmdudmFpX05FcnJWdVRnTWFYQUlub2xtMHdyT0d1SDJMd1ZfMDRXN3FfSE1vaWJSNzlfQThRSjAxTDBNRHJjQXBKYi1vajQxMHFGd05aSHJneVlHX2dOMHdHOGVqeXBTVzZsbFlyZmdqY1V2d3lZdzFMZ3kzYU9VMl9zVGxwVkRLVEptRldaQWtkQ3VFZDIwU3pvcF9sdmh1TTJ0LXNzT21JUkxFMDRoQk5Eb1hFc1ZqS0xDLUQyYkxCVmhhSE9fam9PdFl1ZV84VTRiMk0?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "Foreign investors have reduced their underweight stance on India, leaving room for future money inflows.",
+   "ts": "2026-12-28T00:45:53.961029+00:00",
+   "verdict": "positive",
+   "why": "Markets care because money coming in from overseas investors helps support share prices and overall market health in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "cadf9f424f67a3d2",
-   "impact": 5,
-   "line": "US crude oil inventories rose by 0.8 million barrels last week against expectations of a drop.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZmpiR3hnQjNqN3AwUXJhTGJGRF83bHBtS1l3RHFEWTR0eUxuSE1KNlkwQUpjY0ZSX1RDNnJHNmZVRU9pNUFfZTRFOFhNSHFVejM2SlVnTENsb3NQaWNmSTc0NzlFbFg4R0YtMDJKMW1uVzVRVkg0LTNtX0VELXJjN0p2Wmc1c3FWSkNXa0FjSGhLN1VrQ1BISW5mY1BIb1JjVTYxMjgtbERpa2lyS3VhM3NJbTVQeGFBVE41dUtFUVF5R2hQS011cm9xRnd6Yk81V2xfUVctT3Z5bWJYTHlfS1d5Q2kwZDBZRVNOM2tDVHFVdUV3c3hKVw?oc=5",
-   "norm": "us eia crude oil inventories 0 8 mln barrels in latest week from previous week vs 0 9 mln markets expected",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US crude inventories can pressure global oil prices downwards.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "US EIA CRUDE OIL INVENTORIES +0.8 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. -0.9 MLN MARKETS EXPECTED) - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:31:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a2db02ec7827eeeb",
-   "impact": 5,
-   "line": "WTI crude oil prices dropped by 3.58 percent to $81.67 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51dlkxTWVJNEhNcEhHemFQNGNnOHcyQ3QyWUNGd2dPNW1vUU1IRWpGN0xEMjZmRDUyMy1paWFjczJJSm01UU1hQTVzNTVVQjNiV1gwOENWOEtMQQ?oc=5",
-   "norm": "wti crude oil falls 3 58 to 81 67 a barrel in trading",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can benefit vehicle demand and transport economics.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TOKENPOST"
-   ],
-   "title": "WTI Crude Oil Falls 3.58% to $81.67 a Barrel in Trading - TOKENPOST",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T14:32:31+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9927,7 +9890,9 @@
     "Crypto Briefing",
     "Howl.link",
     "TOKENPOST",
-    "Anadolu Ajansı"
+    "Anadolu Ajansı",
+    "Newsweek",
+    "UA.NEWS"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10242,6 +10207,58 @@
    "ts": "2026-12-28T00:29:24+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "71bc63c4dd2946bb",
+   "impact": 5,
+   "line": "Brent crude oil prices fell below $90, but attacks on ships in the Middle East kept supply fears alive.",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTnd0NEFEdkJfZVcwUVBBejRmUUpDQ0xuQkFqcWI1Tjd2QjJJRTJkencwTG9xQm5Wb3dBVjJqZWkwUWhReDI1b1ZDRFYwaHhFbVZEWFZGSXZ5b2hyX3BoaGt0aEVDZEczbmJtNjBjd1dUNlZRdzZEdmdhMXgtS25KMmFSd0tnNlo2cnVwRGVLYkFjXzQyaEdZYWVPVFNsSU9MT0lTUHQybHRCYkNfd2Ezc1BPVGlGSkdzVEZTLXVudlZmN1lOSHpaR0kwSkROTVJLWkRrQVQ4UmlmZDlqbHhVajdWVGFSV1ZjNl84Ukx5OXNhM2pEbXpDTmRxU1BfeUlQT01GQTJybU1iZ2hnc2RaXzVyd9IBmwJBVV95cUxPNl9GX3hfbU5nRlZCcVQ1cDFDcHJWTEtFUTJzd05Kck5VQkYzTnp4ZU5DSkk4eHJCT2k2S3laZk9fNTBMbTZXN3pEZXpIWExzbXFHb0hPWUhDNzIwQTN3aFI2aDdzN2hJcFBoX0NpeE9QNmw4UGN0WG5acmhqMFB3NmZWTUFfRlp1aUoySW1ZWkgxYXYtYURTaEdnYjVUWXZ1LXpxa2JtVFVKZnNfTVZLakt2TjZuS0J0NkRxbFh0aTMwWnYwUHNybUVFd2lja2oxYVVwaGR0d1phbHl3Tm5BMXBIZlF0dV96UHpRMDhPSzcxeTlacmFpaXNtVkVXbk5qT3MxRm1UeGhnaU1nT3NzT1hwVkJKOWNsS1ZR?oc=5",
+   "norm": "oil prices today brent crude falls below 90 but tanker attacks keep middle east supply fears alive",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices can impact energy company margins, while supply fears create volatility.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Crude Falls Below $90, But Tanker Attacks Keep Middle East Supply Fears Alive - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T00:28:21+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "f2a5ac92ef297622",
+   "impact": 5,
+   "line": "Foreign investors have reduced their underweight stance on India, leaving room for future money inflows.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJnOWFKTmdudmFpX05FcnJWdVRnTWFYQUlub2xtMHdyT0d1SDJMd1ZfMDRXN3FfSE1vaWJSNzlfQThRSjAxTDBNRHJjQXBKYi1vajQxMHFGd05aSHJneVlHX2dOMHdHOGVqeXBTVzZsbFlyZmdqY1V2d3lZdzFMZ3kzYU9VMl9zVGxwVkRLVEptRldaQWtkQ3VFZDIwU3pvcF9sdmh1TTJ0LXNzT21JUkxFMDRoQk5Eb1hFc1ZqS0xDLUQyYkxCVmhhSE9fam9PdFl1ZV84VTRiMk0?oc=5",
+   "norm": "fii underweight on india has narrowed but there is ample room for inflows mirae asset s surana",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Foreign inflows typically benefit major financial stocks in the index.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana - Livemint",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2026-12-28T00:30:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11291,18 +11308,6 @@
   }
  ],
  "seen": [
-  "98821d65995311ec",
-  "cef493c8a28b0ede",
-  "0cf31f97fd589c10",
-  "2204ffd165b30857",
-  "89b62cdfbbfee000",
-  "b76e264f61a823ce",
-  "08c37e827ca55771",
-  "c81650d7f4b267b1",
-  "6fd47cc77f135175",
-  "658c57deb3e60518",
-  "0066289c30212110",
-  "43e6b38257028893",
   "7321245cf1cd1751",
   "8a467b2823b6768b",
   "43c9e538ef006350",
@@ -15290,6 +15295,18 @@
   "5aa5da97f5460916",
   "896db267cca35455",
   "0a4a83a229b09865",
-  "82abaa5134c1727d"
+  "82abaa5134c1727d",
+  "d3690657989a9d29",
+  "bb934323ad620d7e",
+  "c79822deb3613773",
+  "fa75c1619308d89c",
+  "4a83bb3bebf61b93",
+  "26ad5dc41c5ccbac",
+  "17ce15f423aac07a",
+  "71bc63c4dd2946bb",
+  "2d00686b4661abe9",
+  "ebd05a8a11d9882f",
+  "c65335124650fb07",
+  "f2a5ac92ef297622"
  ]
 }
