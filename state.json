@@ -44,55 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "3ed03503f4192737",
-   "impact": 3,
-   "line": "The Reserve Bank of India set underwriting fees for a government security auction.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-   "norm": "result of underwriting auction conducted on december 24 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Primary dealers participate in government bond underwriting and auctions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Underwriting Auction conducted on December 24, 2026",
-   "topic": "Government Debt Auction",
-   "ts": "2026-12-24T04:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d56f93e0bc77bb4f",
-   "impact": 5,
-   "line": "Indian stock markets fell in early trading due to worries that the US central bank might raise interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0NSSG5mUUZpam1tNnNoYkE3UGpaQnp2dTN0TjVTeFNaSldGLWxQWGFFUXFxLXdLdlVTUkxqNHZ0NGc0Z1ZTOEtCWU1jc2MtV2tuMWJvS0xJS1NNaFdoLTRqei10cXpHSVdXdzlGOC1VQnV5SWU4Wk5yakdHWXh2YkVZRTZaemlmUm0wYUxzUW9jX1ZxRS1RZGMzZXlZd9IBqwFBVV95cUxPUTFmMjBDUFVZWFRPOU5HODlFTy02azRzb2NETGpLQ1MzbXd1ekFNaXhhaGtKNlZOX1FLamhFZ2FlSmlrdjdGSjlyMTZYUE1xRUpWRFRvN0t3Zy1rWU5Jc01aVDJnLUE2UlNnYWhmWHVPUUhhb0lJekE0VDl4eUduUTBWbUpNNURNckNhLWk0VWNsdmNtZXhmQ3JyQmMxV1hxOGVjOHh0b05DeHc?oc=5",
-   "norm": "markets decline in early trade amid rate hike fears by us fed",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "DT Next",
-    "The New Indian Express",
-    "Deccan Herald",
-    "The Hindu"
-   ],
-   "title": "Markets decline in early trade amid rate hike fears by US Fed - DT Next",
-   "topic": "US Fed rate fears",
-   "ts": "2026-12-24T04:39:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "2f99fe37d4f2f018",
    "impact": 4,
@@ -10134,15 +10085,50 @@
    "ts": "2026-12-28T03:36:26+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0fdb71699c6cde5e",
+   "impact": 3,
+   "line": "A forecast predicts slower US economic growth and continued high inflation in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzZ2VDcyOUVycnVZdWtONVVZMDk3RkNpWEp5SGI5WjlJVW5uMjlOTDVfNHNBLUFJX0ZoY1pzUmJ5M21zNE1kcDBXVkVETzNucE03bi10YXNlM1ZyejIxWnQ0dE51dloybzFXYlJqdXN6ZjJrc3R6ZElvR0tSeFBFZE9VUEVDVDQzb3A2ekFuY3VvNWdlbGc5YmU5dmZtM3JjMkVYTkdhOHZZSER4cGxDU2lhMjZyVEt5V2NYLVVGdmpRaTJlcm4wRFlKMmg3UQ?oc=5",
+   "norm": "u s economy to expand at slower pace in 2027 inflation to keep monetary policy restrictive says trustage forecast but",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Credit Union Daily"
+   ],
+   "title": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But... - Credit Union Daily",
+   "topic": "US economic forecast",
+   "ts": "2026-12-28T09:40:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "2d032885d2bec1f4",
+   "impact": 4,
+   "line": "The central government is helping Indian exporters access tax benefits under trade agreements.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmV2VllBRmh3X3hidWlGRjE2V2tMWUxyckpMLWVRX0VFdFBISUVXX2xrdmNWdWl1OUstSlZ2UWIzeGRYSVFqaFctd1IxSHZNdVBxRi1VUEVreUxuZmcyUE1rMUxKT3l1VlhfV0h1T1dFdEx5VHVUNnN6cFN3Y21kMkZjeVNJVEhwbGxEQnROWkhrUXlkdGpYLWVRSngweXI0MFJtYmNCNTB4WVdvVnQ4T0pualV3dm8?oc=5",
+   "norm": "centre to help exporters access tariff concessions under india s ftas",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "KNN India"
+   ],
+   "title": "Centre To Help Exporters Access Tariff Concessions Under India's FTAs - KNN India",
+   "topic": "FTA tariff concessions",
+   "ts": "2026-12-28T09:05:02+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T08:49:56.425467+00:00",
@@ -10154,8 +10140,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2d032885d2bec1f4": 1,
-  "3516aa56cf5378c3": 2,
+  "3516aa56cf5378c3": 3,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10163,7 +10148,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5ccc6213205b247d": 1,
+  "5ccc6213205b247d": 2,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10183,7 +10168,7 @@
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f026b45658ec839d": 1,
+  "f026b45658ec839d": 2,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11192,15 +11177,6 @@
   }
  ],
  "seen": [
-  "6222bd63ca07c849",
-  "50ccac6027c48250",
-  "2505d93ea3e5eea6",
-  "b2d0de58f1f6bfb6",
-  "3bdb247145fd1531",
-  "bef8516f329e815a",
-  "cc7c987aa9cecfc8",
-  "7dabaabf60212811",
-  "99f45b06cdcc70e0",
   "fc393ee155075a1d",
   "4a796bb27ecd0347",
   "8f37dc651e6f4758",
@@ -15191,6 +15167,15 @@
   "c908a8f62119d1fa",
   "be54414d4b0f3f03",
   "e6951e32a4e3bdcc",
-  "7707c3fa2f1db5bf"
+  "7707c3fa2f1db5bf",
+  "2f057c843ead0883",
+  "75b066f6d743bbf7",
+  "56bc78730e88fcdf",
+  "84ead10c0e889c3d",
+  "f4a02c93712f350c",
+  "09cc39f2f391a5d6",
+  "0fdb71699c6cde5e",
+  "258e237ed528ea49",
+  "2d032885d2bec1f4"
  ]
 }
