@@ -164,32 +164,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "66cdd71d64f4c080",
-   "impact": 3,
-   "line": "The Reserve Bank of India has announced an auction to sell government treasury bills worth ₹23,000 crore.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
-   "norm": "auction of 91 day 182 day and 364 day treasury bills",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks invest excess funds into government treasury bills, affecting their short-term liquidity management.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-   "topic": "Government Treasury Bills",
-   "ts": "2026-12-24T11:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "0af0ddbd26ed6e97",
    "impact": 7,
@@ -10190,6 +10164,26 @@
    "ts": "2026-12-28T20:23:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "a13876dcffc2563b",
+   "impact": 4,
+   "line": "The Minister of State for Finance stated that foreign money moving out of India does not mean the local market is weak.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPekNWNk4xenhIRFhIdmV3ek5mOWNSVU5PdktyTHdkYkw0OTk1SDJUSWVBSHBuQzREUXZwWFFzMlFUei1KT2N0UEdnN2RVaVlmZTltWDZSZTJKbmQ5bkxmcTViMXVfMlVXdTVQY0pyV2l3bDRXdHdMdXIzU0loWHBrbldnZk1aU2pOY1QzLVVaTEcxdWpTTmUwRFRpbUpaTkZLMnlFMUJLM1VQUVBtT0FneXJJZjEtaW40TVZ1WHRnM1JCcHdKSmhzVEx4UE_SAdIBQVVfeXFMUFBsSlE1d3JsdXdDTGRNYVdZNndleHBtUUx4VG50VGl0dGFTcFIwdjJHazdKTmR0b0VqbFM5dGY3ejd4d3dib3NRVzJCWS1Nek4yV19yYUdBQjdtWW0ybWlKbkxsSmcxVE1ZWlB2R252RzNqeXJpU0hhZ25YS2tXcnlOSzNZQ0FucjFPMkFFVkdWdkwxSzlnR1FORjhacU01SlNWVmVadlpwQ01Vb0U2NEMxT2Qtb0E3cmlJVkU3Ml85UFVZZ1BUS25KcGxWaS02VWtn?oc=5",
+   "norm": "fpi outflows don t indicate weakness in indian market mos finance",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "FPI outflows don't indicate weakness in Indian market: MoS Finance - Business Standard",
+   "topic": "Foreign portfolio investments",
+   "ts": "2026-12-28T19:02:41+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10223,6 +10217,7 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
+  "8342fee2b2e564e5": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11241,15 +11236,6 @@
   }
  ],
  "seen": [
-  "bbd02336c740d8a8",
-  "a78cf30900e43176",
-  "5b79cdaf27128588",
-  "5577f4df06df3c7f",
-  "f5a51222ad2b6e73",
-  "0680ea1199b44bd9",
-  "7d21bbe71e1b31ad",
-  "5c4876e3db0e024e",
-  "8c28904829889c48",
   "a907bb6ecc85c397",
   "fb9656372ff1a2d9",
   "da70453899849067",
@@ -15240,6 +15226,15 @@
   "e1ab153c63356b12",
   "3aa58a036e63144b",
   "876ee45fc6f62665",
-  "65efc49c63980bfa"
+  "65efc49c63980bfa",
+  "50f60c3701185c0b",
+  "552ba94a180ec117",
+  "5f22a3bd5be58709",
+  "2f142ba5fd23ce26",
+  "e240220b4e1a679b",
+  "a27528175116f119",
+  "fdbe5799c7eaaa34",
+  "2d5ccc7cf840153b",
+  "a13876dcffc2563b"
  ]
 }
