@@ -205,32 +205,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "ea1989b786b2169c",
-   "impact": 3,
-   "line": "US crude oil imports rose by 1.276 million barrels for the week ending December 18.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE4zNzk4OGpEby1rZV9kTnAtc3Fjc1NKUEc2Z3U5RmQzcUVDQlZwMWs3a2NkSTVlRjluTUZvODhpYVhuME5JMXF3azJTQmtMS2kxbDZEVkVnU3djSGFPa2FhQWxCNENyODduaVZhZ3VSV3ZZVGo1V2RQbHZDZVY3US1LY003ZWxER3pLbjZPUG12aVRpWWc?oc=5",
-   "norm": "us eia crude oil imports change dec 18 1 276m prev 1 690m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in US oil imports affect global crude prices, impacting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Imports Change (Dec/18) 1.276M (Prev. -1.690M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "fbb0d31a657b5c5f",
    "impact": 4,
    "line": "Crude oil prices went down because tensions in the Middle East became less severe.",
@@ -8678,7 +8652,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Free Press Journal"
+    "Free Press Journal",
+    "News18"
    ],
    "title": "Stock Market Outlook, Crude Oil Prices, FII Flows & IIP Data To Drive Final Trading Week Of 2026 - Free Press Journal",
    "topic": "market outlook factors",
@@ -10303,6 +10278,26 @@
    "ts": "2026-12-28T01:15:17+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1add4abb9b126973",
+   "impact": 4,
+   "line": "The US Federal Reserve reported record borrowing by hedge funds while US share prices stay high.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44ZGU0ZThFQnl2TVB3N1haMklvR3ZOb3NSY29vOFRiV05lSGk4WWpJVFRIenB0SEhXT21icjkxaFJWUzBZY1hhaFhzYlZqdWQxLXQ0UE9TY0ZweHJZeWhZS00zZFlReGF3OEotZVU4OW4xc1kyN2hZRkFn?oc=5",
+   "norm": "federal reserve reports record hedge fund leverage as us share valuations remain high",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "fish4news.co.uk"
+   ],
+   "title": "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High - fish4news.co.uk",
+   "topic": "US hedge fund leverage",
+   "ts": "2026-12-28T01:39:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10337,6 +10332,7 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
+  "a0181396cf430fef": 1,
   "ac649e20e7f13197": 2,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11352,16 +11348,6 @@
   }
  ],
  "seen": [
-  "e0e8414e8794928a",
-  "5593c4ab7d570831",
-  "34c755c7f33c1a2f",
-  "93faed14efc69f13",
-  "caef3d6b71c193bb",
-  "8f9ed0a41db3d16e",
-  "65df23b0755688ca",
-  "5027682a01259939",
-  "4c1ea9d7ffc57097",
-  "29e7ba2425f5f8b8",
   "b8e1682a2c91fec8",
   "9469e94c1bbfafc9",
   "8158f53eb1988a33",
@@ -15351,6 +15337,16 @@
   "7f94c4b0be6c25fb",
   "e273e7167890ae65",
   "61afe5d1546c6cb2",
-  "2a32d128310c1015"
+  "2a32d128310c1015",
+  "8a367d14e82ba288",
+  "6734ae68009b4209",
+  "5ae003eb518589b7",
+  "7e88491a2bb32bdf",
+  "b5d5aabcc4ebeff2",
+  "fc2fbf0ee33d98eb",
+  "1efa29465899a7b4",
+  "cca3fb9465499b90",
+  "1add4abb9b126973",
+  "dbcc3391d32bf19d"
  ]
 }
