@@ -164,37 +164,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "inflation_growth",
-   "id": "0af0ddbd26ed6e97",
-   "impact": 7,
-   "line": "Fitch predicts India's inflation will rise to 6.4 percent in the financial year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlVqb2ROMnExUGhYWnhoZHBpSE5zZUQ5dXpTUmd2Q21IVnBrVGtNYjM2elRjaENxU25QTkdSVW5LWmUtQUNUZld4XzVvUDlkQmJkRDBPNTNZQmZEMFA1YVN6emVxZFdSMEhoUU1teEZCaDBtd2tPYUJSQ2FjUlhiR2xBY3lGejdmQXBGRkNSU2xSaTczTmpCakZzeFlvTUZzQm40aW5sNXZCZzNVR2lzdEppV2VZaHJjMnNfTWNLT3FhUdIBxwFBVV95cUxPS0d2RUVYeUZaOUdNbjNBSjdBU3phaElmcGgwWS00blh3cmpuOEtlUmNOT2lwU2FVSFRzMkkwMTRLcm9XbzkwdzBnX1g0Wlc3eldnOXZDZHJWaThjWHlsWnpyeVNCWW1EREFyWDNycU1RRnNRMFcxUnBRWEwyTi1iN19PX0EzdmQxOThKVURUQkd6OGRsU0VlY2h1V3dGU1VZMU5tOUZIemFYLVV4WENEckFZTU5FVUZ2ck1YblJDa3dnZTJPM2Vv?oc=5",
-   "norm": "india s inflation may surge to 6 4 in fy27 fitch signals another rbi rate hike to 6 25",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher interest rates can increase lending costs, affecting credit demand and loan repayments.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans expensive, which can reduce property purchases.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "India’s Inflation May Surge To 6.4% In FY27, Fitch Signals Another RBI Rate Hike To 6.25% - Free Press Journal",
-   "topic": "inflation and interest rates",
-   "ts": "2026-12-24T12:04:41+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "6cc6e7b676e2540c",
    "impact": 4,
@@ -10186,15 +10155,36 @@
    "ts": "2026-12-28T19:02:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "603cb42bc652a660",
+   "impact": 3,
+   "line": "Alphabet faces U.S. inflation risk while traders watch Federal Reserve interest rate signals.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWp1RG1FU2N4Sld2VnNLa0Z4YkdoSkRqOEdjVWVGcWhrc2EyUF8wN1lPQkcxZ1VmaFpmbXVfX3Y3MUNCYnRmMU9hTk9sQjFmbWJCQ0FISjljVmotYkYxM0RqR2tVY01wckNoNktfRklSdHBqSEN2TWtEUDFKVFNKLW1wZy1TOXFUZ2Z6dU53?oc=5",
+   "norm": "alphabet faces u s inflation risk as traders watch federal reserve signals on future interest rates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Alphabet is a major global technology company tied to broader tech market sentiment.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Alphabet faces U.S. inflation risk as traders watch Federal Reserve signals on future interest rates - Traders Union",
+   "topic": "US interest rates",
+   "ts": "2026-12-28T20:58:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T15:01:30.797676+00:00",
@@ -10224,7 +10214,6 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
-  "8342fee2b2e564e5": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11243,11 +11232,6 @@
   }
  ],
  "seen": [
-  "27a74bf86978b822",
-  "e018a03e236d9e56",
-  "c248bec1353efe01",
-  "cbee2bef91b7168a",
-  "ae2a29ea2be7b404",
   "cd4d9d1c5b4be57f",
   "d205e04ae9bb8f03",
   "8571d7917da2c4a3",
@@ -15242,6 +15226,11 @@
   "ea98babb867b69d3",
   "3c3b7322dfdf82bc",
   "3342ffef244a4a45",
-  "3c5fcd165112b21e"
+  "3c5fcd165112b21e",
+  "d750df54fe2a4411",
+  "0dd90a48690f669a",
+  "57ae0d71ca2855bb",
+  "603cb42bc652a660",
+  "8342fee2b2e564e5"
  ]
 }
