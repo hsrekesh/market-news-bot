@@ -159,36 +159,19 @@
    "ts": "2026-12-28T20:31:17.931257+00:00",
    "verdict": "mixed",
    "why": "Changes in trade agreements and tariffs alter the export revenues and global competitiveness of clothing manufacturing companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1BjT21DazUzM3lGcjhoZVg4aFJmajdPdVF3TklDcTFFYTFGeVZRVmZyZ2ppa29wa2tMN3VnQ2lJbFNBRVdyR3RuRkpJMEhHX3BEYjA5T2c1bDJkRURNSlBoV0NWSVAwSV84RENGeFNUcGhBRmI0b3dmNEhDQkJGVUM4cWtpWFhEdXJLUTRuWTcxc0F2X3ZhdA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CMB News)",
+   "title": "Crude oil prices went up because of risks in the Gulf near Hormuz.",
+   "ts": "2026-12-28T22:31:14.499267+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices can increase inflation pressures and impact import costs for India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "9553b28ba0ce66f8",
-   "impact": 7,
-   "line": "Indian stock markets dropped sharply as the Sensex fell 755 points due to US Federal Reserve fears.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGprNFE4bnBWRXN6S0JiUkNuTUlIVWlmN3Flb1lIN1ljU2xmWm5ESVNQdWhjNTlHcDA5U2xLRG1fWFBPRF9kVW9YRHhyUjRaYnJhaVpOeHo0ZEVrcm1SYmV1QURkUlV0RU15TGg2c2NhU3RPcG1QSkVxM1k1YXp3Zkx2VmRHQmVQSHh0S2I2M1otSUVxeWtOc3JNalRsX3llWXhuNzNwdmtKRWtaMkhuT1RtWVZZODVNaGc?oc=5",
-   "norm": "sensex sheds 755 points nifty slips below 25 300 on fed fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global macroeconomic pressures and US policy fears weigh heavily on technology stocks.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "TradingView",
-    "BW Businessworld"
-   ],
-   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - TradingView",
-   "topic": "US inflation fears",
-   "ts": "2026-12-24T12:01:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10184,6 +10167,32 @@
    "ts": "2026-12-28T20:51:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "48fef2d73b93018f",
+   "impact": 5,
+   "line": "Crude oil prices went up because of risks in the Gulf near Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1BjT21DazUzM3lGcjhoZVg4aFJmajdPdVF3TklDcTFFYTFGeVZRVmZyZ2ppa29wa2tMN3VnQ2lJbFNBRVdyR3RuRkpJMEhHX3BEYjA5T2c1bDJkRURNSlBoV0NWSVAwSV84RENGeFNUcGhBRmI0b3dmNEhDQkJGVUM4cWtpWFhEdXJLUTRuWTcxc0F2X3ZhdA?oc=5",
+   "norm": "crude oil prices rise on hormuz risk in gulf 28 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices rose due to Gulf risks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Crude Oil Prices Rise on Hormuz Risk in Gulf, 28 Dec 2026 - CMB News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T22:04:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11235,11 +11244,6 @@
   }
  ],
  "seen": [
-  "0d15f246ba4d4aa0",
-  "396d5a76a3e1c6be",
-  "c0c3144e9a9a75d8",
-  "6281b993f154af73",
-  "62bc6051d6c3ce5b",
   "1425adba2c9a6742",
   "d5165c673eec0406",
   "027045da81b2c76e",
@@ -15234,6 +15238,11 @@
   "baa2c4393bfd528f",
   "fe21bdca1ea9778d",
   "71c1804e08620975",
-  "cfcb7cbcb8fc3f51"
+  "cfcb7cbcb8fc3f51",
+  "b2ed43fee9b08b2b",
+  "a88253e83297e192",
+  "5e06f06eb062e402",
+  "48fef2d73b93018f",
+  "28c99a050cfc5242"
  ]
 }
