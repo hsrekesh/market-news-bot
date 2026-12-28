@@ -164,32 +164,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "6cc6e7b676e2540c",
-   "impact": 4,
-   "line": "Global oil prices stabilized on Christmas Eve following a sharp drop, as worries about supplies from the Middle East continued.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelNGTGlLazlIalRhVnVSUnUzTlp0QlNoWHZPcW5aWDhkMTdRQlFsa0ZhTmI3MW9wUGdDT2dTWUNidEpJMkJnT2Z4TUpRQnBoZlBBTnJRYjh3Z0duNTRTdG9Tb0ZfSFB3UWk2NE5GV3hrWENnWUIyN3RKQW5iS3d0NDZzMmpnM0htY0hqY2JyT3ZsaklyRVJwS0JiNjlpNE9JNVpKV2FQbDRNY0hNcU9zRHpROG5kczlaMDZ2T0RpOWhvbFZ0anhVSXVwSjFZeU84eW9WVngwYlBBTF80TGl4TFNzWGdkX25FX1FmV2lR?oc=5",
-   "norm": "the day before christmas oil prices stabilize in christmas eve trading after sharp selloff as middle east supply risks persist",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price stabilization affects energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "THE DAY BEFORE CHRISTMAS – Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T11:28:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "9553b28ba0ce66f8",
    "impact": 7,
@@ -10182,6 +10156,32 @@
    "ts": "2026-12-28T20:58:37+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ffd89a4d11ab1eac",
+   "impact": 3,
+   "line": "Financial speculators purchased significantly more Brent crude oil than WTI crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanBCMi1mampJTzNaWkpybG5WdEdFbU1oZkZNWnZua0FhU1lybzNsVkJlWlcwREdJYWNFNFJLMUhwQ0FzcnFLZ0g1RXBYTl9UWFk2bDBJTGN5eUp4LWVnWHFIR0NMT2x4YWt3WlNHWG9BR2YyYXVtS1hnb1FueEZJRmlud3QwYjY2ZHc?oc=5",
+   "norm": "speculators bought much more brent than wti rory johnston notes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifts in global crude oil speculation can impact energy sector trading.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Speculators bought much more Brent than WTI, Rory Johnston notes - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T20:51:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11233,9 +11233,6 @@
   }
  ],
  "seen": [
-  "e5d52c07bd6abd0b",
-  "6daf6056568e0529",
-  "e5f5f6b94b5be838",
   "338579503554fd9b",
   "05378f20e19f7dfa",
   "1f73c6f34615f3f3",
@@ -15232,6 +15229,9 @@
   "d2fe1dda4a41a7d9",
   "362a3e5195932f4c",
   "b8406ed4ad4b264b",
-  "1e24c877a9bd0c5e"
+  "1e24c877a9bd0c5e",
+  "fef1ddb7d7584535",
+  "4ab72ea574003c07",
+  "ffd89a4d11ab1eac"
  ]
 }
