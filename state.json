@@ -39,35 +39,19 @@
    "ts": "2026-12-28T06:01:30.307917+00:00",
    "verdict": "mixed",
    "why": "Global investors watch US interest rates and political tensions closely because they dictate the flow of money between countries."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVJPUnh4MFAyVTFXU1BwQ1gzdGlQWjA1LXdTdTNUazlzb1RIY1N3NjNOenZXZkQ3U2tJZERBd01DV3ltVG5uWHVaNWthQWtvdHhoRmFDQ1JsNHR0c0YwUWRLU0pkTGRKdlV1dTVXQUYtSU8yaUdCUk1uNWhQeDBXUjBJd2hBbG5uZkpRa0djQTdqbzJxY1NzQjdiVjE3NEV6VTlkczIwTnBKTDNrdXFsUlhtSdIBtwFBVV95cUxOemRFdXlMS3N6SzAtV2NTYXo1eGRVSHBpVWpzZ1RILU5FMTBIWUY2Z0dpZzhTTm1rbDhpZDhhcUZVRnkwUk9VamhyVWRDV2V4SHpFbEFtM0FXNzJxTzZaQzVZamhKc3BMSmJJUTY1Z1BVMzYtajNaTlBwRnNPdjNmU3FKYlZYRXNSeUY0UGF5UUY3ajVDa2NNVHYxb2ZzaHR4YklYSjk4bk84Nnl0X0I0ZFlFTXRoMzg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Daily Excelsior)",
+   "title": "Global trade faced a turbulent year due to US tariff threats and anti-India rhetoric.",
+   "ts": "2026-12-28T06:15:53.353963+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about trade threats because they can affect export businesses and international relations. Uncertainty in trade policy can make investors cautious about global economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d5292ee6d3613505",
-   "impact": 3,
-   "line": "Libya has reopened a crude oil pipeline after a 53-day shutdown.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnpKVnRvX1NBb05nbXlNWEQ0Q3JyRUpSZjB6YW9DNlcxTnR3QUIzeHQ5UG9DZjdBcm9KTGpHYklfa3JJZHNyRzNoMEQ1ekcyal9uWEVjQnZXSWRVY2F3UnZob2xDS3kzUGk0UGt6QzNoTzdUTjhkX0VYOHh3YzgyTF9zaVlPTXBUTUVFZFdHRlVOeHJV?oc=5",
-   "norm": "libya reopens crude oil pipeline after 53 day shutdown",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Increased oil supply flow from Libya helps ease global oil market tightness.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "Libya reopens crude oil pipeline after 53-day shutdown - Anadolu Ajansı",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T22:50:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10095,6 +10079,26 @@
    "ts": "2026-12-28T05:31:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "f0479abe73fd8a55",
+   "impact": 5,
+   "line": "Global trade faced a turbulent year due to US tariff threats and anti-India rhetoric.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVJPUnh4MFAyVTFXU1BwQ1gzdGlQWjA1LXdTdTNUazlzb1RIY1N3NjNOenZXZkQ3U2tJZERBd01DV3ltVG5uWHVaNWthQWtvdHhoRmFDQ1JsNHR0c0YwUWRLU0pkTGRKdlV1dTVXQUYtSU8yaUdCUk1uNWhQeDBXUjBJd2hBbG5uZkpRa0djQTdqbzJxY1NzQjdiVjE3NEV6VTlkczIwTnBKTDNrdXFsUlhtSdIBtwFBVV95cUxOemRFdXlMS3N6SzAtV2NTYXo1eGRVSHBpVWpzZ1RILU5FMTBIWUY2Z0dpZzhTTm1rbDhpZDhhcUZVRnkwUk9VamhyVWRDV2V4SHpFbEFtM0FXNzJxTzZaQzVZamhKc3BMSmJJUTY1Z1BVMzYtajNaTlBwRnNPdjNmU3FKYlZYRXNSeUY0UGF5UUY3ajVDa2NNVHYxb2ZzaHR4YklYSjk4bk84Nnl0X0I0ZFlFTXRoMzg?oc=5",
+   "norm": "trade topping on a turbulent year marked by us tariff threats anti india rhetoric",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Daily Excelsior"
+   ],
+   "title": "Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric - Daily Excelsior",
+   "topic": "US trade tensions",
+   "ts": "2026-12-28T06:06:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11144,24 +11148,6 @@
   }
  ],
  "seen": [
-  "b171c003e695ad9e",
-  "5200171c4b00a66c",
-  "d4cdece4691f00be",
-  "abbbb5eb7c512cf1",
-  "373f1d512af2935b",
-  "c9d958e3f6947422",
-  "2f9649884f089dd5",
-  "976462e6b92fd095",
-  "3cfebc8d30502230",
-  "727575dfac60a7c0",
-  "136da9d91abedc6b",
-  "28f120dc48ba2b27",
-  "d18037c906b415dc",
-  "8630a66520ac6528",
-  "45cd46cbacdeee11",
-  "19206acf31fc904d",
-  "44736ac1f7cd6b15",
-  "5d03732cfa05eaa2",
   "48f7640636b8db44",
   "0a503398fd80f065",
   "d4265f845fd1e5c5",
@@ -15143,6 +15129,24 @@
   "33584f872bd71b78",
   "af7685f25996d4f3",
   "bc0c3cb135617c85",
-  "69ce95d68bb174ce"
+  "69ce95d68bb174ce",
+  "26cad82ed638a2ef",
+  "8c3603015a17ffac",
+  "7e693d89242601c3",
+  "5abcfa384b1e41d5",
+  "8790ae64437ca6e6",
+  "9b392e481cc924ac",
+  "83f75c3b37492c2d",
+  "b1be236f9da5bf65",
+  "68248af87c177368",
+  "85441ba892ce2ff1",
+  "ece0686723aaea9c",
+  "377c8447d7448509",
+  "ec7dd5e9dce3a179",
+  "5d5a4c3e6faf041a",
+  "0e9b62004e12f50d",
+  "9c9d6a27c87afd36",
+  "dc621e10ce8b017c",
+  "f0479abe73fd8a55"
  ]
 }
