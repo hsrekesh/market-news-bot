@@ -39,61 +39,19 @@
    "ts": "2026-12-28T09:31:13.910672+00:00",
    "verdict": "positive",
    "why": "India imports most of its oil, so falling crude prices help lower the country's import costs and ease inflation pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (News18)",
+   "title": "The US launched strikes on Cuba, triggering reactions across crude oil, gold, the Sensex, and the rupee.",
+   "ts": "2026-12-28T10:01:27.116464+00:00",
+   "verdict": "negative",
+   "why": "Geopolitical conflict can rattle investor sentiment and disrupt energy supply lines. This often pushes money into safe assets while pulling it out of emerging market equities."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2f99fe37d4f2f018",
-   "impact": 4,
-   "line": "Gold prices remained quiet as persistent inflation led to expectations of US interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-   "norm": "gold lacklustre as sticky inflation reinforces fed rate hike bets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Gold prices remain lacklustre due to rate hike bets.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "CNBC"
-   ],
-   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - CNBC",
-   "topic": "Global Gold and Inflation",
-   "ts": "2026-12-24T04:29:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "921821219b6e6ec8",
-   "impact": 5,
-   "line": "Global oil prices dropped after Trump eased worries about Iran.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5",
-   "norm": "oil price forecast wti and brent slide as trump eases iran fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T04:54:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10125,6 +10083,52 @@
    "ts": "2026-12-28T09:05:02+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "bab74b00c82a1850",
+   "impact": 5,
+   "line": "The US launched strikes on Cuba, triggering reactions across crude oil, gold, the Sensex, and the rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
+   "norm": "us strikes cuba how crude oil gold sensex rupee bitcoin reacted to fresh geopolitical tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical strikes typically create volatility in global crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "News18"
+   ],
+   "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18",
+   "topic": "US Cuba Tensions",
+   "ts": "2026-12-28T09:45:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "5ccc6213205b247d",
+   "impact": 3,
+   "line": "India called in Samsung executives to discuss taxes on imported television screens.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWFLQlpWTnNRTjRuYVMzWHVncGwyVmg0Q0hmZy04b0RUMjNTNFZJOV9yV2lwdV9HZ2NaQXROYjZ3ZTVoYmt5bm1ZTWEtWnRwRjZZYm04eUlSeHQ5Nmh6eklvRlJwelFvand4RU1wMXFhRzEwX21DZG1Ta2pZRjE5dGhxVHRKaktvNWlHYQ?oc=5",
+   "norm": "india summons samsung executives over oled tv import tariffs",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Retail News Asia"
+   ],
+   "title": "India Summons Samsung Executives Over OLED TV Import Tariffs - Retail News Asia",
+   "topic": "Samsung import tariffs",
+   "ts": "2026-12-28T07:01:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10140,7 +10144,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "3516aa56cf5378c3": 3,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10148,7 +10151,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5ccc6213205b247d": 2,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10168,7 +10170,7 @@
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f026b45658ec839d": 2,
+  "f026b45658ec839d": 3,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11177,24 +11179,6 @@
   }
  ],
  "seen": [
-  "fc393ee155075a1d",
-  "4a796bb27ecd0347",
-  "8f37dc651e6f4758",
-  "0d32a760997daede",
-  "f502075607479a2b",
-  "53fc3add92e17ac5",
-  "64aa74361ea79709",
-  "494271f60e13edd5",
-  "e9ace0873b0e4bcb",
-  "e4719a1b6e5e6a8e",
-  "4ec7030ae2d0c07a",
-  "eb4869e1f8f91bf6",
-  "a736746d91ffd362",
-  "eb5e0b4161d2b9ab",
-  "e71be71e157baa2e",
-  "445ea32547d80291",
-  "57f8883082b1b5b5",
-  "8882765e04f4aab1",
   "975b02358b7cac59",
   "60aff61ae0a1f2c9",
   "3a4471b4786ff9d6",
@@ -15176,6 +15160,24 @@
   "09cc39f2f391a5d6",
   "0fdb71699c6cde5e",
   "258e237ed528ea49",
-  "2d032885d2bec1f4"
+  "2d032885d2bec1f4",
+  "9cdb752136a6f65e",
+  "fef62a24f9c6fce9",
+  "9ecdde5a550dd011",
+  "dad0faf4e34396b6",
+  "497996d7ad8b916c",
+  "42ac779a6b79fd4c",
+  "8f122eb83d55eacc",
+  "6428bd8f2fb23135",
+  "e0963ae08615664d",
+  "8c70c5fc75099e64",
+  "cfd64926fd0f7728",
+  "0b51db0ddc244ac0",
+  "152b5694b964168d",
+  "cc173c894fd2dc55",
+  "ef98f70b6d17009d",
+  "bab74b00c82a1850",
+  "3516aa56cf5378c3",
+  "5ccc6213205b247d"
  ]
 }
