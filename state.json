@@ -69,61 +69,19 @@
    "ts": "2026-12-28T13:45:54.649971+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import bills for energy-importing countries like India, which can drive up inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
+   "sec": "Energy, Metals",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Brent crude oil recorded a massive 105 percent annual surge, while silver prices dropped sharply by 42 percent.",
+   "ts": "2026-12-28T14:46:03.929222+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because a doubling of crude oil prices threatens inflation and economic growth, especially for oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "2b16ccc2690bb843",
-   "impact": 6,
-   "line": "India faces a mixed economic outlook in 2026 with strong growth, rising inflation, and a pressured rupee.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMU9EU3pSemJWQWtiMFppc1Ntal90T0o5b1JqRkxnUGNfMjFIcWtxaVVlelRCUWNYNk5OVzFydDJDSzlhbjNaVU16c0tILTQ1UVV4eEVic0pBWTVUVTFXczJRcWwxZ3VKeDNMa1ROaUhtaElGek5USTMzNUxUTVJfS3ZaV0trQmYwZFgwQWd2OTRvV0VLTktITzlYMFVxYXg1cVd6c3VlWWFXYWNZNE5ENHR5b1h1ZjF2aUh3dW9GMy1lYnZSMnVLREhn0gHPAUFVX3lxTE5UMlBrbUQzUHUybU5Wa0NuWWpPZmpZUG00ek5Ia1h6TFR2V2tSYTZDMzBsX0FkMEhvNUx2R0VwclAxbzFsTk9OZlNLOXE0X3JPNlJ5WHpvbFYybTRFdWpjd004cFM2Uk91WHBRd1hnczQwQ2xwQ1F5djUwRDN6aTlkSHRXR1dNd3lIbzgwVGNzaG1rblgyWEVHZHppOUs2SDZzZmNZX2d5QzlhaWUzRmZ6SDNva0R5ZjJ4LXd0dnZHLUhOWjFWLUZ4eFBJMjZUUQ?oc=5",
-   "norm": "india s economy in 2026 strong gdp growth rising inflation and a rupee under pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising inflation can reduce consumer purchasing power.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Hans India"
-   ],
-   "title": "India's Economy in 2026: Strong GDP Growth, Rising Inflation and a Rupee Under Pressure - The Hans India",
-   "topic": "India economic outlook",
-   "ts": "2026-12-24T08:00:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ae074562ff47f186",
-   "impact": 6,
-   "line": "The Reserve Bank of India has eased rules for foreign portfolio investors investing in debt.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXpkV3lyUHVUTkhlX3RYcDZuVG4tUU14NFFReTM4T1BKN3F2aUJQdTdpbWp3TFljLUo3SmVndTNrRTlhcEx4NV9rWFlMbklOZFZ6UVZLNXdLMXZWMjZBQXp2VlRDZzNJSFRsTE81eHc4ampyendETVc1Rzhob0FSWmVKYnJKd3VSVmNIdVBVYzNCMnczM29GdjRQRlpfZkJnVFlDOC1iX2VNQ0R0WlZEWEp0Yw?oc=5",
-   "norm": "fpi debt investment eased by rbi single route and no limit",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Easier foreign debt flows can benefit banking and financial institutions handling capital flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Univest"
-   ],
-   "title": "FPI Debt Investment Eased by RBI: Single Route and No Limit - Univest",
-   "topic": "FPI Debt Investment",
-   "ts": "2026-12-24T06:42:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6781,7 +6739,8 @@
     "Yeni Safak English",
     "Briefs Finance",
     "وكالة فيديو الإخبارية",
-    "Brussels Signal"
+    "Brussels Signal",
+    "BeritaJejaring.co.id"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10143,15 +10102,61 @@
    "ts": "2026-12-28T13:01:27+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "6dce95d5590cacc0",
+   "impact": 4,
+   "line": "Market expert Hemang Gor expects the Nifty stock index to end 2026 flat, with future direction dependent on upcoming government budget plans and company earning",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPakhOaEJaVjZYZTVuUUpfT2tmb3c0d3FsaWpsdHZYZnRPLTBnbnZpZFlUMEFfNjJxeGVXaXhGM2JtV3Y4OFVkSkRaYmNTaHdMdWF4OXYxZ1RDa3R6Y2k0N0hVQW5XM1gzd3B6d3FGNjJkSnhScko5d2dSMXZTYXpfbm1UX2FKNHFnSVFoRmV4VC1hLXRCbFlBRVY5akpuSGRJSFlFdlNKYzVwWGNDT3hWdnV6WVdDMDV4QlVvUTRPME55M0lrSmxDcHZvUmVhZVQ5OGRHMmZycDdKMW51T2dUODQza3hhTHZYUUNFS2IxM1BRbm5hT2xhdEt3MXRhYTI1d0VEYTFRYk5NQdIBjwJBVV95cUxNTjlXWVhpMjdXRjJha1JVcTVPaXFzQzNkZmhMc2YwSkh4UE9mRmwtOUllS2NHbGYxNEZqbndMbm11LU9zZUJHeE5MdzV3dHFNWVRQWlJKR1BTWVQwbmh4UTdGZ2VuMFJnLUtaaVhHZm5pY3pOQWo2QW83YmdiN1J6dlZ4aUpNeTZGNkUzYm9xWWE1ZERtRUxZX2N6eUlONUdKZnI0QXUwOUptamFrdWZzemxfMkwzLV8yQThGYzhHYlZoZmpPNXJ5WWZnOW1neVZYY1FjM0ZabERROUQ4aFNGN2RPMjllQ1dEYlhoaDJUd0J6cVFrbzVVczNxNE5yR3NYbEpRcGVuWmRwdWRRUmJB?oc=5",
+   "norm": "with nifty poised for a nearly flat 2026 finish hemang gor sees budget signals and q3 results shaping 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "cfo.economictimes.indiatimes.com"
+   ],
+   "title": "With Nifty poised for a nearly flat 2026 finish, Hemang Gor sees Budget signals and Q3 results shaping 2027 .. - cfo.economictimes.indiatimes.com",
+   "topic": "Nifty 2026 outlook",
+   "ts": "2026-12-28T12:57:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "111a69bc246e7b80",
+   "impact": 7,
+   "line": "Brent crude oil recorded a massive 105 percent annual surge, while silver prices dropped sharply by 42 percent.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
+   "norm": "brent crude crowned with 105 annual surge silver plunges 42 at the bottom 2027 allocation shifts toward rebalancing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Brent crude oil prices surged significantly over the year.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Silver prices plunged sharply.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward \"Rebalancing\" - BigGo Finance",
+   "topic": "Crude oil surge",
+   "ts": "2026-12-28T13:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Oil and energy": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T12:01:26.900857+00:00",
@@ -10160,7 +10165,6 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
-  "111a69bc246e7b80": 2,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
@@ -10172,7 +10176,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5b290398528d47cf": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10191,7 +10194,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e690216af55dc40f": 1,
+  "e690216af55dc40f": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11201,23 +11204,6 @@
   }
  ],
  "seen": [
-  "3f730d59c5378dda",
-  "91e8679d9e70b48b",
-  "f48cb0997824237e",
-  "26123ab33fe9e67e",
-  "e5fbd92603822cee",
-  "5676e2c77db0c22b",
-  "60986094b932f231",
-  "2ce1bdae854f7083",
-  "6e737f1ae3cc162e",
-  "de339e0973c45164",
-  "a1a1321eed99f93e",
-  "deb56c663ff292b9",
-  "dd98eba87cab33da",
-  "a36c69acf05c31bd",
-  "0eafda9ed9836f79",
-  "81b1bf86bdcc53da",
-  "09af67e5a74d94cb",
   "4c0cb4d8c3258a95",
   "7b520b1567acd061",
   "8edb3dffada01ddf",
@@ -15200,6 +15186,23 @@
   "aa05eb9bdbe09cc5",
   "deccb4e73849dc5b",
   "3c1d452066a218e9",
-  "0d1d4941196b022a"
+  "0d1d4941196b022a",
+  "b6da8ea7cab5e4c4",
+  "e1d8b3f12ab78ced",
+  "ca913cc1ea100f02",
+  "7cb258365cefe5e2",
+  "7a8f3f813ca95ff8",
+  "f70f75396aa1ee59",
+  "da85346ebcce530c",
+  "5c4c55f56ba80fda",
+  "1d95852d7f6aa482",
+  "d87d7aa000801e0a",
+  "4acab1015c11c119",
+  "4144c5d77e2451df",
+  "5b290398528d47cf",
+  "6dce95d5590cacc0",
+  "111a69bc246e7b80",
+  "3e5895a62c770920",
+  "681a763e89a72cda"
  ]
 }
