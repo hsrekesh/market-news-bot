@@ -55,32 +55,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "ef27419d16701fe0",
-   "impact": 5,
-   "line": "Global oil prices dropped because the US delayed action on Iran and stored oil supplies increased.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1Yd0NTTjcyTTh0Ym1LWURJV29BSTVENzRXU1RLNkZsOE82bnpKRkZ1ZGcwQTBzc0pRUEtNRVdkNzY1N2E3SGlWd0E1MVRtcGlNQVVkWldNRm4wc3ZVQ3Q5UHhvOWF2ekUzQlBzWjY3N1h4TkJfQmJ2SEFlUDVvRU5xMDc2cGZTVVZqUVUycjY0aHAzOEFqMEFfRGhRZw?oc=5",
-   "norm": "brent slips as us holds off on iran and crude stocks increase",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "https://www.engine.online/"
-   ],
-   "title": "Brent slips as US holds off on Iran and crude stocks increase - https://www.engine.online/",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T10:05:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "60c8eb886fc6010d",
    "impact": 3,
    "line": "Analysts expect Brent crude prices to move sideways between $88.97 and $90.94.",
@@ -10110,6 +10084,26 @@
    "ts": "2026-12-28T15:47:16+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "49129212cad2998a",
+   "impact": 3,
+   "line": "The U.S. central bank's meeting notes provide insights into its ongoing battle against rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT19jRnl6MlJCdERPdU9ZZWNCQ2lJd1BZV1l2WjFMbHZJSHFQWTlDZEpYbEZZbm9vMWhRX3BlczdwQlFWbGtuYUtQQy02Ri0tOTRaQ3FSemJlczBWbnAyaHREdVRTV1FqNXNyeTJlaGZYUXl0ZXcxbVBhZEphZUZMb0dQVmlkS2VSbXZ5UTMxaV9jdWVDWVZrUWJrRERQYmxXQW02MDY1NjJCSFJReGVOdnh5b3Q0ZHFrckVBN3ZJNDNvTHpJNVQ2dUpOTTBhM2dJc3paa2E4M3I?oc=5",
+   "norm": "federal reserve minutes dominate a holiday shortened week providing insight into inflation fight",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Daily Inter Lake"
+   ],
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Daily Inter Lake",
+   "topic": "Federal Reserve minutes",
+   "ts": "2026-12-28T16:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10117,20 +10111,20 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T15:01:30.797676+00:00",
- "last_risk_check": "2026-12-28T16:16:05.804673+00:00",
+ "last_risk_check": "2026-12-28T17:31:27.999267+00:00",
  "last_wrap": "2026-12-28",
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
-  "1ba2252be81dba38": 3,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
+  "4f7791f9ad508224": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10162,10 +10156,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 48,
-   "ts": "2026-12-14T17:31:09.070746+00:00"
-  },
   {
    "score": 48,
    "ts": "2026-12-15T00:31:03.001129+00:00"
@@ -11161,18 +11151,13 @@
   {
    "score": 47,
    "ts": "2026-12-28T16:16:05.804673+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-28T17:31:27.999267+00:00"
   }
  ],
  "seen": [
-  "8b2ffbba64b71560",
-  "f09aa138a79a7973",
-  "d725fdefcb1520b4",
-  "f7a6beb9f779ac18",
-  "4138d65ce7adb953",
-  "307baeb1831663c0",
-  "04f50ac91d6bb8d7",
-  "932284329fe96409",
-  "5968c988cd9f02fc",
   "bb4c52d6e6a9c20c",
   "fd1e0f4920b26658",
   "2bae6b02f40a18b5",
@@ -15163,6 +15148,15 @@
   "ea825f9152cb5e5f",
   "1b7303e753432365",
   "8bd37b64cf99592a",
-  "40beb4f4ea4c9ad5"
+  "40beb4f4ea4c9ad5",
+  "15d6ae833b980e85",
+  "2252c29e18d0de5a",
+  "2949d2f522878120",
+  "d0b437efbc494c02",
+  "5381f9bb57eeb55a",
+  "361b217f8e4a9385",
+  "82fb7d8438637584",
+  "49129212cad2998a",
+  "1ba2252be81dba38"
  ]
 }
