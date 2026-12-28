@@ -49,35 +49,19 @@
    "ts": "2026-12-28T17:01:38.788103+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence fuel costs, inflation, and the import bill for India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGpLbzFpbVRqWHJwNi10YVUwUXY3eUJvdElTM2tqR2plOU9iNlJGUkRqanRJVGlFTHlJRm9ydFVPQjdKRWMwZGxPeGl6YTZQV2c2WU5yR0twZElYNjRkY0g1bXJBZ2tQSkhvVWJWOHdqSHFROW1yTEstNWwzRnh6dkQ0bkVMSW1hbU94cnMxdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Markets are watching whether Brent crude oil prices will remain stable amidst upcoming US-Iran talks and security risks.",
+   "ts": "2026-12-28T17:45:55.074800+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because oil price swings directly impact inflation, company costs, and the country's import bill."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "60c8eb886fc6010d",
-   "impact": 3,
-   "line": "Analysts expect Brent crude prices to move sideways between $88.97 and $90.94.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVcwcWh1WUNOSThEUFhBNk5TRXJhUjlOelBjN2hHTmZpSWhDU2xjZXJOWG5mZUExRjRfX2tGZ0xKTjE5WldXR2tud3hXOEJnUmtDbW5WaVNiMk5VVm1QYjYyRkItNEgtY1F1N0VwOHlFT0pfUnJyMkJ2U0tiZjNvZElfV3E1VlY1Zk5jMEFwX0xWUQ?oc=5",
-   "norm": "brent crude price prediction sideways movement expected between 88 97 support and 90 94 resistance",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Sideways movement in oil prices keeps energy company revenues stable without major directional swings.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude price prediction: Sideways movement expected between $88.97 support and $90.94 resistance - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T09:19:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10104,6 +10088,32 @@
    "ts": "2026-12-28T16:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0a5200f1e1ef2efc",
+   "impact": 5,
+   "line": "Markets are watching whether Brent crude oil prices will remain stable amidst upcoming US-Iran talks and security risks.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGpLbzFpbVRqWHJwNi10YVUwUXY3eUJvdElTM2tqR2plOU9iNlJGUkRqanRJVGlFTHlJRm9ydFVPQjdKRWMwZGxPeGl6YTZQV2c2WU5yR0twZElYNjRkY0g1bXJBZ2tQSkhvVWJWOHdqSHFROW1yTEstNWwzRnh6dkQ0bkVMSW1hbU94cnMxdw?oc=5",
+   "norm": "can brent crude oil maintain stability with us iran negotiations and regional security risk ahead",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price stability directly impacts energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Can Brent crude oil maintain stability with US-Iran negotiations and regional security risk ahead? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T17:32:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10149,6 +10159,7 @@
   "d5a74427ca9602e0": 2,
   "e2143ea3c9fe3cf7": 1,
   "e942b23a3898394d": 1,
+  "eabc6d985331bdd2": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11158,13 +11169,6 @@
   }
  ],
  "seen": [
-  "bb4c52d6e6a9c20c",
-  "fd1e0f4920b26658",
-  "2bae6b02f40a18b5",
-  "2be99bf84932ab04",
-  "39675548fe14b8c0",
-  "d217aa411e1988da",
-  "01bb062ef5915620",
   "d22c681d41bda740",
   "a26e2e0a983239aa",
   "69632eb129ddc6b4",
@@ -15157,6 +15161,13 @@
   "361b217f8e4a9385",
   "82fb7d8438637584",
   "49129212cad2998a",
-  "1ba2252be81dba38"
+  "1ba2252be81dba38",
+  "ceaa7e8d612bade5",
+  "4d496eb9d2157196",
+  "dc91d7f1ac203d1e",
+  "bd5ce97d8fad20a7",
+  "575e615eb1f3154d",
+  "5a46e97bb568dff5",
+  "0a5200f1e1ef2efc"
  ]
 }
