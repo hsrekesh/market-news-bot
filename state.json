@@ -149,87 +149,29 @@
    "ts": "2026-12-28T05:01:25.084295+00:00",
    "verdict": "negative",
    "why": "Markets care because a drop led by heavyweights like banking and oil can set a weak tone for the entire trading session."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUE5sajVpdU5XRjItNEtJMmtfR2dFM29YaFZ2anB6ZjAyR1ZmVmlvUlJjSnozS3hVTDU5SlhaaWJsTmFOd2dTUU4xa0UzV2F4V1dpUFFCazlFbE9xaU9seF9jZWlBVG82RExxWHJXbW5zekdpazkyaFV1WkU4bFAtQm9qMjJQQUZHRWc0QmhZLWlfUU1veXQyaExESzk4eUxVSUVGbWVJZ2N4SWotYzBDdzZPSU01cU5tSHZOdEVheThrQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "India VIX rose 5.61% to reach 13.37 as the Sensex and Nifty indices fell.",
+   "ts": "2026-12-28T05:15:54.378790+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a rising VIX signals higher fear and potential sharp swings in share prices. It helps investors gauge how nervous the market is."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONE9RbGpjVE9ieUlvUjE1YkNWUVhIcVVrR05xOXYzNkNZeUJNV0xpQ3ZtUUZUUU4yN3oxLWNrNGZ5dVZFd25zSUhTX0hXX0VBa0JsSTFWM19qb0NkdHdrbExSNVpSU2duWVJnMmJYMnR6V1A4WlhjN21TZEhhc3NrV3M4RFVSY29tZ2l6VU1XMWhuZVMtdDdFLUg0TWd4VXlvUlFjSTgxczZqTjFnWWpta0lObG5jQ1FaM19UdUlIWmdkaU5BOGtBV3pnektkR19VVzVaRXdqOGI5ZFdMQmdkRkc3TDJyM2Rncjl2aTFZZFpqSTJ3RWxJYV9zWG9FQ241RG5PNV9ERjVkd9IBjwJBVV95cUxPaDlHNUxyZlVGWjNseGJ4MTBPTXctcGV1NkttM2xhMXRjWTVWRC1XNFBXX1gxb1ZDZUxTcDZpdDdsbXpLNUxnbEJfLW9GY3RRV0FSSGFlTXFQcUxuWklDRGtZRmdleUJCZnR0Z1M0OWtFbEpmbl80Y0Z1eTJ1TlZLT01KZ1E5OGdDSWp1N3czRF8zZWk2eTktRnVtTXZZV196RTdfNkRra2ZTUV9ORXpxRmJJMEFpeHJ6cEpYRWpJNi1rRWZGcmhKc3ItS0o0eG5zRE1UV1pTUXB5QURGZGE4YlZVVWQ0ZHJzcGh2S0M1ZTUyUGE0elhaVnEtU0xpaG1hNW9KZ1kxU25hU0M0WnVF?oc=5",
+   "sec": "PSU Banks, Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "State-owned bank stocks are eyeing a potential big flow of foreign money due to a government plan.",
+   "ts": "2026-12-28T05:15:54.378790+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a large inflow of foreign money into state-owned banks can lift major stock indexes and improve investor confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f931fc8851a00d58",
-   "impact": 5,
-   "line": "Global oil prices dropped after Trump downplayed hostilities.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZU55aXZmQWl4R3hFREo4T3FiUE4yQWJCQ3ZGZEFSVmRqTlAtcFN0NmljQ0p0SUhoalhfeF83LUtyMDF3TlQ1WDNFSTlJd0RjUFRJdV9qS1hZVE5oV0pUSlNINHQxZUpjdWlwc0V4Q3JKa2R3MW55cEdzTF9QamoyYmVFMmUwUzc5Q1k1cWxpNFRNbEhfa09nTkpvWFdFVDBNSTh4ZURrVEZfVWM?oc=5",
-   "norm": "west of suez brent lsgo pull back as trump downplays hostilities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent, LSGO pull back as Trump downplays hostilities - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T18:13:34+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1da0c6d197848278",
-   "impact": 4,
-   "line": "Global crude oil prices dipped slightly despite ongoing tensions involving Iran tanker fires and chemical weapons claims.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkJkR2txa0ZTRkVnY0VVZHpPbFdmVlVQS0FUTVpmUVdra0xSbjJmUnlQSWpBY1dsa0gzSjdVSmJCMTJvaXJEb1pZT0hDQVpRNGNueHN4UmluUlowVGdpTW9Yc2NubV8xcVJIZzRUTUdZeE9kMGJDdmxYNVhtei12MjRYdVcxNDhRRG1HdHVzVXhYYVVZb1lLMThkNThyZF9VRWJzdExYVkVCdVpM?oc=5",
-   "norm": "brent crude slips as iran tanker fires and chemical weapons claims linger",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices generally impact energy sector valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Around Prague"
-   ],
-   "title": "Brent Crude Slips as Iran Tanker Fires and Chemical Weapons Claims Linger - Around Prague",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T18:07:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "aa978902c46bee53",
-   "impact": 3,
-   "line": "OPEC and OPEC+ are discussing supply security, future demand, and the global energy transition.",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MTnFqUHE2c0lHdjVyU1pOazR3RzFrakNzSXdPQUw4aTRlcExFMjNjemg2aEMtandkQ25pMkduUUlYZGZmaUxmTmJoSmM?oc=5",
-   "norm": "opec and opec navigate supply security 2027 demand outlook and energy transition",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "OPEC discussions on supply security and future demand impact oil producers and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "سانا"
-   ],
-   "title": "OPEC and OPEC+ navigate supply security, 2027 demand outlook, and energy transition - سانا",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T16:41:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6870,7 +6812,8 @@
     "AOL.com",
     "The Cumberland Times-News",
     "Richmond Register",
-    "The Washington Post"
+    "The Washington Post",
+    "GreenevilleSun.com"
    ],
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Seattle Times",
    "topic": "Federal Reserve minutes",
@@ -7146,7 +7089,8 @@
    "sectors": [],
    "sentiment": 0,
    "sources": [
-    "The Hill"
+    "The Hill",
+    "AOL.com"
    ],
    "title": "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
    "topic": "US Federal Reserve",
@@ -8828,7 +8772,8 @@
     "Newsweek",
     "UA.NEWS",
     "Oz Arab Media",
-    "International Business Times UK"
+    "International Business Times UK",
+    "Bol News"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10198,15 +10143,87 @@
    "ts": "2026-12-28T04:38:51+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ff0cf462f149f888",
+   "impact": 5,
+   "line": "India VIX rose 5.61% to reach 13.37 as the Sensex and Nifty indices fell.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUE5sajVpdU5XRjItNEtJMmtfR2dFM29YaFZ2anB6ZjAyR1ZmVmlvUlJjSnozS3hVTDU5SlhaaWJsTmFOd2dTUU4xa0UzV2F4V1dpUFFCazlFbE9xaU9seF9jZWlBVG82RExxWHJXbW5zekdpazkyaFV1WkU4bFAtQm9qMjJQQUZHRWc0QmhZLWlfUU1veXQyaExESzk4eUxVSUVGbWVJZ2N4SWotYzBDdzZPSU01cU5tSHZOdEVheThrQQ?oc=5",
+   "norm": "india vix rises 5 61 to 13 37 as sensex nifty fall",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "India VIX Rises 5.61% to 13.37 as Sensex, Nifty Fall - HDFC Sky",
+   "topic": "market volatility rise",
+   "ts": "2026-12-28T04:45:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "564acf07fcbbc7aa",
+   "impact": 6,
+   "line": "State-owned bank stocks are eyeing a potential big flow of foreign money due to a government plan.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONE9RbGpjVE9ieUlvUjE1YkNWUVhIcVVrR05xOXYzNkNZeUJNV0xpQ3ZtUUZUUU4yN3oxLWNrNGZ5dVZFd25zSUhTX0hXX0VBa0JsSTFWM19qb0NkdHdrbExSNVpSU2duWVJnMmJYMnR6V1A4WlhjN21TZEhhc3NrV3M4RFVSY29tZ2l6VU1XMWhuZVMtdDdFLUg0TWd4VXlvUlFjSTgxczZqTjFnWWpta0lObG5jQ1FaM19UdUlIWmdkaU5BOGtBV3pnektkR19VVzVaRXdqOGI5ZFdMQmdkRkc3TDJyM2Rncjl2aTFZZFpqSTJ3RWxJYV9zWG9FQ241RG5PNV9ERjVkd9IBjwJBVV95cUxPaDlHNUxyZlVGWjNseGJ4MTBPTXctcGV1NkttM2xhMXRjWTVWRC1XNFBXX1gxb1ZDZUxTcDZpdDdsbXpLNUxnbEJfLW9GY3RRV0FSSGFlTXFQcUxuWklDRGtZRmdleUJCZnR0Z1M0OWtFbEpmbl80Y0Z1eTJ1TlZLT01KZ1E5OGdDSWp1N3czRF8zZWk2eTktRnVtTXZZV196RTdfNkRra2ZTUV9ORXpxRmJJMEFpeHJ6cEpYRWpJNi1rRWZGcmhKc3ItS0o0eG5zRE1UV1pTUXB5QURGZGE4YlZVVWQ0ZHJzcGh2S0M1ZTUyUGE0elhaVnEtU0xpaG1hNW9KZ1kxU25hU0M0WnVF?oc=5",
+   "norm": "sbi and other psu bank stocks eye a big fii money trigger can the government s 49 plan fuel a fresh rall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Potential foreign investment trigger from the government's 49% plan.",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Positive sentiment spilling over to the wider banking sector.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "SBI and other PSU bank stocks eye a big FII money trigger. Can the government's 49% plan fuel a fresh rall - The Economic Times",
+   "topic": "PSU bank stocks",
+   "ts": "2026-12-28T04:57:21+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "b2aea40a7ab69619",
+   "impact": 3,
+   "line": "Russia stated it will not agree to a permanent ceasefire with Ukraine.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnNiVmRZSDk3ZFJ6ZVQ1dkZ3Vy1CS2xiYnRSaVh1M1dJa3RGN0UyelluYmdMR1BuRWlQS2JzME1xSGxyMUFzcWIyU2lNcFdiU3dvWk5LWElBNnlUVU55aHMyVlhSeVZOa0NlMmlyQVUtU2VqODlTVjBsTktiVFp0M2gtT25rdlVDTnZLMjNhanJRNTNDbXpOM0tsNA?oc=5",
+   "norm": "russia will not agree to permanent ceasefire with ukraine lavrov says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Ongoing geopolitical tensions can cause fluctuations in global oil and energy prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Russia will not agree to permanent ceasefire with Ukraine, Lavrov says - Goa Chronicle",
+   "topic": "Russia Ukraine conflict",
+   "ts": "2026-12-28T05:12:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Trade and geopolitics": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T02:31:12.179755+00:00",
@@ -11252,24 +11269,6 @@
   }
  ],
  "seen": [
-  "c666f1ba8098bb5f",
-  "2e2449c7949aba33",
-  "d2c87f09177ff265",
-  "300613ea1c6e65ff",
-  "7ded04eb79cf7811",
-  "3903dc456645114a",
-  "b3e286e6814e04fc",
-  "1fb67346363a19cb",
-  "a8fa48b5aaafcc2d",
-  "19ba7d2c58b286e2",
-  "e40bf6f650e7a759",
-  "b0a4a92e0af16c88",
-  "ecc49cd913f92372",
-  "9c6688b07ed63031",
-  "17bf461c1a21dd57",
-  "579268692a1cd059",
-  "986294d9f54227b8",
-  "63749121f6c5b4bb",
   "a289c62db323d68a",
   "b38e5e75393d766f",
   "f05013e342cf656b",
@@ -15251,6 +15250,24 @@
   "263e78594074056a",
   "bb30b95bd96985d8",
   "4655a8a1f1802d28",
-  "34ce36223524da6d"
+  "34ce36223524da6d",
+  "e9c60e0893679155",
+  "e8c9316de228f3a3",
+  "8ad55ad3ea2ff4d1",
+  "4d4783d429d5a2ba",
+  "b844135a8858da22",
+  "737d4fc21b044ec1",
+  "0dd0306cb28df68c",
+  "c3fdd3a7ab4ca207",
+  "c5689458347caf5c",
+  "72a1a8e19c5ca89b",
+  "08ab2b75af34d191",
+  "5cbebf14c6f1df12",
+  "5c8e6f675fdda3bf",
+  "ff0cf462f149f888",
+  "702499bb9c53b093",
+  "08799da03333322c",
+  "564acf07fcbbc7aa",
+  "b2aea40a7ab69619"
  ]
 }
