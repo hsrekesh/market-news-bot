@@ -79,35 +79,19 @@
    "ts": "2026-12-28T10:15:55.115185+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks on the central bank can create uncertainty in global money flows, which sometimes affects foreign investments in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZmZCbWRrRGR6dDQ1X2Fadm1ZVUxUSEw2aTNIdXRVZERIYTY3UjltdGRVMXFMZjNxNEt2RUJpQ19RNE1hU0hKRWp2dmx2WWhkM0RVVWFSRmkyUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TOKENPOST)",
+   "title": "Experts expect global crude oil prices to stay between $80 and $90 in 2027 due to supply risks in Hormuz.",
+   "ts": "2026-12-28T10:31:15.567306+00:00",
+   "verdict": "negative",
+   "why": "Markets care because oil prices directly influence inflation and trade deficits, especially for countries dependent on imported energy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "07e8ac4a217a4132",
-   "impact": 5,
-   "line": "Indian stock markets fell into the red due to worries about US Federal Reserve interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWtvazlZLVV6SVAybmh5bUFiellCa0JXUlVTQzVHeUFDZGo5T1NncTBQUGltcHZFaTIxSEZKUHZxa0JGWmRCdC0tTzRmbUFyQ3JOR25SZVVFYnlWVDAxM2VwQ2JEY2lJZk5EMlgtTUM3TmpIR0QtdU1ucHZ2Nm9RbjhTaFB4ZVliYzZiZEJFYWN5c0FibXRyZlJhbV9ua1M2UUtxWlZXNDBOSlNTbHJiWtIBswFBVV95cUxNSy02OU9yQUlzVUR4U211RFRMVHU0c0dQLTQ1SDVRcFBKaVB4QktZcVVueG42Q3h6cDBrbzB1T3UtU0lWX01kajNhZ1poazkyS2V3Q3phSjBvWlVWOU9PVkdJQU1JTkRYci1tX1ZleEZaUjdQUXc2OW5Cd2tpR2xmWGF5QnhiUDR6SDJZMzNQRnFvRVVudkJrNzB5eHE2YnRpQ2RPUWRXTHFJb3dXd1lDb3l4Yw?oc=5",
-   "norm": "stock markets today sensex nifty in red amid us fed rate hike fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global macroeconomic concerns and US rate fears impact sentiment.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Rediff.com"
-   ],
-   "title": "Stock Markets Today: Sensex, Nifty in Red Amid US Fed Rate Hike Fears - Rediff.com",
-   "topic": "US Fed rate hike",
-   "ts": "2026-12-24T04:59:52+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10142,6 +10126,32 @@
    "ts": "2026-12-28T10:12:22+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ccaae64e594fdcdb",
+   "impact": 5,
+   "line": "Experts expect global crude oil prices to stay between $80 and $90 in 2027 due to supply risks in Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZmZCbWRrRGR6dDQ1X2Fadm1ZVUxUSEw2aTNIdXRVZERIYTY3UjltdGRVMXFMZjNxNEt2RUJpQ19RNE1hU0hKRWp2dmx2WWhkM0RVVWFSRmkyUQ?oc=5",
+   "norm": "hormuz supply risks keep 2027 brent outlook at 80 to 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil price expectations benefit energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TOKENPOST"
+   ],
+   "title": "Hormuz Supply Risks Keep 2027 Brent Outlook at $80 to $90 - TOKENPOST",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T10:20:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10149,7 +10159,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T08:49:56.425467+00:00",
- "last_risk_check": "2026-12-28T09:16:05.452908+00:00",
+ "last_risk_check": "2026-12-28T10:31:15.567306+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10158,6 +10168,7 @@
   "1d4fb4ccd613357e": 1,
   "2822b42f35d59e2e": 1,
   "2a05ee6d01bc60db": 1,
+  "36d53a6d58c9165a": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10190,10 +10201,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-14T10:45:42.162984+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-14T10:45:42.162984+00:00"
@@ -11189,18 +11196,13 @@
   {
    "score": 49,
    "ts": "2026-12-28T09:16:05.452908+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-28T10:31:15.567306+00:00"
   }
  ],
  "seen": [
-  "625e2667debfd52f",
-  "8cebd2117f168ee1",
-  "b08b453dcad0bc2b",
-  "7381f11b572b3a76",
-  "1b9667122dbb3991",
-  "24394cfddf8c265e",
-  "5070c7da415a55c6",
-  "6f6d9ec0bd83aeb3",
-  "5708d09d88120ec9",
   "7bdf5257d6d360a8",
   "739c7f5f71e7b562",
   "ca3929dc7e5e6c9f",
@@ -15191,6 +15193,15 @@
   "1462d463f895070a",
   "f026b45658ec839d",
   "57d13439f579a88f",
-  "6eeae477b47d4252"
+  "6eeae477b47d4252",
+  "54df1403b9352656",
+  "265b2e505b4803f7",
+  "de835f29ef40279b",
+  "7a8b0cce040b76af",
+  "976a026ee2dab031",
+  "cb0c34536424c462",
+  "b5d3f123670144d2",
+  "f518e091fac6b9db",
+  "ccaae64e594fdcdb"
  ]
 }
