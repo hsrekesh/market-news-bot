@@ -59,23 +59,23 @@
   }
  },
  "watchlist": [
-  "TECHM.NS",
   "BHARTIARTL.NS",
-  "WIPRO.NS",
-  "BEL.NS",
   "INFY.NS",
   "MARUTI.NS",
   "INDUSINDBK.NS",
-  "ASIANPAINT.NS",
-  "NTPC.NS",
   "ULTRACEMCO.NS",
   "ADANIENT.NS",
-  "ITC.NS",
   "TCS.NS",
-  "HINDUNILVR.NS",
-  "TATACONSUM.NS"
+  "WIPRO.NS",
+  "TECHM.NS",
+  "TATASTEEL.NS",
+  "RELIANCE.NS",
+  "M&M.NS",
+  "BEL.NS",
+  "BAJFINANCE.NS",
+  "AXISBANK.NS"
  ],
- "last_morning": "2026-12-25",
+ "last_morning": "2026-12-28",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1489,15 +1489,15 @@
    }
   },
   "BHARTIARTL.NS": {
-   "ts": 1797823056.7914584,
+   "ts": 1798427934.7890477,
    "data": {
     "metrics": {
      "pe": {
-      "value": 11.2,
+      "value": 11.27,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 11.2,
+      "value": 11.27,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -1521,7 +1521,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.18,
+      "value": 1.21,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -1531,10 +1531,20 @@
     },
     "companyName": "Bharti Airtel",
     "industry": "Communications Services",
-    "percentChange": "-1.59",
+    "percentChange": "-2.44",
     "yearHigh": "2172.95",
     "yearLow": "1726.05",
     "news": [
+     {
+      "title": "Bharti Airtel launches virtual IPTV service: Watch live TV, access OTT apps without set-top box; check plans and prices",
+      "link": "/industry/media/bharti-airtel-launches-virtual-iptv-service-watch-live-tv-access-ott-apps-without-set-top-box-check-plans-and-prices-11797935840110.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Jio, Airtel and Vi eye 20% tariff hikes: Will unlimited 5G come to an end in 2027? What users should know",
+      "link": "/industry/telecom/jio-airtel-and-vi-eye-20-tariff-hikes-will-unlimited-5g-come-to-an-end-in-2027-what-users-should-know-11797703138146.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "HDFC Bank, Airtel, Eternal, Groww, Adani Energy and more: Jefferies reveals top 10 stock picks for 2027; check full list",
       "link": "/market/stock-market-news/hdfc-bank-airtel-eternal-groww-adani-energy-and-more-jefferies-reveals-top-10-stock-picks-for-2027-check-full-list-11797486230319.html",
@@ -1563,16 +1573,6 @@
      {
       "title": "Telcos push back against Trai’s AI rule plan, seek non-binding norms",
       "link": "/news/traiaiguidelinesjioairtelvodafoneideacoaipushbackmeityframework-11796891112599.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Telcos eye gains as WhatsApp to get tied to SIMs to curb cyber fraud",
-      "link": "/news/telcos-whatsapp-sims-cyber-fraud-airtel-jio-vi-11796368201913.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "The Indian stock market is suddenly hot again. Money could keep pouring in.",
-      "link": "/market/the-indian-stock-market-is-suddenly-hot-again-money-could-keep-pouring-in-11796346284148.html",
       "source": "IndianAPI"
      }
     ],
@@ -1673,7 +1673,7 @@
    }
   },
   "INDUSINDBK.NS": {
-   "ts": 1797823097.0531206,
+   "ts": 1798428081.6499026,
    "data": {
     "metrics": {
      "pe": {
@@ -1711,10 +1711,20 @@
     },
     "companyName": "Indusind Bank",
     "industry": "Regional Banks",
-    "percentChange": "3.56",
+    "percentChange": "2.23",
     "yearHigh": "1077.80",
     "yearLow": "750.45",
     "news": [
+     {
+      "title": "Senior citizen FD rates: Which banks offer up to 8.75%? Compare five-year returns at Suryoday, SBI, HDFC and others",
+      "link": "/money/personal-finance/senior-citizen-fd-rates-which-banks-offer-up-to-8-75-compare-five-year-returns-at-suryoday-sbi-hdfc-and-others-11798034495563.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-patanjali-foods-nse-kotak-mahindra-shares-in-focus-on-monday-dec-21-full-list-here-11797817022807.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
       "link": "/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
@@ -1743,16 +1753,6 @@
      {
       "title": "Stocks to buy today for up to 27%: Jefferies picks IndusInd Bank, Siemens Energy, Manipal Hospital | Check targets",
       "link": "/market/stock-market-news/stocks-to-buy-today-for-up-to-27-jefferies-picks-indusind-bank-siemens-energy-manipal-hospital-check-targets-11797403714090.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details",
-      "link": "/market/stock-market-news/rbi-mpc-meeting-50-bps-decision-sparks-market-rally-heres-how-banking-financial-and-home-loan-stocks-reacted-details-11796361821562.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Which Loan Apps Offer Personal Loans Without a Processing Fee?",
-      "link": "/focus/which-loan-apps-offer-personal-loans-without-a-processing-fee-11796042215723.html",
       "source": "IndianAPI"
      }
     ],
@@ -2345,12 +2345,104 @@
     "promoter_pct_latest": 51.14,
     "promoter_pct_change": 0.0
    }
+  },
+  "MARUTI.NS": {
+   "ts": 1798427957.4057496,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 8.23,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 8.23,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 12.89,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 8.01,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.0,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 21.1,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -8.99,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 1.04,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.07,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Maruti Suzuki India",
+    "industry": "Auto & Truck Manufacturers",
+    "percentChange": "-1.59",
+    "yearHigh": "17371.60",
+    "yearLow": "10984.30",
+    "news": [
+     {
+      "title": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
+      "link": "/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Jio Financial, Vedanta Aluminium, BSE shares in focus on Wednesday, Dec 23 | Full list here",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-jio-financial-vedanta-aluminium-bse-shares-in-focus-on-wednesday-dec-23-full-list-here-11797989733769.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Maruti Suzuki’s 2027 launch plans: New Y43 SUV, electric MPV, Fronx hybrid, Grand Vitara facelift and more",
+      "link": "/auto-news/maruti-suzuki-s-2027-launch-plans-new-y43-suv-electric-mpv-fronx-hybrid-grand-vitara-facelift-and-more-11797862254280.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India's auto boom goes ka-ching for Japan's Honda, Toyota and Suzuki",
+      "link": "/companies/news/japanese-automakers-india-dividends-honda-toyota-maruti-suzuki-11797477598357.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thursday, Dec 17 | Full list here",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Centre cites global norms for small car relief, clean fuel push for hybrid incentives",
+      "link": "/auto-news/cafe-3-small-car-emission-norms-india-11797390842900.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Maruti Suzuki cars to get costlier: Fifth price hike in 8 months, select models to cost up to  <span class='webrupee'>₹</span>30,000 more from Jan 2027",
+      "link": "/companies/maruti-suzuki-cars-to-get-costlier-fifth-price-hike-in-8-months-select-models-to-cost-up-to-30-000-more-from-jan-2027-11797341421550.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 58.72,
+    "promoter_pct_change": 0.44
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 31,
-  "today": "2026-12-25",
+  "used": 34,
+  "today": "2026-12-28",
   "today_used": 3
  },
  "plans": [
@@ -3131,6 +3223,66 @@
    "tech": 15,
    "sent": null,
    "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BHARTIARTL.NS",
+   "name": "Bharti Airtel",
+   "date": "2026-12-24",
+   "close": 1940.0,
+   "overall": 38,
+   "tech": 30,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INFY.NS",
+   "name": "Infosys",
+   "date": "2026-12-24",
+   "close": 1083.5,
+   "overall": 49,
+   "tech": 15,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "MARUTI.NS",
+   "name": "Maruti Suzuki",
+   "date": "2026-12-24",
+   "close": 13231.0,
+   "overall": 51,
+   "tech": 52,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INDUSINDBK.NS",
+   "name": "IndusInd Bank",
+   "date": "2026-12-24",
+   "close": 1015.2000122070312,
+   "overall": 79,
+   "tech": 92,
+   "sent": null,
+   "fund": 60,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement",
+   "date": "2026-12-24",
+   "close": 11797.0,
+   "overall": 46,
+   "tech": 44,
+   "sent": null,
+   "fund": 50,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
