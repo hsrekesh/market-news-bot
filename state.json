@@ -39,35 +39,19 @@
    "ts": "2026-12-28T13:01:34.847276+00:00",
    "verdict": "mixed",
    "why": "Markets worry when political leaders try to control central banks because it creates uncertainty for global money flows. This can indirectly cause the Indian rupee to weaken or lead to stock market swings."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQekJzamRWS1FSSGFnMnAzdzBQNTdMUkVJa09CaV9WTVN2Ul9kbEgzOGN1NTZiMGxtekpKRVlfYlpwbWplLVFiT3M5WDA4WHNObWxkY2IwS3diNlZpVEEyVzVlN1FPRUxZNmRSemVUV05ZbUxpNzhWeXZRRGEwZzJtalUyTGFrdjdwUEZTQXhHcGRVNEtTTTZXdTlKdnFodjBBLUFZQ3JhczJUdzZfRDZLVdIBtwFBVV95cUxNRUZxSXhzV0hhZ2tCYzNUeHFyYmtaUmtCSFhRWWIwMWRXZWd5dFFOdlg3T256dzdmSERRUWpRN1prNnk5TDhWNFZ2OUJlRUtIZ1ZwcWhFalhIMXRxb3IwWFlsREVLRkJMdk5ocjhFNlpXYm5SUlg2QmJqODlLdHVUSW8tS0RoajZaVHJPTHRyR05Ca2RIUlNWR1lWUUZXbjRLLU9EczRlTTJlUXlJc1gxNXZteGF0bWs?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "The Indian rupee fell to a one-month low against the US dollar due to heavy dollar demand and foreign money leaving the country.",
+   "ts": "2026-12-28T13:15:52.545831+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee can increase imported inflation and make it costlier for companies and the government to buy goods from abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3d75d8194750d924",
-   "impact": 3,
-   "line": "United States crude oil stockpiles increased by 0.2 percent in the week ending December 18.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0V0WkdzdTM1UVdmcC04eFlvSFFoelF4T2RHVFM1UkFaS1ZndlhEQ0FLdVFCVjVjY3ZCMklJOUthLVJkeEJna0V6WUtlamREWlVINHN0M2hWUjJsSGpQNVcxdV8zeG9oai1YT0tDMm1fUHhkampNNHRZS1lMWnMwQVlvbVZMbUNBWVlURU5pX2JMNm9ZN1JWdTRn?oc=5",
-   "norm": "us crude oil inventories up 0 2 in week ending dec 18",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil inventory levels directly influence energy markets and oil refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "US crude oil inventories up 0.2% in week ending Dec. 18 - Anadolu Ajansı",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T07:35:49+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10100,6 +10084,32 @@
    "ts": "2026-12-28T12:52:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "5964f78a3059ca1d",
+   "impact": 5,
+   "line": "The Indian rupee fell to a one-month low against the US dollar due to heavy dollar demand and foreign money leaving the country.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQekJzamRWS1FSSGFnMnAzdzBQNTdMUkVJa09CaV9WTVN2Ul9kbEgzOGN1NTZiMGxtekpKRVlfYlpwbWplLVFiT3M5WDA4WHNObWxkY2IwS3diNlZpVEEyVzVlN1FPRUxZNmRSemVUV05ZbUxpNzhWeXZRRGEwZzJtalUyTGFrdjdwUEZTQXhHcGRVNEtTTTZXdTlKdnFodjBBLUFZQ3JhczJUdzZfRDZLVdIBtwFBVV95cUxNRUZxSXhzV0hhZ2tCYzNUeHFyYmtaUmtCSFhRWWIwMWRXZWd5dFFOdlg3T256dzdmSERRUWpRN1prNnk5TDhWNFZ2OUJlRUtIZ1ZwcWhFalhIMXRxb3IwWFlsREVLRkJMdk5ocjhFNlpXYm5SUlg2QmJqODlLdHVUSW8tS0RoajZaVHJPTHRyR05Ca2RIUlNWR1lWUUZXbjRLLU9EczRlTTJlUXlJc1gxNXZteGF0bWs?oc=5",
+   "norm": "rupee hits one month low on dollar demand fpi outflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "A weaker rupee makes imported crude oil more expensive for the country.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "Rupee hits one-month low on dollar demand, FPI outflows - The Financial Express",
+   "topic": "Rupee value drop",
+   "ts": "2026-12-28T13:07:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10112,6 +10122,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "07b5ca3a8f211dd4": 1,
+  "111a69bc246e7b80": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
@@ -10132,8 +10143,8 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
+  "7d5025b252b7f1bd": 1,
   "8770d6c3026de17f": 1,
-  "8d43c05d11b1e183": 2,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11151,35 +11162,6 @@
   }
  ],
  "seen": [
-  "a0b5cc9699b44630",
-  "9aa567516adaa554",
-  "26c82f1f3ac0c319",
-  "b04a7f02002f0a71",
-  "f2e67a1bc3ff9963",
-  "3a14c990816aa7e2",
-  "3645f9155d8294ef",
-  "8fd4180243b6ade7",
-  "3ad4e84b94dcc486",
-  "27efe66c2e93e5c9",
-  "a34945988b925b02",
-  "b7f401012b0adca2",
-  "549a485e67f71ecf",
-  "6f653fa3c657c90f",
-  "6618b3e08162cfd8",
-  "3f3f9d8ac6dda99d",
-  "d637771e9570bf3a",
-  "09acc56934c41300",
-  "9cee21db7e17fca7",
-  "d8c731bfd538df92",
-  "3aa6840ff4aa3594",
-  "6046a9962a7ca38a",
-  "d04183f908871bdf",
-  "29367b66243e74b1",
-  "a58e0abe8fe0ca2e",
-  "2884756897719c46",
-  "692630b2ef4dd4e8",
-  "bc94a0eb2a882423",
-  "3309aa6ec4a38595",
   "742e22bb5ae30ca3",
   "c2aee566cce900ae",
   "2e66f8ef7c02d2e8",
@@ -15150,6 +15132,35 @@
   "86f739b3d1a61b4f",
   "457ff22f10a7ef9e",
   "47a8fd8bf18b0dd7",
-  "4d3a402f4b1f5536"
+  "4d3a402f4b1f5536",
+  "b27b5d24843b62b1",
+  "0376cfe73593136a",
+  "382fe0c9b8a9cb91",
+  "040918a6cd9956f3",
+  "a187df9b8b547da4",
+  "d2682e21ba1c02cf",
+  "470a7e8a13bab889",
+  "58de8fcc951dca5d",
+  "95e9fb27d8560d88",
+  "ec0e14984d0fb884",
+  "39ea028241ad4ce5",
+  "bf2bd7d29543e4e9",
+  "38e6faf3c2f48328",
+  "738a5235fb6b59e2",
+  "c790eded608b6cb3",
+  "dbcba6bdfea723d9",
+  "e94d54ae8d607ff3",
+  "1d46937667de2dd9",
+  "9beb9370fefed48d",
+  "c6f5369df341cbb0",
+  "7619ef409e7766af",
+  "28ec9d8453f5bde3",
+  "8ed3434235825957",
+  "ec49cc8a0fce2672",
+  "877389614acc7158",
+  "df99964a99f1fc10",
+  "5964f78a3059ca1d",
+  "8d43c05d11b1e183",
+  "30debf51379255f9"
  ]
 }
