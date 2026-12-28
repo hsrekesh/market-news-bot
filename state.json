@@ -29,35 +29,19 @@
    "ts": "2026-12-28T12:45:52.958544+00:00",
    "verdict": "mixed",
    "why": "Markets care because political tension involving a major central bank creates uncertainty for global investments and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PODdZN2VlOGMxdWhlcndaZ1dqZmREQlRiQ2F3NmRYRWNCazctT0NNQU1rdlg3RkF3azFrQ3RoVlhoQ2F2bkFFZjBzUVpMVmlwR1hfUWx0bVp1NHhxYmc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (cwibc.co.id)",
+   "title": "Donald Trump criticized the US central bank and demanded lower interest rates.",
+   "ts": "2026-12-28T13:01:34.847276+00:00",
+   "verdict": "mixed",
+   "why": "Markets worry when political leaders try to control central banks because it creates uncertainty for global money flows. This can indirectly cause the Indian rupee to weaken or lead to stock market swings."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "07b23df84f1ff67e",
-   "impact": 6,
-   "line": "Indian stock markets fell due to worries about US interest rate hikes and inflation.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5",
-   "norm": "markets decline on us fed rate hike fears inflation concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global market sell-offs typically weigh on financial stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns - Rediff MoneyWiz",
-   "topic": "US Fed rate hikes",
-   "ts": "2026-12-24T04:33:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8831,7 +8815,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "The Tribune"
+    "The Tribune",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Budget, Q3 earnings to set market direction in 2027 as Nifty heads for near-flat 2026 close: Axis Directs Hemang Gor - The Tribune",
    "topic": "Market direction 2027",
@@ -10095,6 +10080,26 @@
    "ts": "2026-12-28T12:38:42+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "457ff22f10a7ef9e",
+   "impact": 5,
+   "line": "Donald Trump criticized the US central bank and demanded lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PODdZN2VlOGMxdWhlcndaZ1dqZmREQlRiQ2F3NmRYRWNCazctT0NNQU1rdlg3RkF3azFrQ3RoVlhoQ2F2bkFFZjBzUVpMVmlwR1hfUWx0bVp1NHhxYmc?oc=5",
+   "norm": "trump calls federal reserve us enemy and demands rate cuts",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "cwibc.co.id"
+   ],
+   "title": "Trump Calls Federal Reserve US Enemy and Demands Rate Cuts - cwibc.co.id",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-28T12:52:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10102,7 +10107,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T12:01:26.900857+00:00",
- "last_risk_check": "2026-12-28T11:45:54.845006+00:00",
+ "last_risk_check": "2026-12-28T13:01:34.847276+00:00",
  "last_wrap": "2026-12-28",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10128,7 +10133,7 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "8770d6c3026de17f": 1,
-  "8d43c05d11b1e183": 1,
+  "8d43c05d11b1e183": 2,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10144,10 +10149,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-14T13:01:19.293316+00:00"
-  },
   {
    "score": 46,
    "ts": "2026-12-14T14:01:20.506453+00:00"
@@ -11143,34 +11144,13 @@
   {
    "score": 45,
    "ts": "2026-12-28T11:45:54.845006+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-28T13:01:34.847276+00:00"
   }
  ],
  "seen": [
-  "8b0fb2b822bae9c8",
-  "db8ad26f9efef2e8",
-  "cfebba79f26a1dbb",
-  "0ed49e76102fe8dd",
-  "a0913fcaa50513d0",
-  "6ae4c9427dabe48d",
-  "69e2916179c98e92",
-  "af9fb0372ec9234a",
-  "a14dafd4defc1470",
-  "92bbe75b8eb9ca4e",
-  "1bb21cc4d7cb4e93",
-  "d070774ca26a1d02",
-  "394ec49679705fe1",
-  "6406d7c37f1f208a",
-  "d40b6b79af4f926a",
-  "647182bf68da4337",
-  "ca16d234c504685f",
-  "77662e5711f7db24",
-  "c219ed4f76683cdf",
-  "dbcba6bdfea723d9",
-  "da4973863dee1e67",
-  "90ca05e5df6b9d0b",
-  "8916716afbf55f46",
-  "86d645116a7ed7a6",
-  "a2cebbc3781d3652",
   "a0b5cc9699b44630",
   "9aa567516adaa554",
   "26c82f1f3ac0c319",
@@ -15145,6 +15125,31 @@
   "f1e94e04418abe88",
   "4abd08134407f93e",
   "c1a539e51d4411c0",
-  "b075ae89228a8ab2"
+  "b075ae89228a8ab2",
+  "129009f435c236cc",
+  "aeec828f262bd764",
+  "61fd03ccb47afb6d",
+  "6d9e098ce5202f1c",
+  "6aaa5be223c623a4",
+  "b2d56efd4e1a7712",
+  "47c01fb419f6b7e4",
+  "be5dc72b380876ed",
+  "4665669ce960b958",
+  "052b84303517718a",
+  "fbae2517397d3c2b",
+  "f9ed7885de407f61",
+  "ca5a3b931b45c473",
+  "95ab37588997385f",
+  "0bf2d68c7e74eb7d",
+  "1bd33424dedb28ad",
+  "2387f0a0e8a28562",
+  "3df0e0f42a0a29af",
+  "f7276119863440c3",
+  "016cdbb3df50ff32",
+  "759a76444fdbada1",
+  "86f739b3d1a61b4f",
+  "457ff22f10a7ef9e",
+  "47a8fd8bf18b0dd7",
+  "4d3a402f4b1f5536"
  ]
 }
