@@ -219,81 +219,29 @@
    "ts": "2026-12-28T08:31:16.393186+00:00",
    "verdict": "mixed",
    "why": "Oil prices near $90 heavily influence import bills and domestic inflation for energy-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG9iY1NuejNidnFIS0tPb3hjRGFCZUVXTlJZVV9NZjc0ZGt2QkN3MHNfYW1kZndoQmJVUTEtSzlMX08tREF0aUU4aWVmT2dfWUF3TmZLZmhNYnFUemVyUGtuLUFLNTNObUNhell4dWtYZlBBaXh3aXNnaVB0X1A4aFI1UDJ5RW1W?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "Global oil prices eased slightly as traders considered possible talks between the U.S. and Iran.",
+   "ts": "2026-12-28T08:45:54.511804+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil prices because crude is a major import for countries like India, directly affecting inflation and trade costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVhCX0JScGFTWmdHRHZuYXB6bFJ6WVh3UWxVT1JrUEZVOXJOV01uS0xlREpWd1lIOVdoM1pTR2hITXBBQlNjaUJ5RHBya0NBY3dndlRUN1FHVDJzRG93SW5FRFJsemQ5NmM3SnVMdWd3LXlHaHVxVHdFMVdVaW41U00wZWpjd2RKNlV1Umo5Q21ZUnlnVnJFR2FiNEg4MGVSanVXSHAyaHBuNmRGZ0NjY0pCc3hPeURqc1JvaTg5dFpMeFRzNXpkMlNCWnAwZVNRWUNfOEJZdklOVkREWi02RWhDLXZvZ2V6eFhlbERpU0hlVzZFZmFsMEQtVUthcUtmVml6bW9WbjdBUdIBjwJBVV95cUxNX2pIdlBoSEN1Q09kWXNNS0twdko5TTZ2X1RvUzl3M1pRT0FBTDBoWHVDMXA3OVptVmZ6c3dxay1tbVBsTzdZaGlWeHBpWmIzUG82QU1aVXJhczlua0tlNF9UNVY1QzlpekctU25EMVVHVHVYdEVYem1yTTJFSUFpOWt3RnVPLURWd3ZBekRmd1dWWXlEZkQybmhKbVNvQkRXbldNc0RTMElrOVVfejdWaXNicDdpY01kcVhNWXM0d3ZoZ0cwU3Vyb3ZLVGRLNHBRWGVQYkZFWUFzZHc3ODFwRDRiYzlXRHJCcGxpNEpmaEdWLTJoa3BLeEU4dWhMWkViRHBkUFRwdVQ0dDkxaklv?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "Axis Mutual Fund shares its outlook for the Indian stock market in 2027 based on crude oil prices.",
+   "ts": "2026-12-28T08:45:54.511804+00:00",
+   "verdict": "positive",
+   "why": "Investors look at fund house outlooks to understand where professional money managers expect growth in the future."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "03b443571ceb5b47",
-   "impact": 3,
-   "line": "Houthis claim attacks on two Saudi oil refineries, but global crude prices remain steady.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcnQ3NXExaG54VUR1cFhvbV9iYW9ncHBiRXN4T2kxOVdhZFhDbDhmQlRKODdzeFZqRjdvbUpSMUJvMG4wWmtlMEZKWTYzM2I4ZGhxUUhBWnhFbkRTbE1mZjdrR3ZYV1VEbFBDYTRodVFveVVUWmRNODVoTHZIMDFYbUZMTjBEYXNROGgweGpFb2MyaFZrOW1pek1tbUhyS18zY0dtal9QZmg2ZkUy?oc=5",
-   "norm": "houthis claim hits on two saudi oil refineries but brent barely moves",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices remained steady despite reported attacks on refineries.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Houthis claim hits on two Saudi oil refineries, but Brent barely moves - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T02:49:43+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "3f730d59c5378dda",
-   "impact": 3,
-   "line": "A temporary Russia-Ukraine Christmas ceasefire has taken effect until December 26.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbDFCWWF6S09GMVRHUElOcUFxYl9oM1ZQdXdRYU1McndRRnZhMUpRcDNlUW0yMkdRZmM0c05iWHVKSGZNcmNVYlFvRVdkYzZqMEFJLU04RW1OOWNuTFUwdVpPbU83UWVwR1ZlSGdfN2pHLWJ1YzYtTHNvRzg0OVcwMFZIUWFkb2dwZEdLblpxSXhxRWIySmhhT2ZMcU03cEFzN01oVEN4dFM1WVNFaThsOXJYVUtPb21qSUpRNnh1ak9FbkdpNWpmbW5VV0ljMlk4YUNCQmxnVUJILXRpMEHSAeIBQVVfeXFMTmx2cjFTbGduY01TRmhJakhTdE1IcHZ3OGtmSDlqbk81QWxtcjVnMDlZVlZqM1RQNVpMRUN5Y2RUdElLZ3BJRGkxU1doZ0xVNnhZUHVlM0ZZNkVEVk43UUJQUktfdi01NlA5ZXNOM2JteWNXSEpKemc1NTAzYWhnMmRYZktkaVZCNUdmeTJjWjhmOWVUcE9rMkpiQW1rTDJ2eS1DLW82bjdfRzF3WnBEcjVzVExJNHBoX0dOQ1M5MU8zODRlLW0wSFRYYkgycmhwRXUwNXR0U2RuX2wwb1FkYXF1dw?oc=5",
-   "norm": "russia ukraine christmas ceasefire takes effect till december 26 trump hails it as longest holiday pause",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical pauses can sometimes influence crude oil sentiment, though this is temporary.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "Russia-Ukraine Christmas ceasefire takes effect till December 26; Trump hails it as longest holiday pause - The Tribune",
-   "topic": "Russia Ukraine ceasefire",
-   "ts": "2026-12-24T00:22:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a1a1321eed99f93e",
-   "impact": 5,
-   "line": "Donald Trump stated that the US Federal Reserve, due to rate hikes, is a bigger problem than China.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzRQX2NzV1JCUkpSbk5ocFFNS1FQMllGd1hSWFIxTmx5eXZkSEdSM0dNRFBCbXRFY3pwdVZoam5XakFpZUV1cWxWazY5TTJIMDNQR1RIeFlqcUc3OHBvM2hkTzhDTVNSUzdIb1g3VG8yQW9VMUNTQlVTWndRYUhsY1hYMm5FbUNMMm4xMlVZOHg2N0J1aUJheU5mOUJJZXJpMV9GaU9fRll6V3dBTlQwWUdEZFZ4TFQ5dlJqVU42SGw3SE0ySl9Odll6b3bSAdIBQVVfeXFMUEFkNVJhQUhGSkF5dU0zd3R3NFk1SE9rM19TbjlGcWE4aGRKMHdmOTBLQXcxS0tRbC1memxWVTRqLTBiSWgtSWNneVJQYU9vNVZxeENNOVAxNzI5QnhjRUhjc25XZ3lvOWlJRV9NRTVKNFA5TlJPSE0yYWpkUEhOXzhVZm9sREkwaHpqSWpldG0xUWpHUms4Vk9sLWVaT3lwRXoxUFlYanFRbWtVNkdrS1JBcHRXOTJxX1NGajc1dTBwdS1IVmI2ckE1SWNoT3ZPa0h3?oc=5",
-   "norm": "biggest problem isn t china it s the fed says trump over rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes - Business Standard",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-24T02:03:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -9578,7 +9526,9 @@
     "Investify",
     "The Lufkin Daily News",
     "アラブニュース",
-    "101 WIXX"
+    "101 WIXX",
+    "PrimeXBT",
+    "Ammon News"
    ],
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
    "topic": "Crude oil supply",
@@ -10298,6 +10248,84 @@
    "title": "Brent Eases Near $90 as U.S.-Iran Talks Hopes Offset Fresh Tanker Attacks - Garowe Online",
    "topic": "Crude oil supply",
    "ts": "2026-12-28T08:18:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d74752adf8f332fd",
+   "impact": 5,
+   "line": "Global oil prices eased slightly as traders considered possible talks between the U.S. and Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG9iY1NuejNidnFIS0tPb3hjRGFCZUVXTlJZVV9NZjc0ZGt2QkN3MHNfYW1kZndoQmJVUTEtSzlMX08tREF0aUU4aWVmT2dfWUF3TmZLZmhNYnFUemVyUGtuLUFLNTNObUNhell4dWtYZlBBaXh3aXNnaVB0X1A4aFI1UDJ5RW1W?oc=5",
+   "norm": "brent eased as investors weighed possible u s iran talks while attacks on oil infrastructure and tankers limited losses",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are influenced by supply tensions and potential political talks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "Brent eased as investors weighed possible U.S.-Iran talks, while attacks on oil infrastructure and tankers limited losses. - Pluang",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T08:05:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "d26270c0b730c0f6",
+   "impact": 5,
+   "line": "Axis Mutual Fund shares its outlook for the Indian stock market in 2027 based on crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSVhCX0JScGFTWmdHRHZuYXB6bFJ6WVh3UWxVT1JrUEZVOXJOV01uS0xlREpWd1lIOVdoM1pTR2hITXBBQlNjaUJ5RHBya0NBY3dndlRUN1FHVDJzRG93SW5FRFJsemQ5NmM3SnVMdWd3LXlHaHVxVHdFMVdVaW41U00wZWpjd2RKNlV1Umo5Q21ZUnlnVnJFR2FiNEg4MGVSanVXSHAyaHBuNmRGZ0NjY0pCc3hPeURqc1JvaTg5dFpMeFRzNXpkMlNCWnAwZVNRWUNfOEJZdklOVkREWi02RWhDLXZvZ2V6eFhlbERpU0hlVzZFZmFsMEQtVUthcUtmVml6bW9WbjdBUdIBjwJBVV95cUxNX2pIdlBoSEN1Q09kWXNNS0twdko5TTZ2X1RvUzl3M1pRT0FBTDBoWHVDMXA3OVptVmZ6c3dxay1tbVBsTzdZaGlWeHBpWmIzUG82QU1aVXJhczlua0tlNF9UNVY1QzlpekctU25EMVVHVHVYdEVYem1yTTJFSUFpOWt3RnVPLURWd3ZBekRmd1dWWXlEZkQybmhKbVNvQkRXbldNc0RTMElrOVVfejdWaXNicDdpY01kcVhNWXM0d3ZoZ0cwU3Vyb3ZLVGRLNHBRWGVQYkZFWUFzZHc3ODFwRDRiYzlXRHJCcGxpNEpmaEdWLTJoa3BLeEU4dWhMWkViRHBkUFRwdVQ0dDkxaklv?oc=5",
+   "norm": "stock market outlook for 2027 will crude oil at 70 trigger a broader rally axis mf bets on these sectors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price levels affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors - Livemint",
+   "topic": "Stock market outlook",
+   "ts": "2026-12-28T08:26:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f3c891613a21b259",
+   "impact": 3,
+   "line": "Iran plans to export more finished petroleum products and less raw crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vOXdMNXl1UTNBUVowVEo0dXZqUTY5UlVYcUg5WGw2c3p2UHVsOXF3eWJ0UDJNZ0pJd1hGU3JuZnBOcndrOVM4d0pMTm9QNG8?oc=5",
+   "norm": "iran plans to boost petroleum product exports reduce crude oil shipments",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Shifting from crude oil to refined petroleum products can change supply dynamics for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Trend News Agency"
+   ],
+   "title": "Iran plans to boost petroleum product exports, reduce crude oil shipments - Trend News Agency",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T08:33:29+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -11349,31 +11377,6 @@
   }
  ],
  "seen": [
-  "c2fe0dff2488f0c8",
-  "29d7a02be1a966fc",
-  "20831288fbb4f9f2",
-  "95b3267fe7ffcf90",
-  "10c5868e6cf8196e",
-  "3c38d8243e0b48e4",
-  "6df3acb6afae7bc6",
-  "472d12db74393f48",
-  "c3e84c9fabe33561",
-  "45178f218846a3d7",
-  "5d8ffb3bb592011e",
-  "0066b437716c8db7",
-  "53fbb7d8caec7273",
-  "3ecfacc56cec9cc6",
-  "dc33bfadb22b122f",
-  "a616f46ddd19b20c",
-  "404215691c6dd797",
-  "cd5fbf8abb372136",
-  "5c0758325d25dd14",
-  "e7f0e611c41a41e7",
-  "2fe1f2bd66fd2c8d",
-  "431e8cb5e10e475a",
-  "8b347858f04bab4c",
-  "b6abecc11a9c9ee3",
-  "e0ab1154d64ff5a2",
   "7b252e0dbf740a90",
   "75b6461e18795d20",
   "3ea8575ec6f3c186",
@@ -15348,6 +15351,31 @@
   "53f8a3b8b23717b5",
   "382a3ead04db5cff",
   "5da0d715a017fc84",
-  "c14aebd0d606f06a"
+  "c14aebd0d606f06a",
+  "885fc76ae91225e7",
+  "f8d05b3e7e39527b",
+  "fcd7ae992a5b4dfb",
+  "743b410e4bd1df0c",
+  "b2f83c6d48645a05",
+  "35df409e00a97284",
+  "e05f0420ac993676",
+  "de9a2fe9d500c1ef",
+  "b856785c391b993d",
+  "2e2e752ba81ec57f",
+  "2cc6c3c4523dda9f",
+  "81860c38e980feff",
+  "6ab4319ad95cc7ee",
+  "2206dd4c0a28167e",
+  "3aa1bb5b07e23f73",
+  "d4eb1ed395bf19cc",
+  "fd09b304bb746db9",
+  "39d34d8c57cbe1dd",
+  "d59e5eeacaf699f7",
+  "91131da1e7a76291",
+  "d74752adf8f332fd",
+  "d26270c0b730c0f6",
+  "42a433243e7b0695",
+  "c9fdf77231372d2e",
+  "f3c891613a21b259"
  ]
 }
