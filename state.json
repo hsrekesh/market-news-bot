@@ -209,36 +209,19 @@
    "ts": "2026-12-28T08:15:53.218977+00:00",
    "verdict": "positive",
    "why": "Oil prices influence the cost of importing fuel into India. Changes in crude prices affect the broader economy and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVM3bG92djdmeU15TGVhWlVob2pFalo5cTJESndQeHN1eWt2RG5IdXdBZ2dkU2tQcFJUS0tib2NDQ0ZHVFFma1Z5VktVU2pkdmNySGRUVDExY18tVGwzaURRM2F3VGhHRlFEY2xsR1pEREhFVzVCTkNKZmxyX3FPeng1bHE5OTNuSW5YNkU4bHZURXQxcGNISTR1Y1RCUm1pb01Xa2IyMWtvWG1mcXNmRklkbGFibVcxdVY4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Garowe Online)",
+   "title": "Global oil prices eased to near $90 per barrel as hopes for talks between the U.S. and Iran balanced out new attacks on oil transport ships.",
+   "ts": "2026-12-28T08:31:16.393186+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices near $90 heavily influence import bills and domestic inflation for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0c7dabd7cfff0a8e",
-   "impact": 5,
-   "line": "Global oil prices fell after Donald Trump ruled out immediate military action against Iran.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "norm": "oil prices drop as supply fears recede after trump rules out immediate iran action",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for upstream oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Reuters",
-    "The Economic Times"
-   ],
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action - Reuters",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T01:52:47+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9593,7 +9576,9 @@
     "Traders Union",
     "Charlotte Observer",
     "Investify",
-    "The Lufkin Daily News"
+    "The Lufkin Daily News",
+    "アラブニュース",
+    "101 WIXX"
    ],
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
    "topic": "Crude oil supply",
@@ -9867,7 +9852,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "UkrMedia News"
+    "UkrMedia News",
+    "صحيفة مال"
    ],
    "title": "Oil prices hold near $91 for Brent and over $81 for WTI as year closes - UkrMedia News",
    "topic": "Crude oil supply",
@@ -10288,6 +10274,32 @@
    "ts": "2026-12-28T08:00:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "53f8a3b8b23717b5",
+   "impact": 5,
+   "line": "Global oil prices eased to near $90 per barrel as hopes for talks between the U.S. and Iran balanced out new attacks on oil transport ships.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVM3bG92djdmeU15TGVhWlVob2pFalo5cTJESndQeHN1eWt2RG5IdXdBZ2dkU2tQcFJUS0tib2NDQ0ZHVFFma1Z5VktVU2pkdmNySGRUVDExY18tVGwzaURRM2F3VGhHRlFEY2xsR1pEREhFVzVCTkNKZmxyX3FPeng1bHE5OTNuSW5YNkU4bHZURXQxcGNISTR1Y1RCUm1pb01Xa2IyMWtvWG1mcXNmRklkbGFibVcxdVY4?oc=5",
+   "norm": "brent eases near 90 as u s iran talks hopes offset fresh tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices easing near $90 impacts energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Garowe Online"
+   ],
+   "title": "Brent Eases Near $90 as U.S.-Iran Talks Hopes Offset Fresh Tanker Attacks - Garowe Online",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T08:18:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11337,30 +11349,6 @@
   }
  ],
  "seen": [
-  "a42f0a58b6243c4e",
-  "dc5a222e30ae6268",
-  "9619edf490ece30f",
-  "adc90d60512d06ca",
-  "379b486613cb953b",
-  "26b875726544bdab",
-  "e935228228f0af64",
-  "e502eccf89211a53",
-  "8c10d0496555e444",
-  "940772d232cd605e",
-  "5ec01d26f76dbea2",
-  "e4560bc08b82fd5f",
-  "7acedc7cc5336a81",
-  "51815e2303f9ee0a",
-  "f24df9ad5d597a08",
-  "d7fafff2c9ea0ae3",
-  "7a2586c243def05c",
-  "4f6c5758488261df",
-  "b9cd6aca159579e1",
-  "d55b3e5dfdddbdcc",
-  "18e061be98c65854",
-  "ec133c4015af3d52",
-  "1db1cd0084b1af1e",
-  "9750cf44a14578f5",
   "c2fe0dff2488f0c8",
   "29d7a02be1a966fc",
   "20831288fbb4f9f2",
@@ -15336,6 +15324,30 @@
   "96d81745af105958",
   "8b6ccb11703d88a4",
   "7f3cc2dc5bef14ee",
-  "32a58f4f97efd7cf"
+  "32a58f4f97efd7cf",
+  "4c894fd4eaf5ed2e",
+  "c720c32cb78084da",
+  "43efa1f850c4a3d6",
+  "ffb3153a1c4e30d9",
+  "a187da25034ed155",
+  "dc029289bfc2aaed",
+  "d27ae7020e9bc5f3",
+  "b996a1a8819c9d28",
+  "ec29a319604b1535",
+  "3f14c96e73650a8f",
+  "0a465301b199511b",
+  "99d6fab26ef40b3d",
+  "f439980262d700d9",
+  "fa167d79a26628c8",
+  "3b031e95a4d4eeac",
+  "2f70870df9e56e72",
+  "39e1d520212b5771",
+  "6ae3584b1bcd121d",
+  "219bdf4c4bbe5f06",
+  "85f3747926d62e1a",
+  "53f8a3b8b23717b5",
+  "382a3ead04db5cff",
+  "5da0d715a017fc84",
+  "c14aebd0d606f06a"
  ]
 }
