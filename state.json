@@ -19,87 +19,19 @@
    "ts": "2026-12-28T12:31:15.495052+00:00",
    "verdict": "positive",
    "why": "Crude oil prices dictate import costs for India, which heavily influences domestic inflation and the overall economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WnNCUHplMF9DZVlNQWJRcUpYNTRUazRDT3RTeGJSWXhReUg3YnViWEp1TElzQjZPQld3U3N5Qmp0TG5mY1JDaEFqRTg0ZWhES3o0TUJYUG1pLVhvTHgyRThMZGtWdnJKTEVhTVotZHlxMkdfdkVldVlZWW1odWM?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Quartz)",
+   "title": "Trump has criticized the US central bank as a dangerous enemy while demanding lower interest rates.",
+   "ts": "2026-12-28T12:45:52.958544+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because political tension involving a major central bank creates uncertainty for global investments and currency values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "7d21bbe71e1b31ad",
-   "impact": 6,
-   "line": "The Indian rupee faces pressure to lose value due to a strong US dollar and high crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaHJwZDJQY2pYdm0wc2FSLWlnLUpFYVRzRGJwT3pyMmsxTC1HSzV4bGVyY3VXai1YOGhOVE01aEYtMWVVT3lqUW9iQkQ4Smc4RzQ3ZFE5UkIyT0tveWdCNmVfOTBKOHM4dTRQMTlQc2hXMUMtMXItVDhxbGttVER6V1VuckR6QW1MN1lUQm12V0tHWXM1Y1BfVzZQakVzYzF6SkRYbTBJZU1PM1l6bTdlb3FqbWZXcXdxc05acTBnbXBBOFRwOFpNVW9QaXpyS1REdUdfTUFNbGtpNTJJOVhfUDRERkM3VjQ1VEtHb9IB8gFBVV95cUxNamJDZXI0MVFWNVhLX2RLQTN5UVpLdmNGMS0wM2VmUldSTnAzV2d2MF9GcXJhZmFqTXM3VWFVcVRoNFB2WlFnSlJxMDZ1aFZ1RmhyM2tnUF9uR0duYW4wR1pRWWZVTFNUTkEyYWFLenlVelBUVXZ1ZDNLb3BFdVBQYTZlNzNmVjBRdzVJQTQtM1J0ZUNDdl9TcENxOFdJcG9xSHhrOVBlNWowUWtKOUJRU2EwVUtaeFRFQmY4SFhQZDFoajRnQXRZN0RESnhkZTNXUm13MHk3WXJVeUlJUnBCWmEzXzNHLUo1U0pmWjlhd1N2Zw?oc=5",
-   "norm": "rupee likely to face depreciation pressure as strong dollar crude oil above 90 weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil staying above $90 increases costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "Rupee likely to face depreciation pressure as strong dollar, crude oil above $90 weigh - Business Today",
-   "topic": "Rupee depreciation pressure",
-   "ts": "2026-12-24T07:06:23+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "396d5a76a3e1c6be",
-   "impact": 5,
-   "line": "Global oil prices dropped to $90 on December 24, 2026, after Trump spoke about Iran.",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByVG1xc3NKdlFTQU9ZcE9GTUhtTHotUUJ3ZGxFbURoMnAxLVZvSkphVW1rdDdaVFBONjVBaDdQY1QxZlV4eE5zbWpDbDl4a0FpaVp2UnNXaFcwZS1EOGZkeHY4bWpLTEVtR3dOVjBjRkp0R3ZRMUQtejFn?oc=5",
-   "norm": "global oil prices retreat to 90 on december 24 2026 following trump s remarks on iran",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "UkrMedia News"
-   ],
-   "title": "Global oil prices retreat to $90 on December 24, 2026, following Trump’s remarks on Iran - UkrMedia News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T07:25:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c0c3144e9a9a75d8",
-   "impact": 5,
-   "line": "The central bank released the top outcomes from its sixth bimonthly monetary policy review.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEdhTTVvZ2hseWZJWUVnWkRrR2Y5RFg0TUFFa1Rrd29BUjkxRnR3N1RSRjNJSldfZWFiMnh1SGRod0tTMk1hcFBvUFpaSVFHWF96VlBuRkZtb1hUNXBOR2J1c2tZbUxOTjVkS3l1US1OYnpnblVZaUQzbjlpOFN3QUR3Qk5qSVg2SS1YS0F5UGZaZ0pnMkZiSHZNVjlwZHNVbm9iMzFJQUlPdVcwWGE5eEZB0gG3AUFVX3lxTFBObDItZml0X1JNVU43eTVRUEplazkxZW1JMDRXdG5BaldYbTJ3ZnVFZS1wdXhYQkI4SHMwTkJ6OG9YbTF5MUVaT0hJOEZpQU1MNVZlM1lXWHJ2eW0tYXc4b3lFYjBTcEpZNVNLbXhUdVdIYnlQeVJwN1JoNXJuZkV5SGVKM0VqTWo5VXFERFRENTRFZFZWOE0waTRqLTBFOTZEdk52OWswRGRpUXNUa1Y1WHl6aVN4aw?oc=5",
-   "norm": "top 10 outcomes from the sixth bimonthly monetary policy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Impact depends on the specific policy announcements regarding interest rates and liquidity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Top 10 outcomes from the Sixth-Bimonthly Monetary Policy - bfsi.economictimes.indiatimes.com",
-   "topic": "RBI monetary policy",
-   "ts": "2026-12-24T04:35:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -6931,7 +6863,8 @@
     "Bol News",
     "azat.tv",
     "Yeni Safak English",
-    "Briefs Finance"
+    "Briefs Finance",
+    "وكالة فيديو الإخبارية"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10096,6 +10029,72 @@
    "ts": "2026-12-28T12:13:12+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f1e94e04418abe88",
+   "impact": 4,
+   "line": "Gold and silver prices dropped because of a strong US dollar and worries that US interest rates might go up.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFJhRnpRNGtiTlVnN0UwLVhrNGhfRll5MzNaYWl6aGpuUURHNFVwZmpzZF9NRnlQWHdOVEZWM2pKNTFBaTI0Vm9LMTRQUWtKTXZ0OEJBY1JGSU1XQ1BONG9XUjVxSG5oRXpLM3BteEhWb3AxdHJIdXNULW1TMUVidTRLTnUxUHZ3OEZSbFN0eHRiQzlFaE5GOTV5cjNOZnBWSTUyT0U2UVdFWnFNZUl2NWZn0gG3AUFVX3lxTE15UlI1b1ZKOFgzTHVxY29WUlJQUkJrZXdYenpORzVuazZwQkEyaElnV1BHdWRsZWpZSExXYzRsSWRPcEhHVy1MVmlISi1RczFpNU5GNDgyRU1NckNkaU1jLXQ3MExUV0FxazRRM0tXR1FvMGkzbEVCUmFnWWw0aW9yb2xSSXRyT2JTa0s0RXhFeVhTaTJzN3ZyWW03dVdNS1QwVmktUkJOdTdsSTY4cm9wVUxDbGZFQQ?oc=5",
+   "norm": "gold silver prices slide on strong dollar us rate hike fears",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Gold, Silver Prices Slide on Strong Dollar, US Rate Hike Fears - Rediff MoneyWiz",
+   "topic": "Gold and silver prices",
+   "ts": "2026-12-28T12:29:52+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4abd08134407f93e",
+   "impact": 3,
+   "line": "An analysis questions if energy giant ExxonMobil can grow its stock if international crude oil prices drop to $85 by 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNd1BhUzJZV18tSVV6djBORUlxTHRBNy1uTVBXSlduRk91MDFGZEtIVWotMFc1R1pVcWM5RVJUQVlLTjA1NWlVZ01ycUdiX21xdU9QclRRcGlRa0UtLWJaci1HMF9jUC1vaW92UHhHdlRNUUs5VkNKV2VFa3AyeHZWZFdpeUI3ZzZvMUViOFYyYVkxaDVfQ25UbnE0MXNjRGV2T2Z4empkYjVFU2tZaEd2X3cyWERsWTJFYV9Xdmw4RWVmbUJELWR6Qk4yMmYtZl81RXFnZ0N5N1k0cDhpdFJ3UWVTbGZIMmMxNEZJZG5IMzVLWkFobkNyUDB3SlZMem1LNVR3NVEwTXRyYVRVcHVVS1FuOG9sb2lHVml5SVN5ODhNZFU5SnR6WUlZZkhWNU5XSVh3SHpGQm9BWFpLX3pqRGNsZ05EMjBpNFE?oc=5",
+   "norm": "exxonmobil stock into 2027 can xom grow if brent falls to 85",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices affect company revenues in the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "TradingKey"
+   ],
+   "title": "ExxonMobil Stock Into 2027: Can XOM Grow if Brent Falls to $85? - TradingKey",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T12:31:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c1a539e51d4411c0",
+   "impact": 5,
+   "line": "Trump has criticized the US central bank as a dangerous enemy while demanding lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WnNCUHplMF9DZVlNQWJRcUpYNTRUazRDT3RTeGJSWXhReUg3YnViWEp1TElzQjZPQld3U3N5Qmp0TG5mY1JDaEFqRTg0ZWhES3o0TUJYUG1pLVhvTHgyRThMZGtWdnJKTEVhTVotZHlxMkdfdkVldVlZWW1odWM?oc=5",
+   "norm": "trump calls the federal reserve america s most dangerous enemy as he demands lower rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Quartz"
+   ],
+   "title": "Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz",
+   "topic": "US interest rates",
+   "ts": "2026-12-28T12:38:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10129,6 +10128,7 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "8770d6c3026de17f": 1,
+  "8d43c05d11b1e183": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -10137,7 +10137,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e925356ad7f67788": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11147,26 +11146,6 @@
   }
  ],
  "seen": [
-  "09e13d8122064e03",
-  "718060e07ab6f3ae",
-  "09dabac0ae830778",
-  "2f077a0a94b207e6",
-  "4e4e381486247ea0",
-  "283514b01960a879",
-  "d6a049ad5853911c",
-  "1125ed1988348602",
-  "1d6f783f5cf3e159",
-  "552b316817a64c61",
-  "7b85c3bc52635d0f",
-  "3f921c949328839f",
-  "eab62dd32ebca36a",
-  "6a4da1b1c342c8b1",
-  "94fb7c1cafa03cbf",
-  "739ba7ce669a0163",
-  "dcec26abb8a4eaa4",
-  "ac3e4815446ebc9f",
-  "a0edd1f379d40717",
-  "70635afa9b349f82",
   "8b0fb2b822bae9c8",
   "db8ad26f9efef2e8",
   "cfebba79f26a1dbb",
@@ -15146,6 +15125,26 @@
   "8beaf5eb4cf4a599",
   "2ecaf4abfeb248ed",
   "7d63ad7eb2e64825",
-  "fb28318342bc90da"
+  "fb28318342bc90da",
+  "94a41f5899b57b58",
+  "40faa33f3011b18b",
+  "0c855b152e18d65a",
+  "351688fb2135fd58",
+  "651e852b84115285",
+  "52090fea454efc7d",
+  "b154ad2ddcb6107e",
+  "ad14dbf393d99eac",
+  "a6a88b1550ac36a7",
+  "62b75789bde2a8a8",
+  "431a44c6785f1c2f",
+  "dfcefc059efe3b38",
+  "cb3eb9d62a46555f",
+  "4dc2e6b728c98668",
+  "885e565f6b9c38ce",
+  "e925356ad7f67788",
+  "f1e94e04418abe88",
+  "4abd08134407f93e",
+  "c1a539e51d4411c0",
+  "b075ae89228a8ab2"
  ]
 }
