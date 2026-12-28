@@ -99,55 +99,19 @@
    "ts": "2026-12-28T07:01:32.248836+00:00",
    "verdict": "negative",
    "why": "Markets care because tighter technology rules between big economies and high oil prices can slow down global growth and make things more expensive."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Nlc1bzV2UlRnNG5Jc0Z5c0JXOUp0dXVNNlhPR1F4dll6SzhSY01VeWsyTzJ3NE0yY1YzUF9KdDR4TXRHMVdVVFZXekhrYmxXZ2dRbV9oYTNxVlR0V0l4NTB0S3FKVkpJNGU2dHFmSFFBZWRCLXc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Crude oil prices remained steady as Washington opened talks with Tehran, while Brent crude heads for a large annual surge.",
+   "ts": "2026-12-28T07:15:52.267602+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about crude oil because price changes affect energy costs and inflation. Political talks involving Washington and Tehran can influence global oil supplies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "cfebba79f26a1dbb",
-   "impact": 4,
-   "line": "Gold prices fell because traders believe the United States will increase interest rates further.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2drdVRTc0hwcU93S1gyMW9CejRzajBvOEEtamRnMWJQMzV6MGdXc1BTNXJCdEY4NlhTekhSOGllalhtZWNlUnJYdVdoMW12MU9QOWkxaUV5QXB3S0MwdXhuRGhrUUFEWGhhc3g4TWZNTmo1RU5yemlZYmtJejFZOG9FcTBfQQ?oc=5",
-   "norm": "gold slips as traders expect further us rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
-   "topic": "Gold price movement",
-   "ts": "2026-12-24T00:47:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "92bbe75b8eb9ca4e",
-   "impact": 5,
-   "line": "Crude oil prices fell to $90 a barrel after signals that immediate strikes on Iran are unlikely.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNDFqVFhEbkJISE43Q3M3SUFVcWJqbzJjZ0s3YVBLbHF2RGQ1anRmY3dOeWdjbXRhSUViNXlJSW1fMVlUVXR6RFNpQjRDV2ZmWG4ta21QTkJlNVN5Z2p2bmZ6UjRHOXFPckZybVg1U3hrbURIMUt4TkRVS3k4dEdRSXh5MGNIeDFBYjdNMDN6YUkyUHRMRGFIX29DWXBGU0ZfYWRfbjVxTmdXcWVUZm11dzdoTnFnVlllLXRNNU5obHNnZFdlOFpvSktUdzlJT2REQl9PSl8yMENwQ0dTZnNFX0xfSkcwaFk0YXNXbFo5UG9DR25jZlVLdW130gH_AUFVX3lxTE5TRDRNR2JBeDN3U2RQOVgwT0p4cHZFTUpUY1NtdUp6NVNPTVNnQVppOUg0bEczWFBOeFFXbE9JVF92LUt0TzV6RUc2Z2xNLTJvc013VkY1QjNjYVdFeFhCa3YyVFNHNmw4WTlhSXN1QjVLNXVmNWRkcUh1NjZQV2hqSlR1eGFYeTdxXzVST0QzZS1NWm1vcmcxd2xGUEdiNVZFZjA1Wkc4LWEyd2FDY21iVmJGM29MTVFOSEpMTmZobkZ6dV9YdTM4M29OYzlPZUllRDQtOWpCT1VzQk8tOUJaUkl4UGdWVDAwdVdUZlhIOWI2Z20tSU1YZ1plX2dqcw?oc=5",
-   "norm": "brent eases to 90 on trump s signals of no immediate iran strikes even as tanker attacks persist",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce input costs for refiners and oil marketing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent eases to $90 on Trump’s signals of no immediate Iran strikes even as tanker attacks persist - CNBC TV18",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T01:11:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9842,7 +9806,10 @@
    "sentiment": 1,
    "sources": [
     "Yahoo! Finance Canada",
-    "Reuters"
+    "Reuters",
+    "Kansas City Star",
+    "CNA",
+    "Traders Union"
    ],
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
    "topic": "Crude oil supply",
@@ -10154,6 +10121,52 @@
    "ts": "2026-12-28T04:53:22+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f5dd2dcb2e8babe4",
+   "impact": 5,
+   "line": "Crude oil prices remained steady as Washington opened talks with Tehran, while Brent crude heads for a large annual surge.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Nlc1bzV2UlRnNG5Jc0Z5c0JXOUp0dXVNNlhPR1F4dll6SzhSY01VeWsyTzJ3NE0yY1YzUF9KdDR4TXRHMVdVVFZXekhrYmxXZ2dRbV9oYTNxVlR0V0l4NTB0S3FKVkpJNGU2dHFmSFFBZWRCLXc?oc=5",
+   "norm": "crude listless as washington opens back channel to tehran brent set for 40 annual surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are listless following talks, despite a strong annual surge.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Crude Listless as Washington Opens Back Channel to Tehran, Brent Set for 40% Annual Surge - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T07:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "0bf968f965f29fb3",
+   "impact": 4,
+   "line": "The US President wants the lowest possible interest rates, putting pressure on the Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0plbEhWVVJVQ080Q2pLOXNfNkN3ZGZ6bG5icDVVcmpQU0t6RmJHSkZIaUgxSXpMR3hEeTdYNzJuOFVtbnVRMUgyLXh0LW1kcDZyQ0REUTF0cnpldXBNaThPdHZndVBTRUN3ZEtySHpQSEl2dzliSG5GUEJ5d1FucVVZeTA?oc=5",
+   "norm": "trump federal reserve biggest enemy president wants lowest us rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "CoinGabbar"
+   ],
+   "title": "Trump Federal Reserve Biggest Enemy: President Wants Lowest US Rates - CoinGabbar",
+   "topic": "US interest rates",
+   "ts": "2026-12-28T06:37:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11203,25 +11216,6 @@
   }
  ],
  "seen": [
-  "a49eeeea340e9133",
-  "c6c93e8c959c6cda",
-  "df4c314c0e6fe353",
-  "b327667747989fb0",
-  "e99fb5b92a103c6f",
-  "ddadcdeffb1c82f1",
-  "8c7db988eff67be7",
-  "577267164871cbe1",
-  "7b1307d349c8b258",
-  "bb4f6371e5754c4c",
-  "ece2f30fd97864c5",
-  "6e2245a24161fb94",
-  "c75be62cf5bfc056",
-  "a3652904a623aba0",
-  "e4cc49f1d66c80da",
-  "d157584c2b1ad8c6",
-  "174e01bd7e6fb6d5",
-  "df37fa1e215f4d4e",
-  "38b5c5a5ab1cbbf0",
   "03d7d2c34ae3bca6",
   "a7790134a8f22ea5",
   "1e0bb15f06789e06",
@@ -15202,6 +15196,25 @@
   "b7893dfc22434418",
   "dfb27a4e3bf970f5",
   "0cd720c838f362aa",
-  "fa44d4d1a59891ee"
+  "fa44d4d1a59891ee",
+  "8673ef081491a1f7",
+  "f66ca8fddcfb5cb6",
+  "5afa888b6ba30538",
+  "304425359bcb86ae",
+  "91496f2b2ef950bd",
+  "b31760bfef5d510f",
+  "723569aa835ea3ef",
+  "729af0a7628c6987",
+  "7aab9bc27ee161be",
+  "1bf68b7c1501639a",
+  "2fdea6aa65e7f9c3",
+  "1ea1600d00b0175e",
+  "10d36b6ff4a2e93c",
+  "6f1575a4749a0747",
+  "bd9a7a39f19a4290",
+  "4cc88ba2fc106698",
+  "12a58421399d4514",
+  "f5dd2dcb2e8babe4",
+  "0bf968f965f29fb3"
  ]
 }
