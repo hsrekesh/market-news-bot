@@ -189,35 +189,19 @@
    "ts": "2026-12-28T23:31:14.381362+00:00",
    "verdict": "negative",
    "why": "Markets care because political tension involving the central bank creates uncertainty for interest rates and global economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmJEazNaNUlZem9vTFpBdkNWLUdrRkZqSGZoaTNud2xaQklyZVhlQkpJRWZWekZsSFIwOEJhUmFEUXI1T2tOcjVYTlV0T3hvcnZKSk5IVzFvczlZYnpuTm0yLU9DZ2Z0UXA5Qm0tenhralUzSEYtLUNtY1BPdk96NHV5VG9oMFBvb1d3eHlGYVpqQTJMOFdNSA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (oEnergetice.cz)",
+   "title": "Global oil prices dropped below USD 90 per barrel despite an attack on Cuba.",
+   "ts": "2026-12-28T23:46:02.712460+00:00",
+   "verdict": "positive",
+   "why": "Oil prices dropping below USD 90 despite geopolitical tensions matters because it shows supply fears are currently outweighed by other market factors, which helps keep import costs down for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "9e7b329abb68963b",
-   "impact": 5,
-   "line": "The Indian rupee fell further because oil prices went up.",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0V1ZVYjRFX2FMZGI1Nm5XN0FzbmZUYkcyWkVaT243STRhS3VaQVg0Tm9xc0dCRWktemhF?oc=5",
-   "norm": "indian rupee continues to decline due to recovery in oil prices talkmarkets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are recovering.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Howl.link"
-   ],
-   "title": "Indian Rupee Continues To Decline Due To Recovery In Oil Prices - TalkMarkets - Howl.link",
-   "topic": "Rupee oil decline",
-   "ts": "2026-12-24T12:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10213,6 +10197,32 @@
    "ts": "2026-12-28T23:26:16+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2f806755c6c9db40",
+   "impact": 5,
+   "line": "Global oil prices dropped below USD 90 per barrel despite an attack on Cuba.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmJEazNaNUlZem9vTFpBdkNWLUdrRkZqSGZoaTNud2xaQklyZVhlQkpJRWZWekZsSFIwOEJhUmFEUXI1T2tOcjVYTlV0T3hvcnZKSk5IVzFvczlZYnpuTm0yLU9DZ2Z0UXA5Qm0tenhralUzSEYtLUNtY1BPdk96NHV5VG9oMFBvb1d3eHlGYVpqQTJMOFdNSA?oc=5",
+   "norm": "oil prices fall despite attack on cuba brent slips below usd 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "oEnergetice.cz"
+   ],
+   "title": "Oil prices fall despite attack on Cuba, Brent slips below USD 90 - oEnergetice.cz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T18:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11264,11 +11274,6 @@
   }
  ],
  "seen": [
-  "c27ca9cc25f74aa8",
-  "3c1bd003364c418d",
-  "c1361648de3d7252",
-  "132528e3a3c0c074",
-  "1a31ba34a818a6ef",
   "bde54d63aecf81c2",
   "26017670bb9a01ff",
   "1bd94faa702d5a6b",
@@ -15263,6 +15268,11 @@
   "3e648b72238b7389",
   "0956daf776cb2bc5",
   "04781639cc113d58",
-  "20cb2b6622bd113f"
+  "20cb2b6622bd113f",
+  "7e65224bff989672",
+  "109cabb8277d2951",
+  "7fc440110ec1e3df",
+  "3a009ba0c605efe2",
+  "2f806755c6c9db40"
  ]
 }
