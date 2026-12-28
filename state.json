@@ -1,104 +1,47 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9e6a6311d0c97820",
-   "impact": 7,
-   "line": "US inflation reached a three-year high, keeping future US interest rate hikes in focus.",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fR2ZoWEIxQmtLWEtlZXFaOEZPc2lpc3VCRzZlZGtHTUVZODVrdV9MTThLVUZTNTdMaEJ2aHRVRnhVLV9NYlZDSjJOOERVZnJTdVluT3BTR1lVVTMxVFNMYmgxTmlCQ2M5OWJGWV9B0gFmQVVfeXFMT3pBOVJtZ0VFTnA3bkVfSTVmSktDNHA3cWt0LWZyeWo2R2sxNjBqX2VaeElfN2xNeW5yRUpUVXFsRlo5aXNlc3lyd240TTJjckE4V3lxZXIwcGRpOGxrZG45STdSV0xn?oc=5",
-   "norm": "us inflation hits 3 year high weight given to rate hikes next year",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign funds moving out of Indian markets can put pressure on financial stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "SBS 뉴스"
-   ],
-   "title": "US Inflation Hits 3-Year High... Weight Given to Rate Hikes Next Year - SBS 뉴스",
-   "topic": "US inflation rate hikes",
-   "ts": "2026-12-23T21:21:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5ef42b5faf7da802",
    "impact": 5,
-   "line": "Global oil prices dropped by $3.25 to settle at $90.65 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWZRRnZDZnRZYzlZVHp0cURDTVVCajhtQk5nWGtVaS1uVHFhaFY4eDFtS1lPM1BFdm5zbjZyQWM1TUQyT3BJa0dycmg4VEhvdzBKSzdmbG9MNzZUN3ZTMUtQaVFlS0pTOENyc3YxdGh2aGFXdE8wNHRIbGU2NHZwN1hzUnJSc2x4TEIzNjVmOA?oc=5",
-   "norm": "brent crude falls 3 25 to settle at 90 65 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "https://houseofsaud.com/"
-   ],
-   "title": "Brent crude falls $3.25 to settle at $90.65 a barrel - https://houseofsaud.com/",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-23T21:14:17+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDE0YUdJQ0J3MU5BN1g0cWhuYjd2a3pRZlNEazFVaG9aT0U1UmJTQmRoNW45cFN2Q0pKeEF6QXAwNWl0Ynktdk8xMnNLTk43Q2ZPQm01NVFsSEZPVHE3R2hYbEZob3hlenlSMlo2NmlQNU5lX2VRamxMTVZEeFVWQW1ZOHNIRkFrSEtqcm4wSTU5bUJ6STN4TmN3bVZNSE95YnRqbkhIWHkxdS1tV2thYTc3OGN4aGt0cXpfekFOaXB1YU1QYWoxTjF4LVdXSEZ4RkE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Brent crude oil prices held steady at $87.51 following a blockade call.",
+   "ts": "2026-12-28T06:01:30.307917+00:00",
+   "verdict": "mixed",
+   "why": "Energy prices dictate the cost of running factories, transporting goods, and making everyday items, which directly impacts overall inflation."
   },
   {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3ce04826125da2a7",
-   "impact": 3,
-   "line": "Gold prices went up slightly as traders watched US inflation and interest rate decisions.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUdwcDlJYWNISVhNcXhhYkxlMzQzcmpqa0RfaTdiNnRleXFBZ3hKejJFckxtb3dMZWJyWWdJNzNWVEhCUDJYMVMwd0ExNzJiNUhpOTlJTVl0NGp3Q0tSVUktbUhaa3F6dGVtcUpOTGRoM1VmeTJxZWh3cWVRVWNMNW0tUmZOTTk3?oc=5",
-   "norm": "gold gains modestly as traders monitor fed policy and u s inflation expectations",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Gold gains modestly as traders monitor Fed policy and U.S. inflation expectations - Traders Union",
-   "topic": "Gold price trends",
-   "ts": "2026-12-23T17:07:52+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEp6NXlKYVpnTm16UTJFVnRudktZTFdOSHo4OEw5RFJPR0hkaGg5d1g5Y2s2dml5OVkyeHhFV2d5d3VoVzRfakRqTTdtQTV4WHB1aXdzcGxFRmxCRWFHeU9zR09naHRjcVJfOWNPblRxOE9LSEx5N05vQUd4bFFiYnZIQ3IwUG1ycXFSZUxhWFNhQVR5WXlUWEFVdXlEeWtu?oc=5",
+   "sec": "Energy, Banks",
+   "src": "UNCONFIRMED - single source (LinkedIn)",
+   "title": "Various market updates including crude oil easing, a stock crash, Yes Bank, and political developments were reported.",
+   "ts": "2026-12-28T06:01:30.307917+00:00",
+   "verdict": "mixed",
+   "why": "Markets pay attention to changes in crude oil prices, banking sector updates, and geopolitical shifts."
   },
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "47933de899058b2b",
-   "impact": 7,
-   "line": "Foreign investors put 83,318 crore rupees into India's financial services sector in November.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQczNLN0hEWks2bURjTDlNbGgzUnVVdU0yR3gzRGZWRjF5Z0dVYngtQUNyQ1NWZUN2Ul9JN1ZxbXdITldqazB4VHQ2RjQteUxQSVpydE9QRk1mUExVNWhzRHd2ZFVfYjFQTGtSQjFIRjVUUXVPbUxpSmpWY1BhU2lDN1p5b0dVWW94MEJCNjUwcXJQdVdVNFlPUktGSmFfa0JXRkRRTDZDYkpPdHB5VEp4NzBFLU5DanZaajlQQ2d5REl5REdKLVRqbjhPMjVOWW9XWWlN?oc=5",
-   "norm": "financial services gets 83 318 cr fpi inflows in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Massive foreign fund inflows into financial services directly benefit banks and financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dainik Jagran MP CG"
-   ],
-   "title": "Financial Services Gets ₹83,318 Cr FPI Inflows in November - Dainik Jagran MP CG",
-   "topic": "Foreign Portfolio Inflows",
-   "ts": "2026-12-23T18:30:35+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmFLRXZNWXM2VVlMMTA4V2FfY0o4bUtVYWlhQkRKcm1MZ0EtMkhYM0p1T0xpTkY4ZGRIdUx0UG83c0hGVnRwREZOdGNQbVBoS2RYZjhWSmZnZXdqSG96S2NiYVEwTGY2b0JQUERkbXlyU1RIbnFBVmZRRThiMkdRZjBlQmE1d01UNnVMMktaRmY4RFk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Goa Chronicle)",
+   "title": "Crude oil prices fell to $90.25 as traders considered the possibility of talks between the US and Iran.",
+   "ts": "2026-12-28T06:01:30.307917+00:00",
+   "verdict": "positive",
+   "why": "Crude oil prices directly affect India's import bills and trade deficit. Lower oil prices can relieve pressure on the domestic economy."
   },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlNjZW1hWjlNeFo4dEpVTWNuc3pJNXZYVWxxZU9FS1RibVlVY2MxRG1wSjVSQ1BMcEdMU0piWEdCUnAteGdZTUNGOHZyMUp4VHdyekFkeUtISGVtX2pVOWJxbE51a0FEbmhRNWlzVXkzMTlSaG5iRzN5eGJLcUFaYnJVTmsweHk3QVVGel9XbG1wa0Zyc0UzZ1FXZUJNRjFjSGFQRXd1TzFjR1NJdk1rZm5XTUNDWW8?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (ClashReport)",
+   "title": "Donald Trump criticized the US central bank as the biggest enemy as interest rates reached 4.25 percent.",
+   "ts": "2026-12-28T06:01:30.307917+00:00",
+   "verdict": "mixed",
+   "why": "Global investors watch US interest rates and political tensions closely because they dictate the flow of money between countries."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9995,7 +9938,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "Yahoo! Finance Canada"
+    "Yahoo! Finance Canada",
+    "Reuters"
    ],
    "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
    "topic": "Crude oil supply",
@@ -10048,6 +9992,109 @@
    "ts": "2026-12-28T05:34:56+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "16d79d4d564012b8",
+   "impact": 5,
+   "line": "Brent crude oil prices held steady at $87.51 following a blockade call.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDE0YUdJQ0J3MU5BN1g0cWhuYjd2a3pRZlNEazFVaG9aT0U1UmJTQmRoNW45cFN2Q0pKeEF6QXAwNWl0Ynktdk8xMnNLTk43Q2ZPQm01NVFsSEZPVHE3R2hYbEZob3hlenlSMlo2NmlQNU5lX2VRamxMTVZEeFVWQW1ZOHNIRkFrSEtqcm4wSTU5bUJ6STN4TmN3bVZNSE95YnRqbkhIWHkxdS1tV2thYTc3OGN4aGt0cXpfekFOaXB1YU1QYWoxTjF4LVdXSEZ4RkE?oc=5",
+   "norm": "natural gas and oil forecast brent holds 87 51 on kpler blockade call gas breaks 3 35",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude prices holding steady affects energy companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Natural Gas and Oil Forecast: Brent Holds $87.51 on Kpler Blockade Call, Gas Breaks $3.35 - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T05:55:35+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "33584f872bd71b78",
+   "impact": 5,
+   "line": "Various market updates including crude oil easing, a stock crash, Yes Bank, and political developments were reported.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEp6NXlKYVpnTm16UTJFVnRudktZTFdOSHo4OEw5RFJPR0hkaGg5d1g5Y2s2dml5OVkyeHhFV2d5d3VoVzRfakRqTTdtQTV4WHB1aXdzcGxFRmxCRWFHeU9zR09naHRjcVJfOWNPblRxOE9LSEx5N05vQUd4bFFiYnZIQ3IwUG1ycXFSZUxhWFNhQVR5WXlUWEFVdXlEeWtu?oc=5",
+   "norm": "brent eases a 20 stock crash yes bank sheikh hasina s return and much more",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Brent eases",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Yes Bank mentioned",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "LinkedIn"
+   ],
+   "title": "Brent eases, a 20% stock crash, Yes Bank, Sheikh Hasina's return and much more - LinkedIn",
+   "topic": "Market roundup news",
+   "ts": "2026-12-28T05:19:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "af7685f25996d4f3",
+   "impact": 5,
+   "line": "Crude oil prices fell to $90.25 as traders considered the possibility of talks between the US and Iran.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmFLRXZNWXM2VVlMMTA4V2FfY0o4bUtVYWlhQkRKcm1MZ0EtMkhYM0p1T0xpTkY4ZGRIdUx0UG83c0hGVnRwREZOdGNQbVBoS2RYZjhWSmZnZXdqSG96S2NiYVEwTGY2b0JQUERkbXlyU1RIbnFBVmZRRThiMkdRZjBlQmE1d01UNnVMMktaRmY4RFk?oc=5",
+   "norm": "brent falls to 90 25 as traders weigh prospect of us iran talks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Brent falls to $90.25 as traders weigh prospect of US–Iran talks - Goa Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T05:38:10+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "69ce95d68bb174ce",
+   "impact": 5,
+   "line": "Donald Trump criticized the US central bank as the biggest enemy as interest rates reached 4.25 percent.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlNjZW1hWjlNeFo4dEpVTWNuc3pJNXZYVWxxZU9FS1RibVlVY2MxRG1wSjVSQ1BMcEdMU0piWEdCUnAteGdZTUNGOHZyMUp4VHdyekFkeUtISGVtX2pVOWJxbE51a0FEbmhRNWlzVXkzMTlSaG5iRzN5eGJLcUFaYnJVTmsweHk3QVVGel9XbG1wa0Zyc0UzZ1FXZUJNRjFjSGFQRXd1TzFjR1NJdk1rZm5XTUNDWW8?oc=5",
+   "norm": "trump calls federal reserve biggest u s enemy as rates hit 4 25",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "ClashReport"
+   ],
+   "title": "Trump Calls Federal Reserve Biggest U.S. ‘Enemy’ as Rates Hit 4.25% - ClashReport",
+   "topic": "US interest rates",
+   "ts": "2026-12-28T05:31:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10055,7 +10102,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T05:45:54.672397+00:00",
- "last_risk_check": "2026-12-28T05:01:25.084295+00:00",
+ "last_risk_check": "2026-12-28T06:01:30.307917+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10063,7 +10110,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "33584f872bd71b78": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10096,10 +10142,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-14T06:15:43.296725+00:00"
-  },
   {
    "score": 43,
    "ts": "2026-12-14T07:15:48.715105+00:00"
@@ -11095,32 +11137,13 @@
   {
    "score": 49,
    "ts": "2026-12-28T05:01:25.084295+00:00"
+  },
+  {
+   "score": 48,
+   "ts": "2026-12-28T06:01:30.307917+00:00"
   }
  ],
  "seen": [
-  "590d3884298b715e",
-  "51deb110a4aa46d5",
-  "986104aa792c993a",
-  "07da67cce361c75a",
-  "6e6a3817c50939b5",
-  "18d2c044c40bf14b",
-  "43757235896a86bc",
-  "5d9f14e0683d1183",
-  "1fed778acc55b4b7",
-  "2c1d46784bdaa92e",
-  "21ae8c398d35fc7f",
-  "1876bdd6cb0f8d68",
-  "16969f1c565b7e94",
-  "a4c3cf03e1f60943",
-  "93294201ea520d85",
-  "1257f308902c5afe",
-  "9be995893f12a844",
-  "c07cb8e76cc3c0d2",
-  "de5c1701e7ec41da",
-  "51550bb384ee4fde",
-  "fb49f3dee8098954",
-  "ffae5f526ebea5fb",
-  "f9dc63b7347fa835",
   "b171c003e695ad9e",
   "5200171c4b00a66c",
   "d4cdece4691f00be",
@@ -15097,6 +15120,29 @@
   "bb419607a9cfaf22",
   "d42b4bceb233cb5b",
   "809c483c878647e8",
-  "32f906392352d4a2"
+  "32f906392352d4a2",
+  "c897d72a2de8b14b",
+  "147532f058110be3",
+  "d70f806dbc155214",
+  "452758cfc1c3fbbb",
+  "2b8ade6da9b25c3a",
+  "affb852e2052b0b9",
+  "b56f32ac35b37b1f",
+  "ba058ae21010da65",
+  "299ef9afbc7fb5a4",
+  "2998b02599e32784",
+  "6414df65fabde715",
+  "5c84a5629e4c5de8",
+  "3443a925713da5c2",
+  "93ca1cebb638b256",
+  "1d21005893c66a4f",
+  "793f3a5c614c10a3",
+  "4390bc9a394a09dd",
+  "16d79d4d564012b8",
+  "c5acc28d16fe4245",
+  "33584f872bd71b78",
+  "af7685f25996d4f3",
+  "bc0c3cb135617c85",
+  "69ce95d68bb174ce"
  ]
 }
