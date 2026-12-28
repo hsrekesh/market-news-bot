@@ -1,110 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fde9bd472fc146fb",
    "impact": 5,
-   "line": "WTI crude oil prices dropped by 4 percent during the day to $81.14 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dGJkOXBRU3hyUGF5Y2U2ajkyZ0ZuX2p1Ui1TOGtJYzRRNy1fSnZ2Tk1HSTE0WmVvc3p4dkZLaUpQYVdmRklaMXFLcmx2Q3hoc2M1ZjljejFBZw?oc=5",
-   "norm": "wti crude oil falls 4 intraday to 81 14 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "www.tokenpost.com"
-   ],
-   "title": "WTI Crude Oil Falls 4% Intraday to $81.14 a Barrel - www.tokenpost.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T14:37:23+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Stock market indicators point to a positive start for Indian shares.",
+   "ts": "2026-12-28T02:46:07.871444+00:00",
+   "verdict": "positive",
+   "why": "Stock market investors track early indicators like GIFT Nifty to gauge the opening direction of Sensex and Nifty."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8f37dc651e6f4758",
-   "impact": 4,
-   "line": "Banks expect oil prices to drop in 2027, but specific fuels like gasoline and jet fuel could still get costlier.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU1BPWDFfdjE2SFBVbWhKOUR5a0Q0d1FCZ0hvVllrd3RhcGl2aUNTTF9YY1ZZWUd1VU5sVHRJdG54aFRfaWV4cHZQQmF4TFc5djg4YmZkbnl2TWsxZU51ZmwzdE9lS3BYRHcxdGllRDJJZFg0Ump2NGtqNXpnRnVuOHR1YjVwRnA1TjJTQzR4TEdZeGl0S0lucWJZN3J3a0UwdzA1aDhEcFAxQm1VMkhJWGtFS1hvenUxb0Jsb2ZxQTQ?oc=5",
-   "norm": "banks expect oil prices to fall in 2027 but gasoline and jet fuel may become more expensive",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude prices expected to fall, but refined fuels like gasoline and jet fuel may rise.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Oninvest"
-   ],
-   "title": "Banks expect oil prices to fall in 2027. But gasoline and jet fuel may become more expensive - Oninvest",
-   "topic": "Oil price forecast",
-   "ts": "2026-12-23T15:33:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0d32a760997daede",
-   "impact": 6,
-   "line": "Tanker attacks near Basra pushed Brent crude oil prices to 93.90 US dollars.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeWZjVklDT1hyNFBkelE4LWs1RGJFMDQtb2psVXljTHp0cFdrZlkxMi1hUWxuN2M3aGJPT0dJeGh5MGdKekpfNmNCZ0NyME5meHZkbmh3LVdPbXFkNjN1Wm5XRndodXY4Wk1IRHEySVQ2WjJpTVNyQ19LTzZQWS1tWEVGNzRJSU1JZGV2WmxySFNiNW1BUGhHYXQ0REk1Tk9CWkdtOUF4cGMwOXNkeDB1bEgwdE0wem5pT1RESTlwZWpCTU1hY0xFMWNlQ24wTGRTeVp0V1kyeFdKVmNzNExJZ3Fn?oc=5",
-   "norm": "how did tanker attacks near basra send brent crude to 93 90 usd and what could that mean for energy investors",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "How Did Tanker Attacks Near Basra Send Brent Crude to 93.90 USD and What Could That Mean for Energy Investors? - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T13:01:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f502075607479a2b",
-   "impact": 4,
-   "line": "US crude oil reserves rose unexpectedly by 0.828 million barrels instead of falling.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnQwME15bEswQ2lwNmRCeTNPdEx3eHNUX1l1UU9CcWl2Q2ZJbnl0RHhMT0F4bDR6ZUtyTTV3RnJRWHB3RjhKUTFGZy1pS0pQNmFZVDl4LTQ0aVJTUG5qQ1JNZV9odV9WUTA0cHNRS2xwQkhrRmdFOUJ0NndqZ1hRSi1FOTNHM2RKbWdVeWFqZ2pSaDRqQ0czTG1hXzk4dWdCb2NGQw?oc=5",
-   "norm": "us eia crude oil stocks change dec 18 0 828m vs exp 0 3m prev 2 074m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US crude inventories can put downward pressure on global oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Stocks Change (Dec/18) 0.828M vs. Exp. -0.3M (Prev. -2.074M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHMxUG4xTlNJeUNobG9rSm1qdW9oVWJVZ2F2aHhuekFhRWZreVpRMW1ZLTZXTUlCWFBqb0V6aFBqQlpCeVRJc2tueGQyWFkzaHJXMndkVUNLUG1Lazhwdm1WZ3ppRHRoeEdYd0diOUF1RXZEVC1hWUFJd1JMVVppbUlkLWdwU2dwdzhmX3lUczVBS3NLYUhEcGpCWng2dkVfWVdEUXRGclNxN2hyTGc?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (MLQ.ai)",
+   "title": "Trump calls the U.S. Federal Reserve an enemy in a push for lower interest rates.",
+   "ts": "2026-12-28T02:46:07.871444+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because political pressure on an independent central bank creates uncertainty for global investors and currencies."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10083,6 +10000,98 @@
    "ts": "2026-12-28T01:35:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "99f1a0d1e4a8c686",
+   "impact": 5,
+   "line": "Stock market indicators point to a positive start for Indian shares.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5",
+   "norm": "gift nifty up over 100 pts signals positive start for sensex nifty crude oil eases asian markets slip",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com",
+   "topic": "market opening signals",
+   "ts": "2026-12-28T02:33:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "0d81c4bcf9cb58fd",
+   "impact": 5,
+   "line": "Trump calls the U.S. Federal Reserve an enemy in a push for lower interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHMxUG4xTlNJeUNobG9rSm1qdW9oVWJVZ2F2aHhuekFhRWZreVpRMW1ZLTZXTUlCWFBqb0V6aFBqQlpCeVRJc2tueGQyWFkzaHJXMndkVUNLUG1Lazhwdm1WZ3ppRHRoeEdYd0diOUF1RXZEVC1hWUFJd1JMVVppbUlkLWdwU2dwdzhmX3lUczVBS3NLYUhEcGpCWng2dkVfWVdEUXRGclNxN2hyTGc?oc=5",
+   "norm": "trump calls federal reserve most dangerous enemy of the u s in renewed push for rate cuts",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "MLQ.ai"
+   ],
+   "title": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts - MLQ.ai",
+   "topic": "US interest rates",
+   "ts": "2026-12-28T02:38:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2357810f0a54c3ba",
+   "impact": 4,
+   "line": "Higher repo rates are forcing real estate companies to review and cut their advertising and marketing budgets.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNC02UURlaE0xS1VKNUdjdnEySFQ0SXVFS1BHSzFDYWl3bHdEQVhCQXpXTllmNkJhcm4wTWhRTW1zcmRhQnhOeU15SktvS0U5cmZCSExaM0hGOU5SRW9faFlwYUNtbm90U3FON04yMmI4YVZReVBTSHJvU2pVb2tGaUJRdk1GZDdOTkJiUVpQcjdrNjZoeEFfVDlQVGd1dEM0VVQxWWZ3alrSAagBQVVfeXFMTzQtNlFEZWhNMUtVSjVHY3ZxMkhUNEl1RUtQR0sxQ2Fpd2x3REFYQkF6V05ZZjZCYXJuME1oUU1tc3JkYUJ4TnlNeUpLb0tFOXJmQkhMWjNIRjlOUkVvX2hZcGFDbW5vdFNxTjdOMjJiOGFWUXlQU0hyb1NqVW9rRmlCUXZNRmQ3Tk5CYlFaUHI3azY2aHhBX1Q5UFRndXRDNFVUMVlmd2pa?oc=5",
+   "norm": "higher repo rates put real estate marketing budgets under the scanner",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher borrowing costs slow down home sales and squeeze marketing budgets.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Social Samosa"
+   ],
+   "title": "Higher repo rates put real estate marketing budgets under the scanner - Social Samosa",
+   "topic": "repo rate impact",
+   "ts": "2026-12-28T02:30:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "53d6ce2e4adfabdb",
+   "impact": 3,
+   "line": "Stock market indicators suggest a slow start for Indian trading alongside falling Asian markets and high crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUFVY2RVUHBLb2phck1VLVZEVkJhZWY0Sng5WXI5UDhVYmVRU3ZxZVJwc2xITHhHM1VtRVU3QUVpV3NoWk5yc1I1bm1NajBYRVFnTU01N0c3Q3pROFNHUUs4d0xidU54Vk9Hbjh5N25sMEpwRzIzdGIwT3hLSjNEdjZJTVN2Z2ZkeHlhelU1enp0SUQ1NHpTQVFlNXowOG1SMW1OVg?oc=5",
+   "norm": "live gift nifty signals subdued start kospi slips 1 brent at 90 bbl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil is trading at $90 per barrel, affecting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "IndiaIPO"
+   ],
+   "title": "LIVE: GIFT Nifty signals subdued start; Kospi slips 1%, Brent at $90/bbl - IndiaIPO",
+   "topic": "Market opening signals",
+   "ts": "2026-12-28T02:34:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10090,7 +10099,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T02:31:12.179755+00:00",
- "last_risk_check": "2026-12-28T01:36:08.815775+00:00",
+ "last_risk_check": "2026-12-28T02:46:07.871444+00:00",
  "last_wrap": "2026-12-25",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10130,10 +10139,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-14T02:45:44.026198+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-14T03:45:47.728243+00:00"
@@ -11129,19 +11134,13 @@
   {
    "score": 50,
    "ts": "2026-12-28T02:01:38.026986+00:00"
+  },
+  {
+   "score": 50,
+   "ts": "2026-12-28T02:46:07.871444+00:00"
   }
  ],
  "seen": [
-  "2eb512dac8238e43",
-  "14f414aae84a9cc9",
-  "01fdcfba57302da7",
-  "f7b712eb6fe65a50",
-  "a1888601575de5cd",
-  "3db1267c4aa26811",
-  "98a0ed0364c29ad2",
-  "666a51293dcf41e6",
-  "8045c4b214d3887d",
-  "2678806aa6647acb",
   "34f32fbfc205375b",
   "5f8380dff08e8381",
   "1e711f1c05865431",
@@ -15131,6 +15130,16 @@
   "788d0bbf21df7743",
   "0de83185b33eb19a",
   "0c6f8ba0893c0432",
-  "d7489e87514c9682"
+  "d7489e87514c9682",
+  "7f1cd7c672945fa1",
+  "a184ffc6c77372ea",
+  "ef73e95450895348",
+  "f19a3cf3a79d0429",
+  "153416b878638eb9",
+  "d01dd8b15d6d7628",
+  "99f1a0d1e4a8c686",
+  "0d81c4bcf9cb58fd",
+  "2357810f0a54c3ba",
+  "53d6ce2e4adfabdb"
  ]
 }
