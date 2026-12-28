@@ -84,35 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "currency",
-   "id": "f65f0c57a7ab9c37",
-   "impact": 5,
-   "line": "The Indian rupee recorded its sharpest weekly fall in sixteen weeks due to oil prices and corporate flows.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWJUUDJDUFc3dXRRWlJyMU5TaVRJdENsdzFDNjgyVmhVLVF1ZkI1eDZxSnBOTWZTUFpZT09GcFdOUzB5b3BXYkFFdWd2UmJpYVg5d0xXbng1dXpfeDRQOGp6VkE3SWJxWWxiRzZNSWdUZHBPRE5HUUt2ZG15X2piYTdFbVNYa0Y5d01pOFlQZG1SWE5iSU1hYUdQSUdmVTdJUk5LZXlFNjV3UXBZaVlFWW83ejE2dUI3dUt4cWtnQUtOYzd6bDFDZkU1OTdaM29RNzVV?oc=5",
-   "norm": "india rupee oil prices corporate flows push rupee to sharpest weekly fall in sixteen",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil price dynamics influence energy sector costs and valuations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "marketscreener.com",
-    "Investify",
-    "The Economic Times",
-    "TradingView"
-   ],
-   "title": "INDIA RUPEE-Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen - marketscreener.com",
-   "topic": "Rupee weekly fall",
-   "ts": "2026-12-24T10:08:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "d2c59ffdcc65c05d",
    "impact": 6,
@@ -10130,6 +10101,26 @@
    "ts": "2026-12-28T14:44:52+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "68e9648102240380",
+   "impact": 4,
+   "line": "Trump called the US central bank the most dangerous enemy over its interest rate increases.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1VETm1VaVB0TFJlT2NHbEJYMkdkVkJVSWh6T0lnLXo3OTN5ZHg4ZERUZ2Nucmp5R2xpb3NOVUNDTlZuNHNnb2tMbVM3RFkxamJRaDBQaGZKLW8tdjJMTTlxb2tPYmtEdGVyN0l6a2h5b3NQU25JenVER1l1YzltMERkcmxObEY0RzR1bVI2SkNxbzl0cVBn?oc=5",
+   "norm": "trump calls federal reserve most dangerous enemy over rate hikes",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "title": "Trump calls Federal Reserve ‘most dangerous enemy’ over rate hikes - Crypto Briefing",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-28T18:33:20+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10171,9 +10162,8 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "c65b0851413b0f56": 1,
+  "c65b0851413b0f56": 2,
   "d5a74427ca9602e0": 2,
-  "e2143ea3c9fe3cf7": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11183,16 +11173,6 @@
   }
  ],
  "seen": [
-  "98018104e5cc3c30",
-  "b3753058f4766231",
-  "9c433fb7280f0c28",
-  "f5198eb6b86e2c6c",
-  "d529c11b7804243c",
-  "85025d937dd5a268",
-  "ce1cc52dc1276063",
-  "5b8e97ce0f3c517b",
-  "f6b3d47397719f65",
-  "eccde93786c8052b",
   "2b5929136f8eb91b",
   "cee9f5239fc04e6b",
   "b8ee396e181e2b41",
@@ -15182,6 +15162,16 @@
   "d5b5c1293eee6245",
   "c74b5931d0e8ad89",
   "27df38aa968a2327",
-  "19b556d8f4897a4c"
+  "19b556d8f4897a4c",
+  "b31bc509b8275878",
+  "2f04e8ecc19c4674",
+  "0279f88c6dd5c62c",
+  "562036d5485742d9",
+  "e2143ea3c9fe3cf7",
+  "cf8236df5d2adcf2",
+  "adb5bfaeb160471f",
+  "cf798b98d0d05a45",
+  "593b6ad7d8c473dc",
+  "68e9648102240380"
  ]
 }
