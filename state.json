@@ -189,35 +189,19 @@
    "ts": "2026-12-28T01:15:53.267668+00:00",
    "verdict": "mixed",
    "why": "Markets care because global oil demand and refining limits directly dictate the prices India pays for energy imports, affecting inflation and trade balances."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBweFFlU0NVNUl0MTVwQi1XVmlDNkExa18xLUFOdHNYaVQ0UkRLRGlocUowV2QtWWVjQW9yeGJYTzJDX3k3SXZ6ZXlEUmNjX1F3eDg4bw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (bloomingbit)",
+   "title": "Global crude oil prices fell below $90 a barrel despite ongoing tensions in the Middle East.",
+   "ts": "2026-12-28T01:31:15.632450+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices ease pressure on inflation and import bills for countries like India. Energy costs drive broader economic expenses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4cd11bcbd18ca40f",
-   "impact": 6,
-   "line": "Brent crude oil prices jumped 3.6 percent to $93.90 following claims of strikes in Saudi Arabia.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTlBmdnpnSnVpeU95YkxNX0dhOXBkYmRReHpscU1GSXotN3ZPSlBDMWJlRGhGa1Ezd2R2YklndFoya3h3YzczSzMyRENYdDR6U0Njemx0bm1pWkVIMUZsYkVFdS1HWU9zR3BOY3VpcUFzZzdoQ3hoVFpULVlKeDUyRw?oc=5",
-   "norm": "brent jumps 3 6 to 93 90 on houthi claims of saudi strikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FinanceFeeds"
-   ],
-   "title": "Brent Jumps 3.6% to $93.90 on Houthi Claims of Saudi Strikes - FinanceFeeds",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:30:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10293,6 +10277,32 @@
    "ts": "2026-12-28T01:06:05+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0950c0b9fec21a7a",
+   "impact": 5,
+   "line": "Global crude oil prices fell below $90 a barrel despite ongoing tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBweFFlU0NVNUl0MTVwQi1XVmlDNkExa18xLUFOdHNYaVQ0UkRLRGlocUowV2QtWWVjQW9yeGJYTzJDX3k3SXZ6ZXlEUmNjX1F3eDg4bw?oc=5",
+   "norm": "oil falls despite rising middle east tensions brent drops below 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact the revenues of oil-producing and exploring companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "bloomingbit"
+   ],
+   "title": "Oil Falls Despite Rising Middle East Tensions; Brent Drops Below $90 - bloomingbit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T01:15:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11342,19 +11352,6 @@
   }
  ],
  "seen": [
-  "27bb295743c27c4f",
-  "845a8c57ef929d03",
-  "824c5c5fbba1d114",
-  "31209697331b9816",
-  "e8d62351c2a5cb67",
-  "63d1f622d5575425",
-  "834646da4de84444",
-  "452c984e756f4745",
-  "836fc1b2a8f76c13",
-  "3eeb645d259533a2",
-  "dad10a0f0633be8e",
-  "a515abd444d52cdc",
-  "021961507b7a17a4",
   "c667a9c280e6d3e8",
   "cff2b93fc84e58e6",
   "6efe78490c75584c",
@@ -15341,6 +15338,19 @@
   "5a4bbe6d2abf63ee",
   "eb9911d4f1b11083",
   "876c0b2d13ba0378",
-  "610f49a548c6641d"
+  "610f49a548c6641d",
+  "23049b7e376558ec",
+  "22ae31870b9e7711",
+  "0ce0844db19da519",
+  "7731dbf2f3f9370a",
+  "6d1b903fea054d95",
+  "beb3ece9db10649b",
+  "0e1718ce207760a1",
+  "39aced33e854fe29",
+  "b10612a02eeac01a",
+  "5ac178747e89a520",
+  "5a549afd3891f6de",
+  "4f05f5448e4b4219",
+  "0950c0b9fec21a7a"
  ]
 }
