@@ -129,35 +129,19 @@
    "ts": "2026-12-28T20:01:27.538242+00:00",
    "verdict": "mixed",
    "why": "Markets watch foreign money movements closely because they can affect stock prices and the value of the Indian rupee. Knowing it is a global trend helps calm panic about India's specific economic health."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTktfa1M0SkVCMnBja3JaLVduU3psZHVVSkpkTUNpQ3Z2Yno1Nm1JcV9sZlI1Yms0Sy05bGwydlRMai1CakF2MHprQmptNnFfZE1iSXVvdFFOZDdqWFhtdXNfTFMwbGFJZXlEdkI2blAwSko3bEw3QTRIQkRQdGpIU1IzUVEtM1BsLVdhejBtMzhmU214VVV4VkNR0gGnAUFVX3lxTE9mb2U4dlB5LVQ1QWxsTkdOaWRnN0Z3aEU1Q2x0SzViNFBxT2pIOXYyUUdhVnMzNlRoVUNfa3hmTnJwTkxvanpFcklCXzdzM1Q0VWM2Ul9aZ09ac3lOVkdLVUhQcHNpdDNaRWJ4dENRN3VCM0MySC1zaHJtM3MtNFozbDBKRkVVTUdmN0ZzRXdkTC1vMkdDU00xeWxXeVVaeHM3NDJ6eTBV?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Outlook India)",
+   "title": "Iran has set conditions for talks with the United States by demanding an end to sanctions and a naval blockade.",
+   "ts": "2026-12-28T20:16:09.885978+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because tensions involving Iran and the US can affect crude oil supplies and shipping routes in the Middle East. Any threat to oil flows can cause energy prices to swing, impacting importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1c24bbb8da4a440c",
-   "impact": 3,
-   "line": "A news report discusses the outlook for Brent crude oil supply recovery and Woodside.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnFsT3BWQlFxNDJ0c3ltdVdxZmVhUDJrdTg4Umh2bjk4ZHBTcHBNRElUeVlrdmQ2UGtQa3pSTENieEpsN0FGaVl6R2hXaHVkUHFIVGZzbWxSZTZyUDNHTXE0WlphbmlQRHJNdEYtdFdXZnZGa0VNX0V5a184Z2x2b0JVdDZHT1VGMG5oSHhUSzdqb0s2b0ZNTkdpWTE1bnR6?oc=5",
-   "norm": "brent crude oil supply recovery outlook and woodside asx wds",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global oil supply outlook affects energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "Brent Crude Oil: Supply Recovery Outlook and Woodside (ASX:WDS) - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T10:41:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10172,6 +10156,32 @@
    "ts": "2026-12-28T19:12:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "a1611c99cc882735",
+   "impact": 5,
+   "line": "Iran has set conditions for talks with the United States by demanding an end to sanctions and a naval blockade.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTktfa1M0SkVCMnBja3JaLVduU3psZHVVSkpkTUNpQ3Z2Yno1Nm1JcV9sZlI1Yms0Sy05bGwydlRMai1CakF2MHprQmptNnFfZE1iSXVvdFFOZDdqWFhtdXNfTFMwbGFJZXlEdkI2blAwSko3bEw3QTRIQkRQdGpIU1IzUVEtM1BsLVdhejBtMzhmU214VVV4VkNR0gGnAUFVX3lxTE9mb2U4dlB5LVQ1QWxsTkdOaWRnN0Z3aEU1Q2x0SzViNFBxT2pIOXYyUUdhVnMzNlRoVUNfa3hmTnJwTkxvanpFcklCXzdzM1Q0VWM2Ul9aZ09ac3lOVkdLVUhQcHNpdDNaRWJ4dENRN3VCM0MySC1zaHJtM3MtNFozbDBKRkVVTUdmN0ZzRXdkTC1vMkdDU00xeWxXeVVaeHM3NDJ6eTBV?oc=5",
+   "norm": "iran sets conditions for talks with us demands end to sanctions and naval blockade",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical friction in oil-producing regions creates uncertainty for energy supplies and prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Outlook India"
+   ],
+   "title": "Iran Sets Conditions For Talks With US, Demands End To Sanctions And Naval Blockade - Outlook India",
+   "topic": "Iran US talks",
+   "ts": "2026-12-28T16:52:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10205,7 +10215,7 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
-  "876ee45fc6f62665": 1,
+  "876ee45fc6f62665": 2,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11224,12 +11234,6 @@
   }
  ],
  "seen": [
-  "08b4e74ed55f38fe",
-  "0c4d583efa4f1693",
-  "2318e07bc291085a",
-  "de2b9cc1473e3796",
-  "ba9a064eb398e80c",
-  "c8bbae9c44a32c54",
   "391a2611a3829d04",
   "1554ac97d150256d",
   "ca8fd0942a7b1219",
@@ -15223,6 +15227,12 @@
   "974f125f4c9b9250",
   "a6d7c12f77aa7953",
   "7036cda718ad80cb",
-  "948d2c935d88137d"
+  "948d2c935d88137d",
+  "3aae838f953d8886",
+  "6029773350fabe63",
+  "b29f32197c0157fc",
+  "ed25bc2d209b2a5a",
+  "d609997c26750232",
+  "a1611c99cc882735"
  ]
 }
