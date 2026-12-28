@@ -149,35 +149,19 @@
    "ts": "2026-12-28T00:45:53.961029+00:00",
    "verdict": "positive",
    "why": "Markets care because money coming in from overseas investors helps support share prices and overall market health in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG8ydnNjemxJS29mVGVQSzJGYjZTSGhqaGh6dU5BWEdLeWZ5QmpmaTBwbF9HN0xQTUt0Ym1xdkh1VkdUeHpWQ1Z2d3lYUUR5Q2JSNXNMamVJbUR6eXhuR0FDQ0ozc1k3bDVINFREYnRQVXhsMERlRFcyX25pQ0R2QmI1UVMwUmpEQ3F5SjFtU0xVNk1GbnNj0gFWQVVfeXFMTUEzbDFvR0dmRDRvNzNwU1hmclVpYm93QW5ZNkgyTDlZN19rZUlBRTdRQUl0RlU2VGV4U0dOUF9lZ2t1VDU4eU1DSFM3MFhiMzBjTWhWLVE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Recorder)",
+   "title": "Higher oil prices caused the Indian rupee to suffer its sharpest weekly fall.",
+   "ts": "2026-12-28T01:01:30.860462+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee increases the cost of imports and can drive up inflation. This puts pressure on the broader economy and currency values."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d0ec28f54c406e94",
-   "impact": 3,
-   "line": "US crude oil inventories unexpectedly rose by a small amount.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlNXaU1zSUlqSEszM24wWFh5czQ1Nkh3QmdQRkNhRW5Hc1R6d29vRFVHUnJPbmp5WHl1V2JkQjdlWjhLWUwyajhrRTFrOEVHdzlqb1NCeHQ5OUJZWjZVVy1uejVldGtUZzV0ZXJfc3hnVGh3aFI3d0hoeThpbUdHM3V2dFIyT2JvSE9qOGxXdGhaUmtRTXdn?oc=5",
-   "norm": "u s crude oil inventories unexpectedly edge modestly higher",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Slightly higher US oil inventories can influence global oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-23T15:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10259,6 +10243,32 @@
    "ts": "2026-12-28T00:30:09+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "37382766c8bb00be",
+   "impact": 6,
+   "line": "Higher oil prices caused the Indian rupee to suffer its sharpest weekly fall.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG8ydnNjemxJS29mVGVQSzJGYjZTSGhqaGh6dU5BWEdLeWZ5QmpmaTBwbF9HN0xQTUt0Ym1xdkh1VkdUeHpWQ1Z2d3lYUUR5Q2JSNXNMamVJbUR6eXhuR0FDQ0ozc1k3bDVINFREYnRQVXhsMERlRFcyX25pQ0R2QmI1UVMwUmpEQ3F5SjFtU0xVNk1GbnNj0gFWQVVfeXFMTUEzbDFvR0dmRDRvNzNwU1hmclVpYm93QW5ZNkgyTDlZN19rZUlBRTdRQUl0RlU2VGV4U0dOUF9lZ2t1VDU4eU1DSFM3MFhiMzBjTWhWLVE?oc=5",
+   "norm": "oil prices push indian rupee to sharpest weekly fall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher oil prices and currency depreciation impact cost structures.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Business Recorder"
+   ],
+   "title": "Oil prices push Indian rupee to sharpest weekly fall - Business Recorder",
+   "topic": "Rupee fall oil",
+   "ts": "2026-12-28T00:03:56+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11308,12 +11318,6 @@
   }
  ],
  "seen": [
-  "7321245cf1cd1751",
-  "8a467b2823b6768b",
-  "43c9e538ef006350",
-  "59da9ac0249db673",
-  "8097c1ca00f39194",
-  "d468c3126bcc8639",
   "e66d70e16b362efd",
   "4683a96935f4f428",
   "f78781d713db8917",
@@ -15307,6 +15311,12 @@
   "2d00686b4661abe9",
   "ebd05a8a11d9882f",
   "c65335124650fb07",
-  "f2a5ac92ef297622"
+  "f2a5ac92ef297622",
+  "23e1347427318374",
+  "62490fc76c7804d5",
+  "948b9a5cf56bbe08",
+  "2653b7929a26d1bf",
+  "37382766c8bb00be",
+  "109ff2bf663f43c4"
  ]
 }
