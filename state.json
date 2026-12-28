@@ -99,35 +99,19 @@
    "ts": "2026-12-28T19:15:55.480122+00:00",
    "verdict": "mixed",
    "why": "Markets worry when political leaders clash with central banks because it can affect interest rate decisions and overall economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZEZHlwTFVIT1dfa2VoZmV0RjV6TjlvdFVFbkhyTFotWnc3a252TnBvd1ZyVzI3d29tMzBTMUJUQ1M1WVRVbmJhYjJZb1RUN3hYMXR1QWdGUTYtenA1aGY3TGdhZE1aNGJOYjE2amEyX2hGcXJ0QW1Ec2RPcXp6aG1yRFFBSXRrT2Q5R29qNUsxZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Crude oil prices dropped sharply after a sudden overnight price increase.",
+   "ts": "2026-12-28T19:57:14.665679+00:00",
+   "verdict": "mixed",
+   "why": "Oil price movements matter because they can influence fuel costs and overall inflation in the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6653c61cec97442b",
-   "impact": 3,
-   "line": "Weekly U.S. crude oil supplies showed an increase according to a report.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVQ2SkNNSzZLXzdISUQtdzlvUVF2VXJfRGo2V1BYbHhlOEhVdlB5M0pHTmFnLVdCUkZmckkzbUZVNDZiWHpXM05Nd3phMXdDd01GSHFVQ0dYek5BQjl5S3Q2X1BlQ1doejVPc0tNbWRJNEhLRmkyQzNFTl9zUWdUeTlRTXM2elZKQmpBNTN6TlJaamt5bWdEQWh1YUhtVXptc1B3Sm9jWUVPdk1mZGZSMEZR?oc=5",
-   "norm": "u s crude oil supplies report a weekly increase the wall street journal newspaper",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "U.S. inventory changes influence global crude oil price trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Magzter"
-   ],
-   "title": "U.S. Crude Oil Supplies Report A Weekly Increase | The Wall Street Journal - newspaper - Magzter",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T10:50:59+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10142,6 +10126,32 @@
    "ts": "2026-12-28T18:11:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1b0191e5c477d8df",
+   "impact": 5,
+   "line": "Crude oil prices dropped sharply after a sudden overnight price increase.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZEZHlwTFVIT1dfa2VoZmV0RjV6TjlvdFVFbkhyTFotWnc3a252TnBvd1ZyVzI3d29tMzBTMUJUQ1M1WVRVbmJhYjJZb1RUN3hYMXR1QWdGUTYtenA1aGY3TGdhZE1aNGJOYjE2amEyX2hGcXJ0QW1Ec2RPcXp6aG1yRFFBSXRrT2Q5R29qNUsxZw?oc=5",
+   "norm": "crude oil prices pull back sharply after overnight surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices saw a sharp surge followed by a pullback.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Crude Oil Prices Pull Back Sharply After Overnight Surge - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-28T19:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10161,7 +10171,6 @@
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
-  "43bb236ab1111bb6": 2,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
@@ -10172,6 +10181,7 @@
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "734cf5b305666883": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
@@ -11195,12 +11205,6 @@
   }
  ],
  "seen": [
-  "0f8762d50f6feaec",
-  "478ebfc07e0beff6",
-  "151439f123db3795",
-  "d7297bd0eb206d82",
-  "d6383394dd1a7edc",
-  "055246e5656856bd",
   "0f16c5e6a8d02d80",
   "f2184de4cf49de80",
   "24759a862d13e113",
@@ -15194,6 +15198,12 @@
   "fe28a90fea415c63",
   "f7c2c3e3c6878f81",
   "0f936abca34abc18",
-  "f9650366f7552685"
+  "f9650366f7552685",
+  "0217fa8ab01e9317",
+  "9b83ab41fb7e036f",
+  "457ec752e48761db",
+  "aa130089c4c1b5ac",
+  "1b0191e5c477d8df",
+  "43bb236ab1111bb6"
  ]
 }
