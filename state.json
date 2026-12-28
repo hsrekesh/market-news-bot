@@ -1,63 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "35d76c17687c86e6",
-   "impact": 3,
-   "line": "Brent crude oil prices are currently searching for a higher low level in market trading.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVDhWZlYzbjRvNUJPSVZvdWVHQkZBTjUwSDh2aUQ4NlFVQVFSZkFEWEpvQXFwejVGUEN6N2FWX3FENzVlU3J0ZUk4R2IzSThlLTlSTzZ2bnVjaUw4M2pTTFlTWm9rUTlFRjR1UEdlMjNDVEd5U2s0M25QaDBYWjRBZi1zTnpOR2J6RDdHM0VTOVpnZXR6LWE2YmNpLVVzbllqQjhkMGUzRHZXNmluckVtdHJ2VkZKQzdrLWpyWEJNRF9xZlhPc2hkQ0lHS1UzUzI3QURmWnFabEdLTlg4?oc=5",
-   "norm": "brent crude oil searches for a higher low analysis 24 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price trends directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Searches for a Higher Low – Analysis –24-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T03:13:51+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9d0a11871d72b700",
    "impact": 5,
-   "line": "Brent oil prices fell after Trump announced a Russia-Ukraine Christmas ceasefire.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd21rSU0zeEpEaTlxaW1DNHVWN1E3Sk1EN1RnXzE2aC1ITFR5ekkyM2txOHAyVWRJNWp6aUV0bHprLVBSVW9UcTQyMHVjVXNDNUZFMnRrWG02MEJ3TEFVMFRZTWwtRUpsYUl1dzltR1Z2eTBuQTktNGYtTGI4M2lnWmlObmVzX093ei14c3dIMlhNZ1F0WDd5MkdaUUk0ZGNTazdKMEVtOXpfWFBpdUJvRXRTQ0l2eDVyLVBwSzR1OUhyXzVLdGZJemNMNHdRQ2pHbGJLX3Z5STVvRFhWam9mQmYxb21JSzhlb3VydGhRWjl5djRoRHlGS2pKeW53X3BPN2pJbtIBiwJBVV95cUxPUXFGTDRGcVJwc2xxbjFEWWlTd1BLTVF0Z3lSSkVNQzZEVmZyUDdWWGIxcVdsSHhMSkV6Z1I5bllWWlNDR19OU1pRa1AyenpyOFg3UTJlUGp0WVBueFhGUjFLXzJLckxmMEw2Wm5XZnEweEhjblJwRUo0UzZBLVQ4NEhLZUtjR2NLNUhzZTUzV0NudDMzRWFNaFZqc2pwcDYzN1VGZHExbVR2RDBuVjQwbk5icWlDY3lXTmprbWFZRVVFcUZRenhaSVd3c3VYLTREM2JLVTVqVU41UGprSjM0czNEZ19aVlQ5YVl2YVJoc1hqN0htclFXV1FwaFNtN3AyMUxkUGoyTzRReGs?oc=5",
-   "norm": "crude oil price today brent futures fall after trump announces russia ukraine christmas ceasefire",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce input costs and revenues for oil-producing companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs can boost vehicle demand and reduce operational expenses.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire - BusinessLine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T04:16:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTcyWXVhMjU3T1hnV2Roa1NfVGd1NUZTQVVjTldHdFJwN3ZIal9xclp5QV9CaWlUQjVNRnRDbFdjMjRDSEZLbGlIQkJfS1JldGdhSE5nQ1pDeWlmbndQVW9zaDZnU3c3VXBTaC1qUk5iaHVMMUU1MUU4TzJDTzZqOWJ6MEVuZGxQeG51d1dPWTNtTUFmejFmRnBDTDhpdkk3UENBbzNBWGVuMWlrLXliNVpoY3NsakJ1OHNRYWplZU52cEtOdlNTS1M5azNxcHFNSjVNdEszZ9IB2gFBVV95cUxQR0tHMnlhLXE1dzBVTWtsY3ZLNkFJN2RrR2o2cnUyX3RUQmhEcmt1NkMzcVBiVWhIeVV2Y1lwdDZoWlo2cm9LSzZiYTA5bGpPNXZvVUhoUkV2RGNmM1hPLTAycVRUX21jSHNzQ0s4VmJYcWE3djVMQ056NktzVlNrRFQ5U3RyR1BGSmpiY1p0QTFXVWNabnY1cDZ3dHd2OGJuNmFtbHFjSlRjQmQ5MzZZMEkyN1N6QXlhbVVkUklfUDA5QUQ2X1hWdFc5cGowYVN1QktJblJ4QWxGUQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Rediff.com)",
+   "title": "Indian stock markets fell due to losses in banking stocks and foreign money leaving the country.",
+   "ts": "2026-12-28T09:01:27.784056+00:00",
+   "verdict": "negative",
+   "why": "Markets care because banking stocks and foreign investments form a massive part of the total market value and drive broad index movements."
   },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkw1eEREN09oOFdyTnVtSHdvbFhlM1ktNGFQbU8zOHZodVRjS1RoeVFOUGg1RVJ4Zld3S1djTm1nOFd2WVlnd1pIZ2t6RzJlUC02VGdvTWZ2UHRtN1g2Y2M3NndkYVktN0dnNkJyOHJ1VlR3OFF2MDAzbk9FRGpFY0U1UXJBM3dYQjFFeHdOaXVseFcxSl92c3JjV1VfWVpIRE1uM2w1Z0RWeWRZMEVFVGRwYTNOYUNW?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Türkiye Today)",
+   "title": "Donald Trump labeled the US Federal Reserve as the biggest enemy of the United States.",
+   "ts": "2026-12-28T09:01:27.784056+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because political attacks on the central bank raise questions about the future stability of interest rates and the US dollar, which guides global investments."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10098,6 +10062,52 @@
    "ts": "2026-12-28T08:40:37+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fe3f8a159c395232",
+   "impact": 5,
+   "line": "Indian stock markets fell due to losses in banking stocks and foreign money leaving the country.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTcyWXVhMjU3T1hnV2Roa1NfVGd1NUZTQVVjTldHdFJwN3ZIal9xclp5QV9CaWlUQjVNRnRDbFdjMjRDSEZLbGlIQkJfS1JldGdhSE5nQ1pDeWlmbndQVW9zaDZnU3c3VXBTaC1qUk5iaHVMMUU1MUU4TzJDTzZqOWJ6MEVuZGxQeG51d1dPWTNtTUFmejFmRnBDTDhpdkk3UENBbzNBWGVuMWlrLXliNVpoY3NsakJ1OHNRYWplZU52cEtOdlNTS1M5azNxcHFNSjVNdEszZ9IB2gFBVV95cUxQR0tHMnlhLXE1dzBVTWtsY3ZLNkFJN2RrR2o2cnUyX3RUQmhEcmt1NkMzcVBiVWhIeVV2Y1lwdDZoWlo2cm9LSzZiYTA5bGpPNXZvVUhoUkV2RGNmM1hPLTAycVRUX21jSHNzQ0s4VmJYcWE3djVMQ056NktzVlNrRFQ5U3RyR1BGSmpiY1p0QTFXVWNabnY1cDZ3dHd2OGJuNmFtbHFjSlRjQmQ5MzZZMEkyN1N6QXlhbVVkUklfUDA5QUQ2X1hWdFc5cGowYVN1QktJblJ4QWxGUQ?oc=5",
+   "norm": "stock markets today sensex nifty down on losses in banking stocks and fii outflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Losses in banking stocks pulled down the sector.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Rediff.com"
+   ],
+   "title": "Stock Markets Today: Sensex, Nifty Down on Losses in Banking Stocks and FII outflows - Rediff.com",
+   "topic": "Stock market decline",
+   "ts": "2026-12-28T05:06:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2b4baa9df90e3459",
+   "impact": 5,
+   "line": "Donald Trump labeled the US Federal Reserve as the biggest enemy of the United States.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkw1eEREN09oOFdyTnVtSHdvbFhlM1ktNGFQbU8zOHZodVRjS1RoeVFOUGg1RVJ4Zld3S1djTm1nOFd2WVlnd1pIZ2t6RzJlUC02VGdvTWZ2UHRtN1g2Y2M3NndkYVktN0dnNkJyOHJ1VlR3OFF2MDAzbk9FRGpFY0U1UXJBM3dYQjFFeHdOaXVseFcxSl92c3JjV1VfWVpIRE1uM2w1Z0RWeWRZMEVFVGRwYTNOYUNW?oc=5",
+   "norm": "trump calls federal reserve biggest enemy of us worse than china or russia",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Türkiye Today"
+   ],
+   "title": "Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia - Türkiye Today",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-28T08:33:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10120,6 +10130,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5ccc6213205b247d": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10138,6 +10149,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "d8c72c4a9cc9ee70": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11147,19 +11159,6 @@
   }
  ],
  "seen": [
-  "55d0c91e0bbf497c",
-  "dfbf614814a44045",
-  "d8c1d21525a2a011",
-  "8d193991abc82a5d",
-  "90747489c15a333b",
-  "05648b6f45d8aa99",
-  "c3834f1de9d0b88a",
-  "1f299a1211b41dba",
-  "b1fa91afba51c799",
-  "d0ec28f54c406e94",
-  "d7509b9f1449b8ac",
-  "18426b601e7a6971",
-  "932e506c3f01f047",
   "d9ec7eea2cb84a22",
   "44aaf0330c45898c",
   "3a9e2390f1e50fe2",
@@ -15146,6 +15145,19 @@
   "67809dca4ee61eae",
   "52feb79cf84bcdc8",
   "ffe48f67d77628bb",
-  "41109dbde2206536"
+  "41109dbde2206536",
+  "dd365d121841a70f",
+  "6dd02cce3649ab91",
+  "f694dd9c610ed98b",
+  "89822cf68830ac62",
+  "bb07d768ee88d366",
+  "1ed052595ba1f2ba",
+  "08fdf684cdd8d23b",
+  "6cc7789d2224ebd7",
+  "e9e878b6e2b84d00",
+  "3bfa92988b0a00f7",
+  "fe3f8a159c395232",
+  "4e0a873f4cb52aaf",
+  "2b4baa9df90e3459"
  ]
 }
