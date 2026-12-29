@@ -39,35 +39,19 @@
    "ts": "2026-12-29T06:15:52.751905+00:00",
    "verdict": "negative",
    "why": "Higher oil prices can increase costs for energy companies and influence overall inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXZBTDNobjNaMGQ1RGtFcF9nbjRIaGpubkdTQ2puXzkzOEdPakZ5eTZ3b18yN1Zhcy1jVnBxZGRPRjdPcEM3dDhHRlNvMGZDRF9ZQjdJMkZYeG9lVEtZYlJVZnlyZDhBOFVwWDZLV3p2ekpmUDlrbzludVpWYlZIekJXTmNSaWxkY3VFbjRLWQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CEOWORLD magazine)",
+   "title": "Global oil prices fell slightly in early trade, with Brent futures trading at $90.06.",
+   "ts": "2026-12-29T06:31:11.659122+00:00",
+   "verdict": "positive",
+   "why": "Markets track oil prices closely as they influence energy costs, inflation, and import bills for oil-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "999e61b32f10d861",
-   "impact": 6,
-   "line": "Foreign investors put 30,684 crore rupees into Indian stock markets in December.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVVLcFM5c0Q3RDhqV2JXNGRqT256SWVZT2lwSV9Da3AwemkxUE95WTk4Z1dSNHByZmlKakg2WVlzT18wSllBOTl6aFVZWEZPXy1jWXViT25oYWNIdUM0OVR0Y3Q4VVk5dTBYcWUzVndjcTdDUWhKMnV4b2drOXBkcG5sSFZiNUJJa3UyVjlYMkZEbVk?oc=5",
-   "norm": "fpis invest 30 684 crore in indian equities in december",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign money flowing into equities often supports large cap and infrastructure companies.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "News On AIR"
-   ],
-   "title": "FPIs invest ₹30,684 crore in Indian equities in December - News On AIR",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-24T19:14:36+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10042,6 +10026,32 @@
    "ts": "2026-12-29T03:22:49+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "06636736a1c52ecb",
+   "impact": 5,
+   "line": "Global oil prices fell slightly in early trade, with Brent futures trading at $90.06.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXZBTDNobjNaMGQ1RGtFcF9nbjRIaGpubkdTQ2puXzkzOEdPakZ5eTZ3b18yN1Zhcy1jVnBxZGRPRjdPcEM3dDhHRlNvMGZDRF9ZQjdJMkZYeG9lVEtZYlJVZnlyZDhBOFVwWDZLV3p2ekpmUDlrbzludVpWYlZIekJXTmNSaWxkY3VFbjRLWQ?oc=5",
+   "norm": "oil prices fall early as brent futures trade at 90 06",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude prices generally reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "CEOWORLD magazine"
+   ],
+   "title": "Oil Prices Fall Early as Brent Futures Trade at $90.06. - CEOWORLD magazine",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T02:17:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10069,6 +10079,7 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
+  "6a88bbab66e3c3c8": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -11094,29 +11105,6 @@
   }
  ],
  "seen": [
-  "0ddafa03691efe0b",
-  "30b74b66ee305ff3",
-  "efbe4f8b351b3b0a",
-  "ccce16f9dd12c965",
-  "342825d98876a492",
-  "d28269df317d9f0c",
-  "dc706813e2d9b6c2",
-  "187fa90c6f4b5b24",
-  "d99e4b1cbd629ae7",
-  "3c4b2e38a4b9e15b",
-  "c83f31ae41845bd9",
-  "a24817ea5c897d69",
-  "a4ca174161dee4b8",
-  "02f9c9b2f62d2892",
-  "689b874f7e97320a",
-  "e352a7211a3412bd",
-  "f54426f9dc86ec8e",
-  "df144f0ea17dd4e8",
-  "5f91e465c8804977",
-  "4ad3564ae970d898",
-  "8e428a7a58925af3",
-  "ac963cd96c4dd9de",
-  "8e7c60ec8ba4b9ad",
   "e8310e54efdd281f",
   "3a06128a374d7b6f",
   "831aa9ddcfb61442",
@@ -15093,6 +15081,29 @@
   "64321bb8e9039528",
   "a00d4c6f7c4f2bf2",
   "3adb9655e5bfe269",
-  "b21255232c9b589b"
+  "b21255232c9b589b",
+  "0e50a82195f4667a",
+  "ec140302fba776d9",
+  "5516ef8bd7347b0e",
+  "d3846e3f652d397f",
+  "ddc107624118b532",
+  "acd12b3fc4c2813f",
+  "6daec344a903ed43",
+  "b4c1717da454bdf7",
+  "6481572246181f73",
+  "1748eeb0e94235f3",
+  "8119034ae6b30113",
+  "ac1585c905a4da41",
+  "eb2150b47b7bf90a",
+  "a202102cc1cc422d",
+  "a3408a02e5684dc8",
+  "e5765cb2f99d226e",
+  "7b7277e23605a39e",
+  "276f2308148a197c",
+  "b5655eb4898377ca",
+  "3c63ecab335d4129",
+  "01af8efc536a8743",
+  "61aaa8dd898a2692",
+  "06636736a1c52ecb"
  ]
 }
