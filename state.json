@@ -19,40 +19,19 @@
    "ts": "2026-12-29T12:01:26.391819+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports most of its oil, and higher crude prices increase overall costs for the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUJpdG5uQS1sMUM0Szk5UUFlRGZnb1BocEVoeDFHb1RjSEljcWRUb2tYNWNSYUJKMUxqb1RYX3laQ2J3a0RIci1EcUl6bFZvdVpXMlpJTjlMdDgyNUE1LVJGd1c0WkdvY0dUSXQwQjdiTjN0NFhaYU5LVllHeFppTE4yQTVmQTNhX1ZFekc1cndGbDE3MTNIXzRIcWF4b1FsVWg4amxrX3NVUUY2RmVr?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Invezz)",
+   "title": "Oil prices are currently rising even though forecasts predicted cheaper crude oil in 2027.",
+   "ts": "2026-12-29T12:15:53.903952+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because unexpected rises in oil prices can disrupt inflation expectations and increase costs for energy-dependent businesses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "1c21581e03c7a202",
-   "impact": 7,
-   "line": "Reserve Bank of India officials warn that inflation is becoming deeply rooted, signaling more interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXdPX25DM1lzYnRjTVNGVjNfYVQ3SkpLOThROW1iOWowWTBCU3Y0WnJ2YzFjYldGZDFvZjQ0TWlfNUZBMDBnOWRtNHNwQmFkTDR6SEo4S3AySEJJTW1WV1U5eUhFdlNNVmpWVkd3dS1lX1dDWmdFcXVsb0x1aU52ajJYcTJqRktCMng4LVNNUTRyU1c0dGVPa1p1UzFlMlJvaEh3dHdVVWg1dk9NRGtwWFdTRUU1UnNEQ0JnQU1OaVhrQjJScHNLb0ZWZS16RmNyUDV3ZFI0MnQtM1hFTTI3MWgzSDDSAeoBQVVfeXFMTWtISHVULWd3OVVpbTByVXJJc21EUnRXbUxfdVRGSDJleGZmLXM0cGlrSnI1NWpGLXkwRmZ6RklPWUgxNzdFd2p6andvWU8tdGkzallSeURvUmhuTUpCOHRVUk1RZTdLYUJXVm45Y2ozWDVORE1LaVY2TU0ya1ByR3pqOUN3akJsT2ZULWdpbWZDUEdIOVdvaExXRWVEVGp0RThKZFNMSGx0NzNLZXRRRWNKV0lpVl9PM2k5bFRBbl9aR2xkRTZhb0s4RWZTRGE0dkZTbVNOYWZzaVpFSmNqZGZOTjFWYk9tQjJ3?oc=5",
-   "norm": "more rate hikes loom as rbi officials warn inflation is becoming entrenched and broad based",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher interest rates can slow down loan growth and increase borrowing costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher interest rates make home loans expensive, which can reduce housing demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "More rate hikes loom as RBI officials warn inflation is becoming entrenched and broad-based - Business Today",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-25T09:37:34+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10062,6 +10041,32 @@
    "ts": "2026-12-29T06:13:43+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8997ea6bae551314",
+   "impact": 5,
+   "line": "Oil prices are currently rising even though forecasts predicted cheaper crude oil in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUJpdG5uQS1sMUM0Szk5UUFlRGZnb1BocEVoeDFHb1RjSEljcWRUb2tYNWNSYUJKMUxqb1RYX3laQ2J3a0RIci1EcUl6bFZvdVpXMlpJTjlMdDgyNUE1LVJGd1c0WkdvY0dUSXQwQjdiTjN0NFhaYU5LVllHeFppTE4yQTVmQTNhX1ZFekc1cndGbDE3MTNIXzRIcWF4b1FsVWg4amxrX3NVUUY2RmVr?oc=5",
+   "norm": "why oil prices are rising despite forecasts of cheaper crude in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Why oil prices are rising despite forecasts of cheaper crude in 2027 - Invezz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T10:58:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10077,6 +10082,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "21b819a5795549dd": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10099,13 +10105,13 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ea63db1d44e6fde4": 1,
-  "ec9b15aed8e7cdbd": 1,
+  "ea63db1d44e6fde4": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11115,25 +11121,6 @@
   }
  ],
  "seen": [
-  "b930eee7ff9da9df",
-  "8161ebd8150e1599",
-  "d28a53c830d08026",
-  "6ccbd4f7d4fd5fd1",
-  "babd7e5683094a72",
-  "c106ba8b8b19effb",
-  "13882707466c5d25",
-  "4525a26321e76429",
-  "49b2d45c06b59e23",
-  "83ea5e49c11eaa59",
-  "ee99da501f8547bd",
-  "c51075d3a6dc6522",
-  "b8c781c58aa869d2",
-  "ed35a26d257c03a1",
-  "25e956a154672f14",
-  "f68dcd0665e5ad8e",
-  "8fdfbb6483fbcedc",
-  "8a8812f3f2e57887",
-  "ec8ade8feaeb6456",
   "04b3237d4949dfbe",
   "6020093c52edbfad",
   "6e4ffc75c085c958",
@@ -15114,6 +15101,25 @@
   "c417d81be8faa1b2",
   "2547f3dbdc761252",
   "c46ed03b1f82b9de",
-  "e021eadaff1711de"
+  "e021eadaff1711de",
+  "5e1c372698a44c69",
+  "e46b58605a161355",
+  "f748fa0992485047",
+  "9e3deee425f4c6dc",
+  "761572f01da58a76",
+  "e49f8a8013ac4a46",
+  "2848431855b7cc36",
+  "728c574f58a1cecd",
+  "5390a945aa8d1ea9",
+  "ff0acde94709583b",
+  "fc23d9205aa06f77",
+  "d7b6b80b54cf7b92",
+  "feb53f2ff9737dd8",
+  "9d9f56ad8cb42dde",
+  "5d0c3d447cf95783",
+  "7b2b30e15c08738e",
+  "ec9b15aed8e7cdbd",
+  "02df2be92a226076",
+  "8997ea6bae551314"
  ]
 }
