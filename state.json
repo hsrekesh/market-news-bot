@@ -169,29 +169,19 @@
    "ts": "2026-12-29T07:45:51.700939+00:00",
    "verdict": "negative",
    "why": "Higher global oil prices increase import costs for India, putting pressure on the country's trade balance and inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tdzZPNTRLT2Vick1KSllLbktkMnI1SndUQWYxSExZNjZqc1diZEg5YmsycEhkWk9oZkRKX0pwaTVXNVRoRHBLN0VwTHpQMGtqUzRoTGppbVpMdVFBdngtQ0lURWFzcDlPY0k3VzRsQlo0RzZPbjZN?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Oil & Gas Middle East)",
+   "title": "Global oil prices rose to $90.56 per barrel due to attacks.",
+   "ts": "2026-12-29T08:16:14.562408+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its crude oil, so higher prices strain the country's import bill and stoke inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "32065c64659838e8",
-   "impact": 5,
-   "line": "Upcoming stock market movements will depend on government budget expectations, global signals, and foreign investor money.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZ0ZFpPLS1lcXEtUHFVTGZZWldUWm1xQmExLTVVRDRCaUpKRlU2WUEybTVlb3VfZnJzSm5oX3lSeFRYcTYtOVBGYVpyYnlvWjRTanRuSlRTX3dKajk1SHk5X0RlUnJsdnlvLU1sbUUwNU1ZTy15TUFiNTJFYzRJSzN0c0hfSFFpT3FENUtCNFNJNkY3Y0x6QWU0eXI0WGYyZFpBTmYxRmFFeUlicUJHRC1yTHFoVktNc3dMTEdrOGg4V01EbmcwS2pSc2RCQVFkSnBudmF5dGFfanlSeEgwcXU5NGVLeUZQRHVFZmZ5QlpIV0gzQmfSAfsBQVVfeXFMUFhVaUdaaE9IamNDUUxtN2EyUmlyOTdFM3o5SUxZSFYtaTlReHF3LUF3MFhWVnJKZ2RkUWNkcFZoQ1FkRWZfekpvRkNyZEtzd25RNG9iUEpiQjFVOXhkTDNmUFVjMVc4T1RUdnREeXBhTXhXc01wYWV0bi0tXzFsbnB3ek5LQzlHMDJuVFVuWGo5VlVtMFNvQ0hmamxnLU4tcUw0bWcwZ2dwRHJqUWhsWEkzdlhyZXdkdjhfMER4TGdweGdUczhEWDhSbUtLcklXYzQ2ZG9BZElHWkFYclZCREVaanZ2eUVfaE0zLW9pSWt3SENOc0xNX2JPeEE?oc=5",
-   "norm": "markets next week budget expectations global cues and fii flows among key triggers for d street",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street - Business Today",
-   "topic": "market triggers and budget",
-   "ts": "2026-12-25T02:40:05+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10196,19 +10186,40 @@
    "ts": "2026-12-29T07:47:34+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "005466a7722a8e23",
+   "impact": 7,
+   "line": "Global oil prices rose to $90.56 per barrel due to attacks.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tdzZPNTRLT2Vick1KSllLbktkMnI1SndUQWYxSExZNjZqc1diZEg5YmsycEhkWk9oZkRKX0pwaTVXNVRoRHBLN0VwTHpQMGtqUzRoTGppbVpMdVFBdngtQ0lURWFzcDlPY0k3VzRsQlo0RzZPbjZN?oc=5",
+   "norm": "brent crude at 90 56 on attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Oil & Gas Middle East"
+   ],
+   "title": "Brent crude at $90.56 on attacks - Oil & Gas Middle East",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T08:01:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T05:31:24.072637+00:00",
- "last_risk_check": "2026-12-29T07:15:52.016829+00:00",
+ "last_risk_check": "2026-12-29T08:16:14.562408+00:00",
  "last_wrap": "2026-12-28",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10250,10 +10261,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-15T08:31:03.514042+00:00"
-  },
   {
    "score": 44,
    "ts": "2026-12-15T09:45:44.151490+00:00"
@@ -11249,17 +11256,13 @@
   {
    "score": 56,
    "ts": "2026-12-29T07:15:52.016829+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-29T08:16:14.562408+00:00"
   }
  ],
  "seen": [
-  "310c855b75cd4e56",
-  "b3c9fb13c7b6b832",
-  "858dd485b7de8c69",
-  "1e08c300eb511e5e",
-  "0e285172ed6ef90c",
-  "f71212e44df447c8",
-  "4d08c888fe3ecfb5",
-  "94765569b4f21fe6",
   "63d325ebb5588f0e",
   "75348d42506704a0",
   "6eebf1edfa45e160",
@@ -15251,6 +15254,14 @@
   "8aa3edd3fc14410b",
   "1f26ded2cbb7d8ea",
   "4e6c8b629ef303cd",
-  "680abbc838d312c1"
+  "680abbc838d312c1",
+  "428944c6be796168",
+  "286b152d27fe800e",
+  "270033deccedbee6",
+  "2b5cdf15091bb568",
+  "586fcbb5d5805563",
+  "9e4574019fca91a3",
+  "54351cee2f5976a8",
+  "005466a7722a8e23"
  ]
 }
