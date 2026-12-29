@@ -139,107 +139,19 @@
    "ts": "2026-12-29T13:31:15.173308+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in investment limits can alter the flow of foreign money into Indian state-owned banks, affecting their stock performance."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVI1bjlPMUR5WVVRNFp6MXdyZHZ0QTc1TVhzQmhDWjZVZHlaZWpvZkwzcUR0VTY3b0RMVGlYZ2tJdnlaamVQYnZfa1lGRkRhYWd4QjU5VGIwMl9xczFpNDJLVjQ2MDJ1TkhEQ1N6bExNWnk4NEw3UnI2dlJDZDd6YXZwTmMxSE1VSXBKd2lFRUR2QkhBX1MzMTNmbGpYVU10Tm5OTjd0ZlBFc2s?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (AL Circle)",
+   "title": "Iraq announced a new oil delivery policy following the closure of the Hormuz route.",
+   "ts": "2026-12-29T14:15:56.866834+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any change in oil delivery or routes during a closure can impact global crude supplies and prices. Higher crude prices directly affect India's import costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2cf749f0c27990b0",
-   "impact": 5,
-   "line": "UBS forecasts gold support at $3,500 due to expected US rate hikes in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUl4amJJT09GckhTbFVjRzZhWC04dUlBSGx1SjVxZjBjSnk0OVlpZFpPYm1LZlNtdHhZT25xMTcyZHdENFlla2dxSUpSWVJMQWNzbHRzb3FES25PNHRVRnAwT1U0djJjRVdWdkEwdk5tZkVKM2doNkRDSVJKSExZdTAyVHJWZGhlbk5BcVBtRzBMeFNjaERCWFd2R3NYQVZ5X1REWko4d1poZTR2cWJXX3Q2czBCRTdRdTZjbi1ESmpyQTlvMzZRaUJ4dURDcnZxdXp1NWx5cmZyTmM?oc=5",
-   "norm": "gold price forecast ubs sees 3 500 support as two more fed rate hikes threaten bullion in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower or pressured gold prices can weigh on metal and mining segments.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Upturn"
-   ],
-   "title": "Gold price forecast: UBS sees $3,500 support as two more Fed rate hikes threaten bullion in 2027 - Business Upturn",
-   "topic": "Gold price forecast",
-   "ts": "2026-12-25T13:40:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ac267febcbd24e02",
-   "impact": 5,
-   "line": "Indian stock market indices, Sensex and Nifty, closed higher as investors awaited the US Federal Reserve decision.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTAyUmhBWF9sckdHRDhaSF9iSHRfWDE2czNFSC1VVWxWdFJRdE41NEQ5ZTZfMy1pSkpFbGdENjh2LWtHbElwbW5QUjYyVHQwQmd6UnlpWlh1QTdrdEhDVEN4TVBVWUpNaVRFenlKYV9mMHBsbm1jZE1WaUVicWxuNWVoT2V6NGJBSHBkSDdoTDJlS0g3Z3hJYzFQdmdBdC03T2Uw?oc=5",
-   "norm": "sensex nifty close higher as investors await us federal reserve decision",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision - INDIA New England News",
-   "topic": "Sensex and Nifty",
-   "ts": "2026-12-25T16:01:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "286e0e1d5e2245c8",
-   "impact": 5,
-   "line": "The U.S. will keep tariff-free access for Indian generic drugs under a trade agreement.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhrWGRfbmF4VTVmRzRvX2E3OEpibnhKVkpiOFREX29ZRTY1MTRDYU1vZlpCQ09SN3J1OEVLRUZjbEtuX29EOG1hZUxHSFZWMDFtQ0d4ZVdiTGd4RjZoa0x3R3c4M3hKMTBQMTA3QnJaMU1sby15eDE3b0w1d0F3VTZLakRYa19sN1BJVWFEVHZzSjNkVjFTVHFVVzRnckwxWTdHNUtwTUFYNGlPU2tv?oc=5",
-   "norm": "u s to maintain tariff free access for indian generic drugs under trade agreement",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Continuation of tariff-free access to the U.S. market benefits Indian medicine manufacturers.",
-     "sector": "Pharma"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "U.S. to Maintain Tariff-Free Access for Indian Generic Drugs Under Trade Agreement - INDIA New England News",
-   "topic": "US Pharma Tariffs",
-   "ts": "2026-12-25T15:39:13+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d8e99f5725fcf43c",
-   "impact": 3,
-   "line": "China's central bank meeting hints at potential rate cuts and economic support measures.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zOFpyaEtrWGlSc3BkU3ZsZ2RySEl4TXlfSFFCR09XVl9DVTNMRjNlaHNlTFJWTTJEanZWUVZOcEx2YllSQmI2cy1xb3M4SmVmbDdzd1g2aU9CQXd3VGw4dzIwZEFjdml5eWJORDJzaXFjQXl5N0E?oc=5",
-   "norm": "china s pboc monetary policy committee meeting first flags reserve requirement ratio and market stabilization mechanism fueling rate cut expectations",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Economic support in China can boost demand for metals.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "China's PBOC Monetary Policy Committee Meeting First Flags \"Reserve Requirement Ratio\" and \"Market Stabilization Mechanism,\" Fueling Rate-Cut Expectations - BigGo Finance",
-   "topic": "China monetary policy",
-   "ts": "2026-12-25T15:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10181,15 +10093,114 @@
    "ts": "2026-12-29T13:40:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2c1a978ca2cf4010",
+   "impact": 6,
+   "line": "Iraq announced a new oil delivery policy following the closure of the Hormuz route.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVI1bjlPMUR5WVVRNFp6MXdyZHZ0QTc1TVhzQmhDWjZVZHlaZWpvZkwzcUR0VTY3b0RMVGlYZ2tJdnlaamVQYnZfa1lGRkRhYWd4QjU5VGIwMl9xczFpNDJLVjQ2MDJ1TkhEQ1N6bExNWnk4NEw3UnI2dlJDZDd6YXZwTmMxSE1VSXBKd2lFRUR2QkhBX1MzMTNmbGpYVU10Tm5OTjd0ZlBFc2s?oc=5",
+   "norm": "iraq announces somo port delivery crude oil policy amid hormuz closure",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in oil delivery policies and route closures affect oil supply costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "AL Circle"
+   ],
+   "title": "Iraq announces SOMO port-delivery crude oil policy amid Hormuz closure - AL Circle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T14:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bae8249f32d962d6",
+   "impact": 4,
+   "line": "A market strategist warns that Bitcoin, silver, and crude oil might face downward price pressure next year.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54elhKYm5NcWVNeGVBaWc2NVdDekFtTl9YVUZEY2s4WUdUaFI2YXpNc25veDFWVmZnMlFBekJBeEcxaXR0Q1F4R0s2TUYwN1FJdnlITEtsT1pRSG5IU1VaLUdzUU5qd3R0TjAyT3VCNHg4ZHJBeGc?oc=5",
+   "norm": "bloomberg strategist warns bitcoin silver and wti crude oil may still face pressure next year",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Potential pressure on crude oil prices mentioned in the text.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Bloomberg Strategist Warns: Bitcoin, Silver and WTI Crude Oil May Still Face Pressure Next Year - BigGo Finance",
+   "topic": "Commodity price pressure",
+   "ts": "2026-12-29T13:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "ffad0f9a59983608",
+   "impact": 4,
+   "line": "The central government has approved 67 new tourism projects worth 2,847 crore rupees across the country.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZEk3cUxJUmlxc2taOVhaSE9OT0d2TUY4MlR4MVo1Wk5tbnM3M1JsWnVoaTRmMW5VblVtWEJTSTNrMk1fTHd0QlQtaFhubGZIdnp4MlBQVFdsdGEzR2Z4YjE2eGpUd3A2Uk4wLVdtVk0tNnVHeVFPSUVORUdUS19HalVNTzhDSkhZbHJuVTNVYkFEQXZLYkpyLXE4eUJvSVIzaDNjM3VxdHRDbTI3NEJRMlBvMGFwdkQxcEJUbTYzaFNhVUQ2S2ww?oc=5",
+   "norm": "centre sanctions 67 tourism projects worth 2 847 crore under swadesh darshan 2 0 across india",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Government spending on tourism projects boosts construction and infrastructure development.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Trav Talk"
+   ],
+   "title": "Centre sanctions 67 tourism projects worth ₹2,847 crore under Swadesh Darshan 2.0 across India - Trav Talk",
+   "topic": "Tourism development projects",
+   "ts": "2026-12-29T13:08:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "a7470a14da8994f2",
+   "impact": 4,
+   "line": "Hopes of zero import tax have improved the outlook for basmati rice farmers in Punjab and Haryana.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDNpWXJLUS0yanRtN1ZvZUpsbU80Xy0yUDM0MW1FZGdPS29lUGk4V3VjTlpYQjhzei1PLWdQT1p5ZklvSG9teE41LURUNjhnb29zajByaDB3RW5BRnBqczZBckNnNTd5NkZicVVkZVJlNjZ6MENCdVBNZFo4OW9ubl9sdG5oeFNXTkFaUUdnMEhHZ0ROb1NnaWN0XzhPOFo3LURDVkQxckxyS3pQdWFoX2czNW1BcUFuWHZlNWhoZ2Z6UjRsOTdQTGFZRdIB0AFBVV95cUxPQldMMHJiVFFIeVF0OUdiNUF5eXowbV8tVTNYMGowbDA0bTFmZGxQeFl6QkN0eEdLOGhsMGM1b0hLVEQ2M0N3OHFFYzh5alRfTTU1a2dvQ3lkNVFJeGprSHNkcHNCRlFqMzExX2pYa2dnWTdxUUVsOG0tcG0tNmRiMEt4WFZRSU16UXV1MFgxcmtpdWhRU1BwRUN6anotYk5WZXlPc3V1ME1UMTg1VUZTWHEtNGhnNzh0S3dZSlVHcW9jMFVmWlBPREIxVHQ4aXd1?oc=5",
+   "norm": "zero tariff hopes lift basmati outlook for punjab haryana hindustan times",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Potential boost from improved agricultural outlook and rural demand.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Hindustan Times"
+   ],
+   "title": "Zero-tariff hopes lift basmati outlook for Punjab, Haryana | Hindustan Times - Hindustan Times",
+   "topic": "basmati tariff outlook",
+   "ts": "2026-12-29T11:34:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T11:46:06.005023+00:00",
@@ -10211,6 +10222,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
+  "640cb05e11c5938e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
@@ -11238,31 +11250,6 @@
   }
  ],
  "seen": [
-  "609179bc24b5a9eb",
-  "b0f3bd4b80b96f1b",
-  "554dc5f77dca2751",
-  "b95e55a179a491d0",
-  "bd5590ed50b1ff02",
-  "0b5f890cc5330769",
-  "3cde9eafa9418995",
-  "2cd4ef7cc9a41ee2",
-  "6c5fc83adfd2b5db",
-  "777ce01d42944064",
-  "65545c58144719ac",
-  "3223a1e584fab6fb",
-  "58a9e16dc5f829a1",
-  "c535067b5aebede3",
-  "e7289ebc5769ba96",
-  "ae7863ab01e9ba71",
-  "09da03d34d6eca7b",
-  "c276fe6a3e6976e8",
-  "d0ad96806789cecf",
-  "38ff121351d12ee6",
-  "f7b59ec7298cba3d",
-  "54347ad7ba43bd86",
-  "d39363bebbb7b2f0",
-  "cd00b41c3a8ad731",
-  "212c64e9b8c8e3d9",
   "024c2340e5f5f15f",
   "bc3b89616fa8f093",
   "27b033b7456d3e7a",
@@ -15237,6 +15224,31 @@
   "e22d67f784ba1682",
   "cef2d7f07b90ac21",
   "e9ee7b75539e2f11",
-  "63e848e519e62a99"
+  "63e848e519e62a99",
+  "287cd2e967673eb1",
+  "578c9b6c46503b16",
+  "6f20f63253895226",
+  "4473549fa5c14620",
+  "c982e9ba49c26f01",
+  "cd9cca1758830aad",
+  "247d6973a8a07515",
+  "a39b09dad253e44d",
+  "25e8e1a97cc67858",
+  "7509448b7d56c5c7",
+  "441874dea5e2f063",
+  "169a95c505cf92bc",
+  "52d52fc4d50e7fed",
+  "9f656dd97898189c",
+  "948a5f9f52105a25",
+  "73e064394fdfd165",
+  "557d9b30e8c2fdad",
+  "60a0d942296503a3",
+  "5b44a41e47390426",
+  "90ec7472eb39f743",
+  "2c1a978ca2cf4010",
+  "bae8249f32d962d6",
+  "ffad0f9a59983608",
+  "a7470a14da8994f2",
+  "531a33c5d166705a"
  ]
 }
