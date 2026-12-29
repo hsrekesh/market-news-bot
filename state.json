@@ -39,81 +39,29 @@
    "ts": "2026-12-29T02:53:57.992676+00:00",
    "verdict": "mixed",
    "why": "Markets care about these specific levels because they signal short-term direction and trader confidence on derivative expiry days."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "Goldman Sachs predicts the US Federal Reserve will raise interest rates in January and cut them in November.",
+   "ts": "2026-12-29T03:31:12.112015+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates affect global money movement, which can impact foreign investments in India and currency values."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUx3N00xOHRoN1BWaW5lWHhlZURsM3hrUm1mS1d6M1BXOU5jbFBKdzJkNDR0UFhrM2JadDRfNjNKQnV1NVN3QjdJZUgzOS1ya2dub19lNWhuX3ZnejNTYllZdGVncXI5b0lYd0FpNTZmMVg3dnlQWXpOa2E1NVlmaUxoaGVweHVHR0Z0dWt3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Latest news from Azerbaijan)",
+   "title": "Crude oil prices went up because of attacks near the Strait of Hormuz, raising supply worries.",
+   "ts": "2026-12-29T03:31:12.112015+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices can increase inflation and put pressure on the country's import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e82ba2c7bc017a56",
-   "impact": 3,
-   "line": "US government borrowing costs remained stable as markets thought about future interest rate increases.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VrTFBfV0R6ODhGMUM5Z19lTGdFNE1WU1lGZUc0QTRhUks4MWJRVjZpMjZpd1M5d1UwdFBEaTROdXpwdHhEclhUU1hoTTNCYkRvczZnR3hUX3JMREgtVE5pTTZKcVpZWG1WLUNLODdlMDNPM3dWVlhfVm5nalJ1bF93Skl6ekE?oc=5",
-   "norm": "treasury yields hold steady with rate hikes in view",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "Treasury Yields Hold Steady With Rate Hikes In View - Finimize",
-   "topic": "Treasury yield stability",
-   "ts": "2026-12-24T14:53:19+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "17a44c3c8f25a728",
-   "impact": 7,
-   "line": "Indian stock markets dropped significantly as rising crude oil prices and foreign investor pullouts weighed on sentiment.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtOTjNfeVNNUkstQU14WDgxZWxtaGlfRG1Ka2c3Sy0zM3lyRGVSS0tZN1VzQXplbHVFa2RkU3BtNHVDUG9wc0o5Wk1aWlBpaTViYXgxY042YXFoV0RmcGlYWlQwcUJKZkFHUWtGcHRVZGxaN2M2d0lmX2haVUFBVFhHVGlwemF6V21Ub1dKRFVKeVNmUWpOVmlsd1VlQlFFclQ1SF9vbk5kRWhpdEE?oc=5",
-   "norm": "sensex falls nearly 700 points as rising crude prices fpi outflows weigh on markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices impact market sentiment negatively.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "DD News"
-   ],
-   "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets - DD News",
-   "topic": "Stock market fall",
-   "ts": "2026-12-24T10:35:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e537d3e40a23a0b1",
-   "impact": 5,
-   "line": "Crude oil prices fell for the second day after Trump ruled out an immediate attack on Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcmlFeVcwUWFsRFprd25pS0g1Z1A4NUgzSVZCR3UtUUY0d0tURWN0SUxUalNCS2lJVDZsajZVcm9LUzRORXVFaURvY09NMFlBd1haU3p0Z3F6MTVodTdxWUxleHk5ZUpxcFJWSUxRQ3ExSHhlX2ZSaXF0STFYUU83bk1DNHFGTEl4MTNwUFYzbnA2clRSZFBpZlcyYW82Qm95WkpaN1dNbmFfZ25QVzZGLUFaX0lORE9qRzVtam4yTGZPSDhOQUJKMVFKZFpRd0RZRmtkUG9ZUGNpRWt4RWdzY3lWanlvZw?oc=5",
-   "norm": "crude oil prices extend losses for second day after trump rules out immediate plans to attack iran",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "marketscreener.com"
-   ],
-   "title": "Crude Oil Prices Extend Losses For Second Day After Trump Rules Out Immediate Plans to Attack Iran - marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T14:59:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10054,6 +10002,72 @@
    "ts": "2026-12-29T02:55:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "5a511cca723227ff",
+   "impact": 5,
+   "line": "Goldman Sachs predicts the US Federal Reserve will raise interest rates in January and cut them in November.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
+   "norm": "goldman sachs forecasts another federal reserve rate hike in january followed by a cut in november contradicting bond market bets for 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - 富途牛牛",
+   "topic": "US interest rates",
+   "ts": "2026-12-29T03:12:08+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3c93358a8e744e30",
+   "impact": 6,
+   "line": "Crude oil prices went up because of attacks near the Strait of Hormuz, raising supply worries.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUx3N00xOHRoN1BWaW5lWHhlZURsM3hrUm1mS1d6M1BXOU5jbFBKdzJkNDR0UFhrM2JadDRfNjNKQnV1NVN3QjdJZUgzOS1ya2dub19lNWhuX3ZnejNTYllZdGVncXI5b0lYd0FpNTZmMVg3dnlQWXpOa2E1NVlmaUxoaGVweHVHR0Z0dWt3?oc=5",
+   "norm": "oil prices rise as strait of hormuz attacks fuel supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally lift energy sector valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Latest news from Azerbaijan"
+   ],
+   "title": "Oil prices rise as Strait of Hormuz attacks fuel supply concerns - Latest news from Azerbaijan",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T02:32:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "62b8cea685707511",
+   "impact": 4,
+   "line": "Gold prices are holding steady near $3,600 as experts predict a future price rise.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdOV2hqamgxU3JzNWdjZXM1NzRFa213QXBTWk9MdVdFOHVmTkl0dXlKTnY0OVJ4Sm1tMEhTanl3bXdCa1F4UWJkREJrVUd1bGhZMGJYcVRrZklFczdoLWF3TnV1NW9RZC1HQXNMcEJZQlJxdmc?oc=5",
+   "norm": "gold stuck in consolidation around 3 600 as expert says federal reserve has limited room to hike further 2027 bull run is charging up",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "finance.biggo.com"
+   ],
+   "title": "Gold Stuck in Consolidation Around $3,600 as Expert Says Federal Reserve Has Limited Room to Hike Further, 2027 Bull Run Is Charging Up - finance.biggo.com",
+   "topic": "Gold price trends",
+   "ts": "2026-12-29T03:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10078,7 +10092,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "60148696d61570c1": 1,
+  "60148696d61570c1": 2,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11106,15 +11120,6 @@
   }
  ],
  "seen": [
-  "0b9ec7311b1f51f1",
-  "884397f6b4cdb0dd",
-  "7e36994628058851",
-  "1966798556cf6c4a",
-  "c9f1ccb0dd3e0d33",
-  "322705c44f758684",
-  "958411f092bb7398",
-  "98e30bddef3e63e6",
-  "56f29788fedd7dc3",
   "807733d88693c8c4",
   "4129a3e13d81dcb0",
   "47e80dbcbcd21e88",
@@ -15105,6 +15110,15 @@
   "1d2594baba3fdab8",
   "176c48c240a8e417",
   "bc6df1b197e0c0e0",
-  "5f04ebd3059b3e99"
+  "5f04ebd3059b3e99",
+  "5fb8c2ef7b7bc0be",
+  "06bfe03a186facf9",
+  "6331498d85356354",
+  "0a1e7a998d749aa8",
+  "8a42e5b965586faa",
+  "f27b5815424c6553",
+  "5a511cca723227ff",
+  "3c93358a8e744e30",
+  "62b8cea685707511"
  ]
 }
