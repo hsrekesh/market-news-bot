@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2216ea60793b76cb",
    "impact": 5,
-   "line": "Foreign investors heavily sold shares on stock exchanges in 2026 while steadily buying in new share issues.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG5VckY2MXVzUXI2QjMyLUJnX09IbFZJR2FDRTRXdUFiS2pTQm1teWRuTlhQMFhmZjdtbklyQ2VYOUVmQldRaWZ2Y2FxbUo4ekMwODNNNWhqLXN6M0M3NWJIVVhyREk1Rm9FaWhKNVdhcjBIWE80R0MzY0M5ZUtySkNGano5TUt5VlFZVWgwblVtbTRrVEJUNkFFQ2w5dFlKeUlMVVNTRlhQalF2a3l5MVlhUG9ZTDQ?oc=5",
-   "norm": "fpis in 2026 heavy selling on exchanges steady buying in new share issues",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New share issues and exchange selling affect capital availability for companies.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kalkine India"
-   ],
-   "title": "FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India",
-   "topic": "Foreign investors activity",
-   "ts": "2026-12-25T17:23:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVI4MGNncUZkSG01MVdKN0FxNjUwSWNmUEVHMGxSb21YREhzWDNQME5TUWhaQXhSVEhDWDltQ1FLSktiMG9URWotM1pxVWZQUnRKdUowZjFXR2pRTld6Ty1HQUkwSVV0ajhfbUdqZjNiZDB5YklEb21veWY2Z3pRX1M3RkVPeTB2dGNhcFdPRDM5bHJ3NzVtNUtYY2VMbHdpU0JyYmVXdk9XN09URzJPZjJReDhpa1U?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "The US Federal Reserve looks at sticky inflation and interest rates for its 2027 outlook.",
+   "ts": "2026-12-29T15:15:55.207211+00:00",
+   "verdict": "mixed",
+   "why": "Global markets watch US interest rates because they affect foreign investments and currency exchange rates."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10041,6 +10026,26 @@
    "ts": "2026-12-29T14:58:08+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "1ca38537df4f3202",
+   "impact": 5,
+   "line": "The US Federal Reserve looks at sticky inflation and interest rates for its 2027 outlook.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVI4MGNncUZkSG01MVdKN0FxNjUwSWNmUEVHMGxSb21YREhzWDNQME5TUWhaQXhSVEhDWDltQ1FLSktiMG9URWotM1pxVWZQUnRKdUowZjFXR2pRTld6Ty1HQUkwSVV0ajhfbUdqZjNiZDB5YklEb21veWY2Z3pRX1M3RkVPeTB2dGNhcFdPRDM5bHJ3NzVtNUtYY2VMbHdpU0JyYmVXdk9XN09URzJPZjJReDhpa1U?oc=5",
+   "norm": "federal reserve 2027 outlook sticky inflation keeps us interest rates in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Federal Reserve 2027 Outlook: Sticky Inflation Keeps US Interest Rates in Focus - kalkine.ca",
+   "topic": "US interest rates",
+   "ts": "2026-12-29T14:44:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10055,10 +10060,9 @@
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
-  "1ca38537df4f3202": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2b3c19e4eb6bc2b0": 3,
+  "3a7995dabd4cef15": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10068,7 +10072,7 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "640cb05e11c5938e": 1,
+  "640cb05e11c5938e": 2,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
@@ -11096,14 +11100,6 @@
   }
  ],
  "seen": [
-  "50d5eac6ee3c3756",
-  "e4f28c6a08b516cd",
-  "57e26f2538a1379d",
-  "0ca7a66434ba9662",
-  "95e91715eb89b5a0",
-  "f116f7567431b259",
-  "6f7d4802056518ed",
-  "4b0efdca4ca5ff84",
   "5d743859eec89868",
   "8544edabc0940877",
   "9db2cbd031462553",
@@ -15095,6 +15091,14 @@
   "3ff13649491a822c",
   "42c67487acb9423d",
   "055fc5d8f88604e7",
-  "7e8755d04b4eb888"
+  "7e8755d04b4eb888",
+  "38d5610082581d11",
+  "ea6f82f22f7a38cc",
+  "8e524de95fd90aaf",
+  "005267964332e38c",
+  "068aaef11db5047b",
+  "1ca38537df4f3202",
+  "2b3c19e4eb6bc2b0",
+  "9ec1b76c2627ff48"
  ]
 }
