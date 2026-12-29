@@ -59,35 +59,19 @@
    "ts": "2026-12-29T12:45:54.444635+00:00",
    "verdict": "negative",
    "why": "Markets care because any disruption or change in how oil is sold by a major producer can influence global energy supplies and prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SFdnVkxSWWhlUWVFdFBMdDVWTGJzd2RPRzNzekxKNFBhY21Ta3FhVTdHWnZTMEpxTWVPa1JUOGVhY3J4eHdoRWVuWnlrb3FiUHdKU0VUT1RRdXF2aUkyX1dtaER0OUsw?oc=5",
+   "sec": "Banks, Infra",
+   "src": "UNCONFIRMED - single source (Press Information Bureau)",
+   "title": "The Union Budget announcement on turning TReDS trade bills into tradable pools has been put into action.",
+   "ts": "2026-12-29T13:01:29.478460+00:00",
+   "verdict": "positive",
+   "why": "Markets care because it improves cash flow and liquidity for small businesses, which are the backbone of the Indian economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7fd55e8783f56342",
-   "impact": 5,
-   "line": "OPEC projects India's oil demand to grow by 410,000 barrels per day in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORnNucnFrZXp3LXV6dWlOYVVqbE1MNGRDMEw1ZFRGeVg5bWxQcE0tYTIzc3ZkbGFHWXgwQ3NNSWxrUjdJUEotTGRIR0x3eUpZUS13RG0zNzNINi04VGtuSm4td2hDT3hmU09rX19HVDdjZ2RUM0Z1YkxxX0FTbGVwNFRoeVZJTEctR3lsRWlybE1JMGpldEZWa0ItV2VKVkFMMHI5bVNuMW94RHRNMFNxSWk1clFRQWhqZmRMX2loQm1zZnZCZEVqblNtdjRfYkNldWtSOVZ2R1dHaGPSAeIBQVVfeXFMTTJsVVJZMVV1YXp5T0hMMDdIX3htWWl6Smt6RVdIanJUYkJOUUFuNVJMWE5MNldTakhZVUsyUVl3RGpIVmw4S2tzeElyaDBFemFTY1ZfUjNIWmpaX3h4WC05VXlsV2RRM3BlY3V2YUpWdUxnVDVobVBoMXA3X05lS1BpZ0U1TkZaQXJSRUZ5dDJzRk9tMmYzYUk5RUdfYmZtNDNlLWFDdGxuc29RWGtQWFA1WEdEUW02dVVtMWc0dFBESkcybmVEZHlJc2xzTmRJQkpteWlqbkJsaWRNU0hnMkxSQQ?oc=5",
-   "norm": "india s oil demand likely to grow by 410 000 barrels day in 2027 opec",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher domestic demand increases business volume for refiners, but higher overall consumption can strain import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC - BusinessLine",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-25T14:05:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10103,6 +10087,37 @@
    "ts": "2026-12-29T12:21:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "21b819a5795549dd",
+   "impact": 5,
+   "line": "The Union Budget announcement on turning TReDS trade bills into tradable pools has been put into action.",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SFdnVkxSWWhlUWVFdFBMdDVWTGJzd2RPRzNzekxKNFBhY21Ta3FhVTdHWnZTMEpxTWVPa1JUOGVhY3J4eHdoRWVuWnlrb3FiUHdKU0VUT1RRdXF2aUkyX1dtaER0OUsw?oc=5",
+   "norm": "union budget 2026 27 announcement on securitisation of treds receivables operationalised with first abs transaction",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Banks can participate in trading these newly created asset-backed securities.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Small vendors supplying to infrastructure projects get better cash flow.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Press Information Bureau"
+   ],
+   "title": "Union Budget 2026–27 Announcement on Securitisation of TReDS Receivables Operationalised with First ABS Transaction - Press Information Bureau",
+   "topic": "TReDS Receivables Securitisation",
+   "ts": "2026-12-29T08:38:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10118,8 +10133,8 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "21b819a5795549dd": 1,
   "2a05ee6d01bc60db": 1,
+  "2b281c87ca8d4f0d": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11156,23 +11171,6 @@
   }
  ],
  "seen": [
-  "4ab64047f4c839b6",
-  "cf4c22b2b1d34ad8",
-  "7fa26347ec1a95f1",
-  "a70e64d087abbe0c",
-  "316d2a235d76cfa2",
-  "aee880bbb71ed87c",
-  "9baf255a04eef2cd",
-  "e740be0ae327bdc4",
-  "ec898e4c091a6915",
-  "419b43eacfa667f7",
-  "de534b91a795465e",
-  "dac5e5a1c86c4f76",
-  "3699792bbf1a8f61",
-  "fbd4765ac223860f",
-  "c72d07716949646c",
-  "6e8f60587148a751",
-  "25aaa989261a03c4",
   "992cc0a6aab7f35c",
   "ca687cbfa494f8a1",
   "6493159a84a609c8",
@@ -15155,6 +15153,23 @@
   "ea63db1d44e6fde4",
   "058451f73690b3f4",
   "04291c96a955596d",
-  "ef60ae519bbc64d2"
+  "ef60ae519bbc64d2",
+  "88ae4799d864bc35",
+  "3392abe804940419",
+  "d8f88dd491bbdf4c",
+  "1a2bcde05ec9a4ea",
+  "761e340fec3402d3",
+  "efa4b029aff90d8e",
+  "d733d344354dc9da",
+  "64eb45f3f6fa7c31",
+  "9d2cba9d5a1f6cf2",
+  "3afa1f73d6fc5550",
+  "ac4aae0ba4d03999",
+  "ff9f848cf74a0ed1",
+  "21b819a5795549dd",
+  "d50ece3b67603a59",
+  "76dbd225137fdb91",
+  "e24877307e94a743",
+  "4e6c63bd66990b03"
  ]
 }
