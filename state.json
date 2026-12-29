@@ -299,29 +299,19 @@
    "ts": "2026-12-29T23:01:31.934309+00:00",
    "verdict": "negative",
    "why": "Markets care because a massive spike in oil prices would drastically increase production and transport costs worldwide. This would force central banks to rethink interest rates to fight inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJiSDdCSFhGXzJlSUZHREd4QW9fQ0U3cF9ONVV6ZkRuNS1UNGZSclBsMjlNSlRPTTdXY1RUMkpqZzRmS3BYZVFjX2NaWjNoanB5elJFc21TUnVSVk5INW1QZzNJWnRsMkptb2xJb2YzSlhEWUg2QjV6TEFFQ2Z2MjdjUmRQaVF1Q3pEUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "Indian share markets dropped because global crude oil prices moved closer to $90.",
+   "ts": "2026-12-29T23:31:16.749222+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import costs for India, potentially hurting company profits and raising inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "05e2c56db30b3baf",
-   "impact": 5,
-   "line": "The Economic Times discussed what the India-EU Free Trade Agreement unlocks for Indian businesses beyond tariff cuts.",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTXFFOHNUVzdualRqU3pGNzd4MkFjUHhMeXNNMFVscjJ0Z2VLV3FpdVlBbFIxRGNVM3Zhc0lKQmtQVkNsYm1GdlJiMW52Q1cwTlpiNzFMeFI2NnNWVFZ4Nnh0eG9xMVVLYkVDU1ZDN2NlTTlPOXhiQUdjblBGTGpMYTVTTmhoQzFYWGVhTWZnUFpDeHVXWlBFOE1JVEJ1ZW5rSjBWVGZiM0VwX3FWY2ZiU2U3TXJJZ0h4blpLTEs2Zl9TOVFNOW1zV2lIZm41Zm1Kd1lEYTA3Zmk5MEtMbHloOWZlMDI0WmNDU0hnX2Vlb1NJOTZHX2V1SjlzVlJwSlJvUFYyWG1aU1dBTXVjbDh5c196WlN4ZklNS1YybmZaZ1pSSGVwdkR3T1puc9IBsAJBVV95cUxOMW5fYmZWdGozUEJEcGdXYi12WUNRWWVXdThwYVkyNnJhdUZSYkd3aW5KTE5RSGpMQVRuMUQyTHlVUDFHRGd1TWxFT3NPSTBuWnQ0bXM1ajVsYUJIaWZoRXNaQTlXYzE4TEtZZVd1aUlJYV9QZV9kUS1zWHZNbUxkdmkxR25MbjIyRmdFbUZGdFYwQnFmenBGV0VWb2FsclYzR0J2eWRLbVRuWlVrZkxYT1lBdFZyUmJHMmwtaHVneWowZjFLMWJndjNUdGlaNHZ6cmVBT3dXcjhsNTRMT3U4SHJ1UzhvUngtTmtsVm40cWFSQXIwZEx2dlZDRXlPeERTM19qYnViMHA5S29vajZySERFQ2djbllRbnRxTklpLXk0T2hKQnlQcTZjQjhmaGRq?oc=5",
-   "norm": "india eu fta beyond tariff cuts what the deal unlocks for indian businesses",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses - The Economic Times",
-   "topic": "India-EU trade deal",
-   "ts": "2026-12-26T10:35:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10361,6 +10351,32 @@
    "ts": "2026-12-29T22:40:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b4ed28a462194772",
+   "impact": 6,
+   "line": "Indian share markets dropped because global crude oil prices moved closer to $90.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkJiSDdCSFhGXzJlSUZHREd4QW9fQ0U3cF9ONVV6ZkRuNS1UNGZSclBsMjlNSlRPTTdXY1RUMkpqZzRmS3BYZVFjX2NaWjNoanB5elJFc21TUnVSVk5INW1QZzNJWnRsMkptb2xJb2YzSlhEWUg2QjV6TEFFQ2Z2MjdjUmRQaVF1Q3pEUQ?oc=5",
+   "norm": "sensex falls 446 points as crude oil prices approach 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and falling stock market indices weigh on energy sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex Falls 446 Points as Crude Oil Prices Approach $90 - INDIA New England News",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-29T21:15:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11413,25 +11429,6 @@
   }
  ],
  "seen": [
-  "026a29c8deb8daa4",
-  "98866d9b897adf83",
-  "a4b440e4c9ddad3e",
-  "af898d2cbd596268",
-  "e9e7e73d659e6e1e",
-  "590fdc7478e25751",
-  "fb7effbc248591a5",
-  "cda93e7d45a6f90c",
-  "41af09136029aa55",
-  "acdb34c66c686b1a",
-  "ac267febcbd24e02",
-  "f82e3138186e6235",
-  "532dc3e4672ef318",
-  "97200db0487f3671",
-  "176ff28dd857934d",
-  "85515c37c3a034f1",
-  "877449d2ed4b7f65",
-  "286e0e1d5e2245c8",
-  "29edbde908b9dd7d",
   "b5e2b16ee52ad64c",
   "22a40d9371b25066",
   "e7e0e8039bbea4cc",
@@ -15412,6 +15409,25 @@
   "377399c64cef6da6",
   "fc919713cecd6832",
   "ffbc067b44a32314",
-  "87a370fec07255eb"
+  "87a370fec07255eb",
+  "c38ed9c03207e91f",
+  "12443f883ab8b2e9",
+  "0e2e3e411c017a1f",
+  "686dce5154c1f60a",
+  "c77089d4b42a1c38",
+  "e734dc6ec5a099ce",
+  "525b37f7017765c8",
+  "a6f37dafa894f95b",
+  "28c80b7e95978218",
+  "0b8193c1d529c9f3",
+  "b57b7d9d176ac614",
+  "9b660f01225bbaac",
+  "784bbef4d105e19b",
+  "241b063f77455671",
+  "e07a19ba4e6649be",
+  "2ef0fed4f375bf81",
+  "073ecd9dcec8f2ed",
+  "726c9deccec16fb9",
+  "b4ed28a462194772"
  ]
 }
