@@ -44,37 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "75348d42506704a0",
-   "impact": 6,
-   "line": "Brent crude oil prices stay above 90 dollars due to tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfOVJuTlItOGpFdHI1RkFZVjBrZld4VmlObGlPRzNIblZHQkFwZXh6ZkU1UmdwdndPUS1UM0Fmc1d3d2ZIYk96YjQtdENuUjFuY3NxTmRGa0NZMmxTQ3l5b3kxZXhwRy1yM19MSmlpeXZkV1oweHh6M1FZY0tIUQ?oc=5",
-   "norm": "brent crude holds above 90 amid middle east tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher oil prices benefit energy producers.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel costs can hurt vehicle demand and margins.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude holds above $90 amid Middle East tensions - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T13:10:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "e82ba2c7bc017a56",
    "impact": 3,
@@ -9953,7 +9922,8 @@
    "sources": [
     "www.marketscreener.com",
     "marketscreener.com",
-    "Reuters"
+    "Reuters",
+    "Investment Guru India"
    ],
    "title": "INDIA RUPEE-Rupee may deepen slide with year-end dollar bids, oil prices in focus - www.marketscreener.com",
    "topic": "Rupee value slide",
@@ -10058,6 +10028,32 @@
    "ts": "2026-12-28T22:21:48+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5f04ebd3059b3e99",
+   "impact": 4,
+   "line": "Crude oil prices went up slightly as tensions at sea balanced out rising US supplies.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM09UeEg4bnBoX0JyU3d0U09zdzVReDh3cGVpUzAtSGM2TzVvX1JIc2VseFAyRVVqLUk2c1Z3T2d5RjNiUlhHYzJfeUc1MV9fQ1A5ckdHRjVTSUo1SF9ZeWFNSG14YlljWVRtYkdRYUlXQVpkT1E?oc=5",
+   "norm": "crude oil edges higher but gains capped as strait of hormuz risk vies with rising us inventories",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T02:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10082,7 +10078,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
-  "5f04ebd3059b3e99": 1,
+  "60148696d61570c1": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11110,21 +11106,6 @@
   }
  ],
  "seen": [
-  "6fbbe7f4cbda2766",
-  "5ed1484517c24a3d",
-  "3f68a34ee93375f3",
-  "77b24f80c43f21fc",
-  "baece9a1c630f8b2",
-  "fb0177d0d58041e6",
-  "4513f9816af21188",
-  "72f857b89fe69ae5",
-  "b7681f45234785bd",
-  "e37c4b0a606588e1",
-  "700796cc7084ccdf",
-  "ef27419d16701fe0",
-  "60c8eb886fc6010d",
-  "9bb13843ae90027d",
-  "3bf8de1f67f4f509",
   "0b9ec7311b1f51f1",
   "884397f6b4cdb0dd",
   "7e36994628058851",
@@ -15109,6 +15090,21 @@
   "f802c108660296c9",
   "ba83dd5a9de3135a",
   "90037212f0b49225",
-  "2e92cde0632766b5"
+  "2e92cde0632766b5",
+  "0b93e9f24c771b31",
+  "5b2e7a97ebedaad6",
+  "d48a87747a52a95a",
+  "360ad1a9830888a2",
+  "40cacf4c8a99ac63",
+  "df6ea5f3e73227bf",
+  "1de2512811de1617",
+  "f96f4e1060d58b4f",
+  "e8efb4013fd5537e",
+  "4e50e70d6ff67a6d",
+  "4fe2f39f220ecb9c",
+  "1d2594baba3fdab8",
+  "176c48c240a8e417",
+  "bc6df1b197e0c0e0",
+  "5f04ebd3059b3e99"
  ]
 }
