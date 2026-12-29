@@ -69,35 +69,19 @@
    "ts": "2026-12-29T16:15:53.941157+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil and a weak rupee increase costs for the country, which hurts company profits and investor sentiment."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjA0Y1lid0Z4TVlBOHA2eVlwTWh5NGU2RERIaU5LbFZfOUx4U1Q5VjJaOGJyVTB2TUpzVXV0cGFweURBdHlHN05PdUJOZVhlS0E2R0tFQTg5cHF3ckotdlpmcUZBU0VsM0h3X2ZZb2ZYeEtCaGZSc1BzZENMS1lDRkV0aFNjRlFpY0pvdDY4UERpRWp4SDV30gGcAUFVX3lxTE1lbzZTUEFTN0hweHZaVjlqWEgxWjZ1ZTZWR0VrSFVUNTBoTWI2Z2ZZV3poMnlnS09sRkp0U2U2eGQwM1V5Y0JqR2wwXzI1WDZibF9CbmpXN0VNc3N5MEY4eU03a0o2UmJfOGcyVkEwcTdUbXdIT2dxQ0xVakxfaDBZaU9wc1A0blpZdHp0OHpNSkhqUWlBVWZJWkV2Qg?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Crude Oil Prices Today | OilPrice.com)",
+   "title": "Tensions in the Strait of Hormuz kept Brent crude oil prices above $90 per barrel towards the end of the year.",
+   "ts": "2026-12-29T16:31:15.291207+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can drive up inflation and pressure the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "774c29997a798a71",
-   "impact": 4,
-   "line": "Russia's oil and gas earnings dropped to a six-year low even though oil prices went up sharply.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3Y1UE9oOWRMWF9jMXdoazlhaEVKR1dna25UWTRjeVRGa2lrd3RkRW5sQi1kVEd5N1lNY2hnRkxoOEtzVi1DaGdEaVJ5a25IVm90UWdKVUNYcl9Ja19uZ3hiTXBsX2FacjhWQk16Z2czd3AwSmhRMGFpS1pSOWZBbzdUS1VmcXNLTHJYaTRCNUlEdmhv?oc=5",
-   "norm": "russian oil and gas revenues fall to a six year low despite sharp oil price increases",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global energy revenue changes can influence market sentiment for oil and gas producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Russian oil and gas revenues fall to a six-year low despite sharp oil price increases. - Vietnam.vn",
-   "topic": "Russian oil revenues",
-   "ts": "2026-12-26T01:21:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9304,7 +9288,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Deccan Herald"
+    "Deccan Herald",
+    "The Week"
    ],
    "title": "Markets fall amid rising crude oil prices; Sensex dips 337 points, Nifty ends below 25,300 - Deccan Herald",
    "topic": "Crude oil prices",
@@ -10114,6 +10099,37 @@
    "title": "Sensex slides 337 pts, Nifty dips as crude tops $91 and rupee weakens - FlipItMoney",
    "topic": "Crude oil surge",
    "ts": "2026-12-29T10:41:20+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f113ac5aa2e09a36",
+   "impact": 6,
+   "line": "Tensions in the Strait of Hormuz kept Brent crude oil prices above $90 per barrel towards the end of the year.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjA0Y1lid0Z4TVlBOHA2eVlwTWh5NGU2RERIaU5LbFZfOUx4U1Q5VjJaOGJyVTB2TUpzVXV0cGFweURBdHlHN05PdUJOZVhlS0E2R0tFQTg5cHF3ckotdlpmcUZBU0VsM0h3X2ZZb2ZYeEtCaGZSc1BzZENMS1lDRkV0aFNjRlFpY0pvdDY4UERpRWp4SDV30gGcAUFVX3lxTE1lbzZTUEFTN0hweHZaVjlqWEgxWjZ1ZTZWR0VrSFVUNTBoTWI2Z2ZZV3poMnlnS09sRkp0U2U2eGQwM1V5Y0JqR2wwXzI1WDZibF9CbmpXN0VNc3N5MEY4eU03a0o2UmJfOGcyVkEwcTdUbXdIT2dxQ0xVakxfaDBZaU9wc1A0blpZdHp0OHpNSkhqUWlBVWZJWkV2Qg?oc=5",
+   "norm": "hormuz tensions keep brent above 90 into year end",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and raise operating costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Crude Oil Prices Today | OilPrice.com"
+   ],
+   "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End - Crude Oil Prices Today | OilPrice.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T16:15:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11168,18 +11184,6 @@
   }
  ],
  "seen": [
-  "29f065df6f78d22f",
-  "15f97ac0501c876e",
-  "e258ecf2b5677545",
-  "143a9f630c1d55c4",
-  "4b33f3f1d744e5a2",
-  "dcd5329c17906bb1",
-  "a8ac9fafed10558c",
-  "74e47bd3311482f2",
-  "ac1a885535349a26",
-  "230b5913eac85815",
-  "930e7497292356a6",
-  "8872d61bab032494",
   "ccff9f803b95e6fc",
   "246b260b4f3a072b",
   "f496653c6370c7f3",
@@ -15167,6 +15171,18 @@
   "c032d5c3bcc8310a",
   "7d42fb4448760854",
   "640cb05e11c5938e",
-  "1ab67d79d1de1205"
+  "1ab67d79d1de1205",
+  "d9376b9baf74ef70",
+  "abae3f34d7ea4c0a",
+  "f0112e47c6c04121",
+  "d54569b6f53143e7",
+  "c7f19b4a36c7dfff",
+  "ab30b127a62cb942",
+  "c80cfea616545bea",
+  "0b0f09c51afaa661",
+  "461d230187cfb76b",
+  "40fba5202ce5400b",
+  "f113ac5aa2e09a36",
+  "f4e26b643f64fd48"
  ]
 }
