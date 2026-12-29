@@ -144,32 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "df616ab60aa033b2",
-   "impact": 5,
-   "line": "Brent oil prices rose 48 percent in 2026 but could drop to $77 next year.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdURwWV9GNURQOVN1alVKZ3gyVG8yRmM2VnpfNThMTWo3aUlTQmhwMlZEZ1pxS1R3SFhCUzk1NXRQYWFobmFqdVl3TnhzYlFYekZ1dGxBRDVyeS1ocEcxdUwxYWE1T1hkQ2x2aWJQMWI0NlZDczd4S3dIM3EzakFmeHRTbGptb0M0UjV1TmJYUmtQTzEyMGpPLVNwNzBacG9weFE?oc=5",
-   "norm": "oil price forecast brent gains 48 in 2026 but could fall to 77 next year",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price volatility affects energy companies and fuel retailers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Coinpaper"
-   ],
-   "title": "Oil Price Forecast: Brent Gains 48% in 2026, but Could Fall to $77 Next Year - Coinpaper",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T15:24:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "2cf749f0c27990b0",
    "impact": 5,
@@ -4719,7 +4693,8 @@
    "sentiment": -2,
    "sources": [
     "Daily Excelsior",
-    "Press Trust of India"
+    "Press Trust of India",
+    "Magzter"
    ],
    "title": "Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric - Daily Excelsior",
    "topic": "US trade tensions",
@@ -10180,10 +10155,41 @@
    "ts": "2026-12-29T11:19:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "85b6abdb75c2710d",
+   "impact": 4,
+   "line": "The Reserve Bank of India announced a 14-day Variable Rate Repo auction to manage money supply in the banking system.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+   "norm": "rbi to conduct 14 day variable rate repo vrr auction under laf on december 30 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Helps banks manage temporary cash needs and liquidity flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+   "topic": "RBI liquidity management",
+   "ts": "2026-12-29T13:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: RBI and rates": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T11:46:06.005023+00:00",
@@ -10206,7 +10212,6 @@
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6c284f10ff40049f": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -10224,7 +10229,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e22d67f784ba1682": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11234,26 +11238,6 @@
   }
  ],
  "seen": [
-  "3bc6fd2593f25f3e",
-  "8a4a6b0d20b08483",
-  "e0bd71f6bc8ae74e",
-  "a516198500460edb",
-  "e1ad7bc788823405",
-  "4da4a2cb7117142e",
-  "6dcb8a6e2af5c4c1",
-  "039862d7bbc671f9",
-  "7b475f7a2084857d",
-  "44409d1afc8bb352",
-  "3876893493eac59c",
-  "f5f50377ea1276e8",
-  "8cf2df45abb907d0",
-  "bc8727220601a62a",
-  "b771a4d1e3b09035",
-  "948f536caefc9e53",
-  "0bc0968c89674a68",
-  "9eaee4cabc2c9daf",
-  "588e0d4ba115e578",
-  "a90ad85098fa2055",
   "609179bc24b5a9eb",
   "b0f3bd4b80b96f1b",
   "554dc5f77dca2751",
@@ -15233,6 +15217,26 @@
   "d9e1334079c26171",
   "c86798f2d8961bbc",
   "c7cbfe26ab301420",
-  "945e837d3c5135b8"
+  "945e837d3c5135b8",
+  "337101a9efda09ec",
+  "270c1749f0440d98",
+  "0e88006d5d295d5b",
+  "bdfb8fba99010e77",
+  "8d92b8b141f6b085",
+  "6bbf1b2df9f7b64e",
+  "ee6191b8ff700602",
+  "9ffcf6f3f19cfcfd",
+  "3bc8bb6a9e8ec35d",
+  "82f707d3d082098b",
+  "52ccc4723e47d320",
+  "61a16905660f90f2",
+  "259ad46c4cbe34f6",
+  "08b849f752cfdc7c",
+  "85b6abdb75c2710d",
+  "6c284f10ff40049f",
+  "e22d67f784ba1682",
+  "cef2d7f07b90ac21",
+  "e9ee7b75539e2f11",
+  "63e848e519e62a99"
  ]
 }
