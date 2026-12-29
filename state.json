@@ -259,62 +259,19 @@
    "ts": "2026-12-29T21:45:59.254008+00:00",
    "verdict": "negative",
    "why": "Higher crude oil prices increase import bills and inflation pressures for importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmVqLUgtTEhhZ2tVMjJiOExQWmdKN0RvYzRKSUlBQW1iWEZXdk5BWHZrdi1CZjN2eFdzU0JJMDltLWh6R2VJSWgxY1JGQzF6alJ6TU9TMUNTZ3VKVWt3ODhTTmhDZXJ2aXhpU0VaYUNxNnlMX0RwS3diM0N2eUdqZk8wOFc3ckpLZ3F6U0hGSFhmWnJsTFBsRGpVZ2JJOG5BQ2trYi03Uk1uQXlyT0hKNmMwWHIzUVA4SG5ld2JzeTlsb1VFNTNz?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil inventories have surged beyond forecasts and previous levels according to market reports.",
+   "ts": "2026-12-29T22:01:28.549005+00:00",
+   "verdict": "mixed",
+   "why": "Markets closely track oil inventories because rising stockpiles can signal weaker demand or higher supply, which directly influences global crude prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "e9dd8044e434fdea",
-   "impact": 5,
-   "line": "The Indian rupee faced sustained pressure due to rising crude oil prices and foreign fund outflows.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2dERktUaHpfVmZSWm54VmRyc1lWZ1hTOFJBWFRrWlMyZDM2amJOS3dhV3ZsY054VTRHaExRWTdxV2daWlBYNUljQkZ3YmdDUjVtNkZQQUFoc0ZmM1VtUUZLbzA5VWQ2bkVGSlJWcldPci1HWGJ2TU5kU21URjdSWWhJVnEyLUQ0clhjZTFB?oc=5",
-   "norm": "weekly currency review rupee faces sustained pressure from rising crude oil prices and foreign fund outflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices increase costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Hindusthan Samachar English",
-    "www.thehawk.in"
-   ],
-   "title": "Weekly Currency Review: Rupee Faces Sustained Pressure from Rising Crude Oil Prices and Foreign Fund Outflows - Hindusthan Samachar English",
-   "topic": "Rupee pressure",
-   "ts": "2026-12-26T10:55:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9eda1c030affb3e5",
-   "impact": 5,
-   "line": "The UAE plans to pump more oil next year to push its production above 5 million barrels per day.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVhWV0dBMjNucnZ6RkhPZWhhZnNBZWVpZXN4WGdoUkFGYkEwODRnYUNqRlZ5LUxqcGp3VnBlelBFLXVhMTY4YlNBZVRvY1JPMERKeTEyazZqTkpnLXhxbVRfOHgtWnptakdkcmpaN2FYd2I5WGhxMnhBclp1VzVGTWxjOU1oSVdiU3hnWGQ5RjZEMHdMZy1qaUVRamN6bEVralBYLU9NUGFnVlBhZk4zaDB6TXA3dmtRTXc?oc=5",
-   "norm": "uae s post opec expansion push to lift oil output above 5 million bpd next year iea says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher supply could influence global crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-26T09:24:08+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10324,10 +10281,67 @@
    "ts": "2026-12-29T18:20:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b8664a3b5c8938b9",
+   "impact": 5,
+   "line": "Crude oil inventories have surged beyond forecasts and previous levels according to market reports.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMmVqLUgtTEhhZ2tVMjJiOExQWmdKN0RvYzRKSUlBQW1iWEZXdk5BWHZrdi1CZjN2eFdzU0JJMDltLWh6R2VJSWgxY1JGQzF6alJ6TU9TMUNTZ3VKVWt3ODhTTmhDZXJ2aXhpU0VaYUNxNnlMX0RwS3diM0N2eUdqZk8wOFc3ckpLZ3F6U0hGSFhmWnJsTFBsRGpVZ2JJOG5BQ2trYi03Uk1uQXlyT0hKNmMwWHIzUVA4SG5ld2JzeTlsb1VFNTNz?oc=5",
+   "norm": "crude oil inventories surge exceeding forecasts and previous levels by investing com",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude oil inventories affect global oil pricing dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Inventories Surge, Exceeding Forecasts and Previous Levels By Investing.com - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T21:53:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a2af62fd43c928c6",
+   "impact": 3,
+   "line": "India reviewed 93 shipments of Scotch whisky concentrate amid an ongoing tariff dispute.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
+   "norm": "india says it reviewed 93 shipments of scotch whisky concentrate in tariff dispute",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Involves imported alcoholic beverages and trade tariffs.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute - Vinetur",
+   "topic": "Scotch Whisky Tariff",
+   "ts": "2026-12-29T19:31:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Rupee and economy": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
@@ -11376,18 +11390,6 @@
   }
  ],
  "seen": [
-  "e2071cc5bb8c3376",
-  "44976ec7ea0e8473",
-  "9640f26f69f3f406",
-  "770e3843c014b8f3",
-  "c1b4c1e924091706",
-  "d2cb410bc5d917be",
-  "6623fe6a2a2c2d79",
-  "325da0f1ec20bbe7",
-  "bd8dade964a4462b",
-  "b3964d757ed1787d",
-  "df616ab60aa033b2",
-  "82f7b38b2e1a144a",
   "68ab0e266df976ef",
   "ac0744ae36e6af91",
   "c1e6fe3ee0bdc263",
@@ -15375,6 +15377,18 @@
   "b02c8165bae07a1f",
   "f5c4977e9ad6de37",
   "c369338dd5d685a8",
-  "8a2924d33d38d2ca"
+  "8a2924d33d38d2ca",
+  "af6e21dfaf748217",
+  "e6fe9597ad9e4045",
+  "32d74487139c3cc6",
+  "43731f45fca5e9c2",
+  "4782fecf8aa01f82",
+  "c6e2223ac2f56d43",
+  "9a13e462f4bbc6f9",
+  "fd82d0c3fd6b5b55",
+  "b8664a3b5c8938b9",
+  "6236cb10cc2f1145",
+  "ae45e913d749ec67",
+  "a2af62fd43c928c6"
  ]
 }
