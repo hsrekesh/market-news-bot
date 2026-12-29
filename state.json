@@ -109,29 +109,19 @@
    "ts": "2026-12-29T04:31:13.821135+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices and global tensions increase economic risks and create uncertainty for investors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Gold prices dropped because persistent US inflation increased expectations of further interest rate hikes by the US Federal Reserve.",
+   "ts": "2026-12-29T04:45:50.835922+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising US interest rates and persistent inflation change where global investors put their money, affecting currency values and precious metal prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "df8a81396843c3a7",
-   "impact": 4,
-   "line": "Foreign investors sold shares worth ₹1,855 crore, while local Indian investors bought shares worth ₹2,211 crore on December 24.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaldubHkzTzEyQzBDVXZRclVVT091UTZhbG5HX1hyZDIyeXpkVE1ZQWthZnRpdUpXdnJwTk9hbW9OMkZkRVJCakl1U2FScjRzT1llTjRaWjl3X2FpaS16d3JjWGFsTW0wZDJjcWZtRjEwSnJRWXBtX0Q5V3pRcXdRTm9sMm4zN3VKM0NVM1gwb0V1Y21BM3BEZi1vZlV6WlI4amY4N1o1cVMtTm1CZVE?oc=5",
-   "norm": "fiis sell 1 855 crore worth of equities on december 24 diis buy 2 211 crore",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "IndiaIPO"
-   ],
-   "title": "FIIs sell ₹1,855 crore worth of equities on December 24; DIIs buy ₹2,211 crore - IndiaIPO",
-   "topic": "institutional investor flows",
-   "ts": "2026-12-24T14:36:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10112,6 +10102,26 @@
    "ts": "2026-12-29T04:11:38+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c7cb21eb5862f604",
+   "impact": 5,
+   "line": "Gold prices dropped because persistent US inflation increased expectations of further interest rate hikes by the US Federal Reserve.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
+   "norm": "gold slips as persistent us inflation raises expectations of further fed rate hikes by kedia advisory",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory - Investing.com India",
+   "topic": "Gold price drop",
+   "ts": "2026-12-29T04:37:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10136,6 +10146,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "61e5fcbd69c64259": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11164,29 +11175,6 @@
   }
  ],
  "seen": [
-  "e2f9909c0e612ebc",
-  "0cd805ab3b0e0b91",
-  "5380cb8969dab4f4",
-  "cb497d1d35f4cc7f",
-  "e1c2c5f04127b6db",
-  "6e99bdcb67433b88",
-  "4e3b3773c9d52f8c",
-  "e7f5f2b7a1554de6",
-  "08d2f970fec161d7",
-  "c32123ab72ba68cf",
-  "e73d69a80af0f859",
-  "fc4d6ab9449b91dd",
-  "3a82617d29b4aca2",
-  "e1d49ba416c72e95",
-  "0374eb100f42837b",
-  "22462f11c18174eb",
-  "045dd9adf8ea7d4c",
-  "815f401357218c22",
-  "1c24bbb8da4a440c",
-  "92d4078cd9e40abd",
-  "7bbe4331758f455c",
-  "843c30be590b968e",
-  "6bf9b86a1af625fa",
   "045ced559a93c464",
   "af709ed424aa3c81",
   "8510f051a20a1037",
@@ -15163,6 +15151,29 @@
   "12722c045686d010",
   "52bfc51ae66a83be",
   "9570a5c6688ff546",
-  "03f4e89c02c74d74"
+  "03f4e89c02c74d74",
+  "2aafb03938f07e4b",
+  "a9f12828fbedff98",
+  "6f29538de70a5b1b",
+  "35e39283a04b6c3b",
+  "e5cb455665c559ed",
+  "836b40ae32f2996f",
+  "1083e8e8f52ff719",
+  "db5d6cccfab7edac",
+  "2dc8cdc3b38a123f",
+  "85c80ce3baf98b5a",
+  "9846d4a995e53f1e",
+  "ed5008a9d151c123",
+  "43b0d546e2b6c8e6",
+  "6de7162196337714",
+  "eee20888cc974ee6",
+  "c966e4a68eaa638e",
+  "f69b653b6884571b",
+  "86b2d3d16d1ec3a6",
+  "ae7b5408fe384cc9",
+  "7fde6c93572becb0",
+  "144fbd96b461ed04",
+  "7e07a219acab9d65",
+  "c7cb21eb5862f604"
  ]
 }
