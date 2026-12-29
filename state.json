@@ -29,29 +29,19 @@
    "ts": "2026-12-29T06:01:43.820763+00:00",
    "verdict": "positive",
    "why": "Markets care because oil prices directly influence inflation, import costs, and company margins in energy-dependent countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzZUSU8wWHM4dGNaN3NoeHdLcU0yMnZuOTJRNW5tZGhkTi04Y0NiNFFMZFZUY19Kb0dzempvSllTdjNPcng1NGhZbFk0SGRscG9Zb1BXZ2tEMkYzUld2RUVRTHliVUVXWTdKUldHemZ3ckcwUTM3TEt0QVhoVGVWSmdFTXFDZTBhZWFN?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "Brent crude oil prices increased to US$88.94 a barrel.",
+   "ts": "2026-12-29T06:15:52.751905+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices can increase costs for energy companies and influence overall inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c977ae69257cd844",
-   "impact": 5,
-   "line": "Trump criticized the US Federal Reserve as the biggest problem and attacked interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
-   "norm": "trump calls fed biggest problem blasts rate hikes as january odds hit 86",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "CEO Economy"
-   ],
-   "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86% - CEO Economy",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-24T16:01:51+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9805,7 +9795,8 @@
    "sentiment": 1,
    "sources": [
     "The Tribune",
-    "cfo.economictimes.indiatimes.com"
+    "cfo.economictimes.indiatimes.com",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment - The Tribune",
    "topic": "Sensex Nifty open",
@@ -10025,15 +10016,36 @@
    "ts": "2026-12-29T02:42:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b21255232c9b589b",
+   "impact": 5,
+   "line": "Brent crude oil prices increased to US$88.94 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzZUSU8wWHM4dGNaN3NoeHdLcU0yMnZuOTJRNW5tZGhkTi04Y0NiNFFMZFZUY19Kb0dzempvSllTdjNPcng1NGhZbFk0SGRscG9Zb1BXZ2tEMkYzUld2RUVRTHliVUVXWTdKUldHemZ3ckcwUTM3TEt0QVhoVGVWSmdFTXFDZTBhZWFN?oc=5",
+   "norm": "brent crude rose 1 02 to us 88 94 a barrel ne",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "Brent crude rose 1.02% to US$88.94 a barrel, ne... - Pluang",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T03:22:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "RBI Notifications": {
-   "error": "HTTP 418",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T05:31:24.072637+00:00",
@@ -10045,6 +10057,7 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
+  "28fbcf2a11710d0c": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -11081,20 +11094,6 @@
   }
  ],
  "seen": [
-  "63cf54d4b52abc93",
-  "fdf1f885cb4e59eb",
-  "2162f60a3e83670e",
-  "1f8e91c3cc45147b",
-  "1db704d23f793d0a",
-  "f542e1209f278007",
-  "4caf2981c69f477c",
-  "bc160f2a43ace248",
-  "50e0457d72410e8b",
-  "6a63f90463340f7a",
-  "b2d38ed6b8b3320e",
-  "86d65bea478a7db3",
-  "e80b8e3154dae081",
-  "58f6dad2b50338a0",
   "0ddafa03691efe0b",
   "30b74b66ee305ff3",
   "efbe4f8b351b3b0a",
@@ -15080,6 +15079,20 @@
   "2ffb65d763771a31",
   "3c66bec6c35ecfe4",
   "cab4ff3044b2fe77",
-  "37077f7e8c57abe8"
+  "37077f7e8c57abe8",
+  "974a4689854a4f9b",
+  "ee1d4845129cb4a4",
+  "73451903e670e114",
+  "6f63d3458da9d1b3",
+  "84b91a19a7e6ad03",
+  "c557dcc243f5989c",
+  "af5a2822782f4d8c",
+  "736dab6b3451b2c3",
+  "ebc0e34f952105ce",
+  "cbaeae4d946e0640",
+  "64321bb8e9039528",
+  "a00d4c6f7c4f2bf2",
+  "3adb9655e5bfe269",
+  "b21255232c9b589b"
  ]
 }
