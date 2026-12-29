@@ -309,62 +309,29 @@
    "ts": "2026-12-29T23:31:16.749222+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive oil increases import costs for India, potentially hurting company profits and raising inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2RpOXlxTWt1aWdWUGVBMi05R3Y3aGxRS0VEUnVtQnhhUEVwejY2VGRIdFl6ck1KS0w0MXFhaVNiQklKRUs3dUhFcFRaY2FNR20td2p5NllYZmdzTzNsbVJ1ZHpYM3U1cHR5OXdjZHF1REU3R2NuUk1KcmxlOTV2ZGpGdnAzZ0dCYkdHUTJ1Q0JGOTdOSkRCeDhlcjVNNndKWi1aOXhQQVlFX2RPUWNiZUtuYkpTYjZDWDRGMENYbVo1RFdNd3h4YlJyNFNXUzRtaUNpZm5NaGxPYldqWVMzYQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.marketscreener.com)",
+   "title": "Global crude oil prices fell slightly, with Brent oil settling at $89.37 per barrel.",
+   "ts": "2026-12-29T23:45:54.730584+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil prices because they directly influence inflation, company costs, and import bills in energy-dependent countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTRKbzM3b2RBbzdGOWJ4Rmwtc2J4eTBvTmJDODB1UTRGR3JndzFzVEt3akRSVjR5RFdDcG84V2xvSWxJZTAtckFRZThKSjctNnF2LWZFMmZmWDRNZ2drM213X3JHclJmQVpuYXJuMHBPUFpiZWY0R0VyUVR5c2h1TDBjTHFqd191SXJVTjYyTC1HbWlJMmNjeFFOT3hERFllN1BmakVrUDBiSjRRSHFWTXhB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Business Times)",
+   "title": "Global oil prices dipped despite attacks on tankers in the Gulf and tensions in the Strait.",
+   "ts": "2026-12-29T23:45:54.730584+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil prices directly affect inflation and the import bill for energy-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "03b006836851f578",
-   "impact": 3,
-   "line": "Gold and silver prices fell this week due to fears of interest rate hikes by the US central bank.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc19zQnFHX3VaeXBXRFFRT2FDMjh2RTd4U0pSNUVxTFJqNWJBcU5td3BINW5yamc1UFp3LWRBR0pyUVMzaGdhcTNPSjhBSldtYUdPZk5ydkVNYVhxZjA3WGoyWnp6YWRyTkVnMFJKaHZOek9iamNIR2dmZVpiUDNPUEZ1b3Y0eW9sTjNIZFZndEFGVHF2bElZalB5M2NMTWF0UFBYMg?oc=5",
-   "norm": "gold silver prices down on weekly basis amid fed rate hike fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Drop in global gold and silver prices.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Ommcom News",
-    "The Shillong Times"
-   ],
-   "title": "Gold, Silver Prices Down On Weekly Basis Amid Fed Rate Hike Fears - Ommcom News",
-   "topic": "Gold and silver prices",
-   "ts": "2026-12-26T12:02:57+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9e10159c87bc740e",
-   "impact": 3,
-   "line": "US oil exports are expected to rise as the discount on American oil compared to global benchmarks hits an 11-year high.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3luNXdhdlRCSHlJTXI0SXdTT2xtbXZmbnVQeVUyeEZRLW03QU1rMFFJajk4Y0M4cXFKZFdlX01sTUpvRHgzNVFaRGZ4YXRFQ3ViWHZuRjhkaE9kUEVCQjlxcmNtSDZtYzFycmI3SHlHcFdBRjBkcHprcXRJNnFSb1lsOXpndlhoSGZOTHBVSm1wMUtnVUNEVUdXLTBsM21OWUV2WTJPd2YxYW4x?oc=5",
-   "norm": "us oil exports seen rising as wti discount to brent hits widest in 11 years",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in global oil export dynamics can impact energy sector pricing and flows.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "US Oil Exports Seen Rising as WTI Discount to Brent Hits Widest in 11 Years - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-26T11:30:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10377,6 +10344,58 @@
    "ts": "2026-12-29T21:15:11+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c3db7f376cf8cb97",
+   "impact": 5,
+   "line": "Global crude oil prices fell slightly, with Brent oil settling at $89.37 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2RpOXlxTWt1aWdWUGVBMi05R3Y3aGxRS0VEUnVtQnhhUEVwejY2VGRIdFl6ck1KS0w0MXFhaVNiQklKRUs3dUhFcFRaY2FNR20td2p5NllYZmdzTzNsbVJ1ZHpYM3U1cHR5OXdjZHF1REU3R2NuUk1KcmxlOTV2ZGpGdnAzZ0dCYkdHUTJ1Q0JGOTdOSkRCeDhlcjVNNndKWi1aOXhQQVlFX2RPUWNiZUtuYkpTYjZDWDRGMENYbVo1RFdNd3h4YlJyNFNXUzRtaUNpZm5NaGxPYldqWVMzYQ?oc=5",
+   "norm": "february wti crude oil contract closes down 0 98 or 1 2 settles at 78 93 per barrel february brent oil closes down 0 78 or 0 9 settles at 89 37",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil benchmark prices reduce the revenue realization for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "February WTI Crude Oil Contract Closes Down $0.98, or 1.2%; Settles at $78.93 per Barrel. February Brent Oil Closes Down $0.78, or 0.9%; Settles at $89.37. - www.marketscreener.com",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-29T20:40:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5ed0452d2e2c7ed4",
+   "impact": 5,
+   "line": "Global oil prices dipped despite attacks on tankers in the Gulf and tensions in the Strait.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTRKbzM3b2RBbzdGOWJ4Rmwtc2J4eTBvTmJDODB1UTRGR3JndzFzVEt3akRSVjR5RFdDcG84V2xvSWxJZTAtckFRZThKSjctNnF2LWZFMmZmWDRNZ2drM213X3JHclJmQVpuYXJuMHBPUFpiZWY0R0VyUVR5c2h1TDBjTHFqd191SXJVTjYyTC1HbWlJMmNjeFFOT3hERFllN1BmakVrUDBiSjRRSHFWTXhB?oc=5",
+   "norm": "oil prices dip despite gulf tanker attacks and strait tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can affect energy company revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Business Times"
+   ],
+   "title": "Oil prices dip despite Gulf tanker attacks and Strait tensions - The Business Times",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T22:41:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10424,6 +10443,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fa7daedabdd4fd9f": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11429,15 +11449,6 @@
   }
  ],
  "seen": [
-  "b5e2b16ee52ad64c",
-  "22a40d9371b25066",
-  "e7e0e8039bbea4cc",
-  "b622d020f48367dd",
-  "f75105891a0fe649",
-  "08df8241ee0e545e",
-  "4ce86dd74eed2eab",
-  "c784d0f3a8b0c37c",
-  "8f95d342acfd5882",
   "d8e99f5725fcf43c",
   "7a0bb3f13327702c",
   "bd269be6ac613a62",
@@ -15428,6 +15439,15 @@
   "2ef0fed4f375bf81",
   "073ecd9dcec8f2ed",
   "726c9deccec16fb9",
-  "b4ed28a462194772"
+  "b4ed28a462194772",
+  "78fb86fa8925e6de",
+  "7d49367114f7bd50",
+  "a1f0a62f615b6275",
+  "6776ed04d9c391d8",
+  "d3eecb21d2da30b4",
+  "7f3301b87e915f1d",
+  "e76e1c6fde3632ee",
+  "c3db7f376cf8cb97",
+  "5ed0452d2e2c7ed4"
  ]
 }
