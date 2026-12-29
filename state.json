@@ -219,35 +219,19 @@
    "ts": "2026-12-29T01:01:31.054612+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in trade taxes can directly impact the earnings of companies that sell products overseas."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSkdNdFlGOXJITmFGTU9FaGNodVI5VTNBVkdhMDc3ZnU4cTY0MDZtbjJzTzlBSGszYUlDZlJQS2s5djZwd19aZTBLSkFES2JYby1ZRlk2YVJnWWxucEdUa2tEbGM0ZFVpbm1YUjVhNDVBVEk2cjNOeWhnOXdYY1JidUJxTkFMc2ZBQ1hEWGdxMUFOS0Y1ZzBNdWtZUlRaVjBwdjBMUVkxSlZkOW9KTzI5Mnl4ZEY3Y3pUc2xydFdlR05tTmZjTjVwQ0dnVlZhVUFteTZMaHhLbGZrQ3RacnVZTU1kRVdKUlVUUnd3UFVoZnlsQ1g5Q1BjdGpHanNnU3lobjhta2ZZNDdHb1VVLVJBeNIBlwJBVV95cUxQdmNKd3YzLUVnbG5odTJOeGF6TmJINjFFYl9MU2gtNXhXcTVwd1BIN3ltcTVDckVMOUlZWUpkSHMyNXB4cW5sNWJ6aTRub1lzbG01RmtqTWtBTXVpOUxSX0ZtblpETmpzMU9zcDNSUndTSmJXX1NzLWNwNGtJSzhkN0NCQWdUNlNNOG16RTM1UEFTS0ZNRjlzV0FqLXVldlFKbGctbjJrTnVqUU11ZmhyQzNWdVJFSlJpNC1FVjVBdUxCR0hSNWl1elJQd3owai1xbmVsTk5IcEVlVnFJbWJhbEdGeFhTbEZlTkFkVGw1dWptbWFsUVRpZy15YzVYV29jVHl6V19pWnhkQ1djVGdRYXM5eS10d1U?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "GIFT Nifty indicates a quiet market opening, while Brent crude oil prices have risen above 91 dollars a barrel.",
+   "ts": "2026-12-29T01:45:54.496270+00:00",
+   "verdict": "mixed",
+   "why": "Oil prices crossing 91 dollars a barrel matter because India imports a large share of its energy needs. Higher global oil prices often increase costs for the country and can impact market sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c83f31ae41845bd9",
-   "impact": 3,
-   "line": "The Reserve Bank of India announced an auction of state government securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-   "norm": "auction of state government securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks invest in state government securities to meet regulatory requirements.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of State Government Securities",
-   "topic": "State Government Securities",
-   "ts": "2026-12-24T13:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10243,6 +10227,32 @@
    "ts": "2026-12-29T00:12:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2b88def71c0074a1",
+   "impact": 5,
+   "line": "GIFT Nifty indicates a quiet market opening, while Brent crude oil prices have risen above 91 dollars a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSkdNdFlGOXJITmFGTU9FaGNodVI5VTNBVkdhMDc3ZnU4cTY0MDZtbjJzTzlBSGszYUlDZlJQS2s5djZwd19aZTBLSkFES2JYby1ZRlk2YVJnWWxucEdUa2tEbGM0ZFVpbm1YUjVhNDVBVEk2cjNOeWhnOXdYY1JidUJxTkFMc2ZBQ1hEWGdxMUFOS0Y1ZzBNdWtZUlRaVjBwdjBMUVkxSlZkOW9KTzI5Mnl4ZEY3Y3pUc2xydFdlR05tTmZjTjVwQ0dnVlZhVUFteTZMaHhLbGZrQ3RacnVZTU1kRVdKUlVUUnd3UFVoZnlsQ1g5Q1BjdGpHanNnU3lobjhta2ZZNDdHb1VVLVJBeNIBlwJBVV95cUxQdmNKd3YzLUVnbG5odTJOeGF6TmJINjFFYl9MU2gtNXhXcTVwd1BIN3ltcTVDckVMOUlZWUpkSHMyNXB4cW5sNWJ6aTRub1lzbG01RmtqTWtBTXVpOUxSX0ZtblpETmpzMU9zcDNSUndTSmJXX1NzLWNwNGtJSzhkN0NCQWdUNlNNOG16RTM1UEFTS0ZNRjlzV0FqLXVldlFKbGctbjJrTnVqUU11ZmhyQzNWdVJFSlJpNC1FVjVBdUxCR0hSNWl1elJQd3owai1xbmVsTk5IcEVlVnFJbWJhbEdGeFhTbEZlTkFkVGw1dWptbWFsUVRpZy15YzVYV29jVHl6V19pWnhkQ1djVGdRYXM5eS10d1U?oc=5",
+   "norm": "live gift nifty signals quiet start kospi gains over 1 brent crude tops 91 bbl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "LIVE: GIFT Nifty signals quiet start; Kospi gains over 1%; Brent crude tops $91/bbl - The Financial Express",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-29T01:34:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10250,7 +10260,7 @@
  "initialized": true,
  "last_brief": "2026-12-28",
  "last_digest": "2026-12-28T15:01:30.797676+00:00",
- "last_risk_check": "2026-12-29T00:31:15.997760+00:00",
+ "last_risk_check": "2026-12-29T01:45:54.496270+00:00",
  "last_wrap": "2026-12-28",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10292,10 +10302,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 50,
-   "ts": "2026-12-15T01:31:03.283296+00:00"
-  },
   {
    "score": 50,
    "ts": "2026-12-15T02:01:15.619278+00:00"
@@ -11291,14 +11297,13 @@
   {
    "score": 50,
    "ts": "2026-12-29T00:31:15.997760+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-29T01:45:54.496270+00:00"
   }
  ],
  "seen": [
-  "985a7569f9054a94",
-  "2eda405c4e42096e",
-  "e4a72111dad231d0",
-  "a65ab786a5c94e9b",
-  "f22935a69658d1c6",
   "ed2b36d535588a3c",
   "c493f575c181c7ec",
   "513a1b0f79fc45fc",
@@ -15293,6 +15298,11 @@
   "d95a2b1278a95d92",
   "2b49894cca0d3cca",
   "2ccda7ae9b4248a1",
-  "1b2d93e291e03056"
+  "1b2d93e291e03056",
+  "f30a1ece7a42c63c",
+  "d2585def0552ae7f",
+  "3e1d8f28dee360fc",
+  "c272802487f9e9cd",
+  "2b88def71c0074a1"
  ]
 }
