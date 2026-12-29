@@ -89,66 +89,29 @@
    "ts": "2026-12-29T03:45:57.672048+00:00",
    "verdict": "positive",
    "why": "Markets care about trade policies and tariffs because they affect international business costs. However, this text lacks concrete details to gauge specific market impacts."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2dJSWFhLW9BWjNpd2FXcWhDbWJZZUh4ZzNBbkRZSGlEa1JUaW51VVZqM0paR0lrZkliRTNGQ3VsZE4wdGFIRzhpR2pMa1ZIT05UWnBXSXNEbl9BV244NE41Qm1wZmVXUW9iTG9zWlZNRjhEYTJvVXlLUWFUR0hkRE5BcHlSTkdacEFwR0ZGLUxkNElkZGZKaGQxVldxTW9WSS0weTIxOWU3NHBJQ2xSYnA5UWxJeHc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Global crude oil prices rose by 1 percent to reach 91 dollars per barrel due to worries about future supplies.",
+   "ts": "2026-12-29T04:31:13.821135+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, which can push up inflation and impact economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEpKRlBzTHJ6aGdmVy1FU2FkdkNqUHpFak5GVkdBNEMxWmpKd3E1WUhybGhQTXZnRDRWN0tGem1LeHRwRlRmOHY0bGQ3RnRtV3p2T19rbXhlaGtvOE85ZDRGLVJVdGVfRExXbW0yRW8wTV84YkZrd0xPWVNjMWlWOFFuUXRWQnpvcHk0WkgycnZkbGw5ejBaSWpsbXpGaEgxal9iLWNLdjl2UEgxY1BDRGFuNjJTUnp6eWh3eDBnTl9Yd1BFdDdNdNIBzgFBVV95cUxOQktVMzFsS0N3TzBwSEFuRFpiTWVRQ1RkbjY2RWhOQzk0OEpPLWJyZGZzSGhGYmRkY3BaZGZSakZCSjlDVFJtZDBKOHYybDlXZjFfTFRHVXhYNXVYeXp1b1JobnF0SlBRalZIdUNSU09jQTVIZENiMWM0a1V1QXBkRHd0M1lvQTRPWmt1VS1OTmxLZzRZekVSZXYwRHBUOFRrT2ZpblhjMlRDbVphcGV3ZUN2VExUMUkyYk9lNWdNcVRiSlpYYzVFNlhyd1pEdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (India Today)",
+   "title": "Indian stock market indices Sensex and Nifty opened lower due to rising crude oil prices and global tensions.",
+   "ts": "2026-12-29T04:31:13.821135+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and global tensions increase economic risks and create uncertainty for investors."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f89fb4e3a043fdd7",
-   "impact": 6,
-   "line": "Indian stock market indices Sensex and Nifty jumped over one percent after two days of falling.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNV9tMF9RTnlrS2ZualJJNWVIR1UtOWp1R1lpQWhldkVBa2NacHVnNjVXRVIyeDBaa1gwZTgwSmdWN2lPUjVFLXBjLXgxVFBqTVE1WXBBTHBIOFBwbW5zWDRGd0xkMTdZTHA4RVZuMXZWeXh5NkV4LXlUN21ydU9RcUxrWmRDdlRkQXpJMDdldVNaZGlLU05JeGl6TWJpZmxRMmtsVnZDeXNlQUR3UktrN0RROA?oc=5",
-   "norm": "led by it stocks easing oil prices sensex nifty jump over 1 pc after two days of losses",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Led the market jump",
-     "sector": "IT"
-    },
-    {
-     "direction": "down",
-     "reason": "Easing oil prices",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "DD News"
-   ],
-   "title": "Led by IT stocks, easing oil prices, Sensex, Nifty jump over 1 pc after two days of losses - DD News",
-   "topic": "Stock market rebound",
-   "ts": "2026-12-24T10:42:25+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "67d9cf74755f60e9",
-   "impact": 7,
-   "line": "Indian stock market Sensex falls due to rising oil prices and fears of strict central bank rules.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWlpRmpQOFk0OWJteF83WjR1UFpkNHZtal9hT25NUTVlYXk4Y3JlM1lkNTBUaWpkcmx6ZGlMYTZ4YS15NVZKT0JnMk1QY1RHRWlEY1Rid2ZzUDVLUFNsbHhuTHVNX1JYcVRkQVJ0Sm9XbVVRTWFReEdVTU5nSmdxallLRUZLZGs0dU5ULXFMcTN1WGc4RVkwM3MxR1dDeDJYc1J6WVk4bE92UQ?oc=5",
-   "norm": "sensex dives amid sharp spike in oil prices fears of further monetary tightening",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Sudden sharp spike in oil prices disrupts normal business costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "DD News"
-   ],
-   "title": "Sensex dives amid sharp spike in oil prices, fears of further monetary tightening - DD News",
-   "topic": "Oil prices and markets",
-   "ts": "2026-12-24T10:48:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10092,6 +10055,63 @@
    "ts": "2026-12-29T03:00:41+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9570a5c6688ff546",
+   "impact": 5,
+   "line": "Global crude oil prices rose by 1 percent to reach 91 dollars per barrel due to worries about future supplies.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2dJSWFhLW9BWjNpd2FXcWhDbWJZZUh4ZzNBbkRZSGlEa1JUaW51VVZqM0paR0lrZkliRTNGQ3VsZE4wdGFIRzhpR2pMa1ZIT05UWnBXSXNEbl9BV244NE41Qm1wZmVXUW9iTG9zWlZNRjhEYTJvVXlLUWFUR0hkRE5BcHlSTkdacEFwR0ZGLUxkNElkZGZKaGQxVldxTW9WSS0weTIxOWU3NHBJQ2xSYnA5UWxJeHc?oc=5",
+   "norm": "oil prices today brent rises 1 to 91 on supply fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly increase revenues for energy and oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising fuel prices can dampen vehicle demand and increase operational costs for transport.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Oil Prices Today: Brent Rises 1% to $91 on Supply Fears - HDFC Sky",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T03:54:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "03f4e89c02c74d74",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty opened lower due to rising crude oil prices and global tensions.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEpKRlBzTHJ6aGdmVy1FU2FkdkNqUHpFak5GVkdBNEMxWmpKd3E1WUhybGhQTXZnRDRWN0tGem1LeHRwRlRmOHY0bGQ3RnRtV3p2T19rbXhlaGtvOE85ZDRGLVJVdGVfRExXbW0yRW8wTV84YkZrd0xPWVNjMWlWOFFuUXRWQnpvcHk0WkgycnZkbGw5ejBaSWpsbXpGaEgxal9iLWNLdjl2UEgxY1BDRGFuNjJTUnp6eWh3eDBnTl9Yd1BFdDdNdNIBzgFBVV95cUxOQktVMzFsS0N3TzBwSEFuRFpiTWVRQ1RkbjY2RWhOQzk0OEpPLWJyZGZzSGhGYmRkY3BaZGZSakZCSjlDVFJtZDBKOHYybDlXZjFfTFRHVXhYNXVYeXp1b1JobnF0SlBRalZIdUNSU09jQTVIZENiMWM0a1V1QXBkRHd0M1lvQTRPWmt1VS1OTmxLZzRZekVSZXYwRHBUOFRrT2ZpblhjMlRDbVphcGV3ZUN2VExUMUkyYk9lNWdNcVRiSlpYYzVFNlhyd1pEdw?oc=5",
+   "norm": "sensex nifty open lower as crude oil climbs global tensions keep investors on edge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Affected by rising crude oil prices and cautious market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "India Today"
+   ],
+   "title": "Sensex, Nifty open lower as crude oil climbs, global tensions keep investors on edge - India Today",
+   "topic": "Stock Market Opening",
+   "ts": "2026-12-29T04:11:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10114,7 +10134,6 @@
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
-  "52bfc51ae66a83be": 2,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -10127,6 +10146,7 @@
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "88d2083d8189f9f2": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11144,20 +11164,6 @@
   }
  ],
  "seen": [
-  "cfea5b0636b5e136",
-  "a67d56ed2cd9ffdf",
-  "2d338ac03d0ba067",
-  "501c2a22f5980ac3",
-  "73ec0925a618c4e3",
-  "ac919c41ac2e6eff",
-  "a2d20690642060d6",
-  "6653c61cec97442b",
-  "60c2a7f5c9c21aba",
-  "99268507aeb01af5",
-  "fc4c37c017d51863",
-  "c8a12075f68f795e",
-  "22cf0b4957df72b0",
-  "9ef0c741aa984f9c",
   "e2f9909c0e612ebc",
   "0cd805ab3b0e0b91",
   "5380cb8969dab4f4",
@@ -15143,6 +15149,20 @@
   "d95484ff7253b8a9",
   "7b9f9886a3795f6b",
   "60c329217569716e",
-  "decd7d800927a1c1"
+  "decd7d800927a1c1",
+  "dead5619544e6d48",
+  "05d48d6444b68848",
+  "dbff20d7ff06acbb",
+  "bbe6db3648d933a4",
+  "ac896438066335c4",
+  "fb664e92dc3d6303",
+  "9fee18cb7dff915e",
+  "a6f3334113153c92",
+  "b271188c253ed4dd",
+  "a8faa39e11723ce2",
+  "12722c045686d010",
+  "52bfc51ae66a83be",
+  "9570a5c6688ff546",
+  "03f4e89c02c74d74"
  ]
 }
