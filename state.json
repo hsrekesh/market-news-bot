@@ -29,35 +29,19 @@
    "ts": "2026-12-29T15:31:17.716550+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import bills, stoke inflation, and can weaken the Indian rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vZXFFN2lLclAwMlhhb0xuSzYtUXNVdVBZaklfOHlKMG5ZTUI2bHJTdTdmb1lIR1hTbVdGTld2VGRyejJhWGljNVFJSmIxZ3F0OGU4d1J4ckwtZEFnUW4wQUtLZXJHYVhSSG9HTjN1MndPQUFuV21VSVJYR2diZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices increased following new attacks on oil tankers in the Strait of Hormuz.",
+   "ts": "2026-12-29T15:46:14.314712+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import bills and inflation pressures for oil-importing countries like India. This can hurt company profits and economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d1d9ced720acd793",
-   "impact": 5,
-   "line": "A large financial cushion of nearly 94,000 crore rupees has acted as a support against foreign money leaving the Indian market.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUJ5Ny04UTdoV0RuQVRiMms2RFIyUlQ2MkRDRXV4eXZHN1JnRTJWX0EtSV9BUXYwSzZSclBDT2E0R0N5WTZHalExM3BpY2tzV1RqcjN5VHdxSzFMRmdac3FSYVhmbGtYQXpEWTFxdmRZdXgzRlN3SHVZYWJrS05HM2dlM0MwdzZUQjZNV1JiNEhKYUxMUUFHdXhrSDN1TE9NQThsNEJPN3JfLTlMTk9OYzdzY09mUdIBuwFBVV95cUxNZW1KRm5rSS1LQi0yQ21MR2VDdmJvWXVobUJDNTNkaWZyMERVcDFacThORk1HdW9YNXZEcEVPay1UbXE0cDV2MXE5dFZuV3FvdDZsT1J2endPLWI2RlJOdXNNclR2V0Vkd3d1X2l2WVZTUWhyeERjWjZva2g2Zm9SZWNVZ013VXRVUE9JWVNLem9qOWsxNVBUNFdUMTZLRGtWaEMxOTVqTnpPZXpTRURyakVOaVVyTXhIa053?oc=5",
-   "norm": "the near 94 000 crore cushion to india s fpi sell off",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Domestic financial flows cushion foreign outflows, affecting overall market stability.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "The near 94,000-crore cushion to India's FPI sell-off - Livemint",
-   "topic": "Foreign portfolio investment cushion",
-   "ts": "2026-12-26T00:30:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10066,6 +10050,32 @@
    "ts": "2026-12-29T15:26:32+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0266c42b1b857030",
+   "impact": 5,
+   "line": "Brent crude oil prices increased following new attacks on oil tankers in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vZXFFN2lLclAwMlhhb0xuSzYtUXNVdVBZaklfOHlKMG5ZTUI2bHJTdTdmb1lIR1hTbVdGTld2VGRyejJhWGljNVFJSmIxZ3F0OGU4d1J4ckwtZEFnUW4wQUtLZXJHYVhSSG9HTjN1MndPQUFuV21VSVJYR2diZw?oc=5",
+   "norm": "brent crude rises amid renewed tanker attacks in strait of hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude rises amid renewed tanker attacks in Strait of Hormuz - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T15:38:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10073,7 +10083,7 @@
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
- "last_risk_check": "2026-12-29T14:45:58.321931+00:00",
+ "last_risk_check": "2026-12-29T15:46:14.314712+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10082,7 +10092,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "3a7995dabd4cef15": 2,
+  "3a7995dabd4cef15": 3,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10118,10 +10128,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-15T16:45:51.539972+00:00"
-  },
   {
    "score": 43,
    "ts": "2026-12-15T18:01:18.184761+00:00"
@@ -11117,22 +11123,13 @@
   {
    "score": 55,
    "ts": "2026-12-29T14:45:58.321931+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-29T15:46:14.314712+00:00"
   }
  ],
  "seen": [
-  "1c014f5980c3e956",
-  "741a9a287ceffe4e",
-  "6cffcd089f8c2d5b",
-  "363fbc084c2b500c",
-  "385f4d85344a10b1",
-  "ab692e2a6471c449",
-  "59bc8123ad788ed3",
-  "12fabb2b1f171f77",
-  "bfb7229e5dc77455",
-  "0c6f04201413b9c4",
-  "5cba1c3ba85d41ee",
-  "66da60f19ef15b7e",
-  "147b576394d78cc3",
   "bfc0bcd65d7128f5",
   "ae8c9aa4e2256139",
   "4c2b35d2afc415af",
@@ -15119,6 +15116,19 @@
   "31d295b66894c753",
   "e7c5f7573c491394",
   "f73b4053ff08ab85",
-  "b8d3427a6a7fca04"
+  "b8d3427a6a7fca04",
+  "9a7240ca556754c8",
+  "42df22755db37ed7",
+  "35edb79753088ec8",
+  "8cc78ad05948be44",
+  "c4d55b686bdc5a1e",
+  "a8b1c74d02197584",
+  "4fa6ecd8bb715c7e",
+  "e7e09a7c26a94d01",
+  "352220f7fe65acf3",
+  "8660199768977f71",
+  "2ae72cfbf571278a",
+  "eada8301bd52b33a",
+  "0266c42b1b857030"
  ]
 }
