@@ -289,30 +289,19 @@
    "ts": "2026-12-29T22:45:53.609602+00:00",
    "verdict": "negative",
    "why": "Markets track oil inventories to gauge global supply and demand balances, which drive international crude prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zY1RIeWl0Y3pMd2xnMUJTUzBCdTBZOThLdUI0c2NRdHMwS1RmSy1hd19WSzF6d0t0dlJudFFKaEVjRVNnYl85R2hGZXNEeEVYc3RhbDZYTnZIQmNrWi15RmhkQnRDMXQ3MFlOR1FHN2Y5SEIzM0pjbHNyTzVPUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CEO Magazyn)",
+   "title": "A severe oil shortage scenario warns of Brent crude climbing to $166 and US inflation hitting 4.8%.",
+   "ts": "2026-12-29T23:01:31.934309+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a massive spike in oil prices would drastically increase production and transport costs worldwide. This would force central banks to rethink interest rates to fight inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d05d3a78de008c18",
-   "impact": 5,
-   "line": "Reports suggest a potential clash between Donald Trump and the Federal Reserve in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
-   "norm": "trump and federal reserve set for confrontation in 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "The Hill",
-    "AOL.com"
-   ],
-   "title": "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-26T11:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10346,6 +10335,32 @@
    "ts": "2026-12-29T22:40:53+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "377399c64cef6da6",
+   "impact": 5,
+   "line": "A severe oil shortage scenario warns of Brent crude climbing to $166 and US inflation hitting 4.8%.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zY1RIeWl0Y3pMd2xnMUJTUzBCdTBZOThLdUI0c2NRdHMwS1RmSy1hd19WSzF6d0t0dlJudFFKaEVjRVNnYl85R2hGZXNEeEVYc3RhbDZYTnZIQmNrWi15RmhkQnRDMXQ3MFlOR1FHN2Y5SEIzM0pjbHNyTzVPUQ?oc=5",
+   "norm": "oil shortage scenario brent at 166 and us inflation at 4 8",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Extreme oil prices raise input costs and disrupt global economic stability.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "CEO Magazyn"
+   ],
+   "title": "Oil shortage scenario: Brent at $166 and US inflation at 4.8% - CEO Magazyn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T22:40:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11398,12 +11413,6 @@
   }
  ],
  "seen": [
-  "046dca1bc72eb9e0",
-  "f96a010d865d589d",
-  "697fe4dad39be2dc",
-  "6c4a0bcdb027c9d1",
-  "07f11dd6bf2c7b59",
-  "8c0ca4a6ba6a70a5",
   "5c534959f6120d26",
   "85647bd41ff0a1a0",
   "494c28c5002e5ba9",
@@ -15397,6 +15406,12 @@
   "e92dddadfaa803f8",
   "3711ae615d6a77c3",
   "dcea4d23fe844dc5",
-  "ce1f3e134488a0c2"
+  "ce1f3e134488a0c2",
+  "88df7889f0fdf3aa",
+  "9c2364c085abb0e9",
+  "62a7d11bd9cedbea",
+  "e12e87f8a2384166",
+  "b33dbb93e36d0b64",
+  "377399c64cef6da6"
  ]
 }
