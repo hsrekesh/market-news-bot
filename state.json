@@ -159,35 +159,19 @@
    "ts": "2026-12-29T07:31:14.135303+00:00",
    "verdict": "positive",
    "why": "Markets care because lower oil prices reduce import costs and inflation, which benefits the broader economy and corporate profit margins."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaDBPSjFiemxRNTl5akNEemJnWXcwZmVBUjZsbm9DWjFtd1BlZWZRVWJoZ05LVVFuQTZOV0RtRFFqT19UYnQzMDhHU3pnRkJWOEltZ01MUHJ5dGlGeThSTkVLeTRSUmxlWmZCbE11cGdDeWZ6TkNNNHpBUmxxZ3NwWk0zb0lfQVdTcERMRjlCN3kweGpqakVtd1podVl5NVdNNVhGSUlwWFRWNWN0UnN1ZHdNNV93UWZkeXcwQlIwM2wtemt6M01HTzY1NWh0YWJtOXEwRWVlRXZGVDFDS1NGdEpkWks?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Garowe Online)",
+   "title": "Global oil prices crossed $91 per barrel due to attacks on ships near Hormuz.",
+   "ts": "2026-12-29T07:45:51.700939+00:00",
+   "verdict": "negative",
+   "why": "Higher global oil prices increase import costs for India, putting pressure on the country's trade balance and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "978cda09f9dbff6f",
-   "impact": 4,
-   "line": "Citibank expects the US central bank to lower interest rates in the second half of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WjhFd0NJOWV4b3I5UmM5azh4S09ad0VKSFVRa1Vha3Myem8zWHJtU25meVN6NjRUNGxWSzAzcWk2T1JXV2YxVTNUVXYyWWZKaTNoWnBnRXR2aUJZcHBKYzV6S19aWnFJdU1lU216dWowNkItdGc?oc=5",
-   "norm": "citibank expects federal reserve to pivot to rate cuts in h2 2027 with ai investment slowdown as key variable",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "AI investment trends and US interest rate expectations can impact technology companies over the long run.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance",
-   "topic": "US interest rates",
-   "ts": "2026-12-25T02:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10186,6 +10170,32 @@
    "ts": "2026-12-29T07:18:28+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "28fbcf2a11710d0c",
+   "impact": 7,
+   "line": "Global oil prices crossed $91 per barrel due to attacks on ships near Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaDBPSjFiemxRNTl5akNEemJnWXcwZmVBUjZsbm9DWjFtd1BlZWZRVWJoZ05LVVFuQTZOV0RtRFFqT19UYnQzMDhHU3pnRkJWOEltZ01MUHJ5dGlGeThSTkVLeTRSUmxlWmZCbE11cGdDeWZ6TkNNNHpBUmxxZ3NwWk0zb0lfQVdTcERMRjlCN3kweGpqakVtd1podVl5NVdNNVhGSUlwWFRWNWN0UnN1ZHdNNV93UWZkeXcwQlIwM2wtemt6M01HTzY1NWh0YWJtOXEwRWVlRXZGVDFDS1NGdEpkWks?oc=5",
+   "norm": "saliidda brent oo ka gudubtay 91 iyadoo weerarrada maraakiibta hormuz ay sii wadaan walaaca sahayda",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Garowe Online"
+   ],
+   "title": "Saliidda Brent oo ka gudubtay $91 iyadoo weerarrada maraakiibta Hormuz ay sii wadaan walaaca sahayda - Garowe Online",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T05:21:38+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10201,7 +10211,6 @@
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
-  "28fbcf2a11710d0c": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10217,7 +10226,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
-  "7586210af4ddb2bb": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
@@ -11239,26 +11247,6 @@
   }
  ],
  "seen": [
-  "ee6bde81bea3ffa9",
-  "2f306c0e247bbd2f",
-  "1314c05c99907e26",
-  "955573400eed2189",
-  "e36c573b3e762ad0",
-  "0bd727ff26a8deb7",
-  "45083814fe81eee9",
-  "dc277a7920a748cd",
-  "94096575d71db3a6",
-  "f94991e61c1b4fd3",
-  "0b131d36490cf2aa",
-  "8887476e11f72f3e",
-  "b4d503810c9f5731",
-  "69c50edcc2f25b1d",
-  "1bc186b23ea217ad",
-  "bf5a9e941cb4bc55",
-  "5fd31847e1afba06",
-  "141974314a93f49e",
-  "c875d881e880ad47",
-  "8581ac161632c085",
   "53b62b87f1b6078e",
   "7d5603f478441fed",
   "d6757bd5d3ffac08",
@@ -15238,6 +15226,26 @@
   "d98bf31ed86650fe",
   "65b754d6be286d1b",
   "80900543c5ac9d55",
-  "645911103e740922"
+  "645911103e740922",
+  "a3ca7373696feeaf",
+  "3ae6f58fcaff7aad",
+  "e3a321c5041848f8",
+  "507c775b08aed05e",
+  "4d75b665217b4510",
+  "0da3aab945d346a3",
+  "9e68bd57262068e0",
+  "4b620cc261716d58",
+  "81b3f81044a55e37",
+  "e05aa59ebdf2f2fd",
+  "e0202736d59123c3",
+  "7fbeb2b5178dd2f2",
+  "f5492f1d017680d9",
+  "54be7abb395baeb1",
+  "8d5ceef153f363f6",
+  "9d682e20d3d646f5",
+  "cd02c4c1283dda73",
+  "f91e14c3e0301d38",
+  "28fbcf2a11710d0c",
+  "7586210af4ddb2bb"
  ]
 }
