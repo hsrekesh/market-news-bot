@@ -119,87 +119,29 @@
    "ts": "2026-12-29T10:44:35.945790+00:00",
    "verdict": "negative",
    "why": "India imports most of the oil it consumes, so higher crude prices raise the national import bill. A weakening rupee makes those imports even costlier, squeezing corporate profit margins."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWpVU25DVGVJc21NRmttbVpuSHlxWjJrWnBxZHlPUVA4S2U0X0Z1dG9OVUdOVHNfNFVfbTF2ay15OFF1NXFQY0E4OXdHYm41UE1QUWFYRnQyZkt5ejVoTDdWOTVkX1pPNFNkOHpNSzNFS1gxTnRScHNtcTA5Qlg4cmpDUUMydmZsemkzZjZ4WlU3VmpEaXk0ZW1WQjdHcHFVLWctWk12N3FyM3JWR3prSnZKMGl3NW1BQk9Yc2dtS3JhWF9RVElfQ0pPUmxwcGMzTmNPblI3VTR2OHZ6dXRsakR0VVU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ANI News)",
+   "title": "A report says crude oil prices may fall by 20 to 30 percent over the next two to three quarters.",
+   "ts": "2026-12-29T11:15:53.762023+00:00",
+   "verdict": "positive",
+   "why": "Lower oil prices help reduce the import bill for India, which supports the rupee and controls inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVQwSFNYVk4wZDlNRDZVZnl3OU9UNDZMbWExT0lYXzBnWktOZmZVaWZMN05XMVktSWFBR2FoMEUtTW8xUUVLQVBaamk4SVFGR3I4STQwX2diZWdCUnA3UU1aZXliNFJEd1dVUElCUlNTb0pjcWdtY3VqcHd6ZkJTcWFXdmozakpTb0k3N0R6dzJGR1Q1eENBYUNuRGdiUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "Indian stock market indices Sensex and Nifty fell due to rising crude oil prices and US bond yields.",
+   "ts": "2026-12-29T11:15:53.762023+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil and rising US yields increase costs for companies and make foreign investors pull money out of India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2c086774abb30c31",
-   "impact": 6,
-   "line": "Crude oil prices and geopolitical tensions are pushing the Nifty towards its first yearly loss since 2015.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjFGNzBoMWc4WXF2WXlaR0RQRzNLS2RobmJzYzBiRjdvcGszWllNTXluQ3pIOFpvalgtS296SjNHWHpUSTUyNW9ROWdteUJLQzltRlFkcW55VGpBV2E5eVJWanVJeElQY29RdXd4TXBKSGJ6QTZzZGh1SS1FOGQ3Sk44aTNBSDRORWVYWnpUQTZleThzcVM3X193ZS04b0dvTHFnWXJteWo3bFpGbU1QWFNHX2Z4X1E4bmtsaTZmdC1sQdIBzwFBVV95cUxNSjNFZWtOSVpYU1JqUTNCTDRNeURiRFRkZWNZdTV4YUkzMUt6U29kYnlnSFN3VVZtWHNLTlhESjB6b2hsa2hIbmZXOWx1eU04ckJqaWlxbWY3SFpoeXUyWjZYTzlmTDhNcE1MMXMyRjg2end6MkNpcUkxWlo5NXY0WVViLTFWdWE0UHZ6N2dVVmN6cm12RmJkMHR6YUxBck85M1JTQjNwNWg3cjV3Mzc1S3NnVUNGVWhGM0ZqZWZYcWthaEFpMzQtWmJ0SzlpX1E?oc=5",
-   "norm": "crude oil geopolitical tensions drag nifty towards first annual loss since 2015",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Directly linked to crude oil pressures noted in the text.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "National Herald"
-   ],
-   "title": "Crude oil, geopolitical tensions drag Nifty towards first annual loss since 2015 - National Herald",
-   "topic": "Nifty Annual Performance",
-   "ts": "2026-12-25T09:21:25+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "aee2b1a042d9aa82",
-   "impact": 5,
-   "line": "A surprise rise in US inflation has sparked talk of interest rate hikes by the US central bank in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
-   "norm": "us inflation surprise keeps federal reserve rate hike expectations in focus for 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US interest rates can reduce spending power and tech budgets of US clients.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kalkine.co.uk"
-   ],
-   "title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027 - kalkine.co.uk",
-   "topic": "US inflation surprise",
-   "ts": "2026-12-25T10:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "15f97ac0501c876e",
-   "impact": 8,
-   "line": "The Indian stock market jumped sharply by over three percent following a ceasefire in Iran.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGU1ekdxR3ZRM1MxbUFCVHlyOWZjS3h4S2FuX2lXM3FrcjEyd0dwLWx5WENvQlUtZloySy1MRmNGZ3dxNVhZT2x0WXA3T2JYNU5sdktFQjdhREEtclJPOURRNG9xZjhXbm5JZ3B5ZzZoUlZ6YUtySUthZUl4MzhrXzV3bXd3cThoemJOZVpScjZwemo4eDhXVllLVFdrUWFRQkRlcXItU1FzaVE?oc=5",
-   "norm": "indian stock market surges over 3 pc over iran ceasefire sensex jumps 2 775 points",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Ceasefire in a key oil region eases supply worries.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 5,
-   "sources": [
-    "DD News"
-   ],
-   "title": "Indian stock market surges over 3 pc over Iran ceasefire, Sensex jumps 2,775 points - DD News",
-   "topic": "Iran ceasefire markets",
-   "ts": "2026-12-25T05:18:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10166,6 +10108,78 @@
    "ts": "2026-12-29T10:55:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7b419f1f7263f951",
+   "impact": 3,
+   "line": "The Sensex fell 337 points and the Nifty closed at 25,275 as oil prices and US bond yields rose.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSklJOEpFSy1Ob3pXSjM1ZHZ3UEM2bUphR3RRRmRmLXFwSjNHNWY3dllLUHJIalhRWXJPMVVtRzN0V2RXOUU1YlJVb290YmFyV0Z2LUw0Q0o4YmVqVmpTcUdQLURnSFY4X0w4N3RfMFpzVWJtczJhZEZtMmc2QjBPOUNNYlRfVVM4bWtqNXF5Qkd0ejgzdVRqdTNaVHFITFEyWXZ2UWo5dW5XQTE3RjRLM3pGWUllWjNhT1pFRmE3eEVkNjhoOTdIWnc2RHLSAdIBQVVfeXFMT1gzUS1tNzVtcmhEVmJ3NjRqbWRmMWFTcHFyM0hSMDJhMnppVXlIbmk5eU9HaW5WQ1dUbXRmZ1VHcGN6czZDSHRXYTJvcDBoeGVVM2liaUx5VjVvVHR2N2dsbVlpTkg0OFhwSC1fWUx0Z0pldjdZVkRrbHVMTDBhV0FIS1hpNEMwM0pDTDZCaDEySUIybElBSmVNdHdmV19iZjNILXV3T00zbDhCWHA4d29ZNEhidVBhY0VrZ0dFeFQ4R0Q4YTZPc0s3NUlhM3NNTXBR?oc=5",
+   "norm": "rising oil prices us bond yields drag sensex down 337 points nifty ends at 25 275",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275 - Telegraph India",
+   "topic": "Global macro pressures",
+   "ts": "2026-12-29T10:48:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "74524b50e31af6a5",
+   "impact": 6,
+   "line": "A report says crude oil prices may fall by 20 to 30 percent over the next two to three quarters.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWpVU25DVGVJc21NRmttbVpuSHlxWjJrWnBxZHlPUVA4S2U0X0Z1dG9OVUdOVHNfNFVfbTF2ay15OFF1NXFQY0E4OXdHYm41UE1QUWFYRnQyZkt5ejVoTDdWOTVkX1pPNFNkOHpNSzNFS1gxTnRScHNtcTA5Qlg4cmpDUUMydmZsemkzZjZ4WlU3VmpEaXk0ZW1WQjdHcHFVLWctWk12N3FyM3JWR3prSnZKMGl3NW1BQk9Yc2dtS3JhWF9RVElfQ0pPUmxwcGMzTmNPblI3VTR2OHZ6dXRsakR0VVU?oc=5",
+   "norm": "crude oil prices to decline 20 30 from current levels to 63 72 over next 2 3 quarters report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "ANI News"
+   ],
+   "title": "Crude oil prices to decline 20–30% from current levels to $63–72 over next 2-3 quarters: Report - ANI News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T11:08:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "69fa5659e2f2687a",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty fell due to rising crude oil prices and US bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVQwSFNYVk4wZDlNRDZVZnl3OU9UNDZMbWExT0lYXzBnWktOZmZVaWZMN05XMVktSWFBR2FoMEUtTW8xUUVLQVBaamk4SVFGR3I4STQwX2diZWdCUnA3UU1aZXliNFJEd1dVUElCUlNTb0pjcWdtY3VqcHd6ZkJTcWFXdmozakpTb0k3N0R6dzJGR1Q1eENBYUNuRGdiUQ?oc=5",
+   "norm": "sensex nifty fall as crude oil and us yields rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices impact overall market sentiment and energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Sensex, Nifty fall as crude oil and US yields rise - NewsBytes",
+   "topic": "Stock market fall",
+   "ts": "2026-12-29T11:07:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10182,7 +10196,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "376729b8451eccc8": 2,
+  "376729b8451eccc8": 3,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10199,7 +10213,6 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
-  "7b419f1f7263f951": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
@@ -10210,6 +10223,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "daa49416d87f4bdb": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11219,29 +11233,6 @@
   }
  ],
  "seen": [
-  "7e3317241e2b4a1f",
-  "a5803b8bcb1aaf12",
-  "cac4621a8f8c3b72",
-  "47365b1d664ccd24",
-  "70ada13824b4ed8c",
-  "0bd6b94435224cb0",
-  "4eaf04a7ee4a694a",
-  "209ba2f98ea9eaed",
-  "1fa895bf1a46eda0",
-  "7d49367114f7bd50",
-  "4d357cffbb9be3d0",
-  "57ab3a08b7142af5",
-  "c468ed8a6474db69",
-  "1f3ee3283b733524",
-  "31d295b66894c753",
-  "e1e6bb7cefd2eb15",
-  "0a6eeb4f2aa424e7",
-  "ec1d03b9391fb843",
-  "7cfd3899f6655645",
-  "a1b832199e650b56",
-  "35037048bc44a6b5",
-  "061a3349803432b6",
-  "84b61aac919967ca",
   "2d9630e3cde44b92",
   "b768f7659d382209",
   "1b4b2f4d5177544c",
@@ -15218,6 +15209,29 @@
   "77731473c1f17f81",
   "26c3ffab5e1f70ad",
   "a7e3196696438f35",
-  "e9430604b397064b"
+  "e9430604b397064b",
+  "0c0f23236389c59c",
+  "4d36a5743449af0f",
+  "f693773c418a9369",
+  "913bc3a34c09b43b",
+  "d16d08f49e3c698b",
+  "175c77a447f7730a",
+  "ed6fbe9879066ae0",
+  "62b167ba385a4bf8",
+  "89b0b4b0e5eb52e1",
+  "c793f6e3f8e85618",
+  "b5ab19d6676f178c",
+  "099576f0a6cd3bc2",
+  "91f24ed1cfcc34f7",
+  "9ee9c439598895cf",
+  "b56c4834876510c9",
+  "8d2ad15b8f5828ed",
+  "85a76ed99f80d358",
+  "7c834ba5123a8265",
+  "6babc10c5458c74e",
+  "ec64839e1aff7fe8",
+  "7b419f1f7263f951",
+  "74524b50e31af6a5",
+  "69fa5659e2f2687a"
  ]
 }
