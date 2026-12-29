@@ -50,36 +50,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25280.4,
-   "ma50": 24746.33,
-   "ma200": 24016.73,
+   "nifty": 25390.65,
+   "ma50": 24799.7,
+   "ma200": 24021.28,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.5,
-   "vix": 12.66,
-   "vix_5d_chg": -10.59,
-   "breadth": 57
+   "swing5": 0.53,
+   "vix": 12.95,
+   "vix_5d_chg": -3.29,
+   "breadth": 59
   }
  },
  "watchlist": [
-  "BHARTIARTL.NS",
-  "INFY.NS",
-  "MARUTI.NS",
+  "ITC.NS",
   "INDUSINDBK.NS",
+  "ASIANPAINT.NS",
   "ULTRACEMCO.NS",
+  "NTPC.NS",
+  "BRITANNIA.NS",
+  "MARUTI.NS",
   "ADANIENT.NS",
-  "TCS.NS",
-  "WIPRO.NS",
+  "CIPLA.NS",
+  "ADANIPORTS.NS",
+  "DRREDDY.NS",
   "TECHM.NS",
-  "TATASTEEL.NS",
-  "RELIANCE.NS",
-  "M&M.NS",
-  "BEL.NS",
-  "BAJFINANCE.NS",
-  "AXISBANK.NS"
+  "NESTLEIND.NS",
+  "GRASIM.NS",
+  "TATACONSUM.NS"
  ],
- "last_morning": "2026-12-28",
+ "last_morning": "2026-12-29",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -300,7 +300,7 @@
    }
   },
   "NTPC.NS": {
-   "ts": 1797218210.0745943,
+   "ts": 1798514293.9180765,
    "data": {
     "metrics": {
      "pe": {
@@ -332,7 +332,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 2.95,
+      "value": 2.93,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -342,10 +342,25 @@
     },
     "companyName": "NTPC",
     "industry": "Electric Utilities",
-    "percentChange": "0.32",
+    "percentChange": "1.14",
     "yearHigh": "414.40",
     "yearLow": "292.20",
     "news": [
+     {
+      "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+      "link": "/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Who is Anil Soni? NTPC veteran takes charge of Group Company as CEO of Ayana Renewable Power",
+      "link": "/companies/people/who-is-anil-soni-ntpc-veteran-takes-charge-of-group-company-as-ceo-of-ayana-renewable-power-11798042441878.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
+      "link": "/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
       "link": "/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
@@ -369,21 +384,6 @@
      {
       "title": "NTPC ties up with South Africa's Eskom Holdings for energy cooperation",
       "link": "/companies/news/ntpc-ties-up-with-south-africas-eskom-holdings-for-energy-cooperation-11796228803921.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Check targets, stop loss",
-      "link": "/market/stock-market-news/stocks-to-buy-jio-infosys-ntpc-3-technical-picks-by-ventura-for-up-to-21-gains-check-targets-stop-loss-11796197367233.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
-      "link": "/market/stock-market-news/msci-rejig-alert-adani-green-coforge-groww-ntpc-lic-among-stocks-to-see-action-on-monday-november-30-check-list-11795928001522.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Of 30 Sensex stocks, 22 closed in the red - These 8 shares defied stock market crash | Full list of 22 red and 8 green",
-      "link": "/market/stock-market-news/of-30-sensex-stocks-22-closed-in-the-red-these-8-shares-defied-stock-market-crash-full-list-of-22-red-and-8-green-11795496983398.html",
       "source": "IndianAPI"
      }
     ],
@@ -1765,15 +1765,15 @@
    }
   },
   "ULTRACEMCO.NS": {
-   "ts": 1797909437.5289261,
+   "ts": 1798514288.8837068,
    "data": {
     "metrics": {
      "pe": {
-      "value": 2.06,
+      "value": 2.07,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 2.06,
+      "value": 2.07,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -1797,7 +1797,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.98,
+      "value": 2.03,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -1807,10 +1807,15 @@
     },
     "companyName": "UltraTech Cement",
     "industry": "Construction - Raw Materials",
-    "percentChange": "-2.23",
+    "percentChange": "0.17",
     "yearHigh": "13104.00",
     "yearLow": "10329.00",
     "news": [
+     {
+      "title": "UltraTech Cement gets  <span class='webrupee'>₹</span>42 crore GST relief, but faces  <span class='webrupee'>₹</span>3.33 crore interest and penalty | Here is why",
+      "link": "/companies/news/ultratech-cement-gets-42-crore-gst-relief-but-faces-3-33-crore-interest-and-penalty-here-is-why-11798264107225.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "Stock market outlook 2027: Nifty may hit 28,000; Mirae Asset Sharekhan's Saurabh Prasad prefers largecaps | Shares List",
       "link": "/market/stock-market-news/stock-market-outlook-2027-nifty-may-hit-28-000-mirae-asset-sharekhans-saurabh-prasad-prefers-largecaps-shares-list-11797841841790.html",
@@ -1844,11 +1849,6 @@
      {
       "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
       "link": "/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Weak pricing power remains cement sector’s Achilles heel",
-      "link": "/market/mark-to-market/cement-price-hikes-demand-in-india-11796538623074.html",
       "source": "IndianAPI"
      }
     ],
@@ -2441,12 +2441,102 @@
     "promoter_pct_latest": 58.72,
     "promoter_pct_change": 0.44
    }
+  },
+  "ITC.NS": {
+   "ts": 1798514275.015547,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 5.3,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 5.3,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 26.51,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 23.38,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.01,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 11.09,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": -6.38,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 4.89,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 3.04,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "ITC",
+    "industry": "Tobacco",
+    "percentChange": "0.17",
+    "yearHigh": "404.60",
+    "yearLow": "252.80",
+    "news": [
+     {
+      "title": "Tight supply, surge in events augur well for hospitality sector",
+      "link": "/market/mark-to-market/hotel-stocks-outlook-2027-demand-revival-new-room-supply-hospitality-sector-11798428211036.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+      "link": "/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "ITC Hotels shares up 45% from 52-week low; Nomura hikes target price by 17% on valuation comfort",
+      "link": "/market/stock-market-news/itc-hotels-shares-up-45-from-52-week-low-nomura-hikes-target-price-by-17-on-valuation-comfort-expansion-plan-11798019636338.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy: IHCL, ITC Hotels, Leela and Chalet - Nomura turns bullish on 4 hotel stocks, raises targets. Do you own?",
+      "link": "/market/stock-market-news/stocks-to-buy-ihcl-itc-hotels-leela-and-chalet-nomura-turns-bullish-on-4-hotel-stocks-raises-targets-do-you-own-11797578349325.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+      "link": "/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "link": "/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
+      "link": "/market/stock-market-news/merger-news-itc-infotech-acquires-1-67-cr-shares-of-happiest-minds-separate-listing-planned-know-ratio-stock-impact-11797396700271.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
+      "link": "/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
+      "source": "IndianAPI"
+     }
+    ]
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 34,
-  "today": "2026-12-28",
+  "used": 37,
+  "today": "2026-12-29",
   "today_used": 3
  },
  "plans": [
@@ -2489,6 +2579,24 @@
    "t2": 450.05,
    "fill": 412.4,
    "fill_date": "2026-12-28"
+  },
+  {
+   "sym": "ITC.NS",
+   "name": "ITC",
+   "sector": "FMCG",
+   "date": "2026-12-28",
+   "verdict": "PASS",
+   "overall": 73,
+   "status": "waiting",
+   "style": "breakout",
+   "regime": "uptrend",
+   "created": "2026-12-29",
+   "entry": 297.2,
+   "zone_lo": 294.26,
+   "zone_hi": 300.14,
+   "stop": 290.73,
+   "t1": 306.91,
+   "t2": 316.61
   }
  ],
  "card_log": [
@@ -2932,7 +3040,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.72,
-   "nr1": -0.65
+   "nr1": -0.65,
+   "r5": -2.8,
+   "nr5": -1.31
   },
   {
    "sym": "CIPLA.NS",
@@ -3182,7 +3292,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "WARN",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 1.52,
+   "nr1": 0.44
   },
   {
    "sym": "BHARTIARTL.NS",
@@ -3194,7 +3306,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.33,
+   "nr1": 0.44
   },
   {
    "sym": "WIPRO.NS",
@@ -3206,7 +3320,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.61,
+   "nr1": 0.44
   },
   {
    "sym": "BEL.NS",
@@ -3218,7 +3334,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "WARN",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.34,
+   "nr1": 0.44
   },
   {
    "sym": "INFY.NS",
@@ -3230,7 +3348,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.9,
+   "nr1": 0.44
   },
   {
    "sym": "BHARTIARTL.NS",
@@ -3242,7 +3362,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.33,
+   "nr1": 0.44
   },
   {
    "sym": "INFY.NS",
@@ -3254,7 +3376,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.9,
+   "nr1": 0.44
   },
   {
    "sym": "MARUTI.NS",
@@ -3266,7 +3390,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.61,
+   "nr1": 0.44
   },
   {
    "sym": "INDUSINDBK.NS",
@@ -3285,6 +3411,66 @@
    "name": "UltraTech Cement",
    "date": "2026-12-24",
    "close": 11797.0,
+   "overall": 46,
+   "tech": 44,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ITC.NS",
+   "name": "ITC",
+   "date": "2026-12-28",
+   "close": 297.20001220703125,
+   "overall": 73,
+   "tech": 67,
+   "sent": null,
+   "fund": 83,
+   "verdict": "PASS",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "INDUSINDBK.NS",
+   "name": "IndusInd Bank",
+   "date": "2026-12-24",
+   "close": 1015.2000122070312,
+   "overall": 79,
+   "tech": 92,
+   "sent": null,
+   "fund": 60,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ASIANPAINT.NS",
+   "name": "Asian Paints",
+   "date": "2026-12-24",
+   "close": 2470.0,
+   "overall": 57,
+   "tech": 29,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement",
+   "date": "2026-12-24",
+   "close": 11797.0,
+   "overall": 46,
+   "tech": 44,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "NTPC.NS",
+   "name": "NTPC",
+   "date": "2026-12-28",
+   "close": 319.0,
    "overall": 46,
    "tech": 44,
    "sent": null,
