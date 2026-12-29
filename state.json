@@ -279,35 +279,19 @@
    "ts": "2026-12-29T22:16:16.170442+00:00",
    "verdict": "positive",
    "why": "Oil prices directly affect import costs and inflation for countries like India that buy most of their oil from abroad."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWxHakl3SjNnRzRkWlR4OUZTOFpDalNzRmJKU3V1djh3czAybmI4XzQ3Um9yZGV0eHpYTDVldVVKSEVsenRUU1dSdjhKeWx3YmtVQk04b2xsUG1GY1R4OUFHSHhnNU9zVC1YamMyeTVjLTNrdTNvX2FOb0xENzZVelQyczdRcG9sV3NaWko1MWJvRGxCNmt6ckpGQ0J5ZGI3QmxOczRELVpKaVJuU2JjQU9leHdGekU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (scanx.trade)",
+   "title": "US crude oil inventories rose by 8.5 million barrels against expectations of a draw.",
+   "ts": "2026-12-29T22:45:53.609602+00:00",
+   "verdict": "negative",
+   "why": "Markets track oil inventories to gauge global supply and demand balances, which drive international crude prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c45dd31ced95af90",
-   "impact": 5,
-   "line": "Brent crude oil is expected to average $82 per barrel in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0dKM0hxUE4tcU1ja3MxRkdIcG5ab2U1MURZcS1lNEN4Z2FyUEVHTXEyajNsTE1tSTI2RzZOcG4xQThwRTVYWlFZeTZyOXBYSXRIMnFuMGZrWDhCdkUtU0d3RGxCeTJDZlNiM1M2VHozaWNLVkNJbkczYjQ0ZDYya2VxRG56azRkaWVGSU5Ya2dVWFRqMVJGNENMQdIBowFBVV95cUxPTEFfTk1qcktXeFdpaWx1ODNheDVOd3lsR1pONnR5eW5teEJ6Q2tFMHh4X2MyWTh2NUJlQzlDRVJCWUhCOGwxZW1NbEl3R2JKTjBLbUNqd1hVSGVmZnFFWkJROG93TDlaY0wzcHhjSHp5bjd1UFkwelRoRnp0Y1hiNk1OdXg4SDhJMVY3WW1RYUdIbGVkbDB1cnVEMkttbzdGMFhn?oc=5",
-   "norm": "brent crude expected to average 82 per barrel in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil price projections impact energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-26T10:56:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10336,6 +10320,32 @@
    "ts": "2026-12-29T22:15:12+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dcea4d23fe844dc5",
+   "impact": 5,
+   "line": "US crude oil inventories rose by 8.5 million barrels against expectations of a draw.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSWxHakl3SjNnRzRkWlR4OUZTOFpDalNzRmJKU3V1djh3czAybmI4XzQ3Um9yZGV0eHpYTDVldVVKSEVsenRUU1dSdjhKeWx3YmtVQk04b2xsUG1GY1R4OUFHSHhnNU9zVC1YamMyeTVjLTNrdTNvX2FOb0xENzZVelQyczdRcG9sV3NaWko1MWJvRGxCNmt6ckpGQ0J5ZGI3QmxOczRELVpKaVJuU2JjQU9leHdGekU?oc=5",
+   "norm": "api crude oil stock 8 500m barrel build vs 2 100m barrel draw est",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher than expected oil inventories can pressure global crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "scanx.trade"
+   ],
+   "title": "API Crude Oil Stock 8.500M Barrel Build Vs 2.100M Barrel Draw Est. - scanx.trade",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T22:40:53+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11388,14 +11398,6 @@
   }
  ],
  "seen": [
-  "1ef22d4ba04a52f4",
-  "52c902ef3976e8a4",
-  "1a467a92ffece1bf",
-  "b8d4b6b493e62f19",
-  "61922b0dac991839",
-  "085fb9f53d12b6ad",
-  "89f22c03477d8f9d",
-  "cafe62765499fd08",
   "046dca1bc72eb9e0",
   "f96a010d865d589d",
   "697fe4dad39be2dc",
@@ -15387,6 +15389,14 @@
   "4e0c91e2e2eadfcd",
   "8551b4f03b86d179",
   "d816245c34ace258",
-  "f0c1719a0f2c160c"
+  "f0c1719a0f2c160c",
+  "7d0d544c77e37186",
+  "c69cce0c5d9dba20",
+  "7e8d8592d21ccb5a",
+  "d6191c0ce932bc1d",
+  "e92dddadfaa803f8",
+  "3711ae615d6a77c3",
+  "dcea4d23fe844dc5",
+  "ce1f3e134488a0c2"
  ]
 }
