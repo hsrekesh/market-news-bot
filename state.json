@@ -1,37 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "265eb28af05ffbea",
-   "impact": 3,
-   "line": "Crude oil prices edged lower while shares of XPLR Infrastructure saw a jump.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0xLT3BWRVl0UmR2MUhDNUhXSU03SUU5NFA2d1RpQ2t0ejBlVnozVHdUdWQyR1IweXVaTUY4d1ZtSGhwaTlEUXlsdGV5NUhxRk4xOHhZTnlUNDJrVUdQTk1KN3JQdlc2RGMweVNKNjlVcXdLZ01sdk5rSW94ckhVbFF2SVJROUZWQXhocHFmWXNLOU8wVWhkVG9aWUJBSXV4ZUZCQmxLWTNNUDJtcUdYMzN3WXdqckk?oc=5",
-   "norm": "crude oil edges lower xplr infrastructure shares jump",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices edged lower.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "XPLR Infrastructure shares jumped.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Benzinga"
-   ],
-   "title": "Crude Oil Edges Lower; XPLR Infrastructure Shares Jump - Benzinga",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-24T18:02:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0tsVXJOd0RZQ3FvMGpIX0M3QWtWT2VSY1lhZnptSElyZ1BpbnZ5cFF1dlRQcXFFbjUzVlVDX1dFUm4zclFnZlVDSHZsd1FrYWotS0JlSm1SSjk4SllUbXRRd0VydC1jWXFjVEJOZkV1NkcwdFZZVE41Wl81MjZTTUk0S2RnbFpWU0dndHBNX1BIMU8zZ3BaWjFrY1hEYnhya0tGMTJaY0REN1ZDR3lvSVB6SHIyemtvMERDaTFLQ0U5Z9IBxwFBVV95cUxQTDEtMndRSW44eHY3NzRvbEJ6VUJGUWREbmc0WWpnY1A0RTdQNWVvUDFwNXR1TU1qRmRBb2NoU21IcU96eFIwcXV3VjJhdVExcHVVeG1JampJZTQyZ2VYbjNvWDlFNUV5Q2dWcTE2c2JZN0NLb25FUkVqY2pLYlZkYzZGVl9FUXdoZWdEcW5sVHVMS0EzVFMyYkg0aGs4X05yQmRkaGpzMV9PSDFvSURNUmtSeDNHcUVLdGhJWHdaZXdqUVFKdE1z?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Free Press Journal)",
+   "title": "The Indian rupee fell to 93.63 against the US dollar as crude oil prices rose.",
+   "ts": "2026-12-29T05:45:50.968929+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee and rising oil prices increase import bills and inflation pressures for the country."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9991,15 +9971,36 @@
    "ts": "2026-12-29T05:24:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "86bfb8afb98b9f7e",
+   "impact": 6,
+   "line": "The Indian rupee fell to 93.63 against the US dollar as crude oil prices rose.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0tsVXJOd0RZQ3FvMGpIX0M3QWtWT2VSY1lhZnptSElyZ1BpbnZ5cFF1dlRQcXFFbjUzVlVDX1dFUm4zclFnZlVDSHZsd1FrYWotS0JlSm1SSjk4SllUbXRRd0VydC1jWXFjVEJOZkV1NkcwdFZZVE41Wl81MjZTTUk0S2RnbFpWU0dndHBNX1BIMU8zZ3BaWjFrY1hEYnhya0tGMTJaY0REN1ZDR3lvSVB6SHIyemtvMERDaTFLQ0U5Z9IBxwFBVV95cUxQTDEtMndRSW44eHY3NzRvbEJ6VUJGUWREbmc0WWpnY1A0RTdQNWVvUDFwNXR1TU1qRmRBb2NoU21IcU96eFIwcXV3VjJhdVExcHVVeG1JampJZTQyZ2VYbjNvWDlFNUV5Q2dWcTE2c2JZN0NLb25FUkVqY2pLYlZkYzZGVl9FUXdoZWdEcW5sVHVMS0EzVFMyYkg0aGs4X05yQmRkaGpzMV9PSDFvSURNUmtSeDNHcUVLdGhJWHdaZXdqUVFKdE1z?oc=5",
+   "norm": "rupee loses ground at 93 63 against us dollar oil price surge adds to year end blues",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices increase costs for energy companies and importers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "Rupee Loses Ground At 93.63 Against US Dollar, Oil Price Surge Adds To Year-End Blues - Free Press Journal",
+   "topic": "Rupee and oil",
+   "ts": "2026-12-29T04:37:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T05:31:24.072637+00:00",
@@ -10012,6 +10013,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
+  "2ffb65d763771a31": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10029,7 +10031,6 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
-  "86bfb8afb98b9f7e": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
@@ -11048,36 +11049,6 @@
   }
  ],
  "seen": [
-  "1976dba3c8f5f568",
-  "e5a8cbe41d245fd9",
-  "8103165623df5f39",
-  "01af8efc536a8743",
-  "14ff424c503c3ab2",
-  "d89fb7e0349496a2",
-  "b46f34d99c8e63c3",
-  "5d7da5fcc15ef6a4",
-  "e36521435b113ee7",
-  "66cdd71d64f4c080",
-  "0af0ddbd26ed6e97",
-  "6cc6e7b676e2540c",
-  "9553b28ba0ce66f8",
-  "9153a2c11ae9707d",
-  "09d7bf50d1dad7bc",
-  "a2e6631f8e42663a",
-  "3756ceec6ae62b77",
-  "060b46331de7ec2d",
-  "a6c740b9598cae2d",
-  "5cf0fd008617ea45",
-  "cc6e58b23d667143",
-  "0b1a5df417173acc",
-  "d7ca76af6396ee0e",
-  "fd550db7e8e02b83",
-  "8485b6a86f146c34",
-  "23c4e872687a18c0",
-  "d05ca21ecad77347",
-  "1683228863ede0db",
-  "f02b204ec8fad61c",
-  "b11e36fd41885c23",
   "95238450142dab12",
   "7b7c53c3ddbea81f",
   "aabd138858a73790",
@@ -15047,6 +15018,36 @@
   "665ccdf17fd90d17",
   "5602f3caba7c8470",
   "fa231aaf845987f2",
-  "28acffa39107eda0"
+  "28acffa39107eda0",
+  "47228a545c740eaa",
+  "f7e26fe3c1e828bf",
+  "502ed84d9b7fbe98",
+  "9cc76797b84529c8",
+  "c54e6c85de0f6b79",
+  "681cb87bd74572fa",
+  "c5a128da5280da57",
+  "a4de8cabfe6ade16",
+  "48770aab91f6e40c",
+  "b54438ad3dea8742",
+  "33839301ec7c7a8b",
+  "2ba25e043364192b",
+  "591c9680ae2f865c",
+  "c16db559913d0606",
+  "386f0bee16ac0ce5",
+  "57be3a2b5b9428b5",
+  "49b408b679010c3b",
+  "6698db6339dc354d",
+  "6a2a23a12ac7336e",
+  "d316a2a1572ea2cc",
+  "56d5dabc2be6badf",
+  "ae6379add05fa4a1",
+  "89d68fd482132535",
+  "88515a78be655168",
+  "f84c4b60825917da",
+  "bae4cf387e4884ab",
+  "0c7f6fcc6e020660",
+  "5418157be06443d5",
+  "25aa954b25270b03",
+  "86bfb8afb98b9f7e"
  ]
 }
