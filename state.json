@@ -99,87 +99,29 @@
    "ts": "2026-12-29T10:31:13.793717+00:00",
    "verdict": "negative",
    "why": "A weaker rupee makes importing goods like crude oil and electronics more expensive for India, which can push up inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXStreet)",
+   "title": "Crude oil prices rose due to problems in Hormuz, while gold and silver prices fell.",
+   "ts": "2026-12-29T10:44:35.945790+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because crude oil prices directly influence inflation and import bills in countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWViXzVubzRDLWREN1l2ZVNZWjFQdjRNU0pyXzF2RE05UGlHZnRnWXlmYjdwWHZEVmxiNVhtaERaUTdUWlJVMnNoZVRHVEt3RGdObGc0U2dvNjhvRGlUMWVBNE5GX091SzMtYmZXcEpTek5WZUFhSWZ1aWstc0poTHVXTU5zMGJ4TFFTaExfajhfU2xuM1hYRjlMSmRkZFV4VEFpc3dVUkY4NW10bGFmeGJUODhhRl8wV0Yxb1FVSG42UXZCQ1NYVGZZb3N5MWhUZzIwUEU2cmtNeWdxN2h5QTFjOExkUXdORm56d2ZYTQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Dalal Street Investment Journal)",
+   "title": "Indian stock markets fell as crude oil rose above 91 dollars and a weaker rupee hurt investor mood.",
+   "ts": "2026-12-29T10:44:35.945790+00:00",
+   "verdict": "negative",
+   "why": "India imports most of the oil it consumes, so higher crude prices raise the national import bill. A weakening rupee makes those imports even costlier, squeezing corporate profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "3236962663ffa811",
-   "impact": 6,
-   "line": "Foreign investors sold Indian shares worth Rs 13,800 crore this week.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPck5ocENlbUktUTJzbzZZTldxMGFBZk1sMHhEVjA3WE1ac2dabmlNM0VWckhoY1hudThPZFUtUVVQWWJ2ZWU2dlF0VFZuNjc2RVE3cHBfOGk1TVYySkdJQ3lrSDRjOUVDV3FLZy1HQTFlNDNWRTZWTEFtdHlXRmQzN2NqVGhqZEU4dXRhak1hR2t0SHVZR0tES21aQWlhWDF4REtuZ0Q0OWxibnc1?oc=5",
-   "norm": "fiis turn net sellers worth rs 13 800 crore this week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Heavy foreign selling puts downward pressure on large-cap stocks.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Hawk"
-   ],
-   "title": "FIIs turn net sellers worth Rs 13,800 crore this week - The Hawk",
-   "topic": "Foreign investor selling",
-   "ts": "2026-12-25T04:18:17+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6fc0e8d01eafb717",
-   "impact": 3,
-   "line": "The price of Azeri Light crude oil fell by 1 percent to reach $96.30 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxOTBfYkxqN09FcnJwS2dPTEFPeGVhTWpSNUV3VHNwMXlTVkE2V0k5dXBEeV9CcHlPMkJiSlVVemtEVXVKRWd2X1d2TnVwV0E0OEpjeVVvTkFFZWs?oc=5",
-   "norm": "azeri light oil price falls 1 to 96 30 per barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce the revenue of oil producing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "AzerNews"
-   ],
-   "title": "Azeri Light oil price falls 1% to $96.30 per barrel - AzerNews",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T06:38:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4c54234b8ab3d8c9",
-   "impact": 3,
-   "line": "Traders analyze technical signals to see if WTI crude oil prices can avoid deeper losses.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2h3ZWNVcUNiUGtLSldHMy1OZG5zT3JuZDFORnN5UWJyeHBvYzdaOTdLVmptSlNvMXlWNVZ6X1VSZ2tIc0hOcGNQVnZCQlhDSUFJRkNXRkJyNWQtVHhtMC0yaHk2VmhTazVjbmE1ekQyZDJfOURUdEpMVnNmb1p1ckF6TlVWdw?oc=5",
-   "norm": "will wti crude oil avoid deeper losses amid mixed technical signals",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Uncertainty in crude oil prices creates mixed signals for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Will wTI crude oil avoid deeper losses amid mixed technical signals? - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T09:30:37+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10145,6 +10087,89 @@
    "ts": "2026-12-29T10:11:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "03af19c22a6485c8",
+   "impact": 4,
+   "line": "The Reserve Bank of India has combined older guidelines on various government welfare schemes into a single circular for easier bank reference.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
+   "norm": "government sponsored schemes implementation",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Clearer guidelines simplify the processing of government-sponsored loan schemes for banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Government Sponsored Schemes – Implementation",
+   "topic": "Government Sponsored Schemes",
+   "ts": "2026-12-29T10:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ce7c958582cc8916",
+   "impact": 5,
+   "line": "Crude oil prices rose due to problems in Hormuz, while gold and silver prices fell.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5",
+   "norm": "brent and wti crude oil higher on hormuz problems gold and silver continuing lower video",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are higher due to supply route problems.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] - FXStreet",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T10:02:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "67d136a36a4df974",
+   "impact": 5,
+   "line": "Indian stock markets fell as crude oil rose above 91 dollars and a weaker rupee hurt investor mood.",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWViXzVubzRDLWREN1l2ZVNZWjFQdjRNU0pyXzF2RE05UGlHZnRnWXlmYjdwWHZEVmxiNVhtaERaUTdUWlJVMnNoZVRHVEt3RGdObGc0U2dvNjhvRGlUMWVBNE5GX091SzMtYmZXcEpTek5WZUFhSWZ1aWstc0poTHVXTU5zMGJ4TFFTaExfajhfU2xuM1hYRjlMSmRkZFV4VEFpc3dVUkY4NW10bGFmeGJUODhhRl8wV0Yxb1FVSG42UXZCQ1NYVGZZb3N5MWhUZzIwUEU2cmtNeWdxN2h5QTFjOExkUXdORm56d2ZYTQ?oc=5",
+   "norm": "nifty falls 116 points sensex drops 337 points as crude oil crosses usd 91 rupee weakness weighs on sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude prices aid oil producers but increase raw material costs for oil refiners.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier fuel can discourage vehicle purchases and raise input expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Nifty Falls 116 Points, Sensex Drops 337 Points as Crude Oil Crosses USD 91; Rupee Weakness Weighs on Sentiment - Dalal Street Investment Journal",
+   "topic": "Crude oil rise",
+   "ts": "2026-12-29T10:31:37+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10182,12 +10207,10 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b928a4f42c166518": 3,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "ce7c958582cc8916": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11198,28 +11221,6 @@
   }
  ],
  "seen": [
-  "b8b5f5970b215c42",
-  "dcd6c9d5fc7f27a5",
-  "916f8d5aafaaa0f5",
-  "bb5b783dc773172e",
-  "c12e4cf28d9a3795",
-  "fcc72062e3f42019",
-  "9cb9992a78caf96a",
-  "8963b24cf8e805bb",
-  "80e14497ae5d0693",
-  "fdbae2ed64513b1f",
-  "c6de0b5727cc06f8",
-  "1f4154d2cb71fe61",
-  "2e4f72450c631c2b",
-  "bd27d2e4513d3b8e",
-  "a6d611d9c739c2ff",
-  "41ac9265f5600d31",
-  "ddba9cd3a083a24d",
-  "170f622388f118f5",
-  "1e27a06d12af727c",
-  "ae10ea640f7adfab",
-  "3ae4b508e4180835",
-  "2e75dfe1b3221d92",
   "d62089879f10a1a5",
   "1b2a5c9b7674e40f",
   "ff2c3b297b02fb3a",
@@ -15197,6 +15198,28 @@
   "3bb22fc40c349612",
   "9a31f11cfd0df19b",
   "bd2bf2c1583c93e4",
-  "116c72b3674d472b"
+  "116c72b3674d472b",
+  "f87cc871a001f7f2",
+  "67271955a5473c20",
+  "5485f6813f85a8a4",
+  "cbb885875120baed",
+  "041580e56fbb7cc5",
+  "8288158ab9a97c5c",
+  "bc91763bb963fc6c",
+  "4db1aa00993b8e50",
+  "83a6c6d28a057159",
+  "d8b18e80c7b8e7bf",
+  "d759cd77bb06c8aa",
+  "2270f42d3824c88b",
+  "257bd7bac927ecd2",
+  "9efbeaf47522224c",
+  "4a35774c889fdc56",
+  "e067e8a5fcca2bac",
+  "030412eec6d08740",
+  "27babd8325a81170",
+  "03af19c22a6485c8",
+  "ce7c958582cc8916",
+  "67d136a36a4df974",
+  "b928a4f42c166518"
  ]
 }
