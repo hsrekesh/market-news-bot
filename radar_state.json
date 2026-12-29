@@ -37,7 +37,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798558279.8203008,
+ "last_results_check": 1798560103.3520813,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -2571,7 +2571,7 @@
    "date": "2026-12-24",
    "verdict": "WARN",
    "overall": 77,
-   "status": "open",
+   "status": "stopped",
    "style": "breakout",
    "regime": "uptrend",
    "created": "2026-12-25",
@@ -2582,7 +2582,11 @@
    "t1": 431.22,
    "t2": 450.05,
    "fill": 412.4,
-   "fill_date": "2026-12-28"
+   "fill_date": "2026-12-28",
+   "exit": 399.85,
+   "closed": "2026-12-29",
+   "r": -1.0,
+   "ret_pct": -3.04
   },
   {
    "sym": "ITC.NS",
@@ -2591,7 +2595,7 @@
    "date": "2026-12-28",
    "verdict": "PASS",
    "overall": 73,
-   "status": "waiting",
+   "status": "open",
    "style": "breakout",
    "regime": "uptrend",
    "created": "2026-12-29",
@@ -2600,7 +2604,9 @@
    "zone_hi": 300.14,
    "stop": 290.73,
    "t1": 306.91,
-   "t2": 316.61
+   "t2": 316.61,
+   "fill": 297.2,
+   "fill_date": "2026-12-29"
   }
  ],
  "card_log": [
@@ -3486,7 +3492,7 @@
  "alerts_sent": {
   "TATACONSUM.NS|move|down": "2026-12-29"
  },
- "last_evening": "2026-12-28",
+ "last_evening": "2026-12-29",
  "results_history": {
   "500182": [
    {
