@@ -124,37 +124,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "geopolitics",
-   "id": "2f4261cf456605fa",
-   "impact": 3,
-   "line": "Trump praised an ongoing holiday ceasefire between Russia and Ukraine, hoping the truce holds.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEN2R0o2b2VtTUk2Y0tZdmdyeUd1aXQ2STRDUlRmN1RHSGp5YS1uTGJoN3pRcEhRd3hTVklyVXJhSWY5TlJMSW9aRWZsVkRMaWw5S01obWZrX0VtOGJSREtoX3ZMX0RoR0ZfWGFjT2QtOGdkYzY5REZ4YnlPNGNPZDB0bnhIY0M2ME14ZUNfZmY4dGpaU0xfLTBpVU1PZUh3MlZSSks2TmdJeHNoV2oxX190VkEzUXR4a3VHV1JpSFpaV3VDRHBfajJzSExPekt5VldrUkk4Z2F1dnl1dngwZHo4NHpYM1BRY3l4ZjJuMm5id9IB8gFBVV95cUxQVEN2R0o2b2VtTUk2Y0tZdmdyeUd1aXQ2STRDUlRmN1RHSGp5YS1uTGJoN3pRcEhRd3hTVklyVXJhSWY5TlJMSW9aRWZsVkRMaWw5S01obWZrX0VtOGJSREtoX3ZMX0RoR0ZfWGFjT2QtOGdkYzY5REZ4YnlPNGNPZDB0bnhIY0M2ME14ZUNfZmY4dGpaU0xfLTBpVU1PZUh3MlZSSks2TmdJeHNoV2oxX190VkEzUXR4a3VHV1JpSFpaV3VDRHBfajJzSExPekt5VldrUkk4Z2F1dnl1dngwZHo4NHpYM1BRY3l4ZjJuMm5idw?oc=5",
-   "norm": "hopefully it won t be broken trump hails ongoing holiday ceasefire between russia and ukraine",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Ceasefire hopes can cool crude oil prices, reducing exploration gains but easing refiners' input costs.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable crude oil prices reduce running costs for vehicle buyers.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "Hopefully, it won’t be broken: Trump hails ongoing holiday ceasefire between Russia and Ukraine - The Tribune",
-   "topic": "Russia Ukraine Ceasefire",
-   "ts": "2026-12-25T09:22:07+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "2c086774abb30c31",
    "impact": 6,
@@ -9174,7 +9143,8 @@
    "sources": [
     "Reuters",
     "grafa.com",
-    "Arab News"
+    "Arab News",
+    "Bangkok Post"
    ],
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
    "topic": "Crude oil supply",
@@ -10170,6 +10140,32 @@
    "ts": "2026-12-29T10:31:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "26c3ffab5e1f70ad",
+   "impact": 4,
+   "line": "The Reserve Bank of India has issued amendment directions for digital banking channels.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+   "norm": "rbi issues amendment directions for entity wise digital banking channels authorisation directions 2025",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New digital channel rules may affect compliance processes.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+   "topic": "Digital Banking Rules",
+   "ts": "2026-12-29T10:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10178,7 +10174,7 @@
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T08:45:56.858875+00:00",
  "last_risk_check": "2026-12-29T10:31:13.793717+00:00",
- "last_wrap": "2026-12-28",
+ "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
@@ -10186,6 +10182,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
+  "376729b8451eccc8": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10202,6 +10199,7 @@
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
+  "7b419f1f7263f951": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
@@ -10219,10 +10217,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-15T11:01:18.831570+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-15T12:15:46.515075+00:00"
@@ -11218,48 +11212,13 @@
   {
    "score": 56,
    "ts": "2026-12-29T10:31:13.793717+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-29T11:02:05.600447+00:00"
   }
  ],
  "seen": [
-  "d62089879f10a1a5",
-  "1b2a5c9b7674e40f",
-  "ff2c3b297b02fb3a",
-  "265eb28af05ffbea",
-  "c6a7ab66119d373c",
-  "8f1b2ec200a29eb0",
-  "26d9bd6e47ce0255",
-  "8a87f86dd200f36f",
-  "2a31e6635a5fb261",
-  "af769f3d278da0fb",
-  "a28135e820ca8874",
-  "26f8b3e4a901cdf4",
-  "510040fbab179760",
-  "8faa884cde005195",
-  "9cdf7706668df27a",
-  "4717528ec73b84b3",
-  "664aef5f262eca9b",
-  "589a4b1f6024fe75",
-  "016eebb5c74ede22",
-  "42a209d0a2f2e05b",
-  "d8824dd45e50e0ab",
-  "1a99f3364d1a4548",
-  "2e9b81d94da30002",
-  "01dd67d7da6608fe",
-  "a63f6b262cf79ace",
-  "4a7fad65bf60006b",
-  "93137390f4716b13",
-  "598fa9dc80e5b0c0",
-  "c977ae69257cd844",
-  "f34a583f14fee6f1",
-  "d751ae7fa7501a5b",
-  "f882ce9b70cd0038",
-  "d84414cbcee4cb90",
-  "1a476cf8aba2de2c",
-  "68655fe962d0dd60",
-  "91208eace7ac0c6e",
-  "999e61b32f10d861",
-  "fa105a8c693d5cc2",
-  "0c0f23236389c59c",
   "7e3317241e2b4a1f",
   "a5803b8bcb1aaf12",
   "cac4621a8f8c3b72",
@@ -15220,6 +15179,45 @@
   "03af19c22a6485c8",
   "ce7c958582cc8916",
   "67d136a36a4df974",
-  "b928a4f42c166518"
+  "b928a4f42c166518",
+  "04625d0c67474c9b",
+  "63bcc4e74df7cfa0",
+  "ba40d18e372114a7",
+  "8f4496c279516eeb",
+  "d409bf863c3d4ede",
+  "2360970fe6b9f1f8",
+  "a3ca958d62e37b1e",
+  "9aaa2df884a2d2de",
+  "da62f727f6a27147",
+  "bf4cfc63dc4e00c3",
+  "708ec7ecaec6a952",
+  "d8e937f26f0960f9",
+  "1c8d280ffaa625a3",
+  "fe8a65edf71fae48",
+  "18a860d4aa456ddd",
+  "e8436718d3cba98d",
+  "677719f563c74853",
+  "a947cd9b50848813",
+  "80dd44100e87dcbd",
+  "c9655545990a3595",
+  "7980a7322aa059c7",
+  "3f989a1a2c30c102",
+  "4c7fcca777376227",
+  "fe4fb6b212fe860f",
+  "ac2626e5ae20dbcb",
+  "3e4424ce28f0d743",
+  "eff1c016442f2750",
+  "183123aab4450faf",
+  "13f378a7ece52590",
+  "b9d65314a293a4bf",
+  "35537b1b2e4fe0e7",
+  "c6649d0e35586488",
+  "22008fead8cad2df",
+  "d470e8431a365998",
+  "da80de7108d20df2",
+  "77731473c1f17f81",
+  "26c3ffab5e1f70ad",
+  "a7e3196696438f35",
+  "e9430604b397064b"
  ]
 }
