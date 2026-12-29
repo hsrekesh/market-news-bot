@@ -19,35 +19,19 @@
    "ts": "2026-12-29T09:01:26.365855+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks on tankers threaten global oil supplies and push energy prices higher."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWlTcm1TajZDQ0I5QXJIQVpZNXlPbkVJVVdac3RGSlBZTTYtdmduX3FwWGNlenF4dmQ0ZktmZTA0YWFEdzZLa1hsOWtWU04zRVpwY0dtbmlZelhkLWVGQ1ZGZURTdEVBdDU4MXF5R0tlQVB0VllEVzFJMHBCSUtnZjN3SzFOczdOTlZiVV8wV0UxZnZjQ19Dd184SjhhWm9kSHBTYjJBdmZvd3J5LU01NjZBNDZNNnp4NjFqcEU2cFJ4NzZuMUI0WmpmQjZEYlVsemQ5T2ZSTks2TC1fSXFJa1RxNHZKZ9IB6wFBVV95cUxPOWM2VlBSY0RzNDJ2a0JESTNvNVlHSEhjRjRCc1gwR3lQMHc5aHFJcWhjelpzNXNxeGl4eTNqaWFXVGljbElVXzNmT05sQThKTFBaRG5Kbk9jczZDUEN2QjVhYnRDaHpqQmpoMl9JZ3o4VEZ2c1hLbGFMMjhUbU1sYTdsVmFFamdHU05oTlRvd1VRaWk4bkRVT3NjQy1kMkhDQll5Vjg3TndBU2JfSlR2TlIwRXJPVnRZZlpZLVpFZm0zWVZRbVpLRFNReVJ4ckNuck1VZjBkaEdkQm9zdm9vcXNlVGwzWV9hWE1r?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "SEBI rolled back certain disclosure rules for foreign portfolio investors, which may attract boutique special situation funds.",
+   "ts": "2026-12-29T09:15:52.087801+00:00",
+   "verdict": "positive",
+   "why": "Markets care because simpler rules for foreign investors can increase the flow of overseas money into Indian stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3223a1e584fab6fb",
-   "impact": 5,
-   "line": "Crude oil prices have stabilized because recent Iranian attacks had a limited effect on shipments through a key waterway.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFJDOGRuTnFSYlZMT2xnbXRxWlV1T2twcEhnWGFzeDVoNGtLdXh4LVY0b0VNWmlzRnhua0ZpbFNkSE1VMi0xbDVOQWtoVEx0cm9INkVhajFpVU80RUhISTdST0pVV3NyTFpUQ05XQ05ZVjhGX3MySjNRQVAza3dpV0ltY0EtSFUyQmVyaWEyenNNVXN5dWVzN2lYV29pSjdkUk4xUzVtajhDeURB?oc=5",
-   "norm": "crude oil prices stabilize as iranian attacks have limited impact on crude shipments through the strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Stable oil prices reduce supply shock worries for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "Crude Oil: Prices Stabilize as Iranian Attacks Have Limited Impact on Crude Shipments Through the Strait of Hormuz - 富途牛牛",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T05:21:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10067,6 +10051,32 @@
    "ts": "2026-12-29T08:49:55+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "26dd411d0a76feee",
+   "impact": 5,
+   "line": "SEBI rolled back certain disclosure rules for foreign portfolio investors, which may attract boutique special situation funds.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWlTcm1TajZDQ0I5QXJIQVpZNXlPbkVJVVdac3RGSlBZTTYtdmduX3FwWGNlenF4dmQ0ZktmZTA0YWFEdzZLa1hsOWtWU04zRVpwY0dtbmlZelhkLWVGQ1ZGZURTdEVBdDU4MXF5R0tlQVB0VllEVzFJMHBCSUtnZjN3SzFOczdOTlZiVV8wV0UxZnZjQ19Dd184SjhhWm9kSHBTYjJBdmZvd3J5LU01NjZBNDZNNnp4NjFqcEU2cFJ4NzZuMUI0WmpmQjZEYlVsemQ5T2ZSTks2TC1fSXFJa1RxNHZKZ9IB6wFBVV95cUxPOWM2VlBSY0RzNDJ2a0JESTNvNVlHSEhjRjRCc1gwR3lQMHc5aHFJcWhjelpzNXNxeGl4eTNqaWFXVGljbElVXzNmT05sQThKTFBaRG5Kbk9jczZDUEN2QjVhYnRDaHpqQmpoMl9JZ3o4VEZ2c1hLbGFMMjhUbU1sYTdsVmFFamdHU05oTlRvd1VRaWk4bkRVT3NjQy1kMkhDQll5Vjg3TndBU2JfSlR2TlIwRXJPVnRZZlpZLVpFZm0zWVZRbVpLRFNReVJ4ckNuck1VZjBkaEdkQm9zdm9vcXNlVGwzWV9hWE1r?oc=5",
+   "norm": "sebi s rollback of fpi disclosure norms may lure back boutique special situation funds",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier foreign investment rules can increase overall activity in financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "SEBI's rollback of FPI disclosure norms may lure back boutique special situation funds - Moneycontrol.com",
+   "topic": "FPI disclosure norms",
+   "ts": "2026-12-29T09:03:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11118,20 +11128,6 @@
   }
  ],
  "seen": [
-  "8ef7b59d22b5ec41",
-  "4344364b6a3878b4",
-  "17f56ecdd9464466",
-  "bd1fcaf09a7fe1ec",
-  "65ebf08f3a98022e",
-  "bce89ebda341213b",
-  "174376375d1f0763",
-  "f1a78359c90ba270",
-  "0fb119582f7eacd5",
-  "886e28bb64c5b1b5",
-  "f4c3019fa6c2f991",
-  "d0de64d68eeb14dd",
-  "ba4969706a6bacb9",
-  "dd4c95893d8cacfe",
   "2a96c6e21e9c5aa8",
   "0c6d7de4abf4981d",
   "36730d411bdb47ed",
@@ -15117,6 +15113,20 @@
   "2f042a4ee49c4b09",
   "dab6d24032c5f85c",
   "d1eb540bce490a39",
-  "ddd9d1441c2251c5"
+  "ddd9d1441c2251c5",
+  "747f1007142e2db9",
+  "344525f0767b911a",
+  "2409cb84814e6821",
+  "f6f883c863a64c3e",
+  "522ec3a5a50a26ae",
+  "6edf54e164e3c288",
+  "99f10e18ced39d9f",
+  "ee465c6addb55974",
+  "5b9207512af1043b",
+  "c8352ec4a9dcfeff",
+  "0042472b07ec849e",
+  "f1dec0d3ca7d6043",
+  "970b1b15fb71a3a7",
+  "26dd411d0a76feee"
  ]
 }
