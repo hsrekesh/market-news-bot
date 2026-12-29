@@ -79,35 +79,19 @@
    "ts": "2026-12-29T16:31:15.291207+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for India, which can drive up inflation and pressure the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMi1vZUY4cWJyWFFZbGtnZThsekdyZ3c4WTE5SVNwN3lUbk9ITTBpRWZqelVIR3VoMFZsZmxfUXZZX2N6XzU1OE1sY3Rid2UtVjJvb0t3LUNyY0RZOXJOOVg2OHk5c3laWGlRSVY2by1sSEF6MU9TS3BxV2NBZU11QWNmWHB0bDJjUW9NY2Y3VHozbjdKRzFKb281N21HblhpSG9KUmVnbkZGbEE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (globalpost.com)",
+   "title": "Canada and India have agreed on a major trade deal while facing tariff pressure from the United States.",
+   "ts": "2026-12-29T17:01:37.289421+00:00",
+   "verdict": "positive",
+   "why": "Markets care because international trade pacts can change business costs and open new export opportunities for companies. Trade shifts also help nations navigate external pressures from other global powers like the United States."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1879855663553cc2",
-   "impact": 5,
-   "line": "Foreign investors have started buying Indian shares again after a period of selling.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ1lLSTdVelFFUUZDVDlHR0VEMGtFd1JDbXBrcnpPVzc3T3h5dFpkVTZ2TUV2SGxqVVZUVzFiSjlnYndLRFVGbFBKRUNHdFFIQkxRTEw2TE8yM0Y0dHN5cVJfRjc0anBfYTh2eW9OX3VvaW5OeWdkN2VyWmNNd1JVdDIza0RULUpmT0ZXUEN1MEZtamVGQ1JRZExfa2xDa3VVT05JQkNBY0VvMG5IRTZQaHA4aFo3amgyTTJud2ZjV19hc1JveS0tNW1IWGo2WXpCYnBBc3RoMkVhREJmd04xa3VGSERNNGEtZEhPWnkySXREOWhHVkpQQnE4ZVZEbFHSAYQCQVVfeXFMTmh0TlFBUmVBcGc5TEhHajlFV2NuU3cwNktsWThPMFQ0aWh2RmV2Rl9iUW9qdnVLOEF5cmZTZFdkbHZMYm05OWlsdm1ESFdxQmVQOHdUQlBVd3NUcE1ySHhyUzd0U0p0MEgwbXR3R05Hd25aZThlU1ZibXFoWkh1cFR5enFUMDFpX2xKOXYzNzZfaG5LNlZ0X2p2bHc3T0lXMW1VYXZkMlJqaEdweVJISkV1ZjlvTnoyMWNpdDdIV2JrcGFzcnNqSm01MVF0NWMwVGdHRm93WEtqNkF5R1VxZ2NJTEtzSzhKMGsyVHNBZFVUbENoSDFIZnd3eWQtR2NVS0YzdFo?oc=5",
-   "norm": "fiis return to dalal street after a sell off but will the buying streak last in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign investment often flows heavily into major banking stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "FIIs return to Dalal Street after a sell-off, but will the buying streak last in 2027? - The Times of India",
-   "topic": "Foreign investor flows",
-   "ts": "2026-12-26T02:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10139,19 +10123,43 @@
    "ts": "2026-12-29T16:40:11+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "06982cfd40c1af0f",
+   "impact": 5,
+   "line": "Canada and India have agreed on a major trade deal while facing tariff pressure from the United States.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMi1vZUY4cWJyWFFZbGtnZThsekdyZ3c4WTE5SVNwN3lUbk9ITTBpRWZqelVIR3VoMFZsZmxfUXZZX2N6XzU1OE1sY3Rid2UtVjJvb0t3LUNyY0RZOXJOOVg2OHk5c3laWGlRSVY2by1sSEF6MU9TS3BxV2NBZU11QWNmWHB0bDJjUW9NY2Y3VHozbjdKRzFKb281N21HblhpSG9KUmVnbkZGbEE?oc=5",
+   "norm": "canada and india rebuild ties with major trade deal amid us tariff pressure",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "globalpost.com"
+   ],
+   "title": "Canada and India Rebuild Ties With Major Trade Deal Amid US Tariff Pressure - globalpost.com",
+   "topic": "Canada India trade deal",
+   "ts": "2026-12-29T15:40:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
- "last_risk_check": "2026-12-29T15:46:14.314712+00:00",
+ "last_risk_check": "2026-12-29T17:01:37.289421+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
-  "06982cfd40c1af0f": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10182,6 +10190,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "bfc94218668d2919": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -10190,10 +10199,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-15T18:01:18.184761+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-16T00:31:00.021048+00:00"
@@ -11189,15 +11194,13 @@
   {
    "score": 56,
    "ts": "2026-12-29T15:46:14.314712+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-29T17:01:37.289421+00:00"
   }
  ],
  "seen": [
-  "51d9454059fe1382",
-  "6d39466bb8d7b99a",
-  "c66f598951d6dd44",
-  "c16e6da5cdfecbcd",
-  "c59452a073fb5642",
-  "885280fb8d59d5ba",
   "716616500d416822",
   "72afceb7ac4c3c53",
   "bca4d2f76a2a1684",
@@ -15191,6 +15194,12 @@
   "15f97ac0501c876e",
   "ae826e1fb94e801e",
   "74e67f8fee98de5c",
-  "6f8d91055ec78236"
+  "6f8d91055ec78236",
+  "57f875e96c7fc41a",
+  "dfc9c868386926fd",
+  "89c25bae7c32f8e0",
+  "f011e009431be413",
+  "e2c0f1c6d7d173f4",
+  "06982cfd40c1af0f"
  ]
 }
