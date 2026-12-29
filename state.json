@@ -199,53 +199,19 @@
    "ts": "2026-12-29T20:01:26.281516+00:00",
    "verdict": "negative",
    "why": "Markets care because oil supply shocks push up energy costs and create panic in stock markets like the Nifty."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkNrSDFlUm1sTEEteFZSQXNlWXZmX0RMUXF5eHh2czhWMkhYd0R1QkhYV3AwcWszRHBqcC12NkFYcWY4WHFrRHZPQ3Y2Q1VjSElJZFdaVXprVUtuX0M1WkNkWjBTaU5XcS1QN2NJWjZXeUcyRHNpOHpHb2lMY18xRWljdk80dEFHZEQ0SDFDcVFEajlxMDUyQmVvQ29sa3JmY3lFYlNBVTNXZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Barchart.com)",
+   "title": "Global crude oil prices fell due to a stronger US dollar and plenty of supplies.",
+   "ts": "2026-12-29T20:31:15.182223+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil prices because they influence inflation, import bills, and corporate costs. Lower oil prices are generally watched closely by energy consumers and importing nations."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f966c6ac3fa057f9",
-   "impact": 7,
-   "line": "Indian stock markets faced their sharpest weekly drop in two months due to renewed selling by foreign investors.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSXVlUnNQTm16MmFNUlJHQURiNGpWd2lhcHdHcmR4QzJMQTNTVFJOM3A5bk9LdzhjVnZFZDlGWDhSZ283elk1RVpNcEszcnBzSV9LcnhZMnhZNlJUeXVCNV9zdFJ5U0szRHNieXhkbVdVQzVHTEhxdzlfc0xYTGo2MEYxQ2ZQWmhTWldXSGF3Vk56Mm83ZmFDVWZqZTFwYkN5SUxaSExqZ0h1NzdJS01KMjZJenl3SnNYYzJ0T1ZPMWZ3NU93cUl6cUdad1dZaVk?oc=5",
-   "norm": "nifty sensex post sharpest weekly loss in two months after fii selling resumes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -4,
-   "sources": [
-    "www.thehawk.in",
-    "SME Times",
-    "Ommcom News",
-    "Social News XYZ",
-    "Mena FN"
-   ],
-   "title": "Nifty, Sensex post sharpest weekly loss in two months after FII selling resumes - www.thehawk.in",
-   "topic": "foreign investor selling",
-   "ts": "2026-12-26T08:41:29+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "71ff94316cb50904",
-   "impact": 7,
-   "line": "Indian stock market indices Sensex and Nifty recorded their sharpest weekly drops in two months.",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmxBRWh0Q3pTUDIzRG9qX3EtaUNISk5UTGZ1YklXYjdWWE52cFVQSWNnTk44Q3lzRnN2UEJlMFFYZkhGNHY2dW9wcEdocnh2T3V3b1BIVEJoM19nVms0TGQ5WTVNdnBYaGRETjB4SXNXLUNfcTNvRlFoVXdrR2xXUnpYN2FqUWlXQXBidW5BajR0X2VzVHV4NzJXamxyekVEQ1dEeVJEcElYclUwNDlGZXFlSTYzV3V4WHNaM2FySFQ0bGpORkdldVF6SVVkYlcxSndLTTNMdjVkYV9CRmFfZ19wSk5NS1l5eTVSWElsd1pmVXVXLTRj0gH8AUFVX3lxTE95N1l6SXRmdk9TekM0ZmV3SGVneVJJSU1JTDNyalA4Ym5mQzNXdVlWRmZaN0N5dTJtTWhKQmN6eFVwcF9GeDdRSlFDSFR0VzNpMnBPTm95VF9pQVlsM0lud2pTUkdLcjNGWDg5bkpDZS1LSDcwUVYwOEpiZ2ZONFhDWE9vOC0xVDllNDhnS2p2SE12VWxlS09YRmlTQk55R25XTk5kZ1NwX3RIcGw5b1FLQm0yclhLSUtRNUVHY3d4cVd1R3dPREtUSC1maGZEVkx4WFgyckxJUGR5X2J5WWhJaEdfb0VnbnVENUhlb1BfUVNUVzlteHdvZzZKZw?oc=5",
-   "norm": "sensex nifty log steepest weekly losses in two months amid fii selling rising us bond yields",
-   "official": false,
-   "sectors": [],
-   "sentiment": -4,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields - Moneycontrol.com",
-   "topic": "Indian stock market fall",
-   "ts": "2026-12-26T08:44:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10274,6 +10240,58 @@
    "ts": "2026-12-29T19:43:52+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f5285820eb5e55aa",
+   "impact": 5,
+   "line": "Global crude oil prices fell due to a stronger US dollar and plenty of supplies.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkNrSDFlUm1sTEEteFZSQXNlWXZmX0RMUXF5eHh2czhWMkhYd0R1QkhYV3AwcWszRHBqcC12NkFYcWY4WHFrRHZPQ3Y2Q1VjSElJZFdaVXprVUtuX0M1WkNkWjBTaU5XcS1QN2NJWjZXeUcyRHNpOHpHb2lMY18xRWljdk80dEFHZEQ0SDFDcVFEajlxMDUyQmVvQ29sa3JmY3lFYlNBVTNXZw?oc=5",
+   "norm": "crude oil prices decline on dollar strength and ample supplies",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices typically weigh on energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Crude Oil Prices Decline on Dollar Strength and Ample Supplies - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T20:15:25+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "718b676dc35584f7",
+   "impact": 4,
+   "line": "Global crude oil prices moved lower as attention focused on US pressure on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSEMzZF9VUTI1aGdsOVNoNHR4alM4d1UxMG10c1ZaWDZfWVZha1JhSnlpRkhyYlgxdmVGcEJ3dFJpOXdMdHhoXzFOZVNRNTlHUzN6a1RYZWZVWmhKZTV1cm1WaWV1ekFTaXQ1MjY3SFllVXRtYlhHYVkxZTBvR0NjRTd5Rkhtc2Q5RDNwVnV5b09PeEZ0OXc?oc=5",
+   "norm": "brent crude futures move lower with us pressure on iran in focus for supply risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices generally reduce revenues for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude futures move lower with US pressure on Iran in focus for supply risk - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T20:28:43+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11326,16 +11344,6 @@
   }
  ],
  "seen": [
-  "d3152a4153505eed",
-  "f0b81fe3fb43e2b3",
-  "23ff4c01e648ed1e",
-  "669c6135a312542e",
-  "ed9b1ea009ed6898",
-  "904dc49f46cd03af",
-  "bf05bfd4cf00ec55",
-  "c0c33d2c33027918",
-  "4387915c552c2a1b",
-  "c8d5678675b6cff9",
   "04949445f48479fe",
   "c2a8f2ad07b00f48",
   "04539034de62a78d",
@@ -15325,6 +15333,16 @@
   "9cdb1fdb19db32e8",
   "ed1c9955b0498b42",
   "f2498125372f7565",
-  "492064ce5a0f5329"
+  "492064ce5a0f5329",
+  "cc2e05417db3af2e",
+  "46fe477c0a7dce0a",
+  "a2e292d2494bc0e5",
+  "8c551cdfe4f183f7",
+  "6d1662b6dfab464a",
+  "d5aaf8a80909c349",
+  "e85a99ef05fe5fff",
+  "d1bd78026e25259d",
+  "f5285820eb5e55aa",
+  "718b676dc35584f7"
  ]
 }
