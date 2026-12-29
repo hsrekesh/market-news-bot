@@ -44,78 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "8ebaad4d3fa5c1e7",
-   "impact": 7,
-   "line": "Foreign investors have invested Rs 38,971 crore into Indian stock markets in just one week.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZC13Unl2bk5vRXFoenlOZDFOUUt3bzlwZFJCejMyQXVrQjdoRmtDOV9mNlc2YjJrcEwzNEV1UldnM3IzZ056VElHUTlCaGRUQjIta3ZsdFR1ZFRzb2RsZUl3S1JQeHpFWXo4X3JPMzMwV3V3akh5Y0RjaEQzSWUzZ2JuVExidmNnazRkSXNrdG5Cc2hLU25OTUR3?oc=5",
-   "norm": "fpis return to indian equity markets invest rs 38 971 crore in a week",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Foreign money often flows heavily into large banking stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "DD News"
-   ],
-   "title": "FPIs Return to Indian Equity Markets, Invest Rs 38,971 Crore in a Week - DD News",
-   "topic": "Foreign Portfolio Investment",
-   "ts": "2026-12-25T04:59:14+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9bd5ec80cc415399",
-   "impact": 4,
-   "line": "Crude oil prices went up because the US central bank paused interest rate hikes, leading to a weaker dollar.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhTcFJqc29qcGY3TVdNNXVrZ0dCeXJ5VHJoNUhHVVY0cUlyQUNaaGxzQ1NjNnVEMzNiVkswZXR2djZmZkphVmxyTkdxeUNySXdTZk5GaHNyclFIaFFhRjU0aUZtLVhfWW0tYlZ4bVBKOXBVNUd6V1E1SUJTN2ZoVTUxZUdRbmNTY1NhS3oxRlpMV2FXaEVFSQ?oc=5",
-   "norm": "brent gains with fed s rate pause causing weaker dollar",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Yeni Safak English"
-   ],
-   "title": "Brent gains with Fed's rate pause causing weaker dollar - Yeni Safak English",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T04:43:50+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "cbf81817ff6edf8e",
-   "impact": 4,
-   "line": "The head of the Indian Institute of Foreign Trade wants a 10 percent tax parity for key exports to the US.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcERFd3lTTFRyWTdYQ0R4dmN0Um00YjVUUmhPWExwTDRVT1F5a0FmT0tJZDNET3R4RF9MejNpV2NILU5rNlkxNW1Calp6YjBwc3lDSTVrUjJjdmFDbm8xQjh2SEJGVEYwS2IzZFIxS2x3RVlEZUVSR2NGRThwUVNRRVpsUmVUMWlNUVRqa2RNSGFBR0Ztc2V5T05OaFYwV3FtQmVMWEZnejVNU00xZTNldlFweVVTYTRTVmQ4ckZSR2JYUzBJRzNrS3g4SEVhbHVKYzlzZHVkTXNPY1JZbkh2VtIB5wFBVV95cUxOUWpWeDluOWxVTFVXUzVCeU1wQ0VNRDJVMUM4dVRtWTNjQnJmM3RaWjJnTU9JUllubHlhT21PV3pEeXhxNHgwaUVCS1VTT3h4bTN2RUZoMUpMcWZWYnJWWTVObk0xVktzdVN3TG94VERMODU1MTViak5UZksybnVxN1lyZVBLNVBRclZTd2NTUDdqamZ2Q1FMY2xvQTZ0TjJtN1pJeWloNFA1ZmhuQWRrRE1PTUxJYm1acDQ5WG9QQnFZaHQybnlhRHNHTUxZNWxQWmVUVjl4S1VEWFoydVJJcW5PaUoxTlU?oc=5",
-   "norm": "india us trade deal iift chief seeks 10 tariff parity for garments leather footwear and jewellery exports",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "BusinessLine"
-   ],
-   "title": "India-US trade deal: IIFT chief seeks 10% tariff parity for garments, leather, footwear and jewellery exports - BusinessLine",
-   "topic": "India-US trade deal",
-   "ts": "2026-12-25T06:32:57+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "7373c557a6fec2c9",
    "impact": 3,
@@ -9422,7 +9350,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Reuters"
+    "Reuters",
+    "grafa.com"
    ],
    "title": "Oil prices rise as Hormuz tanker attacks revive supply concern - Reuters",
    "topic": "Crude oil supply",
@@ -10080,6 +10009,84 @@
    "ts": "2026-12-29T09:18:11+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "7c157e9574ef1b73",
+   "impact": 3,
+   "line": "The Reserve Bank of India announced the results of the auction for state government securities.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
+   "norm": "result of yield price based auction of state government securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks participate in state government security auctions to invest their funds.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result of Yield/Price Based Auction of State Government Securities",
+   "topic": "State government loans",
+   "ts": "2026-12-29T09:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d4c3a784d6706f12",
+   "impact": 3,
+   "line": "WTI crude oil prices rose due to buyer support in the market.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2E2elM5NHRBR0dxV0xxRmhWQmNIU1BvWmpvaWNmZGFSdm05dktNSlJEd0h5ZHh5WTNZSElTYzFENUtWd3doMGI5bFNneEhqUUczUUVzNWFJYldaRGpYUWdDR0dCS1AyZEFTSlpfOGh4YXlGcHJDemEyR2llN0xfbFB3U1NtOFllTUJONTkyQVo?oc=5",
+   "norm": "wti crude oil rises as buyer support underpins upward price move",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "WTI crude oil rises as buyer support underpins upward price move - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-29T09:32:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "890cfda79bb8341d",
+   "impact": 4,
+   "line": "Iran stated it will not hold talks with the United States unless existing sanctions are lifted.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xdmsyY3l3c1RWTjdHc1FwOXg0X2tKaDZPWU9ZNDM2cHV0eHVHNUIzZnVNc25sMkNveUswNVFLQzJMVTFvdklhbDcxUGNFU3B3ZW1DOVZVN3JXdw?oc=5",
+   "norm": "iran says no us talks unless sanctions are lifted",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tensions in oil-producing regions can cause fluctuations in crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "informeia.com"
+   ],
+   "title": "Iran Says No US Talks Unless Sanctions Are Lifted - informeia.com",
+   "topic": "Iran US relations",
+   "ts": "2026-12-29T08:08:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10100,7 +10107,7 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "47706634a924e51e": 1,
+  "47706634a924e51e": 2,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11132,17 +11139,6 @@
   }
  ],
  "seen": [
-  "b50fed6adbe71729",
-  "dbd924fe1cb0d472",
-  "23d4c0022adbc9e2",
-  "c74b67f14f2754fd",
-  "35ce81ab0402f9ec",
-  "e00ccc65abc5020c",
-  "14872a7516631f04",
-  "dfd134dd1943dd1d",
-  "3a8420b7e4ba5195",
-  "b1b1547fb40dedb9",
-  "86665b602a43e7de",
   "51fc796a4d1e1d48",
   "61f0bab221c256fb",
   "186310e405c88422",
@@ -15131,6 +15127,17 @@
   "b99fcbd0e46c2ab9",
   "e49fa42a1a93e16e",
   "a445a7ddea9e57ce",
-  "82b6b09fc23b13a7"
+  "82b6b09fc23b13a7",
+  "2eb59c20e99cf71f",
+  "de9b56e08e3b0d3c",
+  "eec65f8568b291a6",
+  "c54eded51f50d7a2",
+  "891c64c764e7d924",
+  "a1d13c6f799e844a",
+  "6ac5e2806b0526b5",
+  "7c157e9574ef1b73",
+  "dde35005a8cc9add",
+  "d4c3a784d6706f12",
+  "890cfda79bb8341d"
  ]
 }
