@@ -119,107 +119,49 @@
    "ts": "2026-12-29T07:15:52.016829+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude oil prices increase costs for companies and stoke inflation. This can hurt corporate earnings and reduce economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLXhtcUhjMWVyTFBRc3YtVGNxS2lESUZEN213SGY4R0pVYnB4TjVCc2ctSmU1anp0UnNhc1Bsc25qeEozRG9LN1RKdGNrOGlrSC1oUUsyekdTRnM?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (AzerNews)",
+   "title": "Brent crude oil prices rose to $91.29 per barrel globally.",
+   "ts": "2026-12-29T07:31:14.135303+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases overall inflation and puts pressure on company profit margins."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzdEaE1GNWZDeDRVb21DTE5rWDhTNWg2blFKNEprZXlSZjBBQWwySXhjTzljR0JCMTFXMFZpUm96RkFEbVp3TTEtczI2bm5NUFRwNmEydFdta1pFME9yZWp2RFpiX3o5UVVCSDRvQXVXYnlsMTZKbmpnTHYwZFp5MUFkUHV0eDREUGxwNzROZkZ0dkwzaUdWQWZaRktKZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PrimeXBT)",
+   "title": "Global crude oil prices rose above $91 per barrel following tanker attacks near Hormuz.",
+   "ts": "2026-12-29T07:31:14.135303+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so rising crude prices directly increase the country's import bill and stoke inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWFBUk9YREc0cndGdUloaVctdmxWM2JjVjZXc3I1MWhlU0ZRWi1UdVVuTWRzMTR5SFBneU1ETjFKTjAzT1lsMndiQ3NTb2k4d1NsS19YT0VYUEFIbXpVUGJxU2hrNTUyMXh4aFFIWHVfdG93U3hvc2lBOXZmWnFsamlJUXpJLVB1TDlfY01ZaWUyVEpJVS1BQTZHOGxDRVVUamtWOG1OMFZ6dlJqSkdVdXUzTXZOM1k5YUE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "The Indian rupee fell close to a four-week low due to a strong global dollar and foreign investors pulling money out.",
+   "ts": "2026-12-29T07:31:14.135303+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee can increase import costs, fuel inflation, and signal a flight of foreign capital from the country."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW03d3RkM3dDYWZ2dVJSZmd1akpDQlhTcGlCZ25IbHk5MTlVNkQtMmR0TW9tWV9UeXpJU01TNHhlVUdfX2R2SlpYbDVwYm1qX2dPR3MzeGEzX2hDWnFVczcxdmxnQkw4eTVLLWVsNnVoYkNyM1BGWHBnU0g0QzJyVlFYSkJXazh5ZF9QcGl3SUNZdFFuZEtCOU1fdklib2liWjhucW4ySQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investment Guru India)",
+   "title": "Experts predict that Brent crude oil prices could drop significantly in the near future.",
+   "ts": "2026-12-29T07:31:14.135303+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower oil prices reduce import costs and inflation, which benefits the broader economy and corporate profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "13478924c16a400e",
-   "impact": 5,
-   "line": "Brent crude oil prices steadied at 90.80 US dollars a barrel on Christmas Eve.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tei1kWkxYSHVlS0dLeWF3NXlLSzNHejJPTElCc2RhTHF2aWpickRQd2hDM1BDVFgyN0FZakwxaVp3S1c5MG0taG1yaHk0SlNkVlhxWGEtM05XQ1FiOUVJ?oc=5",
-   "norm": "brent steadies at us 90 80 a barrel on christmas eve",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price stability directly impacts energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Nation Thailand"
-   ],
-   "title": "Brent steadies at US$90.80 a barrel on Christmas Eve - Nation Thailand",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T00:14:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ae8359becca0fce3",
-   "impact": 4,
-   "line": "The EDB has pointed out that non-tariff barriers are a major hurdle for entering the Indian market.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNk91NU43NG9hRk9nTjhKdHhYdC1KN2pWUFlPV2ZyM3ZrNWFDSDhiakczZVRfVVhDR21lWjhMclp4RVlhQU5rMFdlZEVBcmNWTnppaVp1Q2NfWWZMSmlFc3ZHTW5xc1RKTlNndDAtTFJJVllGVFprNUpxZkR0aWZYLUxBNnVGSFB5N3JpYVRtN1duX24yWm5IN2dITWJjbVZq?oc=5",
-   "norm": "edb flags non tariff barriers as key hurdle to indian market",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Daily FT"
-   ],
-   "title": "EDB flags non-tariff barriers as key hurdle to Indian market - Daily FT",
-   "topic": "Indian market barriers",
-   "ts": "2026-12-25T00:49:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "a400974158bef343",
-   "impact": 4,
-   "line": "Russia and Ukraine accused each other of breaking a Christmas ceasefire brokered by Trump.",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUkJfSzFIWVdlc2ppZjV0X2NvTHY2TW5HWV9xMHY2M1N1RXlpVG5tODlhMFAwQmRtNEwtZU9oTEZLazU3MjNVOVRhRC16enM3WGFreHFjZ3dmb01FOHB5UzZtVGhJVDBBQ05qbk55R3hUNXpZY2Z5WURQa1laUjRCWlVsNEJuTkk4aU41TmdXZm5KTjEyaERvc3p1M0VGM3hGNk5veUNaWnl0VVBpaXBEMUh3MUVuaDE3YjhtWDJYaDRPRDE4ZHZEMzZkSkI3NVlRUzNkbXpzR2hmZk5WaloxbjU2NkVZVTM1ektMUE5IcGl2eDFJTWNIZGxxQmRhRW9v0gGGAkFVX3lxTFB4UWV3cFdWZHlHZVQ5d2VGVTAzNmNXeldlb3pEUEt4XzZnZl9fcE5VRzY0bzlwQUlkSDdVb0VxM1FkbkZMc0JEWFZWNklwU2VON0xVaTFKZGlCa2FHY3RsTnQzZDlrUGJUcXNucWNTaGhnc0VwaXJfQzR3aFY5Qmc2Y3R5c08wU241YlB1N0xiYVhvdlp6S08xMmRNQjhiQ29UbC15ZThMNkgyb2F1aFdodDJ4Y25tWWp2YzB4Mi1Uc2pjSkdjVmdxNzRpc3o5bEtSdThIVGc1NkdiV096UWhwbmhOZjFBT1hkWExLZGV6WUk5d05yTDRWNm43R000NnluRC16RlE?oc=5",
-   "norm": "guns not silent russia ukraine accuse each other of violating trump brokered christmas ceasefire",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical tensions in Europe can impact global oil supply fears.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "‘Guns not silent’: Russia, Ukraine accuse each other of violating Trump-brokered Christmas ceasefire - The Times of India",
-   "topic": "Russia Ukraine ceasefire",
-   "ts": "2026-12-25T00:47:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "316d2a235d76cfa2",
-   "impact": 5,
-   "line": "The Reserve Bank of India injected short-term money into the system because borrowing costs for banks rose.",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXRGLUtJNkhGVWptUzRHcWpJeHdJc0lNTXprYjVTNmZkcFNmVFpwSHczYVJhRTZtQnU5SXlWUjRaSkgxa0FyRDd0QmJCVTZTcTRUQ3lVbnVvUndLeG85MF92TlU3c3c3WFBBUnpHanhGWl9JYWFjdjZoUmlIZm90WjBISDhqcXdOUjVjVm95cUZfRVlTdE95aGtOLXhqOWdUUENPVHdtY1dQZkVuZ3VPM3ExYV9LaFcxWERicTVONGY4YWl6SG5YSklQR2RwN0JKOXYtcDB5Y3lLOTlwODFmN0ZwbFN0V2tfQVhHb29B?oc=5",
-   "norm": "rbi injects short term funds as call rate climbs above repo rate",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks face cash tightness, requiring central bank intervention for short-term funding.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Decode Civils"
-   ],
-   "title": "RBI injects short-term funds as call rate climbs above repo rate - Decode Civils",
-   "topic": "RBI short-term funds",
-   "ts": "2026-12-25T01:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9008,7 +8950,8 @@
     "Reuters",
     "Investment Guru India",
     "Business Recorder",
-    "Investify"
+    "Investify",
+    "cfo.economictimes.indiatimes.com"
    ],
    "title": "INDIA RUPEE-Rupee may deepen slide with year-end dollar bids, oil prices in focus - www.marketscreener.com",
    "topic": "Rupee value slide",
@@ -10134,6 +10077,115 @@
    "ts": "2026-12-29T06:32:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "28f019b1a203d0dc",
+   "impact": 6,
+   "line": "Brent crude oil prices rose to $91.29 per barrel globally.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLXhtcUhjMWVyTFBRc3YtVGNxS2lESUZEN213SGY4R0pVYnB4TjVCc2ctSmU1anp0UnNhc1Bsc25qeEozRG9LN1RKdGNrOGlrSC1oUUsyekdTRnM?oc=5",
+   "norm": "brent crude climbs to 91 29 as global oil prices rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier fuel can hurt vehicle demand and transport margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "AzerNews"
+   ],
+   "title": "Brent crude climbs to $91.29 as global oil prices rise - AzerNews",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T07:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "65b754d6be286d1b",
+   "impact": 7,
+   "line": "Global crude oil prices rose above $91 per barrel following tanker attacks near Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzdEaE1GNWZDeDRVb21DTE5rWDhTNWg2blFKNEprZXlSZjBBQWwySXhjTzljR0JCMTFXMFZpUm96RkFEbVp3TTEtczI2bm5NUFRwNmEydFdta1pFME9yZWp2RFpiX3o5UVVCSDRvQXVXYnlsMTZKbmpnTHYwZFp5MUFkUHV0eDREUGxwNzROZkZ0dkwzaUdWQWZaRktKZw?oc=5",
+   "norm": "brent recovers above 91 as hormuz tanker attacks raise supply concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit upstream oil companies while squeezing margins for downstream refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Brent Recovers Above $91 as Hormuz Tanker Attacks Raise Supply Concerns - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T07:02:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "80900543c5ac9d55",
+   "impact": 5,
+   "line": "The Indian rupee fell close to a four-week low due to a strong global dollar and foreign investors pulling money out.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWFBUk9YREc0cndGdUloaVctdmxWM2JjVjZXc3I1MWhlU0ZRWi1UdVVuTWRzMTR5SFBneU1ETjFKTjAzT1lsMndiQ3NTb2k4d1NsS19YT0VYUEFIbXpVUGJxU2hrNTUyMXh4aFFIWHVfdG93U3hvc2lBOXZmWnFsamlJUXpJLVB1TDlfY01ZaWUyVEpJVS1BQTZHOGxDRVVUamtWOG1OMFZ6dlJqSkdVdXUzTXZOM1k5YUE?oc=5",
+   "norm": "rupee nears 4 week low as strong dollar and fii outflows weigh on sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Weaker rupee makes imported crude oil more expensive.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Rupee Nears 4-Week Low as Strong Dollar and FII Outflows Weigh on Sentiment - Investing.com India",
+   "topic": "Rupee value drop",
+   "ts": "2026-12-29T05:17:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "645911103e740922",
+   "impact": 6,
+   "line": "Experts predict that Brent crude oil prices could drop significantly in the near future.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW03d3RkM3dDYWZ2dVJSZmd1akpDQlhTcGlCZ25IbHk5MTlVNkQtMmR0TW9tWV9UeXpJU01TNHhlVUdfX2R2SlpYbDVwYm1qX2dPR3MzeGEzX2hDWnFVczcxdmxnQkw4eTVLLWVsNnVoYkNyM1BGWHBnU0g0QzJyVlFYSkJXazh5ZF9QcGl3SUNZdFFuZEtCOU1fdklib2liWjhucW4ySQ?oc=5",
+   "norm": "brent crude may fall up to 30 pc to 63 in near term",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Investment Guru India"
+   ],
+   "title": "Brent crude may fall up to 30 pc to $63 in near term - Investment Guru India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T07:18:28+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11187,21 +11239,6 @@
   }
  ],
  "seen": [
-  "9a07abb7410b89c2",
-  "a4f3dd03d5d497c4",
-  "8a6cd38485a47811",
-  "46bc7b2af1053919",
-  "2c73fb57242c2804",
-  "59d4f3238c905456",
-  "feaa7657f8d292f7",
-  "6e679b93ac2af926",
-  "599fd5ba1eb148b2",
-  "1e05251edb070a25",
-  "85fcdd4b876f9a83",
-  "ebb74b6a5d6f21f9",
-  "cc28a27a1e1df135",
-  "b33156a9032caa2f",
-  "35795243b47887e3",
   "ee6bde81bea3ffa9",
   "2f306c0e247bbd2f",
   "1314c05c99907e26",
@@ -15186,6 +15223,21 @@
   "464cede3a4acec79",
   "6525c1de6347f0af",
   "76a2dc51aa4b81cf",
-  "6b16c11c34ba9861"
+  "6b16c11c34ba9861",
+  "0a1a4b2e7892a4bd",
+  "91bd06d5d57b83f0",
+  "b301bfbecf0c9a60",
+  "877640265d248563",
+  "702643e10dde4e68",
+  "19751d0a934b9450",
+  "b987de601d18b33e",
+  "1f769ed52c9e9d3a",
+  "cd25212aa552c6c7",
+  "5d4131130bfa0443",
+  "28f019b1a203d0dc",
+  "d98bf31ed86650fe",
+  "65b754d6be286d1b",
+  "80900543c5ac9d55",
+  "645911103e740922"
  ]
 }
