@@ -1,52 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9JZExlSkd3UWFDLXFTR2VwR2NRQ3BEUUJBdUlXdlVWSDhNdDZucy0zWlFBdmZWZGxOeVBKNkxRUzVLUTFkbHA1SWdKUG1JQWYyUEthUGgyejhaQ2U2TmFjUEprd19OZW9RV1hzOWdjTHFvMFJtSVNxblNDYll5ZzVpcXFBY2ZsaUlEblNoYURxTG0taUJna2xmSC1YdC1rUmFVWm4zVGQzT08zQlN5T1lyZmxNQjdrVmp3bjhSMkZKaEk0bWJTRlNwTDB6dw?oc=5",
+   "sec": "Banks, PSU Banks",
+   "src": "UNCONFIRMED - single source (CAclubindia)",
+   "title": "The Reserve Bank of India has increased the penalty interest for banks that fall short of reserve requirements.",
+   "ts": "2026-12-29T09:01:26.365855+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher penalties increase operational costs for banks that fail to meet reserve requirements, impacting their profitability."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZuUkJCVXpLWVZUSU1VZFEzOHhSM1llUjloWjRvNFE2NGNPZ1hOcHJfT3g1VHNqbXhwQlhHSTNkaWpYbUJtaWI2QXVZanBQaU4tT2Y0dXZtWElrVk1QV2tCM3VWQXY0aEN1Tzh4YVR6TU1tOC1QZDgtblpOU0NBdzdtbEVsLVItMUxlMVBOY3J3cGI5RDJzamtFQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Informat.ro)",
+   "title": "Brent crude oil prices rose toward $91 per barrel after two oil tankers were attacked near Oman.",
+   "ts": "2026-12-29T09:01:26.365855+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks on tankers threaten global oil supplies and push energy prices higher."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0bc0968c89674a68",
-   "impact": 3,
-   "line": "US President Trump has imposed a 100% tax on anthracite coal imports.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1pFdm51WWVReEFFVVQ1VU1uYXBibVpjelJ4eGdMemt2YmxzeGxmaXl0Tk5oOUo3NG03My1JR0ptWkJUSlFBaE9SdlpUaThCdXhJaEJvTWlWV2VZdEprVkd5LWpCVmg1OTZ4cnNqd1FZcmhrS19SMmxfNUNKYnFaVzNNMkpUcG5Wcm5zcGVmaFE?oc=5",
-   "norm": "why has trump imposed a 100 tariff on anthracite coal",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global coal trade policies can impact energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Open Magazine"
-   ],
-   "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
-   "topic": "US Coal Tariffs",
-   "ts": "2026-12-25T05:02:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "65545c58144719ac",
-   "impact": 3,
-   "line": "Gold prices went up slightly after weak job reports in the United States lowered worries about interest rate increases.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaVpXcUpBalVCdlB3WjdtMTlWR1BwRks4WjVWYW5LTEp1ME1UWEtTV0JNNVZVQmNnbGx0STVBNFhqNzRlTXR2QVk1bVNwTGdUaktTNlZqdnF2MUprcnpKc0Q3QjVuN2pRVzV4Tk9ERlVQdw?oc=5",
-   "norm": "gold prices edge higher as weak u s jobs data eases federal reserve rate hike concerns",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "LiveChennai"
-   ],
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "topic": "Gold and US jobs",
-   "ts": "2026-12-24T23:53:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10035,6 +10010,63 @@
    "ts": "2026-12-29T08:21:58+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "dab6d24032c5f85c",
+   "impact": 5,
+   "line": "The Reserve Bank of India has increased the penalty interest for banks that fall short of reserve requirements.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9JZExlSkd3UWFDLXFTR2VwR2NRQ3BEUUJBdUlXdlVWSDhNdDZucy0zWlFBdmZWZGxOeVBKNkxRUzVLUTFkbHA1SWdKUG1JQWYyUEthUGgyejhaQ2U2TmFjUEprd19OZW9RV1hzOWdjTHFvMFJtSVNxblNDYll5ZzVpcXFBY2ZsaUlEblNoYURxTG0taUJna2xmSC1YdC1rUmFVWm4zVGQzT08zQlN5T1lyZmxNQjdrVmp3bjhSMkZKaEk0bWJTRlNwTDB6dw?oc=5",
+   "norm": "rbi notification no rbi 2026 27 324 penal interest on crr slr shortfall raised",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher penalties for reserve shortfalls increase potential costs for banks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Stricter penalty enforcement affects lender profitability and compliance costs.",
+     "sector": "PSU Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "CAclubindia"
+   ],
+   "title": "RBI Notification No. RBI/2026-27/324 - Penal interest on CRR/SLR shortfall raised - CAclubindia",
+   "topic": "RBI penal interest",
+   "ts": "2026-12-29T05:42:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d1eb540bce490a39",
+   "impact": 6,
+   "line": "Brent crude oil prices rose toward $91 per barrel after two oil tankers were attacked near Oman.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZuUkJCVXpLWVZUSU1VZFEzOHhSM1llUjloWjRvNFE2NGNPZ1hOcHJfT3g1VHNqbXhwQlhHSTNkaWpYbUJtaWI2QXVZanBQaU4tT2Y0dXZtWElrVk1QV2tCM3VWQXY0aEN1Tzh4YVR6TU1tOC1QZDgtblpOU0NBdzdtbEVsLVItMUxlMVBOY3J3cGI5RDJzamtFQQ?oc=5",
+   "norm": "brent crude rose toward 91 after two oil tankers were hit near oman",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Informat.ro"
+   ],
+   "title": "Brent crude rose toward $91 after two oil tankers were hit near Oman - Informat.ro",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T08:49:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11086,21 +11118,6 @@
   }
  ],
  "seen": [
-  "37231a8c4b72ead6",
-  "781fed3baed331ea",
-  "d65106af6deb8a6a",
-  "82e06464aefa6452",
-  "a86051158ebe8c49",
-  "96d830d96578c097",
-  "b4e896bf9e1c9c3d",
-  "a2e622cad293ebff",
-  "43c4e489d45b6fae",
-  "4ad3db6aaabf00bf",
-  "f89fb4e3a043fdd7",
-  "67d9cf74755f60e9",
-  "8f23f7a427e17fc3",
-  "df8a81396843c3a7",
-  "a7fdd0add98e07b3",
   "8ef7b59d22b5ec41",
   "4344364b6a3878b4",
   "17f56ecdd9464466",
@@ -15085,6 +15102,21 @@
   "e9b72a3f87c86b1b",
   "46f10be78b4be5a2",
   "ea40b61026dc71fc",
-  "a12f2c47a2b2299d"
+  "a12f2c47a2b2299d",
+  "36c3a1616b423ff6",
+  "794f389048545e04",
+  "07008accf6f6a561",
+  "2fda60c73c5af942",
+  "54945ef8e1ea0e87",
+  "f5678949677665c6",
+  "04458dcc3b89a4d2",
+  "c41467d60ae4bbbc",
+  "29a5b8e4b74ff9a1",
+  "1714ae637db632d4",
+  "625348ae49825430",
+  "2f042a4ee49c4b09",
+  "dab6d24032c5f85c",
+  "d1eb540bce490a39",
+  "ddd9d1441c2251c5"
  ]
 }
