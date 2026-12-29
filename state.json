@@ -84,26 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "c00e9bd7213259be",
-   "impact": 4,
-   "line": "The US Federal Reserve is changing its voting members for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSGxvd09qV0dqTW1Ed3dVcnROTWYxQ29CSWtDY0JtakYtOHYtaUE2OEY0Yi13YXBRT3Rkb3NXRlA3Zl9RNjh2bUNIVTFpNnBnVmFaeFhOUF9lNDY1dFNwTTRZMlV1OU9mY0tFMXk5M19ESmlWV0tra3hNLVhWckdCdTFUUk5hdzNjaGM0b1FEQzFqR1NydXU4LXFkUmx4UkxnU2ZQeEM2bnVIQXlvbHhrUlBPakhfdjFZZGVHWWFfRFppV2RKV0p5Q3BiamE4TjRTRTNTTTlvVDJpQUhNQzlOb19wQXJiY19tbWhRVk9Haw?oc=5",
-   "norm": "federal reserve to reshuffle 2027 fomc voting roster as four hawkish members lose voting rights",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights - TradingView",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-26T01:02:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "1879855663553cc2",
    "impact": 5,
@@ -9309,7 +9289,8 @@
    "sectors": [],
    "sentiment": -2,
    "sources": [
-    "International Business Times UK"
+    "International Business Times UK",
+    "inkl"
    ],
    "title": "Donald Trump Brands Federal Reserve 'Most Dangerous Enemy' After Two Rate Hikes Under His Chosen Chair - International Business Times UK",
    "topic": "US Federal Reserve",
@@ -10132,6 +10113,32 @@
    "ts": "2026-12-29T16:15:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6f8d91055ec78236",
+   "impact": 3,
+   "line": "Analysts expect a weekly drop in U.S. crude oil stockpiles.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTBSdFdYN0NLRV8xN0ltZEpYbVJSeVdxMVFhdlBTbTQ0U1prV2RUQkxWbU1VUGo4QnZ5ZTVRM01OVFVoTUNpbUxXQzNmZldFalFLeHpWWmRiS2ROUDNhb0hHTWNLcC1kSFdLYkVTTF9BNHJGUmtSeXZxU09uU0JWcnBYZ1VlNXdxRFBYZVQ4NVhUUmU0MGdoSTFRT0VCZ2FocTVVTEQyNERSbjh3?oc=5",
+   "norm": "analysts see weekly decline in u s crude oil stockpiles",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil stockpiles can sometimes support oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "Analysts See Weekly Decline in U.S. Crude Oil Stockpiles - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T16:40:11+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10144,6 +10151,7 @@
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
+  "06982cfd40c1af0f": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -11184,18 +11192,6 @@
   }
  ],
  "seen": [
-  "ccff9f803b95e6fc",
-  "246b260b4f3a072b",
-  "f496653c6370c7f3",
-  "4222de20f3b0391c",
-  "c6fb0aab853fbcea",
-  "69b38cb0331036be",
-  "44904cf3d2523c91",
-  "c7251dfbbbfafe32",
-  "c3f087448c7a75b8",
-  "f79c3df6edcde403",
-  "e48d184558277a6b",
-  "2585203042f28912",
   "51d9454059fe1382",
   "6d39466bb8d7b99a",
   "c66f598951d6dd44",
@@ -15183,6 +15179,18 @@
   "461d230187cfb76b",
   "40fba5202ce5400b",
   "f113ac5aa2e09a36",
-  "f4e26b643f64fd48"
+  "f4e26b643f64fd48",
+  "6ec80d5004344ae4",
+  "43b315cafc4d7271",
+  "6a59dd529930a328",
+  "363fbc084c2b500c",
+  "80d7f6f8b87573c4",
+  "d26aab9a1a97106d",
+  "04a3a035f76d2159",
+  "ab1a3c3712ea901b",
+  "15f97ac0501c876e",
+  "ae826e1fb94e801e",
+  "74e67f8fee98de5c",
+  "6f8d91055ec78236"
  ]
 }
