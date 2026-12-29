@@ -174,33 +174,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "1ac3c04261d430fc",
-   "impact": 4,
-   "line": "US President Trump announced a 100% tariff on anthracite coal imports to boost domestic coal mines.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNjRsUTZkNklLUWQyVFdQNzU4ODY3TGJaNzBRdF9SdGN4SURtRzU3NWdrbFhBS3lBaTRCTGVnVG9VU01RODlydmY3dVRfaUgzLThHcHFnWjJObUNjbUg1MHkyOXd2dmtnMDRQekZxY1FlYmppbWxBTXJYZjFDY083NHFFeFpGRmxsendDRlQ4bGUxc3NPWHRUamtoYnNPNWJpRUZpdjRqWHA0MktWSWx6VE0xajYyaVI4alpzb0dXX0FhS3c4ZzdNUlJn0gHOAUFVX3lxTE40bGNwV3Zuc1E1UDB3OExfMnZtdnFJYjNBSG5FMWRoMURIeFJJMlluWGsyaTJRQjJ4NXBwVlR4d21BbG5GMnVpVmNhNEtQNWgwYzBPakQ1aDdQS0hSLWdfVXB5cU1PWHNqU1dKWnFaS21zcVViZnZSYzhIMHZILVJiQnJGTC1XUmo1NDJqZXVFZkRGOXdONnhIeHREQVBvTmNGXzZBQ3A5c2hCZWI1QzNwMHJvQ1AtNFNZaXpQc00tb2JpSllQdEFuRUdmRzZB?oc=5",
-   "norm": "will make our coal mines boom trump says 100 tariff imposed on anthracite coal imports",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US tariffs on coal imports shift focus to local mining, impacting global energy trade flows.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Tribune",
-    "The Times of India"
-   ],
-   "title": "Will make our coal mines BOOM: Trump says 100% tariff imposed on anthracite coal imports - The Tribune",
-   "topic": "US coal tariffs",
-   "ts": "2026-12-25T00:47:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "32065c64659838e8",
    "impact": 5,
@@ -8935,7 +8908,8 @@
     "Investment Guru India",
     "Business Recorder",
     "Investify",
-    "cfo.economictimes.indiatimes.com"
+    "cfo.economictimes.indiatimes.com",
+    "TradingView"
    ],
    "title": "INDIA RUPEE-Rupee may deepen slide with year-end dollar bids, oil prices in focus - www.marketscreener.com",
    "topic": "Rupee value slide",
@@ -10196,10 +10170,41 @@
    "ts": "2026-12-29T05:21:38+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "680abbc838d312c1",
+   "impact": 3,
+   "line": "Financial speculators increased their bullish bets on Brent crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXBMczJGTUpNNmxHZkxTTGFQZHpyQ3J3RUJWVi13amZBZ3lrSnJ1Y1VlMzZmZDFDQ3dheWozUzlfQTZfeVNmeXZaLTVtUGZSRk9uS3BZTFVPVVhpdTBRSDM0QVVDVlY4YkFOaTBaQVVsdnFUNlNIOG90OHRDT0laYTdiTW4ydUk?oc=5",
+   "norm": "speculators hike net long positions in brent",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher speculative interest in Brent crude reflects expectations of stronger oil pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "www.engine.online"
+   ],
+   "title": "Speculators hike net-long positions in Brent - www.engine.online",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T07:47:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: RBI and rates": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T05:31:24.072637+00:00",
@@ -11247,21 +11252,6 @@
   }
  ],
  "seen": [
-  "53b62b87f1b6078e",
-  "7d5603f478441fed",
-  "d6757bd5d3ffac08",
-  "ec02be49208a81a4",
-  "b3b508ed1dce9f72",
-  "538e05fd7188e158",
-  "fc749f1ca2e531b8",
-  "c6091a6508c8cbba",
-  "76e35a8a62445471",
-  "852f7329519697b1",
-  "ae45f3b6ac3dbcaa",
-  "e3f92271facec1d0",
-  "adf0d29062d1dde4",
-  "41ec65843d556b96",
-  "7fb34731d779997b",
   "310c855b75cd4e56",
   "b3c9fb13c7b6b832",
   "858dd485b7de8c69",
@@ -15246,6 +15236,21 @@
   "cd02c4c1283dda73",
   "f91e14c3e0301d38",
   "28fbcf2a11710d0c",
-  "7586210af4ddb2bb"
+  "7586210af4ddb2bb",
+  "f94991e61c1b4fd3",
+  "0b131d36490cf2aa",
+  "8037866a351458de",
+  "f1329b12d8e42935",
+  "e506512393ccff55",
+  "c12e4dba27a7b31c",
+  "aa2bbb5d06a989c3",
+  "18311042c17452a4",
+  "4840ea9512876827",
+  "777e91e0c5da0e79",
+  "edbe7b3c28ebfd60",
+  "8aa3edd3fc14410b",
+  "1f26ded2cbb7d8ea",
+  "4e6c8b629ef303cd",
+  "680abbc838d312c1"
  ]
 }
