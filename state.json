@@ -229,66 +229,29 @@
    "ts": "2026-12-29T01:45:54.496270+00:00",
    "verdict": "mixed",
    "why": "Oil prices crossing 91 dollars a barrel matter because India imports a large share of its energy needs. Higher global oil prices often increase costs for the country and can impact market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUTlBNGNVUzVtbEx4dXR4U2pFa0lmZGtzTVI4OFl1Z2dqd3pxRkJZSHBULVJzTThWUE5vRmhTVWJJMzY4NWY4NlVmZlpGeWRVUnp4b0VLZVhvTXZLTmprQ3kxNUFETXJEVkRTRlY2bjdIZzl1YlRpVEQ2TnlOZGdPd1lFeURfdDZwRHEtd2pyUkVnRU9Ea1FMRTJXWDYzLUIxamRSUmtNajFnZU1tSy1QQTBn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TOP1markets)",
+   "title": "A news report questions if US actions against Cuba will affect gold and crude oil prices.",
+   "ts": "2026-12-29T02:15:56.871848+00:00",
+   "verdict": "mixed",
+   "why": "Markets worry about geopolitical conflicts because they can disrupt global trade, spike oil prices, and cause sudden swings in safe-haven assets like gold."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclZhdDM1dS1NS2dhQzJTcnJsT00zOGI4dDVTbE0wQ3htZnVTREZNOUFXejUxallBVmlGVjJ6Z3REdmVhVHZDVlhDdVRmRTl0c051akVPWml4WXdkckJMczc0MHFTM19wc3hFZkRoVDhBZWRfR1MxZkdmc05IQmpSdWFEQ2FET3FDS29QRUNFSWdmUjBPZW5ndmpsWEgzRmFVeWFFV0R0VkVZaHM1a1ptVU5JQ3pNQWFPWUVReDlvaw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "Brent crude oil futures rose by nearly one percent to reach $91.04 per barrel.",
+   "ts": "2026-12-29T02:15:56.871848+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and stoke inflation pressures across the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "02f9c9b2f62d2892",
-   "impact": 5,
-   "line": "Global crude oil prices dropped as Brent fell below $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTNmZzcwUDN1LW5iWFNVampObm9pVGZROGRHLWZUZEs2OE1Bb0lCVDZFeG5EWUdQZXpEelhhd0tVaW8wOGZ2eWVROUF5cnR3MHZ0T3RqMXJpaFFaRktzU3Z2ZU1wSTFQdlZMajlzaTZBRnBmazduUkt5ZWF4OGdHNE10QkgxT1B0WncxV0F5S29sUE5PcWVWRXFPTGI4akJyZXVLcmVvX2I?oc=5",
-   "norm": "west of suez brent falls below 90 b lsgo cracks hit fresh lows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent falls below $90/b, LSGO cracks hit fresh lows - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T13:18:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0ac452f91d7d202e",
-   "impact": 6,
-   "line": "The Indian stock market index Nifty 50 faced downward pressure due to RBI tightening and crude oil concerns.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlpiNlVfR3ktTlZtUk54dFowdllOb25uanJhNE56RXM5ZVMyRUJ1dkVhdzBOakp4OGd6cHZhaDBGX2pRQlA1WmRSSXJjRVlYME8wZWV4Qm14Znp6VVdCYVpBaEVNSW1PSF92UkY1S3RnaW40alZJSFpUR1hNUmQ4TmpyVmtGQnNsbGdGY0lybERjRHJiWWgtMjRaRkV3blFISmh1SGlxc1VaZlk4NVgyZ2ZWdE5xaEloRGY2MU92Uml6aHpSVUh6STVzR2FfTmtjanB1NHQxNks?oc=5",
-   "norm": "nifty 50 under pressure as rbi tightening and crude oil concerns weigh on market sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil concerns weigh on the sector.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "RBI tightening measures affect banking sentiment.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kalkine India"
-   ],
-   "title": "Nifty 50 Under Pressure as RBI Tightening and Crude Oil Concerns Weigh on Market Sentiment - Kalkine India",
-   "topic": "Nifty market pressure",
-   "ts": "2026-12-24T12:32:23+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -5849,7 +5812,8 @@
     "Brussels Signal",
     "BeritaJejaring.co.id",
     "Yahoo Finance",
-    "AOL.co.uk"
+    "AOL.co.uk",
+    "헤럴드경제"
    ],
    "title": "Trump calls Federal Reserve ‘biggest and most dangerous enemy’ - Crypto Briefing",
    "topic": "US Federal Reserve",
@@ -10253,6 +10217,58 @@
    "ts": "2026-12-29T01:34:37+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "1e581f435997315c",
+   "impact": 5,
+   "line": "A news report questions if US actions against Cuba will affect gold and crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUTlBNGNVUzVtbEx4dXR4U2pFa0lmZGtzTVI4OFl1Z2dqd3pxRkJZSHBULVJzTThWUE5vRmhTVWJJMzY4NWY4NlVmZlpGeWRVUnp4b0VLZVhvTXZLTmprQ3kxNUFETXJEVkRTRlY2bjdIZzl1YlRpVEQ2TnlOZGdPd1lFeURfdDZwRHEtd2pyUkVnRU9Ea1FMRTJXWDYzLUIxamRSUmtNajFnZU1tSy1QQTBn?oc=5",
+   "norm": "will the us raid on cuba and its threat of devastating strikes affect gold and crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions can cause volatility in crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TOP1markets"
+   ],
+   "title": "Will the US raid on Cuba and its threat of devastating strikes affect gold and crude oil prices? - TOP1markets",
+   "topic": "US Cuba conflict",
+   "ts": "2026-12-29T00:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6682b85e0078682a",
+   "impact": 5,
+   "line": "Brent crude oil futures rose by nearly one percent to reach $91.04 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclZhdDM1dS1NS2dhQzJTcnJsT00zOGI4dDVTbE0wQ3htZnVTREZNOUFXejUxallBVmlGVjJ6Z3REdmVhVHZDVlhDdVRmRTl0c051akVPWml4WXdkckJMczc0MHFTM19wc3hFZkRoVDhBZWRfR1MxZkdmc05IQmpSdWFEQ2FET3FDS29QRUNFSWdmUjBPZW5ndmpsWEgzRmFVeWFFV0R0VkVZaHM1a1ptVU5JQ3pNQWFPWUVReDlvaw?oc=5",
+   "norm": "brent crude futures rise nearly 1 to 91 04 bbl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "BRENT CRUDE FUTURES RISE NEARLY 1% TO $91.04/BBL - TradingView",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-29T01:09:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10299,6 +10315,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "f9437c373aca782a": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11304,20 +11321,6 @@
   }
  ],
  "seen": [
-  "3d2eff81c0ed78dd",
-  "5f5b7f05022b002f",
-  "21f2c0dfb82513fb",
-  "d1de86cc12d94493",
-  "9a8be4022c1b231f",
-  "47ee50427de06907",
-  "bbaa3dc8a729a2e1",
-  "94031a7223889a50",
-  "3ec4c41344aaf6af",
-  "cc35a8735cf1c340",
-  "79079667deb6619c",
-  "4a8b7d90b3fd5a7f",
-  "b3f7fc9bcad1d687",
-  "c7558dab90853a81",
   "7a7c29c479db11c0",
   "27b980f2a54d116b",
   "a653bb6e4160c72a",
@@ -15303,6 +15306,20 @@
   "74059a408ecaf6fb",
   "5f2bd4c815b73729",
   "2d64a605734fb794",
-  "3199cb33e6fc71fc"
+  "3199cb33e6fc71fc",
+  "59816649529f6d7f",
+  "e529a93a44ce2306",
+  "087ee1e815eb38bd",
+  "203e414320fd91a3",
+  "7f1007ae25475336",
+  "5672d7e08aaacd7d",
+  "8122347d9410a0bc",
+  "8e08c9d246c43c14",
+  "fd5c8edd15373f95",
+  "94283c4e36932300",
+  "2f41f9467a1eface",
+  "1e581f435997315c",
+  "6682b85e0078682a",
+  "e336108e37331630"
  ]
 }
