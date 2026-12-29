@@ -44,58 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "94765569b4f21fe6",
-   "impact": 5,
-   "line": "US inflation remaining high has restarted discussions about the US central bank possibly raising interest rates further.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
-   "norm": "sticky us inflation reignites debate over further federal reserve rate increases",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US economic shifts and interest rates directly impact earnings and sentiment for Indian technology companies relying on American clients.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-24T14:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "63d325ebb5588f0e",
-   "impact": 5,
-   "line": "The Reserve Bank of India stated that the Indian economy remains resilient despite ongoing inflation and global funding risks.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0pTZ0VPQndKN01FVHlEQ19JeEdUSUtBRnp3TDJTLTJpaWFETl9rOHR4c0pHYXNhc0t6NWtZeDJ0dFpUVmNyUUxDd3VFSmxKb2I3R3M0SzM5UzBiN2xYOVlSSklPMEZfNGNmTkJCRnAwdEFUZ1ZEZ0FkWVE5c04xRVJ3MnVRaUFfel9URm9ENjJ3Z0FVYS1hTGZvYTVySS1VQ3lfX2tic0Rzemp0aXNhag?oc=5",
-   "norm": "rbi bulletin flags persistent inflation and global liquidity risks says indian economy remains resilient",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Inflation and liquidity trends directly influence bank lending rates and credit growth.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Indian Masterminds"
-   ],
-   "title": "RBI Bulletin Flags Persistent Inflation and Global Liquidity Risks; Says Indian Economy Remains Resilient - Indian Masterminds",
-   "topic": "RBI economy update",
-   "ts": "2026-12-24T14:35:47+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "75348d42506704a0",
    "impact": 6,
@@ -10004,7 +9952,8 @@
    "sentiment": -2,
    "sources": [
     "www.marketscreener.com",
-    "marketscreener.com"
+    "marketscreener.com",
+    "Reuters"
    ],
    "title": "INDIA RUPEE-Rupee may deepen slide with year-end dollar bids, oil prices in focus - www.marketscreener.com",
    "topic": "Rupee value slide",
@@ -10063,6 +10012,52 @@
    "ts": "2026-12-29T02:48:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "90037212f0b49225",
+   "impact": 3,
+   "line": "Indian stock markets are set for a cautious opening as traders watch Asian market gains and the December contract expiry.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSlM3RXZoNXNKMjF1UVRBdUxYLWY3UHhheTBWbXE1eGJPcmlIU0JxclA3NUQxMVp4TUU0NmhuZUhSd3VXYnpjcnVRczAwbERCZ29Pd2sxdnV2OXZsZDNaWWNTN0tOTU5vTjEySUU5TmhQcHNoc1VUTUR3UC1OZ2s4NnB1Ty1NdUttUG1Ec3FaUWdqd0R2WU9ORjVNaV83Mkw4Y2lwYU9zV3l6Sl9QdjdCZGYtdTlBTGxCMVFOSnF1c25rNmx3T1RXTHBDejRfWnhGaUlLaWw3Y0dKSi1BcW12d1E3NzhWZ2FuYnh4RC1FMmo5NVY0U0NKY1R0eHhpdw?oc=5",
+   "norm": "gift nifty flat signals cautious start for sensex nifty asian markets rally december f o expiry in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty flat, signals cautious start for Sensex, Nifty; Asian markets rally, December F&O expiry in focus - Moneycontrol.com",
+   "topic": "market start and expiry",
+   "ts": "2026-12-29T02:53:22+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "2e92cde0632766b5",
+   "impact": 3,
+   "line": "Gold prices dipped as investors waited for United States inflation data to guess future interest rate moves.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56d0pGN095ZzNkU2NJb0Fqb1dfdElxTTJpRUoxcy1rdHNwbHpoa1RlYUp3TEJybF9RUGpEeTBfXzltZVh0SDQ3aVdJa3ZSMWtnM2V4ZFU0bElXcjJaWXVtWHRfdw?oc=5",
+   "norm": "gold slips as investors eye us inflation data for fed cues",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global gold prices slipped.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "وكالة الأنباء العمانية (العمانية)"
+   ],
+   "title": "Gold Slips as Investors Eye US Inflation Data for Fed Cues - وكالة الأنباء العمانية (العمانية)",
+   "topic": "Gold price movement",
+   "ts": "2026-12-28T22:21:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10087,6 +10082,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "5f04ebd3059b3e99": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -11114,14 +11110,6 @@
   }
  ],
  "seen": [
-  "1c5fc9f0014e672b",
-  "aecb836a41ce13c5",
-  "f8d57ddcd7ea7c3a",
-  "d6834db9b5c4c6da",
-  "40fe55bfae48a3e4",
-  "01089ae3a916aad5",
-  "1fa99fd5694c334d",
-  "e7aea0b90929fb16",
   "6fbbe7f4cbda2766",
   "5ed1484517c24a3d",
   "3f68a34ee93375f3",
@@ -15113,6 +15101,14 @@
   "a06de353b68e7fd9",
   "91c624f26cf1ea8e",
   "f9437c373aca782a",
-  "a3f2960aa20221ac"
+  "a3f2960aa20221ac",
+  "1297242a79c86a7c",
+  "0c2f148a39f71555",
+  "f8c40e3f80be02cc",
+  "397480330a3dfff3",
+  "f802c108660296c9",
+  "ba83dd5a9de3135a",
+  "90037212f0b49225",
+  "2e92cde0632766b5"
  ]
 }
