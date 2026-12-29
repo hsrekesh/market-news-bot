@@ -149,35 +149,19 @@
    "ts": "2026-12-29T14:15:56.866834+00:00",
    "verdict": "negative",
    "why": "Markets care because any change in oil delivery or routes during a closure can impact global crude supplies and prices. Higher crude prices directly affect India's import costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZNy1VX1B4ZnM0OWg4cDhpV0ZuMDRGdkRYc1ZZcFZPN0tBSERzVTMzcTZhcXBZQWd0UkVXOC1iTWdSQ0lWT0lPOHpxVE5sV2lSTGk1ckd5LU55Wl93MmlKb2FqWXZiaGM3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Transport Topics)",
+   "title": "Energy Aspects warns that crude oil prices may see ups and downs in 2027.",
+   "ts": "2026-12-29T14:45:58.321931+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil price stability because sudden swings can disrupt inflation rates, company profits, and import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "231445692be4b521",
-   "impact": 5,
-   "line": "Crude oil prices face a weaker outlook for the year 2027 as global supply is expected to be higher than demand.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5",
-   "norm": "crude oil faces a bearish 2027 as supply outpaces demand",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices typically reduce revenues for oil producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T17:31:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10198,6 +10182,32 @@
    "ts": "2026-12-29T11:34:44+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c91bfa96ced75be3",
+   "impact": 5,
+   "line": "Energy Aspects warns that crude oil prices may see ups and downs in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZNy1VX1B4ZnM0OWg4cDhpV0ZuMDRGdkRYc1ZZcFZPN0tBSERzVTMzcTZhcXBZQWd0UkVXOC1iTWdSQ0lWT0lPOHpxVE5sV2lSTGk1ckd5LU55Wl93MmlKb2FqWXZiaGM3?oc=5",
+   "norm": "energy aspects warns of crude oil volatility in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Unpredictable oil prices create uncertainty for energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Transport Topics"
+   ],
+   "title": "Energy Aspects warns of crude oil volatility in 2027 - Transport Topics",
+   "topic": "Crude oil volatility",
+   "ts": "2026-12-29T14:19:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10205,7 +10215,7 @@
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T11:46:06.005023+00:00",
- "last_risk_check": "2026-12-29T13:45:52.005981+00:00",
+ "last_risk_check": "2026-12-29T14:45:58.321931+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10214,7 +10224,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
-  "2b3c19e4eb6bc2b0": 1,
+  "2b3c19e4eb6bc2b0": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10250,10 +10260,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-15T15:45:44.165984+00:00"
-  },
   {
    "score": 43,
    "ts": "2026-12-15T16:45:51.539972+00:00"
@@ -11249,26 +11255,13 @@
   {
    "score": 56,
    "ts": "2026-12-29T13:45:52.005981+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-29T14:45:58.321931+00:00"
   }
  ],
  "seen": [
-  "aaa94f72c7c2c677",
-  "1cfe34c30d8f2a2a",
-  "91d13993d9b5c5b8",
-  "9bd5ec80cc415399",
-  "cbf81817ff6edf8e",
-  "7373c557a6fec2c9",
-  "c5628815c49796c4",
-  "682a3237df979cb5",
-  "f800d846ca0d437e",
-  "06825289556bdb3f",
-  "5e338573738792d4",
-  "b1959b0a67c8f7fd",
-  "ce91ddea18dc2e32",
-  "7fb84080da093cfc",
-  "2a49593dc97428d4",
-  "d0fd49654cbb275b",
-  "6c1af0374c830f25",
   "5ff614c35579db91",
   "f7ad7a15fc5a9ff0",
   "7a372c92c1f9d67f",
@@ -15251,6 +15244,23 @@
   "712780ea9bc46771",
   "3ee938024dd58274",
   "2a75d215f31c0ea7",
-  "6fa797a979974da7"
+  "6fa797a979974da7",
+  "c9d360eef202b099",
+  "7a33d15e94ac4839",
+  "62211f6b98d2db70",
+  "ea3799fe8d759bac",
+  "b2614c3c52d6b6e0",
+  "90feaadfa5453169",
+  "b6b4125258f99ac3",
+  "49d5ef745b9b6ad1",
+  "b57c2904eb81b650",
+  "40826b5b23f37cb9",
+  "cc243d6a6430f9d6",
+  "10d82deeabda4242",
+  "f75476898e0722ba",
+  "b33ec6acc032acd5",
+  "1b0b817ca717f7ee",
+  "c52c86ba76a2a6d3",
+  "c91bfa96ced75be3"
  ]
 }
