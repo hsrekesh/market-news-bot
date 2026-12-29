@@ -19,63 +19,29 @@
    "ts": "2026-12-29T02:45:56.902943+00:00",
    "verdict": "positive",
    "why": "Markets care because lower export taxes can increase sales and profits for Indian companies selling goods to the US, boosting economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2k5aFVfcWZoX21WLU9YUkowa2NTdDI0QVFaRDROamYtWDduVHBNTGFzb0xnR1FtclNqODJNYnQ1bF9jSVFOU08zOEMtSWZXb2NEVWlhd1hfS1B4NEhxR25GdlpYampHbDQzTUxtd3BPNmViQS0tS0g0UFpqVnJuR2hBM1VDUjJWcXYtTGQ1NVVZeWoyNHk4SXJibw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BusinessToday Malaysia)",
+   "title": "Tensions in Hormuz keep oil prices high near US$90 a barrel.",
+   "ts": "2026-12-29T02:53:57.992676+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import costs for India, which can lead to higher inflation and pressure on the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUdIB6AFBVV95cUxQa1dLUDJMN0xWRU5wcUwyQnJ5Z0haUmJQRjVHZ1ZKR3JXUlFLVDFJYnFpX0hwSGRvRGhhUHRQRHRTdk5fX01rZi1jclNWZVhqUTFWYVhKbC0tdV8tZ1pEOS11dDdKc0djYmZ1dTlVdk14SERhdGJOX1p0WWwzMVpTZG13dEdFUVhKaVlkUllPUXE0TzMxSjloSG9aRFhVaDZrTDZrY2RiTGVQTk9LLVM5TjJkN2pSb0FYNEt0VjdBWFJ6cWxrdGlfQW9WR21TcjZtTE5EMTF2UHhpUVVHbm95ZWlWRDFSRllH?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Stock market traders watch key levels for the Nifty 50 and Bank Nifty indices on the futures and options expiry day.",
+   "ts": "2026-12-29T02:53:57.992676+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about these specific levels because they signal short-term direction and trader confidence on derivative expiry days."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "b3b508ed1dce9f72",
-   "impact": 5,
-   "line": "US inflation remains high, causing financial markets to rethink future interest rate paths for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1ZKdVZxNUJuWjZMWkU3d0hMVEFEc1JhZnBac1FBZmVkN05lVFF6OEU3Tm4zSHBpV2pSdUktTmFSUURsSUZOU0Jab09NcTJ5bUVYY3cyTjFoSEppd3RQYlVna0szcG9aeHZXMmpON0dQT1RXT0haNV9QT19yUkROa0ZmLUNpYkxjOXpoVlktM0tNeU4wUnJJNE9hdGlLNXROU29EY0pCbkZvQ1BTLVBOcE9aTWJnUQ?oc=5",
-   "norm": "us inflation stays hot as markets reprice the federal reserve s 2027 rate path",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US rates can impact tech spending and sentiment.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "US Inflation Stays Hot as Markets Reprice the Federal Reserve’s 2027 Rate Path - kalkine.ca",
-   "topic": "US inflation rates",
-   "ts": "2026-12-24T14:14:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "538e05fd7188e158",
-   "impact": 5,
-   "line": "Foreign investments into India rose to $9.6 billion between April and October, with a sharp rebound in November.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMk1qUzVhXzJzSFMwM19wUDgwU2Z6ZUd0YnhCS3dJQ0JPSmlraHdBaXdTaVVRazRDOWpTelRYWkx0Vlpoem5DU0VVeHVqcFZ1RGdDUk5LTGs2UWFrYW1kd2trT2dZWGt0bFF5MTY2dDFLVlAtVVZ5VjduY1ZGUnV1VFV5RWctNTMzOVl2QVA2WFRuV282VWxQTmZXblpISHdrejZDR1lKRF9hNm51YnNETjdBVXVJUnpGek8yS21zUVFpRVdFdXZzY3h5dGZrbTd3bHhnUGZDQmFqU2FfMDJhazVRbzNxZHp4Nng40gHwAUFVX3lxTE02aVgtajM5VmZ2aXMzY3RxTy1hS3YwRkt0ZlB0RmtoQzI5TFFwZHF3YkJBVXVnYVBMaUZ3WVR6ZHFBbkdHa0FNQVllZzExWVhFYmQ5WFItUktDZkg3WS0xZHlSbnRFSlM3dFJQZ1k2ak02eFQxeEFrdTg1TzhFcjNVZXNRMkFZa1lJUUpia3piRnlNaldDVlBuLXZjUU95NERYQU4wQWpYdmo2emxwZW9zM0dLcEZidE5PN25HVEtRWEVkTE9sRGVrRF9PZF9JalNLYW5palRod3RxbTg4SGdLLTdVckZpUWVFUnFBUUpZcg?oc=5",
-   "norm": "net fdi inflows rise to 9 6 billion in april october fpi inflows rebound sharply in november",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher foreign investment inflows provide capital support for businesses and infrastructure.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Moneycontrol.com",
-    "TradingView",
-    "LinkedIn"
-   ],
-   "title": "Net FDI inflows rise to $9.6 billion in April-October; FPI inflows rebound sharply in November - Moneycontrol.com",
-   "topic": "Foreign Investment Inflows",
-   "ts": "2026-12-24T14:16:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10037,13 +10003,66 @@
    ],
    "sentiment": -2,
    "sources": [
-    "www.marketscreener.com"
+    "www.marketscreener.com",
+    "marketscreener.com"
    ],
    "title": "INDIA RUPEE-Rupee may deepen slide with year-end dollar bids, oil prices in focus - www.marketscreener.com",
    "topic": "Rupee value slide",
    "ts": "2026-12-29T02:38:14+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a06de353b68e7fd9",
+   "impact": 6,
+   "line": "Tensions in Hormuz keep oil prices high near US$90 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2k5aFVfcWZoX21WLU9YUkowa2NTdDI0QVFaRDROamYtWDduVHBNTGFzb0xnR1FtclNqODJNYnQ1bF9jSVFOU08zOEMtSWZXb2NEVWlhd1hfS1B4NEhxR25GdlpYampHbDQzTUxtd3BPNmViQS0tS0g0UFpqVnJuR2hBM1VDUjJWcXYtTGQ1NVVZeWoyNHk4SXJibw?oc=5",
+   "norm": "hormuz tensions keep oil prices near us 90 a barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BusinessToday Malaysia"
+   ],
+   "title": "Hormuz Tensions Keep Oil Prices Near US$90 A Barrel - BusinessToday Malaysia",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T02:13:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "91c624f26cf1ea8e",
+   "impact": 5,
+   "line": "Stock market traders watch key levels for the Nifty 50 and Bank Nifty indices on the futures and options expiry day.",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlVlVW5ybWFoQldZOGdtaDAwWkFCY2JISUdQbzRtQ0tHRmg0RXpyV3p0V2NuQ0o1eHhEV1RJWUFKSUhfUWJlWFY1cVBubER4emtmYzE3QzE5UnMzOTF2NG9ZdTNoUzlDSFVIcHpmbUdUOWxDbXNqaVFwZktEYl9nODJxNzdnV2FGZUpJd056cXVYUW1NdXQyRVpIMHlhUWFyZ2xxRVROdVZzWUM0YVNjSWtucjZQZkx4SW1CU2psWWZ0UVd6Yl9aWERZSGx3QV9qaUNjcFlleC1QVnFSMzREU3JiUdIB6AFBVV95cUxQa1dLUDJMN0xWRU5wcUwyQnJ5Z0haUmJQRjVHZ1ZKR3JXUlFLVDFJYnFpX0hwSGRvRGhhUHRQRHRTdk5fX01rZi1jclNWZVhqUTFWYVhKbC0tdV8tZ1pEOS11dDdKc0djYmZ1dTlVdk14SERhdGJOX1p0WWwzMVpTZG13dEdFUVhKaVlkUllPUXE0TzMxSjloSG9aRFhVaDZrTDZrY2RiTGVQTk9LLVM5TjJkN2pSb0FYNEt0VjdBWFJ6cWxrdGlfQW9WR21TcjZtTE5EMTF2UHhpUVVHbm95ZWlWRDFSRllH?oc=5",
+   "norm": "trading plan will nifty 50 reclaim 25 400 bank nifty defend 63 200 on f o expiry day",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Bank Nifty is being watched to defend key support levels on expiry day.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Trading Plan: Will Nifty 50 reclaim 25,400, Bank Nifty defend 63,200 on F&O expiry day? - Moneycontrol.com",
+   "topic": "Market Expiry Trading",
+   "ts": "2026-12-29T02:48:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10090,7 +10109,6 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "f9437c373aca782a": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11096,18 +11114,6 @@
   }
  ],
  "seen": [
-  "6248ad100e4148bf",
-  "cf42ee43229036fb",
-  "72cc1a7d2ef151b2",
-  "004aed7b111b25ea",
-  "cfa12a528670c6bf",
-  "234d76085e44ff08",
-  "c0dc194aef211e39",
-  "0f3cb2e7a6850dcd",
-  "a9c3fb6ae222773e",
-  "2bfe0db13c957207",
-  "55c07afba79a5ba6",
-  "43de2997a0269ca1",
   "1c5fc9f0014e672b",
   "aecb836a41ce13c5",
   "f8d57ddcd7ea7c3a",
@@ -15095,6 +15101,18 @@
   "23191bbbc462c5d7",
   "520f80295c5a437e",
   "2cbb4f4c25d27539",
-  "d05956c5d184aee0"
+  "d05956c5d184aee0",
+  "dbcbd69fa567d29d",
+  "61cf24a89d3f989a",
+  "16fef6126210e202",
+  "e76ad383a9177186",
+  "7a173578c8ff4b13",
+  "c3aaa32c76a97a15",
+  "105796547eb08e41",
+  "ec7bbcf4ad8effdc",
+  "a06de353b68e7fd9",
+  "91c624f26cf1ea8e",
+  "f9437c373aca782a",
+  "a3f2960aa20221ac"
  ]
 }
