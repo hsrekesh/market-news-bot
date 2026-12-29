@@ -1,60 +1,27 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a4c68d0a19e7618e",
-   "impact": 3,
-   "line": "China announced it will maintain a moderately loose monetary policy.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQak5xbEYwSzliaUdPd21tZkJvcmJxMjdKRTJTRHVzVmhYa05WSzRsLV82M1hHR0FWQkY4MXNCWWlYLVBlQV9sa21OdFNVZUw3V1ljaWJ6eThjZEJxNTRqUUlObHR3ZHlnOXctVXgzQTRkbXZIX0NuUTVaMEg0ZDBWeUFB?oc=5",
-   "norm": "china to maintain moderately loose monetary policy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "An easier monetary policy in China can sometimes boost industrial demand for metals.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "China Daily Global Edition",
-    "cwibc.co.id",
-    "巴士的報"
-   ],
-   "title": "China to maintain moderately loose monetary policy - China Daily Global Edition",
-   "topic": "China monetary policy",
-   "ts": "2026-12-25T11:16:30+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0e950fc107273d5c",
    "impact": 5,
-   "line": "The Reserve Bank of India released its weekly statistical supplement detailing money supply, bank credit, and foreign exchange reserves.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-   "norm": "reserve bank of india bulletin weekly statistical supplement extract",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Steady credit growth and deposit figures indicate ongoing banking activity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-   "topic": "RBI weekly data",
-   "ts": "2026-12-25T11:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHJ6YUJrRVpQU1VNN0N0bFhQaFVEX3pRbmJtTlViSlNLM2ZlenQ2TjZsYWZ3azdmTlBVMm9valhwVzVpd2xDeXE3a1RXempncGFSRXYyR1R3VjV0bzQ5LTA2dlkwSTdmVDdXcDJzelF6c0ZGcDJkSWx2amJoNjFBaXdvN3JIN0lhbFFVME10aDBHaUNJTE9PZHYtNWpKTTlWbVpXMGNUVmVZSTE1T2JzWXlZazVQTl9VdlZwa3A3bGU2MEdvZkJwVG930gHPAUFVX3lxTE84Xy00SGxVYWxnLXJCVjVDX1RYMkpGMXpOeXpiR2M5bmVWSU52dHhiZm04ZFF0cVhGeFZFTmYtb2FybWtTNHZQcG5wUG94a2pZNldGUDA4dmxoQXNMdGNneXBISlk2NGVpNXEtbEIxTFpLUjlkMmN3XzBUWW1HWlVqcVdLTTlZSGEzOGdEaGVyWDlZRU9jMGZqUU1DazhhNTlXOE5CYlZPNjRibEY5a3VYdFd5Y2p2SV92UFhIcERpaUxWa0hVeER4bTBjRnJnUQ?oc=5",
+   "sec": "Banks, Energy",
+   "src": "UNCONFIRMED - single source (bfsi.economictimes.indiatimes.com)",
+   "title": "Indian share prices fell due to losses in bank stocks and high oil prices.",
+   "ts": "2026-12-29T12:01:26.391819+00:00",
+   "verdict": "negative",
+   "why": "Markets care because banks are a major part of the stock market and oil prices affect the country's import costs."
   },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQVlpd1BLbDdNZC1CUmRhVUpRMWpuNC1Dakp1bHBRQnBwRXF4eGtKNGFBZEltUTM4T04zY2Q5WnZhT0g3cFNIMHNZYlZJbDUzYlFkMTR1aHM1RzFXQWJrS1NDcDR4UjZKSnVvWXhaZGM4OGlDN2Zzbw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (jeevanutsahnews.in)",
+   "title": "Oil prices surged due to the Hormuz crisis, shaking Indian markets.",
+   "ts": "2026-12-29T12:01:26.391819+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, and higher crude prices increase overall costs for the economy."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -7980,7 +7947,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Latest news from Azerbaijan"
+    "Latest news from Azerbaijan",
+    "EnergyNow.com"
    ],
    "title": "Oil prices rise as Strait of Hormuz attacks fuel supply concerns - Latest news from Azerbaijan",
    "topic": "Crude oil supply",
@@ -10037,6 +10005,63 @@
    "ts": "2026-12-29T11:27:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2547f3dbdc761252",
+   "impact": 5,
+   "line": "Indian share prices fell due to losses in bank stocks and high oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHJ6YUJrRVpQU1VNN0N0bFhQaFVEX3pRbmJtTlViSlNLM2ZlenQ2TjZsYWZ3azdmTlBVMm9valhwVzVpd2xDeXE3a1RXempncGFSRXYyR1R3VjV0bzQ5LTA2dlkwSTdmVDdXcDJzelF6c0ZGcDJkSWx2amJoNjFBaXdvN3JIN0lhbFFVME10aDBHaUNJTE9PZHYtNWpKTTlWbVpXMGNUVmVZSTE1T2JzWXlZazVQTl9VdlZwa3A3bGU2MEdvZkJwVG930gHPAUFVX3lxTE84Xy00SGxVYWxnLXJCVjVDX1RYMkpGMXpOeXpiR2M5bmVWSU52dHhiZm04ZFF0cVhGeFZFTmYtb2FybWtTNHZQcG5wUG94a2pZNldGUDA4dmxoQXNMdGNneXBISlk2NGVpNXEtbEIxTFpLUjlkMmN3XzBUWW1HWlVqcVdLTTlZSGEzOGdEaGVyWDlZRU9jMGZqUU1DazhhNTlXOE5CYlZPNjRibEY5a3VYdFd5Y2p2SV92UFhIcERpaUxWa0hVeER4bTBjRnJnUQ?oc=5",
+   "norm": "banks lead losses in indian shares elevated oil prices dent sentiment",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Led the losses in Indian shares",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Elevated oil prices dent sentiment",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "bfsi.economictimes.indiatimes.com"
+   ],
+   "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment - bfsi.economictimes.indiatimes.com",
+   "topic": "Bank share losses",
+   "ts": "2026-12-29T10:37:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c46ed03b1f82b9de",
+   "impact": 7,
+   "line": "Oil prices surged due to the Hormuz crisis, shaking Indian markets.",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQVlpd1BLbDdNZC1CUmRhVUpRMWpuNC1Dakp1bHBRQnBwRXF4eGtKNGFBZEltUTM4T04zY2Q5WnZhT0g3cFNIMHNZYlZJbDUzYlFkMTR1aHM1RzFXQWJrS1NDcDR4UjZKSnVvWXhaZGM4OGlDN2Zzbw?oc=5",
+   "norm": "oil price surge amid hormuz crisis shakes indian markets jeevan utsah news",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues or valuations for energy firms.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "jeevanutsahnews.in"
+   ],
+   "title": "Oil Price Surge Amid Hormuz Crisis Shakes Indian Markets | Jeevan Utsah News - jeevanutsahnews.in",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T06:13:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10067,7 +10092,6 @@
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
-  "76a5e98c2ddf26ba": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
@@ -10081,6 +10105,7 @@
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ea63db1d44e6fde4": 1,
+  "ec9b15aed8e7cdbd": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11090,27 +11115,6 @@
   }
  ],
  "seen": [
-  "8283c72c004a45af",
-  "682bd86ee5095e87",
-  "dd480bf72a75fe09",
-  "5877cd3588ff9b75",
-  "acfe9a2ea98766a4",
-  "f88bac24e8da66da",
-  "29aa659f46227975",
-  "379e89f036d2474d",
-  "e240aa8dc7685fcf",
-  "fb333202f9f0d09e",
-  "a9ccfc7593db31da",
-  "3e572807390da83d",
-  "5a8b4ea979a78d6f",
-  "32b5b2a9d8c4c48f",
-  "1d176e2c89a5656a",
-  "e73402fa60d1edf4",
-  "19efe6f14a1c2df3",
-  "c2031a973ee56c7f",
-  "872e2a018a17d702",
-  "e42fb328ca52b8e7",
-  "c9801086ddf42ac7",
   "b930eee7ff9da9df",
   "8161ebd8150e1599",
   "d28a53c830d08026",
@@ -15089,6 +15093,27 @@
   "9d6c6beae7051cb3",
   "a9527c308ef97f07",
   "718043263cd40c9e",
-  "170fe13edbb5bec3"
+  "170fe13edbb5bec3",
+  "1b24c0193e6735f1",
+  "a9bcf2612156b7ce",
+  "049f25d9687211e9",
+  "531d4f6c27ff8105",
+  "6b2432c6875de68f",
+  "5fcaee2993e8f314",
+  "da47fed4baeb58e0",
+  "a525ed0941db85fd",
+  "431de138898df7ce",
+  "415ebe48c5436818",
+  "1d190ca9eb27700d",
+  "d22c0fbdb72cb215",
+  "54a023c74393b256",
+  "8e8700d07aedf610",
+  "0467820a4424bd57",
+  "00d1be76f02308c7",
+  "76a5e98c2ddf26ba",
+  "c417d81be8faa1b2",
+  "2547f3dbdc761252",
+  "c46ed03b1f82b9de",
+  "e021eadaff1711de"
  ]
 }
