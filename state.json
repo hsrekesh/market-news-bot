@@ -39,81 +39,29 @@
    "ts": "2026-12-29T09:31:13.645854+00:00",
    "verdict": "positive",
    "why": "Markets care because rising exports support the country's economic growth and bring in foreign money."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZVB5czMzV3NWdmxIV05QN00yaXpDbHFNUTUtT0p1a2tneU1saEl0SFl5cFQ3V09zZWlyQ3RhdklNUUVRSVhWaGQxMHdUUzF0V1pUSzY0b29aVmlhS1M1REV2T0ljTnJSbVU5d1FMM0MxTUZwWVU2RndJY3o4b0VGNjJBdHJMMGpZM3AtT1BiQkhjTFVqX09aM0NQdU10N3VIRjVkSzJyRWdGMEFEZENYRTQzenpCU0kyQnNYWFRvMG4way1CcjhvYl9ZQk8zM3pXcFE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "An outlook report discusses future expectations for the stock market focusing on corporate earnings, oil, and foreign investments.",
+   "ts": "2026-12-29T10:01:25.883412+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about broad outlooks because earnings, oil prices, and foreign investments drive overall share prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (AL Circle)",
+   "title": "An India-US trade deal brings a 17 percent tariff, creating new conditions for Indian aluminium exports.",
+   "ts": "2026-12-29T10:01:25.883412+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in trade tariffs directly impact the export revenues and profitability of Indian metal companies dealing with the US market."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7373c557a6fec2c9",
-   "impact": 3,
-   "line": "Brent crude oil prices remained steady at $90.59 during the Christmas holiday.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekJ5V0hKT3ZLSFo4Q1hKbmtPLVQ3cTB1a213ZWRiXzVZX2VaakxYejhaS3JPbm83U3hwMWpEeTFaVDBZUER6WmhpOWt2a1ZMR3pCUGcyWFh5c1o3R2kwNHd1VWcyeU85ZV9YUTlBbnpJbmtXYWU4NHAyX0wxZTFlQnBxSmxvUFl1MWhEQTdicGVPVHNjalHSAZ4BQVVfeXFMTW9JQVZvVjJad2UxY2o4T2VPcThwaEd0bDJHUHJEd2hnajlXQVJjR1BKeDF0Vm16dWx6Uk5rLUNhY2hURmE2cGpwV1JBN0Y5ZUZwdUFfVEZBekpfSFlWb1VQSWs1Q3VTTHVteUxlWFpvWVNXaHoyZWlwMlYyYnUtWEwtTUlpRUhnSVlydGJCZVN4T21Td0prR0FXR2hUQ3c?oc=5",
-   "norm": "brent crude steady at 90 59 amid christmas holiday",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices remained steady during the holiday.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Anadolu Ajansı"
-   ],
-   "title": "Brent crude steady at $90.59 amid Christmas holiday - Anadolu Ajansı",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-25T06:41:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "c5628815c49796c4",
-   "impact": 4,
-   "line": "Reports suggest India should seek a 10 percent tariff parity under a proposed US trade pact.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWnNDMXZaRGRBS1FYODkteDJiVkRyNzdfeU5pU09QSXRpaGFNQWs5cF9PVGx2WVNRZXRzWlJadVROVlNxdmdLdTFqTGp1U0VfYUtYUnQ2NjNXc0lQZFZpR0VvSjdRdlN0WlFPd0NHQ1BYaGU3SWVBbV8xOE1UZ2NuVVZReTktTDY4d2NncmlySWd5YzZsenRZTk5zZXJ5dXRiYmFIMTlXLUNMTF9GXzFTMVZkLTNnd3pHNzRKMEhQT21CV1RtN1JIWEQ1SnAzUdIB0wFBVV95cUxPTGNkMC1ub0tSeExTeTBCbEpMLWg2a2J2em9UaFNJOFhPa2JVSU1SaWVBNUtDRjRXbWRTYlFQa0lZanRpUjV2REtVaVk4OERyZm56SzFpa2ZoUHNzWDJRQWFmOXVTNzQ4ZXc3MlVZbmQwUmFsbHJjMG1zQjdrQjB5WDM1UC1rMUZYWEFwNElLTW0yX1VyRk9xQXZtdnRPeUZZcGVkVFBvcU41WV94TGREVFBXNHI4ZS1LeHlmN3JCVGVvS25kSko4cWh6ZktMNVczc2Y0?oc=5",
-   "norm": "india should seek 10 percent tariff parity under proposed us trade pact",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Asianet Newsable"
-   ],
-   "title": "India Should Seek 10 Percent Tariff Parity Under Proposed US Trade Pact - Asianet Newsable",
-   "topic": "US trade pact",
-   "ts": "2026-12-25T06:30:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "1c835304810d2ec5",
-   "impact": 5,
-   "line": "Rising US inflation suggests the US central bank may increase interest rates further in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVl0Q1B4bWNjbjAzS0p4YkdJazRWczAteEdTeDZGVHhVM0IxTlZfRkVwZjFRWkV2LUU1QnZFYV9mM3dzMXlFRHpfQ3c1RTluOVVuYnR1eF95WjRvdlc4YU9qWjJjQ0hGQ09TVFgxZHp3SjItN25NRHpYcmt3bnc5S3o0T2s2UnhaTjZmdFRGT3pVY0xIeElRWkZKb3A?oc=5",
-   "norm": "us inflation strengthens case for two more fed rate hikes in early 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can lead to foreign fund outflows from Indian markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Tekedia"
-   ],
-   "title": "US Inflation Strengthens Case for Two More Fed Rate Hikes in Early 2027 - Tekedia",
-   "topic": "US interest rates",
-   "ts": "2026-12-25T02:10:16+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10087,10 +10035,87 @@
    "ts": "2026-12-29T08:08:06+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f8047aabf36fdda2",
+   "impact": 3,
+   "line": "Brent crude oil prices stayed near daily highs as buyers stepped in to support the market.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSC14QzN5Z0dVT0xjOGRZTFUzU25CQzNWa0hjbmJMSklIYzFrMlg1QmpzdTNRSElOS0VrbkFUOWNlNkFBa3RPSnFJRkVYckpkcmYwNGdmWkgtd3h5REVHMC0wVEF0MFhiZFI2VTBnZWZnb0hBNDQtNHFJNGV5VHVpdlAzNl9fMV96Q0d3OEZrVQ?oc=5",
+   "norm": "brent crude oil price consolidates near session highs as buyer support emerges",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Brent crude price consolidation impacts energy sector companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude oil price consolidates near session highs as buyer support emerges - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T09:53:45+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "de2d46f8459087db",
+   "impact": 5,
+   "line": "An outlook report discusses future expectations for the stock market focusing on corporate earnings, oil, and foreign investments.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZVB5czMzV3NWdmxIV05QN00yaXpDbHFNUTUtT0p1a2tneU1saEl0SFl5cFQ3V09zZWlyQ3RhdklNUUVRSVhWaGQxMHdUUzF0V1pUSzY0b29aVmlhS1M1REV2T0ljTnJSbVU5d1FMM0MxTUZwWVU2RndJY3o4b0VGNjJBdHJMMGpZM3AtT1BiQkhjTFVqX09aM0NQdU10N3VIRjVkSzJyRWdGMEFEZENYRTQzenpCU0kyQnNYWFRvMG4way1CcjhvYl9ZQk8zM3pXcFE?oc=5",
+   "norm": "stock market outlook 2027 earnings oil and fpi flows",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Stock Market Outlook 2027: Earnings, Oil and FPI Flows - Univest",
+   "topic": "Stock Market Outlook",
+   "ts": "2026-12-29T04:31:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "a8d615c90ca54144",
+   "impact": 5,
+   "line": "An India-US trade deal brings a 17 percent tariff, creating new conditions for Indian aluminium exports.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs?oc=5",
+   "norm": "india us trade deal 17 tariff opens a door but aluminium has to pass three gates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "A 17% tariff and three specific trade gates create both opportunities and hurdles for Indian aluminium exporters.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "AL Circle"
+   ],
+   "title": "India-US trade deal: 17% tariff opens a door, but aluminium has to pass three gates - AL Circle",
+   "topic": "India US trade",
+   "ts": "2026-12-29T09:46:40+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T08:45:56.858875+00:00",
@@ -10107,7 +10132,6 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "47706634a924e51e": 2,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10125,6 +10149,7 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b928a4f42c166518": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -11139,17 +11164,6 @@
   }
  ],
  "seen": [
-  "51fc796a4d1e1d48",
-  "61f0bab221c256fb",
-  "186310e405c88422",
-  "9434a3fd884b14a0",
-  "114c39b650b19f39",
-  "2ae2e8833cab8c3a",
-  "830b4173d71da36f",
-  "f6d42a2d9dc87736",
-  "0ef8425a498fd400",
-  "c668fe9527c5c860",
-  "6a33f26b5115d1b5",
   "1b2d7fd40727d672",
   "6fada1335e3ad9c6",
   "3147a07b7c5ef523",
@@ -15138,6 +15152,17 @@
   "7c157e9574ef1b73",
   "dde35005a8cc9add",
   "d4c3a784d6706f12",
-  "890cfda79bb8341d"
+  "890cfda79bb8341d",
+  "7c6db51b33b12070",
+  "80849cfbc83734dc",
+  "6d76cd2aab6a9091",
+  "35e41665010d4483",
+  "e972eb613445b49a",
+  "08f7da0237514955",
+  "f8047aabf36fdda2",
+  "de2d46f8459087db",
+  "47706634a924e51e",
+  "a8d615c90ca54144",
+  "deed49baae291039"
  ]
 }
