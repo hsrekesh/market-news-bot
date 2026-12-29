@@ -59,36 +59,19 @@
    "ts": "2026-12-29T16:01:34.318810+00:00",
    "verdict": "positive",
    "why": "Markets care because higher exports bring in foreign money and support manufacturing companies. This trade growth can strengthen the Indian economy and boost corporate revenues."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWw3bnlIS3ctREZBQ0pBRHl5ZW1jQ1JRV1NUZ2NhaWhWZl9qZ0tUa3UwazlDZkRESXJwYjBqa2s0VlNQd1JUaFRjdHpTbDBZTjZMVHNTM1R2NTc5VEh3RHpJVlB4ZHV6QnlSc1NnYjRiTlZ6TFJLb0daVzhnZElkcDRQQUlmZl9RdXo5dEd0dm9Gd0ItTG5oeXpR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "Indian stock markets fell as crude oil prices crossed $91 and the rupee weakened.",
+   "ts": "2026-12-29T16:15:53.941157+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil and a weak rupee increase costs for the country, which hurts company profits and investor sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "1f6ae879515d89f6",
-   "impact": 3,
-   "line": "Missiles hit Kyiv after a temporary 48-hour Christmas ceasefire ended.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXRGQTNUYlppWFI1R1R0ZC1Xdm1EeUV0SDcxdDJpSTlZS0lZWXR5N1VwMjlYQVpqUC1aaFRZcDl2QWFPLVdUVTJ6Q0JTMmRGZHFxVk5ZZEFPTmhRM3M3b3RDLWhiRlM1cE5QZHhYLXBHS05sY1FIN0xuZmRrSHJSTlY4MkN1M1VsNjY1OXlXcVVjOWRjTi1aZE13WXY1OHZubVhmVWxYeTFZOGZwRVdMbmZzV1FZb050SmVWUlVCWm9vV1BDal9zaWFYZWpGSEQzWGFn0gHYAUFVX3lxTE11eXpfYnRKUlV1emlIdzBaY1ROTXpxNzNYd2xIWXliMEJkcTN2LWNKQkpwdUVaeExoRzE1T3VZZUFWUjd6X2tUSU82ZDRHelNvbkNieFpuQWM1YWxEV0xReHJpcGVrTzdMVTJDQlRyS3I3aFltbzZDSl9IYmhlaWVLNzdVR1FBTjFjdDAtaG5wRmpodU9nNU4xbTFwWkVOUkxrMlZ5eHQtdXlhN041MlBTUkFWaWktTW5XMDZnd25ScFlxbVFDcWZhdWhmUmdtYl9TWlNkc1Q2YQ?oc=5",
-   "norm": "kyiv hit by missiles after 48 hour christmas ceasefire ends mayor says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical conflicts in key regions can cause volatility in global oil and energy prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "India Today",
-    "India News Network"
-   ],
-   "title": "Kyiv hit by missiles after 48-hour Christmas ceasefire ends, mayor says - India Today",
-   "topic": "Ukraine missile strikes",
-   "ts": "2026-12-26T01:18:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10107,15 +10090,36 @@
    "ts": "2026-12-29T11:42:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1ab67d79d1de1205",
+   "impact": 6,
+   "line": "Indian stock markets fell as crude oil prices crossed $91 and the rupee weakened.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWw3bnlIS3ctREZBQ0pBRHl5ZW1jQ1JRV1NUZ2NhaWhWZl9qZ0tUa3UwazlDZkRESXJwYjBqa2s0VlNQd1JUaFRjdHpTbDBZTjZMVHNTM1R2NTc5VEh3RHpJVlB4ZHV6QnlSc1NnYjRiTlZ6TFJLb0daVzhnZElkcDRQQUlmZl9RdXo5dEd0dm9Gd0ItTG5oeXpR?oc=5",
+   "norm": "sensex slides 337 pts nifty dips as crude tops 91 and rupee weakens",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and falling market indices negatively impact sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "Sensex slides 337 pts, Nifty dips as crude tops $91 and rupee weakens - FlipItMoney",
+   "topic": "Crude oil surge",
+   "ts": "2026-12-29T10:41:20+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
@@ -10126,7 +10130,6 @@
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
   "19f5f102ecbaf4ab": 1,
-  "1ab67d79d1de1205": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
@@ -10138,7 +10141,6 @@
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
-  "640cb05e11c5938e": 3,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
@@ -11166,29 +11168,6 @@
   }
  ],
  "seen": [
-  "e4c25d818fb25a86",
-  "64980a7108709e3e",
-  "3bbe1b746547e9b7",
-  "7b15c195a5e40aa3",
-  "0e834bca93a40e2b",
-  "728e12ad6fd82599",
-  "a2b6b6e6c80c85c3",
-  "f286f604221385e5",
-  "268ee057486b6ef4",
-  "81d08227c4e7727f",
-  "b97fa62441c41f3e",
-  "4c54234b8ab3d8c9",
-  "2f4261cf456605fa",
-  "bb0b333b59deb831",
-  "b55c585690b4774a",
-  "11793997f0e9d5ba",
-  "2c086774abb30c31",
-  "7138ff11ec4333b3",
-  "a67677cd0359d648",
-  "355613ed321c9bc1",
-  "aee2b1a042d9aa82",
-  "1c2da2163de35af4",
-  "c76bd3ea8e8761d1",
   "29f065df6f78d22f",
   "15f97ac0501c876e",
   "e258ecf2b5677545",
@@ -15165,6 +15144,29 @@
   "e0ef86e6b3472f75",
   "3a7995dabd4cef15",
   "c2922af628cbe15d",
-  "96aca8da7a11cf7c"
+  "96aca8da7a11cf7c",
+  "a597bcd429f477c5",
+  "04d26846adc483b2",
+  "6e380e75803c0b2a",
+  "eb569a00e94de283",
+  "bbf68b86c948fbe2",
+  "f80de44c0aac54cc",
+  "a0944671b3fa8ee0",
+  "87451dd51cf3bf6f",
+  "087ae186200a7825",
+  "4d1d965ea3ba279e",
+  "d2ec5916746e5d19",
+  "d8824dd45e50e0ab",
+  "b4c7f69ca76aa705",
+  "e205b7440c3196b9",
+  "dbf92151d1bac589",
+  "73c4e962d7d5a11b",
+  "3536cab030fa5dd7",
+  "1ee6e33bd8acd090",
+  "9de35dc2df4923e4",
+  "c032d5c3bcc8310a",
+  "7d42fb4448760854",
+  "640cb05e11c5938e",
+  "1ab67d79d1de1205"
  ]
 }
