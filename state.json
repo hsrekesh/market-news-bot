@@ -269,36 +269,19 @@
    "ts": "2026-12-29T22:01:28.549005+00:00",
    "verdict": "mixed",
    "why": "Markets closely track oil inventories because rising stockpiles can signal weaker demand or higher supply, which directly influences global crude prices."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cFNJcHNXb01lMG4wTjRaSnR6S05oTE1sbkl4Q2pSeDJmTjFFWTE5TlFaUUV6TlVVckFHNHlBeVNZZ1Q3OGd6aWxpbGV3cUE4RFI5RnI2Qm4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (파이낸셜뉴스)",
+   "title": "Global oil prices continue to drop, with Brent crude falling below $90 despite tensions with Iran.",
+   "ts": "2026-12-29T22:16:16.170442+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly affect import costs and inflation for countries like India that buy most of their oil from abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f5ef0a4b6cf6515c",
-   "impact": 4,
-   "line": "Crude oil prices rose due to world tensions, while gold and silver bounced back from lower levels.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVlRmdWRuMVVVZDduU24xOTR0NDRMUW9jYVcyLVJ2X0dOX0Q5RlBGZTdSbGpWd2JUOXFIYUFKb0N1dW11ZFJDOTNnZDNITVRiUGpKUTVsUWN4bkxqWkdQZUgtNV90Q2tBTzlJeUlQSi1FcndydUtmaWQxZ0lZRUFXX1VkQlNQU2VGcHlndnU2NE9ORjQ4WEdFMGVrZ0V1SUVkbGVnWS1yZ25lTDhQeUgyQXNkVUd6ODV2ZmxxajQwVGtjVUk1aEZHY3M0NXloOHNVSGx3Y1pqVVFhUDJFT2hLclRYRUtvYnlDZ3p6ZHBnc0ZhRDhZZzJKX3N6YWM?oc=5",
-   "norm": "weekly commodity review crude oil gains on geopolitical tensions gold and silver stage strong recovery from lows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil gains benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Hawk",
-    "Hindusthan Samachar English"
-   ],
-   "title": "Weekly Commodity Review: Crude Oil Gains on Geopolitical Tensions, Gold and Silver Stage Strong Recovery from Lows - The Hawk",
-   "topic": "Commodity market review",
-   "ts": "2026-12-26T11:01:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10104,7 +10087,8 @@
    ],
    "sentiment": 2,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Crude Oil Prices Decline on Dollar Strength and Ample Supplies - Barchart.com",
    "topic": "Crude oil supply",
@@ -10333,15 +10317,36 @@
    "ts": "2026-12-29T19:31:28+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d589205d5c87b812",
+   "impact": 6,
+   "line": "Global oil prices continue to drop, with Brent crude falling below $90 despite tensions with Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cFNJcHNXb01lMG4wTjRaSnR6S05oTE1sbkl4Q2pSeDJmTjFFWTE5TlFaUUV6TlVVckFHNHlBeVNZZ1Q3OGd6aWxpbGV3cUE4RFI5RnI2Qm4?oc=5",
+   "norm": "international oil prices decline continues despite iran s hard line stance brent crude oil falls below 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing and exploring companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "파이낸셜뉴스"
+   ],
+   "title": "[International Oil Prices] Decline Continues Despite Iran's Hard-Line Stance ... Brent Crude Oil Falls Below $90 - 파이낸셜뉴스",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T21:36:10+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Rupee and economy": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
@@ -11390,16 +11395,6 @@
   }
  ],
  "seen": [
-  "68ab0e266df976ef",
-  "ac0744ae36e6af91",
-  "c1e6fe3ee0bdc263",
-  "7ef3b1ba62db3107",
-  "700d701de078094e",
-  "4c1eadfa9ffbf3ae",
-  "b5f52155cdadbe46",
-  "6687aa0dba686bb9",
-  "d796685f471035da",
-  "55374a649fe2c7f7",
   "818a7108dbd0d856",
   "424e1991fcd68fbb",
   "5a2673af68b21a2e",
@@ -15389,6 +15384,16 @@
   "b8664a3b5c8938b9",
   "6236cb10cc2f1145",
   "ae45e913d749ec67",
-  "a2af62fd43c928c6"
+  "a2af62fd43c928c6",
+  "53ed62744f453067",
+  "c01f3db460cf4ac6",
+  "1ab327b3493f7e8b",
+  "0833c2365bf3c43e",
+  "ee5bf6c8294741b7",
+  "5ae9124b42fcc593",
+  "f6d014fe266fa221",
+  "d589205d5c87b812",
+  "ce41d8cba3f78675",
+  "62609d78df04ae6f"
  ]
 }
