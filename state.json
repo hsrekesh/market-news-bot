@@ -199,101 +199,29 @@
    "ts": "2026-12-28T23:46:02.712460+00:00",
    "verdict": "positive",
    "why": "Oil prices dropping below USD 90 despite geopolitical tensions matters because it shows supply fears are currently outweighed by other market factors, which helps keep import costs down for countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbnpIWG1BTURieHhNQjI0NndwLTB4N1F5X25IYy10UEVIVHBPTHgybXVNVlZmaE1obEQ4YURsdjQ3eHlwdHRXaXlLeEFQRi1DSGd0YkczOF9oLVBpRnkzaEFZRkprcmRZcHJraXYySWR0RkhwY2g4dGRfMFZUOW1lRlNtX2ljQmc5TVZkM09FWllGQ0xlY280YlJGNDJ0dnlMYktsTEh0VEEzWEZUdlAwWDI2MThscGRrdnU2MnEybUpSOTd6Vm4wWmdZNVQ4dDVZejA2Ukh0bWFIUUMwWnZOSUVWcG1HNU5RRXdmZjM2UkVtbkZjenVKY3dHMW9PWUdfSWUwS3U1Z0VkQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent oil prices hold near $90 per barrel due to supply risks in the Middle East.",
+   "ts": "2026-12-29T01:01:31.054612+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, which can push up inflation and hurt company profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGFkVzVuN1B1cnJSV0h3ZjhiMFhUbGRHSVplXzhXMF9fYnF0N2tFQ29OazRTWVVvc29VSVUtaVVDQjlTTmt4cENPeG4zRkg2cWdNRGdQTFZQQ3d6dm1ocWw4Qlh1WTA2QU1kX043X3Y2eWtUd19wUTAzdGlneUlmVElleFhGZ09QMVFxSEFIQTdfcGxsSm51cg?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Yahoo Finance)",
+   "title": "Indian export stocks are poised for a U.S. tariff reset according to Yahoo Finance.",
+   "ts": "2026-12-29T01:01:31.054612+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in trade taxes can directly impact the earnings of companies that sell products overseas."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "70d575b3310eb236",
-   "impact": 5,
-   "line": "Brent crude oil prices dropped by 3.5 percent to $90.65 following comments from Trump regarding Iran.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc2lKRFNqSEh4aE9QaG5ISHZ3TWtXNnY4aDdRZ1dUQlRQNVNTUmpWTmo2VnVxbDU1dEhVTnZUN0xmZG5UdG9ZQUJEOE9ydnVXb211aUFjdkl0aVhpSjRTbkhTREQ5aXdrejByZFVSQ1N2eExVX3c?oc=5",
-   "norm": "brent crude falls 3 5 to 90 65 on trump s iran comment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "FinanceFeeds"
-   ],
-   "title": "Brent Crude Falls 3.5% to $90.65 on Trump's Iran Comment - FinanceFeeds",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T12:33:31+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "f4d050230718ef2e",
-   "impact": 4,
-   "line": "India's tax agency has summoned the Samsung Southwest Asia CEO over an OLED TV tariff probe.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2tJWXBtRjV0MFV0WDRXemN5c3NxVHJZVnh0a3FJdXpxU080c1JDTDNCM1dqWXlxcVdKd1pYTzR3VjRwdG5xTFl5UVNFNkkwV1htSm5BZTRfckhPcEstelJqVm1WRUpJU3YwZmZidjhSZWd3YVhaUU16OTJIQ25YaVVSLThNSzBFTjhPRHYyU2xhM1h3OGN0MnJqWjZMZ2pHQk1UeWpFdHplWU1qbEpKVi1Lbw?oc=5",
-   "norm": "india s tax agency summons samsung southwest asia ceo in oled tv tariff probe reuters reports",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "MLQ.ai"
-   ],
-   "title": "India's tax agency summons Samsung Southwest Asia CEO in OLED TV tariff probe, Reuters reports - MLQ.ai",
-   "topic": "Samsung tax probe",
-   "ts": "2026-12-24T12:41:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2162f60a3e83670e",
-   "impact": 3,
-   "line": "Retail investors are watching three oil stocks as global crude prices fluctuate.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWViTlpPUWU0NURldHFaTmhaLW9CUjctMy13Q3NiNnFET1FCQ0xzZWhEMl9QOHI0S0d2UDNPaVBmbnYyQi1QM2FadWctSXdpOHd3eEtkcjA0LU1oN0hiQ2VaU1JlM0FqZ0x3UGRsWVNCTmkzaHRjbGxxc2EyMERydmNZSHgwUHBPdEZwQnNlYw?oc=5",
-   "norm": "3 oil stocks retail investors are watching as brent prices swing",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude price swings directly impact oil and energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing - Yahoo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-24T12:10:26+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "e80b8e3154dae081",
-   "impact": 3,
-   "line": "Gold prices went up because the US dollar weakened, while worries about US interest rate hikes remained.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "norm": "gold rises as dollar eases fed rate hike concerns linger",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - Reuters",
-   "topic": "Gold and dollar",
-   "ts": "2026-12-24T10:29:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10223,6 +10151,98 @@
    "ts": "2026-12-28T18:16:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5082eeea57bde6b0",
+   "impact": 5,
+   "line": "Brent oil prices hold near $90 per barrel due to supply risks in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbnpIWG1BTURieHhNQjI0NndwLTB4N1F5X25IYy10UEVIVHBPTHgybXVNVlZmaE1obEQ4YURsdjQ3eHlwdHRXaXlLeEFQRi1DSGd0YkczOF9oLVBpRnkzaEFZRkprcmRZcHJraXYySWR0RkhwY2g4dGRfMFZUOW1lRlNtX2ljQmc5TVZkM09FWllGQ0xlY280YlJGNDJ0dnlMYktsTEh0VEEzWEZUdlAwWDI2MThscGRrdnU2MnEybUpSOTd6Vm4wWmdZNVQ4dDVZejA2Ukh0bWFIUUMwWnZOSUVWcG1HNU5RRXdmZjM2UkVtbkZjenVKY3dHMW9PWUdfSWUwS3U1Z0VkQQ?oc=5",
+   "norm": "oil prices today brent holds near 90 as middle east supply risks keep traders on edge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "High crude oil prices can increase input costs and squeeze margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Holds Near $90 As Middle East Supply Risks Keep Traders On Edge - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T00:17:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "290831d00c3d9fcb",
+   "impact": 3,
+   "line": "Global oil prices fell after a brief jump caused by a US strike on Havana.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eWlhd2ZUaUZFUDVVNkxIZUg0Ump3cGJCSERkQlNBS0phN3VDenhqNHpmbFRKbk11YkI4Ymh2Mk1pdmFKWUppUXJOS29PY0dna0djYlZPRVZ0cFREQmJn?oc=5",
+   "norm": "oil prices fall after us strike on havana sparks brief rally",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Oil prices fall after US strike on Havana sparks brief rally - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T00:09:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "2d7a4d1c42ca35b1",
+   "impact": 3,
+   "line": "Gold prices rose slightly as people waited for the US Federal Reserve meeting notes.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkxzN1FWRy12OFhqTHJ4QkdVb2dXbTJoZ2J0cGtPUGh6ZTBlbVYxWUZIQUp4QlFrLW5FVWxDSm1nUFVBTzd1ZjQxWGxSSVFzRjdRZ25rb1g0NXp1WVJZSGoxNDRnUWZhQjlqVnpiUmVrSkZMQThOVWF4NmtGV24xcDFfVEFvUExreFVkQ2JLYnBuaUd0M2d2OUdyMWZNUGtPNTVhQ3Rxbw?oc=5",
+   "norm": "gold prices edge higher ahead of federal reserve minutes",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Gold prices edge higher ahead of Federal Reserve minutes - NewsBytes",
+   "topic": "Gold price movement",
+   "ts": "2026-12-29T00:48:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "20d20b9d2fc5c83a",
+   "impact": 5,
+   "line": "Indian export stocks are poised for a U.S. tariff reset according to Yahoo Finance.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGFkVzVuN1B1cnJSV0h3ZjhiMFhUbGRHSVplXzhXMF9fYnF0N2tFQ29OazRTWVVvc29VSVUtaVVDQjlTTmt4cENPeG4zRkg2cWdNRGdQTFZQQ3d6dm1ocWw4Qlh1WTA2QU1kX043X3Y2eWtUd19wUTAzdGlneUlmVElleFhGZ09QMVFxSEFIQTdfcGxsSm51cg?oc=5",
+   "norm": "india export stocks poised for a u s tariff reset",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "title": "India Export Stocks Poised For A U.S. Tariff Reset - Yahoo Finance",
+   "topic": "US Tariffs Export",
+   "ts": "2026-12-29T00:12:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10244,7 +10264,6 @@
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
-  "5082eeea57bde6b0": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -11276,14 +11295,6 @@
   }
  ],
  "seen": [
-  "ff5f17c9114bf574",
-  "29b9afca7b762594",
-  "5c951cdca1b931a3",
-  "ed5acf7a6034d9b0",
-  "ae074562ff47f186",
-  "799324da90dce90f",
-  "63615e5df8e56ebb",
-  "d5ca0a3fafe60c0e",
   "820891520fe1abf4",
   "c96c583b61557568",
   "58d85613e478e643",
@@ -15275,6 +15286,14 @@
   "bfa269139262246b",
   "87612566cb9449ea",
   "b6e8920c26139d42",
-  "7897faa868747b5b"
+  "7897faa868747b5b",
+  "9c9ec9deff810ab0",
+  "a3130597678b801d",
+  "a29a43434acbb062",
+  "5082eeea57bde6b0",
+  "290831d00c3d9fcb",
+  "295e68784f31ada8",
+  "2d7a4d1c42ca35b1",
+  "20d20b9d2fc5c83a"
  ]
 }
