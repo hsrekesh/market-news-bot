@@ -249,35 +249,19 @@
    "ts": "2026-12-29T21:31:17.675385+00:00",
    "verdict": "mixed",
    "why": "Changes in US central bank policies can influence global money flows and currency values."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXNmT0tPNFZBcGJWRUYtbFVBd2hXMXVQYzJ5NWJLR0VGdzFTQnRCVnA2ZzZmYVlJSjNDRzJiZFJ4bkJEa3p6cDNFX1JYQjhSMTNyRUZuZHZ3emFJMFRJZDlTaDNIbEIxS0EwQVZqUHhtM2Fqczc1WlFTbjV3MlJUQ0FPTjFxZlRGb1NaX0xwTWZCLWZQWUQteU1uUHVla0ttaTdFM281RjlvUlRJWFlHS0NaT1Z4cW4yYWF3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "Fresh tanker strikes near the Hormuz region pushed oil prices higher.",
+   "ts": "2026-12-29T21:45:59.254008+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import bills and inflation pressures for importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "425977067435233a",
-   "impact": 5,
-   "line": "Crude oil prices are staying steady at $90 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dE1Xb3BVeGZzYXVHM3JJLVRUc2puNjlHZllJUWxSbk5WTHBHZmNVS1A2emp1M0tod21maVpJX3VkUmZSVDdZMUNIakhtR3pxN2pOVG5wTmF6RTZNNVNKSXNaVFZLSXQ5eFE0RFhGWVhTZkN0?oc=5",
-   "norm": "crude oil prices hover at 90 per barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "MarketForces Africa"
-   ],
-   "title": "Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-26T10:16:09+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10314,6 +10298,32 @@
    "ts": "2026-12-29T21:13:25+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8a2924d33d38d2ca",
+   "impact": 5,
+   "line": "Fresh tanker strikes near the Hormuz region pushed oil prices higher.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXNmT0tPNFZBcGJWRUYtbFVBd2hXMXVQYzJ5NWJLR0VGdzFTQnRCVnA2ZzZmYVlJSjNDRzJiZFJ4bkJEa3p6cDNFX1JYQjhSMTNyRUZuZHZ3emFJMFRJZDlTaDNIbEIxS0EwQVZqUHhtM2Fqczc1WlFTbjV3MlJUQ0FPTjFxZlRGb1NaX0xwTWZCLWZQWUQteU1uUHVla0ttaTdFM281RjlvUlRJWFlHS0NaT1Z4cW4yYWF3?oc=5",
+   "norm": "can brent stay above 90 as fresh tanker strikes near hormuz nudge oil prices higher",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices benefit energy companies but strain the broader economy.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Can Brent Stay Above 90 as Fresh Tanker Strikes Near Hormuz Nudge Oil Prices Higher? - kalkine.ca",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T18:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10348,7 +10358,6 @@
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "8a2924d33d38d2ca": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11367,11 +11376,6 @@
   }
  ],
  "seen": [
-  "051ed2dfeb21f676",
-  "5d66ce67c3daed23",
-  "94451e50955791af",
-  "ed3180bfd9da32bd",
-  "9c866bc6118c5e2e",
   "e2071cc5bb8c3376",
   "44976ec7ea0e8473",
   "9640f26f69f3f406",
@@ -15366,6 +15370,11 @@
   "34ef9e665be254d8",
   "d479ca8b107dbd9d",
   "7b156cfc11f829c9",
-  "63feb3dd6256b33a"
+  "63feb3dd6256b33a",
+  "fac1ae74f226ed31",
+  "b02c8165bae07a1f",
+  "f5c4977e9ad6de37",
+  "c369338dd5d685a8",
+  "8a2924d33d38d2ca"
  ]
 }
