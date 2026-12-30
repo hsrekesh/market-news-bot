@@ -54,26 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "global_macro",
-   "id": "0bf968f965f29fb3",
-   "impact": 4,
-   "line": "The US President wants the lowest possible interest rates, putting pressure on the Federal Reserve.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0plbEhWVVJVQ080Q2pLOXNfNkN3ZGZ6bG5icDVVcmpQU0t6RmJHSkZIaUgxSXpMR3hEeTdYNzJuOFVtbnVRMUgyLXh0LW1kcDZyQ0REUTF0cnpldXBNaThPdHZndVBTRUN3ZEtySHpQSEl2dzliSG5GUEJ5d1FucVVZeTA?oc=5",
-   "norm": "trump federal reserve biggest enemy president wants lowest us rates",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "CoinGabbar"
-   ],
-   "title": "Trump Federal Reserve Biggest Enemy: President Wants Lowest US Rates - CoinGabbar",
-   "topic": "US interest rates",
-   "ts": "2026-12-28T06:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "94997bc788651a5b",
    "impact": 5,
@@ -10211,6 +10191,32 @@
    "ts": "2026-12-30T15:50:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6a6f35ff132f8872",
+   "impact": 4,
+   "line": "The US stock market fell while crude oil supplies in the US increased.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEVIVTRnSjhpRGZTSngyM1hWanU0RjNmU2Fkam9iOGZaR1VzdDA0dml0RTMxNE9uLVVoTnZOdnpVSGhsOHhjQ1FKUVM4YVJ4WnR4U3JfR1JBb0xwNmJQSlhWTW9pX1pZNkJiOXJmZDlrZlF2M1ZNOWRaR3hSdHdSYXpsWUtuWWNKeGV6aVJhOFNrTTYtY2EzQ3RJWTN5SXZiZmFJZWlHcHFQWGZRYlgzWXRicF9CVlZo?oc=5",
+   "norm": "dow dips over 300 points us crude oil inventories rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rising US crude inventories affect global energy market dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Dow Dips Over 300 Points; US Crude Oil Inventories Rise - Benzinga",
+   "topic": "US crude oil",
+   "ts": "2026-12-30T17:10:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10233,13 +10239,13 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
+  "4c3b84f00e7b46a6": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6a6f35ff132f8872": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -10261,7 +10267,7 @@
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
-  "f76beb9437c30bd0": 1,
+  "f76beb9437c30bd0": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
   "ff79ced04a6c52c9": 1
@@ -11269,13 +11275,6 @@
   }
  ],
  "seen": [
-  "bb5c33a437d38ac4",
-  "acc381fbdee147a9",
-  "65949e733d0b8b21",
-  "4b40f682020e785e",
-  "a4a870ce289a837c",
-  "da120833b727d6a7",
-  "75adbccbabd951eb",
   "a320ed23ad4e3613",
   "9fc133d7f801ffb6",
   "b9575b47ac42ed9b",
@@ -15268,6 +15267,13 @@
   "3a74ed0e53f0720b",
   "c3619b6cee9034b8",
   "ae22794884fb4de5",
-  "e8aba075884cc16a"
+  "e8aba075884cc16a",
+  "300a443c159855b8",
+  "dd3534a73f241f97",
+  "866f207162108870",
+  "56c3d41de6b24775",
+  "451f45f215f3952b",
+  "bc99fe098b32a21c",
+  "6a6f35ff132f8872"
  ]
 }
