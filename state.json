@@ -24,78 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "c2e712c113cc0659",
-   "impact": 5,
-   "line": "Crude oil prices drop and the outlook for next year turns weak due to supply and demand issues.",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVm5FMFo0eDBIMXFSRUktUnhnUnJsVGg0clBpbjNfNkFfM1pmbHN0OXp5VlAxWHJYSl9EcE1tMm85ZTRXdTM2M1BlRFlUOFZfMjI4aHd2RVMyTThaMzl4NFY4SnJia2V4X2FWZjFnT21uRl9jSmN5cnpPMFFRdlYzX1g4N0MtVGlSblhOWTVTVTY1aldpdHhKbnVLNEhBc0NVT2dyUTBIQjVPZ0xuNlZuaEpMdEpPSFFqTEJ5c1dRR3JIeHdLMG5hbVhzVTVqQnVjbVdHb1YtUzJJQQ?oc=5",
-   "norm": "wti and brent crude oil prices slip and 2027 outlook turns bearish on supply demand and geopolitics",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling global crude oil prices negatively impact revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXLeaders"
-   ],
-   "title": "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics - FXLeaders",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T00:20:58+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "5aa5da97f5460916",
-   "impact": 4,
-   "line": "Gold prices fell because US inflation keeps the possibility of interest rate hikes alive.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFMZi15a1VPdnJtQmFTbVI2eWJ1NmJMOUJJeHNmSVRkcTVNaEVvOEMwbHVYV3M4QmRoaWQxSlhvU01tUHl2c0NvSVZ4dlctbEFySjVtb0NPMEJTdGZSMUV1OHNlQXBzMGFJRm1CTUpHWHdXZS1jZVZsUk1mLU52ZDJKcFF0dWpGM1ppR3VjY2VmYVk5TXgwYnRTVTV6NWVORU1UWl9mUG02UQ?oc=5",
-   "norm": "gold weakens as us inflation keeps rate hikes in play",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Bangkok Post"
-   ],
-   "title": "Gold weakens as US inflation keeps rate hikes in play - Bangkok Post",
-   "topic": "US inflation and gold",
-   "ts": "2026-12-28T00:04:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "896db267cca35455",
-   "impact": 4,
-   "line": "The stock market in the last week of 2026 will focus on IIP data and crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5",
-   "norm": "stock market in the last week of 2026 keep an eye on iip data crude oil and these factors",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price movements directly impact energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "News9live"
-   ],
-   "title": "Stock market in the last week of 2026: Keep an eye on IIP data, crude oil and these factors - News9live",
-   "topic": "Weekly market factors",
-   "ts": "2026-12-28T00:07:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "0a4a83a229b09865",
    "impact": 3,
@@ -10109,6 +10037,84 @@
    "ts": "2026-12-30T08:44:59+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e816926b7e2ea02c",
+   "impact": 4,
+   "line": "The Reserve Bank of India raised money by selling short-term government debt known as Treasury Bills.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
+   "norm": "treasury bills full auction result",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks participate in government debt auctions to park funds and manage regulatory requirements.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Treasury Bills: Full Auction Result",
+   "topic": "Treasury Bill Auction",
+   "ts": "2026-12-30T09:15:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "e1cf396fa0378df5",
+   "impact": 4,
+   "line": "An industry body has asked the government for tax changes to help local manufacturing.",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObkl0Ti1Qclk5Nm9FZlhlUzNDdmxmblBNNk9ZM1NCYVhmR09Ec2pZdWJlSzFEYVdXTTBVczNyQlhuY3BxYWt2WlVPZVgwa0d2QmUycVV0VHZaQy1aWFYtSmowUmdfWE5RdVhkRU4xcE5zSkVPNzVFN0NialFtektkRUNBOXVxTGFIVzNlZFZZV0ZrdTFHUFZydDM3V3Y5cWtsV2Zqd0JIbkhqN2l3YmFFUHIwMUJLZE9IZ05LS0xxWFE4eWZYLU5pWXBZX0F5SlY5VC1QVzBtVHpHdWI3WmZOTlZsRkV6Tzk0dm1GR1BhTzJTY2ZXeFF2X3lRU0hha1BIQUFr0gGIAkFVX3lxTE5feFFfdm0tT3JDdGg3ZHFLZTRPbzF5SUtWUkNXUy1aMmQyMTRqWGhLU0FmTHRzaklmY1dkUTlTWFFSRDBaQU5uMzEwM1JBNmg5Skk3aS1SMUNYU2hUb1B1MllXTFdWeUhaWkY1V0h2aW5qdnpzTFllVUVEMjhNWHlzWmxWNVZ2bUxSd0pUV0NLdDMzZzB1Q2Fabl94WTVSU3lvUDRsT1lQVGhybV8tN2F1b3d6TjJkMHhUWkYzUEp1NjRJVmxtSU41U1BiMDFxU0lDZVNZUTlpUE5YcFpzTzBVNm5JdGFqSS1uWjVnTEdWT3BXNHd4M0k1MEVGY3lXSUF2Nm5pbElmdw?oc=5",
+   "norm": "budget 2027 phdcci seeks customs duty changes tariff structures to boost domestic manufacturing",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Local manufacturing push can increase factory setups.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "electronics.economictimes.indiatimes.com"
+   ],
+   "title": "Budget 2027: PHDCCI seeks customs duty changes, tariff structures to boost domestic manufacturing - electronics.economictimes.indiatimes.com",
+   "topic": "Budget 2027 tax proposals",
+   "ts": "2026-12-30T07:03:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "481758ae6a67f545",
+   "impact": 4,
+   "line": "Brent crude faces selling pressure with oversold conditions limiting immediate price recovery.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXVpczcyU0JoVWNaWWFiX3FOMTJtRUtSay1sdGxwM3B3N1hjdzNnajNoMUpnakt3Y2VnRWlOVWptd2U5UGlfU0JMVFZHUzl4UnBHNG5LNzREdkgwQ0ZqeG1xRjYzRXo5MDBrM2dfa0EzLXphRmpwOUt5MjBZdmhaeTdNOFlmUGFFNXZfYlhDXzZDdw?oc=5",
+   "norm": "brent crude price outlook seller pressure dominates as oversold conditions limit immediate rebound",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Selling pressure on crude oil directly impacts energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude price outlook: Seller pressure dominates as oversold conditions limit immediate rebound - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-30T09:18:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11163,14 +11169,6 @@
   }
  ],
  "seen": [
-  "f966c6ac3fa057f9",
-  "dde11ce20a82d82c",
-  "b0a90ae0bbd14e28",
-  "29b97297c188941e",
-  "e20cb6ea7fa0c4be",
-  "7f0e8cb917994d9c",
-  "c938b5b0c0f0431a",
-  "153bd56390c6bb9e",
   "71ff94316cb50904",
   "9f05e3749f1565fa",
   "a4bf2aa49f834f06",
@@ -15162,6 +15160,14 @@
   "97ce021a34d5283a",
   "c25043ffffbd4be7",
   "273ee52bae963e6e",
-  "0c5d0891423c4f98"
+  "0c5d0891423c4f98",
+  "a5746eb5d6c150b3",
+  "627c3270bb5d4ec1",
+  "5e6745113b58a191",
+  "b516131826b38f2e",
+  "571a413772841668",
+  "e816926b7e2ea02c",
+  "e1cf396fa0378df5",
+  "481758ae6a67f545"
  ]
 }
