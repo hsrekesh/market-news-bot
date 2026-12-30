@@ -119,35 +119,19 @@
    "ts": "2026-12-30T04:45:53.080870+00:00",
    "verdict": "positive",
    "why": "Investors care because long-term positive forecasts for major stock indexes like Nifty reflect confidence in India's economic growth and corporate earnings."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMTlJTWw3NzVLbjBvWXdpRVpjMjU2N0hlMVdDR0IzQnB1Uk5aVHFmR0NPWmpwQ1ZyMnpvMFdMeUI4SzhtdDRlUm1aQ1pxZ1hKcmNNRTVXQy04VUl0cXRfYVdLd0pjbFhZaUNmQmxlNWIweTMzTW94UmUyTEQ0M0lvVnRSU05IbVE0Zm5vdm81V2JrYkNCcmVLOGsxOWNUNnN6VHg5RnJjNVduWjhwQk54cTdjbzZHTmJYVElDczEzTkc4OFhVUDgwcExwWS03RWFveGNoRG5IZVNIZzRMSWxUdXhoclYwblFzODlkRXhEaGgwajhKSGQtNkVkZ0pQZkdPckE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "IndiGo shares rose nearly three percent due to lower crude oil prices and new international flight announcements.",
+   "ts": "2026-12-30T05:15:52.377633+00:00",
+   "verdict": "positive",
+   "why": "Markets care because cheaper fuel lowers costs for airlines, helping their profits grow."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5d08bd26b8cdfb35",
-   "impact": 5,
-   "line": "Global oil prices ended the week close to $91 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bFdtQWR3eVFmX1FzMzVPRWZrV1NPNTIwd1BNNkg0M01uMG12WjZVSjhrQkUyR1U4blhNNnRycHkwLUNyWmpCNlNKak1YZ0s2Xy1RamtqaVFHbHhJUDE2OVYwZmFHTTJsYTNGeV83bmo?oc=5",
-   "norm": "oil prices end week near 91 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "WE News English"
-   ],
-   "title": "Oil Prices End Week Near $91 A Barrel - WE News English",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-27T07:07:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10192,6 +10176,32 @@
    "ts": "2026-12-30T04:37:46+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "24d8e822c47e8d9d",
+   "impact": 5,
+   "line": "IndiGo shares rose nearly three percent due to lower crude oil prices and new international flight announcements.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMTlJTWw3NzVLbjBvWXdpRVpjMjU2N0hlMVdDR0IzQnB1Uk5aVHFmR0NPWmpwQ1ZyMnpvMFdMeUI4SzhtdDRlUm1aQ1pxZ1hKcmNNRTVXQy04VUl0cXRfYVdLd0pjbFhZaUNmQmxlNWIweTMzTW94UmUyTEQ0M0lvVnRSU05IbVE0Zm5vdm81V2JrYkNCcmVLOGsxOWNUNnN6VHg5RnJjNVduWjhwQk54cTdjbzZHTmJYVElDczEzTkc4OFhVUDgwcExwWS03RWFveGNoRG5IZVNIZzRMSWxUdXhoclYwblFzODlkRXhEaGgwajhKSGQtNkVkZ0pQZkdPckE?oc=5",
+   "norm": "indigo shares rise nearly 3 as crude oil prices fall airline announces international flights from navi mumbai",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices have fallen",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "IndiGo shares rise nearly 3% as crude oil prices fall; airline announces international flights from Navi Mumbai - TradingView",
+   "topic": "IndiGo flight expansion",
+   "ts": "2026-12-30T04:53:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10213,7 +10223,7 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4657f1f6b1714ace": 1,
+  "4657f1f6b1714ace": 2,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11249,18 +11259,6 @@
   }
  ],
  "seen": [
-  "903ace3bd49dbf70",
-  "7281a5059bc305c8",
-  "96cc469a6db3466e",
-  "7a467caeff6b03d2",
-  "d1d9ced720acd793",
-  "4d58fa75e61b8a36",
-  "0063706f9e040fd7",
-  "d47b16df93f183b1",
-  "fe5cd3bc8c71716c",
-  "a9c8c18f08592c03",
-  "a8f4d90b6b258798",
-  "ec82b0b0098ba7b3",
   "9fa6270e63381424",
   "6cd42ede6ae2dcdb",
   "7c331418308f4600",
@@ -15248,6 +15246,18 @@
   "633d18d5c82fb57e",
   "8b372e023c0f73d2",
   "dea89f02e6dd9052",
-  "7d776214bccf5187"
+  "7d776214bccf5187",
+  "c497388b8b242295",
+  "6c18fe05ed210f8b",
+  "2a09bc6e489417fb",
+  "d869f65c96cb52b3",
+  "d7d9e398358a58dc",
+  "12a8950ac8ca1b8d",
+  "2c564d1caee86f6b",
+  "a99cf74e6af387b5",
+  "b625feae8ec7b508",
+  "72127011b2beedf1",
+  "24d8e822c47e8d9d",
+  "c6c326e4173d68f9"
  ]
 }
