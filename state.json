@@ -359,37 +359,19 @@
    "ts": "2026-12-30T00:45:53.186333+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices reduce import costs and inflation risks for energy-importing nations like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (INDIA New England News)",
+   "title": "The Sensex dropped 538 points as rising oil prices created pressure on Indian stock markets.",
+   "ts": "2026-12-30T01:01:30.279242+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, so higher energy prices hurt corporate profits and the wider economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "67f7d041f4072772",
-   "impact": 4,
-   "line": "Russia has resumed military strikes against targets in Ukraine following the expiration of a ceasefire.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHllWnhBWk1vNzVhS05SYlZOTkNWSENZdFN5VlFSUnEtSm1ZUUFJOHh2MHktTjhPUmJpVFBlTEc5SE1jQzFNaGx5dW1VaTExOWV3cGhuSlFPUU9jWUcyTlZseW56cDAzZzlReVoyUHBGbEFrWmg4ZG5QVFMweTlGTVQ4UDdYYzdnVFpGT091UlpSTm5wcUhSaWs1RF9nSXNwMUZhMngzbFgwX21MVTRDVHlsenBBWVBrSFE?oc=5",
-   "norm": "russia resumes strikes against ukrainian targets after ceasefire expires",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical tensions can create volatility in global oil and energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Hawk",
-    "The Hans India",
-    "Mid-Day"
-   ],
-   "title": "Russia resumes strikes against Ukrainian targets after ceasefire expires - The Hawk",
-   "topic": "Russia Ukraine conflict",
-   "ts": "2026-12-26T17:46:29+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10427,6 +10409,32 @@
    "ts": "2026-12-30T00:30:29+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4a67e57bc0ccba85",
+   "impact": 7,
+   "line": "The Sensex dropped 538 points as rising oil prices created pressure on Indian stock markets.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
+   "norm": "sensex falls 538 points as rising oil prices weigh on indian markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising oil prices and market pressures negatively impact overall sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "INDIA New England News"
+   ],
+   "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T22:56:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11480,13 +11488,6 @@
   }
  ],
  "seen": [
-  "0f17cc9eb43a5995",
-  "5d71eb5850545edf",
-  "27c154f6f9713b4d",
-  "4927ad06a3fcfe11",
-  "97fd152e7ee10832",
-  "902cf1c3beb2b2d1",
-  "31b4ec4e3dffe0d0",
   "ef3682d7de50edf6",
   "476f38f003c7cc2c",
   "dd118f37e1edc507",
@@ -15479,6 +15480,13 @@
   "56ddd5109971adad",
   "97ffb63550d12bee",
   "23a7ba1d64cc5a16",
-  "f231b40f6ca8c801"
+  "f231b40f6ca8c801",
+  "82ed0a56ffb4f4fe",
+  "4a66b2fc31e66984",
+  "4ef264d49d604e5b",
+  "04ddb0b75e69010f",
+  "4119bc40d028d475",
+  "4a67e57bc0ccba85",
+  "a8bbe25b2dbf4164"
  ]
 }
