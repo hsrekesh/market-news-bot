@@ -59,61 +59,19 @@
    "ts": "2026-12-30T18:31:16.056840+00:00",
    "verdict": "mixed",
    "why": "Markets care because a stronger US dollar can shift foreign investments away from emerging markets like India and affect global trade costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDRGZTZuOFlUUjhhRkdlTEN4U1RIdjJscTBjOHJYcWdKT3JHSHdSNzJOU0Y4SVYyU3o3bEtQN3hic0FZN0FpeE9xU1ZzcWxiRDJZS1d5eTdONmZXdVluTFk1cW42bjBuWkQyZnlKX2pkckg1WXBjdFlrYl80OUVNZGVxUm9yNWp0dGxGSlFLVWNRX0xIV0dGNU1SVUVJUUs5?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Quantum Commodity Intelligence)",
+   "title": "Global crude oil prices fell further as Brent crude extended its losses.",
+   "ts": "2026-12-30T19:01:30.589090+00:00",
+   "verdict": "positive",
+   "why": "Oil prices directly influence import bills, inflation, and the economic health of oil-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c51edcd5fe66cbfa",
-   "impact": 3,
-   "line": "Crude oil futures went up because of positive global trends.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWRmb3hYUmNLVzItM3lNVjl2ekhYVW96UUttdjJCMkdvYmwxWGhtWWdYMUg0U1hMU2RPbUVYb3lENkVXdE5maDZFbTdGMkdRUUdoT2ZLckJ2V1NpMGdqR3FqZXh4V084cm5rTkVPa2NhQUVjN3dQdFZnMlA2RzJhQnpSLWViRndCaVpjYWhNTmVqSmtnSlJnd3ZCeXktSDV2UFHSAacBQVVfeXFMTTJ0REhDMHJ5Qnl6dzNIbE9Tbk1LY1ZTaFJGTVUyWS10QnV6ZVYzNEtQNDJYWmF2d003dGo1OE9GTVRSSkxBeE0xRmpjN0F0SUl3ZTl1c3g2d21Yc2gwN2xYekw1VG1uaTZ1X0VHY2JOQXBLZ1hTZ0JVNVgzSnE5UGlXY05adFBIMGhkeEktejRMWV90QjAxVnR2czd3MVFUN0hJTUNKd00?oc=5",
-   "norm": "crude oil futures rise on positive global trends",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil futures rose globally.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Crude Oil Futures Rise on Positive Global Trends - Rediff MoneyWiz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T07:42:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b9a33df072510c87",
-   "impact": 5,
-   "line": "Crude oil prices face competing pressures from Middle East tensions and expected 2027 surplus warnings.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXBpOERVdUpaTnVNUkpTXzNHTEs2TDEtcGg4d2JkYWtXZGFMT3BiRnF5TnhlRVVYT190SmlSR2o5QVBGMkUxcXo3b1REVzhJOGozMEhWNEg0MWFkeElIZHpKUU9FWS1Bay1jZDFIZjBOYlg1ZXNpX3R5b1FlTjJhdy0wUXZkMzB5OVJDNnkxUmh2aElVUjBaZ1IyQ0NzQlo2bnhYY0RuekVVaFIzbV95TmdB?oc=5",
-   "norm": "crude oil forecast middle east risks clash with 2027 surplus warnings",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Conflicting signals between supply risks and future surplus create uncertainty for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "FXLeaders"
-   ],
-   "title": "Crude Oil Forecast: Middle East Risks Clash With 2027 Surplus Warnings - FXLeaders",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T07:31:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10216,6 +10174,58 @@
    "ts": "2026-12-30T16:12:04+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8ec97e76f3c8b104",
+   "impact": 5,
+   "line": "Global crude oil prices fell further as Brent crude extended its losses.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDRGZTZuOFlUUjhhRkdlTEN4U1RIdjJscTBjOHJYcWdKT3JHSHdSNzJOU0Y4SVYyU3o3bEtQN3hic0FZN0FpeE9xU1ZzcWxiRDJZS1d5eTdONmZXdVluTFk1cW42bjBuWkQyZnlKX2pkckg1WXBjdFlrYl80OUVNZGVxUm9yNWp0dGxGSlFLVWNRX0xIV0dGNU1SVUVJUUs5?oc=5",
+   "norm": "west of suez brent extends losses lsgo cracks below 40 b",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices reduce revenue for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Quantum Commodity Intelligence"
+   ],
+   "title": "West of Suez: Brent extends losses, LSGO cracks below $40/b - Quantum Commodity Intelligence",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T18:58:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4e7dc2364390e82d",
+   "impact": 4,
+   "line": "Global oil prices fell as US oil stockpiles grew, despite ongoing tensions in West Asia.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVN5bzBYR3JtQXJwNXBOdkFEcmxvUHJQeXJPRGdabXJBN2M4Mmg1c0lBOGVlbElyX05aSEtFTzJmRDdjWlhaTm1nR1NwUndiOHRhTDV0NkxNZmZLWldQcExHNmJtNS1jbDRJMzlWMVphNWdRZzRTRDE3b1dQVkhhemFyWm9mWmc?oc=5",
+   "norm": "brent crude trades lower with us crude stockpile build amid persistent west asia tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices can impact earnings of oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude trades lower with US crude stockpile build amid persistent West Asia tensions - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T18:43:53+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10235,12 +10245,12 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
-  "2d4e475b574f7ef7": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
+  "51e8207daed33086": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10258,6 +10268,7 @@
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
+  "a8070c04e30dca0a": 1,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
@@ -11274,13 +11285,6 @@
   }
  ],
  "seen": [
-  "d7d38d9802a7a87e",
-  "6fc13ed5bae8ad37",
-  "9bb44d7b87476987",
-  "4412f0666639da4c",
-  "601016a8551a88f0",
-  "5ea6091d6674f146",
-  "9c985636398b197f",
   "99a591c52b5ac992",
   "fc017b617c65932f",
   "6c5f5b96d224c405",
@@ -15273,6 +15277,13 @@
   "0d7a8d44321e15df",
   "44d6bea67151b3e8",
   "38fe8bb04c7d0e15",
-  "158fc5db4082f879"
+  "158fc5db4082f879",
+  "9db67626fa79fae6",
+  "fe984c2f444f6bf0",
+  "165b3b15e840c3f4",
+  "cb03799bc43bde5a",
+  "8ec97e76f3c8b104",
+  "4e7dc2364390e82d",
+  "2d4e475b574f7ef7"
  ]
 }
