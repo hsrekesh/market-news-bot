@@ -1,101 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk5taUZjeWJHOHJYQUREYThMS0xNdlVxc2dSaTBFWjRuZVpjeW5USFFYVWFuUlNBSGNCU1RBS3l3Q3Zvb2hFOWIxSkt0YWVDN0VLMEN4ZEJNM043aWpIbzltN2NPMGw5ZkhpcEdkLTBpQ21jcElCbDduUjI2X2dYRTZaUjdnWHUzakRidlpmQjVjT0VUbl9nQl83LTZPblhHRzFsRTBBeDJyT0RQYUVIMURSSEktZ0ZBQjFlZ1pNckR2M0o4Z05saEU5TXNIdmo4ODBLRl9KajFIZ2RydVZFSWFTdGVneS1KOEtUb3c4NngwM1NUckRycg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingView)",
+   "title": "US crude oil inventories rose by 5.0 million barrels, much higher than the expected 0.5 million barrels.",
+   "ts": "2026-12-30T15:45:56.128513+00:00",
+   "verdict": "positive",
+   "why": "Higher oil inventories suggest more supply than expected, which can push global crude prices down and benefit major oil-importing countries like India."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "089cf371cfaac121",
-   "impact": 6,
-   "line": "Brent crude oil prices have risen to cross the 90 dollar mark.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYzFpcWRiNF9YcENMaE44MUNoMTFUOVhLQi15U1BpeERlaXFVZUdkZEpQVFRXOGdVajFnc1R4Q0tMaXJSYkRpME12MHh4RlpwRHpxa2x0OFBnVTg2T0RSWGVXRW84VF9RMEtZakZmbE9LWG9mUjI5ZFRfVTNJNzhHUFFhM1QyaGxaNkpNSWJn?oc=5",
-   "norm": "oil prices rise brent crude surpasses 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can impact vehicle demand and operating costs.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "TodayPress.tv"
-   ],
-   "title": "Oil prices rise: Brent crude surpasses $90 - TodayPress.tv",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-28T05:06:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bb419607a9cfaf22",
-   "impact": 4,
-   "line": "Crude oil prices fell slightly as possible US-Iran talks balanced out tanker attacks.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbkhlMVBncDZDU2huUUlGOS0zYnlCS1RfZmg5TDYyY0ZuXzlpd0hfRVFyT3g5MkItSW1hVkJ3VFU4UmNZR0RVaXg1bmZ3QXo4RDBPclUwb2ttR3E3ZjBiN0x3S3BOc1JPRUo0WHR5WTRXZ0ZubVRfX1oyRzI5UnY1Qm5ZZlNiQQ?oc=5",
-   "norm": "brent futures edge lower as hopes of us iran talks offset tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices edged lower due to competing forces of potential talks and tanker attacks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Yahoo! Finance Canada",
-    "Reuters",
-    "Kansas City Star",
-    "CNA",
-    "Traders Union",
-    "Charlotte Observer",
-    "Investify",
-    "The Lufkin Daily News",
-    "アラブニュース",
-    "101 WIXX",
-    "PrimeXBT",
-    "Ammon News",
-    "Investing.com"
-   ],
-   "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Yahoo! Finance Canada",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T05:31:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d42b4bceb233cb5b",
-   "impact": 3,
-   "line": "Crude oil prices edged slightly lower due to hopes of talks between the US and Iran.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2lqcDh3cFBWbFJRTjktUHRFYkQ2c2J6QkQ0RTVCcFNmNFBWS3EtRG8xSjYwWTFvdUR3YUZIUXhzMlRXdzFDckZmWUgwY2w3REk4QnppYW1QZDBLcXdwN0h2ZHdNZlB4NHpEcDJBR2ZQUEQzOVJYS25EM1VKbTBxRXIzQTRyQjhkYUhXbWo2TU90bGZoMkJLaXZYVlJQVV9JRG0w?oc=5",
-   "norm": "oil edges lower on us iran talks hopes brent holds near 91",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Slight drop in crude oil prices can lower input costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Investify"
-   ],
-   "title": "Oil edges lower on US-Iran talks hopes, Brent holds near $91 - Investify",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T05:24:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10171,6 +10087,83 @@
    "ts": "2026-12-30T14:22:42+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "edb6ac75a80544f2",
+   "impact": 5,
+   "line": "US crude oil inventories rose by 5.0 million barrels, much higher than the expected 0.5 million barrels.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk5taUZjeWJHOHJYQUREYThMS0xNdlVxc2dSaTBFWjRuZVpjeW5USFFYVWFuUlNBSGNCU1RBS3l3Q3Zvb2hFOWIxSkt0YWVDN0VLMEN4ZEJNM043aWpIbzltN2NPMGw5ZkhpcEdkLTBpQ21jcElCbDduUjI2X2dYRTZaUjdnWHUzakRidlpmQjVjT0VUbl9nQl83LTZPblhHRzFsRTBBeDJyT0RQYUVIMURSSEktZ0ZBQjFlZ1pNckR2M0o4Z05saEU5TXNIdmo4ODBLRl9KajFIZ2RydVZFSWFTdGVneS1KOEtUb3c4NngwM1NUckRycg?oc=5",
+   "norm": "us eia crude oil inventories 5 0 mln barrels in latest week from previous week vs 0 5 mln markets expected",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher US oil inventories can lower global crude prices, impacting oil producer revenues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "US EIA CRUDE OIL INVENTORIES +5.0 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +0.5 MLN MARKETS EXPECTED) - TradingView",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T15:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "28fec3e7aab20b4a",
+   "impact": 4,
+   "line": "The US Treasury said Iran has not been able to load crude oil onto ships since August.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZXNlIwblNUZDV5WWRnTjZ6LWpHVGdMRk9NWC1zUHY1YnhUOTdKbWNWVkRBU3cyVl9vZGtwbW9BWlJaWEk0Z1dVVUd0MHkzVlUzQ3JmdV9MMFFxU1FScTQzUHdCeWRpOHAzc1NGTWtEWEY5Z2pYNGRMSXEzU29GZUlvWThjN2NCN0JnQkNIN0tvcHl3aGFqNHVxN01DTHJLVzBGWGd5U19uQUloTjlsRHFUOVFKajdudDFOU0ZJMU5fVXc?oc=5",
+   "norm": "us treasury says iran has been unable to load crude oil onto vessels since august",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher crude prices can help oil drillers but hurt fuel retailers",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Fears of costlier fuel can weigh on vehicle purchase decisions",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Kurdistan24"
+   ],
+   "title": "US Treasury Says Iran Has Been Unable to Load Crude Oil onto Vessels Since August - Kurdistan24",
+   "topic": "Iran Oil Supply",
+   "ts": "2026-12-30T15:18:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "58f1f8a8187a987f",
+   "impact": 3,
+   "line": "Political friction involving Donald Trump and the US Federal Reserve is expected to intensify.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUdMWUE2TEpkbkJTeUlOSC1iYXgyZEMzbVktVU92UU5hY25Wckhyd3huNjRhX3JEY0NVZG5mV0RuakhxbXJ3aF9RT25HdDU4bEJULS0xcUhfODNPRWZZM295ME9KOEd6aTBCWk13M1E0bC1tU0tmTEcycDRFeEhhNVFIMHA0aHY3QWF2Y09hLUxHNzFIVF9nWmc2X0Q?oc=5",
+   "norm": "trump s fight with the federal reserve is about to get more complicated",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "www.thewealthadvisor.com"
+   ],
+   "title": "Trump’s Fight With The Federal Reserve Is About To Get More Complicated - www.thewealthadvisor.com",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-30T14:49:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10188,7 +10181,6 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
-  "28fec3e7aab20b4a": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
@@ -10196,7 +10188,6 @@
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
-  "58f1f8a8187a987f": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -11229,21 +11220,6 @@
   }
  ],
  "seen": [
-  "c14dac16ed8ca555",
-  "fd6e085e37916f28",
-  "1d14eaab19cca575",
-  "728717070c8b8c60",
-  "4cca833f95cea56c",
-  "b39a08adb5d3508b",
-  "29ee7c7a30324f32",
-  "dc8e7211e6be75f5",
-  "20c502600c9ba852",
-  "bfb371763b04616c",
-  "a3debcea73812d94",
-  "428f6ce5bc52f8e4",
-  "49d7e5d4d17cf64b",
-  "170f59cb3a8e860c",
-  "0fa81935d16bdc54",
   "0bc2e1ad779ba025",
   "26fb35315e735f29",
   "80bce9b992b35bff",
@@ -15228,6 +15204,21 @@
   "168202a4541fc409",
   "facb86927ac1aea8",
   "145ba2969ed7ddd8",
-  "133c39790bad5605"
+  "133c39790bad5605",
+  "f2f59ca8a008104a",
+  "4889cd31f9d11f01",
+  "c9f10f324072b36d",
+  "6d8ef0d4d1f23e3b",
+  "c3ec767017053d5c",
+  "d108e8f47114c660",
+  "bcdfb6290ac289bf",
+  "75f8a988fb67664a",
+  "ddf8776d13499d9d",
+  "666f1566dddc5448",
+  "4cddbc2d8f7c0831",
+  "56fb3c5a8128ad2f",
+  "edb6ac75a80544f2",
+  "28fec3e7aab20b4a",
+  "58f1f8a8187a987f"
  ]
 }
