@@ -169,66 +169,19 @@
    "ts": "2026-12-30T20:46:08.978827+00:00",
    "verdict": "negative",
    "why": "Markets care because higher US interest rates draw global money away from developing countries like India, putting pressure on Indian currency and stock markets."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2djRW5UYnFCRDVWVVhJM052eHFZa3hYOVhDeXdIdUpKd2YwcWc1LThTVXlTM3d5MHJPVjJvNFFxaFV6WTdNR0dQUDRadVlxejV5MkJZd05WZ2xDWGlDZ2t2cmtWWVo2ZUxHQVdJa0FOQ2ZQWXlXeHVUaFJnTkp0LVNFOGZpczF2TGI5VnBPaWRHNjNqZUI0aDJ5TEZ0NDEtc3R5eFF5b1dvMk1QRmpZ?oc=5",
+   "sec": "Banks, IT",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "US central bank records show officials support more interest rate hikes due to high inflation risks.",
+   "ts": "2026-12-30T21:01:31.546735+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets care because higher US interest rates draw money away from developing countries like India, affecting currency values and stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "d8c72c4a9cc9ee70",
-   "impact": 5,
-   "line": "A business group survey expects India's economic growth to be 7 percent in the fourth quarter.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmFJR1NpSlVCdlFWYVFvRTBVcXdPRllocmoyUXRod0llRGpnZ0s3ZnM1X2hadFdGcElnYk1vMjg4dHFXWjBsYU1ZQmROV1VRd2ZWdXZsNFhzWEIxbjJ1VUhSVzFPQ2Y0aGpzV0FndXRUckZCWFVNai12MlpPZ2RJd2JWRWhoYkMyMkFtemdPMXdUc1RYUHk4WA?oc=5",
-   "norm": "ficci survey projects q4 gdp growth at 7 repo rate at 6 25 by march",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Interest rate expectations directly impact bank lending and borrowing rates.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Stable or lower interest rate expectations can support home buying and real estate demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "FICCI survey projects Q4 GDP growth at 7%, repo rate at 6.25% by March - FlipItMoney",
-   "topic": "GDP growth survey",
-   "ts": "2026-12-28T08:59:43+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "be54414d4b0f3f03",
-   "impact": 5,
-   "line": "Oil prices dropped after the US sought direct talks with Iran to lower tensions.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkJ5TVI2bms2OHQ2eVRDWkdabHBMRmV3a3FBTUNBYmFySi1lcWEwVEZoakw5TjhmNmVEb2xQdjBFTFY3a2ZKUHZsaktRendNM1JMT3NqYkFEWlg2cXpqNVhybnVFOTl4RDhvcjFwMXFFR0pES3NWN3BSOUtzTWxsNFA5bHdaNl9qdlgzN1BEeDZFMnZZTERfT2ktTQ?oc=5",
-   "norm": "oil prices fall as us seeks direct talks with iran to ease tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Crypto Briefing"
-   ],
-   "title": "Oil prices fall as US seeks direct talks with Iran to ease tensions - Crypto Briefing",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T03:36:26+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10323,6 +10276,64 @@
    "ts": "2026-12-30T20:00:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7c8ab2dc3aa75458",
+   "impact": 7,
+   "line": "US central bank records show officials support more interest rate hikes due to high inflation risks.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2djRW5UYnFCRDVWVVhJM052eHFZa3hYOVhDeXdIdUpKd2YwcWc1LThTVXlTM3d5MHJPVjJvNFFxaFV6WTdNR0dQUDRadVlxejV5MkJZd05WZ2xDWGlDZ2t2cmtWWVo2ZUxHQVdJa0FOQ2ZQWXlXeHVUaFJnTkp0LVNFOGZpczF2TGI5VnBPaWRHNjNqZUI0aDJ5TEZ0NDEtc3R5eFF5b1dvMk1QRmpZ?oc=5",
+   "norm": "minutes from the federal reserve meeting indicate that upside risks to inflation remain elevated with nearly all officials supporting further interest rate hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates and potential capital outflows put pressure on domestic financial conditions.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Global macroeconomic tightening can affect client spending budgets in overseas markets.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Minutes from the Federal Reserve meeting indicate that upside risks to inflation remain elevated, with nearly all officials supporting further interest rate hikes. - 富途牛牛",
+   "topic": "US Federal Reserve rates",
+   "ts": "2026-12-30T20:45:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "86c9468379bea3aa",
+   "impact": 3,
+   "line": "Uganda's president announced that the country will start pumping crude oil exports in January.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2N1MWsyNE53Q1Jvc2s4aGVnczdnZEdEVkJZd0pYVFN4em9xNDNiVnA0Ui1va1ZMWmdVSHZ4anNpbVNFVl9rdFJVTkFoSDdidUpBQ1l3bHVLYno5Y2FiSmZSLWtNR1JPMDA2aDJLdjBHdDJqRHNNcWxrdmlMZXlLYWFVdXBKXzU5OUdBWTBtdG1zUUxieUpwSVQyc1lndWwzc0tmWEVmNXFLT2FiVS1EdE5uNzhxa2ZDZy1V?oc=5",
+   "norm": "uganda to begin pumping crude oil exports in january president says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New global oil supply can impact international crude pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "巴士的報",
+    "The Seattle Times"
+   ],
+   "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T20:43:41+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10338,7 +10349,7 @@
   "07b5ca3a8f211dd4": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
-  "1c1ee43be8e1dbca": 1,
+  "1c1ee43be8e1dbca": 2,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
@@ -11380,11 +11391,6 @@
   }
  ],
  "seen": [
-  "a183935236d85c0a",
-  "6578da6b46a3422e",
-  "a68a6c120f8a7f53",
-  "fdba0da7c580003a",
-  "437289806384c52f",
   "95afda5ac7f9b51d",
   "fa2fe572ae2b763c",
   "ecdb2d674a3092f7",
@@ -15379,6 +15385,11 @@
   "b497d9c154477620",
   "9be0789f9f9d2f80",
   "56ddc50a87b8f3ed",
-  "ec77ee26527c40b1"
+  "ec77ee26527c40b1",
+  "298710e584b6f842",
+  "eeaded97722bd94c",
+  "7c8ab2dc3aa75458",
+  "86c9468379bea3aa",
+  "33a2ffb4812f320b"
  ]
 }
