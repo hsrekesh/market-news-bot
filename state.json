@@ -339,81 +339,19 @@
    "ts": "2026-12-30T00:15:53.934842+00:00",
    "verdict": "positive",
    "why": "Markets care about oil price changes because energy costs influence inflation and company expenses."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Brent crude oil closed below US$90 per barrel on December 29 despite attacks on Gulf oil tankers.",
+   "ts": "2026-12-30T00:31:13.384693+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil prices directly affect the import costs and inflation of oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7cb240bfc9d798ac",
-   "impact": 5,
-   "line": "LPG and crude oil prices create financial challenges for oil companies, raising questions about potential borrowing.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX2ROcGtvZnhaRVYwNXhDMGtWN2dId2pZMHBxRDZjREF6UG9rb0ZuczlJLUE1Q280ZnFrNWlRMjMwWkZqQjM0VFJfcGxXQ2NoX3I5aVpWdXJyOU5aSzJma2FRbzE5Z1dFdHdpdnlWUlpoWGtGLWZuWmd4aTVEbUJtMERPQ2JPRnFwRldDOS1aaWJwc2J5Z3FlYUhidENQV3lvTEJiMzN3WWREd1d6cDN5YXV2bXV1c21PQ0JrY2dXSzFGNmFFM0M4SFZBOUZ2d29CcXZfZi1qOTBBOXQ1UUFEMmxBVVBpanpBRFJwN2ZvdWRDZEQ0Yi1fRzJrSU1IZw?oc=5",
-   "norm": "lpg and crude oil pose challenges will oil companies be forced to borrow",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Challenges in crude oil and LPG put financial pressure on energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "LPG and Crude Oil Pose Challenges; Will Oil Companies Be Forced to Borrow? - Dailyhunt",
-   "topic": "Crude oil challenges",
-   "ts": "2026-12-26T14:31:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "1320c5e2d02f0149",
-   "impact": 6,
-   "line": "Reports suggest the United States central bank might increase borrowing costs early next year.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWTZORjZiVEVZR1NoWWZjRVEwbjVQTGM3YkNkdnoxS2x2Tk1rN2djLXFKb3JHdFBUdTRfZXdORm01bmRwVVBGMExqcWtsMUtWT3BRYkhtUnRvdUNwRnhkZG8wZTNHS21hMWNaeDlvV0hpUmQxQlBRMElBa0ZfeWVaN0tNTmVZQ0JidHUzRTJCNm5IWGNCRGNnS1lTU0dXUWFEYkE1NnJWUkxRVjJGbV9zTUc1MVNrUQ?oc=5",
-   "norm": "us federal reserve expected to raise rates in january and march",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can lead to tighter liquidity conditions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "www.jordannews.jo"
-   ],
-   "title": "US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
-   "topic": "US interest rates",
-   "ts": "2026-12-26T12:15:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "34244f8608065a46",
-   "impact": 7,
-   "line": "Indian stock markets dropped 1.74 percent because foreign investors pulled out huge amounts of money.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRhcldpeUFobEVkTFJ1UEsxa0V4a2YxM3k4emdNOU9zTjZObnFBNUw0T3JIWFU3NGNrdmZqRlhEdFZ2Q2VhTEo4SVczWWk0d1FfMlR0TFpvTG9HLW9ENDFiZnZ3Q203MkVGVkFTY1g2bWFzUFRaRTdndTZDcGljRjFta3JYU0lC?oc=5",
-   "norm": "indian equity markets fall 1 74 as fiis sell 13 805 crore",
-   "official": false,
-   "sectors": [],
-   "sentiment": -4,
-   "sources": [
-    "Multibagg AI"
-   ],
-   "title": "Indian Equity Markets Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
-   "topic": "foreign investor selling",
-   "ts": "2026-12-26T14:00:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10407,6 +10345,78 @@
    "ts": "2026-12-29T23:14:39+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b18a4471042a0276",
+   "impact": 5,
+   "line": "Brent crude oil closed below US$90 per barrel on December 29 despite attacks on Gulf oil tankers.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5",
+   "norm": "brent ends below us 90 on dec 29 despite gulf tanker attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil benchmark prices reduce input costs and revenue metrics for oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T23:59:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "44c8bd3e6772bc0b",
+   "impact": 3,
+   "line": "Crude oil prices show a two-dollar gap between February and March contracts.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR29WYXJHaGd5Znh3ZXdZSnViTTRlSzR1SDVrbjZOdDMtaFpET1F2Sk5Bel8wX2J5QUxMMnI1am12bFU1TGtTLVFra2V3NHdVMHRHR1pqQ01JQXlpTGJZNElkRm9CSnUxWmJ0R1d4bC1FVGN1dTZ0LVhKaUhDbG1wY081VGVzUC0zV19NalhPUENDaWN3QnljT2RmVzlyWjBuZmFVdmpTSmw?oc=5",
+   "norm": "why is march brent cheaper than february oil s 2 price gap explained",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in crude oil futures affect energy companies and downstream fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Why is March Brent cheaper than February? Oil's $2 price gap explained - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T00:15:23+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "58215996fc9d64f6",
+   "impact": 3,
+   "line": "Gold prices remained steady as traders waited for the release of US Federal Reserve meeting notes.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXhDWllJVzhvLXdoQjlWLTFIRUUzV09PQ0pkbXZSY1lrOXBsTHVXZ3dHREV0MXdQZ2RpSFM1UGh0aWRtWnNkZmZLNjQxMUYwVUIzMGNsS0o1ei1YR1NZYmdWUXo1NE5iOU5NZ05jZWJpWHlaa181TlNXRHRpWmp3ZTJBSURpTU40QlZv?oc=5",
+   "norm": "gold steadies as traders await federal reserve minutes",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Finimize"
+   ],
+   "title": "Gold Steadies As Traders Await Federal Reserve Minutes - Finimize",
+   "topic": "Gold and US Federal Reserve",
+   "ts": "2026-12-30T00:22:03+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10414,7 +10424,7 @@
  "initialized": true,
  "last_brief": "2026-12-29",
  "last_digest": "2026-12-29T15:01:32.971450+00:00",
- "last_risk_check": "2026-12-29T18:15:56.059085+00:00",
+ "last_risk_check": "2026-12-30T00:31:13.384693+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10457,10 +10467,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-16T01:31:06.518657+00:00"
-  },
   {
    "score": 46,
    "ts": "2026-12-16T02:01:13.216603+00:00"
@@ -11456,16 +11462,13 @@
   {
    "score": 57,
    "ts": "2026-12-29T18:15:56.059085+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-30T00:31:13.384693+00:00"
   }
  ],
  "seen": [
-  "91dd114b97f791fa",
-  "2fa2f6a007628538",
-  "0ab49011e06474d2",
-  "61c9881653d96a61",
-  "e55d96c591848980",
-  "698961ac3d815193",
-  "cb94803878d96f80",
   "cb252157da65801f",
   "6e536e2bfc4fd0d8",
   "8174391938f75de2",
@@ -15458,6 +15461,13 @@
   "bb15969e34f69a28",
   "06711f6ccae6c3a0",
   "28f444795e78ca70",
-  "f383ffb1ac20b931"
+  "f383ffb1ac20b931",
+  "9d1343ef6365a137",
+  "8344348ae502a550",
+  "527bfeebaf5a387e",
+  "45daf210c5dd858f",
+  "b18a4471042a0276",
+  "44c8bd3e6772bc0b",
+  "58215996fc9d64f6"
  ]
 }
