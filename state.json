@@ -149,40 +149,19 @@
    "ts": "2026-12-30T14:31:19.011653+00:00",
    "verdict": "negative",
    "why": "Global financial markets care because higher US interest rates draw money away from emerging economies, affecting currencies and stock prices globally."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (U.S. Energy Information Administration (EIA) (.gov))",
+   "title": "Pipelines bypassing the Strait of Hormuz serve as vital routes for Middle East crude oil.",
+   "ts": "2026-12-30T14:45:53.217156+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because alternative pipelines can help prevent massive oil supply shocks if the Strait of Hormuz faces trouble."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "4655a8a1f1802d28",
-   "impact": 5,
-   "line": "Indian stock markets opened lower on December 28, 2026, pulled down by banking stocks and oil.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTN2WHpWUUs0eXN1MG10bG50OC01ZWJfQ1BLOUVQYTYxN2VRWDVjTEpPcXR6c09NMUQ0MW5IMEkxOEpfZy1KZ1FxdVQxQXdQdTJJcmdNWDNEMF9GTkNrS2haRU9sRmJzT2ZtUzk0eU1sZEl5YnNzTWxPdS1CMk5mOW9oNHlSeFhTQWxSM3JTRjVFVURDdjRDck1TVXZNT2R6NzdEX1d6NWc3U3VLMHdyM2NUa3NGa1FjV1p3?oc=5",
-   "norm": "market open report today december 28 2026 sensex nifty open lower as banking stocks oil drag",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Banking stocks dragged the market down at opening.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Oil dragged the market down at opening.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Market Open Report Today, December 28, 2026: Sensex, Nifty Open Lower As Banking Stocks, Oil Drag - HDFC Sky",
-   "topic": "market opening decline",
-   "ts": "2026-12-28T04:38:51+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -8581,7 +8560,8 @@
    "sentiment": 2,
    "sources": [
     "India News Network",
-    "SiliconIndia"
+    "SiliconIndia",
+    "TradingView"
    ],
    "title": "RBI Eases Dollar Rules for State-Run Oil Refiners as Rupee Stabilises - India News Network",
    "topic": "RBI dollar rules",
@@ -9986,7 +9966,8 @@
    "sentiment": 3,
    "sources": [
     "The New Indian Express",
-    "Press Trust of India"
+    "Press Trust of India",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "India's external sector remains resilient, RBI sees BoP surplus in FY27 as FPI inflows rebound - The New Indian Express",
    "topic": "External Sector Resilience",
@@ -10323,6 +10304,32 @@
    "ts": "2026-12-30T14:24:18+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "840158f18584f3a3",
+   "impact": 5,
+   "line": "Pipelines bypassing the Strait of Hormuz serve as vital routes for Middle East crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
+   "norm": "pipelines bypassing strait of hormuz provide critical outlets for middle east crude oil u s energy information administration eia gov",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Alternative oil pipelines affect crude oil transit safety and availability.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "U.S. Energy Information Administration (EIA) (.gov)"
+   ],
+   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T14:03:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10345,7 +10352,6 @@
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
-  "512c7dd9f1d0a8fd": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
@@ -10370,7 +10376,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ecb778b2c4c42b56": 1,
+  "ecb778b2c4c42b56": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11380,18 +11386,6 @@
   }
  ],
  "seen": [
-  "9e7c31b50e430f19",
-  "29ae840ade1e62e2",
-  "df9078056bd37a0c",
-  "7f05ff2e68c370ab",
-  "e4e76e3f7961cd37",
-  "ccb2bd954a75cd41",
-  "dfe72e3af548b080",
-  "b083289d4252dd5c",
-  "8bd2d0b822f866f9",
-  "94982e60bc89ffac",
-  "5d0eb26e48a3ab4e",
-  "09e53c00b8087870",
   "555dff5221d4d1bf",
   "0edfc8b6b4ff7f42",
   "685318e561b6197f",
@@ -15379,6 +15373,18 @@
   "143a5a8fc510100a",
   "e2c47aa5d657cfe2",
   "5d2903846efbac9b",
-  "41556eb5161999e8"
+  "41556eb5161999e8",
+  "ffcfc0c7cd918d22",
+  "4da897acbde4cd6a",
+  "a40c32fcf2058819",
+  "16ca9d575b032fee",
+  "177b77e19b784c0f",
+  "dfac396217392160",
+  "6009cd3f15de82a1",
+  "840158f18584f3a3",
+  "47ffafb6bfe0fedd",
+  "2699efdbfad9b111",
+  "c5cdfd777f0b8fbb",
+  "512c7dd9f1d0a8fd"
  ]
 }
