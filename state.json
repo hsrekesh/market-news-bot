@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "919dfe21e87709a6",
-   "impact": 3,
-   "line": "World oil prices are likely to fall on December 28.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdndjZzVqc0k1Q2hFWS0zVXRfSEZxUVhGQXo0a3NFZkpycTdTa28zamVyTm9YSTNsVXhISjR1VlRrVURvekpGTThlbVNrYzlzQk1nV0RGMTBGRjNqNWoyMk9XaUYwYnRVcWw2NlN0dmI5V2xkYWJHbWgwYWVZS2RrZGd5MjFsLVRUc2szeW9hQQ?oc=5",
-   "norm": "today s fuel prices december 28 world oil prices likely to fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global oil prices reduce revenue for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Vietnam.vn"
-   ],
-   "title": "Today's fuel prices (December 28): World oil prices likely to fall. - Vietnam.vn",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-27T23:10:10+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFNNcG9md2VjZXFQb2tCdWFOSGNQdVFNMldOdVFaU3NUc2JibXlRSlVqUHdmaURZNVh2LVZFelRxYmloQTZPdlRSaTI4cnVURXQzdGhxMC1qQlY3MjhCNDQxdkFrMkdvY1g1TWFhWkloYWJQRk9lYnlYMHFOdmZ1VnZR?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (SCC Online)",
+   "title": "Market regulator SEBI approved major reforms, including a one lakh rupee minimum application for small company share sales.",
+   "ts": "2026-12-30T09:01:42.513308+00:00",
+   "verdict": "positive",
+   "why": "Markets care because stricter rules and higher investment minimums for small company share sales help protect investors and reduce excessive speculation."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10094,6 +10079,26 @@
    "ts": "2026-12-30T07:45:14+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "0ee894e8e3087a26",
+   "impact": 6,
+   "line": "Market regulator SEBI approved major reforms, including a one lakh rupee minimum application for small company share sales.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFNNcG9md2VjZXFQb2tCdWFOSGNQdVFNMldOdVFaU3NUc2JibXlRSlVqUHdmaURZNVh2LVZFelRxYmloQTZPdlRSaTI4cnVURXQzdGhxMC1qQlY3MjhCNDQxdkFrMkdvY1g1TWFhWkloYWJQRk9lYnlYMHFOdmZ1VnZR?oc=5",
+   "norm": "sebi s big reforms 1 lakh minimum sme ipo application fpi disclosures and market infrastructure governance overhaul approved",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "SCC Online"
+   ],
+   "title": "SEBI’s big reforms: ₹1 lakh minimum SME IPO application, FPI disclosures and market infrastructure governance overhaul approved - SCC Online",
+   "topic": "SEBI market reforms",
+   "ts": "2026-12-30T08:30:11+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10101,7 +10106,7 @@
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T08:45:54.987722+00:00",
- "last_risk_check": "2026-12-30T07:46:02.212461+00:00",
+ "last_risk_check": "2026-12-30T09:01:42.513308+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10146,10 +10151,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 55,
-   "ts": "2026-12-16T10:45:49.462877+00:00"
-  },
   {
    "score": 55,
    "ts": "2026-12-16T10:45:49.462877+00:00"
@@ -11145,26 +11146,13 @@
   {
    "score": 50,
    "ts": "2026-12-30T07:46:02.212461+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-30T09:01:42.513308+00:00"
   }
  ],
  "seen": [
-  "b06837d70e4fb34f",
-  "9b97f0352ddda7a9",
-  "c29f3b29083df8fd",
-  "a74a728050fa0786",
-  "0d20e2e71b8ac461",
-  "462526f873de1de1",
-  "8c1f0509dc8f19ed",
-  "0280f9c8b90f4d7d",
-  "130c49080e42ffca",
-  "598da789704d5fa4",
-  "229829c5fb34946a",
-  "c0b7510e12b34cf3",
-  "5f49f494614c844d",
-  "81e1b1ca49186cf6",
-  "deaeaf4c27eaa061",
-  "00fbc49bf44e7609",
-  "6709a03a51fc3edf",
   "56b2932b731bfd72",
   "b17022d10a3a7054",
   "156088211a01443c",
@@ -15147,6 +15135,23 @@
   "24fcfe46e9f5f7f4",
   "9e18e0c03e08f334",
   "fdba27eabf8b84b8",
-  "0a096fbe86f1e161"
+  "0a096fbe86f1e161",
+  "ed19a464301ce89a",
+  "2ccea1f848de05f9",
+  "4108d851f5a50014",
+  "a759b54fd8897846",
+  "83617068c671d21d",
+  "bc41ec7fbeafd0e2",
+  "5c2a7dad0d3125fc",
+  "15f36864f14a9194",
+  "50f3da0b28e81ba5",
+  "e969733839249988",
+  "34873fb7d764de41",
+  "cc37a880d3048ed6",
+  "96700058536a0626",
+  "5b0699dff26fb5e2",
+  "0d9b80d85c7b6636",
+  "0ee894e8e3087a26",
+  "a03530d6afbe1d26"
  ]
 }
