@@ -14,63 +14,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "33584f872bd71b78",
-   "impact": 5,
-   "line": "Various market updates including crude oil easing, a stock crash, Yes Bank, and political developments were reported.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEp6NXlKYVpnTm16UTJFVnRudktZTFdOSHo4OEw5RFJPR0hkaGg5d1g5Y2s2dml5OVkyeHhFV2d5d3VoVzRfakRqTTdtQTV4WHB1aXdzcGxFRmxCRWFHeU9zR09naHRjcVJfOWNPblRxOE9LSEx5N05vQUd4bFFiYnZIQ3IwUG1ycXFSZUxhWFNhQVR5WXlUWEFVdXlEeWtu?oc=5",
-   "norm": "brent eases a 20 stock crash yes bank sheikh hasina s return and much more",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Brent eases",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Yes Bank mentioned",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "LinkedIn"
-   ],
-   "title": "Brent eases, a 20% stock crash, Yes Bank, Sheikh Hasina's return and much more - LinkedIn",
-   "topic": "Market roundup news",
-   "ts": "2026-12-28T05:19:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "af7685f25996d4f3",
-   "impact": 5,
-   "line": "Crude oil prices fell to $90.25 as traders considered the possibility of talks between the US and Iran.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmFLRXZNWXM2VVlMMTA4V2FfY0o4bUtVYWlhQkRKcm1MZ0EtMkhYM0p1T0xpTkY4ZGRIdUx0UG83c0hGVnRwREZOdGNQbVBoS2RYZjhWSmZnZXdqSG96S2NiYVEwTGY2b0JQUERkbXlyU1RIbnFBVmZRRThiMkdRZjBlQmE1d01UNnVMMktaRmY4RFk?oc=5",
-   "norm": "brent falls to 90 25 as traders weigh prospect of us iran talks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "Brent falls to $90.25 as traders weigh prospect of US–Iran talks - Goa Chronicle",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T05:38:10+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "69ce95d68bb174ce",
    "impact": 5,
@@ -10172,15 +10115,62 @@
    "ts": "2026-12-30T10:02:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "e9402c058caffc27",
+   "impact": 3,
+   "line": "U.S. crude oil stockpiles recorded a large weekly increase.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWE04dW9QY0xRNWx2X1ZLN1YxWk9STHVLN1NHRk1wWVMyaEREVHZhN0pORmpqZW9VMW9RX2dNUUtDTjcyeEhkS1lDMW53TERNV3ZPUmhfbEFqRGsxdEZmajV3ZU9ERGV3cDREYzZ4dDIwX1VZMVMyemptbWl0YVN1WTV5YWtLNVpnaE14MmN2REtzbUpLTlpGMWNkM0VwZ2pBNWc?oc=5",
+   "norm": "u s crude oil stockpiles post large weekly increase",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher U.S. oil stockpiles can put downward pressure on global crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "WSJ"
+   ],
+   "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase - WSJ",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T16:11:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1a946bf5177c57ab",
+   "impact": 3,
+   "line": "A US central bank official warned that automated software could cause sudden mass withdrawals from banks.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVm9fcWxHT1dwLWlkS05mbFlSNnpScEpKYkpRRWdoSlhJaF85Y0hkTjQ3bEVQX2hpS2pndjhCUHFoci1YR0lWNmd6azNXZy13SkROOEhPQi1qMWVIZEkyUnRqMGhqNWZISlhzQ0JfcmxiVHdsVDZRekVZTDNBOU5UcjZaY0pIZ290aEZ6VlI0Z2c1WVREczgxSFRVVFNveVo3clY1dDBxdmtRaEE2TUhVd0lB?oc=5",
+   "norm": "federal reserve governor warns ai agents could trigger bank runs",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Regulatory concerns over technology risks affecting deposits.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Federal Reserve Governor warns AI agents could trigger bank runs - NewsBytes",
+   "topic": "AI banking risks",
+   "ts": "2026-12-30T15:43:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Indian markets": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T15:16:03.699520+00:00",
@@ -10195,7 +10185,7 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
-  "39d74270c8d6c646": 1,
+  "39d74270c8d6c646": 2,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10224,6 +10214,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "ccaba1868da09f0f": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
@@ -11234,26 +11225,6 @@
   }
  ],
  "seen": [
-  "7346b92f8b4c4c83",
-  "fce05426a128ce75",
-  "344fddd74a47da07",
-  "4b2993cce1b226d2",
-  "785fbdfe67503390",
-  "d129828e39129501",
-  "41b1e2ac62034cad",
-  "e151780c3eaa629b",
-  "a3a5e11289b38afd",
-  "f7843603c405eef9",
-  "96d7aef2bb739488",
-  "17fd7889e0969fce",
-  "840d3c32b561e287",
-  "c3b3c9dde0bec10e",
-  "abe54743c262be20",
-  "4544418e13e4c7b3",
-  "abe97fed5854ba6d",
-  "4167afe4b629498b",
-  "378c5a13d4315e23",
-  "b0ca53b89a5cd897",
   "25ee4f8ae9400d15",
   "f7e457e25fad36f1",
   "adc7e47bd8a5ef74",
@@ -15233,6 +15204,26 @@
   "7558c18c0459fe05",
   "a859899974afaf53",
   "029f592d7e892b92",
-  "466b7004ec046897"
+  "466b7004ec046897",
+  "e7c6e20a48eeb4ea",
+  "321b319b349a47af",
+  "5876c1463d090ce2",
+  "01e9c23f0fde547c",
+  "d49edded704daecb",
+  "c1350f2f5dff295d",
+  "114c7f63024149fc",
+  "7189fd5463a687ca",
+  "2e97924e20cfbfb9",
+  "00b559b9774c9f10",
+  "249a2e371ba94f67",
+  "4a79170d943ab82c",
+  "c65e4c6a6b4d8a04",
+  "e258c6c37c4164c9",
+  "35ae5c67cc43c433",
+  "5de8bad798c011f2",
+  "e9402c058caffc27",
+  "709e3ec74c6c25a7",
+  "7c243ce5178a41a0",
+  "1a946bf5177c57ab"
  ]
 }
