@@ -145,26 +145,6 @@
   {
    "alerted": false,
    "category": "markets_regulation",
-   "id": "94b2aa32e1000d6c",
-   "impact": 5,
-   "line": "The stock market will watch upcoming factory output data and foreign investor activity this week.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0tQQTFqVVQ2YjRReGtOWWNCcXdHMjMzQW9yRHVsWkxGbnQ5X3k0YjZMLV9qc2dReWZnVTY4Vzhib2ZVZl9sT2ZZaUs1TWZFclRaYVFmNDBtRWQwcFlkSkVsZTQtZG4yY05QU0dFbURNZk9XVTRwclNLRExfdDhqdDRPWjZqRF9UVzlXMVlzcjdmX1RpX1B0VF9MbzlucHVKSlJDZUU3Ni1XNm1MMWx2eWFUNDFEbmhCN2fSAccBQVVfeXFMTkNPcFUxZEdmTERveVpBRE9oV3NqQVlFcFoxSzZSZklLcFZiSHQxRVlyV3czcmVNMC1ZMjN0RkMyT2NBckk4VWNINWRPMkduVmlDeWZoMG5ZTXlPVTBJMURvMWIxallaVml5ZG82c2NlWS1US3pYMlh6eVdiRnJlLVFxdVlBNUV2S2xWYUpWcmFvWi1wSkNoNmJ2M3VOMnJyd0IyQnBESS1uaDdIakIyOUotcnI3R0tXcWNJQnFVamFfWWJKTGhGZw?oc=5",
-   "norm": "stock market cues this week iip data fii activity and global developments in focus",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Outlook Money"
-   ],
-   "title": "Stock Market Cues This Week: IIP Data, FII Activity And Global Developments In Focus - Outlook Money",
-   "topic": "Weekly Market Cues",
-   "ts": "2026-12-27T13:40:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
    "id": "50bc8717ca47adfa",
    "impact": 7,
    "line": "Foreign investors pulled out Rs 1.06 lakh crore from Indian stocks during 2026.",
@@ -10256,6 +10236,32 @@
    "ts": "2026-12-30T05:24:16+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "26b1bee8a2bd05b3",
+   "impact": 4,
+   "line": "The US has struck Cuba, raising questions about whether India's oil import bill will increase due to crude oil price changes.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlEyRjFHSU1kUEJWaHNmR2FnWHNVa3kwUTduRzg4dWJKeHFMODNCVGdFNVFhQ0Fvc0NuelUtTEYzNWk5b0VUaExSWXNNLTZ2SkplNEtscGJZUExWN3FKWTZFMVlkMDlkeEsycjI0VW9OdmpJZkFZdVpiUTBjdThlZERJUHNKeFFDS3dMMVJaSmtOM3NUeDN4eFJ4bnF0eDRvazBFWEtFaEhPVUcwTlFMTlVzWlV2NWFIVW9qdkhVZTd2Q1AxVGhsQlhOdnk5VzA4ZW1CMEJRSnkxN0Fh0gHiAUFVX3lxTFBqYmFKUERaRFJMNFV6aTRwZlNocm5WT1c4akEwbWplY0R1ZjBBbGdHdU5fSEZWWkxFa3lqTkFwaDNzY3E1b0dNZFMwTWktOThleEFCckQ0QmxMZXNQdHJBa1hGeTQySUhqcjNvVTc1SzZRT0Y5MmozcmRTX0lUUTRPRzhTaFNKU1k3Z0JMdzJmQnlLbHZMTmloSlZRNUlnMmpMREthWHROZHF5eHc4Q0xxNDRNOFdhMWFoMzk5SVR2Z3BGNW9SZ2RkbDhoRHVXUmxBR0c1WkpaYVJDMXlpRm1BWUE?oc=5",
+   "norm": "us strikes cuba could india s oil import bill get bigger crude oil prices trump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price fluctuations impact energy companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "US strikes Cuba: Could India’s oil import bill get bigger? | Crude oil prices | Trump - Business Standard",
+   "topic": "US strikes Cuba",
+   "ts": "2026-12-30T06:47:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10273,6 +10279,7 @@
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
+  "32522b3be59d4706": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -11312,13 +11319,6 @@
   }
  ],
  "seen": [
-  "c83299c5e430aa72",
-  "403249e2c6a7c9a6",
-  "800ad76abe0a0383",
-  "8d998878699e1956",
-  "d187f3d5f608e969",
-  "7bdfbf094d69fc77",
-  "5c6155df0eb8f71f",
   "29995fcfec8aba09",
   "9fe6ba5c26e738e3",
   "cad5c5d8c4776cef",
@@ -15311,6 +15311,13 @@
   "5b05ee89a1cf8a80",
   "b283454356064a23",
   "28f424367e600029",
-  "1629e6eaa5d7e3f0"
+  "1629e6eaa5d7e3f0",
+  "2d92c92100b2e61a",
+  "40a3eb02eba72078",
+  "c700ae3b855cde43",
+  "ff915541a0022075",
+  "cc414a93ba5be12d",
+  "85d16d04f59e5675",
+  "26b1bee8a2bd05b3"
  ]
 }
