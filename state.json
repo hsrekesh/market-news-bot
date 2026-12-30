@@ -159,29 +159,19 @@
    "ts": "2026-12-30T20:16:11.829655+00:00",
    "verdict": "positive",
    "why": "Markets care because easier access to a large buyer like China can increase revenues and growth for Indian chemical makers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Times)",
+   "title": "The US Federal Reserve has signaled that it may raise interest rates further to control price increases.",
+   "ts": "2026-12-30T20:46:08.978827+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher US interest rates draw global money away from developing countries like India, putting pressure on Indian currency and stock markets."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "2b4baa9df90e3459",
-   "impact": 5,
-   "line": "Donald Trump labeled the US Federal Reserve as the biggest enemy of the United States.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkw1eEREN09oOFdyTnVtSHdvbFhlM1ktNGFQbU8zOHZodVRjS1RoeVFOUGg1RVJ4Zld3S1djTm1nOFd2WVlnd1pIZ2t6RzJlUC02VGdvTWZ2UHRtN1g2Y2M3NndkYVktN0dnNkJyOHJ1VlR3OFF2MDAzbk9FRGpFY0U1UXJBM3dYQjFFeHdOaXVseFcxSl92c3JjV1VfWVpIRE1uM2w1Z0RWeWRZMEVFVGRwYTNOYUNW?oc=5",
-   "norm": "trump calls federal reserve biggest enemy of us worse than china or russia",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Türkiye Today"
-   ],
-   "title": "Trump calls Federal Reserve 'biggest enemy' of US, worse than China or Russia - Türkiye Today",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-28T08:33:13+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -10307,6 +10297,32 @@
    "ts": "2026-12-30T19:42:10+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ec77ee26527c40b1",
+   "impact": 5,
+   "line": "The US Federal Reserve has signaled that it may raise interest rates further to control price increases.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
+   "norm": "fed signals more us interest rate rises to keep inflation in check",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign investors may pull money out, affecting market liquidity.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Times"
+   ],
+   "title": "Fed signals more US interest rate rises to keep inflation in check - The Times",
+   "topic": "US interest rates",
+   "ts": "2026-12-30T20:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11364,10 +11380,6 @@
   }
  ],
  "seen": [
-  "c1d9ae080718723d",
-  "798672fa1ba6c666",
-  "c1c83e8951aa5fe5",
-  "844a003b80581d3f",
   "a183935236d85c0a",
   "6578da6b46a3422e",
   "a68a6c120f8a7f53",
@@ -15363,6 +15375,10 @@
   "6e879d9499f62aea",
   "3a2edf9da09890d1",
   "4d1c164a41fc713c",
-  "e220bb10f282391c"
+  "e220bb10f282391c",
+  "b497d9c154477620",
+  "9be0789f9f9d2f80",
+  "56ddc50a87b8f3ed",
+  "ec77ee26527c40b1"
  ]
 }
