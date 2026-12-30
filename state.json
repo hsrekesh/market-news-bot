@@ -104,26 +104,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "abee548a05729383",
-   "impact": 7,
-   "line": "Foreign investors pulled out more than one lakh crore rupees from Indian stocks in 2026.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEl4YjlxVHpORmtDaUFYOTltZ2ZZNHhOeExyenpLVUNGLUxQbTMwdlRTTFlGNlRVbHJUb0ZJZE5JZzk2WTZFUHN1cTUtZVNmQzlFZThjT1JUWGZvdW5FdFRRaV91c1BTbWxjT2pMM250UGR4UURDbVRWVXpOa3JidWkzaDAxWFdsbEtOS25ZamlzZHM1U0lmY0tQcktCQTk0dTR1ZGZuWnczNHo1YXVHa3QyNlJKWUlVeFFVNDNWbWJLUjRHaDhUOThvTC04YVdGbXVv0gHYAUFVX3lxTE4wVzMyOURRaGV6bWExcTZwU1NKbTRFR1V1UzNwcHRpdjctWnExTUUxTnVOdHNfSmYwOENIVTFTVUtsUzJLZWctWFlIakxvTjZrWk9sdG5DQjFBN0tWcklIeE9QMlJ3RWdodC11Yi14UlRTeTNiMFBSaHNkYk8zS2RFcVVaVTBpNUVmLXllaC1VNmphUXcxUWpfV1oySHQyc0hraXJqdGhhVUxCQkRhcnZ5SDU5bUxma1dnejMyZ05qUTJjQW5TMl9qRndTZS1vd0FjWjk5MEhmbg?oc=5",
-   "norm": "fpis pull out 1 06 lakh crore in 2026 will earnings recovery bring foreign investors back in 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "FPIs Pull Out ₹1.06 Lakh Crore In 2026: Will Earnings Recovery Bring Foreign Investors Back In 2027? - Free Press Journal",
-   "topic": "Foreign investor outflows",
-   "ts": "2026-12-27T06:45:42+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "d4c126087dd57a36",
    "impact": 7,
@@ -10169,6 +10149,32 @@
    "ts": "2026-12-30T04:07:12+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "b7df9cfd63cdaaeb",
+   "impact": 3,
+   "line": "Indian stock markets are expected to open on a positive note today.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDdnLUxBNlluZmQ3SzFxM0JYWjlISTl6a1JNdDNXTjJYZGpjdWZ3LTdJMmtGdklUTnhrc3VLRG9QMW9sTDVFTUxBZUJCLVRYOWdoNVZWbXllaXYtVWwxT0VUNzM0QXpkTVJ0OVNMcjAxSzZObUdxcUZlckRfZkwzaVljdUMxMnM5c2w0aHYzX0paUENVVXAzQ2NIaGpUWjh2VS1TajdzbDc1SkNqcHlqdTNoYnNSa084YXV4QXhKX0Y4YnNsZmtFTVJzMDlXM3ZySWJ0cER3d3VGd0lObkw3NQ?oc=5",
+   "norm": "pre market 30 december 2026 gift nifty signals positive start as traders track crude oil and global cues",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Traders are actively tracking crude oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Pre-Market 30 December 2026: GIFT Nifty Signals Positive Start as Traders Track Crude Oil and Global Cues - Kotak Neo",
+   "topic": "Pre-market trading cues",
+   "ts": "2026-12-30T02:40:37+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10208,6 +10214,7 @@
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b5f5fbefd7070af9": 1,
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11223,21 +11230,6 @@
   }
  ],
  "seen": [
-  "9fbc2285c356ab3f",
-  "25c2e6a6505b94ed",
-  "5cfc5ff6049ba31f",
-  "e63fca06728526d6",
-  "f0449bf9cc46d440",
-  "aeef87de5a7d3369",
-  "b191b6ddecf24e62",
-  "97fb253fac2d5f65",
-  "16887ede0cad61d1",
-  "562b796c532f8a6f",
-  "434359a27ca8581a",
-  "a69c5ae4e53a84db",
-  "9718d0cb4788df48",
-  "6ce154dbc2ce24ef",
-  "a59976cbfbb7d845",
   "f0a6e1a3c1d550b0",
   "06920dd53085b3c0",
   "16fff26d25f58acc",
@@ -15222,6 +15214,21 @@
   "87578496753aeec6",
   "bd16d09d0984ab77",
   "16c287b3156e3000",
-  "16640c6844135a62"
+  "16640c6844135a62",
+  "7dcb7e494ed3b6bf",
+  "fa229068cb85f8f0",
+  "9248ef34d8865d09",
+  "b1a88ea399adad46",
+  "32807e21a57c7b80",
+  "348345fcd21395ba",
+  "659eb480c68e9962",
+  "9110c67a3577c285",
+  "a08f9f4b29f60f01",
+  "2bfa28789fb9ab3b",
+  "6f55dde48b2c8a16",
+  "5723bb7663e7583a",
+  "7d7607aaa8fe034d",
+  "9f3b5bfd04862223",
+  "b7df9cfd63cdaaeb"
  ]
 }
