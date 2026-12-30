@@ -139,86 +139,19 @@
    "ts": "2026-12-30T14:15:59.626684+00:00",
    "verdict": "negative",
    "why": "Investors care because a sudden jump in bad loans can wipe out bank profits and restrict money flow across the entire economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "US inflation remains high, meaning the US central bank may keep borrowing costs elevated for longer.",
+   "ts": "2026-12-30T14:31:19.011653+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets care because higher US interest rates draw money away from emerging economies, affecting currencies and stock prices globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "f6da5628a7634419",
-   "impact": 7,
-   "line": "The Reserve Bank of India's policy committee started a three-day review meeting amid discussions on potential interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjdPMVJkWTVhNGR2ci11UEQ3aUNob1ZTeWdoTHAtMVpfM3BlYkwyNUZNX2wxRlB6MjlZNFBlUUlzSEFGMlJaNkZMRmk5SU1TcXAwRkVjV09OaVFlY0g2YUJIWEhERW5fSDBFVkJMWWFvQV84aHFsWTFxZk5vYXdweFd4VmdLQnlRUkozVFFRSFR0cmlNUXNYREt2OHBxZUFadXc?oc=5",
-   "norm": "rbi mpc begins three day review amid divided calls for 25 50 bps rate hike",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Interest rate changes affect both loan demand and deposit costs for banks.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher borrowing costs can slow down home sales and property demand.",
-     "sector": "Realty"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "DD News"
-   ],
-   "title": "RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike - DD News",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-28T03:06:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "263e78594074056a",
-   "impact": 4,
-   "line": "Donald Trump called the US central bank America's biggest enemy and demanded lower interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnlLM0pIcERpdTdVUWQyZFQzTWkxSnRVcVpta1hITlFpWWVuVjAzQ19NaHZOcG5xaGtVX1d4RGlhdHVWY2QtV09oMTNXQk5Sc29acE1xdFFnSWdubFFmTGlGWnpIYktFTXRUWmF5SWZHOVBlXzBzUXhQcWhxa2F6SUJwOEpQOXFQWVEwLXVpSE5qZnFJbnk1YWF6V013T01XZEh4ZzNfTDJWS3FGeE5JODh0QmlVaVBEZ0FlUUJab0hoOWdVM2dkeVpRM0oyMXZOb2hidmJFTnNuVFF6Q3fSAeMBQVVfeXFMT1hhdmM5bHNfeTVWSEc3YnIzUWtBUmFvb2JzOGpaLWQ0bHNuV1RKY2l2RXpGZUJfMlRlMTNCZHlDUVJMZXJvQklKdzJoZnVXOHlOVFBrQXgtc3pVR003Z3pvbXI1WGNBa3g5YTIyTTRSWW9JcG1XR2Z4XzhOMjQ3dTZrTm1OUUxpT3BYRUJNSHpEaUtSLWpqelowMWJ3Y0p5a3F6cEwxOEFLNjZHQVZFNnQ5TktHdEpna3pZSjBtdjFWT2g5UE5OcEpWLVJGTWhYQ29OOUt4UU4wNXVVRERKLUJTMms?oc=5",
-   "norm": "trump calls federal reserve america s biggest enemy ahead of china and russia demands lower interest rates",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "News9live"
-   ],
-   "title": "Trump calls Federal Reserve America’s ‘biggest enemy’, ahead of China and Russia; demands lower interest rates - News9live",
-   "topic": "US interest rates",
-   "ts": "2026-12-28T04:48:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bb30b95bd96985d8",
-   "impact": 5,
-   "line": "Crude oil prices fell after Donald Trump ruled out immediate military action against Iran.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT1RXVlNkSzhUcjh2S0d0cUxwaUVibThIRVJnc01rS3M5YXB5TXdaQ2hweFRuY1NZWnRHUDFKV0hFZzY0RkNRWWRVSHZWeXlOTHpFaWxsWHhueUVIeWlpdjNPbmhoa1I0S2NDS3E0WEhjRXEtU2t3aGtsRjktR0c1akZ6VGpNX1JvVHhEODVJVGo4VmJuY2xvUnNfVEdkclpWYVl1bmM5WXNFb3UtZS1zSUVFRkZTbFBkM1V1MlRtaVRvSXo3T0tr?oc=5",
-   "norm": "crude oil falls as trump rules out immediate military action against iran by kedia advisory",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for upstream oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Crude Oil Falls As Trump Rules Out Immediate Military Action Against Iran By Kedia Advisory - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T04:57:46+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10279,7 +10212,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "RBI stress test flags capital pressure at NBFCs under severe credit and borrower-default scenarios - Moneycontrol.com",
    "topic": "NBFC stress tests",
@@ -10317,6 +10251,78 @@
    "ts": "2026-12-30T13:10:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "6abbe8529399079e",
+   "impact": 5,
+   "line": "US inflation remains high, meaning the US central bank may keep borrowing costs elevated for longer.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
+   "norm": "us inflation stays hot why the federal reserve may keep interest rates higher for longer",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign funds moving out of emerging markets can pressure local financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-30T13:58:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5d2903846efbac9b",
+   "impact": 3,
+   "line": "Crude oil price trends depend heavily on China's future demand.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOWkzWWN3M1ZSek9wYm5KdVlxRjFLQ0pkVnM4VkYtc3dUbnl2ak9RQ3pvNm5ZUnV2OTByVU11Yll1V1IyNUhnSnJxNHhpekd5dlBCMzdiMzNrc3hOb2NvZk1rRDh4Z0laeDF6dWt6bnZrUnpWR25nTm1xNXNKOUQwSGhJRXhjN3c5UndOLUhEMzJXNDhFM2RFV2xFbFNYLU90dTVhX3h4ZllzZ01CcW9pUlVVNG9nSDZZb21QRUN1NmhJMkVUcnppaUJFVEZEelUzelMybEFlWnc3UU9mc1BDSFF3?oc=5",
+   "norm": "brent s outlook hinges on china s oil demand forecast as of 30 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil demand trends affect energy companies and fuel pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "LiteFinance"
+   ],
+   "title": "Brent's Outlook Hinges on China's Oil Demand. Forecast as of 30.12.2026 - LiteFinance",
+   "topic": "Crude oil demand",
+   "ts": "2026-12-30T12:13:04+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "41556eb5161999e8",
+   "impact": 3,
+   "line": "An industry body has asked the government for tax and customs duty changes for electronics in the upcoming Budget.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFE5VE1IaTFDUC15UGZTOU5JSVMwUjlOUlRFdEJjcTRHd0txU3otRFlnMTVuODRSSENQZlVHZlZ1VnVVby1yZ0JjbEV3VW9pQlpLU1F4eWxFak8ydFVpR3AyR2RaMEpyWlFzaDdybmhHTHNJVnNodGtMRlZhVGtkMzJkaHV5SXoySTkycVJzdFBBQWlVcDhFVkVlVVl1Z1Q2dGV5M0NHNUQ4TVpyLUZkdVJ1Ylk0MnhLeDFRZVpTRQ?oc=5",
+   "norm": "consumer durables electronics need customs duty tariff classification measures in budget industry body",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "tennews.in"
+   ],
+   "title": "Consumer durables, electronics need customs duty, tariff classification measures in Budget: Industry body - tennews.in",
+   "topic": "Consumer electronics budget",
+   "ts": "2026-12-30T14:24:18+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10330,7 +10336,6 @@
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
-  "143a5a8fc510100a": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10343,11 +10348,9 @@
   "512c7dd9f1d0a8fd": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5d2903846efbac9b": 2,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
-  "6abbe8529399079e": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
@@ -10367,6 +10370,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "ecb778b2c4c42b56": 1,
   "ee73408efaa7668b": 1,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
@@ -11376,24 +11380,6 @@
   }
  ],
  "seen": [
-  "af2df6501aff2b50",
-  "b56545c750f69f8c",
-  "7d344f6140f5d7a4",
-  "67906eebfc8dc8c6",
-  "97ca6d74a52ab391",
-  "a5e55c406444a0ff",
-  "d685d6621625bd75",
-  "973c7801d446bf97",
-  "df5faf504bfbba92",
-  "116cb283a9437dc6",
-  "b61c095d82fc3cb8",
-  "4cd4b8e6a2807555",
-  "809deaca6292808e",
-  "cf1344eca675b062",
-  "1d0da2d2dd01b049",
-  "de4906d318fc4468",
-  "ffac7b3b04783958",
-  "c265e9f72c255a56",
   "9e7c31b50e430f19",
   "29ae840ade1e62e2",
   "df9078056bd37a0c",
@@ -15375,6 +15361,24 @@
   "99898251d355d3f4",
   "672a2ddbeec1af01",
   "e9f55615353682b7",
-  "8c56fe02d4ffc477"
+  "8c56fe02d4ffc477",
+  "153d1df85a31109a",
+  "153695275348a73b",
+  "871833c73d446b6f",
+  "0b9ebd878e842891",
+  "c0f0f52c70e8de36",
+  "caec5c2fe00e411b",
+  "12e79d7348f5817e",
+  "89e71471efaf328a",
+  "bb823d9994ff12a8",
+  "7d587bb05eaad9bc",
+  "23999d24c9b232a2",
+  "89fd06c328af29bb",
+  "17bc39854007f5e8",
+  "6abbe8529399079e",
+  "143a5a8fc510100a",
+  "e2c47aa5d657cfe2",
+  "5d2903846efbac9b",
+  "41556eb5161999e8"
  ]
 }
