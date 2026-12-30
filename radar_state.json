@@ -54,36 +54,36 @@
   "count": 0,
   "history": [],
   "last": {
-   "nifty": 25390.65,
-   "ma50": 24799.7,
-   "ma200": 24021.28,
+   "nifty": 25274.85,
+   "ma50": 24852.74,
+   "ma200": 24023.83,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.53,
-   "vix": 12.95,
-   "vix_5d_chg": -3.29,
-   "breadth": 59
+   "swing5": 0.49,
+   "vix": 13.1,
+   "vix_5d_chg": -3.82,
+   "breadth": 55
   }
  },
  "watchlist": [
-  "ITC.NS",
-  "INDUSINDBK.NS",
-  "ASIANPAINT.NS",
-  "ULTRACEMCO.NS",
-  "NTPC.NS",
-  "BRITANNIA.NS",
+  "TATACONSUM.NS",
+  "BEL.NS",
   "MARUTI.NS",
+  "HINDALCO.NS",
+  "ASIANPAINT.NS",
+  "SUNPHARMA.NS",
+  "BRITANNIA.NS",
+  "SHRIRAMFIN.NS",
+  "RELIANCE.NS",
+  "EICHERMOT.NS",
+  "INDUSINDBK.NS",
+  "NTPC.NS",
+  "BAJAJFINSV.NS",
   "ADANIENT.NS",
-  "CIPLA.NS",
-  "ADANIPORTS.NS",
-  "DRREDDY.NS",
-  "TECHM.NS",
-  "NESTLEIND.NS",
-  "GRASIM.NS",
-  "TATACONSUM.NS"
+  "TECHM.NS"
  ],
- "last_morning": "2026-12-29",
+ "last_morning": "2026-12-30",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -734,15 +734,15 @@
    }
   },
   "HINDALCO.NS": {
-   "ts": 1797304667.7915735,
+   "ts": 1798600643.6371813,
    "data": {
     "metrics": {
      "pe": {
-      "value": 10.17,
+      "value": 10.16,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 10.17,
+      "value": 10.16,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -766,7 +766,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 0.55,
+      "value": 0.54,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -776,10 +776,25 @@
     },
     "companyName": "Hindalco Industries",
     "industry": "Metal Mining",
-    "percentChange": "1.79",
+    "percentChange": "-1.50",
     "yearHigh": "1179.35",
-    "yearLow": "831.05",
+    "yearLow": "835.80",
     "news": [
+     {
+      "title": "Metals producers face contrasting fortunes in 2027 after a robust 2026",
+      "link": "/market/mark-to-market/india-steel-aluminium-stocks-outlook-2027-11798091327133.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thursday, Dec 17 | Full list here",
+      "link": "/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mutual funds reshuffle portfolios: Which large-, mid-, small-cap stocks did fund managers buy and sell in November 2026?",
+      "link": "/money/personal-finance/mutual-funds-reshuffle-portfolios-which-large-mid-small-cap-stocks-did-fund-managers-buy-and-sell-in-november-2026-11797327839622.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
       "link": "/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
@@ -803,21 +818,6 @@
      {
       "title": "Metal stocks to buy! APL Apollo Tubes, Hindalco: Axis Sec lists 2 conviction picks post Q2 results 2026; check targets",
       "link": "/market/metal-stocks-to-buy-apl-apollo-tubes-hindalco-axis-sec-lists-2-conviction-picks-post-q2-results-2026-check-targets-11794986876146.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Top stocks to watch today: Tata Motors PV, Eicher Motors, Hindalco shares in focus on Monday, 16 November | Full list",
-      "link": "/market/stock-market-news/top-stocks-to-watch-today-tata-motors-pv-eicher-motors-hindalco-shares-in-focus-on-monday-16-november-full-list-11794793810051.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Hindalco shares jump 22% in a year: Should you buy or sell after Q2 results 2026? What brokerages say, price targets",
-      "link": "/market/stock-market-news/hindalco-shares-jump-22-in-a-year-should-you-buy-or-sell-after-q2-results-2026-what-brokerages-say-price-targets-11794025738874.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Hindalco beats Q2 estimates as strong metal prices offset rising input costs",
-      "link": "/companies/company-results/hindalco-beats-q2-estimates-as-strong-metal-prices-offset-rising-input-costs-11793962947194.html",
       "source": "IndianAPI"
      }
     ],
@@ -1895,15 +1895,15 @@
    }
   },
   "ASIANPAINT.NS": {
-   "ts": 1797995827.040136,
+   "ts": 1798600648.8589373,
    "data": {
     "metrics": {
      "pe": {
-      "value": 29.23,
+      "value": 29.25,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 29.23,
+      "value": 29.25,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -1927,7 +1927,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.13,
+      "value": 1.16,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -1937,10 +1937,15 @@
     },
     "companyName": "Asian Paints",
     "industry": "Chemical Manufacturing",
-    "percentChange": "-2.74",
+    "percentChange": "-1.10",
     "yearHigh": "2914.30",
     "yearLow": "2116.00",
     "news": [
+     {
+      "title": "Monday Motivation: How asking the right questions mentors teams",
+      "link": "/mint-lounge/business-of-life/monday-motivation-asian-paints-r-seshasayee-mentorship-leadership-11798180298468.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
       "link": "/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
@@ -1974,11 +1979,6 @@
      {
       "title": "FMCG stocks recover from six-month correction; Anand Rathi picks 4 stocks for up to 57% growth opportunity. Time to buy?",
       "link": "/market/stock-market-news/fmcg-stocks-recover-from-six-month-correction-anand-rathi-picks-4-stocks-for-up-to-57-growth-opportunity-time-to-buy-11794912749464.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "India's biggest small-cap mutual fund adds 8 stocks, exits 4 in October 2026; ITC tops fresh buys; expense ratio rises",
-      "link": "/money/personal-finance/indias-biggest-small-cap-mutual-fund-adds-8-stocks-exits-4-in-october-2026-itc-tops-fresh-buys-expense-ratio-rises-11794625744671.html",
       "source": "IndianAPI"
      }
     ],
@@ -2535,12 +2535,104 @@
      }
     ]
    }
+  },
+  "TATACONSUM.NS": {
+   "ts": 1798600632.326181,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 48.83,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 48.83,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 8.02,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 8.07,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.11,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 11.83,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 24.65,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.89,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 1.57,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Tata Consumer Products",
+    "industry": "Food Processing",
+    "percentChange": "-2.81",
+    "yearHigh": "1282.65",
+    "yearLow": "916.60",
+    "news": [
+     {
+      "title": "This Tata group stock falls over 5% today; what’s driving the decline? Experts weigh in",
+      "link": "/market/stock-market-news/this-tata-group-stock-falls-over-5-today-what-s-driving-the-decline-experts-weigh-in-11798521537390.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+      "link": "/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Best Tata Group stocks to buy: Tata Power, Voltas, Tata Consumer Products; check price targets",
+      "link": "/market/stock-market-news/best-tata-group-stocks-to-buy-tata-power-voltas-tata-consumer-products-check-price-targets-11797475562648.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India-US trade deal: 30 stocks in focus as 15 sectors eye export gains from lower tariffs;who benefits? Experts weigh in",
+      "link": "/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets",
+      "link": "/market/stock-market-news/top-4-stocks-to-buy-up-to-21-upside-jefferies-picks-fortis-tata-consumer-star-health-upl-check-price-targets-11796804666113.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13% - Gainers list",
+      "link": "/market/stock-market-news/tata-sons-ipo-plans-listing-approval-impact-big-jump-tata-investment-tata-chemicals-surge-up-to-13-gainers-list-11796098154410.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola",
+      "link": "/companies/news/india-orders-tougher-surveillance-of-packaged-water-scrutiny-set-to-cover-pepsico-cocacola-11795676849195.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Food companies turn to technology to pack more nutrition into everyday diets",
+      "link": "/companies/news/india-fmcg-companies-nutrition-fortified-foods-protein-products-11795159893908.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 33.83,
+    "promoter_pct_change": -0.01
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 37,
-  "today": "2026-12-29",
+  "used": 40,
+  "today": "2026-12-30",
   "today_used": 3
  },
  "plans": [
@@ -3022,7 +3114,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.5,
-   "nr1": -0.65
+   "nr1": -0.65,
+   "r5": -1.0,
+   "nr5": -1.31
   },
   {
    "sym": "TRENT.NS",
@@ -3036,7 +3130,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 1.22,
-   "nr1": -0.65
+   "nr1": -0.65,
+   "r5": 0.47,
+   "nr5": -1.31
   },
   {
    "sym": "BHARTIARTL.NS",
@@ -3066,7 +3162,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -4.02,
-   "nr1": -0.65
+   "nr1": -0.65,
+   "r5": -3.18,
+   "nr5": -1.31
   },
   {
    "sym": "INDUSINDBK.NS",
@@ -3080,7 +3178,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -1.95,
-   "nr1": -0.65
+   "nr1": -0.65,
+   "r5": -0.54,
+   "nr5": -1.31
   },
   {
    "sym": "ADANIENT.NS",
@@ -3094,7 +3194,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.11,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": -0.43,
+   "nr5": -1.13
   },
   {
    "sym": "DRREDDY.NS",
@@ -3108,7 +3210,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.44,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": 2.34,
+   "nr5": -1.13
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -3122,7 +3226,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.46,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": -0.64,
+   "nr5": -1.13
   },
   {
    "sym": "CIPLA.NS",
@@ -3150,7 +3256,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.46,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": 0.35,
+   "nr5": -1.13
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -3164,7 +3272,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.46,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": -0.64,
+   "nr5": -1.13
   },
   {
    "sym": "SBILIFE.NS",
@@ -3414,7 +3524,9 @@
    "sent": null,
    "fund": 60,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.51,
+   "nr1": 0.44
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -3426,7 +3538,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.22,
+   "nr1": 0.44
   },
   {
    "sym": "ITC.NS",
@@ -3438,7 +3552,9 @@
    "sent": null,
    "fund": 83,
    "verdict": "PASS",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.29,
+   "nr1": -0.46
   },
   {
    "sym": "INDUSINDBK.NS",
@@ -3450,7 +3566,9 @@
    "sent": null,
    "fund": 60,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -0.51,
+   "nr1": 0.44
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -3462,7 +3580,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.32,
+   "nr1": 0.44
   },
   {
    "sym": "ULTRACEMCO.NS",
@@ -3474,7 +3594,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.22,
+   "nr1": 0.44
   },
   {
    "sym": "NTPC.NS",
@@ -3485,6 +3607,68 @@
    "tech": 44,
    "sent": null,
    "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend",
+   "r1": -0.63,
+   "nr1": -0.46
+  },
+  {
+   "sym": "TATACONSUM.NS",
+   "name": "Tata Consumer",
+   "date": "2026-12-29",
+   "close": 1095.800048828125,
+   "overall": 54,
+   "tech": 45,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BEL.NS",
+   "name": "Bharat Electronics",
+   "date": "2026-12-29",
+   "close": 400.0,
+   "overall": 45,
+   "tech": 8,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "MARUTI.NS",
+   "name": "Maruti Suzuki",
+   "date": "2026-12-29",
+   "close": 12963.0,
+   "overall": 38,
+   "tech": 30,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "HINDALCO.NS",
+   "name": "Hindalco",
+   "date": "2026-12-29",
+   "close": 901.7000122070312,
+   "overall": 44,
+   "tech": 29,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ASIANPAINT.NS",
+   "name": "Asian Paints",
+   "date": "2026-12-29",
+   "close": 2450.0,
+   "overall": 49,
+   "tech": 15,
+   "sent": null,
+   "fund": 100,
    "verdict": "BLOCK",
    "regime": "uptrend"
   }
