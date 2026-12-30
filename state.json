@@ -349,35 +349,19 @@
    "ts": "2026-12-30T00:31:13.384693+00:00",
    "verdict": "positive",
    "why": "Markets care because oil prices directly affect the import costs and inflation of oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Brent crude oil prices slipped below $90 per barrel due to inventory builds in the US and attacks near Hormuz.",
+   "ts": "2026-12-30T00:45:53.186333+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce import costs and inflation risks for energy-importing nations like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "a3ed4e700722f268",
-   "impact": 4,
-   "line": "Russia launched missile and drone strikes across Ukraine immediately after a Christmas ceasefire ended.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbUtXTE9aMVA1WHpZbXpCbTFEaGNkVGI3cVJpRkdBYUxqV2lXN0ZmeHRzWWoyMFdvbzJUV1VqMThBUGpJUlJyemhNVTd0c2s0YkxhMzJfU2V1V2F2VE9uZU9ILW5Nc2c0ME8zUnNLcTY2cnFVX1JyN1RxVUN5RW9teTVPY1pLM3VId096OTJ1NjF3dW42bXR3a2MwanBUOTl4Wl84QUxWbnlwY2kxM1h6eVYxbG9iOXRtcTQ3ZlZIQ2cyeTBTRC0zem5QVnM4SjJLeWtsRkl2bUpSNUlU0gHqAUFVX3lxTFBuTVNoQVltelRlSlZ4NWtwY0hwbTV0alBNNC1hZGRpV1ZsRjJZR21NWmZWY2xWUi0tUGVLZkZLV0kyT1ItZC1KYzF2blJyR0JTVWlnZmotZGJLVko4TGpuT0xLNUVOSF9iYXg0ekVJakpnb1lFMEhwcWpQRGJuVWREaDFrVDZUZXZHUVZld09lUFhDNGEyeXNtdjkyTHlNejlzNU9QbkI3R1BoQ0FUVjJtXzdMMjEwazNyRUkwZmh1U01ndkpvbTlBT3hOWkwwenUxTUc1ZGQ0QWUtb3dVc0REeE40c1BQdHNrZw?oc=5",
-   "norm": "russia launches missile drone strikes across ukraine less than an hour after christmas ceasefire ends",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Ongoing geopolitical tensions can create volatility in global oil and energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Outlook India"
-   ],
-   "title": "Russia Launches Missile, Drone Strikes Across Ukraine Less Than An Hour After Christmas Ceasefire Ends - Outlook India",
-   "topic": "Russia Ukraine conflict",
-   "ts": "2026-12-26T16:36:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10417,6 +10401,32 @@
    "ts": "2026-12-30T00:22:03+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f231b40f6ca8c801",
+   "impact": 5,
+   "line": "Brent crude oil prices slipped below $90 per barrel due to inventory builds in the US and attacks near Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5",
+   "norm": "oil prices today brent slips below 90 as hormuz attacks and us inventory build weigh on market",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices impact the real-time pricing dynamics for energy firms.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market - NDTV Profit",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T00:30:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10430,6 +10440,7 @@
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
+  "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "2a05ee6d01bc60db": 1,
@@ -11469,18 +11480,6 @@
   }
  ],
  "seen": [
-  "cb252157da65801f",
-  "6e536e2bfc4fd0d8",
-  "8174391938f75de2",
-  "15ffed63e5ea3256",
-  "fec9dc645d322dcb",
-  "9a0419809264935f",
-  "c518b176fab7f09e",
-  "774c8d972abada26",
-  "8a95572f17649abf",
-  "b26bc55b420eff7a",
-  "2786c8a14ba9d9a3",
-  "fdef12fdc36f307a",
   "0f17cc9eb43a5995",
   "5d71eb5850545edf",
   "27c154f6f9713b4d",
@@ -15468,6 +15467,18 @@
   "45daf210c5dd858f",
   "b18a4471042a0276",
   "44c8bd3e6772bc0b",
-  "58215996fc9d64f6"
+  "58215996fc9d64f6",
+  "cac3f4f9535ba370",
+  "ec33a92644a492ad",
+  "9d4a993c2811946d",
+  "44b89d27d72feb3f",
+  "77d8e8c6563313ef",
+  "f3e111202e398d85",
+  "b86a9f290aecae26",
+  "6619acb89de28be7",
+  "56ddd5109971adad",
+  "97ffb63550d12bee",
+  "23a7ba1d64cc5a16",
+  "f231b40f6ca8c801"
  ]
 }
