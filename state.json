@@ -95,32 +95,6 @@
   {
    "alerted": false,
    "category": "monetary_policy",
-   "id": "09f01650cb91bc59",
-   "impact": 5,
-   "line": "Reports suggest the US central bank may keep raising interest rates in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
-   "norm": "the fed is expected to continue raising interest rates in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten financial conditions and affect emerging market flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "SteelRadar"
-   ],
-   "title": "The Fed is expected to continue raising interest rates in 2027 - SteelRadar",
-   "topic": "US interest rates",
-   "ts": "2026-12-27T08:05:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
    "id": "68c433b8a87d0337",
    "impact": 5,
    "line": "The United States central bank continues its efforts to control rising prices into the year 2027.",
@@ -10183,6 +10157,37 @@
    "ts": "2026-12-30T04:57:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "dfc5ded13920c8b1",
+   "impact": 4,
+   "line": "A review of the 2026 commodity market shows crude oil, coal, and zinc prices rising while gold and silver fell.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMERyRmNncVNlSzBRQXlpai1jQlNjT0ozMV96VmF2WmxwYTBhcmU3RTFOV2tNZllnU0tCT2tXempadjNpYlJ6NHhTTmdfX2VHQnZOTElqMTZYdWVLcG9FUTFfR1QwQkVjOTVVZFMtZzFEckRncDJ2RmxBNU1lYk5rbVo5czZRSFJtcklXQ3NvNzRCelNici1SX1ZXRzdmTkxZeEl2UE1nQnJzY0Y5dVU2Q1A2MDlndHZ3YlE0RFNyQk84Zkt5OWZ2Smtn0gHPAUFVX3lxTFBoMXdOcEVWR0s3VG91MTdQOU1aN0JOWVF4NWtNX3FMa0o2NlNkLXFrVFlmOEtIaXdMc0JpZ0h5dy03SVhKbVIzUHQtVnFFVnNuTGhWX3NLek5Kb3U5Wm1oRXVvdWdNMXo2TUZEOXl2Um1oRlhteFJwWWdPV1prRHY4Y3ZaRm8yMV9raXFvVDVvSmhFc2xKM2pmcEpDN2cyd3Y0MGVrMnhMREVYSGpud2ViM3RtMzA5MThaQ0hDUW1OSVByOEVteUlUT09Rbm1zNA?oc=5",
+   "norm": "commodity market review 2026 crude oil coal and zinc gain as gold silver prices fall",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil and coal prices gained during the year.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Zinc gained while gold and silver fell.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Commodity market review 2026: Crude oil, coal and zinc gain as gold, silver prices fall - CNBC TV18",
+   "topic": "Commodity market review",
+   "ts": "2026-12-30T06:13:03+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10226,6 +10231,7 @@
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
+  "bf1203ec4ac44c39": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
@@ -11238,15 +11244,6 @@
   }
  ],
  "seen": [
-  "b3a0a42d583934e9",
-  "697d06a2838be8d1",
-  "bfb1b50d7c62693c",
-  "fc567876548ae5d4",
-  "f00e140a943d458a",
-  "f28b1dbfe69dceb3",
-  "e8fa24cbeac97863",
-  "749a462bdbb57fae",
-  "62c48575d6c2b35b",
   "e6143d1395e12fb2",
   "8c21352d9a474962",
   "c9e4204cc7d6bee6",
@@ -15237,6 +15234,15 @@
   "f859bdb9ca6cd4c4",
   "318585ac288c4d50",
   "480bbf2a5d22b43b",
-  "64304f87d1fe53b3"
+  "64304f87d1fe53b3",
+  "8125f4fac81f2459",
+  "05f54e531f6acdf6",
+  "c13d149d14099f07",
+  "56125f10dc1b98af",
+  "ee33d36194f2a569",
+  "d2c2cbb040b18646",
+  "381eda0a9dcf74c2",
+  "b0e22442f89b79e5",
+  "dfc5ded13920c8b1"
  ]
 }
