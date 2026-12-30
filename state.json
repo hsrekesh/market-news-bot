@@ -189,55 +189,29 @@
    "ts": "2026-12-30T21:31:14.272133+00:00",
    "verdict": "negative",
    "why": "Markets care because rising US interest rates can trigger capital outflows from emerging economies, affecting local currency values and market stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Guardian)",
+   "title": "US central bank officials are considering more interest rate increases because of worries about rising prices.",
+   "ts": "2026-12-30T21:45:55.075464+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher interest rates in the US can cause foreign investors to pull money out of emerging markets like India and put it into safer US assets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeExmdU1oOFFHRHpTMFlqNG9nUUNQdUd5c0lBcEpuSV9VeWR0ZjFtc0VmZks2anU4Xy1BRHhYQjlpTmJacEF1STdBcjBQSHVJZVZQMnhBYXhnNnVjdGw0NWk1UVkzS0lRREx2Zk13UnhkZE9haVAxU05leXlySkpxcUJyc01jNmpTeVh5ZmVsemJMUU1uZkl0bXA4U1FPOV83NXJ0N3NjdnFRVVQ1TnJ0REE3Rmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (investingLive)",
+   "title": "Global oil prices fell by 3 percent after US crude oil stockpiles rose significantly.",
+   "ts": "2026-12-30T21:45:55.075464+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a drop in global crude oil prices reduces import costs for energy-importing nations like India, which can relieve inflation pressures."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "2d032885d2bec1f4",
-   "impact": 4,
-   "line": "The central government is helping Indian exporters access tax benefits under trade agreements.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmV2VllBRmh3X3hidWlGRjE2V2tMWUxyckpMLWVRX0VFdFBISUVXX2xrdmNWdWl1OUstSlZ2UWIzeGRYSVFqaFctd1IxSHZNdVBxRi1VUEVreUxuZmcyUE1rMUxKT3l1VlhfV0h1T1dFdEx5VHVUNnN6cFN3Y21kMkZjeVNJVEhwbGxEQnROWkhrUXlkdGpYLWVRSngweXI0MFJtYmNCNTB4WVdvVnQ4T0pualV3dm8?oc=5",
-   "norm": "centre to help exporters access tariff concessions under india s ftas",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "KNN India"
-   ],
-   "title": "Centre To Help Exporters Access Tariff Concessions Under India's FTAs - KNN India",
-   "topic": "FTA tariff concessions",
-   "ts": "2026-12-28T09:05:02+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "bab74b00c82a1850",
-   "impact": 5,
-   "line": "The US launched strikes on Cuba, triggering reactions across crude oil, gold, the Sensex, and the rupee.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
-   "norm": "us strikes cuba how crude oil gold sensex rupee bitcoin reacted to fresh geopolitical tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical strikes typically create volatility in global crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "News18"
-   ],
-   "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18",
-   "topic": "US Cuba Tensions",
-   "ts": "2026-12-28T09:45:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10068,7 +10042,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil - Barchart.com",
    "topic": "global sugar prices",
@@ -10317,7 +10292,9 @@
    "sentiment": 1,
    "sources": [
     "巴士的報",
-    "The Seattle Times"
+    "The Seattle Times",
+    "Oskaloosa Herald",
+    "Ottumwa Courier"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10350,6 +10327,58 @@
    "ts": "2026-12-30T20:58:48+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "9c3b12c504557a13",
+   "impact": 5,
+   "line": "US central bank officials are considering more interest rate increases because of worries about rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+   "norm": "fed officials see further rate hikes amid us inflation concern minutes show",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Tighter global monetary conditions can lead to cautious foreign fund flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Guardian"
+   ],
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+   "topic": "US interest rates",
+   "ts": "2026-12-30T21:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5c49733d5a96b0b7",
+   "impact": 5,
+   "line": "Global oil prices fell by 3 percent after US crude oil stockpiles rose significantly.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeExmdU1oOFFHRHpTMFlqNG9nUUNQdUd5c0lBcEpuSV9VeWR0ZjFtc0VmZks2anU4Xy1BRHhYQjlpTmJacEF1STdBcjBQSHVJZVZQMnhBYXhnNnVjdGw0NWk1UVkzS0lRREx2Zk13UnhkZE9haVAxU05leXlySkpxcUJyc01jNmpTeVh5ZmVsemJMUU1uZkl0bXA4U1FPOV83NXJ0N3NjdnFRVVQ1TnJ0REE3Rmc?oc=5",
+   "norm": "oil falls 3 with brent near 87 as us crude stocks jump by 5 million barrels",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "investingLive"
+   ],
+   "title": "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels - investingLive",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T21:14:08+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10376,6 +10405,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "5e93611a92f6c2ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -10388,7 +10418,6 @@
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9c3b12c504557a13": 2,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11407,12 +11436,6 @@
   }
  ],
  "seen": [
-  "507d226d208dc66a",
-  "01b6fe089eccd13b",
-  "e366b130bcb41259",
-  "0d46a1ce2cdcacca",
-  "1f46cb87b36f0166",
-  "14cd37d906532af9",
   "7eba82db49a84fae",
   "c296f018f6ecd327",
   "def9467136e3f702",
@@ -15406,6 +15429,12 @@
   "1c1ee43be8e1dbca",
   "4ce920f2ee6da813",
   "00692f2b1bf13aa8",
-  "2de6cbb16e06ab87"
+  "2de6cbb16e06ab87",
+  "37e65722a614cc48",
+  "9c3b12c504557a13",
+  "e8e309a24ed0c42f",
+  "5c49733d5a96b0b7",
+  "c545444da71707d3",
+  "e3013c98ce2c1366"
  ]
 }
