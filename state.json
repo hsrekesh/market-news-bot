@@ -329,81 +329,19 @@
    "ts": "2026-12-29T23:45:54.730584+00:00",
    "verdict": "positive",
    "why": "Markets care because oil prices directly affect inflation and the import bill for energy-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1QtdkF2LTZIYXNjWnVWNXI3U2hCeU96cFNOT200cGJZOEFNYW81b1dFbGp3WEdGRkJSRy1qRjgyX2tWX3pGLVh4UVVnSVNhNUNGTEFBNWV0NlZZalM3bGZGOFprLVhGSUktY3RDeXRlR19HN1VwdVJRcUlWdFY4S3hSUFFzOFBxcDhWZjhzQ3A4Y00?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices saw a price pullback of 4.8%.",
+   "ts": "2026-12-30T00:15:53.934842+00:00",
+   "verdict": "positive",
+   "why": "Markets care about oil price changes because energy costs influence inflation and company expenses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "3ffe8e4a368d5be0",
-   "impact": 4,
-   "line": "Gold and silver prices dropped for the third week in a row.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
-   "norm": "gold and silver rate today gold and silver prices fall for third straight week as fed rate hike fears grow",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Precious metal prices fell globally due to US rate hike fears.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "theopenpress.in"
-   ],
-   "title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow - theopenpress.in",
-   "topic": "Gold and silver prices",
-   "ts": "2026-12-26T12:46:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "cf9524d69e214e66",
-   "impact": 3,
-   "line": "The stock market is looking ahead to foreign and local investor activity, key index levels, and global updates next week.",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeS11Wm12S1NNUTBlNmRfVXJSS2k0b09QUk5TM1hSWHBvSTd0LUtxODZsdDZUQWNIQ0JhSDlNejZfeWpwRkkxVzZsUERDYXlmYUVNbldtaTlINTBtWVByamFveTJfWWZua3lLYXg5YWVrRUVQNndpanFCVEE5WG8wd0wtc3NHdm55WWZWWnBPVi1BSElTR0JHV0wtdzNBaXhkMDB5dDNzZnh0cWdlNjB1dEYyS2dIQ1RpTjNSbDV4YURnY291azZWOHg1SlktcUcyTzJCeUdwdVczUdIB3wFBVV95cUxQc0FpazVtZ1FfZFZkSlhhcWRCZkszR0dfdlJRbnEyeDgzZUF3WnpJSU9xU2N0WDBMS1NnZTFnSHpibURBdzByRURFcXZTQUZLdDBfbU9IZEVteUdXcDVHNW5pelhlMkt6SUtBSEFwdUViNk1HRkJldDM0bWIyWFpkMUY2RjNrdFBtVVdfdnJrcFNLdlVsZXF1cWdsUUVvaWhUak1kU3RTNDY0dXBWb0xuSjFkb05ubkwtR18zUUNNQ21zeFlMTDhnb3pqRWh4ZTVBZmlHQ1gtOGRDMkh1MW1Z?oc=5",
-   "norm": "stock market triggers for next week fii dii activity nifty levels and global cues to watch",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "ET Now"
-   ],
-   "title": "Stock market triggers for next week: FII, DII activity, Nifty levels and global cues to watch - ET Now",
-   "topic": "weekly market triggers",
-   "ts": "2026-12-26T11:04:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d55b618ca043e994",
-   "impact": 7,
-   "line": "Indian stock markets fell sharply by 1.74 percent as foreign investors sold shares worth Rs 13,805 crore.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
-   "norm": "nifty 50 and bse sensex fall 1 74 as fiis sell 13 805 crore",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broad market sell-off driven by foreign institutional outflows.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "Multibagg AI"
-   ],
-   "title": "Nifty 50 and BSE Sensex Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
-   "topic": "Foreign investor selling",
-   "ts": "2026-12-26T13:00:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10396,6 +10334,79 @@
    "ts": "2026-12-29T22:41:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a15f9571990fd522",
+   "impact": 5,
+   "line": "Brent crude oil prices saw a price pullback of 4.8%.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1QtdkF2LTZIYXNjWnVWNXI3U2hCeU96cFNOT200cGJZOEFNYW81b1dFbGp3WEdGRkJSRy1qRjgyX2tWX3pGLVh4UVVnSVNhNUNGTEFBNWV0NlZZalM3bGZGOFprLVhGSUktY3RDeXRlR19HN1VwdVJRcUlWdFY4S3hSUFFzOFBxcDhWZjhzQ3A4Y00?oc=5",
+   "norm": "what s behind brent crude s latest 4 8 price pullback",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "What's behind Brent crude's latest 4.8% price pullback? - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-29T23:51:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "fa7daedabdd4fd9f",
+   "impact": 3,
+   "line": "Gold prices remained lower as government borrowing costs rose due to fears of rising prices.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "norm": "gold holds decline as treasury yields climb on inflation risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global gold prices can pressure precious metal valuations.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Bloomberg",
+    "Crypto Briefing"
+   ],
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
+   "topic": "Gold and Treasury Yields",
+   "ts": "2026-12-29T23:32:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "bb15969e34f69a28",
+   "impact": 3,
+   "line": "Donald Trump strongly criticized the US central bank, calling it the most dangerous enemy of the United States.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
+   "norm": "furious trump blasts federal reserve as most dangerous enemy of the us",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "NewsBreak: Local News & Alerts"
+   ],
+   "title": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US - NewsBreak: Local News & Alerts",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-29T23:14:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10432,7 +10443,6 @@
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9ff197509c232072": 1,
-  "a15f9571990fd522": 1,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
@@ -10444,7 +10454,6 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "fa7daedabdd4fd9f": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11450,21 +11459,6 @@
   }
  ],
  "seen": [
-  "bd269be6ac613a62",
-  "4338f391cfd74439",
-  "6e1eba2d8200f17b",
-  "bd6a3b60fbcbdcd9",
-  "24f72e7eb663c334",
-  "e801deff7c889446",
-  "2a67c3a81b10c148",
-  "0bea7695c1756119",
-  "9012bf1cac40f2bc",
-  "7fbfcbad57cf56ad",
-  "231445692be4b521",
-  "642fc461d8093be7",
-  "e46b8d5e28be97a6",
-  "d1cbf108be206070",
-  "1b9822f1154aba96",
   "d617bbc05a25c864",
   "5ffc22fa7bba2c84",
   "fa7414c987254801",
@@ -15449,6 +15443,21 @@
   "c3db7f376cf8cb97",
   "5ed0452d2e2c7ed4",
   "4b298118c3496934",
-  "8f95d342acfd5882"
+  "8f95d342acfd5882",
+  "1ff6a71417d94b8e",
+  "1fa895bf1a46eda0",
+  "3997ac1370f7fa8c",
+  "3491505d1703dab0",
+  "bbbc33a51baacfc5",
+  "c730beb1272a7f45",
+  "f8266616cd44ebb5",
+  "0f31b657dd8882aa",
+  "1f5d070830c4a36c",
+  "a15f9571990fd522",
+  "fa7daedabdd4fd9f",
+  "5184e65483c4cdf7",
+  "a6fe493d408e9334",
+  "2cfb1ecf937ecace",
+  "bb15969e34f69a28"
  ]
 }
