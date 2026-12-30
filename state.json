@@ -229,81 +229,29 @@
    "ts": "2026-12-30T22:15:54.894386+00:00",
    "verdict": "negative",
    "why": "Markets care because strict central bank policies in the US affect global money flows and the prices of important commodities like oil and gold."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CEO Economy)",
+   "title": "Brent crude oil prices fell sharply by nearly 5 percent to $85.10 per barrel.",
+   "ts": "2026-12-30T22:31:28.853884+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so lower global crude prices help reduce the country's import bill and inflationary pressures."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTZuVHBsSGZkZ0RhbF9SMVBTejBXNjJWMHQyVE1TY1U3emplaUw5dGFvRlh4b0lBelFwWnR6ZVYxT1VncXB4VHU3eWg0SWt2aEtfbHc2UXF0eDVGY2tuQ1NQR1Q0TW1FMkY5TUZCN0lkR1IxTTRjUkctc0hxN2dmZzJBOVZnclZoNHZqczYxQ0w5YUNQc19UeEZrMXhuQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (富途牛牛)",
+   "title": "The U.S. Federal Reserve's December meeting minutes reveal how much the stock market can fall before officials step in.",
+   "ts": "2026-12-30T22:31:28.853884+00:00",
+   "verdict": "mixed",
+   "why": "Investors care because U.S. central bank actions and stock market health can sway global investor mood and capital flows into emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "57d13439f579a88f",
-   "impact": 5,
-   "line": "An oil expert predicts that Brent crude oil prices could stay between $80 and $90 in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelRXaVE2VlJBT2NPZU03c3JfWXFjYlAyOFZfZ3ROMVc1cWQ0SC03dFpYY1oyOERLaXVFMjFNY21wWk5HN25tbXdjd0QyTkJ4c053S3dWZThvUlJWcFcyQ2d6VGxEVFFLRXN5aFU3RmpsVTkzWGV0VEVuYTFfWTl0VlZiZUtaVXVXRlNFNzI3ZjI0RkFnUjYtYzlGNUx2VDBtSVN1RGhuSFlVQkk?oc=5",
-   "norm": "brent crude could stay at 80 to 90 in 2027 if iran stalemate holds vanda insights founder says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "Brent Crude could stay at $80 to $90 in 2027 if Iran stalemate holds, Vanda Insights founder says - PrimeXBT",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T10:02:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "6eeae477b47d4252",
-   "impact": 5,
-   "line": "Donald Trump called the US Federal Reserve the greatest enemy of the United States.",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzhzM2pHSHNQMVdiLTRNM0ItZVVzUnlNbzFTb1ZJQTJhWHo5WDg0SS1UVkhiUFhJYkdhUkxVRFFjSGd1YzNaVk1PUTRaUlF5TUtTQWhna2hHcTRValFnM2R3NEVlMFN2T1o2dDcxemVSdXhneGVWWGk3S2pRRUVWLTV4MGVwZnRuMjVLZg?oc=5",
-   "norm": "trump the federal reserve is the greatest enemy of the united states",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Daily Beirut"
-   ],
-   "title": "Trump: The Federal Reserve is the 'Greatest Enemy' of the United States - Daily Beirut",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-28T10:12:22+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ccaae64e594fdcdb",
-   "impact": 5,
-   "line": "Experts expect global crude oil prices to stay between $80 and $90 in 2027 due to supply risks in Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZmZCbWRrRGR6dDQ1X2Fadm1ZVUxUSEw2aTNIdXRVZERIYTY3UjltdGRVMXFMZjNxNEt2RUJpQ19RNE1hU0hKRWp2dmx2WWhkM0RVVWFSRmkyUQ?oc=5",
-   "norm": "hormuz supply risks keep 2027 brent outlook at 80 to 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil price expectations benefit energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TOKENPOST"
-   ],
-   "title": "Hormuz Supply Risks Keep 2027 Brent Outlook at $80 to $90 - TOKENPOST",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T10:20:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10275,7 +10223,9 @@
     "The Seattle Times",
     "Oskaloosa Herald",
     "Ottumwa Courier",
-    "Bozeman Daily Chronicle"
+    "Bozeman Daily Chronicle",
+    "thecanadianpressnews.ca",
+    "The Batesville Daily Guard"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10417,6 +10367,72 @@
    "ts": "2026-12-30T21:43:48+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "35463f4397d63c39",
+   "impact": 5,
+   "line": "Brent crude oil prices fell sharply by nearly 5 percent to $85.10 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5",
+   "norm": "brent crude tumbles 4 78 to 85 10 as treasury yields slip across the curve",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CEO Economy"
+   ],
+   "title": "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-30T22:26:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "6fa0bda55b7b3830",
+   "impact": 4,
+   "line": "The US Federal Reserve released meeting minutes showing concerns about inflation.",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcGdQTEpaQ2NvWGZ6Y0J0d2RpTm1PZUZiM2VSd1VRTnVMMkRDNExyWG1sdG5iQUdNdzNjdkJLQ29HNmdKZEc5R1lINHJwQ1BlLUxYck5TR3FCSnc?oc=5",
+   "norm": "federal reserve minutes offer insight into inflation concerns",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Fox Business"
+   ],
+   "title": "Federal Reserve minutes offer insight into inflation concerns - Fox Business",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-30T20:56:36+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "a756297c1bef05a9",
+   "impact": 5,
+   "line": "The U.S. Federal Reserve's December meeting minutes reveal how much the stock market can fall before officials step in.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTZuVHBsSGZkZ0RhbF9SMVBTejBXNjJWMHQyVE1TY1U3emplaUw5dGFvRlh4b0lBelFwWnR6ZVYxT1VncXB4VHU3eWg0SWt2aEtfbHc2UXF0eDVGY2tuQ1NQR1Q0TW1FMkY5TUZCN0lkR1IxTTRjUkctc0hxN2dmZzJBOVZnclZoNHZqczYxQ0w5YUNQc19UeEZrMXhuQQ?oc=5",
+   "norm": "at what level of u s equity market correction would the federal reserve take notice the december meeting minutes revealed officials tolerance thresholds",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "At what level of U.S. equity market correction would the Federal Reserve take notice? The December meeting minutes revealed officials' tolerance thresholds. - 富途牛牛",
+   "topic": "US Fed minutes",
+   "ts": "2026-12-30T21:52:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10446,7 +10462,6 @@
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
-  "6fa0bda55b7b3830": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
@@ -11474,11 +11489,6 @@
   }
  ],
  "seen": [
-  "c76fd5b4cbecdc47",
-  "461f146a9184e126",
-  "68c433b8a87d0337",
-  "2e14c397ddd3feb5",
-  "207a4e8cad12698e",
   "a2c5c3b7f1f485f2",
   "c47ac6339c0b887c",
   "d8a224c0a8fac1a1",
@@ -15473,6 +15483,11 @@
   "2774c39fe88bae06",
   "e50915ed6b58f046",
   "5e93611a92f6c2ac",
-  "9c82f54fc73a83eb"
+  "9c82f54fc73a83eb",
+  "35463f4397d63c39",
+  "2a528783822f9090",
+  "50960b474efff34e",
+  "6fa0bda55b7b3830",
+  "a756297c1bef05a9"
  ]
 }
