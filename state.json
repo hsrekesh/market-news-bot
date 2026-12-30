@@ -54,32 +54,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "94997bc788651a5b",
-   "impact": 5,
-   "line": "Brent crude oil prices have fallen.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaXVBOHQ4WEJwSjlEYzQ5X0EtN2FfZU1VRmd5bFozQV9Gd1VIMmI0MkdUZE9sNWNyTm9KbHJqTC1yY1FpdWFOYWc3ODA5aXNDNXcyN3JhM0NKRGJyYWFHZGlIeHBHb1N0d3E4amVXQklIN1JHc2c?oc=5",
-   "norm": "brent crude oil prices fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices can impact revenues for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Operativ Media"
-   ],
-   "title": "Brent crude oil prices fall - Operativ Media",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T05:09:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "c50b60c9f26418bf",
    "impact": 5,
@@ -10217,6 +10191,32 @@
    "ts": "2026-12-30T17:10:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7e27035a53ce2a36",
+   "impact": 3,
+   "line": "Occidental Petroleum stock fell because crude oil prices dropped after a rise in supplies.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFBJXzZXcm1QbkF0SWZMdGYtZHQta25MUXc1bGtfZkY4emdyeG9JWDBFSUR6UTgtZEZIZmdqQzdKVlUyWjQ0ZjVtNkw3Ujd2aFYwWTlqcnd4OTQzZm1uRnRKZ0Y1S1pUR3pySU1Na216dXJTeUo3dmsydWVQaENEVzF2eFhFMEFpOXVfeHJxdjdhTUZnbDJHUlhvVGFTVEMyN0d3Vlk2V3dHX2ZzMmxaQzUyV051N1V3N2ZR?oc=5",
+   "norm": "occidental petroleum nyse oxy stock slips today as crude oil eases after inventory build",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices and falling stock values for energy companies like Occidental Petroleum.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "kalkine.com"
+   ],
+   "title": "Occidental Petroleum (NYSE:OXY) Stock Slips Today as Crude Oil Eases After Inventory Build - kalkine.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T15:16:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10232,14 +10232,15 @@
   "07b5ca3a8f211dd4": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
+  "1c1ee43be8e1dbca": 1,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
+  "2e1978938f0387f5": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4c3b84f00e7b46a6": 2,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11274,14 +11275,6 @@
   }
  ],
  "seen": [
-  "22241d99ed35038f",
-  "90fb886b7f06e938",
-  "b952d043af02ed2c",
-  "cec57c4aa4adc298",
-  "26aa665f592626db",
-  "1f861879f81f5f74",
-  "648818ca2b9742aa",
-  "4a5aacf6e37f9152",
   "aec5283d6907ecf3",
   "900522b3e91e187c",
   "f53a8148bfeb991e",
@@ -15273,6 +15266,14 @@
   "85ae39b9ea233baa",
   "eb3871863bc9ac7b",
   "9126b3e77b7c45c5",
-  "f76beb9437c30bd0"
+  "f76beb9437c30bd0",
+  "5bec318aa13bed18",
+  "a6fe71e0b4e34a25",
+  "437060606e465625",
+  "53142ea34c42ec58",
+  "0c63bc88f145dcab",
+  "4a0c1da9738ef38c",
+  "7e27035a53ce2a36",
+  "4c3b84f00e7b46a6"
  ]
 }
