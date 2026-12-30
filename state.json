@@ -119,55 +119,29 @@
    "ts": "2026-12-30T11:31:15.649760+00:00",
    "verdict": "positive",
    "why": "Markets care because massive government spending on infrastructure boosts order books for companies involved in construction, engineering, and manufacturing."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGFsYkNDWDNzTF9fY05JTXRzQi1JTmRsWndaZkJSVmhlYm9nRXhkMF9sbGRXTFUyTEZzbVVaVDNVSVhYX1N6MEZ2RjVEak9uckhuTmgzSVczbEFYbGlDbHFSbEhKeVlkWFFDUU8wS3RwdmhkNmdxZFhjRUFIcGNaeC1Ga1IzWldId2txbFRpOHVEU3FtQ1FLT2ZGN2YyU1pRSnpzR3NxQWVwTE3SAbABQVVfeXFMT2hkYnZWYlJZT013ajBDRmRvaFNSMGdJMUZ3U3hMUHhySFZ4TDNpUTJKMTQwYUJKVXpNTUlPemlDbkdDSmwybm5BYk9qODE2b0MwUTNqZmN3SFFyWHZuRno3OWlMVnBJQ21GZzFRcHgwYlZWVjdaeUxPZ1NEUXFURHVsQVFuNS01dEJVX2pzYmMtdUNwcmhtYW9iZEJFSlJsNHpHTFJ2OHlXN25lZi12NnM?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Rediff Money)",
+   "title": "The RBI Governor stated that monetary policy and government steps will help ease inflation.",
+   "ts": "2026-12-30T11:45:52.007248+00:00",
+   "verdict": "positive",
+   "why": "Markets closely track statements from the central bank chief to gauge the future path of interest rates and economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "Analysts outline key global and domestic factors like rate hikes, high crude prices, and AI threats that could shape Indian stock markets in 2027.",
+   "ts": "2026-12-30T11:45:52.007248+00:00",
+   "verdict": "mixed",
+   "why": "Indian stock markets track global crude prices, interest rate cycles, and technology risks because they directly affect company profits and foreign investments."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a0181396cf430fef",
-   "impact": 5,
-   "line": "Brent crude oil prices fell below $90 per barrel due to fears of too much supply.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZMFRUZjV0NGZMcEtFd2tBbzJ1a3RoZ0o0S1ZWSTc4VnY5cXQyWjl4bG5lU3h4SENiNjF6OERfNGpTWmoyLUlWckd5dG5LamRVckRyNndsZWJYYm5LSlNzdkthMG9oUHRPN3U1aFZNNl9iV2otQVE?oc=5",
-   "norm": "brent crude falls below 90 despite strait of hormuz tensions iran says no negotiations supply glut fears weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says \"No Negotiations,\" Supply Glut Fears Weigh - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T01:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "99f1a0d1e4a8c686",
-   "impact": 5,
-   "line": "Stock market indicators point to a positive start for Indian shares.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5",
-   "norm": "gift nifty up over 100 pts signals positive start for sensex nifty crude oil eases asian markets slip",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com",
-   "topic": "market opening signals",
-   "ts": "2026-12-28T02:33:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10244,6 +10218,63 @@
    "ts": "2026-12-30T10:56:50+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "6dec07a13594d4fa",
+   "impact": 5,
+   "line": "The RBI Governor stated that monetary policy and government steps will help ease inflation.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGFsYkNDWDNzTF9fY05JTXRzQi1JTmRsWndaZkJSVmhlYm9nRXhkMF9sbGRXTFUyTEZzbVVaVDNVSVhYX1N6MEZ2RjVEak9uckhuTmgzSVczbEFYbGlDbHFSbEhKeVlkWFFDUU8wS3RwdmhkNmdxZFhjRUFIcGNaeC1Ga1IzWldId2txbFRpOHVEU3FtQ1FLT2ZGN2YyU1pRSnpzR3NxQWVwTE3SAbABQVVfeXFMT2hkYnZWYlJZT013ajBDRmRvaFNSMGdJMUZ3U3hMUHhySFZ4TDNpUTJKMTQwYUJKVXpNTUlPemlDbkdDSmwybm5BYk9qODE2b0MwUTNqZmN3SFFyWHZuRno3OWlMVnBJQ21GZzFRcHgwYlZWVjdaeUxPZ1NEUXFURHVsQVFuNS01dEJVX2pzYmMtdUNwcmhtYW9iZEJFSlJsNHpHTFJ2OHlXN25lZi12NnM?oc=5",
+   "norm": "rbi guv monetary policy govt measures to ease inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Easier inflation trends can influence future loan interest rates.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff Money"
+   ],
+   "title": "RBI Guv: Monetary Policy, Govt Measures to Ease Inflation - Rediff Money",
+   "topic": "RBI inflation measures",
+   "ts": "2026-12-30T11:33:20+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f9237aac8b5d5d2e",
+   "impact": 6,
+   "line": "Analysts outline key global and domestic factors like rate hikes, high crude prices, and AI threats that could shape Indian stock markets in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamdQQWYwUXNvOU4tdlM2TnRvVXNmanNMeWhmUWFrMnlxVXJFZWU2bHpMSHBIbWZqZWoxN20xOE85UXcyYTFHX0FESG9kdGRrcVRHY3RlRk5XdDZnRFBIRjE5c2tBajhjRUZMNTdIUEh2UDluMHhfMm9CS210c3JnZlk4TjdUN2lfSk83SzhISE5nUGdFMC1PMm9fMnp0QVA2VDdPNzljelhaME5aX1RWdHVHdWlHVktFQ2s1cFdxNk1oQdIBygFBVV95cUxOYXItdWhzaEdKT1F3dDJudGJ4Rkl1MHJSbzZxUDNfWUZfRG1wZHVocjFhWmlqMGs0aU51STh5d0ZkZmNZbGdMM0hSeGFQcnRvTk4ydVlwOWxZamRoTkVWOU1YWjFkN25SWWUwbmxtblM2akJWc2R4cllfOW1vdGpDYk03QVBKemppY1dzWWotdnFCSlMyVkg2U3BYdzNRenNFMkRkaHM5VGR1RTIwUXZndWhaSHNpa1hsNFh5a0JMU2dPRkZueWRIWkJ3?oc=5",
+   "norm": "rate hikes crude at 90 ai cyber threats what could move sensex and nifty in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "mixed",
+     "reason": "AI cyber threats bring both new security challenges and business opportunities.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027 - NDTV Profit",
+   "topic": "2027 market outlook",
+   "ts": "2026-12-30T11:27:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10278,6 +10309,7 @@
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
+  "84c98bb5cde0eb7e": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
@@ -11298,22 +11330,6 @@
   }
  ],
  "seen": [
-  "be5f338a5a0d0189",
-  "adf74f1107063a71",
-  "0a8f355dda431205",
-  "4f1ae6caa1b71e83",
-  "69a5b6a7331d2f27",
-  "7c95b5991dcbfe27",
-  "6a357d82d6cc7332",
-  "50ebac2acae24cac",
-  "00d7af46bd93dd3c",
-  "f5dfec3b3baa31a2",
-  "173f5d725221fbef",
-  "ee1cab41910dba22",
-  "86079cb71eea3f99",
-  "1f60dc1325a01fbc",
-  "36fbd24c78a4a3c1",
-  "3d16a4d673764f1a",
   "88b4f764adc9ec3e",
   "98ff4ff4cf8561f5",
   "770cf4a5595d2d64",
@@ -15297,6 +15313,22 @@
   "44ec2bf4f037f882",
   "7385a1c4c4fa2726",
   "54f793e22611e28c",
-  "a0e5cbc98e55af83"
+  "a0e5cbc98e55af83",
+  "77d38ef7ff63abfb",
+  "22244c1833a501f5",
+  "5e6cf9846c043a46",
+  "46bca3cc128380de",
+  "7251980d1928ad7c",
+  "2ed4dadfb49e4bc2",
+  "5990e828b8664d66",
+  "e29ebc9f534f1df7",
+  "36ebe5a6d6a7e270",
+  "67eb06a128cf19bb",
+  "58e221a22726138e",
+  "db91f8fe63289c75",
+  "573ab0f1c210198e",
+  "6dec07a13594d4fa",
+  "f9237aac8b5d5d2e",
+  "5ac90318f04d2ce8"
  ]
 }
