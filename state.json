@@ -374,32 +374,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "0914a80de0961dc7",
-   "impact": 4,
-   "line": "Brent crude oil is priced at $90.80 while domestic petrol prices remain unchanged.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHNnZ2g2c05mU2J1YlZuVVdXYnhxdEdHeGJQSzZISDJQWTJPUjA0M2ViS1Ixb0E1S2pMQlZldUdDOTF1R0JXNTBxRENWVDhDUlQxbUFnY2xnNEx5SU9ZRDdlNnc3emFwSlBPeG9uTG5xTWRVLUNHalJYVGZ4T21BWUpOYjJMU3JsQnVwVmZqX1dUN1k1VHJrN1Jhb2V3YnRzTXVKeEo1TWpSNzJjaHZENW1JQnBXd2dJc3FYY2JRdUVvLW1JeDFnem9NNS00SWZ1SG9ESzJUdw?oc=5",
-   "norm": "crude oil prices brent at 90 80 petrol prices unchanged",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil is at $90.80 while retail prices remain steady.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Crude Oil Prices: Brent at $90.80, Petrol Prices Unchanged - HDFC Sky",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-26T20:24:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b4b0f25b65b63f60",
    "impact": 3,
@@ -10435,6 +10409,26 @@
    "ts": "2026-12-29T22:56:11+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "fa2e82e0763db96b",
+   "impact": 4,
+   "line": "Gold prices dropped below $3,600 as investors expect higher interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX29RTFBIRzYyZkpIQklGNGpJV0ZmNFlhZk9IeTYxZ2p4cGNSVVZzLXBGbFdTWm04MGJjb0Vqb2dtbnlaQ1FSdW9RQ0wxUnc4VWNFVmdOTTNBd3dMdlRUaDhUWjBFc3pPRXFTdUZCYVdQZ3B5d3BCcUI0RHY2SVp6SGIwLUxlNXdtcnpWZUZvY1lqRFpJOVdoZGF2T0YzaHdVRUZrOWhyck1fU0xDTXc?oc=5",
+   "norm": "gold falls below 3 600 as investors prepare for potentially higher interest rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Coinpaper"
+   ],
+   "title": "Gold Falls Below $3,600 as Investors Prepare for Potentially Higher Interest Rates - Coinpaper",
+   "topic": "Gold price fall",
+   "ts": "2026-12-30T01:10:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11488,9 +11482,6 @@
   }
  ],
  "seen": [
-  "ef3682d7de50edf6",
-  "476f38f003c7cc2c",
-  "dd118f37e1edc507",
   "18587fea51b1b750",
   "fffb41b716f4b1bf",
   "93598330f9b2c817",
@@ -15487,6 +15478,9 @@
   "04ddb0b75e69010f",
   "4119bc40d028d475",
   "4a67e57bc0ccba85",
-  "a8bbe25b2dbf4164"
+  "a8bbe25b2dbf4164",
+  "571eb8ef8c68836b",
+  "4feccf4b484a8a47",
+  "fa2e82e0763db96b"
  ]
 }
