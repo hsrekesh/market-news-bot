@@ -9,35 +9,19 @@
    "ts": "2026-12-30T09:01:42.513308+00:00",
    "verdict": "positive",
    "why": "Markets care because stricter rules and higher investment minimums for small company share sales help protect investors and reduce excessive speculation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2FpdUVJM2xSMHR5T0ZYV0lyZ0RkbGIzclhyY2o4aUVjclEwTTg0VTRsT0d6dG5MR0pMTml0bzVxTDd3WjNpYVU0WDlHbWstQlVzZHBRRFpTSGQyWU1ITXhDMmVleEx6TzMwcTNQWGh1SVBnWW1yX0txR3Q2TG5NbkVDSy10clVEeFExMmFxRVFWem5tbFBGMnlR?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CMB News)",
+   "title": "Crude oil prices fell in the global market on December 30, 2026.",
+   "ts": "2026-12-30T09:15:54.811915+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices can reduce import costs for a major importer like India, helping the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "19cdf4423663a8ea",
-   "impact": 3,
-   "line": "Ukraine warns of renewed Russian strikes as a New Year ceasefire approaches.",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCWEstcVBFdFMwRHNBWW1sdU5JdWJ6bXRtVDlXUkgxOW5EMElTQWpncWotSFlrLUswZFNr?oc=5",
-   "norm": "ukraine warns of renewed russian strikes as new year ceasefire approaches",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global conflicts can create uncertainty in energy and oil supplies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Howl.link"
-   ],
-   "title": "Ukraine Warns of Renewed Russian Strikes as New Year Ceasefire Approaches - Howl.link",
-   "topic": "Ukraine Russia conflict",
-   "ts": "2026-12-27T20:59:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10099,6 +10083,32 @@
    "ts": "2026-12-30T08:30:11+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0c5d0891423c4f98",
+   "impact": 5,
+   "line": "Crude oil prices fell in the global market on December 30, 2026.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2FpdUVJM2xSMHR5T0ZYV0lyZ0RkbGIzclhyY2o4aUVjclEwTTg0VTRsT0d6dG5MR0pMTml0bzVxTDd3WjNpYVU0WDlHbWstQlVzZHBRRFpTSGQyWU1ITXhDMmVleEx6TzMwcTNQWGh1SVBnWW1yX0txR3Q2TG5NbkVDSy10clVEeFExMmFxRVFWem5tbFBGMnlR?oc=5",
+   "norm": "crude oil prices fall in global market 30 dec 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global crude oil prices affect the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "CMB News"
+   ],
+   "title": "Crude Oil Prices Fall in Global Market, 30 Dec 2026 - CMB News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T08:44:59+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11153,19 +11163,6 @@
   }
  ],
  "seen": [
-  "56b2932b731bfd72",
-  "b17022d10a3a7054",
-  "156088211a01443c",
-  "3d43727339bc5385",
-  "bf47e61a455e2478",
-  "e58bc48dfb375a73",
-  "54f76ea6e12f906c",
-  "c7f90f770417424a",
-  "ae5ed9b7db17a2af",
-  "3f4cb9f46b12b772",
-  "56e2f4b6099712ab",
-  "cf1c26d6fa337722",
-  "579064e2946150c9",
   "f966c6ac3fa057f9",
   "dde11ce20a82d82c",
   "b0a90ae0bbd14e28",
@@ -15152,6 +15149,19 @@
   "5b0699dff26fb5e2",
   "0d9b80d85c7b6636",
   "0ee894e8e3087a26",
-  "a03530d6afbe1d26"
+  "a03530d6afbe1d26",
+  "6fb22f4e83e79216",
+  "38ce72813cf356d7",
+  "38b88e4aa72d1be2",
+  "4d51c1a2dd0d5a82",
+  "add5b4d48ddc8f0c",
+  "2aa5cf9c6f99ca27",
+  "50ac02bdc1e9d634",
+  "c069ec0791be3bc4",
+  "016e85bd6ec0c75d",
+  "97ce021a34d5283a",
+  "c25043ffffbd4be7",
+  "273ee52bae963e6e",
+  "0c5d0891423c4f98"
  ]
 }
