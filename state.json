@@ -14,52 +14,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "32f906392352d4a2",
-   "impact": 5,
-   "line": "Donald Trump criticized the US Federal Reserve, calling it a major enemy of the country.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1NGR1U4MThFa3BFeTlmM0ZNNEwwaHplcl8wSHpkVEVMU045dm9HdVl5VWtSZm0zeXVCaU1pUjdWSmItYzJlZWJLazNkSC1yR0FvNTZsNjNKdWtkZGVNMm9qRzZlZTh5dXdFdlBua000SHFQcWU4TExBNGFYd0tEaGJWQ1hxaUE1X0R0R19LZUJwSUpoSUFMNXVaSXRoNVJSY1Zka1BsRXFnckl5bUE?oc=5",
-   "norm": "donald trump attacks the federal reserve again and calls it an enemy of the us more dangerous than china and russia",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Informat.ro"
-   ],
-   "title": "Donald Trump attacks the Federal Reserve again and calls it an “enemy” of the US, more dangerous than China and Russia - Informat.ro",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-28T05:34:56+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "16d79d4d564012b8",
-   "impact": 5,
-   "line": "Brent crude oil prices held steady at $87.51 following a blockade call.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDE0YUdJQ0J3MU5BN1g0cWhuYjd2a3pRZlNEazFVaG9aT0U1UmJTQmRoNW45cFN2Q0pKeEF6QXAwNWl0Ynktdk8xMnNLTk43Q2ZPQm01NVFsSEZPVHE3R2hYbEZob3hlenlSMlo2NmlQNU5lX2VRamxMTVZEeFVWQW1ZOHNIRkFrSEtqcm4wSTU5bUJ6STN4TmN3bVZNSE95YnRqbkhIWHkxdS1tV2thYTc3OGN4aGt0cXpfekFOaXB1YU1QYWoxTjF4LVdXSEZ4RkE?oc=5",
-   "norm": "natural gas and oil forecast brent holds 87 51 on kpler blockade call gas breaks 3 35",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude prices holding steady affects energy companies and import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Natural Gas and Oil Forecast: Brent Holds $87.51 on Kpler Blockade Call, Gas Breaks $3.35 - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T05:55:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "33584f872bd71b78",
    "impact": 5,
@@ -9482,7 +9436,8 @@
    "sentiment": 3,
    "sources": [
     "Press Trust of India",
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "thekashmirimages.com"
    ],
    "title": "Decisive monetary policy, govt measures to help ease inflationary pressures: RBI Guv - Press Trust of India",
    "topic": "RBI inflation outlook",
@@ -9903,7 +9858,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "Top three borrower defaults could push banks’ bad loan ratio up by as much as 510 bps: RBI - Moneycontrol.com",
    "topic": "Bank bad loans",
@@ -10164,14 +10120,71 @@
    "ts": "2026-12-30T14:49:38+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7558c18c0459fe05",
+   "impact": 4,
+   "line": "Total crude oil stocks in the United States increased in the week ending December 25.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHBqX2liSlAwYWtxMzdPcGp5UU9GMzlHNVVuOWRxWlprM09pTTRzVllWSU55MmNuX1F3N0VWZVc4OWFGdjZqQnBtZnhIbm1qY216V2dtQ3RqdEc2aTVjS0VpWDdENmJJZ3dGeFdkQ25RYXFsZDdacmRtLW9JY1VvcGVnd2NSanVEWnpydUVDMW0wRzIzMXE4YTJBaWdlWHlSaml4blJZcVlUdVl4?oc=5",
+   "norm": "us total crude oil stocks increase in week ended dec 25",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US crude oil inventory levels affect global energy markets and oil pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.marketscreener.com"
+   ],
+   "title": "US Total Crude Oil Stocks Increase in Week Ended Dec. 25 - www.marketscreener.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T15:43:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "466b7004ec046897",
+   "impact": 4,
+   "line": "Brent crude prices have softened, but risks remain for Indian oil companies like IOC and BPCL.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmFvOC1PdHM0bU9xOGstV2drS0VqSmdjdnQ0QVBOdF9BTkVRNVE4T0lOSE5jMEZSZ3NFemVRaVFzUE1XVmE2cnY2M1IwdFVIbEhHZW9tb2ROUF9fbEtBUnA1SkZ6OFA5SlowdXJoNWJzTU9xcDB1dlpjcVlKU3Yyc0g3a1NuRExBOVhpanRfeG5sNmVVb3NLdkNuR01kY0tmSzdJWnRpbENmd2x3elE?oc=5",
+   "norm": "omc stocks brent softens but risks remain for ioc bpcl",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower Brent crude helps refining costs, but persistent risks keep the outlook mixed for oil marketing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Univest"
+   ],
+   "title": "OMC Stocks: Brent Softens, but Risks Remain for IOC, BPCL - Univest",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T10:02:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T15:16:03.699520+00:00",
- "last_risk_check": "2026-12-30T15:01:30.158451+00:00",
+ "last_risk_check": "2026-12-30T16:01:32.339051+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10182,6 +10195,7 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
+  "39d74270c8d6c646": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10218,10 +10232,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 52,
-   "ts": "2026-12-16T17:45:49.230384+00:00"
-  },
   {
    "score": 56,
    "ts": "2026-12-17T00:31:05.305796+00:00"
@@ -11217,19 +11227,13 @@
   {
    "score": 50,
    "ts": "2026-12-30T15:01:30.158451+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-30T16:01:32.339051+00:00"
   }
  ],
  "seen": [
-  "0bc2e1ad779ba025",
-  "26fb35315e735f29",
-  "80bce9b992b35bff",
-  "87445c9e58e42eef",
-  "8042086b0f13d7af",
-  "71f6af5eb89d65ad",
-  "0220e03a3351d151",
-  "2ef1f041bc39dcae",
-  "89468ce334dec4ec",
-  "3bc73897478721c8",
   "7346b92f8b4c4c83",
   "fce05426a128ce75",
   "344fddd74a47da07",
@@ -15219,6 +15223,16 @@
   "56fb3c5a8128ad2f",
   "edb6ac75a80544f2",
   "28fec3e7aab20b4a",
-  "58f1f8a8187a987f"
+  "58f1f8a8187a987f",
+  "f820ead2ad09b90e",
+  "d991f74f446a9861",
+  "076b73bf0ae52508",
+  "d5a20b42cb99c8f7",
+  "3017118f447963f1",
+  "3333e73db54a4f15",
+  "7558c18c0459fe05",
+  "a859899974afaf53",
+  "029f592d7e892b92",
+  "466b7004ec046897"
  ]
 }
