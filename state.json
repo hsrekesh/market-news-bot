@@ -179,29 +179,19 @@
    "ts": "2026-12-30T21:01:31.546735+00:00",
    "verdict": "negative",
    "why": "Global financial markets care because higher US interest rates draw money away from developing countries like India, affecting currency values and stock markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWTltUW9hc3I5WXNXT3M2SEdVRlhOSmJWR2pWd2hJNkJoc3VkWTluU2JWcEs5Y1hYOF94VXBaUHFwb2tpSUl4T2Qxb1ZEZHg2QklRbi1hTnpnTXN6ZHB0bWxmLXJIRTE4XzJ3WnR3WnN0NzFiYWd3NE40RHE5RkN4ZUtLZlkzcDdBaGlvcUZxdTlfbmFKZDZkTXY3TTRRaUlTUzQweDV2MFh5VHdUakhLNkZmOTk5ak1aV2h6eTNTLUZ1bU56YzlvOUp0UDJuV3lBN21fWlFJZFY1QjZ6RkRDdk9ZNnhpMzJhbXBveHFhTGZkZUl0Yy1hVUQ5eThZRjNfM3hpVmMyMEdlWU91U3llRGpiZktFdGPSAZwCQVVfeXFMTlhyRXFLUk80UXhCUkwzUklPdk5DbEF3QkZQenB3aWI2akdhLXlZXzFDZTB0cnlOLXNWN1BEVHl4Sm5XZzI3UWVNa1cxSFpTSHd0SDl6NWZkVHVzX2ZLbGlPV3NrdmdSSlJuS2xENlJvZE95RkpDck8wRXJwSWZTTmIyV3ZITUZ4anFkcEZETVJwbWZLZEh3RUN0MUlndnhkWVQtVUp5cHcwbWZrZFE1LTI3bnBHWUUtRWRoeU8wa1hnSk9TYjlVbktFeWFMLTZUQ0VpdFFMcGJJRnpFR2dpZWNham1xelNLcXR3VlJWbVdSQ2l1NDJCWlRrdjQ2bUQzSHY1WEVGLWRGRzlsUXUwclYxUjJSYjhnZU5NWDk?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Traders expect the US central bank to raise interest rates multiple times.",
+   "ts": "2026-12-30T21:31:14.272133+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising US interest rates can trigger capital outflows from emerging economies, affecting local currency values and market stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "0fdb71699c6cde5e",
-   "impact": 3,
-   "line": "A forecast predicts slower US economic growth and continued high inflation in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzZ2VDcyOUVycnVZdWtONVVZMDk3RkNpWEp5SGI5WjlJVW5uMjlOTDVfNHNBLUFJX0ZoY1pzUmJ5M21zNE1kcDBXVkVETzNucE03bi10YXNlM1ZyejIxWnQ0dE51dloybzFXYlJqdXN6ZjJrc3R6ZElvR0tSeFBFZE9VUEVDVDQzb3A2ekFuY3VvNWdlbGc5YmU5dmZtM3JjMkVYTkdhOHZZSER4cGxDU2lhMjZyVEt5V2NYLVVGdmpRaTJlcm4wRFlKMmg3UQ?oc=5",
-   "norm": "u s economy to expand at slower pace in 2027 inflation to keep monetary policy restrictive says trustage forecast but",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Credit Union Daily"
-   ],
-   "title": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But... - Credit Union Daily",
-   "topic": "US economic forecast",
-   "ts": "2026-12-28T09:40:56+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10334,10 +10324,41 @@
    "ts": "2026-12-30T20:43:41+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4ce920f2ee6da813",
+   "impact": 5,
+   "line": "Traders expect the US central bank to raise interest rates multiple times.",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWTltUW9hc3I5WXNXT3M2SEdVRlhOSmJWR2pWd2hJNkJoc3VkWTluU2JWcEs5Y1hYOF94VXBaUHFwb2tpSUl4T2Qxb1ZEZHg2QklRbi1hTnpnTXN6ZHB0bWxmLXJIRTE4XzJ3WnR3WnN0NzFiYWd3NE40RHE5RkN4ZUtLZlkzcDdBaGlvcUZxdTlfbmFKZDZkTXY3TTRRaUlTUzQweDV2MFh5VHdUakhLNkZmOTk5ak1aV2h6eTNTLUZ1bU56YzlvOUp0UDJuV3lBN21fWlFJZFY1QjZ6RkRDdk9ZNnhpMzJhbXBveHFhTGZkZUl0Yy1hVUQ5eThZRjNfM3hpVmMyMEdlWU91U3llRGpiZktFdGPSAZwCQVVfeXFMTlhyRXFLUk80UXhCUkwzUklPdk5DbEF3QkZQenB3aWI2akdhLXlZXzFDZTB0cnlOLXNWN1BEVHl4Sm5XZzI3UWVNa1cxSFpTSHd0SDl6NWZkVHVzX2ZLbGlPV3NrdmdSSlJuS2xENlJvZE95RkpDck8wRXJwSWZTTmIyV3ZITUZ4anFkcEZETVJwbWZLZEh3RUN0MUlndnhkWVQtVUp5cHcwbWZrZFE1LTI3bnBHWUUtRWRoeU8wa1hnSk9TYjlVbktFeWFMLTZUQ0VpdFFMcGJJRnpFR2dpZWNham1xelNLcXR3VlJWbVdSQ2l1NDJCWlRrdjQ2bUQzSHY1WEVGLWRGRzlsUXUwclYxUjJSYjhnZU5NWDk?oc=5",
+   "norm": "us federal reserve interest rate prediction after fed minutes today traders project multiple hikes in 202",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Foreign capital outflows can create liquidity tightening and volatility in local financial markets.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
+   "topic": "US Fed rates",
+   "ts": "2026-12-30T20:58:48+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T15:16:03.699520+00:00",
@@ -10349,7 +10370,6 @@
   "07b5ca3a8f211dd4": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
-  "1c1ee43be8e1dbca": 2,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
@@ -10357,7 +10377,6 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4ce920f2ee6da813": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10374,6 +10393,7 @@
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
+  "9c3b12c504557a13": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11392,11 +11412,6 @@
   }
  ],
  "seen": [
-  "6e1b70f1d73e57e8",
-  "f98b55580127d172",
-  "f30d761af9b8bedb",
-  "820ad379b142a5d1",
-  "396825a668e36571",
   "bdcba3f03a15ec0c",
   "7faa0ab8e299d5cd",
   "507d226d208dc66a",
@@ -15391,6 +15406,11 @@
   "1d3b0824a5bb524f",
   "b90a3094f4e25778",
   "e3644cea16a8b56c",
-  "c5772e5f815e950b"
+  "c5772e5f815e950b",
+  "f051a36f56bb83e2",
+  "578233ca75678bb0",
+  "02243c3b47a42f5f",
+  "1c1ee43be8e1dbca",
+  "4ce920f2ee6da813"
  ]
 }
