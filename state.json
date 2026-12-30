@@ -49,35 +49,19 @@
    "ts": "2026-12-30T10:01:29.171004+00:00",
    "verdict": "positive",
    "why": "Oil prices directly influence global energy costs and inflation, which matter greatly for oil-importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZyTk5pa0dnczU1VFJoc3dyNEFfeEtWT3B0R2ZmUlpEN1pyWWt6T29zaDZ6SUdYNjdLYUo0WVBpeDdmLXhqRzB5cUpxU04wMGZwS0wxaE5VNVo2V1lQaGd5OWJSSzBpeUd1UEtMeGI4Yk1HUWJqMTc2aFBfaG93OXhxYnJBT3lBb09Pb0VSWUxsQ2lPUFotSEhDLUxFbVNfRzRfR3pVdVRuZE53UGh4NlRVSS0yMjZDdXlFVGFmdldZVWpZ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices face selling pressure after a report showed a large increase in US oil supplies.",
+   "ts": "2026-12-30T10:16:12.430951+00:00",
+   "verdict": "negative",
+   "why": "Global oil supply and demand dictate the price India pays for imported crude, affecting the broader economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "c68d206b5d8d152a",
-   "impact": 5,
-   "line": "The Reserve Bank of India made four major changes in 2026, including repo rate hikes and faster credit reporting.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbVpHX0Y3ZmZtbUhtYXREem9MRTVnSjUxV0dYV3N2dW1OUVo1c3cxUzJiRHhwSEdjbkllZFg4bUk1TEhhR3RPVUFqcWhJTXAyNXBsRWFYdktXNzlnVGNwQnBycVByNExJTjROaC1BRFFfWktaa1dRa3NLb0dSUDBNTmh3VzFwQ3JoLXdYY3k3UWFLZTM0bWNfMDN0YTRPZ29EdkNTUVJ0VFNiYXViN0hmTW9oWEd2dGxIdDFVQWdMOVExc2ZJY3c0d2N3d1AxSlJOdkhKZWctQjU2aHhaVUhPSDEyOTdHbE9kREZ0OWljY21mMGPSAfgBQVVfeXFMTzk1RE5rSWxSQVFORlNHWE02Ump1V1JpMjloS2pEdFlXUFBFOWFYVGt2WnlpYU9sWl9FYWVQVEpCbV9DYUlCWkxpMWxaT281ZFB6dmpfemFLTU03TnAzQkVUMXhNMGdmMUR6UGs4RVVhNVh5bTlPaHZJSVljdVNMMlJNdVpJcjZabjZQa194NXpocm9NZk9PZTh6M3J2RXhtV2tIUEVIaWxVTEhGemFYbHNVTnpyU3lNV0NIc29Pd3Nud1BxTXpOSlY2c0lidjQxVWJ6Z3Q4YnVuektTMXg3REx2RU9MSlZyUW8yNXlWc3ZHbU1BcXd6WFk?oc=5",
-   "norm": "rbi s 4 big moves in 2026 from repo rate hikes to faster credit reporting what changed for you",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Repo rate hikes and faster credit reporting change lending dynamics and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "RBI’s 4 big moves in 2026: From repo rate hikes to faster credit reporting, what changed for you? - The Economic Times",
-   "topic": "RBI policy moves",
-   "ts": "2026-12-28T01:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10151,6 +10135,32 @@
    "ts": "2026-12-30T09:48:59+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0402fa3f7d249e47",
+   "impact": 5,
+   "line": "Crude oil prices face selling pressure after a report showed a large increase in US oil supplies.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZyTk5pa0dnczU1VFJoc3dyNEFfeEtWT3B0R2ZmUlpEN1pyWWt6T29zaDZ6SUdYNjdLYUo0WVBpeDdmLXhqRzB5cUpxU04wMGZwS0wxaE5VNVo2V1lQaGd5OWJSSzBpeUd1UEtMeGI4Yk1HUWJqMTc2aFBfaG93OXhxYnJBT3lBb09Pb0VSWUxsQ2lPUFotSEhDLUxFbVNfRzRfR3pVdVRuZE53UGh4NlRVSS0yMjZDdXlFVGFmdldZVWpZ?oc=5",
+   "norm": "oil news crude oil sellers press after api reports 8 5 million barrel build",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil stockpiles put downward pressure on oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil News: Crude Oil Sellers Press After API Reports 8.5 Million-Barrel Build - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T09:57:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10158,7 +10168,7 @@
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T08:45:54.987722+00:00",
- "last_risk_check": "2026-12-30T09:01:42.513308+00:00",
+ "last_risk_check": "2026-12-30T10:16:12.430951+00:00",
  "last_wrap": "2026-12-29",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10186,7 +10196,6 @@
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "878cb2ff6e647a63": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -10204,10 +10213,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 55,
-   "ts": "2026-12-16T10:45:49.462877+00:00"
-  },
   {
    "score": 55,
    "ts": "2026-12-16T12:01:18.435094+00:00"
@@ -11203,27 +11208,13 @@
   {
    "score": 51,
    "ts": "2026-12-30T09:01:42.513308+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-30T10:16:12.430951+00:00"
   }
  ],
  "seen": [
-  "024a10a78ff2efb4",
-  "f10c002beeceb4d9",
-  "3561975c7cbdb91e",
-  "84ba74ec48359d23",
-  "467255e823e427eb",
-  "c31c63a6fadd3f58",
-  "fb6e54e0af005a34",
-  "077ad51267d6da08",
-  "7a853d0de7e855fe",
-  "46aaa300712bdc31",
-  "882950dcf3d0fd2c",
-  "e2d4f29dbc8ffee7",
-  "1d8a8b8d620b1857",
-  "5b9260d24230ee89",
-  "af5805536043a2fa",
-  "4dc4b94c1bbd83d3",
-  "ec326aca583974ae",
-  "d155ad8852cdbbd4",
   "4daebfe4506a8e56",
   "a03038917fad8e9d",
   "9523a6d3da37d6fc",
@@ -15205,6 +15196,24 @@
   "41da2eac5d3a396e",
   "468096267ad47734",
   "aee1427fadaf8548",
-  "84cb27ca5940cf8c"
+  "84cb27ca5940cf8c",
+  "4062b12a0d7ab48d",
+  "8d107017c49d7d11",
+  "c89dde5e2d893c1a",
+  "0ff26240a9835964",
+  "cb467bf4ffad6fef",
+  "1c734a28a5d88421",
+  "6a015df0e10ed9d7",
+  "ebe6fe9ad74fd500",
+  "a7010dddd20f9443",
+  "6bf11bb6215c7ea1",
+  "afd036f8f01b112a",
+  "43a8718dd7a6b6cd",
+  "e96503e9a87b7b7d",
+  "4209b872ddeedad1",
+  "b4684ee92c8bda37",
+  "0402fa3f7d249e47",
+  "878cb2ff6e647a63",
+  "0508d3362d5ae488"
  ]
 }
