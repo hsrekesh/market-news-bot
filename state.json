@@ -249,35 +249,19 @@
    "ts": "2026-12-30T22:31:28.853884+00:00",
    "verdict": "mixed",
    "why": "Investors care because U.S. central bank actions and stock market health can sway global investor mood and capital flows into emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNE5JQnhuV3U3Mmc1RXNlWVQtYjBIUDBZYVBhWXpYbTM0TmVDbTJOUkNpN083UjVXcVh2UFhJenBLMWoweDh0ZEdINDRMalIzd0NFYlIyRXNPTjRNR1dWVlVtZ19wZUl2Yk0wZlhFYjIyNWtBMUxLR2tmd29kdTZ4Z19vZXd4b0o5c0NqZzdESnRrTGYyUFVCY0lmS25oVm1qNy1TcUhqUk44Rm1BTW9KdzJNYw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Nacionale)",
+   "title": "US central bank officials expect more interest rate increases ahead.",
+   "ts": "2026-12-30T23:15:54.456905+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher interest rates in the US reduce the flow of foreign money into Indian stocks and bonds."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "a35c36a4fbfed5fb",
-   "impact": 3,
-   "line": "The Reserve Bank of India extended business restrictions on Innovative Co-operative Urban Bank by three months.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
-   "norm": "directions under section 35a read with section 56 of the banking regulation act 1949 innovative co operative urban bank limited new delhi",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Regulatory restrictions extended on a cooperative bank",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
-   "topic": "Cooperative Bank Restrictions",
-   "ts": "2026-12-28T10:25:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10228,7 +10212,8 @@
     "thecanadianpressnews.ca",
     "The Batesville Daily Guard",
     "ABC News - Breaking News, Latest News and Videos",
-    "myMotherLode.com"
+    "myMotherLode.com",
+    "WRAL"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10436,6 +10421,32 @@
    "ts": "2026-12-30T21:52:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "f0b6f427f27bba03",
+   "impact": 5,
+   "line": "US central bank officials expect more interest rate increases ahead.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNE5JQnhuV3U3Mmc1RXNlWVQtYjBIUDBZYVBhWXpYbTM0TmVDbTJOUkNpN083UjVXcVh2UFhJenBLMWoweDh0ZEdINDRMalIzd0NFYlIyRXNPTjRNR1dWVlVtZ19wZUl2Yk0wZlhFYjIyNWtBMUxLR2tmd29kdTZ4Z19vZXd4b0o5c0NqZzdESnRrTGYyUFVCY0lmS25oVm1qNy1TcUhqUk44Rm1BTW9KdzJNYw?oc=5",
+   "norm": "what did the fed minutes say today almost all officials expect more rate hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global monetary tightening can lead to tighter liquidity conditions locally.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nacionale"
+   ],
+   "title": "What did the Fed minutes say today? Almost all officials expect more rate hikes - Nacionale",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-30T20:27:30+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10484,7 +10495,7 @@
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
-  "f1ec0a0540db1e6e": 2,
+  "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
@@ -11493,13 +11504,6 @@
   }
  ],
  "seen": [
-  "58eea2cc963501a8",
-  "af4a59fabed89d06",
-  "0cfb1ea78099d80f",
-  "1d85b72be4dc084e",
-  "bf9577a9bc25ec7b",
-  "bda6eb788249ee8b",
-  "39c39ce54270f3d5",
   "7a8804b990fd219b",
   "b1d37ddb5a62ff68",
   "8687ebb8fb3949df",
@@ -15492,6 +15496,13 @@
   "48656fb10d96c683",
   "8142792fe93f5d13",
   "5900b7356c5fe774",
-  "37c2ee38056d5ca6"
+  "37c2ee38056d5ca6",
+  "22b9b598ffa1810b",
+  "27a76ff40a991555",
+  "a51205003fd01440",
+  "dfbf03371dc402fd",
+  "c445308729d5c3b6",
+  "5496f9023fa12e70",
+  "f0b6f427f27bba03"
  ]
 }
