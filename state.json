@@ -59,29 +59,19 @@
    "ts": "2026-12-30T10:16:12.430951+00:00",
    "verdict": "negative",
    "why": "Global oil supply and demand dictate the price India pays for imported crude, affecting the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "The Reserve Bank of India reported that the country's financial system remains strong and resilient against global risks.",
+   "ts": "2026-12-30T10:31:13.584446+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a healthy banking system ensures uninterrupted credit flow to businesses and consumers, supporting overall economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1a63868604bc4737",
-   "impact": 3,
-   "line": "Key market factors including Gift Nifty, gold rates, and oil prices are set to drive the Sensex and Nifty 50 on December 28.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNampRb2xiOXhFbUp6WXY0VW5WU05TRUFvZ01fbE13dXN2WHRDLXNJcnJOMktoR2ZyTHVnRFQ0VWFtTWhqUUlGbG1uelBpZEt3VWZUdkhzOTNTMkpweUFLZGloa0txc0lVVkRaWWdVdVVtX3ZKOFdOdHNXMW1panRoVHhTQXlrZVdEZGk5bmQwei1JUjFUYkpuTkRFVUxfYXZySnRWbXhUVG9VNjJXUHpBZ3RsNTVKWklvZVI3bF9uaWdIMm1CVGVQY3hKVjM5cE03TDJmaU05X3g3NmhXenB3QW82VHhHY3d3ZWxxWnQwMmtMRFnSAfsBQVVfeXFMTmRnQ0I0ODNjbzdMTUZWZXdDNVdVQmg5NXlJNXM5OU16R29jNi1WOHZxVlhFc2prLU44WVBBTE1NTkRJbHFzV3ZncEcwOExTTTAyV2dMY3I1d2NINDl1al9reWsyQXJzYnF2QUpfdmY4V2R4bU5wQmZWeGpHenNWME5CbzZVemZyOThFaWJvZEtDaFpvUFFEc0hwSktSSzdLQVY0TWltSzMzbmJWRkdDQ0tnUXpVMW41Q2lBbnJSdEJ5VW1vSEY0R1BRUVN1emhMRURSYXV4a3lWcXYwanY1bzFDNTRscWRlTzZ4OGNkaHMtMEJmRkRKNE10ZUE?oc=5",
-   "norm": "stock market today gift nifty gold rates to oil prices five key factors that may drive sensex nifty 50 on december 28",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Stock Market Today: Gift Nifty, Gold Rates To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 28 - NDTV Profit",
-   "topic": "Market opening factors",
-   "ts": "2026-12-28T01:09:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10161,6 +10151,32 @@
    "ts": "2026-12-30T09:57:12+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fec06db457376cdd",
+   "impact": 5,
+   "line": "The Reserve Bank of India reported that the country's financial system remains strong and resilient against global risks.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "norm": "rbi releases the financial stability report december 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Report shows strong balance sheets, improved asset quality, and good capital buffers.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "RBI releases the Financial Stability Report, December 2026",
+   "topic": "RBI Financial Stability",
+   "ts": "2026-12-30T10:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10196,6 +10212,7 @@
   "799f776d73fd8439": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "96f80f8b19aa4ac7": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -11215,19 +11232,6 @@
   }
  ],
  "seen": [
-  "4daebfe4506a8e56",
-  "a03038917fad8e9d",
-  "9523a6d3da37d6fc",
-  "74452abccc2611a1",
-  "aa7cc85a0c4d9d7c",
-  "88938d268136e131",
-  "a3a09d80c28d1611",
-  "496c917d1c96af61",
-  "256f3a826c6f52e0",
-  "b8b2d8aefc048e85",
-  "5f036ce5d480ddb7",
-  "37a9f0e866e27e99",
-  "425977067435233a",
   "cc591457b34f8002",
   "1389bc1d1a951919",
   "3348953d2911b2f9",
@@ -15214,6 +15218,19 @@
   "b4684ee92c8bda37",
   "0402fa3f7d249e47",
   "878cb2ff6e647a63",
-  "0508d3362d5ae488"
+  "0508d3362d5ae488",
+  "d93f1bb94d152f2f",
+  "7088451ba97994ab",
+  "1b76de05df1a5651",
+  "d54d354e822436f7",
+  "5941edff79bf9a23",
+  "0569ea460d822c86",
+  "61677412f4cb26be",
+  "eb244399d1cc6107",
+  "697722d02bf9e09d",
+  "d4c39147bd3d245f",
+  "b930eee7ff9da9df",
+  "fec06db457376cdd",
+  "f8e88e2fe132a555"
  ]
 }
