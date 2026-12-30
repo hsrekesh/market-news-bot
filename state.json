@@ -9,35 +9,19 @@
    "ts": "2026-12-30T12:15:54.253581+00:00",
    "verdict": "positive",
    "why": "Markets care about central bank steps because they influence interest rates and the overall cost of money in the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDl3Wkd3Z0k1QzhPenVSYXVaME9JZVpUVlk0cG5zNWljNGRVUWtBMFZCbHBZZ1FldXZwYTJOc0l1VC1sSnVLT2hvVWNoTnpnTlFzSkFBRGFrdzlDWTlHdjhPRk81NThKMDByZi04TkpRay1RT2J1NURfU3prNEkzclRYeHozWWgtUGR4TnZKdFROLTVUUjBCYllKWDZ4aENuUG1Fc2FoaGNna2Zua3dVUGRjdURyMHlIWTFBUGEwVGw3MTZON2lyZw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Press Trust of India)",
+   "title": "The Reserve Bank of India Governor stated that strong policy steps will help lower price pressures.",
+   "ts": "2026-12-30T12:31:38.391125+00:00",
+   "verdict": "positive",
+   "why": "Financial markets closely track statements from the central bank governor to understand the future path of interest rates and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "bedd975b286ea9a0",
-   "impact": 3,
-   "line": "Indian stock markets are expected to start cautiously due to global factors and crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVlVna2gyS1JHaVNwcmNXeFpvYkd2djRTZmtWVnFIcTMtMEU4SkUwRkM4VFhaQWVqTlRQT0JqbVZyUWpMYWROTkdDbm5lUjN5THhqU0xTV1QzUnFwbUxrLWtIWkc0X1ZpYS0yRDI2TndWc3RDVHhBbDd1aEIwLXUxcm9OT1Q2cmI2UGIzVFhOLXRITmx2VXg3OGdlMU4xX2tLVHZQVGhwRTg3ZFlpak1CVFNhZ21NeHk5QVRYZzF1Rnd4U0E5Wm1nOGdqYkF0R1hMVXZJUE85LWw3bzNydUJMYUVQUkphS3Vt0gHoAUFVX3lxTE5WVWdraDJLUkdpU3ByY1d4Wm9iR3Z2NFNma1ZWcUhxMy0wRThKRTBGQzhUWFpBZWpOVFBPQmptVnJRakxhZE5OR0NubmVSM3lMeGpTTFNXVDNScXBtTGsta0haRzRfVmlhLTJEMjZOd1ZzdENUeEFsN3VoQjAtdTFyb05PVDZyYjZQYjNUWE4tdEhObHZVeDc4Z2UxTjFfa0tUdlBUaHBFODdkWWlqTUJUU2FnbU14eTlBVFhnMXVGd3hTQTlabWc4Z2piQXRHWExVdklQTzktbDdvM3J1QkxhRVBSSmFLdW0?oc=5",
-   "norm": "stock market today gift nifty signals cautious start global cues crude oil prices in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices are in focus.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "News18"
-   ],
-   "title": "Stock Market Today: GIFT Nifty Signals Cautious Start; Global Cues, Crude Oil Prices In Focus - News18",
-   "topic": "Stock Market Opening",
-   "ts": "2026-12-28T02:58:21+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9323,7 +9307,8 @@
    "sentiment": 0,
    "sources": [
     "Garowe Online",
-    "صوت الإمارات"
+    "صوت الإمارات",
+    "Economies.com"
    ],
    "title": "U.S. Dollar Holds Near 22-Month High Ahead of Federal Reserve Minutes - Garowe Online",
    "topic": "US Dollar strength",
@@ -10158,6 +10143,32 @@
    "ts": "2026-12-30T11:45:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e30a1b0db8349e1e",
+   "impact": 5,
+   "line": "The Reserve Bank of India Governor stated that strong policy steps will help lower price pressures.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDl3Wkd3Z0k1QzhPenVSYXVaME9JZVpUVlk0cG5zNWljNGRVUWtBMFZCbHBZZ1FldXZwYTJOc0l1VC1sSnVLT2hvVWNoTnpnTlFzSkFBRGFrdzlDWTlHdjhPRk81NThKMDByZi04TkpRay1RT2J1NURfU3prNEkzclRYeHozWWgtUGR4TnZKdFROLTVUUjBCYllKWDZ4aENuUG1Fc2FoaGNna2Zua3dVUGRjdURyMHlIWTFBUGEwVGw3MTZON2lyZw?oc=5",
+   "norm": "decisive monetary policy govt measures to help ease inflationary pressures rbi guv",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower inflation expectations can influence future interest rate decisions by the central bank.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Press Trust of India"
+   ],
+   "title": "Decisive monetary policy, govt measures to help ease inflationary pressures: RBI Guv - Press Trust of India",
+   "topic": "RBI inflation outlook",
+   "ts": "2026-12-30T11:38:02+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10165,13 +10176,13 @@
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T12:01:30.942654+00:00",
- "last_risk_check": "2026-12-30T11:31:15.649760+00:00",
+ "last_risk_check": "2026-12-30T12:31:38.391125+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
-  "1028759f0b73256a": 1,
+  "1028759f0b73256a": 2,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
@@ -10211,10 +10222,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 55,
-   "ts": "2026-12-16T14:15:45.825948+00:00"
-  },
   {
    "score": 52,
    "ts": "2026-12-16T15:31:02.579017+00:00"
@@ -11210,25 +11217,13 @@
   {
    "score": 51,
    "ts": "2026-12-30T11:31:15.649760+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-30T12:31:38.391125+00:00"
   }
  ],
  "seen": [
-  "2ce544cbb4209b23",
-  "020aa748d86feaa7",
-  "d3b93601a6026535",
-  "ebf5049d1a6c6bce",
-  "1dd58e7ce3e33ee5",
-  "1320c5e2d02f0149",
-  "2e049aed745dd199",
-  "6e4e0e4e8f803d40",
-  "a75aa4ccb5eb96ee",
-  "8d40d5a07cfcfa2e",
-  "f24c057b2c26c591",
-  "f22603d59921b4ac",
-  "90ca3e5bb385f106",
-  "2e819a9121f3adc4",
-  "eb5bae03d2110bbc",
-  "f4bbaa43a2a66389",
   "1d72b6879279b8ab",
   "68473c9fb37d544e",
   "1f3223ce1db6b4b5",
@@ -15212,6 +15207,22 @@
   "50b799482355b1f7",
   "6ddc29453f0418fc",
   "7ecd40a0c5efeea7",
-  "1312d620b7b739b2"
+  "1312d620b7b739b2",
+  "512d3bfea71e69a6",
+  "21c8efe1c5db5a91",
+  "d8b839fedbcc6e64",
+  "334d9425f189c231",
+  "054e81c84e632298",
+  "c6596b3e92c4d2b5",
+  "63234a8b3aae17df",
+  "3eef7dc78cf85103",
+  "44c8895cc4e8b965",
+  "2ca3935c22f84e0f",
+  "d31bd6812faccf3d",
+  "81c0cc464cd7668e",
+  "9e0883dfaefb5872",
+  "e30a1b0db8349e1e",
+  "cdbafb4790c92a35",
+  "693ed1ec12f42797"
  ]
 }
