@@ -164,59 +164,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "d236119549e637ba",
-   "impact": 5,
-   "line": "Crude oil prices fell by 3.5 percent because worries about tensions involving Iran started to fade.",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mMERUakg0eGFDaG0zOThHQlZjX0F3Q0VBcjA4bEUtMUVTZFlia3M2aGk5a0t4M1NlZVNVX1MtemNzNWFUZFBIZG1RSVpvOTNzVzRjNV9JX2lVV2V3ejBUS1dmZHlKUQ?oc=5",
-   "norm": "brent falls 3 5 as iran fears ease",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil benchmark prices reduce input costs or revenue measures for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Morning"
-   ],
-   "title": "Brent falls 3.5% as Iran fears ease - The Morning",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-27T19:11:55+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c7d03309e51decb7",
-   "impact": 3,
-   "line": "Iraq has adopted a new marketing policy for exporting its crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdllzNFFhUVFjLVltVWVhV3hKbFR4VkFYNERWUmxVdmc4SFV3TGFLQnhCU2tsUjlrRXBwai1nN0Q3aDM3N2h1VGFRelV3NWRPREtVU1ZWUWdVR05HajQxQ1ZVVHE1d1ZjSVBiWUF4YUU2em1lM0liamZILUUwUnZERmw2aXRPX1ZWb0taRGhGSUkwS29X?oc=5",
-   "norm": "iraq adopts new marketing policy to export crude oil fana news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in oil export policies from major producers can affect energy markets and oil companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Fana News -",
-    "The Peninsula Qatar"
-   ],
-   "title": "Iraq Adopts New Marketing Policy to Export Crude Oil - Fana News -",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-27T19:13:03+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "f2e123bfc68f470b",
    "impact": 5,
@@ -9380,7 +9327,8 @@
    "sources": [
     "ANI News",
     "The Tribune",
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "cfo.economictimes.indiatimes.com"
    ],
    "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains - ANI News",
    "topic": "Stock market opening",
@@ -10267,39 +10215,62 @@
    "ts": "2026-12-30T05:07:02+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "394518d3822aa89f",
+   "impact": 3,
+   "line": "US Treasury yields rose slightly while oil prices dropped.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVBGTTJXVy1oUGlrTXpaa0dnWUd0OTNROUs2dHFNZnA5Q1BaUW9SdmNXMXVUdGl4Z0c4SmF2c0ZQdnJJcnFadkxneVgxODV3UHRBbGltSFVLeHprU0NiZDRhYWlQNEtWS05oSlZvV3hDWUc4R2k4OE14eWdPcjA0YXNyMlVyUUtvQXVmOWtWNnd0d0YtcE1ZSXV2M0tHT2RG?oc=5",
+   "norm": "u s treasury yields edged higher as investors awaited fed minutes oil prices fell ahead of u s inventory data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil prices fell ahead of inventory data.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "U.S. Treasury yields edged higher as investors awaited Fed minutes; oil prices fell ahead of U.S. inventory data. - Pluang",
+   "topic": "US Yields Oil",
+   "ts": "2026-12-30T08:05:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "79c74c01fe9b5e75",
+   "impact": 4,
+   "line": "Crude oil futures fell because demand was low.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzhyb1hWaHlnU3RyVS1mcHpYbFRMUzNRRG5YSzc1dUFQWjZwdkttM0p1RFk5SnAxWXh4RXV3dzdMU0RUOHlOLTJWYUNMMnVBenYydlNVTmwtNEE0aFJlTm5FMkVTT0xrVkwyTVNmdG9aVE03eTJ1RjhqNWdtOW9ncmxUV202aFo1OVJiT19kVGdpdW10T3pR0gGcAUFVX3lxTE9fOGRmWHl2a3p4bnNHLUxaa0VUNHBOUzhJYUlIMk9jeVU3UGJjWDg1Ulp1RXZtdE8zSmZwdi01cVo5X2h2OXhiVG11aW41S2F0dUtiaU9aRDUtUkNRZE5YRnhTc3ljOGIwWHlYalhrS2U1ZVJ6cVE0RjktU2dQM0dNdmc2SzRBUW42b2ZkZ0xxdmpEREJSTVlEQTBvYw?oc=5",
+   "norm": "crude oil futures fall amid muted demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil futures suggest weaker prices for energy.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Crude Oil Futures Fall Amid Muted Demand - Rediff MoneyWiz",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T08:08:38+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T05:45:54.336068+00:00",
@@ -10346,6 +10317,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fd9f52d8d6fe9291": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11351,44 +11323,6 @@
   }
  ],
  "seen": [
-  "2a7e59b48d4a2ebf",
-  "94cdd77fa366b078",
-  "dd3f9a9271e24bfa",
-  "ae93ac61dd52b6d5",
-  "282df7eaa0d1f1d2",
-  "516ba4c117abd748",
-  "13b2ea65682714d5",
-  "8e0dc33af0ee4a24",
-  "eff6ea7130566a42",
-  "9d9580afb6e42b75",
-  "2287f15cda8d378d",
-  "bfba020dc31943cf",
-  "c0f2e44c94d88442",
-  "8945ebf57b9498a3",
-  "3de33ca5f16c0d10",
-  "c0c7b08a54a33247",
-  "9ad8232a517b8bec",
-  "e5c00204165d3a67",
-  "a950b80414810f2e",
-  "9e4c44b7522de08a",
-  "1d7bc0b610f5b805",
-  "2879db3c03247570",
-  "ac6337a1a1cb3698",
-  "496c43edaa32a02f",
-  "aa9557a3cd8087f2",
-  "d78b46722167c89c",
-  "77da0a44023bc3d5",
-  "680ba649d0513c44",
-  "4d7eb34b21e5e072",
-  "e18cb115b8285d31",
-  "f78956f4066f441c",
-  "a823cd8161367030",
-  "21dd9be8d9a648e1",
-  "a19c5aefd4afe0ea",
-  "9c37300f37620244",
-  "8ab07b4cc1d8b49f",
-  "b5ce71be73a4f2bb",
-  "30543fd330293a9b",
   "2bae5fd095e3790d",
   "d079ee75c19910cb",
   "9606f2837bdac977",
@@ -15350,6 +15284,44 @@
   "37a1008c69b44562",
   "961a95f1683ee509",
   "68a1cd541f9d0bb6",
-  "a9dd56b6cfd309f0"
+  "a9dd56b6cfd309f0",
+  "ff7496f2795acd1a",
+  "6a6ada67ceaa05f6",
+  "8fc1ad8fcba6cb90",
+  "c4a9c67c4f32466e",
+  "42cdd5ae1b9a1233",
+  "ab4b05b844ed1ccf",
+  "77c58e2d98b886f9",
+  "8760f58f14a323d6",
+  "f89c2fa14172fb5f",
+  "0cc1f8888d94709e",
+  "c9bc0ba5156ae6b7",
+  "ce6610b976caebac",
+  "899c7d4592d5cd3b",
+  "86c2f6eefddfb5ec",
+  "852b8fdae109c4fd",
+  "6fac5da27380ef1a",
+  "a37a71bd5009e787",
+  "284c6d1108396ce8",
+  "7908e165dfd21601",
+  "3ebd5b74849c3e2b",
+  "01eeeb11ccded2f6",
+  "23bf14e9491e0941",
+  "ea5b83b57632d57b",
+  "a3cd5eadc19484fb",
+  "4f5d6040e720d31c",
+  "dccf6170a0415ff5",
+  "dca61ae776ba0da5",
+  "7b2e2b9265a4095c",
+  "20ffab34b54b4aaf",
+  "fb5a1b4646cea5be",
+  "947761f2e5077a97",
+  "58f57182de2a7f49",
+  "e510df917f96ad28",
+  "511aef92842b091e",
+  "394518d3822aa89f",
+  "14b86632666529f3",
+  "bb3a489734ff3857",
+  "79c74c01fe9b5e75"
  ]
 }
