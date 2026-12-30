@@ -1,104 +1,47 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e3204103e8828726",
    "impact": 7,
-   "line": "Foreign investors pulled out Rs 13,805 crore from Indian stocks, dragging the Sensex and Nifty down by 1.7 percent.",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR1RrSWtyRHE3UFpuc0JRNHhvSGJpOUpkY1d5YnE0Y0dPeDFvU0Jnc0cwVVJSbFJDME1rR3k1TFJWenVRZmtBZjFpR25KMlZQOWNYaFR0WFpwYS01M3FjMw?oc=5",
-   "norm": "rs 13 805 crore fii selling drags sensex nifty down 1 7",
-   "official": false,
-   "sectors": [],
-   "sentiment": -4,
-   "sources": [
-    "informeia.com"
-   ],
-   "title": "Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com",
-   "topic": "Foreign investor selling",
-   "ts": "2026-12-27T09:07:50+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkdXTU5VUTh0N1RRWHg1bGR2M0I0a0xocXlpbXpBREltUlExa1BMaDhnNGlkZlkyTnQ3U3U5N2hYWGV6cWh1U2kzQ3lyS0Jpb0JfMzBrQnBIbjQyOUJUN3RWbkU3bzZOanpLLXFOa2dJQXZSZ0ZhQTR2ZU00Q1NHUk1NWC11LXphcVVvNW9WN0VrQjRORTFJbDRpYTdvVWgwOU9xUmN3SkVRTEFIdEdzNEVyVWUxaEFJejNERVk5ZXJMeE1NTWQ0dElmTFk2enVrZEpVR0tKdDJUUHNEZU8zTVY1cFh4WE81QkVUYWk3cHUyQVJQRzd3UnJnR0l1Wk9OR0JIdA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dailyhunt)",
+   "title": "Indian stock markets rose as the Sensex jumped 565 points and the Nifty crossed 25,400.",
+   "ts": "2026-12-30T06:01:25.803187+00:00",
+   "verdict": "positive",
+   "why": "Markets care because foreign investments and falling crude oil prices boost overall sentiment and push stock indexes higher."
   },
   {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "58d5e0a1f7a1bd77",
    "impact": 5,
-   "line": "Upcoming stock market triggers include the NIFTY50 monthly expiry, auto sales numbers, and foreign investor activity.",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS1RUemhXSW0yR3JyaW9DS2JPZFZsdUdPbFBlcTVFX2pmWUFCSUt2NW1VcHktUlh3Z0dYNHNVLTFzOVlOZy1scG5ZLWx2akxmb2paYzRPQ1dpdWFIZnk5UnJ2cmhlbEQ2c0pFYi0xT00ta1NNWDhiT3pESHdoR0c1enJyLU0yY0JlOUpXdFdrYk5sM05LR0R3NlZIckUyYkh4cDlPT2UxQVM4RjZ6WUJpNHlwdXBZd2FEQTFXYTRhcUFWdG92aV9zNmNJSGN0WG9NcmxjTE54RUQ1dkU0WDVRMF9TN3NMNjRXQVU3UVp0cnlGeUNGUWhvSHd2emZiUEZuTzF2dDAtTzZKWlhHRlFlNndBVUM5TVR5cEdqM1dB?oc=5",
-   "norm": "week ahead nifty50 monthly expiry auto sales us fed minutes and fiis activity among key market triggers to watch",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Upcoming auto sales data will show vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "Week ahead: NIFTY50 monthly expiry, auto sales, US Fed minutes and FIIs activity among key market triggers to watch - Dailyhunt",
-   "topic": "market weekly triggers",
-   "ts": "2026-12-27T09:13:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDZseERKMV9nSDk1WFY1QUxGYkQyUndCTUtNLWRoUWJ3REx3Z195QWxCSHVJMkNadE5zci1JcXY2RF9EaFBVZTJXSnFsUjRzVlczSHpmZWZyMVJsVzVLbWU4Q2pNYVRuYkQ5LS1RY3VGdWFkVXN6MTdZYUktUVZRNzcwQ2xVOVJ5Yll3cFVudXVnVnJ6Mm0xaWtuMWdWLWNhZDlCejJFbGlOQXFyUDNsTU9xMGdHUkp5VzFCc1p2WnJMRGEycWlTWXZCY1hYTW8?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investing.com India)",
+   "title": "Crude oil prices fell despite ongoing tensions in the Middle East.",
+   "ts": "2026-12-30T06:01:25.803187+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about crude oil because it directly impacts import bills, inflation, and the cost of energy for businesses and consumers."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ec26dd263c8e9811",
    "impact": 5,
-   "line": "Reports say Iran plans to stop selling crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYMXdmZTkxQS1yX21UYncyZWpiT3Fmckd5T3FOUmNBMktEMGtPbTMyT2hvRzBDeGxhb0FtMkQyY3d0MjdnNWF2bGJ0TnRFczQ0VkM4aHozMHVBVnpJVy1BZzN5QXBkSE1BRUdqTDBYdkZCdw?oc=5",
-   "norm": "iran plans to stop selling crude oil",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil supply changes affect energy companies and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Report.az"
-   ],
-   "title": "Iran plans to stop selling crude oil - Report.az",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-27T08:59:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORHlYdC1OZ3poTDg0NUhaZFVwRFBVWGpfVHNRc1h5OHI1bnJNZ0JhVTJGUDdtN3U4RW9hcW1aaHVWUXlQc2YwMnJsaEs5WF9zTmVDNGk4dGVwTVo5aTkyZ01sS2wwRUxxZlJHaDJramNfdDVFY19NbFFhdElnVmdLRnB6djNoX1NtZFBLakNB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Goa Chronicle)",
+   "title": "Global crude oil prices remained below ninety dollars a barrel despite shipping attacks.",
+   "ts": "2026-12-30T06:01:25.803187+00:00",
+   "verdict": "positive",
+   "why": "Markets care because oil prices directly affect the import costs and inflation levels of oil-importing countries like India."
   },
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ebea82e092a8a9f2",
    "impact": 5,
-   "line": "Wall Street looks at the US central bank's notes and thinks about another interest rate increase.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-   "norm": "us fed minutes in focus as wall street weighs another rate hike in january 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global interest rate trends affect foreign fund flows and borrowing costs for local banks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "The Business Times"
-   ],
-   "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
-   "topic": "US Fed rates",
-   "ts": "2026-12-27T08:58:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUxKNWJ3QmpMN2YtRVVYdzZKTnhhZ1lENW9iR19jaTNLZGVJYnc5NHZvU2xsWS1DWVR3R0l4RDVlOEZBT3J4SkVlS0hrNmFMb2pDTDZ6QmNDcldSUDNiR0dWbm1JZWdDbHllbHpTMFg4c0RmaW9SUnJDYkE3dmtEY1drclZhZ0RwY3NRRTRuWWRTSGpqSW1yVnpzNnVhM1VrODFyRFVRQ3dCSGNmZkxkWFZjUy14MzlYb2hCQW5mQkVaTkU?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Economies.com)",
+   "title": "Crude oil prices have dropped further, extending their recent losses in the market.",
+   "ts": "2026-12-30T06:01:25.803187+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so falling crude prices reduce import costs and can ease inflation pressures."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9818,7 +9761,8 @@
    "sources": [
     "The New Indian Express",
     "The Tribune",
-    "Hindustan Times"
+    "Hindustan Times",
+    "The Hindu"
    ],
    "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows - The New Indian Express",
    "topic": "Stock market rebound",
@@ -10079,6 +10023,115 @@
    "ts": "2026-12-30T04:52:24+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fd20531dbddd21cb",
+   "impact": 7,
+   "line": "Indian stock markets rose as the Sensex jumped 565 points and the Nifty crossed 25,400.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkdXTU5VUTh0N1RRWHg1bGR2M0I0a0xocXlpbXpBREltUlExa1BMaDhnNGlkZlkyTnQ3U3U5N2hYWGV6cWh1U2kzQ3lyS0Jpb0JfMzBrQnBIbjQyOUJUN3RWbkU3bzZOanpLLXFOa2dJQXZSZ0ZhQTR2ZU00Q1NHUk1NWC11LXphcVVvNW9WN0VrQjRORTFJbDRpYTdvVWgwOU9xUmN3SkVRTEFIdEdzNEVyVWUxaEFJejNERVk5ZXJMeE1NTWQ0dElmTFk2enVrZEpVR0tKdDJUUHNEZU8zTVY1cFh4WE81QkVUYWk3cHUyQVJQRzd3UnJnR0l1Wk9OR0JIdA?oc=5",
+   "norm": "sensex jumps 565 points nifty reclaims 25 400 amid fii inflows lower crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices support energy-related market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Sensex jumps 565 points, Nifty reclaims 25,400 amid FII inflows, lower crude oil prices - Dailyhunt",
+   "topic": "Indian Stock Market",
+   "ts": "2026-12-30T05:48:59+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "eeafda6f7f49e165",
+   "impact": 5,
+   "line": "Crude oil prices fell despite ongoing tensions in the Middle East.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDZseERKMV9nSDk1WFY1QUxGYkQyUndCTUtNLWRoUWJ3REx3Z195QWxCSHVJMkNadE5zci1JcXY2RF9EaFBVZTJXSnFsUjRzVlczSHpmZWZyMVJsVzVLbWU4Q2pNYVRuYkQ5LS1RY3VGdWFkVXN6MTdZYUktUVZRNzcwQ2xVOVJ5Yll3cFVudXVnVnJ6Mm0xaWtuMWdWLWNhZDlCejJFbGlOQXFyUDNsTU9xMGdHUkp5VzFCc1p2WnJMRGEycWlTWXZCY1hYTW8?oc=5",
+   "norm": "crude oil falls as middle east tensions raise geopolitical supply risks further by kedia advisory",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price movements directly impact energy companies and refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Investing.com India"
+   ],
+   "title": "Crude Oil Falls As Middle East Tensions Raise Geopolitical Supply Risks Further By Kedia Advisory - Investing.com India",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T05:09:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2c6458d065ae35b5",
+   "impact": 5,
+   "line": "Global crude oil prices remained below ninety dollars a barrel despite shipping attacks.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORHlYdC1OZ3poTDg0NUhaZFVwRFBVWGpfVHNRc1h5OHI1bnJNZ0JhVTJGUDdtN3U4RW9hcW1aaHVWUXlQc2YwMnJsaEs5WF9zTmVDNGk4dGVwTVo5aTkyZ01sS2wwRUxxZlJHaDJramNfdDVFY19NbFFhdElnVmdLRnB6djNoX1NtZFBLakNB?oc=5",
+   "norm": "brent settles below 90 despite shipping attacks near hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower crude prices affect energy companies and refiners differently.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Goa Chronicle"
+   ],
+   "title": "Brent settles below $90 despite shipping attacks near Hormuz - Goa Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T04:57:55+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5ed1584ced217295",
+   "impact": 5,
+   "line": "Crude oil prices have dropped further, extending their recent losses in the market.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUxKNWJ3QmpMN2YtRVVYdzZKTnhhZ1lENW9iR19jaTNLZGVJYnc5NHZvU2xsWS1DWVR3R0l4RDVlOEZBT3J4SkVlS0hrNmFMb2pDTDZ6QmNDcldSUDNiR0dWbm1JZWdDbHllbHpTMFg4c0RmaW9SUnJDYkE3dmtEY1drclZhZ0RwY3NRRTRuWWRTSGpqSW1yVnpzNnVhM1VrODFyRFVRQ3dCSGNmZkxkWFZjUy14MzlYb2hCQW5mQkVaTkU?oc=5",
+   "norm": "crude oil deepens its losses analysis 30 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenue for exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Lower fuel costs can support better margins and demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Deepens Its Losses – Analysis –30-12-2026 - Economies.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-30T02:44:06+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10100,6 +10153,7 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
+  "480bbf2a5d22b43b": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -11134,28 +11188,6 @@
   }
  ],
  "seen": [
-  "fb212fb289542e84",
-  "e717b2eef5945d59",
-  "1879855663553cc2",
-  "332206bfc0a67960",
-  "b563a80d17640368",
-  "ac082243f2521feb",
-  "0a0e342541ace3b8",
-  "8446e0f4de3da0ba",
-  "2908b42b1bbcdb57",
-  "c34e16bffe42fd35",
-  "e66fa4485694f7b6",
-  "fa1de9a2bce50bf7",
-  "b32c586f918bc0dd",
-  "0c19b28e90f50b88",
-  "0dfe81370b8cd040",
-  "85d59b696e390cbb",
-  "739fda98f606e58b",
-  "b07153f279e1b157",
-  "092a1ee53b6e8688",
-  "bce04225d542c502",
-  "43b3ed1568e9600c",
-  "cb37e4411de34aed",
   "80373eaa0bacfe69",
   "7a36acc658bf7ea4",
   "61119b9ec8bef297",
@@ -15133,6 +15165,28 @@
   "2b279fc461815977",
   "a152316b85d2a85b",
   "6c02d4762f6a4696",
-  "7363900597e62e3f"
+  "7363900597e62e3f",
+  "2a5945abe6d1c670",
+  "23c676e11373463a",
+  "77323fa282a18dec",
+  "f5682e988d0287b9",
+  "f0469249e1b10862",
+  "06ec5934dda40e65",
+  "43e8efd85cc6530c",
+  "45a51b5449917638",
+  "7d5711e67582c9e1",
+  "6e6998386263be3c",
+  "b7aee5a98ae21be9",
+  "19665d23166d10ea",
+  "c26da3f6848f229b",
+  "fe308be298b24bdb",
+  "4779d27276d0bdd2",
+  "e5431a476be2e47a",
+  "1320a2513cb0494f",
+  "fd20531dbddd21cb",
+  "4010b50100d56156",
+  "eeafda6f7f49e165",
+  "2c6458d065ae35b5",
+  "5ed1584ced217295"
  ]
 }
