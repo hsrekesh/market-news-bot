@@ -59,93 +59,29 @@
    "ts": "2026-12-31T12:31:15.046019+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase inflation pressures and raise operating costs for many businesses, affecting overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGJvalFEUjJRb1NXakJqeldPZnE0VlNyZjc0WFdEakl4cm9OaGtrVkU1dEFMbDRSYWxjQnVfempPalRhRkVtVWhURnFkekZwZ0JnODgxUExnNE9uMUpwa2lSVDl5TFc3OXZ0a09IeDVTd2QxUC1kTHZQT2ViMGhOZlB4b1c5a1RRTGpBU2FBZVlzeGNNbkpuRw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (PrimeXBT)",
+   "title": "A Reuters poll forecasts that Brent crude oil will average $82.33 per barrel in 2027 due to rising supply.",
+   "ts": "2026-12-31T12:45:58.142882+00:00",
+   "verdict": "positive",
+   "why": "India imports most of its oil, so stable or lower global crude prices help manage the country's import bills and control inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZaalQ2RllpM21mWm8wWGQxbHVwMXV2RmlPNlZ6Nm05Y09reEs2NWtpS3NmNFdlSGNCYzJEclliMDlpMFZtbzJuTkNNZUpTQXlwYkd2V0EwX2VMN0lKdEhIakZuNU1odXhEeUlUTUZTYlB1dzQyMGVxS2JKVzZ6Wmcya2tJNzlDYjhQc0FvZVZuMlhaTW9URm8zbkhZWWROX1Zmd2VmV1lCeWk4SmplMXFNeEoxclc0d254cDdDTmN2aEY3QmVUQTFSdjhpdw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (KNN India)",
+   "title": "The RBI says higher foreign investments and deposits will support India's financial surplus in the 2027 financial year.",
+   "ts": "2026-12-31T12:45:58.142882+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because steady foreign fund inflows stabilize the local currency and ensure the country has enough foreign reserves to manage external shocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "2547f3dbdc761252",
-   "impact": 5,
-   "line": "Indian share prices fell due to losses in bank stocks and high oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHJ6YUJrRVpQU1VNN0N0bFhQaFVEX3pRbmJtTlViSlNLM2ZlenQ2TjZsYWZ3azdmTlBVMm9valhwVzVpd2xDeXE3a1RXempncGFSRXYyR1R3VjV0bzQ5LTA2dlkwSTdmVDdXcDJzelF6c0ZGcDJkSWx2amJoNjFBaXdvN3JIN0lhbFFVME10aDBHaUNJTE9PZHYtNWpKTTlWbVpXMGNUVmVZSTE1T2JzWXlZazVQTl9VdlZwa3A3bGU2MEdvZkJwVG930gHPAUFVX3lxTE84Xy00SGxVYWxnLXJCVjVDX1RYMkpGMXpOeXpiR2M5bmVWSU52dHhiZm04ZFF0cVhGeFZFTmYtb2FybWtTNHZQcG5wUG94a2pZNldGUDA4dmxoQXNMdGNneXBISlk2NGVpNXEtbEIxTFpLUjlkMmN3XzBUWW1HWlVqcVdLTTlZSGEzOGdEaGVyWDlZRU9jMGZqUU1DazhhNTlXOE5CYlZPNjRibEY5a3VYdFd5Y2p2SV92UFhIcERpaUxWa0hVeER4bTBjRnJnUQ?oc=5",
-   "norm": "banks lead losses in indian shares elevated oil prices dent sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Led the losses in Indian shares",
-     "sector": "Banks"
-    },
-    {
-     "direction": "down",
-     "reason": "Elevated oil prices dent sentiment",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "bfsi.economictimes.indiatimes.com"
-   ],
-   "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment - bfsi.economictimes.indiatimes.com",
-   "topic": "Bank share losses",
-   "ts": "2026-12-29T10:37:29+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c46ed03b1f82b9de",
-   "impact": 7,
-   "line": "Oil prices surged due to the Hormuz crisis, shaking Indian markets.",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQVlpd1BLbDdNZC1CUmRhVUpRMWpuNC1Dakp1bHBRQnBwRXF4eGtKNGFBZEltUTM4T04zY2Q5WnZhT0g3cFNIMHNZYlZJbDUzYlFkMTR1aHM1RzFXQWJrS1NDcDR4UjZKSnVvWXhaZGM4OGlDN2Zzbw?oc=5",
-   "norm": "oil price surge amid hormuz crisis shakes indian markets jeevan utsah news",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues or valuations for energy firms.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "jeevanutsahnews.in"
-   ],
-   "title": "Oil Price Surge Amid Hormuz Crisis Shakes Indian Markets | Jeevan Utsah News - jeevanutsahnews.in",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T06:13:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8997ea6bae551314",
-   "impact": 5,
-   "line": "Oil prices are currently rising even though forecasts predicted cheaper crude oil in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUJpdG5uQS1sMUM0Szk5UUFlRGZnb1BocEVoeDFHb1RjSEljcWRUb2tYNWNSYUJKMUxqb1RYX3laQ2J3a0RIci1EcUl6bFZvdVpXMlpJTjlMdDgyNUE1LVJGd1c0WkdvY0dUSXQwQjdiTjN0NFhaYU5LVllHeFppTE4yQTVmQTNhX1ZFekc1cndGbDE3MTNIXzRIcWF4b1FsVWg4amxrX3NVUUY2RmVr?oc=5",
-   "norm": "why oil prices are rising despite forecasts of cheaper crude in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Invezz",
-    "TradingView"
-   ],
-   "title": "Why oil prices are rising despite forecasts of cheaper crude in 2027 - Invezz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T10:58:29+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10349,6 +10285,89 @@
    "ts": "2026-12-31T11:34:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f7e98fb31b0180b2",
+   "impact": 5,
+   "line": "A Reuters poll forecasts that Brent crude oil will average $82.33 per barrel in 2027 due to rising supply.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGJvalFEUjJRb1NXakJqeldPZnE0VlNyZjc0WFdEakl4cm9OaGtrVkU1dEFMbDRSYWxjQnVfempPalRhRkVtVWhURnFkekZwZ0JnODgxUExnNE9uMUpwa2lSVDl5TFc3OXZ0a09IeDVTd2QxUC1kTHZQT2ViMGhOZlB4b1c5a1RRTGpBU2FBZVlzeGNNbkpuRw?oc=5",
+   "norm": "reuters poll sees brent averaging 82 33 in 2027 as oil supply grows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Growing supply and lower average prices affect oil producers and refiners differently.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Stable fuel prices support vehicle demand and transport economics.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Reuters poll sees Brent averaging $82.33 in 2027 as oil supply grows - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T12:02:58+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "a03f284fc8ac6585",
+   "impact": 5,
+   "line": "The RBI says higher foreign investments and deposits will support India's financial surplus in the 2027 financial year.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZaalQ2RllpM21mWm8wWGQxbHVwMXV2RmlPNlZ6Nm05Y09reEs2NWtpS3NmNFdlSGNCYzJEclliMDlpMFZtbzJuTkNNZUpTQXlwYkd2V0EwX2VMN0lKdEhIakZuNU1odXhEeUlUTUZTYlB1dzQyMGVxS2JKVzZ6Wmcya2tJNzlDYjhQc0FvZVZuMlhaTW9URm8zbkhZWWROX1Zmd2VmV1lCeWk4SmplMXFNeEoxclc0d254cDdDTmN2aEY3QmVUQTFSdjhpdw?oc=5",
+   "norm": "higher fdi fpi and overseas indian deposits to support india s bop surplus in fy27 rbi",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher overseas deposits and foreign inflows generally boost banking liquidity and foreign exchange operations.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "KNN India"
+   ],
+   "title": "Higher FDI, FPI and Overseas Indian Deposits to Support India's BoP Surplus in FY27: RBI - KNN India",
+   "topic": "BoP Surplus FY27",
+   "ts": "2026-12-31T11:00:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "389e4df364feb2db",
+   "impact": 3,
+   "line": "India has reduced import taxes on alcoholic beverages from the UK.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdXNKQkFGdE0tWnpJa3YzZVBzVENXR1FQWm5NNFhZZ3g2MkdVNnB2c1ZxZDNVZ196UkNSNGg2WkFPRnVXMmw3akxnbXZPZ2RvSTF0WUNhQk5QNEJLX1A2OE96RW5YMV9qSUpQajJYQUpYZXRreUszMW4yWnk1a0dMM2xxSHBYZ1RQTVNQNVlvWV9yRGVZVV9WUU9GTVdRbkhEdDVfbkZGRklpMjkyZWtDdDVBWXdhMGFZOGdIX3U3bUp6azdWTlRiaDFuTQ?oc=5",
+   "norm": "india cuts import duties on uk alcoholic beverages under second ceta tariff tranche",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower import duties on foreign beverages change the competitive landscape for consumer goods.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "KNN India"
+   ],
+   "title": "India Cuts Import Duties on UK Alcoholic Beverages Under Second CETA Tariff Tranche - KNN India",
+   "topic": "UK import duties",
+   "ts": "2026-12-31T11:28:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10356,7 +10375,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T12:01:34.282856+00:00",
- "last_risk_check": "2026-12-31T11:31:19.217133+00:00",
+ "last_risk_check": "2026-12-31T12:45:58.142882+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10406,10 +10425,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 46,
-   "ts": "2026-12-17T14:01:32.668230+00:00"
-  },
   {
    "score": 44,
    "ts": "2026-12-17T15:15:49.356544+00:00"
@@ -11405,22 +11420,13 @@
   {
    "score": 46,
    "ts": "2026-12-31T11:31:19.217133+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-31T12:45:58.142882+00:00"
   }
  ],
  "seen": [
-  "b0404868a4890832",
-  "d8c72c4a9cc9ee70",
-  "937831c9852305ee",
-  "f137e657df434bb7",
-  "9f7bef81bfb49e31",
-  "189b8ce925dd0ad5",
-  "35bc7f25cf490ed9",
-  "905a63ed16441e83",
-  "a2c85272c90f7958",
-  "e4472d8c0701a25e",
-  "2890f18a445218ba",
-  "532c69aa3e79b388",
-  "502321d300e7a2ce",
   "82bf33c0140a4d43",
   "8c32525bc28d1a73",
   "892fcdfec664a87c",
@@ -15407,6 +15413,19 @@
   "05e18e631ea589bc",
   "3c63115292f7086d",
   "48a24f3126973940",
-  "f45bac0812c1c1a5"
+  "f45bac0812c1c1a5",
+  "fec7e23d9469bb02",
+  "6a27511b150910fe",
+  "31618bcae1b39792",
+  "ed2e66159d4c1be0",
+  "e8080a378c351b55",
+  "8ff0288eee1abf96",
+  "59f337c8838639c4",
+  "a947bf1d57e89360",
+  "7ee91c4a3a9eebf4",
+  "f7e98fb31b0180b2",
+  "03327bb26df117c1",
+  "a03f284fc8ac6585",
+  "389e4df364feb2db"
  ]
 }
