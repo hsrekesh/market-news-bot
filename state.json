@@ -99,101 +99,29 @@
    "ts": "2026-12-31T13:01:31.677232+00:00",
    "verdict": "positive",
    "why": "Markets care because increased exports can boost the revenue and profits of Indian chemical companies. This growth can lead to better performance for businesses operating in this sector."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm4yT1pyLUk5Mk42S1JsbHVabVRpakFScUdVOFp1WWNiQm1acV9uRHA4RGpHWHRnbnltR0hDd1BsQUNVaXIzbGpxTmJkTWVaUmlrRXNWdVVYUGRLTzhqLVppTFlzUkh0cTdocno3RWFqdmRucnZyRldPcF9rRDF0T3dnU0kxX3Z3REJuS241SGVvMjA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (WISH-TV)",
+   "title": "The US Federal Reserve has expressed concern that interest rates have stalled.",
+   "ts": "2026-12-31T13:15:55.007453+00:00",
+   "verdict": "mixed",
+   "why": "Global interest rates influence foreign money movements and currency values in emerging economies like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWUzLXo0MnNDTEpMNi1ncm9XQjlsVnJleVpBUTNfYjRyVm1rSDNXMXAtTE00OXpzNGdWSXlDbXdDMEhxREM3bm5IVWppaXRJZHBEWUNaNW8tc3gzOGZTSDlsNDhpUGw5Ymx1Z0ZyRExIWnU3NnZHeUotRm1QWGVBaDFUSEN1aXVUQ2ViajQtajVDZWt6X01ESDB1M21PY1hVQlRZMEtnOFU4X0JMLV9oaV9vU2xpbXRhUExabm1n?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices surged because traders worry about new military strikes involving Iran.",
+   "ts": "2026-12-31T13:15:55.007453+00:00",
+   "verdict": "negative",
+   "why": "Oil is the lifeblood of the global economy, and supply fears can quickly raise energy costs worldwide. For India, a net importer of oil, rising prices pose a direct threat to inflation and the trade balance."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "41fb74753dd679e6",
-   "impact": 6,
-   "line": "Brent crude oil prices slipped back to 90 dollars after touching 91 dollars following an attack in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnppUllkQVVPRTl6a0VtVDNpckdTeHVQZElGYnZ0M1huWTU0VGhEMmR3dld1Um1jNm5CN0xuNW91V1FpTUNrT2JVajVTb1haOVp0UU1nczVvQ2liMElONXMxd3NVQ2pvR1RBQmJINE9hcDVYWUFucEYwOTlDMUhJYVhGNmJINjhy?oc=5",
-   "norm": "oil price today brent slips back to 90 after topping 91 as hormuz attack kills sailor and iran sets terms",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price fluctuations directly impact energy companies and refining costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BBN Times"
-   ],
-   "title": "Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms - BBN Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T12:56:52+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "2b281c87ca8d4f0d",
-   "impact": 7,
-   "line": "US military strikes on Iran, Venezuela, and Cuba raise concerns for oil, gold, and global markets.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEVVaEE2RzZVVGRJMDhCU0ZIWmxlQTZxNkZKcWZrZkdUTjRuZVUzWmVxOWhsRkNmZlI4S0NlaGU0ZmJ5S3cyQmNkcFNqTmJOMThqeW5mYk9SejMzbzltV25rUU1LMVhYb2hiNmZ6WUh3bmNmajYxNmJkX0l0UlVPS0JaQzNyNHR4WmM4ZHR5ZHB3dzc3eVV4WW5VbUZHdlQ5anpzLXBVdGYxenVRaWtwNWx1dl85RzMzbnZVeW04Zw?oc=5",
-   "norm": "oil gold and stocks after u s strikes on iran venezuela and cuba",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Geopolitical tensions in oil-producing regions tend to push crude oil prices higher.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "ClashReport"
-   ],
-   "title": "Oil, Gold and Stocks After U.S. Strikes on Iran, Venezuela and Cuba - ClashReport",
-   "topic": "US strikes on oil nations",
-   "ts": "2026-12-29T12:21:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "34346078cb9447df",
-   "impact": 5,
-   "line": "Goldman Sachs expects a shift in US Federal Reserve policy to drive stock market gains in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEZmemNpZXNrZWstSmQxY1dsZUg5VDhIbzQ1NE1heklZWXJHckFUS01fUFp2Vjc5WFRmWFZSQ2NFWDR1N2ZNdUZjdS1SSlFZQUphX2RWUDVCTW1FajM1QjRySnlzUS1PY01RT2ZyVkYxVE80b2JMR2VBUVRIbVVrOHV4WjVsZDVNX2xkbjNnVjNzODJxMnFIZWh3cWl1UFpHQnQtQWxPdXlOb1E?oc=5",
-   "norm": "goldman sachs identifies potential federal reserve policy shift as key driver of equity gains in 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "Goldman Sachs Identifies Potential Federal Reserve Policy Shift as Key Driver of Equity Gains in 2027 - Yahoo Finance",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-29T12:04:04+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "ae0f0b4596e49c42",
-   "impact": 5,
-   "line": "Foreign institutional investors who loved India, then dumped it, are back again, raising questions on whether they will stay.",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdkVvZXR6Q0gtVHltb0NYYUhxQ1FPNUJSSWNFNjN2TERfa3VpMUswUGVsRkdScTA4NlBQeXFpOTQ0Mmd0c0k0LUNjN2dDYWV1MTV1TmlJeUs1NjhQYkpNZURvWTJPQXFrQzdrbDI5SzlOSWRaakh2U1dhQnpkbU0wVlZ4eTJWVWVLbnI3X0tva29JTFhtLTRCOENMZ012dXFvcHFVdGhVRU9EbXlBNjVzN2VTMjVXYzFuREtzODh3S015ZV9HZTYzWTR2X1c5bXB2X3JKSnRicFdhUEtwWDludTFCVjFLWTdJNEZZNlNBN2lGT3UzLUxKUmVTeGlHTDNvUWxsRVlhTVXSAY4CQVVfeXFMT25Ta191cWJfdzBRaS04ZWNPVUU4bTRGOTR6RVAwaE5pbGFtbkMxUGJTQ2R4NU5LUHM1UmFwa1poajAtbnI1X0hkN0FhRzZaaG94LWpMS2JGMm9nTFdiYjBMVU5RcHFuREljMjJoYzFKTG9YTmNidVFsMm1WUnBQc0d5RU1BdUFieEtfY1hCUFRpNTJERF9ZUGJJT3dZa29UeWMzTTdtZlNHMUFYcHpZVmVUTUdDb2JydHJRaDgyWnZWSTUtQWhlNURIUjJJWVN5ZlBuOUNJV0ZvWVRkbHRUakVqeTBNMFFBVXdTMFhVUmxrSWxoV3VWMVkyMUFHWjc0NHFwOU9ZYTNuWl9FU1p3?oc=5",
-   "norm": "kal aaj aur kal fiis loved india then dumped it but are back again will they stay this time",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Kal, aaj, aur kal: FIIs loved India, then dumped it, but are back again. Will they stay this time? - The Times of India",
-   "topic": "foreign investor flows",
-   "ts": "2026-12-29T10:57:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10376,10 +10304,107 @@
    "ts": "2026-12-31T11:43:37+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "e35c59c113def8bd",
+   "impact": 5,
+   "line": "The US Federal Reserve has expressed concern that interest rates have stalled.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm4yT1pyLUk5Mk42S1JsbHVabVRpakFScUdVOFp1WWNiQm1acV9uRHA4RGpHWHRnbnltR0hDd1BsQUNVaXIzbGpxTmJkTWVaUmlrRXNWdVVYUGRLTzhqLVppTFlzUkh0cTdocno3RWFqdmRucnZyRldPcF9rRDF0T3dnU0kxX3Z3REJuS241SGVvMjA?oc=5",
+   "norm": "federal reserve worries interest rates have stalled wish tv",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "WISH-TV"
+   ],
+   "title": "Federal Reserve worries interest rates have stalled - WISH-TV",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-31T13:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0a28bfd102249576",
+   "impact": 6,
+   "line": "Crude oil prices surged because traders worry about new military strikes involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWUzLXo0MnNDTEpMNi1ncm9XQjlsVnJleVpBUTNfYjRyVm1rSDNXMXAtTE00OXpzNGdWSXlDbXdDMEhxREM3bm5IVWppaXRJZHBEWUNaNW8tc3gzOGZTSDlsNDhpUGw5Ymx1Z0ZyRExIWnU3NnZHeUotRm1QWGVBaDFUSEN1aXVUQ2ViajQtajVDZWt6X01ESDB1M21PY1hVQlRZMEtnOFU4X0JMLV9oaV9vU2xpbXRhUExabm1n?oc=5",
+   "norm": "oil news crude oil surges as traders price in risk of new iran strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil News: Crude Oil Surges as Traders Price In Risk of New Iran Strikes - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T13:05:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "6f44776b9ada91b0",
+   "impact": 3,
+   "line": "Russia and Ukraine have started a temporary two-day New Year ceasefire and plan to exchange prisoners.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnF2dUFDSmROU1JzZEhaaTJycmdFUnV1UkU1U3djTzBhYjBhWUV2LWRRSU42R2VfUzBQcG54WTlCUk9fM0JWY2RkVnBDcUxMWWlOYTZoUzdrMFYwRUdqWjlJT0ROLTh3MnN3LTJjd2VCZWV2dnJGZDZhYXE2V0tKNUpESzcxVUdITE5RTVUxNjdLT2p6MWpjOGxud2JuaUJYVklmQWFMR0p3cUxfMDlEVFF3c9IBtwFBVV95cUxNV0sxOGFlZ0ttR1ZPVkZuOGlEZi1CTlRGZUJFVm1fNlhIeXgyRzJuSnVlLVZ2MHlwejlDb3NjQ2xVSm1RS3FUTl9JSGM0emxTd1REbnJadnIxbzhKcDFKaVkwcDhwZWdfdlZ0Nmhic2hfUlVaZG1CN1BuRE15dDlOTDNfakloRjdrWm5mR182MDRmMVZpdDB6S0FWQVJvZjc1WmtSdG1NZW1ER0x5NVZNVENtU183bHc?oc=5",
+   "norm": "russia ukraine enter 2 day new year ceasefire aim to swap more prisoners",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Temporary ceasefires can slightly influence global oil sentiment, though lasting impacts depend on long-term peace.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Russia, Ukraine enter 2-day New Year ceasefire, aim to swap more prisoners - The Tribune",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2026-12-31T10:37:20+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e3c85d7819e0313e",
+   "impact": 3,
+   "line": "India cuts taxes on certain imported products from the United Kingdom starting January 1.",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNWDVYb1JEdlY0c2xmZ1hLSGN3WjRRcHFsWm05eFVvOV9nVkdkcUdZa2NaYjlNMFVpLS1ZTmxKR0Z3MlpfQnUwMk16SHBwNFNnY05jenlmbk5fVVZOMmdZamNRTkdSYzFKX1Q2WXJ2MlYyakRFVlgzT211TjNsbV9od2toQTA5WU1aME1ZeGFWNnJGUzdhZDNkWllIWmNscTNmd01mbUtqVEVBQkFDSGFSODJoczJfTDc0TGN5dkdNOTFRajRYSTdHVzcxbnpGaFpkb0NpWW02X0txSDZlNHdEc1JfbTVWRmt5OGRva0taQndmR3N0ZklhdDhLUXFNNTFfQi1RZFRGQW9OS1NsM2NlVXViY2VmaF9QSGNWeNIBowJBVV95cUxOM3AzWTYxVlRfNHpSa3R5Z0Q5dTZRaFg5RlRXS09SVlJZSWE0dzlWaWlrVDZwbjNRYzd1Zm9QTzZLanp6Y3B6aHdrMk9udkJsQ2tQdTRfYWtWNmhydTBfYllPSkhTb3U2QWJHVDFEb0pEWDhKSVl0S0g4UnMxNVlZc25IYTVST210MVRWY2pIQWd1Q3pHU01YOXpsVUxaSmxKWWR3emk0Q2wxTldwZlhqYnJmSVFHOHBYc1VMeGJxZFhMTk5ISmxfd1I4cHUxdnMtczhjSmF3U01wdGhkTk9rTDNMYklFWGE3NWdTQXUwVnBnc2tBWEI0ZmJ4RWN1akFEVFpnUEVibVZ6ZmxDZV84TmZPcUdRUkJYak1GQVdnZUJ1a1U?oc=5",
+   "norm": "imported items to get cheaper from january 1 india cuts tariffs on these uk products check new rates what gets cheaper",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Jagran Josh"
+   ],
+   "title": "Imported Items to Get Cheaper From January 1? India Cuts Tariffs on These UK Products: Check New Rates, What Gets Cheaper - Jagran Josh",
+   "topic": "UK India Tariffs",
+   "ts": "2026-12-31T08:13:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T12:01:34.282856+00:00",
@@ -10395,7 +10420,6 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
-  "3b89d2fb7aa1bae8": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10419,6 +10443,7 @@
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b540f3d62cd362f9": 1,
   "b9965c73a57aa2a8": 1,
   "b9d8aa0f1bb4ada4": 1,
   "ba2f5e9be92deba0": 1,
@@ -11436,21 +11461,6 @@
   }
  ],
  "seen": [
-  "9cdb752136a6f65e",
-  "fef62a24f9c6fce9",
-  "9ecdde5a550dd011",
-  "dad0faf4e34396b6",
-  "497996d7ad8b916c",
-  "42ac779a6b79fd4c",
-  "8f122eb83d55eacc",
-  "6428bd8f2fb23135",
-  "e0963ae08615664d",
-  "8c70c5fc75099e64",
-  "cfd64926fd0f7728",
-  "0b51db0ddc244ac0",
-  "152b5694b964168d",
-  "cc173c894fd2dc55",
-  "ef98f70b6d17009d",
   "bab74b00c82a1850",
   "3516aa56cf5378c3",
   "5ccc6213205b247d",
@@ -15435,6 +15445,21 @@
   "d21f91e6fcb3d685",
   "314f0a19c48bf678",
   "fe70643b5e2117ae",
-  "dd7934d032991bf0"
+  "dd7934d032991bf0",
+  "351f4147a79fa080",
+  "d22ef3b216d971fa",
+  "8e017517af58b913",
+  "8b60e643f0c2cad0",
+  "b5fb43f3d3ecd35f",
+  "ad45be8200268701",
+  "008450f0ee0476dd",
+  "f39c8faf3bd86487",
+  "4c45b8f73754ac4f",
+  "3deb6d7cdfaaa317",
+  "e35c59c113def8bd",
+  "0a28bfd102249576",
+  "3b89d2fb7aa1bae8",
+  "6f44776b9ada91b0",
+  "e3c85d7819e0313e"
  ]
 }
