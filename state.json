@@ -239,101 +239,39 @@
    "ts": "2026-12-31T11:01:33.958612+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude prices increase import costs and stoke inflation fears in importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+   "sec": "Realty, Auto",
+   "src": "Official source (RBI Press Releases)",
+   "title": "Non-banking financial companies recorded a credit growth of 15.7 per cent in November 2026.",
+   "ts": "2026-12-31T11:31:19.217133+00:00",
+   "verdict": "positive",
+   "why": "Markets watch credit growth figures to gauge overall economic activity and the health of lending institutions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1NPZ2dDeVN2RkxDV3lNS1I2ODFUa2p5ZFlrUzVwOGt4RW9kWEFzZDhyWFpZQzJMMzR1bFAzRmdOQUlmM1dGSU1PRFRUV01JRExUSkZTUmh2LUR6dTVVUU05bkwwZVdwbXF2TFVHdUpDWl9UcW5kYkFmTHdMbm0tVk9PdHl3d3lEVVE1ZFRlazFrV2lxeDZRSjRCZFNKdHZ0LVVKeFZ2UEQ0ZGh3eHBKa2RWVHlrbUQ2ckNzV2R4S3M?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Il Sole 24 ORE)",
+   "title": "Crude oil prices rose because of tensions between the US and Iran, pushing up oil company stocks.",
+   "ts": "2026-12-31T11:31:19.217133+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because rising oil prices increase costs for energy-importing countries and can fuel inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1RmLVR0c3pQVWI1UzZXYkU2UktfNjFZQTZEWVhsSGpxOXF0SHdqaDN3MENkeGNUQ0FHS2xuZ3ZsUVlLcHM5aFFrNGlCVko1YVUxRjJDTE1aSnd0VTN3MFZQdDYxT3pWODVncjZYaWNDY3FMMzJjbnFZNFVHeXdBTFRYWlVDMUIyejFTY21XVEpEU3BkTE5idA?oc=5",
+   "sec": "Energy, Metals",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "Crude oil and copper prices have risen, which could impact Indian stocks.",
+   "ts": "2026-12-31T11:31:19.217133+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher commodity prices can increase business costs and affect overall inflation in the economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "b99fcbd0e46c2ab9",
-   "impact": 3,
-   "line": "The RBI has directed all authorized foreign exchange service providers to make their charges and timelines transparent by January 15, 2027.",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
-   "norm": "customer service by authorised persons cross border transactions",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks and authorized dealers must upgrade website disclosures and customer help desks by January 15, 2027, but cannot charge regulatory delay fees.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "RBI Notifications"
-   ],
-   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-   "topic": "Cross-border transaction transparency",
-   "ts": "2026-12-29T09:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "a445a7ddea9e57ce",
-   "impact": 5,
-   "line": "India's exports grew by 16 percent despite global tariff wars, the government informed the Lok Sabha.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ1ZtQ0J1SmJHeU91aXV1LXlOMjNUc3ZveHpPOWNqUXNvblhnTmYwOF9NWWhQSW91YWZ1WkRRTnVsdVVoQjB4SmFwRmEwcFhMdmpzVldqb3ZJUnFKSUVRemxaQkpaN1B5ODRoemY5c3dJS0FqRFQ2dUFTTTlCaDBmRGlZME9VTVlpQ0wtWlFsaGFTclV3MTB4WGQyLXVkbEEwRm04NUtSOHNDaG5WWXh3MGZtbWx3eDdudzJzRTVJekZlWFhMOExSVVdlclBzT20zYTZIZ2dlcEPSAdgBQVVfeXFMUENWbUNCdUpiR3lPdWl1dS15TjIzVHN2b3h6TzljalFzb25YZ05mMDhfTVloUElvdWFmdVpEUU51bHVVaEIweEphcEZhMHBYTHZqc1ZXam92SVJxSklFUXpsWkJKWjdQeTg0aHpmOXN3SUtBakRUNnVBU005QmgwZkRpWTBPVU1ZaUNMLVpRbGhhU3JVdzEweFhkMi11ZGxBMEZtODVLUjhzQ2huVll4dzBmbW1sd3g3bncyc0U1SXpGZVhYTDhMUlVXZXJQc09tM2E2SGdnZXBD?oc=5",
-   "norm": "india s exports rise 16 amid global tariff wars centre tells lok sabha",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "India's exports rise 16% amid global tariff wars, Centre tells Lok Sabha - Business Today",
-   "topic": "India export growth",
-   "ts": "2026-12-29T07:35:23+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "82b6b09fc23b13a7",
-   "impact": 3,
-   "line": "The U.S. central bank kept its independence from political pressure after two years, though doubts remain.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUd2RnlHZjNBZGQxbHJnLVA5dTZORzk2VDduR0FscnB6aXVZQ3FXRTRjOTNmMk9CQWx4U3Ywbi0zX01zZHVYTzVlVnQ1NlV3V0xqLXRBeHB1akZEZllWWms1NW96YkE0ZU5VZXBoYTBaQVNRa1FwX2xRNzBkbjlkVkxOVTdsSzVyeDRmTEpHZzlGOEx2OW51ZUFxNkNLd29a?oc=5",
-   "norm": "after two years of standing firm against the white house the federal reserve has preserved its independence yet skepticism persists",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "After two years of standing firm against the White House, the Federal Reserve has preserved its independence, yet skepticism persists. - 富途牛牛",
-   "topic": "Federal Reserve independence",
-   "ts": "2026-12-29T09:18:11+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7c157e9574ef1b73",
-   "impact": 3,
-   "line": "The Reserve Bank of India announced the results of the auction for state government securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64273",
-   "norm": "result of yield price based auction of state government securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks participate in state government security auctions to invest their funds.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Result of Yield/Price Based Auction of State Government Securities",
-   "topic": "State government loans",
-   "ts": "2026-12-29T09:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10056,7 +9994,8 @@
    "sentiment": 0,
    "sources": [
     "The Week",
-    "Daily Excelsior"
+    "Daily Excelsior",
+    "bfsi.economictimes.indiatimes.com"
    ],
    "title": "After inflation Re defence in 2026 currency CPI cyber to be key focus areas for RBI in 2027 - The Week",
    "topic": "RBI policy focus",
@@ -10503,6 +10442,120 @@
    "ts": "2026-12-31T09:59:42+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "ae3510ab2c702c0d",
+   "impact": 5,
+   "line": "Non-banking financial companies recorded a credit growth of 15.7 per cent in November 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298",
+   "norm": "sectoral deployment of credit by nbfc november 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Commercial real estate marked buoyant expansion in credit.",
+     "sector": "Realty"
+    },
+    {
+     "direction": "up",
+     "reason": "Vehicle loans witnessed accelerated credit growth.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Sectoral Deployment of Credit by NBFC – November 2026",
+   "topic": "NBFC Credit Growth",
+   "ts": "2026-12-31T11:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "92cbafcecb4a1a8d",
+   "impact": 5,
+   "line": "Crude oil prices rose because of tensions between the US and Iran, pushing up oil company stocks.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1NPZ2dDeVN2RkxDV3lNS1I2ODFUa2p5ZFlrUzVwOGt4RW9kWEFzZDhyWFpZQzJMMzR1bFAzRmdOQUlmM1dGSU1PRFRUV01JRExUSkZTUmh2LUR6dTVVUU05bkwwZVdwbXF2TFVHdUpDWl9UcW5kYkFmTHdMbm0tVk9PdHl3d3lEVVE1ZFRlazFrV2lxeDZRSjRCZFNKdHZ0LVVKeFZ2UEQ0ZGh3eHBKa2RWVHlrbUQ2ckNzV2R4S3M?oc=5",
+   "norm": "the rally in crude oil prices fuelled by us iran tensions is boosting oil stocks repsol is performing well in madrid",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices boost oil stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Il Sole 24 ORE"
+   ],
+   "title": "The rally in crude oil prices, fuelled by US-Iran tensions, is boosting oil stocks; Repsol is performing well in Madrid - Il Sole 24 ORE",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T11:20:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "90de4df1e11c935d",
+   "impact": 3,
+   "line": "Global stock markets face pressure before the opening bell due to rising oil prices and government bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RMY2FuSlIyeDRvS0U5STBzSmpsSXVEQ0FmOVd1NFRDR2ZMeEpIVDd0eHVqeHk3dTBWcEduVUlPNmh2VFNCMWROelZJcGZqaTEwMkdGaEZRTW9ZYXN5Z2tYRERFdlFoU0hmeU43TGVKWmlqOTNxdkZqX0trcFJ3THlyTHA3cUZnWWdOZHJXa1ZZOU1oa3hkT0dLb3JCc2VETDVRd09abG5zcFNhTU9TTWFOTm56US11Mi1XTjl1dkh2TVcxaThoeWpB?oc=5",
+   "norm": "oil prices treasury yields pressure wall street pre bell asia off europe flat",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price movements directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat - marketscreener.com",
+   "topic": "Oil and yields pressure",
+   "ts": "2026-12-31T11:16:12+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "04f093f2068d9826",
+   "impact": 5,
+   "line": "Crude oil and copper prices have risen, which could impact Indian stocks.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1RmLVR0c3pQVWI1UzZXYkU2UktfNjFZQTZEWVhsSGpxOXF0SHdqaDN3MENkeGNUQ0FHS2xuZ3ZsUVlLcHM5aFFrNGlCVko1YVUxRjJDTE1aSnd0VTN3MFZQdDYxT3pWODVncjZYaWNDY3FMMzJjbnFZNFVHeXdBTFRYWlVDMUIyejFTY21XVEpEU3BkTE5idA?oc=5",
+   "norm": "crude oil and copper prices soar potential impact on indian stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally affect energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Soaring copper prices directly impact metal sectors.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "Crude Oil and Copper Prices Soar: Potential Impact on Indian Stocks - FlipItMoney",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T11:29:42+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10510,7 +10563,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T09:01:22.355310+00:00",
- "last_risk_check": "2026-12-31T10:31:15.545558+00:00",
+ "last_risk_check": "2026-12-31T11:31:19.217133+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10527,7 +10580,6 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "4d2f68bc3aa2c94f": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10562,10 +10614,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-17T13:01:22.934058+00:00"
-  },
   {
    "score": 46,
    "ts": "2026-12-17T14:01:32.668230+00:00"
@@ -11561,29 +11609,13 @@
   {
    "score": 45,
    "ts": "2026-12-31T10:45:55.849216+00:00"
+  },
+  {
+   "score": 46,
+   "ts": "2026-12-31T11:31:19.217133+00:00"
   }
  ],
  "seen": [
-  "0eef6c085aa6a324",
-  "dec5a3df7866ed7b",
-  "b7d130c0adefd534",
-  "e4fe72c38f91ffad",
-  "4b9f97a4e596c776",
-  "685d943963919deb",
-  "1665e94d690ce2c3",
-  "08c7496fdb7ab3c8",
-  "06242620159d6a3d",
-  "ef4765f7f3e1d9d0",
-  "b195af1363cba082",
-  "f22cb6dedb1d6fd3",
-  "9708489144fc0a4f",
-  "d879e5a18e337875",
-  "2ec5b664c979634c",
-  "40c5e5960befa747",
-  "810ba82f9f6bee11",
-  "5de578b44331f641",
-  "e28c9e4ecc595328",
-  "3dd0c1a30e45dc4b",
   "03d292ff6e3c66d2",
   "af92d2da32b36ddb",
   "96d81745af105958",
@@ -15563,6 +15595,26 @@
   "a17920f05b5a4b54",
   "49540f5ab06fbe9c",
   "5490063ca78a7083",
-  "56c185f4e3db5a50"
+  "56c185f4e3db5a50",
+  "a1198f2b6c9c3379",
+  "f99050b7e94f3b33",
+  "f9d4b2a440cc270a",
+  "4d5a24df09caaa50",
+  "3c53bc61e85ffe9b",
+  "cca02f90c1b6c565",
+  "a012b83693297300",
+  "98c98ae8c6494d6b",
+  "34c86242e8b39148",
+  "716d52c97d623f21",
+  "4d2f68bc3aa2c94f",
+  "d0f6991e5a91b957",
+  "bc356c4771c39d9d",
+  "141e52ee39ab30f6",
+  "ae3510ab2c702c0d",
+  "93d8932a7a512927",
+  "92cbafcecb4a1a8d",
+  "90de4df1e11c935d",
+  "04f093f2068d9826",
+  "8d35fcfaab66d6ce"
  ]
 }
