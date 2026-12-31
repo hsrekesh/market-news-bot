@@ -239,61 +239,19 @@
    "ts": "2026-12-31T22:15:51.145901+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices and bond yields can increase inflation and borrowing costs globally."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIQ2RVSmI1Tl85Z2Z1NWRLVkJ1Z0x4ZE5SX1RGRkNxUlVrNkdObzhocTlrT3VCTzhaVi10LWtPT2hRQ0FieHc0S2prZV9EOEdDT0xhdlNVMTREaFYw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Peradaban.id)",
+   "title": "Global oil prices rose and government borrowing costs jumped following reports of a strike involving Iran.",
+   "ts": "2026-12-31T22:31:14.840964+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a rise in oil prices directly impacts inflation, trade deficits, and energy costs, especially for oil-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f231b40f6ca8c801",
-   "impact": 5,
-   "line": "Brent crude oil prices slipped below $90 per barrel due to inventory builds in the US and attacks near Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5",
-   "norm": "oil prices today brent slips below 90 as hormuz attacks and us inventory build weigh on market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the real-time pricing dynamics for energy firms.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "title": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market - NDTV Profit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T00:30:29+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4a67e57bc0ccba85",
-   "impact": 7,
-   "line": "The Sensex dropped 538 points as rising oil prices created pressure on Indian stock markets.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
-   "norm": "sensex falls 538 points as rising oil prices weigh on indian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising oil prices and market pressures negatively impact overall sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T22:56:11+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10666,17 +10624,69 @@
    "ts": "2026-12-31T21:55:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4e4d13a78a762e24",
+   "impact": 3,
+   "line": "The ProShares Ultra Bloomberg Crude Oil fund has moved above its 200-day moving average, signaling strength.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZy11SVFKdFVmN1gzT3lZRVB1cFBoU0l3cklQbzh2ZUdmQW56cDNpSUNIVGpPSXg2X3hwbDRXOS1VNkxtUXNQNGJOSHN2cHpnSDVCZDdSd3I0VElvWG5FU2ZEa2xLTGlvOUFzUzVWY2l6WXF5SGNNOFdqZVNUOGdESlYtWHY3dm9WYjVLQWJGb2xsMjZzTFJzanJVUDZIRk54X0FaQm1nbkVwaktTVXg1SmxhdU5lUQ?oc=5",
+   "norm": "proshares ultra bloomberg crude oil breaks above 200 day moving average bullish for uco",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Positive momentum in crude oil funds can support energy sector sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "ProShares Ultra Bloomberg Crude Oil Breaks Above 200-Day Moving Average - Bullish for UCO - Nasdaq",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T22:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bfa9ecd4339d594e",
+   "impact": 6,
+   "line": "Global oil prices rose and government borrowing costs jumped following reports of a strike involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIQ2RVSmI1Tl85Z2Z1NWRLVkJ1Z0x4ZE5SX1RGRkNxUlVrNkdObzhocTlrT3VCTzhaVi10LWtPT2hRQ0FieHc0S2prZV9EOEdDT0xhdlNVMTREaFYw?oc=5",
+   "norm": "treasury yields surge as oil rises on iran strike report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Peradaban.id"
+   ],
+   "title": "Treasury Yields Surge as Oil Rises on Iran Strike Report - Peradaban.id",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T22:28:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 7
+   "fails": 8
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 7
+   "fails": 8
   }
  },
  "initialized": true,
@@ -11735,22 +11745,6 @@
   }
  ],
  "seen": [
-  "dbcb9c576aa7a12f",
-  "6d3ec246883e8003",
-  "d5b5c1293eee6245",
-  "c74b5931d0e8ad89",
-  "27df38aa968a2327",
-  "19b556d8f4897a4c",
-  "b31bc509b8275878",
-  "2f04e8ecc19c4674",
-  "0279f88c6dd5c62c",
-  "562036d5485742d9",
-  "e2143ea3c9fe3cf7",
-  "cf8236df5d2adcf2",
-  "adb5bfaeb160471f",
-  "cf798b98d0d05a45",
-  "593b6ad7d8c473dc",
-  "68e9648102240380",
   "15164e7d6cf47477",
   "38c8384e7ca6c511",
   "57387f71a1d793fd",
@@ -15734,6 +15728,22 @@
   "7acf1257fe6a9120",
   "cb170c9e45432188",
   "5943f111c185ed6b",
-  "40bbe5aab4ec0747"
+  "40bbe5aab4ec0747",
+  "e2d612d0b88b8f86",
+  "415133b4a6e26d19",
+  "6c3aa065b20730dd",
+  "5bbdd307eefa2955",
+  "7b45cd1478d54fff",
+  "05804ee00583aaea",
+  "886ea7d45447802c",
+  "312692f04ed7d39c",
+  "db2c1334e9d2d649",
+  "d4c018c2d7c7934c",
+  "34a47f3edcec2ac7",
+  "b5e3c47e11e39a8d",
+  "f10e3620d21b7905",
+  "66bc5ae962540182",
+  "4e4d13a78a762e24",
+  "bfa9ecd4339d594e"
  ]
 }
