@@ -49,35 +49,19 @@
    "ts": "2026-12-31T16:31:11.988209+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude oil prices increase import bills and inflation risks, putting pressure on corporate profits and stock prices."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXZBX2VVRGwyTTBuVjRwWEY1U0VqQVA1RzUzT05ib3Q1SmxwWGxfeGJEZm11TjY5WVU0T2VhaFBOS3BuY2x6eVhBejZqNHVQRnRMcHZ3d0FONC1KWlQ2QlltdnhzcTNjdkQ3ZlNuM3phbzBUUzF6alhtSGphLXBhRERDemR1LWxVbjdCcFQtdFV4WmdsSEhJUFVXOWNaMlhIQTg1NjNFNzR3T2ttckNOR2p1TQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Tekedia)",
+   "title": "Oil prices jumped 5 percent after reports that fresh strikes on Iran are being considered.",
+   "ts": "2026-12-31T17:01:32.444238+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase inflation pressures and import bills for countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "36e62d17aa62b057",
-   "impact": 5,
-   "line": "Donald Trump announced a 1,400 prisoner swap during a New Year ceasefire and called for ending the Russia-Ukraine war.",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1FXbm1nZ3lOdkV3V2N3SjJtT2liWVBhdlJTYWFtZmFDbkJEM0VqX2lTeUVBbkhmLVE4bU9ucmZHcGw2NXRQc2w1bWh1RTVtU3RrVjBIZ0FmR2h0MmxtOFhacGFFbW9jOTZNVFRNUVZZRXdURHhQclBkaFJ4VXJzZjVhSWtGaFU4NmpKOXJuVjZvTmdieXNTdDBVWk96VXFwVV9BcElOb3c2NjRDaVVKa3czYkVFWDU1Q0cxWFFib2NKYzBUVUNKSU9ZM3FfcU9Pd1NIQW00MEFWbVBQbElXTzA2eTBVVDBOMzBURDVkWTJ5RXl4VlJLRElPUdIBgAJBVV95cUxOUzFiSmxIaldMYkMybVZPQnVHTmw2SnhNSXlKaVQxSFhlcFRvTGh0WkJORFJiekIta1ByTkxpVUtqU01kbkxkODljT0RPT21lN2lCQUo5ODBOMkhFUVJBczlGajgtMEt0NEhnNWh5c3ZiZVI5Zkp4MHp3OUdIUVVKYUhncEUteG1WSVcxVzM4TFpmem12ajNSbWt0YkN2LTRzZmtKY1Zubi1hVkNpV1VvWVVBYU54c0RzNGpaY1FpTmtnbU92aHdfVlBvS0hjRWE0QzRIdGdmOTFVN20yU3JBYlBtdFlMdUdNM2cwYzZRYnQ1a1BkNE9URDNQcEZHUU0y?oc=5",
-   "norm": "now let s end russia ukraine war trump announces 1 400 prisoner swap during new year ceasefire",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Peace talks can lower crude oil risk premiums.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "‘Now, let’s end Russia-Ukraine war’: Trump announces 1,400 prisoner swap during New Year ceasefire - The Times of India",
-   "topic": "Russia-Ukraine war",
-   "ts": "2026-12-29T16:53:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10387,6 +10371,32 @@
    "ts": "2026-12-31T16:00:17+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bff4bbddd548327e",
+   "impact": 6,
+   "line": "Oil prices jumped 5 percent after reports that fresh strikes on Iran are being considered.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXZBX2VVRGwyTTBuVjRwWEY1U0VqQVA1RzUzT05ib3Q1SmxwWGxfeGJEZm11TjY5WVU0T2VhaFBOS3BuY2x6eVhBejZqNHVQRnRMcHZ3d0FONC1KWlQ2QlltdnhzcTNjdkQ3ZlNuM3phbzBUUzF6alhtSGphLXBhRERDemR1LWxVbjdCcFQtdFV4WmdsSEhJUFVXOWNaMlhIQTg1NjNFNzR3T2ttckNOR2p1TQ?oc=5",
+   "norm": "oil prices surge 5 as trump weighs fresh iran strikes us treasury yields climb above 5 1",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Tekedia"
+   ],
+   "title": "Oil Prices Surge 5% as Trump Weighs Fresh Iran Strikes, US Treasury Yields Climb Above 5.1% - Tekedia",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T11:45:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10400,6 +10410,7 @@
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
+  "121a8800003366d2": 1,
   "1237346e09ba9c45": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
@@ -11447,21 +11458,6 @@
   }
  ],
  "seen": [
-  "4d3a402f4b1f5536",
-  "b27b5d24843b62b1",
-  "0376cfe73593136a",
-  "382fe0c9b8a9cb91",
-  "040918a6cd9956f3",
-  "a187df9b8b547da4",
-  "d2682e21ba1c02cf",
-  "470a7e8a13bab889",
-  "58de8fcc951dca5d",
-  "95e9fb27d8560d88",
-  "ec0e14984d0fb884",
-  "39ea028241ad4ce5",
-  "bf2bd7d29543e4e9",
-  "38e6faf3c2f48328",
-  "738a5235fb6b59e2",
   "c790eded608b6cb3",
   "dbcba6bdfea723d9",
   "e94d54ae8d607ff3",
@@ -15446,6 +15442,21 @@
   "e26bdf8a32365131",
   "d397a381116e068c",
   "ff7a0a0070f516c2",
-  "160548b07f94c88f"
+  "160548b07f94c88f",
+  "7c8129d4e8b0f272",
+  "4d81b0ccb9cd75df",
+  "44e602dc7b8687b1",
+  "7f48142e6440390f",
+  "c843df84370b1ef2",
+  "55d256cc97dacaff",
+  "7f62aee497355a5e",
+  "164e8c7c3288cfc2",
+  "aa830007bf76f8b4",
+  "40ff3b89e347bc0f",
+  "19e81997b6f2d0c6",
+  "e1756c552084d4e7",
+  "bff4bbddd548327e",
+  "6e661a41a231e81e",
+  "3b854948093af9b9"
  ]
 }
