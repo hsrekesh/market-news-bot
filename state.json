@@ -389,61 +389,29 @@
    "ts": "2026-12-31T01:45:54.333338+00:00",
    "verdict": "mixed",
    "why": "India imports most of its oil, so global price movements affect the domestic economy and import costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0tTLVRwb3pySmdXZi14QW1VU2FnY3hxSmw5Z1hpRGN1M2ItdnBfUW1TNXVOeHc5ei05LUFtMlUtNlY1SGstX3JGYk1OTF9kLUtSZ1JwZ2RzcW5ZWS03Y3U2OGFCWWNoNFJFQlRIRUNWbjViV2h4TllwWFZSU2FKU2pBaGlZTHJWQkh4ekNVRUhZWDB5Z0g1anpzRnI4VDl1NW12SDlYeGVfM0NOX0hQUHVWN291dEhNSlB0cWpUZkwtUW1QdndQZGRDZk44ck1qYVdfODRjZVBqUmkybXBpUFBsSDRDazRxcElnVHpLc1A?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Proactive financial news)",
+   "title": "The US Federal Reserve signaled more interest rate hikes in 2027 due to rising inflation concerns.",
+   "ts": "2026-12-31T02:01:28.265142+00:00",
+   "verdict": "negative",
+   "why": "Global investors closely watch US interest rates because they dictate where large sums of money flow across the world. Higher rates in America can pull money away from Indian markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "US Federal Reserve meeting minutes suggest more interest rate hikes could be needed in 2027.",
+   "ts": "2026-12-31T02:01:28.265142+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates in America can pull money out of emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "8beaf5eb4cf4a599",
-   "impact": 3,
-   "line": "Several state governments have announced a conversion of their securities worth ₹14,050 crore through an RBI auction.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
-   "norm": "conversion switch of state government securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Banks participate in government security auctions which can impact their treasury portfolios.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Conversion/Switch of State Government Securities",
-   "topic": "State Government Securities Switch",
-   "ts": "2026-12-28T12:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2ecaf4abfeb248ed",
-   "impact": 4,
-   "line": "Global oil prices stabilized following US strikes on Cuba and potential talks with Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
-   "norm": "oil prices stabilize after u s strikes on cuba as prospects for iran talks offset middle east supply risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices stabilized due to offsetting geopolitical factors.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T11:26:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10565,12 +10533,58 @@
    "ts": "2026-12-31T01:37:07+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "cc5c05b31a00c7d2",
+   "impact": 5,
+   "line": "The US Federal Reserve signaled more interest rate hikes in 2027 due to rising inflation concerns.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0tTLVRwb3pySmdXZi14QW1VU2FnY3hxSmw5Z1hpRGN1M2ItdnBfUW1TNXVOeHc5ei05LUFtMlUtNlY1SGstX3JGYk1OTF9kLUtSZ1JwZ2RzcW5ZWS03Y3U2OGFCWWNoNFJFQlRIRUNWbjViV2h4TllwWFZSU2FKU2pBaGlZTHJWQkh4ekNVRUhZWDB5Z0g1anpzRnI4VDl1NW12SDlYeGVfM0NOX0hQUHVWN291dEhNSlB0cWpUZkwtUW1QdndQZGRDZk44ck1qYVdfODRjZVBqUmkybXBpUFBsSDRDazRxcElnVHpLc1A?oc=5",
+   "norm": "federal reserve signals more interest rate hikes in 2027 as inflation concerns intensify",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global tightening can lead to tighter liquidity conditions locally.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Proactive financial news"
+   ],
+   "title": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-31T00:30:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "8a0362901a6f8e7c",
+   "impact": 5,
+   "line": "US Federal Reserve meeting minutes suggest more interest rate hikes could be needed in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
+   "norm": "us federal reserve december meeting minutes takeaways why policymakers believe more rate hikes may be needed in 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
+   "topic": "US interest rates",
+   "ts": "2026-12-31T01:49:31+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {},
  "initialized": true,
- "last_brief": "2026-12-30",
+ "last_brief": "2026-12-31",
  "last_digest": "2026-12-30T15:16:03.699520+00:00",
  "last_risk_check": "2026-12-31T01:31:18.760600+00:00",
  "last_wrap": "2026-12-30",
@@ -10598,6 +10612,7 @@
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
+  "795aa44323c453ba": 1,
   "799f776d73fd8439": 1,
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
@@ -10620,10 +10635,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 49,
-   "ts": "2026-12-17T02:45:52.724432+00:00"
-  },
   {
    "score": 50,
    "ts": "2026-12-17T04:01:21.205515+00:00"
@@ -11619,20 +11630,13 @@
   {
    "score": 56,
    "ts": "2026-12-31T01:31:18.760600+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-31T02:01:28.265142+00:00"
   }
  ],
  "seen": [
-  "d12b946de7f49efe",
-  "21c049b37b44d516",
-  "6e6049c662ee771b",
-  "0f1d89b4e1d8667c",
-  "152ea554e7a27d0b",
-  "9c48c7eac27eb405",
-  "ff9ea2be15aebb52",
-  "59c2d93cb8ce2dcb",
-  "86038f4a58050784",
-  "032ac37c3bdab26a",
-  "e16768b093cd5f41",
   "3ef9de9843c156eb",
   "25c29ea2fca8a8c4",
   "f0cd390621b837ea",
@@ -15621,6 +15625,17 @@
   "3c36c2a3ce5f0a08",
   "fb0b3c1d536304c0",
   "a7a84a87e1ecc974",
-  "6008536257543f11"
+  "6008536257543f11",
+  "ab21cb648132e5ec",
+  "8d67dfb0f23fb011",
+  "53519d68a0468d06",
+  "9babec32c9c5a002",
+  "fc7f6851f860127d",
+  "582545d4fdfefb31",
+  "34c72b4bd4a35b34",
+  "013840b864b37324",
+  "19362a6954fb050e",
+  "cc5c05b31a00c7d2",
+  "8a0362901a6f8e7c"
  ]
 }
