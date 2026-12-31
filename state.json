@@ -144,26 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "d479ca8b107dbd9d",
-   "impact": 5,
-   "line": "The article discusses the US Federal Reserve's future tests regarding inflation, interest rates, and jobs for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVNiUFBib05zbmQ1UGE1NU9yYTlBNVlrTkRaNkJaYm4wUWtoRFV1NUpHUTVYSVpuc1NsQVlXRk5yQV9zVzJsQW44X3VablZiZ2h2YmhRa2szcUJjOUlCaHpPZmRtcU9ZRWVVVUFZQmVNT3NBM19MUmJ3Wk5LQkRtSTEyek91bU0?oc=5",
-   "norm": "the federal reserve s 2027 test inflation interest rates and jobs",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "dukagjini.com"
-   ],
-   "title": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs - dukagjini.com",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-29T21:13:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "8a2924d33d38d2ca",
    "impact": 5,
@@ -9814,7 +9794,8 @@
     "Yahoo! Finance Canada",
     "reflector.com",
     "WPRI.com",
-    "Enidnews.com"
+    "Enidnews.com",
+    "The Joplin Globe"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10201,7 +10182,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Sugar Prices Rebound as Crude Oil Surges - Barchart.com",
    "topic": "Sugar and Crude Prices",
@@ -10509,6 +10491,26 @@
    "ts": "2026-12-31T18:50:11+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "62ea43e4aee69bfc",
+   "impact": 3,
+   "line": "Analysts are discussing whether the US central bank's stance is softer than expected and predicting gains for US stocks.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2J1YWpjSjFOc19pcjFMVWQ0ZGNRVG15Sm0tbk9Odl9HVjZjU1lLT2dFUGRlWGZzMUpGazczTHFEOEgzQnhSS3dMTjBrYjJLcTJSOGtYMUJsYjA2VHRBSGtrWFZkbGk1WHo3cE4zVGVVZTB1a3NMSmwzLWpESHhYcGs4aUJBLWNiWjZqYzhhNWZtV25SRW0zdTN5NllEb0JfWldJ?oc=5",
+   "norm": "is the federal reserve s stance less hawkish than expected the wall street oracle bets on another double digit gain for u s stocks",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "富途牛牛"
+   ],
+   "title": "Is the Federal Reserve's stance less hawkish than expected? The \"Wall Street Oracle\" bets on another double-digit gain for U.S. stocks. - 富途牛牛",
+   "topic": "US stock market",
+   "ts": "2026-12-31T14:43:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10558,7 +10560,6 @@
   "bbfe339b6ed6a45f": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "d445710ea292fd4c": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
@@ -11570,19 +11571,6 @@
   }
  ],
  "seen": [
-  "7f93bc9a893760d4",
-  "8b07fe15e3376176",
-  "0ca8a4474bf22871",
-  "3a505d7d72faa68a",
-  "22fbc939db5609e6",
-  "12910c5122d92e86",
-  "bee04fc16094b5bc",
-  "d46d0949823e8e9b",
-  "561961c7977770c5",
-  "bbe0f4e307d0fedf",
-  "43855c2bf29df763",
-  "01ecdf8e24b0c076",
-  "c1cd726398d02227",
   "8f90addc53a54866",
   "63de19256c9d9a92",
   "6e3121682ddfbc34",
@@ -15569,6 +15557,19 @@
   "e5b69f0c4ed97135",
   "510b8e60d02c5d71",
   "7bf2cd0a450c5c94",
-  "c42cf0ca6a5b7f32"
+  "c42cf0ca6a5b7f32",
+  "fdb8a9ea071b3769",
+  "d7474dbb19e50cdf",
+  "c49660e84004d044",
+  "478a7890821a88ac",
+  "add7c5a43e0b6793",
+  "b5b29fb241c60193",
+  "248917f564ce62f0",
+  "11cf2dfebaa8e3df",
+  "861955a5ba935103",
+  "03c215a145194d61",
+  "d445710ea292fd4c",
+  "dc2cc9a38fbdada0",
+  "62ea43e4aee69bfc"
  ]
 }
