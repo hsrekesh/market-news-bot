@@ -179,35 +179,19 @@
    "ts": "2026-12-31T20:31:14.341691+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive oil drives up inflation and production costs, which can hurt company profits and economic growth."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWEVtd1RiYm5oYm56RkJXSUdDdDc5MVo2VEl0UVoxZkZGWFFlYXFLLVR1OXBTUTVCNmZHM0k3RkZxTjFUOHNpb2hyUWs2STMtTWkwOE9ERzJCQWpqUDVvVVRoZDhzZnQ5bnhTWGlJRWgyVXJ0UGlzaGpoY0RtNl96RldvbWMzQ1NEZk5QSFNIRUFJYVp6T0E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (PrimeXBT)",
+   "title": "Brent crude oil prices jumped 7% to $90.33 per barrel after potential renewed US strikes on Iran.",
+   "ts": "2026-12-31T21:15:58.016925+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, and higher crude prices increase import bills, weaken the rupee, and stoke inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a15f9571990fd522",
-   "impact": 5,
-   "line": "Brent crude oil prices saw a price pullback of 4.8%.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1QtdkF2LTZIYXNjWnVWNXI3U2hCeU96cFNOT200cGJZOEFNYW81b1dFbGp3WEdGRkJSRy1qRjgyX2tWX3pGLVh4UVVnSVNhNUNGTEFBNWV0NlZZalM3bGZGOFprLVhGSUktY3RDeXRlR19HN1VwdVJRcUlWdFY4S3hSUFFzOFBxcDhWZjhzQ3A4Y00?oc=5",
-   "norm": "what s behind brent crude s latest 4 8 price pullback",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "What's behind Brent crude's latest 4.8% price pullback? - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T23:51:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -9589,7 +9573,8 @@
     "Bozeman Daily Chronicle",
     "AP News",
     "Boston Herald",
-    "BNN Bloomberg"
+    "BNN Bloomberg",
+    "Tahlequah Daily Press"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10388,7 +10373,8 @@
    "sources": [
     "WXII",
     "KOCO",
-    "WYFF"
+    "WYFF",
+    "wvtm"
    ],
    "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech - WXII",
    "topic": "US copper tariffs",
@@ -10586,19 +10572,43 @@
    "ts": "2026-12-31T20:16:14+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "12d36447b4b2f02d",
+   "impact": 8,
+   "line": "Brent crude oil prices jumped 7% to $90.33 per barrel after potential renewed US strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWEVtd1RiYm5oYm56RkJXSUdDdDc5MVo2VEl0UVoxZkZGWFFlYXFLLVR1OXBTUTVCNmZHM0k3RkZxTjFUOHNpb2hyUWs2STMtTWkwOE9ERzJCQWpqUDVvVVRoZDhzZnQ5bnhTWGlJRWgyVXJ0UGlzaGpoY0RtNl96RldvbWMzQ1NEZk5QSFNIRUFJYVp6T0E?oc=5",
+   "norm": "brent crude jumps 7 to 90 33 as trump weighs renewed iran strikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly boost energy sector revenues and valuations.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "Brent crude jumps 7% to $90.33 as Trump weighs renewed Iran strikes - PrimeXBT",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T21:02:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
- "flash_log": [
-  "2026-12-31T20:01:41.088047+00:00"
- ],
+ "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 2
+   "fails": 3
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 2
+   "fails": 3
   }
  },
  "initialized": true,
@@ -11657,17 +11667,6 @@
   }
  ],
  "seen": [
-  "4720627317fdcf06",
-  "4e1b2a10f024ddc8",
-  "25b13956ee4c7252",
-  "2be5a4e6be4bcd04",
-  "533a2bd2ace07de1",
-  "af6797152816373e",
-  "daf388828776cc66",
-  "55a8a6d5716220a0",
-  "f01504c83e2665b2",
-  "27d28d8ed302c9ba",
-  "f4416299572718f2",
   "7fa42c1778bc757a",
   "ea825f9152cb5e5f",
   "1b7303e753432365",
@@ -15656,6 +15655,17 @@
   "32bba30137ce6e34",
   "90a6fc7ea2e3b62b",
   "cdab715ee07bc33a",
-  "37d5291a020d9dea"
+  "37d5291a020d9dea",
+  "db6787302e38e6a8",
+  "b6e98df32c6750c9",
+  "790280ebaead002c",
+  "5dcf6a151b658e3b",
+  "4a171d4e407bbaed",
+  "6c07ebef688c3569",
+  "10946df9e4602f95",
+  "12d36447b4b2f02d",
+  "c861ffc0b6dc6347",
+  "eae795c4e93e0804",
+  "934ad952b87f77a3"
  ]
 }
