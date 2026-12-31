@@ -119,86 +119,19 @@
    "ts": "2026-12-31T13:15:55.007453+00:00",
    "verdict": "negative",
    "why": "Oil is the lifeblood of the global economy, and supply fears can quickly raise energy costs worldwide. For India, a net importer of oil, rising prices pose a direct threat to inflation and the trade balance."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnVUeXdZa3JOdHpUd0lCN3plUWxYSmVNUG9LNlRUazh5Uy1KSWpaVm1XeFJQTmdDbEF4aFZMUGctNGNWVzJLMFNLWExndnNqaURqRkI1VVRLdnVGbTFUMFNJbWpIMEdNSjhyN29zRU5ua2ZlUjVxSlJBU2dZMXBiQzc2aHRqZmN3V2c4RldESEZJT0I2Q3ptNzYxazNGNUtHY0JwV1pZSHRjNnhVSUFqRG9PMjRLY25malAxYWR3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Idéal Investisseur)",
+   "title": "Brent crude oil prices have fallen below $90 per barrel despite ongoing tensions in the Strait of Hormuz.",
+   "ts": "2026-12-31T13:31:11.089141+00:00",
+   "verdict": "positive",
+   "why": "Oil prices affect the overall cost of energy and inflation in importing nations like India. Lower oil prices can ease economic pressures."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "23c703ca74210038",
-   "impact": 5,
-   "line": "The Federal Reserve Bank of St. Louis published an article discussing what drives Treasury yields beyond Fed expectations.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEw0N2hINWc4OUlBbDN5TU9DdlpHZl9OdHdjekNDZjBNRzZNRHhDVUd0cHJlbk1nZEJhU01weUdTb3lKMldWRHp1Q1RuU2x6aTQzb3NyRjQ0cEFCX3pjbmtLYTV6SEQ1Y3h5MkZNSVVNb0Y3eDNZRlh4X2VNamppeTd2V24?oc=5",
-   "norm": "beyond fed expectations what drives treasury yields",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Federal Reserve Bank of St. Louis"
-   ],
-   "title": "Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis",
-   "topic": "US Treasury Yields",
-   "ts": "2026-12-29T12:06:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "3d64b9509cce67ee",
-   "impact": 5,
-   "line": "JioBlackRock states that large private banks and everyday goods companies could see strong investment gains.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREFfUjJ6V0F4NnJQS0dTenVvSGYtSnc2d2kwSkZ1RjR1UlFjMHJKSC01Y3N5cTRWd3VPY2M2QUFIb0YtMFU3a2JnNG9GaE9wVGdCdUY2RkllS1JOamlXclYwSzVuVjFIdXcwWDYzOEZfRWEtaE5mY3IxVkQ5ZWZKTXVjUGJWNVBhOTI1d0syODdJZ05mTXRzX0E3Q0RfR1JPWWxXeDZmbGpUbl9vRlYtc3ViX0hXblBXX2FTa2hDa2ktcndvWEdQVVdKWHU0dXhvQUHSAdcBQVVfeXFMTVhrcWpiYkZ5OEwwTHFwRkNEMldQN0hTdWh6VWJkOFJRTUc4VkdXSG9tQ04xd1lESXZ0WXFhNU5HN09xQ29jVGlhMjhMazM5TzJkYkMxeGJDeVA3YWppdlR4WVZWdjNQSlQzcFZzN2dIQWItMlI0MXZldDhCckxsZFBiNC1RLWtQVEVkd28zbE0zTkJ2NlRKZWZvekc2eFJydmtHQTY4RWlOV0YtNHBJLTVDY0NtMV8xRDZpNC0xU2s0Q1N3TzB4d3NIUUNwYTVfdVJEUFNxTlk?oc=5",
-   "norm": "largecap private banks could gain from fii inflows fmcg emerges as a dark horse jioblackrock",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Expected to gain from foreign investor inflows.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "up",
-     "reason": "Emerging as a dark horse in the market.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Largecap private banks could gain from FII inflows, FMCG emerges as a dark horse: JioBlackRock - CNBC TV18",
-   "topic": "JioBlackRock market outlook",
-   "ts": "2026-12-29T11:44:42+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "404a200db031f495",
-   "impact": 5,
-   "line": "Raising foreign investment limits in public sector banks could increase foreign funds, but strong returns are essential.",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTnZ6QmUtcGYxQVBIOEIzWEZ5R2RpZFVfSGhJRU1iekFqODFtRTJVd3FnWTk5OHo3dEpnbldGTHFYYmluTEZPVG02YlBRNU4zdUY0c1l5U3FER19McU9VR3ZkVGtiOXA2bU04dEdiby1YUG1HUndURHc0WGJTM00zTnFsb2N4QUM1LUlBNEcxNHUwdm5WMHdiQll5SVFJQkZMRFpITGtSS0I5RmFSaHRaVnBnb1E5ejMxaEZxbTN5R3FMS2hGZmdJWWJlUWdUakh2ZTQ3QWc4V1pqV1R2SGVObVZYYk40emRvbVAyY0c0UE1lUHM?oc=5",
-   "norm": "psb foreign investment limit hike could boost fpi inflows but stronger returns key for active investors jefferies",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher foreign investment limits open doors for more funds, but actual inflows depend on better financial returns.",
-     "sector": "PSU Banks"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "KNN India"
-   ],
-   "title": "PSB Foreign Investment Limit Hike Could Boost FPI Inflows, but Stronger Returns Key for Active Investors: Jefferies - KNN India",
-   "topic": "PSB foreign investment",
-   "ts": "2026-12-29T11:19:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -6916,7 +6849,8 @@
    ],
    "sentiment": -1,
    "sources": [
-    "The Economic Times"
+    "The Economic Times",
+    "Bloomberg.com"
    ],
    "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027 - The Economic Times",
    "topic": "US copper tariff",
@@ -10396,15 +10330,88 @@
    "ts": "2026-12-31T08:13:44+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "05497fd5dafc0044",
+   "impact": 5,
+   "line": "Brent crude oil prices have fallen below $90 per barrel despite ongoing tensions in the Strait of Hormuz.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnVUeXdZa3JOdHpUd0lCN3plUWxYSmVNUG9LNlRUazh5Uy1KSWpaVm1XeFJQTmdDbEF4aFZMUGctNGNWVzJLMFNLWExndnNqaURqRkI1VVRLdnVGbTFUMFNJbWpIMEdNSjhyN29zRU5ua2ZlUjVxSlJBU2dZMXBiQzc2aHRqZmN3V2c4RldESEZJT0I2Q3ptNzYxazNGNUtHY0JwV1pZSHRjNnhVSUFqRG9PMjRLY25malAxYWR3?oc=5",
+   "norm": "oil brent falls below 90 despite tensions in the strait of hormuz",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce the revenue of oil producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Idéal Investisseur"
+   ],
+   "title": "Oil: Brent Falls Below $90 Despite Tensions in the Strait of Hormuz - Idéal Investisseur",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T11:09:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "83fc98b9877c0c4a",
+   "impact": 3,
+   "line": "Copper prices are rising due to stockpiling rather than actual industrial demand.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVJFVnh2ZjRfT05iLW9ySHVfR3JiZ2VpZlJmR2I0dGNPNTh0aTJGblNSLXNmS2Q0X3FSY1IwTWVtUjVzT3FpTHNfZzZhUFRZYUgyMl9zR2phQjF2S1I1Y084T05xRC1DbVRyVHliVlNuVGVVRzZfaUtDWEhjN3dNMGZaRHBIT2ItY1V4VXFockhtSVRQS3c3SmZvd20xYnFxdG41VmpR?oc=5",
+   "norm": "opinion why copper s tariff rally is about stockpiling not demand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Copper prices are rising due to stockpiling rather than steady demand.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Invezz"
+   ],
+   "title": "Opinion: why copper's tariff rally is about stockpiling, not demand - Invezz",
+   "topic": "copper tariff rally",
+   "ts": "2026-12-31T13:00:58+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f9954bfb7b6a074f",
+   "impact": 4,
+   "line": "The United States has put a 15 percent tax on imported copper and plans to raise it to 30 percent in 2028.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNm5WR2JSYVAxVzRZRDI2S3doVU9fa21nTVQ1U3RTdDJkU2JtSkxic0pveDlwc2ZCUGNaTmFuQ0hyb0hBOGxBSmpZbkFvOXJrejhFUWxQb2RIc3hDZXk5amdCb0hmbHI1YWxWclFBdmo4d2M0eDFoRWdLZFZFVlBaZlBjWXoyVXJuY1ZTMkpqWXdtR0stXzVraldSWnBNQWs4UC03UzBZb1RmVUY5dHdjQnBONEJGZWhoX3hZT1lreTllbU9DSGVpU1dxUlRrZXJRTDlvaVJycnFhUzM1OGI4NtIB7gFBVV95cUxPQXBwemdrMEJuRmNERDlqRS1yb2FwSWpiaUM0Z293QnczLVZwbzVsdTJobG1tVjNnYmtvN0pkQS01ODhHaGhUSE5RdGJHV0VsSS1sNUREMDVQeGw1S2FFQ2FyOTNZYXBTZVNyRnllSUQ4UGVRRDZnOGZ2RzZNXzJ3WkdMMXZpMXpSd29Hc1A1UlZwQmx4TV9MdER0R1YyOUJSQ3FaMi1xSWN5LVN3ZjdpUVU0eGsySmVDOHFhWURZWFNCSFlpMmNZWkNYcGdDS3hrcGI3NVFfdTVSenMteUg2R2Nza2Ftck1ncEVCYl9R?oc=5",
+   "norm": "trump s copper clampdown us slaps 15 tariff on imports plans 30 duty in 2028",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariffs on copper change global trade dynamics and metal prices.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Outlook India"
+   ],
+   "title": "Trump's Copper Clampdown: US Slaps 15% Tariff On Imports, Plans 30% Duty In 2028 - Outlook India",
+   "topic": "US copper tariffs",
+   "ts": "2026-12-31T07:49:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
- "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  }
- },
+ "health": {},
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T12:01:34.282856+00:00",
@@ -10443,7 +10450,6 @@
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b540f3d62cd362f9": 1,
   "b9965c73a57aa2a8": 1,
   "b9d8aa0f1bb4ada4": 1,
   "ba2f5e9be92deba0": 1,
@@ -11461,28 +11467,6 @@
   }
  ],
  "seen": [
-  "bab74b00c82a1850",
-  "3516aa56cf5378c3",
-  "5ccc6213205b247d",
-  "30d6219457d6ffe5",
-  "baaeb7021c562940",
-  "ddca5f8b6c689014",
-  "2ed4c57ca654082f",
-  "9eee67b53884eeff",
-  "d71e14e149a3aeb9",
-  "ef542d4a6c2b3ffc",
-  "3180cc5c36d1fe23",
-  "3e994bc03dcd4561",
-  "7b0ff8491fd8c217",
-  "7840d93cb05736d6",
-  "0196bf055b7c4c3f",
-  "7644ce3175b9bc09",
-  "41c85fbca227685a",
-  "febb6b36a19c36a4",
-  "57c099e4607fbbaa",
-  "1462d463f895070a",
-  "f026b45658ec839d",
-  "57d13439f579a88f",
   "6eeae477b47d4252",
   "54df1403b9352656",
   "265b2e505b4803f7",
@@ -15460,6 +15444,28 @@
   "0a28bfd102249576",
   "3b89d2fb7aa1bae8",
   "6f44776b9ada91b0",
-  "e3c85d7819e0313e"
+  "e3c85d7819e0313e",
+  "a9409c895ac25017",
+  "9553064951333ee5",
+  "ff484da251a822ad",
+  "1382b3ac824484e8",
+  "f3b4f6500bcd6859",
+  "2351fb83e09da072",
+  "284e46ea8169dae7",
+  "be0d7f273d26d0fe",
+  "5894ed9adf5c3e92",
+  "ab0aadad4cbb18aa",
+  "5b34662c581647ab",
+  "9f4afafa0f9eecac",
+  "caf1907de52bf76d",
+  "1f11b788a82d99a9",
+  "d63734bbbdacd77d",
+  "874f82aa01f011f8",
+  "05497fd5dafc0044",
+  "b540f3d62cd362f9",
+  "3f8c3d449c65d5be",
+  "83fc98b9877c0c4a",
+  "f9954bfb7b6a074f",
+  "7941459905ca66ab"
  ]
 }
