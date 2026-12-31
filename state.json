@@ -1,84 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeTBxcVVoZ3ZSNUVoYnlzWnVGLVdHZEtOd2c0LUhUQzZiY0ZUTFBHQXlxQnNDMEplcDd3UUs3VU9JR2lOWGRQTl9Nc3JDTFN5YmNvS0VBc211bFZ1ZTFsZktuR014bkVmTy1GR2JiNmVIQi1JN1l5NU1hVnN2UFRrZ2ViRl9aVWxtUldxZzFaZHlIY0NhenZ3cXZ6VmhESE9JTHU1OXJmMA?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Moomoo)",
+   "title": "Crude oil prices soar and U.S. Treasury yields rise as renewed strikes on Iran are considered.",
+   "ts": "2026-12-31T09:15:53.630330+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs and inflation pressures, while rising global yields can cause foreign investors to pull money out of emerging markets like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CNBC)",
+   "title": "Global oil prices jumped because of reports that Donald Trump is considering major new military strikes on Iran.",
+   "ts": "2026-12-31T09:15:53.630330+00:00",
+   "verdict": "negative",
+   "why": "Markets care because conflict involving Iran threatens global oil supplies, driving up energy costs for net-importing nations like India."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "3c66bec6c35ecfe4",
-   "impact": 3,
-   "line": "Crude oil prices rose due to current support levels.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTBBLV9EREZWSlI3QmM5Mk4yd1A4ZG9sRzNCTlJPZWRjTks1ajg1NFZYUE9DUjJnWE5HSF9Qd0xWMEs1cy1XQWNHMF9lTWRjVmpkZXBIQ0Q4WWVPRHNtYm5xYVJqMEx5b3doYWVrWU5oc3ZGWjgwb1dkNHE1d1BPb0lVbE8tS2dYV01XLUh6OHhFRHhKT3NidlYwY2RtZXptMVdwSDJCaGs1VXl6Q2pBdUs3ano5ZUdDb1hGQnVUN1pYZ0R4dXlMQ0NLVVhXa0ZyMlJBaUhkLW9EQXdKU3cwOWktS2JYUQ?oc=5",
-   "norm": "crude oil rises under the influence of current support analysis 29 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Rises Under the Influence of Current Support – Analysis –29-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T02:42:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b21255232c9b589b",
-   "impact": 5,
-   "line": "Brent crude oil prices increased to US$88.94 a barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzZUSU8wWHM4dGNaN3NoeHdLcU0yMnZuOTJRNW5tZGhkTi04Y0NiNFFMZFZUY19Kb0dzempvSllTdjNPcng1NGhZbFk0SGRscG9Zb1BXZ2tEMkYzUld2RUVRTHliVUVXWTdKUldHemZ3ckcwUTM3TEt0QVhoVGVWSmdFTXFDZTBhZWFN?oc=5",
-   "norm": "brent crude rose 1 02 to us 88 94 a barrel ne",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Pluang"
-   ],
-   "title": "Brent crude rose 1.02% to US$88.94 a barrel, ne... - Pluang",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T03:22:49+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "06636736a1c52ecb",
-   "impact": 5,
-   "line": "Global oil prices fell slightly in early trade, with Brent futures trading at $90.06.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXZBTDNobjNaMGQ1RGtFcF9nbjRIaGpubkdTQ2puXzkzOEdPakZ5eTZ3b18yN1Zhcy1jVnBxZGRPRjdPcEM3dDhHRlNvMGZDRF9ZQjdJMkZYeG9lVEtZYlJVZnlyZDhBOFVwWDZLV3p2ekpmUDlrbzludVpWYlZIekJXTmNSaWxkY3VFbjRLWQ?oc=5",
-   "norm": "oil prices fall early as brent futures trade at 90 06",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices generally reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "CEOWORLD magazine"
-   ],
-   "title": "Oil Prices Fall Early as Brent Futures Trade at $90.06. - CEOWORLD magazine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T02:17:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10265,6 +10208,89 @@
    "ts": "2026-12-31T08:44:14+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "3e3edf6a37cb0f69",
+   "impact": 7,
+   "line": "Crude oil prices soar and U.S. Treasury yields rise as renewed strikes on Iran are considered.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeTBxcVVoZ3ZSNUVoYnlzWnVGLVdHZEtOd2c0LUhUQzZiY0ZUTFBHQXlxQnNDMEplcDd3UUs3VU9JR2lOWGRQTl9Nc3JDTFN5YmNvS0VBc211bFZ1ZTFsZktuR014bkVmTy1GR2JiNmVIQi1JN1l5NU1hVnN2UFRrZ2ViRl9aVWxtUldxZzFaZHlIY0NhenZ3cXZ6VmhESE9JTHU1OXJmMA?oc=5",
+   "norm": "bond traders turn into crude oil traders trump mulls renewed strikes on iran sending oil prices soaring and u s treasury yields toward 5 2",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices boost oil exploration and production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Moomoo"
+   ],
+   "title": "Bond traders turn into \"crude oil traders\"! Trump mulls renewed strikes on Iran, sending oil prices soaring and U.S. Treasury yields toward 5.2%. - Moomoo",
+   "topic": "Middle East Tensions",
+   "ts": "2026-12-31T09:08:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6d18015395fc7e21",
+   "impact": 7,
+   "line": "Global oil prices jumped because of reports that Donald Trump is considering major new military strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
+   "norm": "oil prices jump on report trump is weighing major new strikes on iran heads for biggest annual gain in 5 years",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally boost the revenues of oil-producing and refining companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "CNBC"
+   ],
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years - CNBC",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T08:40:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "c3ca7420d1fe5612",
+   "impact": 3,
+   "line": "Russia struck Ukraine's energy infrastructure before a ceasefire.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmtOQTl2RURERmZQa0NsZWtqWlhxb1c5UU5MRGJUUC1LYmlGeFk0cktuV2ZwNGhvbFVuRFB4cVZKNFVVVTFaTFRQSUpEVEdiT25UZDBwODQ5c01nLUdnbVdEVFRfa1pPcjZndlhNWWcydFFjdTBhazVBUW9Ia0RRRkcxNjY5bktqR0VRM0Vmd3dKeGZWbTdTZFRnQVFzLTQ5QldaUHhVXzI?oc=5",
+   "norm": "russia strikes ukraine s energy infrastructure before ceasefire",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global energy infrastructure attacks can cause uncertainty in fuel supplies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "India's News.Net"
+   ],
+   "title": "Russia strikes Ukraine's energy infrastructure before ceasefire - India's News.Net",
+   "topic": "Ukraine energy strikes",
+   "ts": "2026-12-31T09:05:08+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11324,21 +11350,6 @@
   }
  ],
  "seen": [
-  "c7bae2fab5c900aa",
-  "ade46d23b983256e",
-  "61f3070b754e0686",
-  "652300de8c262a82",
-  "567526c8729bc1fa",
-  "44fa3a9b06435526",
-  "c78343fd5ca6baf2",
-  "036f8e78c13a2d6f",
-  "28aafa29b276df09",
-  "c1081f9aa1a91e74",
-  "cab1e9d593ceaa60",
-  "34f9fe8cf169b9fc",
-  "c84154bfacb0e8c5",
-  "4b4974caeaa956a3",
-  "089cf371cfaac121",
   "bb419607a9cfaf22",
   "d42b4bceb233cb5b",
   "809c483c878647e8",
@@ -15323,6 +15334,21 @@
   "772ab6b210302d48",
   "c791068566e05030",
   "3335f37eb9d1a8e1",
-  "ca995628a8502c2e"
+  "ca995628a8502c2e",
+  "b6d8ad529314bde3",
+  "e49a8bf5957aa2b2",
+  "4d3337f37dd820b0",
+  "77d7b8db9948f1d1",
+  "86382a44970bf224",
+  "22ccbfc71904375e",
+  "19224b79f0243d1a",
+  "93766e96e68ce9ee",
+  "07139566076fa4f1",
+  "3e3edf6a37cb0f69",
+  "53e8d8c80eb9b13b",
+  "6d18015395fc7e21",
+  "5c42d3f844648066",
+  "517acf1b385681d9",
+  "c3ca7420d1fe5612"
  ]
 }
