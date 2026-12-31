@@ -169,61 +169,19 @@
    "ts": "2026-12-31T04:45:53.964169+00:00",
    "verdict": "positive",
    "why": "Markets care because heavy buying by foreign investors brings in capital and pushes up share prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjRYQlZWWDdkWTVwcklvVHZhc0ItQjlRdzdFLVNBZDBXbEdaSXphc2d4X1lxR3RJTGV0aUJxeW4wUU1MWWlmMVlDYk41Nk9Sbk9oWmQzbVR6LUhEUHpndmNXdW9GdDhMOTB3TEZzRkF3NE9IRElpT3hSZnJCamdFZVBxRXJlWURKclViM1Z4Yl9FNTM2QVpTOVFLdlVETGM2Yk1ycExrcFU2dXVveU9XendBYnV1SFlHdlRJ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXEmpire)",
+   "title": "Crude oil prices rose due to Houthi attacks despite a build in US crude supplies.",
+   "ts": "2026-12-31T05:01:34.462950+00:00",
+   "verdict": "negative",
+   "why": "Markets watch oil supply risks closely because higher crude prices increase import bills and stoke inflation fears globally and in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ffd89a4d11ab1eac",
-   "impact": 3,
-   "line": "Financial speculators purchased significantly more Brent crude oil than WTI crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanBCMi1mampJTzNaWkpybG5WdEdFbU1oZkZNWnZua0FhU1lybzNsVkJlWlcwREdJYWNFNFJLMUhwQ0FzcnFLZ0g1RXBYTl9UWFk2bDBJTGN5eUp4LWVnWHFIR0NMT2x4YWt3WlNHWG9BR2YyYXVtS1hnb1FueEZJRmlud3QwYjY2ZHc?oc=5",
-   "norm": "speculators bought much more brent than wti rory johnston notes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in global crude oil speculation can impact energy sector trading.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Speculators bought much more Brent than WTI, Rory Johnston notes - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T20:51:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "48fef2d73b93018f",
-   "impact": 5,
-   "line": "Crude oil prices went up because of risks in the Gulf near Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1BjT21DazUzM3lGcjhoZVg4aFJmajdPdVF3TklDcTFFYTFGeVZRVmZyZ2ppa29wa2tMN3VnQ2lJbFNBRVdyR3RuRkpJMEhHX3BEYjA5T2c1bDJkRURNSlBoV0NWSVAwSV84RENGeFNUcGhBRmI0b3dmNEhDQkJGVUM4cWtpWFhEdXJLUTRuWTcxc0F2X3ZhdA?oc=5",
-   "norm": "crude oil prices rise on hormuz risk in gulf 28 dec 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose due to Gulf risks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "CMB News"
-   ],
-   "title": "Crude Oil Prices Rise on Hormuz Risk in Gulf, 28 Dec 2026 - CMB News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T22:04:30+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -8067,7 +8025,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "Benzinga"
+    "Benzinga",
+    "scanx.trade"
    ],
    "title": "Dow Dips Over 300 Points; US Crude Oil Inventories Rise - Benzinga",
    "topic": "US crude oil",
@@ -10407,6 +10366,52 @@
    "ts": "2026-12-30T23:42:24+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "49ffbc24851a6061",
+   "impact": 5,
+   "line": "Crude oil prices rose due to Houthi attacks despite a build in US crude supplies.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjRYQlZWWDdkWTVwcklvVHZhc0ItQjlRdzdFLVNBZDBXbEdaSXphc2d4X1lxR3RJTGV0aUJxeW4wUU1MWWlmMVlDYk41Nk9Sbk9oWmQzbVR6LUhEUHpndmNXdW9GdDhMOTB3TEZzRkF3NE9IRElpT3hSZnJCamdFZVBxRXJlWURKclViM1Z4Yl9FNTM2QVpTOVFLdlVETGM2Yk1ycExrcFU2dXVveU9XendBYnV1SFlHdlRJ?oc=5",
+   "norm": "oil price forecast houthi attacks lift prices despite us crude build",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "FXEmpire"
+   ],
+   "title": "Oil Price Forecast: Houthi Attacks Lift Prices Despite US Crude Build - FXEmpire",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T04:54:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "ef43ef4e777b85c8",
+   "impact": 3,
+   "line": "New tax cuts under the India-UK trade deal take effect from January 1 for goods like Johnnie Walker and Rolls-Royce.",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWTF1QXBlSDJmbUdsWlRwZmlHOEVRMTdkZUo5SnZBTENUR1FTZjBmdDdGMFlSM2xkTDdvek5CcUFyVTd3c3NDYjQ4Rk5ZN2hDMDBDOTA2dl9YZnpJMWNQQm1mdjhaN05KejlmMzZyT0dxUVBCdjRvcEFLWFdZc1NZNkF6Rnd5RWRtNlVPcXdxOHNSY29HbExVb1p2bmdBOFZrbERCQTdqN3UySUNOMVJKS1NGSVlQcF9NMjRjUDV6MTdITGpIUDhKbGFabm83VlRKLXZfSUpSSk5SWFV3dkw2VkFJNlBEdFU2amUxaUZMS3kxWkdDbEZzaHRnOGVmS3JhQzJfV1F4TjBFejF6Uy1ZcjAzaHBLNkpmWVBBNXZDRdIBpAJBVV95cUxPWDY1MU90YnpXT3lHRHVKeGlYSm80Q1JtMlFTVHJmUzU3RHhMLUZaMVc0WjJBR3lsWFhRYldPZmxsMTVEWE5aTjJkT2tDZDh3YzZpQnlsY29ydHlPbU53RnMyRnZPSVNXd0g4ajRFM3M0US1RMkQ1Ni1YSU9ZVXpiS21KVXNEV29Cc2NfbHNNcDQzM09qc0JtSmJDUkxQZXlETUZJYjhQTmpNeXZmeXY4ZE5uNlowdkFkM1Jfa0dMQklNZlRra0piR0IxNFozT2lGSTNmMmVRSW1OSHlxRk9tTXM3TDl2SEVvaHRBVl93ZHNRMHVkX2hNU1BvTEtuaU84MmtDMUY1VTBiTnRIcWI0d0FIUTJjM3NfS3RlWU55dWhGcDlj?oc=5",
+   "norm": "fresh tariff cuts under india uk trade deal from january 1 johnnie walker glenfiddich rolls royce and",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Fresh tariff cuts under India-UK trade deal from January 1: Johnnie Walker, Glenfiddich, Rolls-Royce and... - Moneycontrol.com",
+   "topic": "India-UK trade deal",
+   "ts": "2026-12-31T04:53:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10414,7 +10419,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T02:31:20.327086+00:00",
- "last_risk_check": "2026-12-31T03:45:59.351616+00:00",
+ "last_risk_check": "2026-12-31T05:01:34.462950+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10451,6 +10456,7 @@
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
+  "b9d8aa0f1bb4ada4": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
@@ -10464,10 +10470,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 47,
-   "ts": "2026-12-17T06:15:53.930644+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-17T07:31:06.948620+00:00"
@@ -11463,24 +11465,13 @@
   {
    "score": 53,
    "ts": "2026-12-31T03:45:59.351616+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2026-12-31T05:01:34.462950+00:00"
   }
  ],
  "seen": [
-  "a993e31820804cfb",
-  "c68d206b5d8d152a",
-  "1a63868604bc4737",
-  "5a4bbe6d2abf63ee",
-  "eb9911d4f1b11083",
-  "876c0b2d13ba0378",
-  "610f49a548c6641d",
-  "23049b7e376558ec",
-  "22ae31870b9e7711",
-  "0ce0844db19da519",
-  "7731dbf2f3f9370a",
-  "6d1b903fea054d95",
-  "beb3ece9db10649b",
-  "0e1718ce207760a1",
-  "39aced33e854fe29",
   "b10612a02eeac01a",
   "5ac178747e89a520",
   "5a549afd3891f6de",
@@ -15465,6 +15456,21 @@
   "004c402fd4e64f35",
   "1d8f7503db3472f5",
   "612d2b172e55b700",
-  "bbbddd1b6631dd72"
+  "bbbddd1b6631dd72",
+  "69c60cb360b897d6",
+  "0a087bad78befa7a",
+  "96db877b5506da8c",
+  "168b62e33db83c6b",
+  "e82f7675145de6f5",
+  "533c8b783c81dcca",
+  "17ce15f423aac07a",
+  "df9e428bea832bf6",
+  "75d61f964f834381",
+  "d4fab72a6124e4c6",
+  "6a048a98fb28c545",
+  "49ffbc24851a6061",
+  "15cb1cba99f164b1",
+  "38446be6f768fa5f",
+  "ef43ef4e777b85c8"
  ]
 }
