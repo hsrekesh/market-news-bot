@@ -234,63 +234,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "5602f3caba7c8470",
-   "impact": 4,
-   "line": "Indian stock market indices traded flat while government-owned banks faced selling pressure due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOREcycGFzbUx5LVNDa3Ywb2ZHUTJGVmViWE9BTEFnazNUN1BXRUNhYndMSExZbDZHMWFsUU5uU204UHdkNXVhY214Zkt4aFdieEZZQjkxSFRBaDVvRFczaWYxbnhIRF8yWkpQRzR6cEV5QUFYQTlRYkdyRUdqNzAwQzNaMDBIdjhSUzB0dElKbjlHWlZZU2RTbGNqWnVGQmtiRGdXU1JVS05DWl8tUW5uQXlrLUlyMXVZVUw0QnNISE55UE3SAdABQVVfeXFMTlladnRsTm5GeFd5dVdfVTBVQnp2aFhEVjE2VlVqRDVRVlVsSW5nanBGWllyUkUzRVNzalJ6Qi1YQnRRRUNNemVGakFDbDJTUjdmNlNxUUpKOXpVeFRHMUZzQ1N4c0xjRzJMNElualF3WERRdl9hdFpxZFhmQmRyZjc1WXAyQ29ickxhM2RhalVpYldwUFdlV1Y3MFUtZFhEd0dLMTVMTFhHOWhVYkJraWRJeEx6UnNodjhZY1otMWR2MmJMRHdpUmFESEJKWXZ6Xw?oc=5",
-   "norm": "sensex nifty trade flat amid rising crude oil prices psu banks under pressure",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Faced downward pressure during the trading session.",
-     "sector": "PSU Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Affected by rising crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "PSU Watch"
-   ],
-   "title": "Sensex, Nifty trade flat amid rising crude oil prices; PSU banks under pressure - PSU Watch",
-   "topic": "Market Trade Flat",
-   "ts": "2026-12-29T05:00:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fa231aaf845987f2",
-   "impact": 3,
-   "line": "Crude oil prices went back up after dropping on Monday.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWkVHamp4d09PYmxTUXpTVExvTFVqQXk4MDdHanVETjI4d0NHdGgxQjROd1NuZEtyWEdjMnBuMkxQSXExQUlKUDRxd0owNEwwdHZEZVRQYXI2ajJleXhxTDZCTVJxWEZCMHowR19BX2VVaUZQQUZBWmZKYUlxNmhVVTBXc9IBgwFBVV95cUxPTy1wUXA1MU10X1RzNzhTenpqdUd4X19BcC1tTjFsQlNwbENFR2xUTXJsY05VaEg3eHgydlFMR1VabWprWDBIcVVLUTFKdW1TeFF1Si1OLW1rNVVEWjI2dUFvMnM3RnpGNEVpMFpLM0hTWDZabm1HZ3ExOHFIdmJxdkZaRQ?oc=5",
-   "norm": "crude oil prices rebound after monday s fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices rebounded after a fall.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Qazinform"
-   ],
-   "title": "Crude oil prices rebound after Monday’s fall - Qazinform",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T05:24:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "86bfb8afb98b9f7e",
    "impact": 6,
@@ -10507,6 +10450,52 @@
    "ts": "2026-12-31T05:59:19+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "b83019b7caa3ad63",
+   "impact": 3,
+   "line": "The Euro fell below the 1.0600 level due to market fear, oil prices, and changing interest rate policies.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNXzJCXzRGSTgtVXd2VzRocndWb2JSTHYtMnlwXzBLUXA5NFpqeVVxNU5QUU04OFBlTmJzY1lrLTNyVnRXZGdhNzBTM21PR21ROEJJYVdRS3FJQ1BkUE1iRkFEY0pUc1lIcGhFZDJMT0Qzc1RNX29GYTIxYTNnQTE3U0NBMlFNRF9iSEdtWHhOcVlWemdmQU1acTRkRTUxZnVXVXY2V04zMk1wMHJ2MFNYaHZLN29xeFpCT0pOWUw4N3RuVS13U0VxaHBqaVl4dw?oc=5",
+   "norm": "euro hits dives below 1 0600 hit by risk aversion oil prices and monetary policy divergence",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "FXStreet"
+   ],
+   "title": "Euro hits dives below 1.0600, hit by risk aversion, Oil prices and monetary policy divergence - FXStreet",
+   "topic": "Euro exchange rate",
+   "ts": "2026-12-31T08:15:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7f70135f8076ee45",
+   "impact": 4,
+   "line": "US crude oil inventories rose, according to the EIA report.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVduQUNiZEhESVNIU0lYeUpUNWFoejVPUkgyQ0ZRWmMzRkN2aFdsVEJGOUJIaXZfcnBDQzJaQVRBUmxlYWxETUM5VWE2Q1l3dWlJdUtvcjVraURQNlJPWmVqUlE3SVh5RXRKb3dSSC1Eby1NckJaQU5NY24yeE9POS1oYw?oc=5",
+   "norm": "eia reports a rise in us crude oil stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in crude oil inventories impact global oil pricing and energy company dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "www.engine.online"
+   ],
+   "title": "EIA reports a rise in US crude oil stocks - www.engine.online",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T08:32:35+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11566,18 +11555,6 @@
   }
  ],
  "seen": [
-  "e9c60e0893679155",
-  "e8c9316de228f3a3",
-  "8ad55ad3ea2ff4d1",
-  "4d4783d429d5a2ba",
-  "b844135a8858da22",
-  "737d4fc21b044ec1",
-  "0dd0306cb28df68c",
-  "c3fdd3a7ab4ca207",
-  "c5689458347caf5c",
-  "72a1a8e19c5ca89b",
-  "08ab2b75af34d191",
-  "5cbebf14c6f1df12",
   "5c8e6f675fdda3bf",
   "ff0cf462f149f888",
   "702499bb9c53b093",
@@ -15565,6 +15542,18 @@
   "3ef3f22fae2a2f0e",
   "cb0770bb6f6f0ef8",
   "1566a40993448389",
-  "a367c59ddf791c1c"
+  "a367c59ddf791c1c",
+  "e1385d37b9717469",
+  "68f313b6d7ea4eed",
+  "6d91822b14957bb3",
+  "701f3ae1adb743ab",
+  "1db1c4baaab2c12a",
+  "3dd3117251138941",
+  "986148896f538df7",
+  "ae8c9aa4e2256139",
+  "39ae7b77db52a2c1",
+  "9d4edf8f59e9ee01",
+  "b83019b7caa3ad63",
+  "7f70135f8076ee45"
  ]
 }
