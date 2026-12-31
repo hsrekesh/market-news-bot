@@ -1,68 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "111a69bc246e7b80",
-   "impact": 7,
-   "line": "Brent crude oil recorded a massive 105 percent annual surge, while silver prices dropped sharply by 42 percent.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
-   "norm": "brent crude crowned with 105 annual surge silver plunges 42 at the bottom 2027 allocation shifts toward rebalancing",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Brent crude oil prices surged significantly over the year.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Silver prices plunged sharply.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward \"Rebalancing\" - BigGo Finance",
-   "topic": "Crude oil surge",
-   "ts": "2026-12-28T13:05:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "9fa4b29b9cd5bd6e",
    "impact": 5,
-   "line": "An analysis outlines five key factors to watch in 2027 to see if household expenses will rise.",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdHYxbFhOYVpZbEFWN1pMandpWjNkVzZaM1V5a0FMNlJRd3JNZjRtUC1Qc0Z1WUxPZDltSWNSTXJweGg4T2xiSFlpRmdXOHBxRVdTeU1VS2FQcmtHemwzV2g5NlRESGNHd01RLTJMLW5rMjFGNGJEN0o4T0xta3M5Sy1JalZxUlZXQVhreDBhNmtfU1Bvcm40RUNvRkxNRV9IQ1VhOVU3eW1CZ3BwWEpBMzZLaGdMN24zOTEyWnZJR1RNYk93YkVaZjNLdHFkVjFEU0Z1MEswbDMwblVzLUhCd28xMWVPMVdIXzZWdG14S1A5S3QyWmhlV1dYc0ZELVJ1R2x0Y09QUkdCaVhm0gGSAkFVX3lxTE1DT1RQTzAtUmMwVGRwalQ4M3RnSUJJYTZUS1U5V1JaRWFvVnhuR180eFFTRGZ2OFhQYzVEQWNJQ2JPdTE3N0dSc3NUZWdfVWVkaXExaDNMZk9EeFdLWEt5czhsUTJFejhxM1pJX1lKQmp5WkNtRFpKc2xKV2FHTTlJMW56LUx3Zm05aG9ENEZqVlJscDU0TDRKOVVKWFVKOWJiLWlpZEhjV0g4OHE1VGo4cy1TcnR2bHpNR1B0QkU5eWR4OUM5RldJUFNSMlRDVUp1ZElqREUzTW5WWUY3MHNnd3dsOGdFTjdWV3U1eHRxWmc5dzhkbGtPUVRmR01wQloyRnhrSTJKZmIxc0gtczBXUmc?oc=5",
-   "norm": "will household expenses rise in 2027 5 factors to watch including crude oil prices food inflation and rbi policy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Household expenses and food inflation directly impact consumer goods companies.",
-     "sector": "FMCG"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices heavily influence energy and fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Will household expenses rise in 2027? 5 factors to watch, including crude oil prices, food inflation and RBI policy - Livemint",
-   "topic": "household expenses outlook",
-   "ts": "2026-12-28T14:43:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWN4eUFOZFhQb2VjS21PalpqMEtYM0xIMlhBaElqenNobXpNOUVockl4dmlPUzhqXzNiNXF0UmdMU0luQlU0MF94SmNhS1A4R2ZhQ3VkbS1zaHd6eFZNTUU0Mm40cVkwdlpsZVlYb0xOaXdWWGE1UU41UW1zTGMwQURqbzdaLUNoNDZydDlWeTMzM0dWX1owY3FseDZFMmtJUlZNcUpxWGtDTjdQczNpTlZfUkVQQjFRaUREeTF6WTNFaFpNOWFIQ0NSR3U0dmd1NWdhSGpyeEhXY2FRODd3WmFvRGU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dalal Street Investment Journal)",
+   "title": "The stock market is heading for a positive start today, but global factors like crude oil prices and US central bank notes remain in focus.",
+   "ts": "2026-12-31T02:45:55.241934+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because global oil prices affect India's import costs and inflation, while foreign interest rates dictate how global money flows into Indian stocks."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9973,7 +9922,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Financial Express"
+    "Financial Express",
+    "IndiaIPO"
    ],
    "title": "LIVE: GIFT Nifty signals muted opening on final trading day of 2026; Brent at $87/bbl - Financial Express",
    "topic": "Market opening signal",
@@ -10192,6 +10142,58 @@
    "ts": "2026-12-31T02:26:15+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "00d47a3afe8e6747",
+   "impact": 3,
+   "line": "Indian stock markets are expected to open slightly lower following weak Asian markets and a lower GIFT Nifty.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUG1vQWJ3dno4WVhmd2o3cDVSWDVoeWxaR3QxeEpMVklsY0RWUWNxVlhiSFo2RE9WbUpKN0c1RC1hcDdoZUhUWFFVQmF3dE5ROU1tb080bVE2c3BfWFJoeFlPV3ltbEM0OGdWWWcyc3o2eGVvSTRsVThRVWNSNG5CaEdrdG9WT3VVWUhnQ2dmMHJHNlhqU2JMZjBVRW5LNTk3aHlXVlRxUDBiYXlFcWo5QnYxa0tCRHo2QXd6NVJoZXpSQTRlU0JqaHJlNnlLT0I4aGU1YUFHeW9fdGxCYzJTcTRZekVmUnF3ak9WQnBJc0lmNWZWM1dqOUItZ3poTmxR0gGGAkFVX3lxTE5OLVA5LWtSczRDb2hxSUdTYUlEd2NHMGlmcVNNUG1kQWdfUTY3NFozS201QkFQRWhseWxaVGw2S05kaFJjQUQxSjRLVzR2UGxLcU9kd2VCN21CTUFiVXo0d3NnTE9yM2k5N1FlU0E5TXVyYnpCenZxLWtCRXZIRTVDTTNOUFRmYXhVS01VcEkyVlVTOEI5VWgtZWFsbjdRQ3BpczhnRW9zY2JsV3VuTkNGajZGQmY0Z1Z6VXZ0Uk80TVp5N0pYempYN1AzUjJ3RXF5ZE5paTJZcDJOWG92NVptSlJRTzRicDRFUDZ6QkhVNVJHa0dHZ1dXVHZuNktWMzdJMWZyTUE?oc=5",
+   "norm": "gift nifty marginally down signals mildly weak start for sensex nifty asian markets slip crude oil",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil movement mentioned in market cues.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty marginally down, signals mildly weak start for Sensex, Nifty; Asian markets slip, crude oil... - Moneycontrol.com",
+   "topic": "market opening cues",
+   "ts": "2026-12-31T02:33:32+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "ed847ff85ee5fa8f",
+   "impact": 5,
+   "line": "The stock market is heading for a positive start today, but global factors like crude oil prices and US central bank notes remain in focus.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWN4eUFOZFhQb2VjS21PalpqMEtYM0xIMlhBaElqenNobXpNOUVockl4dmlPUzhqXzNiNXF0UmdMU0luQlU0MF94SmNhS1A4R2ZhQ3VkbS1zaHd6eFZNTUU0Mm40cVkwdlpsZVlYb0xOaXdWWGE1UU41UW1zTGMwQURqbzdaLUNoNDZydDlWeTMzM0dWX1owY3FseDZFMmtJUlZNcUpxWGtDTjdQczNpTlZfUkVQQjFRaUREeTF6WTNFaFpNOWFIQ0NSR3U0dmd1NWdhSGpyeEhXY2FRODd3WmFvRGU?oc=5",
+   "norm": "pre market update gift nifty signals positive start hawkish fed minutes and rising crude oil in focus",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rising crude oil prices bring focus to energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Pre-Market Update: GIFT Nifty Signals Positive Start; Hawkish Fed Minutes and Rising Crude Oil in Focus - Dalal Street Investment Journal",
+   "topic": "Pre-Market Market Update",
+   "ts": "2026-12-31T02:17:15+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11250,19 +11252,6 @@
   }
  ],
  "seen": [
-  "4e8f54bb7b387b0f",
-  "be0d1735c5da148a",
-  "9094d56769e5c9b5",
-  "19f488497e085d2d",
-  "7e7713ae96b0c85f",
-  "55453de881e479e9",
-  "c5e5d0d9bc786ac0",
-  "912e29d28603f9f9",
-  "bd92366c6bae6b1f",
-  "088da1ddf691459a",
-  "3fbb984a316c1096",
-  "c72d80b56585f8c8",
-  "91ec878bcba833f4",
   "91f49e42efd5835b",
   "af7668da2b817c11",
   "5cc78d1a6b169428",
@@ -15249,6 +15238,19 @@
   "975bd0d15dbc58b9",
   "8d181d2bfeb7bd7d",
   "51462bcf1ae5bf6a",
-  "dc37af08084156de"
+  "dc37af08084156de",
+  "315192c35c6bff36",
+  "f011e0d5abc29721",
+  "a45b0cf42760bb90",
+  "446048d1ae0ef27d",
+  "9fc133d7f801ffb6",
+  "963dbb8c3a24b875",
+  "33d3932620a6873a",
+  "c7a274215f489f26",
+  "96a04c5df5dd1c0d",
+  "00d47a3afe8e6747",
+  "ed847ff85ee5fa8f",
+  "71c33f9639ecf005",
+  "f214ff6d3284a24e"
  ]
 }
