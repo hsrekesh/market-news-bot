@@ -49,88 +49,39 @@
    "ts": "2026-12-31T03:31:16.280470+00:00",
    "verdict": "positive",
    "why": "Markets care because changes in import taxes alter business costs and competition for global goods entering India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Latin Times)",
+   "title": "US central bank officials hint at more interest rate hikes if inflation stays high.",
+   "ts": "2026-12-31T03:45:59.351616+00:00",
+   "verdict": "negative",
+   "why": "Higher US interest rates attract global money back to America, which can weaken the Indian rupee and put pressure on local markets."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMWd2NktESVVyRXhFSlJYeHN5WW55NW4xX3RDSk9vdC1OMXRqcjdGNVQxZ0NUbmZGWG9LdDFZdUVqNUwwTDdjXzFGdkQ5SGg0czhFcXI3Y05aT1hFLU40Tm5aeHRrd1ptY2hRMm1pYVFIdGZFcmVCN3VwV3NlRGcyeEh2R1FUeFVMU2JvUmdWRlFpVlN0dDZUWi1tSHk2Z2VoUHpOTk9mREZIZlJQVktUU3M2aVA5Vm5zYXl6MlRlUnREVXN1Z0Y2SGNPemZyVlctM0tpRjYzSWp6TU03Yl9jNmxFS3FYdmlrYlB3TnM3aDRISURwenfSAfsBQVVfeXFMTVEwdlktMVFZd1ZCTWNEaTViNVo0WHgyVTgtck5GWDI5RC12ZDRPUlBhRzJoeHJndHRKZzdXWWY5RXRaMXJoNm9KbFB0MmdFZTN0a0UwWG5iR0VuV2VpXzMwYWo1MlVrd1dZNjhmZVRUb2VhSFlDWUZFRzNiWEs4VGNaXzVZbWhQQ0ZXNGp1ZnRJN0ZXSWZiS0hiSTcxckktcTM4V3gtU292ZzJRaUlfeTVJaXEzRTZoYjdGSHhiMko0eDlrZUp1OXZMdmZLcEZTQV9idDY5dUlYVG1LVHRvdFRfeG9YeFU5WVlGbm13YVRuWmFlSjllU3JkMnM?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (bfsi.economictimes.indiatimes.com)",
+   "title": "Most surveyed banks and financial companies in India faced artificial intelligence-based cyber attacks, with some suffering losses.",
+   "ts": "2026-12-31T03:45:59.351616+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets care because rising cyber frauds and necessary security upgrades can increase operating costs for banks and dent their profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSeHRPSUZqclFJQUYtalNSWHlPaGlOVEttVUhYUWh4a3NYSjlRcndZaU91WlAzby1XcjVlLWNvRV9iMmdhQXBwY0V2UG93LV9hTXJEWE8za2VLRGxGMm5Ydy14cUYyZUZ3MHZCY3RzQTVxUkJyT0E?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Crude oil stockpiles unexpectedly jumped by 5 million barrels, causing international oil prices to drop over 2.6%.",
+   "ts": "2026-12-31T03:45:59.351616+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices reduce energy and manufacturing costs globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "25b13956ee4c7252",
-   "impact": 5,
-   "line": "Crude oil prices fell due to hopes of peace between the US and Iran.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeE45TFV1aV9uQVk4ZWxibk9KMVl3SnVMRExJRS1RSEMzUlU5SHVnN1JsRFFMV2hMTFA1ZDJIZEFnYUZYaWNWalBjWUl1WWZ5Z0R1MTRIRWtUMnhZelRldkkxU2ttMUllQnhuaEozQ1dPdkJZMTd0ZVd4aHBjMjhvZW1SY3ZidDY4SDdMZ3NUUUc?oc=5",
-   "norm": "crude oil prices dip on us iran peace hopes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices generally reduce revenues for energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Barchart.com",
-    "Nasdaq"
-   ],
-   "title": "Crude Oil Prices Dip on US-Iran Peace Hopes - Barchart.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T16:28:40+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "daf388828776cc66",
-   "impact": 5,
-   "line": "The international price of crude oil has dropped to below $80 per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWTI2cldCVThNYWZsaTVEc1VGdXI0T1pjbk10RUQ3bjZzY2NpcGNFc0d0dURGeEVKNWQzYVkyTjJhbVNvR1JmYmtaa2dGUkhxYTZKd2JENkUweUVMSXpzVG5hSFM2bFgxUDRBM3VCYmZ0Q0JyeUZDTTFyU0k0MldLWWRFNFHSAYoBQVVfeXFMTk5wMGZXYVNCZEotUlZLZXMxaWMtUVFwYVkzQUhLMy1rN0NJZ09XM3ZDMTlDRDBwbWl5WkxZNGx6Z2o1NEcxVHVIVTFYNTlpRmNsTmN1WGVDVlJ4TW93bV93S2R4dTgtaUVGNzB5Yng0NDI2emVBY0lpNUdjZ0wxdmVEN0k3Z2lvWUtR?oc=5",
-   "norm": "wti crude oil price falls below 80 we re just hanging around inshorts",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Inshorts"
-   ],
-   "title": "WTI crude oil price falls below $80 | 'We're just hanging around' | Inshorts - Inshorts",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T16:43:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "55a8a6d5716220a0",
-   "impact": 3,
-   "line": "An evening market update for crude oil was published on December 28, 2026.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUwyLUFtOFVtVGY4dWFEUWk5cVg2TnNjSjdkZnFOOUpzTWplNGN2clVDamE0dEdHOTBxNlcwaUdiZy1mdW83N0tzemZqTG9JTWhWc3BENU1pajJNa3R1cXhJV25YLW5GUlFUTUxveTR6RUNqSEEtbjVYakl5ODRfSzA3U01OMWZzdldzbkdTRlRMWUFISEpKdW8xOVdlc2s?oc=5",
-   "norm": "evening update for crude oil 28 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "General tracking of crude oil prices affects energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Evening update for Crude oil -28-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T15:47:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10045,7 +9996,9 @@
    "sources": [
     "marketscreener.com",
     "Reuters",
-    "The Economic Times"
+    "The Economic Times",
+    "Investment Guru India",
+    "Business Recorder"
    ],
    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - marketscreener.com",
    "topic": "Rupee pressure",
@@ -10259,6 +10212,84 @@
    "ts": "2026-12-31T02:57:52+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4c27c507cb577c2e",
+   "impact": 6,
+   "line": "US central bank officials hint at more interest rate hikes if inflation stays high.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
+   "norm": "fed officials see more rate hikes ahead and some say a larger increase could be justified if inflation does not cool",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Global monetary tightening can lead to tighter liquidity conditions and foreign fund outflows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Latin Times"
+   ],
+   "title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool - Latin Times",
+   "topic": "US interest rates",
+   "ts": "2026-12-31T03:33:54+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "be03e6f78a377acf",
+   "impact": 5,
+   "line": "Most surveyed banks and financial companies in India faced artificial intelligence-based cyber attacks, with some suffering losses.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMWd2NktESVVyRXhFSlJYeHN5WW55NW4xX3RDSk9vdC1OMXRqcjdGNVQxZ0NUbmZGWG9LdDFZdUVqNUwwTDdjXzFGdkQ5SGg0czhFcXI3Y05aT1hFLU40Tm5aeHRrd1ptY2hRMm1pYVFIdGZFcmVCN3VwV3NlRGcyeEh2R1FUeFVMU2JvUmdWRlFpVlN0dDZUWi1tSHk2Z2VoUHpOTk9mREZIZlJQVktUU3M2aVA5Vm5zYXl6MlRlUnREVXN1Z0Y2SGNPemZyVlctM0tpRjYzSWp6TU03Yl9jNmxFS3FYdmlrYlB3TnM3aDRISURwenfSAfsBQVVfeXFMTVEwdlktMVFZd1ZCTWNEaTViNVo0WHgyVTgtck5GWDI5RC12ZDRPUlBhRzJoeHJndHRKZzdXWWY5RXRaMXJoNm9KbFB0MmdFZTN0a0UwWG5iR0VuV2VpXzMwYWo1MlVrd1dZNjhmZVRUb2VhSFlDWUZFRzNiWEs4VGNaXzVZbWhQQ0ZXNGp1ZnRJN0ZXSWZiS0hiSTcxckktcTM4V3gtU292ZzJRaUlfeTVJaXEzRTZoYjdGSHhiMko0eDlrZUp1OXZMdmZLcEZTQV9idDY5dUlYVG1LVHRvdFRfeG9YeFU5WVlGbm13YVRuWmFlSjllU3JkMnM?oc=5",
+   "norm": "70 of banks nbfcs surveyed by rbi detect attempted ai enabled attacks two report deepfake fraud losses",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Increased threat of AI-driven fraud and higher security spending, offset by strong digital defenses.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "bfsi.economictimes.indiatimes.com"
+   ],
+   "title": "70% of banks, NBFCs surveyed by RBI detect attempted AI-enabled attacks; two report deepfake fraud losses - bfsi.economictimes.indiatimes.com",
+   "topic": "AI cyber attacks",
+   "ts": "2026-12-31T02:26:13+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2b5348fc1898545d",
+   "impact": 5,
+   "line": "Crude oil stockpiles unexpectedly jumped by 5 million barrels, causing international oil prices to drop over 2.6%.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSeHRPSUZqclFJQUYtalNSWHlPaGlOVEttVUhYUWh4a3NYSjlRcndZaU91WlAzby1XcjVlLWNvRV9iMmdhQXBwY0V2UG93LV9hTXJEWE8za2VLRGxGMm5Ydy14cUYyZUZ3MHZCY3RzQTVxUkJyT0E?oc=5",
+   "norm": "crude inventories unexpectedly surge 5 million barrels brent and wti both plunge more than 2 6",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower crude oil prices reduce revenues for energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Crude Inventories Unexpectedly Surge 5 Million Barrels; Brent and WTI Both Plunge More Than 2.6% - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T03:35:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10266,7 +10297,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T02:31:20.327086+00:00",
- "last_risk_check": "2026-12-31T02:31:20.327086+00:00",
+ "last_risk_check": "2026-12-31T03:45:59.351616+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10315,10 +10346,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 52,
-   "ts": "2026-12-17T05:01:24.047288+00:00"
-  },
   {
    "score": 47,
    "ts": "2026-12-17T06:15:53.930644+00:00"
@@ -11314,26 +11341,13 @@
   {
    "score": 57,
    "ts": "2026-12-31T02:31:20.327086+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2026-12-31T03:45:59.351616+00:00"
   }
  ],
  "seen": [
-  "36f591871ab526c0",
-  "fa18b15972136ffe",
-  "bf7ec583bb687ecc",
-  "1823ba40a6f22be9",
-  "60ca98bcfa94ce57",
-  "dad2fa50bdc237ce",
-  "73ae60a18345728d",
-  "ac0390759d559cef",
-  "495868d7426b62e1",
-  "abcc44279619a88b",
-  "c46f67a2b598a933",
-  "f2e123bfc68f470b",
-  "55aeb84c824b1d66",
-  "b0d94fae0cf711c2",
-  "9c4a37d8c211b81b",
-  "c7776e4c95ff3e0b",
-  "e973041ae9298102",
   "a9974654b54e3e18",
   "148b66c989dd5637",
   "0863229f5fae365a",
@@ -15316,6 +15330,23 @@
   "bfae69c505fe750f",
   "edb6e0f10427a583",
   "25b75018fc97bd7a",
-  "e3a5a677013d3834"
+  "e3a5a677013d3834",
+  "e462e4f817626708",
+  "1836fa3d7c21b033",
+  "127b93fab2cdc0d1",
+  "d2cb410bc5d917be",
+  "9f9dc07809723573",
+  "5a7928f3ea402853",
+  "41ec7366caeb665d",
+  "114fc4099fa8f5ae",
+  "c4187c2d9d3c446f",
+  "58bddb4d3ebfabab",
+  "6c306a3a8a154433",
+  "ef6de86e1c84fe09",
+  "ab07648f3e3419ca",
+  "b7074fc6bb5d06df",
+  "4c27c507cb577c2e",
+  "be03e6f78a377acf",
+  "2b5348fc1898545d"
  ]
 }
