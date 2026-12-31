@@ -219,35 +219,19 @@
    "ts": "2026-12-31T21:45:52.268743+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices can increase inflation and business costs, which hurts company profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcld5amxpNjlRWWw4emVLVWlLUER4ZzdqaUdGc19WaHFNWmhsYjk4VHJWenBEVU5JZFBvSFRUcWJmNWl3ZzJjcjVVOW0tNm1TZEtzckFJTk5EeWVRWWFXMW1SdGZDR2tJZ0dESzk1aVl1UzFudFhzSmp4RzFydm9SV2w2djRlcHY4QVBkSk84U3lZc1djeVNQYjRSenMyYnFyaXN5dGtJTXNqUEhfUlVIZEl2RmxyNGJ0dE8wTXNGeVFQWnhnYmdyMVJwYmJ2Sk9Z0gHOAUFVX3lxTE1YX3NPc053dlJMX3ZMd0tiaFRRY1JjckhDVFlJY055RHZPMllGM29vVV9YRmhsR0dmS2xOY01XWjYwd3g2TmV6cldXai0tN0c3MjlZb0ktblN0ZU9rN0ttUGVWZjc1ZTFMMGtVdkgzMHg1QmRLTU1qaWZxbERpSUtUalA3dWEwVnFSVnp4YldudExHNWRwMkdVT0tYTkZ6T2JmR3RsZkZzNE9mTTJjRWNLTnpNTkhXVUdGX0xBcDVFY0RmdlNCWm9maXdFdjl3?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "The US has imposed a 15 percent tax on imported refined copper starting January 1.",
+   "ts": "2026-12-31T22:01:27.603104+00:00",
+   "verdict": "negative",
+   "why": "Markets care because taxes on major industrial metals like copper can alter global supply chains, shift trade patterns, and impact metal prices worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "44c8bd3e6772bc0b",
-   "impact": 3,
-   "line": "Crude oil prices show a two-dollar gap between February and March contracts.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR29WYXJHaGd5Znh3ZXdZSnViTTRlSzR1SDVrbjZOdDMtaFpET1F2Sk5Bel8wX2J5QUxMMnI1am12bFU1TGtTLVFra2V3NHdVMHRHR1pqQ01JQXlpTGJZNElkRm9CSnUxWmJ0R1d4bC1FVGN1dTZ0LVhKaUhDbG1wY081VGVzUC0zV19NalhPUENDaWN3QnljT2RmVzlyWjBuZmFVdmpTSmw?oc=5",
-   "norm": "why is march brent cheaper than february oil s 2 price gap explained",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in crude oil futures affect energy companies and downstream fuel costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "Why is March Brent cheaper than February? Oil's $2 price gap explained - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T00:15:23+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9534,7 +9518,8 @@
     "BNN Bloomberg",
     "Tahlequah Daily Press",
     "Indianapolis Business Journal",
-    "Clinton Herald"
+    "Clinton Herald",
+    "Ottumwa Courier"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10603,7 +10588,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "The Frederick News-Post"
+    "The Frederick News-Post",
+    "Terre Haute Tribune-Star"
    ],
    "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - The Frederick News-Post",
    "topic": "Oil prices soar",
@@ -10636,17 +10622,43 @@
    "ts": "2026-12-31T21:28:23+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "cdb9d9a4e545e812",
+   "impact": 5,
+   "line": "The US has imposed a 15 percent tax on imported refined copper starting January 1.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcld5amxpNjlRWWw4emVLVWlLUER4ZzdqaUdGc19WaHFNWmhsYjk4VHJWenBEVU5JZFBvSFRUcWJmNWl3ZzJjcjVVOW0tNm1TZEtzckFJTk5EeWVRWWFXMW1SdGZDR2tJZ0dESzk1aVl1UzFudFhzSmp4RzFydm9SV2w2djRlcHY4QVBkSk84U3lZc1djeVNQYjRSenMyYnFyaXN5dGtJTXNqUEhfUlVIZEl2RmxyNGJ0dE8wTXNGeVFQWnhnYmdyMVJwYmJ2Sk9Z0gHOAUFVX3lxTE1YX3NPc053dlJMX3ZMd0tiaFRRY1JjckhDVFlJY055RHZPMllGM29vVV9YRmhsR0dmS2xOY01XWjYwd3g2TmV6cldXai0tN0c3MjlZb0ktblN0ZU9rN0ttUGVWZjc1ZTFMMGtVdkgzMHg1QmRLTU1qaWZxbERpSUtUalA3dWEwVnFSVnp4YldudExHNWRwMkdVT0tYTkZ6T2JmR3RsZkZzNE9mTTJjRWNLTnpNTkhXVUdGX0xBcDVFY0RmdlNCWm9maXdFdjl3?oc=5",
+   "norm": "trump imposes 15 tariff on refined copper imports from january 1 plans 30 hike in 2028",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Import taxes on metals can disrupt global trade and affect metal producers.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1, plans 30% hike in 2028 - The Tribune",
+   "topic": "US copper tariffs",
+   "ts": "2026-12-31T20:52:21+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 5
+   "fails": 6
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 5
+   "fails": 6
   }
  },
  "initialized": true,
@@ -11705,13 +11717,6 @@
   }
  ],
  "seen": [
-  "5a46e97bb568dff5",
-  "0a5200f1e1ef2efc",
-  "804a79a2e4cae5e2",
-  "bdf7656f60e3e94e",
-  "7c182c8e4e7857ff",
-  "ac44c285e1c8eb92",
-  "856fa103ab1a0d99",
   "80d2d1ddb87e6b99",
   "8b6c0760f3d8defd",
   "eabc6d985331bdd2",
@@ -15704,6 +15709,13 @@
   "76c350703e97cf94",
   "98d926dc6e652126",
   "70a05eca2e64900e",
-  "9d9951b7ca13f7d1"
+  "9d9951b7ca13f7d1",
+  "464c7c144cdf7fe8",
+  "08ed0dcc8e2c1add",
+  "9806c7f187c2edaf",
+  "849f2f605e8643df",
+  "cd7459794c8a7e98",
+  "c96562e0c8b1f213",
+  "cdb9d9a4e545e812"
  ]
 }
