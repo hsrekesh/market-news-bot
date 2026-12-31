@@ -185,32 +185,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "5ed0452d2e2c7ed4",
-   "impact": 5,
-   "line": "Global oil prices dipped despite attacks on tankers in the Gulf and tensions in the Strait.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTRKbzM3b2RBbzdGOWJ4Rmwtc2J4eTBvTmJDODB1UTRGR3JndzFzVEt3akRSVjR5RFdDcG84V2xvSWxJZTAtckFRZThKSjctNnF2LWZFMmZmWDRNZ2drM213X3JHclJmQVpuYXJuMHBPUFpiZWY0R0VyUVR5c2h1TDBjTHFqd191SXJVTjYyTC1HbWlJMmNjeFFOT3hERFllN1BmakVrUDBiSjRRSHFWTXhB?oc=5",
-   "norm": "oil prices dip despite gulf tanker attacks and strait tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can affect energy company revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Business Times"
-   ],
-   "title": "Oil prices dip despite Gulf tanker attacks and Strait tensions - The Business Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T22:41:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "a15f9571990fd522",
    "impact": 5,
    "line": "Brent crude oil prices saw a price pullback of 4.8%.",
@@ -10580,12 +10554,52 @@
    "ts": "2026-12-31T20:18:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b78678e4ec361f55",
+   "impact": 3,
+   "line": "Soybean futures went up because crude oil prices increased.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUJmSWtYQ3NhdXdCY0Jwc2p0VlJGZWhveVpTRjBXRGMyeTQ0X3daMXJtb3VBZUdvXzRQcWFZcXAxb1U1bjNzTjRCNVh1ZzVKS181OFVLeU1oaDB1VmtWU2V2TEcwcjNETGNpcWMtR2pJZnNkSlQyZXV0S3dHdVZnOFpLWEwtT2tMdGFOcl92SzhXcURzU1EzZ3RGOW1NT0g2RmpnVW9aZEl6enZ0ZUlxUmpVOFkwUQ?oc=5",
+   "norm": "soybean futures rise as crude oil jumps daily grain highlights",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in raw material costs like soybeans can affect food product makers.",
+     "sector": "FMCG"
+    },
+    {
+     "direction": "up",
+     "reason": "Crude oil prices jumped, pushing related energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Soybean Futures Rise as Crude Oil Jumps -- Daily Grain Highlights - marketscreener.com",
+   "topic": "Soybean and Crude",
+   "ts": "2026-12-31T20:16:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [
   "2026-12-31T20:01:41.088047+00:00"
  ],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 404",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 404",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T15:15:53.605707+00:00",
@@ -11642,11 +11656,6 @@
   }
  ],
  "seen": [
-  "d54c7d0dad84a346",
-  "c01cc6e45963f699",
-  "365723acecc5490d",
-  "10623c422739c182",
-  "ee37e23717f382b5",
   "b19b32faf3601bed",
   "4aca6748f1bc8c00",
   "40c7544db59b0aed",
@@ -15641,6 +15650,11 @@
   "5ab047d6474cc6e1",
   "14adec452fda0148",
   "b376f84c2fa874da",
-  "12fb241f5b8aea32"
+  "12fb241f5b8aea32",
+  "caffd7dcca0b8896",
+  "0ecf40823cb584d1",
+  "e56cfa3dfd165601",
+  "a79c1beaa8fa8bce",
+  "b78678e4ec361f55"
  ]
 }
