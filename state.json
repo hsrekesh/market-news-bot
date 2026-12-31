@@ -229,29 +229,19 @@
    "ts": "2026-12-31T22:01:27.603104+00:00",
    "verdict": "negative",
    "why": "Markets care because taxes on major industrial metals like copper can alter global supply chains, shift trade patterns, and impact metal prices worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SLW8xTWFtQmstV0ZkS2h6c1NJZHlkWkwzR1BPckdhY2ZmT3hkR2NZNnU5STcxQkZsR1hDSjJ0UGRtanRldTBKY25pZUdUd25sdUFyckM3NHpJWFE1RFNMOXR0ZExfOHdhdE9VYllYbXAzZk9KY2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "The US stock market fell sharply for the fourth day in a row due to rising oil prices and bond yields.",
+   "ts": "2026-12-31T22:15:51.145901+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and bond yields can increase inflation and borrowing costs globally."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "58215996fc9d64f6",
-   "impact": 3,
-   "line": "Gold prices remained steady as traders waited for the release of US Federal Reserve meeting notes.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXhDWllJVzhvLXdoQjlWLTFIRUUzV09PQ0pkbXZSY1lrOXBsTHVXZ3dHREV0MXdQZ2RpSFM1UGh0aWRtWnNkZmZLNjQxMUYwVUIzMGNsS0o1ei1YR1NZYmdWUXo1NE5iOU5NZ05jZWJpWHlaa181TlNXRHRpWmp3ZTJBSURpTU40QlZv?oc=5",
-   "norm": "gold steadies as traders await federal reserve minutes",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Finimize"
-   ],
-   "title": "Gold Steadies As Traders Await Federal Reserve Minutes - Finimize",
-   "topic": "Gold and US Federal Reserve",
-   "ts": "2026-12-30T00:22:03+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9519,7 +9509,8 @@
     "Tahlequah Daily Press",
     "Indianapolis Business Journal",
     "Clinton Herald",
-    "Ottumwa Courier"
+    "Ottumwa Courier",
+    "Corsicana Daily Sun"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10448,7 +10439,8 @@
    ],
    "sentiment": -1,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Barchart.com",
    "topic": "Dollar and oil strength",
@@ -10648,17 +10640,43 @@
    "ts": "2026-12-31T20:52:21+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "afff5ad3781b3aa9",
+   "impact": 5,
+   "line": "The US stock market fell sharply for the fourth day in a row due to rising oil prices and bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SLW8xTWFtQmstV0ZkS2h6c1NJZHlkWkwzR1BPckdhY2ZmT3hkR2NZNnU5STcxQkZsR1hDSjJ0UGRtanRldTBKY25pZUdUd25sdUFyckM3NHpJWFE1RFNMOXR0ZExfOHdhdE9VYllYbXAzZk9KY2c?oc=5",
+   "norm": "dow falls 441 points for fourth straight loss as rising crude oil and higher yields weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are rising",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Dow Falls 441 Points for Fourth Straight Loss as Rising Crude Oil and Higher Yields Weigh - BigGo Finance",
+   "topic": "Global stock decline",
+   "ts": "2026-12-31T21:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 6
+   "fails": 7
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 6
+   "fails": 7
   }
  },
  "initialized": true,
@@ -11717,17 +11735,6 @@
   }
  ],
  "seen": [
-  "80d2d1ddb87e6b99",
-  "8b6c0760f3d8defd",
-  "eabc6d985331bdd2",
-  "d600a2c0a0f44e77",
-  "36c663f1358a7833",
-  "9f766f2ac2bb48b7",
-  "4f7791f9ad508224",
-  "e942b23a3898394d",
-  "efc00743b3690a3e",
-  "38937db3ab924ee4",
-  "8c9442d93597d8c6",
   "dbcb9c576aa7a12f",
   "6d3ec246883e8003",
   "d5b5c1293eee6245",
@@ -15716,6 +15723,17 @@
   "849f2f605e8643df",
   "cd7459794c8a7e98",
   "c96562e0c8b1f213",
-  "cdb9d9a4e545e812"
+  "cdb9d9a4e545e812",
+  "5f2ec1a769c99f05",
+  "9df41dccc421c465",
+  "af1f064d8e1a1f02",
+  "281ff4c07c33d60f",
+  "fbad708166fe3f35",
+  "b3dbffeb1ee9e387",
+  "afff5ad3781b3aa9",
+  "7acf1257fe6a9120",
+  "cb170c9e45432188",
+  "5943f111c185ed6b",
+  "40bbe5aab4ec0747"
  ]
 }
