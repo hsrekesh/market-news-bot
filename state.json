@@ -369,55 +369,29 @@
    "ts": "2026-12-31T01:31:18.760600+00:00",
    "verdict": "positive",
    "why": "Global markets watch conflicts closely because wars disrupt energy and food supplies, causing price shocks that affect inflation worldwide."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ER25xZHJpZllxbUhUTm5QRm9xNXBlVmJBTWxobXM4aXJOMlRZMnhLMDlINVNYNHdkQzZxbWZuOGxsSmFGU1lj?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Ada Derana)",
+   "title": "Brent crude oil prices climbed past 85 US dollars per barrel in the final trading session of 2026.",
+   "ts": "2026-12-31T01:45:54.333338+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase the cost of imported energy for importing nations like India. This can put pressure on the national economy and currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjlJSHFHaGdzeENna0k5T01JcGpTR29DQ3N2ZHNDQnN6VjhSTXJRZVEyY0VSX2xrVjRKNDZSV1BabC1EX0F3d0RIS0M5cC1nRlhySEhYMmFFR1ZVa1NBZWV5RzB1WllNZXFKRXVNQW5ONlpoTzY2RURfeXg0ZHhpRGZOeWxRSF8tMHc0SWlfWUtpQzc3V1VDWVlndVFwZmpKX1Y1d1FLVkE0WDZRNEpBbnpfM0NKZEZNMVBDMFpWLThHRG92NzBROU1R0gHPAUFVX3lxTE9ZTmswb0JkRUJrWExOMDRhQ3I3UUpwRmJpZTRIQnJZOWFpeXU0cHlQQll5enhEWmcxd0FSaTR0MDMtNkFoSHMyYUxJZFJDa0ZsRnJEUFJIUVlPY3g0anBQUHN0bnRlQzRyTm5GU3YwR2VPY1NtZWxpSElJckRkVXJsUUZSNHE0ejc4NGhRcjVJdERiS3hSd0lfcDVXRG9XWUhNMTl1emw0eEl6OWJOVkVUTnI5anByMlJoUHRtdGNhT05jLWRiLVFOYUtONTdlZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "Global crude oil prices dipped to eighty-six dollars per barrel.",
+   "ts": "2026-12-31T01:45:54.333338+00:00",
+   "verdict": "mixed",
+   "why": "India imports most of its oil, so global price movements affect the domestic economy and import costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "4b10521cf5d831e6",
-   "impact": 5,
-   "line": "The government received industry suggestions to change stock market taxes ahead of the Union Budget 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2xUMXpDVlRzR2s4eUZRaXUtYklTN0dsNEs2X2ZSS0EyWnVxN2dSN0lNNkNwZURveXBkZmFVWHFlSUp1blB0NXF5aTU2ZVotejIwRUczNkZ4bjV1WmZLM3p5ZW5hUlEydGNCSGtMZVNsREJXWDZPbUhjZnFxdHdkUWVxUWNjTHZYeFRsSUZETEltY243a2xwYXk3Tnhsa0xNQzUtSXhia2gyUjNKNjNidGpFRF9wRTBjNnBfbkFORUJRYnNZanRlXzBYd1NrcE40ZVRlYnhGLURST1E2b3oxUElxUdIB6AFBVV95cUxNc0lJWFBvVE9wdUE4d19pampUdEMzcXZnYjRwWklKQkh1bWxBNE1ydWFHSXE0UER4VWlOR0FPR0VSOGpJNEprWDhyYXBENzVuQmZoNjNxTWFqVXhYNEpSc1BoSmZtTnNpaktta2xnUlUtMGJReFZXRzZrU3JwczVURjM4b1BxNk5PVkFqd0h5VVNtTHV4XzY4bF9yUmEtbXVSdmNMbjNEU0NIQ0dzRTA0Rkp5LTdyVVoweGZ3V1ZQNjEwOTJKMWFLOVhYVUN5OHhRMmNBY1hJX0NNN1EzTHlzMzg1bG0tbFp4?oc=5",
-   "norm": "govt receives industry proposals to rationalise capital gains tax stt on equities ahead of union budget 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "Free Press Journal"
-   ],
-   "title": "Govt Receives Industry Proposals To Rationalise Capital Gains Tax & STT On Equities Ahead Of Union Budget 2027 - Free Press Journal",
-   "topic": "Union Budget taxes",
-   "ts": "2026-12-28T11:46:34+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d7b0ac850dfed54f",
-   "impact": 5,
-   "line": "The Reserve Bank of India announced an auction of Government of India dated securities.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-   "norm": "auction of government of india dated securities",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Government bond auctions affect banking liquidity and bond yields.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Auction of Government of India Dated Securities",
-   "topic": "Government bond auction",
-   "ts": "2026-12-28T12:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9958,7 +9932,8 @@
     "myMotherLode.com",
     "WRAL",
     "The Independent",
-    "Washington Times"
+    "Washington Times",
+    "Traverse City Record-Eagle"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10538,6 +10513,58 @@
    "ts": "2026-12-31T01:10:00+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fb0b3c1d536304c0",
+   "impact": 6,
+   "line": "Brent crude oil prices climbed past 85 US dollars per barrel in the final trading session of 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ER25xZHJpZllxbUhUTm5QRm9xNXBlVmJBTWxobXM4aXJOMlRZMnhLMDlINVNYNHdkQzZxbWZuOGxsSmFGU1lj?oc=5",
+   "norm": "brent crude oil prices climbs above us 85 in 2026 s final trading session",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Ada Derana"
+   ],
+   "title": "Brent crude oil prices climbs above US$85 In 2026's final trading session - Ada Derana",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T01:37:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a7a84a87e1ecc974",
+   "impact": 5,
+   "line": "Global crude oil prices dipped to eighty-six dollars per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjlJSHFHaGdzeENna0k5T01JcGpTR29DQ3N2ZHNDQnN6VjhSTXJRZVEyY0VSX2xrVjRKNDZSV1BabC1EX0F3d0RIS0M5cC1nRlhySEhYMmFFR1ZVa1NBZWV5RzB1WllNZXFKRXVNQW5ONlpoTzY2RURfeXg0ZHhpRGZOeWxRSF8tMHc0SWlfWUtpQzc3V1VDWVlndVFwZmpKX1Y1d1FLVkE0WDZRNEpBbnpfM0NKZEZNMVBDMFpWLThHRG92NzBROU1R0gHPAUFVX3lxTE9ZTmswb0JkRUJrWExOMDRhQ3I3UUpwRmJpZTRIQnJZOWFpeXU0cHlQQll5enhEWmcxd0FSaTR0MDMtNkFoSHMyYUxJZFJDa0ZsRnJEUFJIUVlPY3g0anBQUHN0bnRlQzRyTm5GU3YwR2VPY1NtZWxpSElJckRkVXJsUUZSNHE0ejc4NGhRcjVJdERiS3hSd0lfcDVXRG9XWUhNMTl1emw0eEl6OWJOVkVUTnI5anByMlJoUHRtdGNhT05jLWRiLVFOYUtONTdlZw?oc=5",
+   "norm": "brent slips to 86 even as oil heads for biggest annual gain in five years",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude oil prices slipped to eighty-six dollars.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "Brent slips to $86 even as oil heads for biggest annual gain in five years - CNBC TV18",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T01:37:07+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11595,19 +11622,6 @@
   }
  ],
  "seen": [
-  "1872a9012cd5b01f",
-  "7e87aa7071f912bc",
-  "abd77c60ff2ef6eb",
-  "41e31c83f2088b5a",
-  "048f3d71b7db7aff",
-  "60f3ffe402940f55",
-  "8507a4a8551eab0b",
-  "c7964491eb54fbc8",
-  "0626d4dfe1a329bf",
-  "a2788ef94fd777cb",
-  "8eb3dc7adf96d098",
-  "81bf33b4996242cc",
-  "d840063a44788b31",
   "d12b946de7f49efe",
   "21c049b37b44d516",
   "6e6049c662ee771b",
@@ -15594,6 +15608,19 @@
   "8bef71dd94a3f356",
   "c0323760e8e70540",
   "b4ec0e79829dbc6b",
-  "7af5cd45c3faf1a3"
+  "7af5cd45c3faf1a3",
+  "2394e0bb2c2e57a4",
+  "2cac3f1756bafe42",
+  "9e1e596fbfe2f8de",
+  "00c5e4692c1bee6a",
+  "affd780b0067820c",
+  "f5392f3b09613650",
+  "4b88ee18af120498",
+  "d61d11389357a471",
+  "0680ea1199b44bd9",
+  "3c36c2a3ce5f0a08",
+  "fb0b3c1d536304c0",
+  "a7a84a87e1ecc974",
+  "6008536257543f11"
  ]
 }
