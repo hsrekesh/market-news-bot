@@ -9,102 +9,29 @@
    "ts": "2026-12-31T02:45:55.241934+00:00",
    "verdict": "mixed",
    "why": "Markets care because global oil prices affect India's import costs and inflation, while foreign interest rates dictate how global money flows into Indian stocks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMi1Sc2RSQUlWZXoxb1FlQUt0dUZ3ekZUb3RpSVhwbWlHdWlXZnRQM0R5cURnOW5STnBxXzZDTjNmeWc2UmNqOVJqUVVOSHdLZ29RaGpIMnY3T1ktUTFrUnlfNngtVmVYYWF1MXdiQVAyenN6S3ZIU19nTWVXVlIwQTNta280MjJqZ0FndnJhZVI4ajN6Q1BWM0xGUnd4ZWdKeG5teXI4clhKTFJzWE4xVWdRMnNPdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (marketscreener.com)",
+   "title": "Higher oil prices and US interest rate signals are expected to put pressure on the Indian rupee.",
+   "ts": "2026-12-31T03:01:28.984542+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a falling rupee increases the cost of imported goods, pushing up inflation and potentially prompting the local central bank to react."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Bloomberg.com)",
+   "title": "Asian stocks fell and oil prices rose after a report concerning Iran.",
+   "ts": "2026-12-31T03:01:28.984542+00:00",
+   "verdict": "negative",
+   "why": "Markets care because any trouble involving Iran can threaten global oil supplies, pushing up energy prices and hurting economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e690216af55dc40f",
-   "impact": 5,
-   "line": "Brent crude oil prices steadied at $90.63 after a strike in Cuba and tanker attacks, balanced by hopes of talks with Iran.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDdmOEd0Wk1yNm1USlFtWkN0UGd3S3RyVXBzcGxkZmMxT28ydkd3R3JDdmRhQkdCQ3VWRERXVHdUeWlDOGFHcXpMbUVFVDVPd05LZmllM1ZwemV1QWpNRjZzWEo4Q2c3M003LTV3dWpXNmVsTDljN1FLeEx0VjZZald5WkV6MG9qNHBKbWNiOWE3bWVzRS1tNENBOFFFRXdVZ3BmNUVrV3BBQ053N0dlSml6eVctaFRiVUxfQWNvYnB0cG51c0JMRzVqWmZFVURa?oc=5",
-   "norm": "oil price today brent steadies at 90 63 after cuba strike as tanker attacks meet hopes of iran talks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price stability at higher levels affects refiners and energy companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "BBN Times"
-   ],
-   "title": "Oil Price Today: Brent Steadies at $90.63 After Cuba Strike as Tanker Attacks Meet Hopes of Iran Talks - BBN Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T12:53:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "2d6ef395ce937286",
-   "impact": 5,
-   "line": "The article lists the meeting dates for the United States Federal Reserve for the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcFF0MkF4dktnX3RCd1dNVks1QU9MWG5feEo5a3VwYm9lRFM3YlhKcmlUOVJLX2JBRDBBaTYtV19BN25Ba21FZWQwN1BXLTdMX1ZVblZBdHhaU1k2cW1NbmVtclEyRkhGYmV5WEprM09FZk1xTU5QeEtFclB5MGRQZFBMTQ?oc=5",
-   "norm": "fomc meeting schedule 2027 all fed decision dates",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Equiti Global"
-   ],
-   "title": "FOMC meeting schedule 2027: All Fed decision dates - Equiti Global",
-   "topic": "US Fed schedule",
-   "ts": "2026-12-28T14:49:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "e30a552ad3ffd756",
-   "impact": 5,
-   "line": "The Indian rupee fell by the highest amount in six months due to slower foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNVlRVDRFT1hXNWVobk44d1Z1TlBMSlBVVzFlaVE3Y00yblNyY25FTmlpSENpN1g1OXpWNTVrTW5KMGpwanlRdnprdkU3MGF1eDRTUmxGSW9QWFZQcWlUNFEzdEpVU25KWnlSOGlOMjJLd0pIV2N3SDMwVXN0U2pKVDlZT2x3SzlKeVdROExzMDVTS05qVGZpMHlhdnlvY3pEUXpQUm1nVU42S0VZaTc5RXBURGUwYkhOQjVj?oc=5",
-   "norm": "rupee fell the most in six months on slower fii inflow",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "BusinessLine",
-    "TradingView"
-   ],
-   "title": "Rupee fell the most in six months on slower FII inflow - BusinessLine",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-28T14:53:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "990ca8d1765b3f6e",
-   "impact": 3,
-   "line": "Crude oil and gold prices dropped in early US trade following a US strike on Cuba.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHVabGExOGZWdHFVbHVuNENGY1FTMDNXYmN3czZGQWFUQ1EyN2ZWZ2UwX09VdEtFVHJ6ZUt6VVNDdDZWTUpyWXFVU3lTOGhTbzI4TVRDZ1FxZ2N2dERlZGt3bzNXajJpdDItbkpfYW1iaS1COVNJa3hCUzZESG5sejU3eC1UUGF4blhzeG1WRVo5M2doSzNFR3NVa3VldXcyck1GNGZscy1QLUdVX1c0bUVuaHZqSi1aY0xDdmZpd1ZGbzRQVWNFVVNTbVFDZmg0M3c0cWlBZENYUTDSAd8BQVVfeXFMTjFHd0NNdDcxQ0VvODRiVU5RMkJwWG5xZVNNakdEbm9CWXFLenM1cEgyM0NoXzhQZl9vZHBqY2gtVko5Z3ZoUXNOUGpYd25OYkJQNGkyWmNmQWZRMml1Z3o1X09wRkhCdkE1YWYwTEFJRm1UaWxHZXluVUpDMmhEWWJFMXJlemJtS1NGcTRPd2diYkVTc213dGtwMGY3T2RmdnZqd1pOUFp6aVRiZmJ5MkFxWjFuMWFXTThtREdMWUlkaE0tY2pBWlVES0F2T3puWmFJMGMtYThYUXAtX2x2VQ?oc=5",
-   "norm": "crude oil gold prices fall in early us trade amid geopolitical tensions following us strike on cuba",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices fell in early trade.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The Tribune"
-   ],
-   "title": "Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba - The Tribune",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-28T15:27:37+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10194,6 +10121,110 @@
    "ts": "2026-12-31T02:17:15+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "1d73f8eac09c9248",
+   "impact": 5,
+   "line": "Higher oil prices and US interest rate signals are expected to put pressure on the Indian rupee.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMi1Sc2RSQUlWZXoxb1FlQUt0dUZ3ekZUb3RpSVhwbWlHdWlXZnRQM0R5cURnOW5STnBxXzZDTjNmeWc2UmNqOVJqUVVOSHdLZ29RaGpIMnY3T1ktUTFrUnlfNngtVmVYYWF1MXdiQVAyenN6S3ZIU19nTWVXVlIwQTNta280MjJqZ0FndnJhZVI4ajN6Q1BWM0xGUnd4ZWdKeG5teXI4clhKTFJzWE4xVWdRMnNPdw?oc=5",
+   "norm": "hawkish fed minutes higher oil prices to weigh on indian rupee",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices increase costs for oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "marketscreener.com"
+   ],
+   "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - marketscreener.com",
+   "topic": "Rupee pressure",
+   "ts": "2026-12-31T02:49:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fa92536dee223a2b",
+   "impact": 5,
+   "line": "Asian stocks fell and oil prices rose after a report concerning Iran.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+   "norm": "asian stocks decline brent rallies on iran report markets wrap",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices rallied on the report.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T02:22:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "5d3e46c2b4fd0f88",
+   "impact": 3,
+   "line": "Gold prices dropped because higher energy costs pushed up bond yields while markets waited for US inflation numbers.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk5qbENiMi1DRDdxQmZibU9iaXJoMk5QaU5oNFBVT01tVTVUVU1icGV2UnpXbDJQVUdIVW1hQXNHbmR6Y0R5am0yR2FjSjlHdmtYNU53aGwtSXNaR3BqNlBNMU5ha0dtR0hWZjZvUFBkUXo3d0lwV1ZFRktrS0lXTmRQZ3R0eFRvLUNRbm9pa2NIRDRmc2pNOTdibF9ZSmRxS1V2SHJrY0tOT1VIVENIRWZPUE0zSVXSAbwBQVVfeXFMT0NfcFNVS2tIelV0WE9tdG5jUTZNWXZZQWxKRkRnMV9SRi1GTGtZS1hvcWxJdVJiYklmWGVGa2Y4X3JCMnBKRURqQVhwV2lMS1oxb2dmZzlYVDZBVGdGWlhRN3RiSVlmWkRyUGNsMHlEak96VWFLbzlpYnhhMUwzMUpxVGVCTmpyN25SZzFpdDQ5Y1NEMkxFQkMtLVcwYnctSU9EeFdyS0FaVWZyMTlOVTVxZmdPVldndUJPcG4?oc=5",
+   "norm": "gold slips as energy prices lift yields before us inflation data",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower global gold prices can pressure precious metal values.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data - Livemint",
+   "topic": "Gold and Energy Prices",
+   "ts": "2026-12-31T02:46:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7f18ce8d4f33571c",
+   "impact": 3,
+   "line": "China has cut medical tariffs, leaving very little room for Indian medical exporters.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3VOTjQ3bGpEbGM5NGlURDJDVWwwVDNPaXhEVG5rQXZhT1dyS3FnXzQyU0Y3cVMtekV2eHo1c3FtT01VMThqendrT0pNY3BONklUeVdYNVQwUWp2a1kzNHdXdkNOaHphUXZ0bHlUU01PQ3NyVUktbjM3NGd3UC1HYjluZFZHWDZnWnJNSTN2OXVabG9WN1BHZw?oc=5",
+   "norm": "china s medical tariff cuts leave little room for indian exporters",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Lower room for Indian medical exporters in China negatively affects healthcare and pharma export sentiment.",
+     "sector": "Pharma"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Medical Buyer"
+   ],
+   "title": "China’s medical tariff cuts leave little room for Indian exporters - Medical Buyer",
+   "topic": "China medical tariffs",
+   "ts": "2026-12-31T02:41:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11252,19 +11283,6 @@
   }
  ],
  "seen": [
-  "91f49e42efd5835b",
-  "af7668da2b817c11",
-  "5cc78d1a6b169428",
-  "b592ff7bb47f05df",
-  "e5b590e8fbde6890",
-  "300e07e651c28cb4",
-  "8632a9bac425c4d1",
-  "5bc9babf80201a3e",
-  "27267c4b9b649ae7",
-  "ce895f8dcbcc615d",
-  "7b1b1aafada62904",
-  "c9c0eb632d03f079",
-  "c296f19ba5c5246b",
   "d236119549e637ba",
   "83751b17bea134c1",
   "7f97ba6df8eaf70e",
@@ -15251,6 +15269,19 @@
   "00d47a3afe8e6747",
   "ed847ff85ee5fa8f",
   "71c33f9639ecf005",
-  "f214ff6d3284a24e"
+  "f214ff6d3284a24e",
+  "8b910f81bff36643",
+  "1feac49b79c47dbd",
+  "6839257e1afaeec1",
+  "c5b867e596786c29",
+  "22a5ec0d1728cbcf",
+  "55cb671636d1a8c7",
+  "ca943753be9b2a7e",
+  "09eaf58c0633d501",
+  "1d73f8eac09c9248",
+  "a43f3491f28dcfbb",
+  "fa92536dee223a2b",
+  "5d3e46c2b4fd0f88",
+  "7f18ce8d4f33571c"
  ]
 }
