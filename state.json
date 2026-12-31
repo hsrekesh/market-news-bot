@@ -139,29 +139,19 @@
    "ts": "2026-12-31T06:46:09.113997+00:00",
    "verdict": "positive",
    "why": "Markets care because international trade taxes can disrupt global metal supplies and change the earnings and stock prices of local metal companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVWlpSEQ3QXNHNDFzUERDdEVHOEdFM0tTQ05ub3JLVHVXNXluLWFFOExBRzIxcWw3MUlqYjNncUY0MHB1RkVkSjFwQ0hvY1BHVy1sSUdiTmtxa2FLZXBoQnUwWDkxYlptOWtxTDFFTzVmeEgwdF90d0E3NlZReEpPOGpMUEgtc1NqZVplc1ZhMFdtalM0UFJFSVhhLU1aSHp2cE54OS1RRkcwaENDUmRSaEx5ZVEtMGhJWDJESlRReDRlSy1MdVVsejBvYTZWQjk0SzdJWWdnRXZTU0I3MURtY2VNRU5PN2FPZ1doOTBTX3F4N0tDTkxKeWlHQWo?oc=5",
+   "sec": "Metals",
+   "src": "UNCONFIRMED - single source (Gujarat Samachar)",
+   "title": "The US has placed a 15% tax on refined copper imports.",
+   "ts": "2026-12-31T07:15:59.574485+00:00",
+   "verdict": "mixed",
+   "why": "Global metal taxes can alter international trade routes and commodity prices, which matters for metal producers and manufacturing costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "60148696d61570c1",
-   "impact": 5,
-   "line": "In 2026, India responded to tariff shocks by signing new trade deals.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE9nd0pMRG5QNWxXQ1RGc3dzWlBmSGdoVDk1VGVVcTdkVVZQa2gzM2Y2YWxSTFVYd1FleTNZNXc0aXpPanotRlJhTmZXTjIwQ19JLXZGTFhFdDBzejctU0h3NXJ6UDFtdHljQmtDMUczclY1M3E4SVVXUmxESWJ6N0Ffc0tTakxFenhqS05NSE12YTI3S2ZuNHhRYjZUejBsZ2paMGIxVDE1R0hwZ1RrZXFUemZrVDdqcVBrajJ2YW92c1BnVzRBQ0Z30gHPAUFVX3lxTE9PYzRWLWE2TjRhSGIyWFZhdGJJa2JKbHVyek9jS3gtZzlaWmZQV2hwYWxIUXo5UHA0a2V2QW1mMTFlWERQU2NBc0o2TXNQWDBZemtoSHdBanJUQ1FqUjlCcUZ2alJJVklwZ1ZhT1FBakJ6cjJOR1ZBN2pzS3lmTU9rU1EzcnQxWkxRY25XRm4ydFFhVjN4QkJEUTJWTmplRkM4NjZTU2RXelozaGNfaGVSNkpyNFBUd1Y1RWFhWGFESzJCN0ZQMTlCUzd0T0lYVQ?oc=5",
-   "norm": "2026 the year india answered tariff shocks with trade deals hindustan times",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Hindustan Times"
-   ],
-   "title": "2026: The year India answered tariff shocks with trade deals | Hindustan Times - Hindustan Times",
-   "topic": "India trade deals",
-   "ts": "2026-12-29T02:59:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10429,6 +10419,33 @@
    "ts": "2026-12-31T07:00:51+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "98ea4c9b3aa9d620",
+   "impact": 5,
+   "line": "The US has placed a 15% tax on refined copper imports.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVWlpSEQ3QXNHNDFzUERDdEVHOEdFM0tTQ05ub3JLVHVXNXluLWFFOExBRzIxcWw3MUlqYjNncUY0MHB1RkVkSjFwQ0hvY1BHVy1sSUdiTmtxa2FLZXBoQnUwWDkxYlptOWtxTDFFTzVmeEgwdF90d0E3NlZReEpPOGpMUEgtc1NqZVplc1ZhMFdtalM0UFJFSVhhLU1aSHp2cE54OS1RRkcwaENDUmRSaEx5ZVEtMGhJWDJESlRReDRlSy1MdVVsejBvYTZWQjk0SzdJWWdnRXZTU0I3MURtY2VNRU5PN2FPZ1doOTBTX3F4N0tDTkxKeWlHQWo?oc=5",
+   "norm": "trump imposes 15 tariff on refined copper imports trigger",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global tariffs on copper can shift metal trade and prices.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Gujarat Samachar",
+    "Pragativadi"
+   ],
+   "title": "Trump Imposes 15% Tariff on Refined Copper Imports, Trigger… - Gujarat Samachar",
+   "topic": "US copper tariffs",
+   "ts": "2026-12-31T06:59:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10436,7 +10453,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T05:45:55.537162+00:00",
- "last_risk_check": "2026-12-31T06:15:53.635970+00:00",
+ "last_risk_check": "2026-12-31T07:15:59.574485+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10467,7 +10484,6 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "98ea4c9b3aa9d620": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -10487,10 +10503,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 46,
-   "ts": "2026-12-17T08:31:11.750074+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-17T09:45:45.588705+00:00"
@@ -11486,20 +11498,13 @@
   {
    "score": 52,
    "ts": "2026-12-31T06:15:53.635970+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-31T07:15:59.574485+00:00"
   }
  ],
  "seen": [
-  "f8b00d2254d97d20",
-  "1c7eea8cb4b40c9f",
-  "a3be950c35f820d3",
-  "aa2ccba7c3e9c1ab",
-  "2f96200407642a1d",
-  "81c81deb86d0f20d",
-  "653e77e323b1c3af",
-  "b32626942ffd8dc2",
-  "d96d148166f319b8",
-  "b123cf5ead2b370b",
-  "24de1a7bb81ae2f9",
   "3c90668557764815",
   "71115efe82ed8d9d",
   "753497faf5f49c74",
@@ -15488,6 +15493,17 @@
   "803158545246d6c0",
   "a2d1fb87e6725773",
   "adcda6a44585b9e5",
-  "0765cdbe8a310c80"
+  "0765cdbe8a310c80",
+  "71758fc3b38fc0ee",
+  "e9c42036ae6f72b0",
+  "2a1999ccf1505150",
+  "a1eb02a14bbb1a97",
+  "4365cd251d01f710",
+  "0e0bfc6c9663c048",
+  "60ddff0d602aef6d",
+  "12d20254528ff83c",
+  "ff13220eaa7ec473",
+  "98ea4c9b3aa9d620",
+  "63a05f2f337b7e8f"
  ]
 }
