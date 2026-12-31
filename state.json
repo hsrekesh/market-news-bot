@@ -144,32 +144,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "0e372fab480fcf0c",
-   "impact": 5,
-   "line": "EPFR Global says India fund inflows could rise in 2027 if crude oil prices drop.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbEtxREpHeEZNSmxnbjJBMlJDZkVJN2hFYzh4V2NSVjNRVnI3TjRvY2ZFZkxtZ28yXzMtQWZzOFI4SEQ0SDJwMGJwS2pQdzhwd0tDZnJEakxrM1NCemNRQllIb09fMURxTnNmRUpyNEpGbGk4NDRIekU4VnRoVXczMGVkOHNfeHRlelJqUzhVemo4VlM4UllRa1ZFOWhWY2U2Z21keWUxX1ZydHI2ZW94MHl1RWVhWTMxTXU3REFhX1lrUHE1US1CaWhoSFNHSGPSAdQBQVVfeXFMTlBZUlcxU29LM1JFY3NOa1dNdlM0NkpJeFZwelUxLV84QzdnM3FwRkV1UGJaclp2T1ozU18xcmpTUmliMG01VzJ3bm5nd1JSdFA5Sl9TRDVZWWFrc25pWVNoSklTazRmQjk2S0RMUGVlMnBmNnI0YXRGTmtYRHBmQVNfQkp6b0dWMXlCaVg1ZHR4RThyREJWa09QeGZObmQxTmc1TUNjTGNQajhVdHJuYVhLXzBGTDBTQTdpNG9ESVlfUjFFSXNodWJwMGljZTFIckNnWGc?oc=5",
-   "norm": "india fund inflows may pick up in 2027 if crude oil prices fall says epfr global",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude prices and better fund flows benefit overall market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "India fund inflows may pick up in 2027 if crude oil prices fall, says EPFR Global - CNBC TV18",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-29T03:27:50+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "global_macro",
    "id": "60148696d61570c1",
    "impact": 5,
@@ -10421,13 +10395,40 @@
    ],
    "sentiment": -2,
    "sources": [
-    "www.thehawk.in"
+    "www.thehawk.in",
+    "Lokmat Times"
    ],
    "title": "Trump imposes 15 per cent tariff on refined copper - www.thehawk.in",
    "topic": "US copper tariff",
    "ts": "2026-12-31T06:33:13+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "adcda6a44585b9e5",
+   "impact": 3,
+   "line": "The Nifty 50 index remained unchanged due to worries about crude oil and selling pressure.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTdpYzRiX0N1bHdUQVlwZml0ajJtb2tUbFFOTWc4R1hMOEpkVHUwWGpVdWk2ODh4LWhlNjdCZzBtamZrVmt1WmxaTVVZZWpaODYzT2VnZGJTc2xkQV9Sa3dhTFlNZnVkWWEyT0hKLTlMSUJISWxOOXRRQzJROGtUa3BaWllTd05WcmRZaEl0QzZBTzNTUXpEd192VVFuRkNqQ1JZanE1ZFdnQmM5Rm9qVmxBNy1CZHhqZnVCWDktZ2VUUEtWaGVJX2pXYmFaVlZtR3c?oc=5",
+   "norm": "nifty 50 stays flat as crude oil concerns and selling pressure weigh on broader markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil concerns weigh on the sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Nifty 50 Stays Flat as Crude Oil Concerns and Selling Pressure Weigh on Broader Markets - Dalal Street Investment Journal",
+   "topic": "Market Flatness",
+   "ts": "2026-12-31T07:00:51+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10466,6 +10467,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "98ea4c9b3aa9d620": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -11487,14 +11489,6 @@
   }
  ],
  "seen": [
-  "612886ba199fb28b",
-  "12867b573e0c6926",
-  "41f856de8e4b7f96",
-  "ddcf250eaeaba408",
-  "738e19ebd8e5352e",
-  "18c9076e64e96989",
-  "bd7ebf28037d4e32",
-  "c49d58f6828388b2",
   "f8b00d2254d97d20",
   "1c7eea8cb4b40c9f",
   "a3be950c35f820d3",
@@ -15486,6 +15480,14 @@
   "971167e70469478a",
   "7769acab5b0c842d",
   "2c239930c8bf2fa4",
-  "3f469665eb0f7ebe"
+  "3f469665eb0f7ebe",
+  "c73a687a94f56bcb",
+  "68514407c33fbefe",
+  "ed71a7776712dda1",
+  "6c3def220b81093c",
+  "803158545246d6c0",
+  "a2d1fb87e6725773",
+  "adcda6a44585b9e5",
+  "0765cdbe8a310c80"
  ]
 }
