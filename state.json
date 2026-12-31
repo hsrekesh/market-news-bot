@@ -1,78 +1,17 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWYlQ5WXA1dmFHSHBuX3RWSk1yazFRRFJUTHUyQ2ctMWwySWRIMmRJV2tqbmVIM3lWM1h1eE1pM0ZRUzdvYW1iSmdPa2R5NU4zRFFoLU5HVzBwZw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (TOKENPOST)",
+   "title": "Global crude oil prices have climbed above $90 a barrel due to supply fears.",
+   "ts": "2026-12-31T15:31:12.569064+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import bills for countries like India, which can stoke inflation and pressure the currency."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "06982cfd40c1af0f",
-   "impact": 5,
-   "line": "Canada and India have agreed on a major trade deal while facing tariff pressure from the United States.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMi1vZUY4cWJyWFFZbGtnZThsekdyZ3c4WTE5SVNwN3lUbk9ITTBpRWZqelVIR3VoMFZsZmxfUXZZX2N6XzU1OE1sY3Rid2UtVjJvb0t3LUNyY0RZOXJOOVg2OHk5c3laWGlRSVY2by1sSEF6MU9TS3BxV2NBZU11QWNmWHB0bDJjUW9NY2Y3VHozbjdKRzFKb281N21HblhpSG9KUmVnbkZGbEE?oc=5",
-   "norm": "canada and india rebuild ties with major trade deal amid us tariff pressure",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "globalpost.com"
-   ],
-   "title": "Canada and India Rebuild Ties With Major Trade Deal Amid US Tariff Pressure - globalpost.com",
-   "topic": "Canada India trade deal",
-   "ts": "2026-12-29T15:40:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d27e462c6bd754e4",
-   "impact": 5,
-   "line": "Brent crude oil is near $90 per barrel while Russian oil trades below $50 due to record discounts.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXkwNk0ybHM1NGE3OFJwNnprSVdodFhNOF9JaEtSVmdmNGRoakN1X0xkb3FPelZ1bFJkdlAwRzRtbG9WVGFvT1NJNWJSRG9RT2ZMTk5XMnRmSVpZVEk2dTRZdW9YaURfZGFMd2xaeUhKY3VuQUo0VW5lSHczOXBEZXpRdENWUWpBY3RlcEZleTlDdkFyQ291UTNGQU1jV0NSYjZ0dVdsNlFaVHdJaTNkLVZRSE0wQdIBuwFBVV95cUxQNTNyaDFjM0RnZHJYOGktNU9oX2hMRzY1Um5HLS14eXlwWnk0bXBRUTJtY0R0SmR3bEFyZW1BTEdSaWU3emllYnRyMTEwLTZKQW1OU2g0SUZSTklxcFBCUFVObVlUWDdUTGlJMjA5MElfRHZBb1BZSUc0UzloX0dkZWxIeDhxanFKZ2ppdkRLOVF6M3BPS2NvRm40d09oOVRlZ2NFSGNxLXk1bmtEMEc5TG53R09tM2xkdmpr?oc=5",
-   "norm": "brent near 90 russian oil below 50 as discounts hit records",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Changes in global crude benchmarks and deep discounts on specific grades impact energy companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records - Crude Oil Prices Today | OilPrice.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T17:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "9ab01b444cbcda2d",
-   "impact": 5,
-   "line": "Stock markets dropped due to higher crude oil prices and high US Treasury yields.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDVGOTZnQ2FBYnVjU1FtN01ySm5JMkZEVXlwbER1eDNXblZwdzcyV3l3NHhtN0J5bC1SWG9FQ2wxMTZTcG9lbUVRV3BLai1lb0V1YjcteDRKT2ZKdFhPTUdrY3VyOHJ2SWhVckdEVFN0a1dUR2dVS2h2b2pWeHFTUWZlMTVVa3NEZHEwQTlmRG5EdmdONUtCcFlQWkhYOWREZ3d1cHU0blcxOVlyYk8wVUZwVk5xN1XSAbwBQVVfeXFMTlhLWkU5WldTX254NHhKQkVkYWlBcW9PX3lHODZVR3RaSFFuQlNTOGU5NXZ1c3hfc0VMVXVNbGo3eXJsV2lBd0JUUVd6TW54eVMzRGRBM1B3bG14NGQ5Qy1FdE9RUWdPNE93ek9nOGpsNkNBN1NhTUxGZGR5NTUtOGF0Z2pDRm1EZUVLXzBZZkZCNjA3LWs2Y3huZm92RzJ1bjVwOGRzSXo4THNTUmNWUGtHWlU2NFV3X21jUXY?oc=5",
-   "norm": "markets decline on rising crude oil prices elevated us treasury yields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil prices impact market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "MillenniumPost"
-   ],
-   "title": "Markets decline on rising crude oil prices, elevated US Treasury yields - MillenniumPost",
-   "topic": "Market crude yield decline",
-   "ts": "2026-12-29T17:18:43+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10300,10 +10239,98 @@
    "ts": "2026-12-31T14:49:53+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c40a1468ea25b76f",
+   "impact": 7,
+   "line": "Global crude oil prices have climbed above $90 a barrel due to supply fears.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWYlQ5WXA1dmFHSHBuX3RWSk1yazFRRFJUTHUyQ2ctMWwySWRIMmRJV2tqbmVIM3lWM1h1eE1pM0ZRUzdvYW1iSmdPa2R5NU4zRFFoLU5HVzBwZw?oc=5",
+   "norm": "brent crude climbs above 90 a barrel as oil prices rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce consumer demand for vehicles and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TOKENPOST"
+   ],
+   "title": "Brent Crude Climbs Above $90 a Barrel as Oil Prices Rise - TOKENPOST",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T15:10:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "ce4785d481600f74",
+   "impact": 4,
+   "line": "India has announced the second phase of tax cuts on certain imports from the UK starting January 1.",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdERFaVNEakZ2V0FGWDJuQm1wdTQ4UGk4Ny11cFh5QlRfOW1NZjhlMWRINE9obXlhMWNXdlNUS0xlMXJlS0JzMHJoaDFHVGwycmN5WDNieXhmYk9OMUZiMUpBX3ZjdW9HUnZxWVpPMUwyeHYwNThBNzdWSzg3a1QwdnF3QWZ6SjdyZmVTSUsxcm1zckVDeGZJMjZOY0hhSXZ1VHZ6VkFwd0JGUHFGdnE0YkFwc3Q3M01zWUdGNERWdW5BVU93MnFTbDBHLW9IanNULThNakVxY3pUVXNCc1RKZ2h4ZWhBb1lXbTJSaUdMcW83Xy1RcnAzOTdyczJMUVZIMmQwU2pPM0LSAY4CQVVfeXFMTUlIX1FrbEJaY1JZTE10aTNrZG80UC14SDBTYWNDSnc4Z2NtMWJPT0FNRFVxZXRweTVGbEJQU1BZeHVyWkp0OU9hYzRsS21MaDNSRnFjOTQ0cTNkekpfOEhaREtiVGtzNDlTOGRYSm03T2JndXhrWGh3SlJ4c05pNy03eXFqLVpYcHlYOVZfZVptZ3ppLWE1ZDY1QWtFa1VoNGxyVUNtZXcwM1dHeExka0FvQXAzVjdCRmZzNVN0ejRJZENkaXIyWDNDejJTLURGMEhWNE9zTnVyRFJ3RURFTnpPS3Z5RXFMOVFoRmVQTV9TQVdBWGhfa1k3WXcydXlEX0xrOE1RbV9kUXdCS21R?oc=5",
+   "norm": "india notifies 2nd phase of uk trade pact concessions from jan 1 cuts tariffs on whisky beer gin",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower tariffs on imported beverages could benefit distribution and consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "ET Manufacturing"
+   ],
+   "title": "India notifies 2nd phase of UK trade pact concessions from Jan 1; cuts tariffs on whisky, beer, gin - ET Manufacturing",
+   "topic": "UK Trade Pact",
+   "ts": "2026-12-31T10:21:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "c793b268f8e9d118",
+   "impact": 3,
+   "line": "India is reducing import taxes on alcoholic drinks from Britain starting January 1.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkN5UktWTkt4Rk5rNEkxem0xMlhIci1aQTIzbU9pcEhsYldaM2xGVllnSFpQekhwUno2YlZPWTd0NXRkMDVqbnJsd2VtSmVLR3JRSWduZHJ6VTVmZkdYR212U3BBRXZnQ19wMGdLZGtEaW5nWUdNWmJBNjlLQ1VCeHh6OGxsSy1Ed2s3X1NpQVh3ekEySlExdHhldnNCNzY1WUZZdXRrZW9hZzhVT0NSQnB30gG3AUFVX3lxTFBwZ05wYjFvbU1JZ0lCTk9LYTBjS3ptOXRUTndVajRYajZMLVpNLU5GbG82MVZLSHZCOVk0SlRMOWZFRDY3alpPZWlLd2w5UVRDcFFGOFlFVFdFak1sRjh4MnJPX0lHUDF3cEhhSDg0QTBUcjhtSml0RWFMdUIyVjZkejNzOGpzSTdsRHc1aWdyakNWYnN6NUhfaWNKaUtkVlVMOFZ5NU1QVGpMWnRGTzVoYW1ndjlkNA?oc=5",
+   "norm": "india will cut tariffs on british alcoholic drinks starting jan 1",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower import taxes on foreign drinks could alter competition for consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1 - Vinetur",
+   "topic": "UK trade tariffs",
+   "ts": "2026-12-31T14:25:53+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T15:15:53.605707+00:00",
@@ -11359,14 +11386,6 @@
   }
  ],
  "seen": [
-  "b351635db3bf6d63",
-  "0b8eb6de4af85ff5",
-  "479b173d56f5b506",
-  "326c52924696d3bf",
-  "acf92862c95179cd",
-  "a56ab844fd6f27a2",
-  "4e408f63f93cafeb",
-  "8ffc813b9cb29c5e",
   "a1f279f0563cf3b4",
   "5b6ad9afb9ffcf21",
   "d61677588919991c",
@@ -15358,6 +15377,14 @@
   "331e04740ba3bc70",
   "50e9ff01157cb41e",
   "7c20cdc79121b840",
-  "bd304e0c0068066d"
+  "bd304e0c0068066d",
+  "37c5411dabddf00e",
+  "74e455cfc80e90de",
+  "0edcc3f2891d0e49",
+  "0b82d5dd85c22653",
+  "442d30d23cd6e63d",
+  "c40a1468ea25b76f",
+  "ce4785d481600f74",
+  "c793b268f8e9d118"
  ]
 }
