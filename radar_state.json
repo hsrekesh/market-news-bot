@@ -38,7 +38,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798685158.078795,
+ "last_results_check": 1798687122.18689,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -51,40 +51,40 @@
  "regime": {
   "mode": "uptrend",
   "since": "2026-12-14",
-  "candidate": null,
-  "count": 0,
+  "candidate": "sideways",
+  "count": 1,
   "history": [],
   "last": {
-   "nifty": 25274.85,
-   "ma50": 24852.74,
-   "ma200": 24023.83,
+   "nifty": 25078.65,
+   "ma50": 24894.37,
+   "ma200": 24026.97,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.49,
-   "vix": 13.1,
-   "vix_5d_chg": -3.82,
-   "breadth": 55
+   "swing5": 0.57,
+   "vix": 13.39,
+   "vix_5d_chg": 0.07,
+   "breadth": 51
   }
  },
  "watchlist": [
   "TATACONSUM.NS",
-  "BEL.NS",
-  "MARUTI.NS",
   "HINDALCO.NS",
-  "ASIANPAINT.NS",
-  "SUNPHARMA.NS",
-  "BRITANNIA.NS",
   "SHRIRAMFIN.NS",
-  "RELIANCE.NS",
-  "EICHERMOT.NS",
-  "INDUSINDBK.NS",
+  "BAJFINANCE.NS",
+  "ASIANPAINT.NS",
+  "TATASTEEL.NS",
   "NTPC.NS",
-  "BAJAJFINSV.NS",
-  "ADANIENT.NS",
-  "TECHM.NS"
+  "SUNPHARMA.NS",
+  "JSWSTEEL.NS",
+  "HDFCBANK.NS",
+  "POWERGRID.NS",
+  "INDUSINDBK.NS",
+  "KOTAKBANK.NS",
+  "MARUTI.NS",
+  "TCS.NS"
  ],
- "last_morning": "2026-12-30",
+ "last_morning": "2026-12-31",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -1232,15 +1232,15 @@
    }
   },
   "SHRIRAMFIN.NS": {
-   "ts": 1797563806.8198175,
+   "ts": 1798687110.1528463,
    "data": {
     "metrics": {
      "pe": {
-      "value": 5.91,
+      "value": 5.98,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 5.91,
+      "value": 5.98,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -1264,16 +1264,26 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.41,
+      "value": 1.47,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      }
     },
     "companyName": "Shriram Finance",
     "industry": "Consumer Financial Services",
-    "percentChange": "-1.92",
+    "percentChange": "-4.43",
     "yearHigh": "1153.65",
     "yearLow": "810.20",
     "news": [
+     {
+      "title": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
+      "link": "/money/personal-finance/looking-to-invest-in-company-fds-check-interest-rates-across-10-companies-with-returns-of-up-to-895-11798210932229.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week",
+      "link": "/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+      "source": "IndianAPI"
+     },
      {
       "title": "Shriram Finance vs Bajaj Finance FD: Interest rate hiked — Check money gains on  <span class='webrupee'>₹</span>1 lakh,  <span class='webrupee'>₹</span>3 lakh and  <span class='webrupee'>₹</span>5 lak",
       "link": "/money/shriram-vs-bajaj-finance-fd-interest-rates-hiked-check-calculate-money-gains-rs-1-lakh-3-lakh-and-5-lakh-fixed-deposits-11797494376181.html",
@@ -1302,16 +1312,6 @@
      {
       "title": "RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details",
       "link": "/market/stock-market-news/rbi-mpc-meeting-50-bps-decision-sparks-market-rally-heres-how-banking-financial-and-home-loan-stocks-reacted-details-11796361821562.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "RBI MPC meeting: 25 bps or 50 bps — Market mixed over rate hike bets; expects these segments and stocks to act positive",
-      "link": "/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "RBI MPC meeting: Market expects up to 50 bps rate hike — experts unveil this investment strategy; 15 stocks to buy",
-      "link": "/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html",
       "source": "IndianAPI"
      }
     ],
@@ -2628,13 +2628,101 @@
     "promoter_pct_latest": 33.83,
     "promoter_pct_change": -0.01
    }
+  },
+  "BAJFINANCE.NS": {
+   "ts": 1798687115.5682209,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 2.64,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 2.64,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 19.17,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 23.58,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 3.51,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 25.75,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 18.23,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 0.5,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     }
+    },
+    "companyName": "Bajaj Finance",
+    "industry": "Consumer Financial Services",
+    "percentChange": "1.33",
+    "yearHigh": "1177.60",
+    "yearLow": "788.40",
+    "news": [
+     {
+      "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
+      "link": "/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Looking to invest in company FDs? Check interest rates across 10 companies, with returns of up to 8.95%",
+      "link": "/money/personal-finance/looking-to-invest-in-company-fds-check-interest-rates-across-10-companies-with-returns-of-up-to-895-11798210932229.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Shriram Finance vs Bajaj Finance FD: Interest rate hiked — Check money gains on  <span class='webrupee'>₹</span>1 lakh,  <span class='webrupee'>₹</span>3 lakh and  <span class='webrupee'>₹</span>5 lak",
+      "link": "/money/shriram-vs-bajaj-finance-fd-interest-rates-hiked-check-calculate-money-gains-rs-1-lakh-3-lakh-and-5-lakh-fixed-deposits-11797494376181.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mirae Asset Nifty NBFC ETF: Get exposure to 21 non-banking financial stocks; check NFO details, past returns and more",
+      "link": "/money/personal-finance/mirae-asset-nifty-nbfc-etf-get-exposure-to-21-non-banking-financial-stocks-check-nfo-details-past-returns-and-more-11797494832053.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+      "link": "/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Fixed Deposit for Senior Citizens Above 60: How Much Extra Interest Do You Get?",
+      "link": "/focus/fixed-deposit-for-senior-citizens-above-60-how-much-extra-interest-do-you-get-11797420140299.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "link": "/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers",
+      "link": "/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 54.67,
+    "promoter_pct_change": -0.03
+   }
   }
  },
  "indianapi_usage": {
   "month": "2026-12",
-  "used": 40,
-  "today": "2026-12-30",
-  "today_used": 3
+  "used": 42,
+  "today": "2026-12-31",
+  "today_used": 2
  },
  "plans": [
   {
@@ -3243,7 +3331,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.8,
-   "nr1": -0.38
+   "nr1": -0.38,
+   "r5": -0.83,
+   "nr5": -1.13
   },
   {
    "sym": "SUNPHARMA.NS",
@@ -3303,7 +3393,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 1.21,
-   "nr1": 0.24
+   "nr1": 0.24,
+   "r5": -2.62,
+   "nr5": -1.52
   },
   {
    "sym": "BHARTIARTL.NS",
@@ -3317,7 +3409,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": 0.0,
-   "nr1": 0.24
+   "nr1": 0.24,
+   "r5": -1.66,
+   "nr5": -1.52
   },
   {
    "sym": "BRITANNIA.NS",
@@ -3623,7 +3717,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -3.52,
+   "nr1": -0.78
   },
   {
    "sym": "BEL.NS",
@@ -3635,7 +3731,9 @@
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 0.3,
+   "nr1": -0.78
   },
   {
    "sym": "MARUTI.NS",
@@ -3647,7 +3745,9 @@
    "sent": null,
    "fund": 50,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -1.24,
+   "nr1": -0.78
   },
   {
    "sym": "HINDALCO.NS",
@@ -3659,7 +3759,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -2.96,
+   "nr1": -0.78
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -3668,6 +3770,68 @@
    "close": 2450.0,
    "overall": 49,
    "tech": 15,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend",
+   "r1": -1.23,
+   "nr1": -0.78
+  },
+  {
+   "sym": "TATACONSUM.NS",
+   "name": "Tata Consumer",
+   "date": "2026-12-30",
+   "close": 1057.199951171875,
+   "overall": 32,
+   "tech": 8,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "HINDALCO.NS",
+   "name": "Hindalco",
+   "date": "2026-12-30",
+   "close": 875.0499877929688,
+   "overall": 32,
+   "tech": 8,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "SHRIRAMFIN.NS",
+   "name": "Shriram Finance",
+   "date": "2026-12-30",
+   "close": 818.0,
+   "overall": 28,
+   "tech": 7,
+   "sent": null,
+   "fund": 60,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BAJFINANCE.NS",
+   "name": "Bajaj Finance",
+   "date": "2026-12-30",
+   "close": 1115.4000244140625,
+   "overall": 92,
+   "tech": 100,
+   "sent": null,
+   "fund": 80,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ASIANPAINT.NS",
+   "name": "Asian Paints",
+   "date": "2026-12-30",
+   "close": 2419.89990234375,
+   "overall": 45,
+   "tech": 8,
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
