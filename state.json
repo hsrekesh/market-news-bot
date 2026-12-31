@@ -149,87 +149,29 @@
    "ts": "2026-12-31T10:15:56.659549+00:00",
    "verdict": "positive",
    "why": "Trade pacts can change costs and profits for businesses operating across borders."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnNjZGZHcWZMQkFwd2pUS3FRdWlzWjR4RUhsYzFkZVhQZ3otTDcxMGR6dnFsRGFEUDdKU283a0dHM1JoQjg2dENxaTZTT1VTaTd0bGQ1RGNxdlZVWXN5N1NOQUJpdTVTMFFuRW5FYzJ5SkNoZ3FLeG5xWENmbm5aRjZVb29odnI1WjRyNnNqNVYtUUpaWnRNbWpyTVVrckF6NHZjcC1aekFLUnhDdWM1WEN5TXJHemh6OEZiYnlodkM0cmNxM3RVUmdjdTZmT2tJU3BqOE1HcVQxdFBtWEl1OWhJTFRrd2dYMDJ1dnBqTktkTU1xZnlKVk5B?oc=5",
+   "sec": "Banks, Energy",
+   "src": "UNCONFIRMED - single source (Upstox)",
+   "title": "Indian stock markets fell 4% in December 2026 due to rate hikes, rising oil prices, and cyberattacks.",
+   "ts": "2026-12-31T10:31:15.545558+00:00",
+   "verdict": "negative",
+   "why": "A sharp drop in stock indices reflects lower investor confidence and tighter financial conditions across the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjIwV3liYXpfcXowYkZ0WjJRWXhUU29qOGF4ZldPdFFnMWkxWV9YNDJtTkE3am02N3E3ZnVVdzFFQWlhSTBleWlhT05LU0F2Y0Q2azY5eTZORjBqNGNtYi1BdjdJbkZUdUNGMHI3WDluaHFpVnpvN2NHU0N6SVB1MVRhUF83dGNuSlBoVlVUdmNiYUNOU01lSw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Tehelka)",
+   "title": "The Indian rupee is facing pressure due to rising oil prices.",
+   "ts": "2026-12-31T10:31:15.545558+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices and a weaker rupee can increase import costs and inflation risks for the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "28fbcf2a11710d0c",
-   "impact": 7,
-   "line": "Global oil prices crossed $91 per barrel due to attacks on ships near Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaDBPSjFiemxRNTl5akNEemJnWXcwZmVBUjZsbm9DWjFtd1BlZWZRVWJoZ05LVVFuQTZOV0RtRFFqT19UYnQzMDhHU3pnRkJWOEltZ01MUHJ5dGlGeThSTkVLeTRSUmxlWmZCbE11cGdDeWZ6TkNNNHpBUmxxZ3NwWk0zb0lfQVdTcERMRjlCN3kweGpqakVtd1podVl5NVdNNVhGSUlwWFRWNWN0UnN1ZHdNNV93UWZkeXcwQlIwM2wtemt6M01HTzY1NWh0YWJtOXEwRWVlRXZGVDFDS1NGdEpkWks?oc=5",
-   "norm": "saliidda brent oo ka gudubtay 91 iyadoo weerarrada maraakiibta hormuz ay sii wadaan walaaca sahayda",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Garowe Online"
-   ],
-   "title": "Saliidda Brent oo ka gudubtay $91 iyadoo weerarrada maraakiibta Hormuz ay sii wadaan walaaca sahayda - Garowe Online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T05:21:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "680abbc838d312c1",
-   "impact": 3,
-   "line": "Financial speculators increased their bullish bets on Brent crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXBMczJGTUpNNmxHZkxTTGFQZHpyQ3J3RUJWVi13amZBZ3lrSnJ1Y1VlMzZmZDFDQ3dheWozUzlfQTZfeVNmeXZaLTVtUGZSRk9uS3BZTFVPVVhpdTBRSDM0QVVDVlY4YkFOaTBaQVVsdnFUNlNIOG90OHRDT0laYTdiTW4ydUk?oc=5",
-   "norm": "speculators hike net long positions in brent",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher speculative interest in Brent crude reflects expectations of stronger oil pricing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Speculators hike net-long positions in Brent - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T07:47:34+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "005466a7722a8e23",
-   "impact": 7,
-   "line": "Global oil prices rose to $90.56 per barrel due to attacks.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tdzZPNTRLT2Vick1KSllLbktkMnI1SndUQWYxSExZNjZqc1diZEg5YmsycEhkWk9oZkRKX0pwaTVXNVRoRHBLN0VwTHpQMGtqUzRoTGppbVpMdVFBdngtQ0lURWFzcDlPY0k3VzRsQlo0RzZPbjZN?oc=5",
-   "norm": "brent crude at 90 56 on attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Oil & Gas Middle East"
-   ],
-   "title": "Brent crude at $90.56 on attacks - Oil & Gas Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T08:01:28+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10406,6 +10348,89 @@
    "ts": "2026-12-31T10:01:59+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "dfb45eb0db19272c",
+   "impact": 7,
+   "line": "Indian stock markets fell 4% in December 2026 due to rate hikes, rising oil prices, and cyberattacks.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnNjZGZHcWZMQkFwd2pUS3FRdWlzWjR4RUhsYzFkZVhQZ3otTDcxMGR6dnFsRGFEUDdKU283a0dHM1JoQjg2dENxaTZTT1VTaTd0bGQ1RGNxdlZVWXN5N1NOQUJpdTVTMFFuRW5FYzJ5SkNoZ3FLeG5xWENmbm5aRjZVb29odnI1WjRyNnNqNVYtUUpaWnRNbWpyTVVrckF6NHZjcC1aekFLUnhDdWM1WEN5TXJHemh6OEZiYnlodkM0cmNxM3RVUmdjdTZmT2tJU3BqOE1HcVQxdFBtWEl1OWhJTFRrd2dYMDJ1dnBqTktkTU1xZnlKVk5B?oc=5",
+   "norm": "no santa rally in 2026 nifty50 sensex fall 4 in december amid rate hike rising oil prices and cyberattacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Impacted by central bank interest rate hikes.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "down",
+     "reason": "Affected by rising oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Upstox"
+   ],
+   "title": "No Santa rally in 2026: NIFTY50, SENSEX fall 4% in December amid rate hike, rising oil prices, and cyberattacks - Upstox",
+   "topic": "December market fall",
+   "ts": "2026-12-31T09:59:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "f93d8a0066453758",
+   "impact": 5,
+   "line": "The Indian rupee is facing pressure due to rising oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjIwV3liYXpfcXowYkZ0WjJRWXhUU29qOGF4ZldPdFFnMWkxWV9YNDJtTkE3am02N3E3ZnVVdzFFQWlhSTBleWlhT05LU0F2Y0Q2azY5eTZORjBqNGNtYi1BdjdJbkZUdUNGMHI3WDluaHFpVnpvN2NHU0N6SVB1MVRhUF83dGNuSlBoVlVUdmNiYUNOU01lSw?oc=5",
+   "norm": "rupee under pressure as oil prices rise what it means for india s economy",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil import costs impact energy companies and the broader import balance.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Tehelka"
+   ],
+   "title": "Rupee under pressure as oil prices rise: What it means for India’s economy - Tehelka",
+   "topic": "Rupee and oil",
+   "ts": "2026-12-31T08:17:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "717dbd72631131e0",
+   "impact": 3,
+   "line": "Uganda will start exporting crude oil on January 22 after production begins.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmR6azE5YkNITDlyS08ycHlzVEJQUG1kdUxUQVYzT2VPSkNnMGdPVUE1RWpWeG1Tcl9yRGV2Y3RYUF82RW9jaC12TXNJTVpPY0doUndQdThEVk9WTW00Y1Ztb1ozSmw0dkgtX0pFY2N4eFFxWlNCOE1Bb05tLU1FYklRYU4tdGxqUEhocF9RZ1ZHb2Z1dHY0dGtpTXIwN01mRk5VQXM1cldrSXhZeUZxcw?oc=5",
+   "norm": "uganda to begin crude oil exports on january 22 as museveni announces start of production",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New global oil supply can influence international crude prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Arise News"
+   ],
+   "title": "Uganda To Begin Crude Oil Exports On January 22 As Museveni Announces Start Of Production - Arise News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T10:27:16+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10413,7 +10438,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T09:01:22.355310+00:00",
- "last_risk_check": "2026-12-31T09:31:14.772078+00:00",
+ "last_risk_check": "2026-12-31T10:31:15.545558+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10435,6 +10460,7 @@
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
+  "5f16488204230525": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
@@ -10458,20 +10484,14 @@
   "bf9cfdb04ba5a58d": 1,
   "cb8dca361f73fb08": 1,
   "d5a74427ca9602e0": 2,
-  "dfb45eb0db19272c": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
-  "f93d8a0066453758": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-17T10:45:47.145097+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-17T11:45:47.418507+00:00"
@@ -11467,26 +11487,13 @@
   {
    "score": 47,
    "ts": "2026-12-31T09:31:14.772078+00:00"
+  },
+  {
+   "score": 45,
+   "ts": "2026-12-31T10:31:15.545558+00:00"
   }
  ],
  "seen": [
-  "9d59209ccfd7f517",
-  "6d475dfa7b6b132e",
-  "3acb7104a631b2c8",
-  "bbab2d7a6218a972",
-  "d22ef3b216d971fa",
-  "dd2dc4a35d18d335",
-  "1d3e28813c2a52e1",
-  "314874a6c0c47aca",
-  "23bd85690dfe1366",
-  "646f1602efa5df66",
-  "1e2d7e452c2592ef",
-  "6b5d1d405b32481b",
-  "958ac55d97cef12e",
-  "e413db63c15f2ca5",
-  "dbe9e02de7be8430",
-  "8f80f03056dc542c",
-  "d99e5dbd84c3a3ff",
   "1b3dd754f42ac87c",
   "90ff4b269649a35c",
   "9c82915936da8113",
@@ -15469,6 +15476,23 @@
   "ddcf83e6cebe1ed3",
   "3a7f8fa85fb3d12e",
   "9301cd5ccb499c21",
-  "f12bc1861e092362"
+  "f12bc1861e092362",
+  "9aebd4f5c49ea07b",
+  "a054fdd907e50936",
+  "189faa1ab36b1e4e",
+  "54704c95d73da217",
+  "3b70416cfe1e601c",
+  "dfa26bf3e066eaeb",
+  "5e3ccfacab04ebc5",
+  "3969f73eaea2eb3a",
+  "8c80712adffe71f2",
+  "72cee0ffbaf06ea6",
+  "d5df625c9177b8b7",
+  "7ae9bb91339d48a1",
+  "dfb45eb0db19272c",
+  "f93d8a0066453758",
+  "717dbd72631131e0",
+  "49ff1b9a8b02dc5c",
+  "d5f1126e5662dd53"
  ]
 }
