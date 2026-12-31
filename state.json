@@ -269,35 +269,19 @@
    "ts": "2026-12-31T23:15:50.816835+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices fuel inflation and higher foreign borrowing costs put pressure on emerging economies like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX296S2U0dGhxd0FZSy11TGdhTlVVS1poUFBBaHdZOTA1bHVSM21vOHMxU2JNd1VHVTM0bWJLRFlUZ3FobHlEZVBvbzE1VWQ2MGRUR0NtMDZoMV9QYTVwUlNoQldzdExpWkxzcTdRQmgxY0Q2clpJbW9jWmVXdTI1UjR1MlpIeGVNVG1qVDE3YTFtTFh0RkZucXBIX2ZRSy1ZcEtWSjJTMFlDSVhiZlE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CME Group)",
+   "title": "Global oil prices jumped by nearly 6 percent due to rising tensions involving Iran.",
+   "ts": "2026-12-31T23:31:18.513345+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sudden jump in oil prices increases costs for energy-importing nations and stokes worries about inflation and higher borrowing costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "d07a99b31ebd6a57",
-   "impact": 5,
-   "line": "Markets are watching if the US Federal Reserve will raise interest rates again.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdHdlU3NtTXpBb2VES04tNWhhM0FUYmE5NE5iOElTSmVlcjV5eG9ya1JNVTBvZnBRY0xsaF9nVmFJMndXRnBFcEdWdlBTcWs4VXRDWHpVSEgtOUVQcFVOa01fQjBvZ2xPdFpzVjk1R2VWT3JBZzd2aE5mUld5ekI0MVFLcjZlQVUwUFNXZExxampGRExydEhDR2RlY3M4N1d4X2Nuc2tKZEpHeEpFMFZhbWNtOA?oc=5",
-   "norm": "are markets preparing in advance for consecutive federal reserve rate hikes u s treasury sell offs quietly awaken",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global rate trends can influence foreign fund flows and borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Moomoo"
-   ],
-   "title": "Are markets preparing in advance for consecutive Federal Reserve rate hikes? U.S. Treasury sell-offs quietly \"awaken\"! - Moomoo",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T00:42:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -9424,7 +9408,8 @@
     "Ottumwa Courier",
     "Corsicana Daily Sun",
     "The Journal Gazette",
-    "Black Hills Pioneer"
+    "Black Hills Pioneer",
+    "Orlando Sentinel"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10711,17 +10696,43 @@
    "ts": "2026-12-31T22:47:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "142253311b3245d3",
+   "impact": 7,
+   "line": "Global oil prices jumped by nearly 6 percent due to rising tensions involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX296S2U0dGhxd0FZSy11TGdhTlVVS1poUFBBaHdZOTA1bHVSM21vOHMxU2JNd1VHVTM0bWJLRFlUZ3FobHlEZVBvbzE1VWQ2MGRUR0NtMDZoMV9QYTVwUlNoQldzdExpWkxzcTdRQmgxY0Q2clpJbW9jWmVXdTI1UjR1MlpIeGVNVG1qVDE3YTFtTFh0RkZucXBIX2ZRSy1ZcEtWSjJTMFlDSVhiZlE?oc=5",
+   "norm": "wti crude oil futures jump nearly 6 on iran tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices boost the value of energy commodities.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "CME Group"
+   ],
+   "title": "WTI Crude Oil futures jump nearly 6% on Iran tensions. - CME Group",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T22:00:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 3
+   "fails": 4
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 12
+   "fails": 13
   }
  },
  "initialized": true,
@@ -11780,13 +11791,6 @@
   }
  ],
  "seen": [
-  "974f125f4c9b9250",
-  "a6d7c12f77aa7953",
-  "7036cda718ad80cb",
-  "948d2c935d88137d",
-  "3aae838f953d8886",
-  "6029773350fabe63",
-  "b29f32197c0157fc",
   "ed25bc2d209b2a5a",
   "d609997c26750232",
   "a1611c99cc882735",
@@ -15779,6 +15783,13 @@
   "a4616ef4023001d6",
   "8c9cb73b9eb363cc",
   "5f129971e5cb2114",
-  "b100540d9d1ebbbd"
+  "b100540d9d1ebbbd",
+  "8ba745c003856f30",
+  "cc35c8db8c8ac960",
+  "83812516115c8ee1",
+  "979839638087d9a4",
+  "142253311b3245d3",
+  "32d0bd5c24c0e550",
+  "b2c95a9410821f1e"
  ]
 }
