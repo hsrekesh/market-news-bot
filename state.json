@@ -259,35 +259,19 @@
    "ts": "2026-12-31T23:01:33.333146+00:00",
    "verdict": "positive",
    "why": "Financial markets closely track the central bank leader's comments to guess the future path of interest costs and economic health."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VNVdFM2hzb3hjd1oyTGhsQUxPb09aWDdUVFhUS2tGN2RXeExCVnpKT2FfZDFlUFZ2R0UyM1hqNmJfN1BMUWRQNUEwajZrZW5Sa2dPNEtMejQ5YWd2MUxNeVdwM2c?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (cwibc.co.id)",
+   "title": "Global oil prices and government borrowing costs rose sharply following reports concerning Iran.",
+   "ts": "2026-12-31T23:15:50.816835+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices fuel inflation and higher foreign borrowing costs put pressure on emerging economies like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "332f1306d9c42b02",
-   "impact": 5,
-   "line": "Reports discuss whether China will support oil demand in 2027 and how oil producers might react.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
-   "norm": "commentary china could rescue oil again in 2027 opec may not want it to",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil demand and supply dynamics affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Reuters"
-   ],
-   "title": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T01:07:41+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -9439,7 +9423,8 @@
     "Clinton Herald",
     "Ottumwa Courier",
     "Corsicana Daily Sun",
-    "The Journal Gazette"
+    "The Journal Gazette",
+    "Black Hills Pioneer"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10536,7 +10521,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Nasdaq"
    ],
    "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com",
    "topic": "Crude oil supply",
@@ -10699,17 +10685,43 @@
    "ts": "2026-12-31T22:50:20+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d02fc21684e4fe1b",
+   "impact": 7,
+   "line": "Global oil prices and government borrowing costs rose sharply following reports concerning Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VNVdFM2hzb3hjd1oyTGhsQUxPb09aWDdUVFhUS2tGN2RXeExCVnpKT2FfZDFlUFZ2R0UyM1hqNmJfN1BMUWRQNUEwajZrZW5Sa2dPNEtMejQ5YWd2MUxNeVdwM2c?oc=5",
+   "norm": "treasury yields hit 5 2 as oil prices rally on iran report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil price rallies directly boost energy sector tracking.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "cwibc.co.id"
+   ],
+   "title": "Treasury Yields Hit 5.2% as Oil Prices Rally on Iran Report - cwibc.co.id",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T22:47:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "HTTP 404",
-   "fails": 1
+   "error": "HTTP 408",
+   "fails": 2
   },
   "RBI Press Releases": {
-   "error": "HTTP 404",
-   "fails": 10
+   "error": "HTTP 408",
+   "fails": 11
   }
  },
  "initialized": true,
@@ -10757,7 +10769,6 @@
   "bbfe339b6ed6a45f": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "d02fc21684e4fe1b": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
@@ -11769,11 +11780,6 @@
   }
  ],
  "seen": [
-  "f9650366f7552685",
-  "0217fa8ab01e9317",
-  "9b83ab41fb7e036f",
-  "457ec752e48761db",
-  "aa130089c4c1b5ac",
   "1b0191e5c477d8df",
   "43bb236ab1111bb6",
   "4285dbdb36a6da92",
@@ -15768,6 +15774,11 @@
   "8ef73a33f4a8ea40",
   "5bf500fa3b42c6ba",
   "9122bac6b765ca5a",
-  "c48f6086e13c204e"
+  "c48f6086e13c204e",
+  "ea2059503221e1e4",
+  "c2f899936540f9e0",
+  "f19c4d7a2422ae2e",
+  "d02fc21684e4fe1b",
+  "5e48e9ef6df59434"
  ]
 }
