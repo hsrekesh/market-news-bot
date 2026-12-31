@@ -329,35 +329,19 @@
    "ts": "2026-12-31T00:45:53.948831+00:00",
    "verdict": "mixed",
    "why": "Markets care about key psychological levels like 25,000 because they reflect overall investor confidence and market direction."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDRVUFVUbEEyQ2pibWF6czBYOGhQaGdST3dYN0Y1ZjItSmpnMmlwd0V2TEpobXFwMFRDSEZmVU9DNEk0SHI0dVkwNDQ0MFVYN3E3UkFSVURxdFpfeTZ1OU5iN29DU0ZVbE56TEFBTU1IeU5SMVk0Zk9FUDRMRVhwbnd4WV9oRWh4ZUdLai1qcW1zZThZb0pGb0xNWWdnWlZxcDM4MVRiWGtDYUpOVzN3?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "Indian stock markets are expected to open lower due to concerns over US inflation and caution from the US central bank.",
+   "ts": "2026-12-31T01:01:31.433854+00:00",
+   "verdict": "negative",
+   "why": "Global inflation and central bank decisions affect how foreign investors allocate money, which can influence stock prices and the value of the rupee in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "178e1df577fe8598",
-   "impact": 7,
-   "line": "Brent oil stayed close to $91 per barrel and is on track for its biggest annual gain since 2021.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2Y5X3Z1LVN2eV9qVGZ6dWVyUnVBMzFfMDJKQTY1Y3FsazQ3TkItemttSUMxVmZNYWlXdjNuRmJHandZM0xEMy1VRUlvUlFsdVhmZVlvdm9Ccy1TejUtczNTa1JYc3ptMUl4Q1JBbGs3c2xybk1RcG54TkJlZ2p6aXlpVUtxUFZJVEpoQlh4MWdBUGs?oc=5",
-   "norm": "brent oil holds near 91 set for biggest gain since 2021",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Daily Voice Of Asia"
-   ],
-   "title": "Brent oil holds near $91, set for biggest gain since 2021 - Daily Voice Of Asia",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-28T11:16:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10497,6 +10481,32 @@
    "ts": "2026-12-31T00:34:54+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f0424ce3fd990a8e",
+   "impact": 5,
+   "line": "Indian stock markets are expected to open lower due to concerns over US inflation and caution from the US central bank.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDRVUFVUbEEyQ2pibWF6czBYOGhQaGdST3dYN0Y1ZjItSmpnMmlwd0V2TEpobXFwMFRDSEZmVU9DNEk0SHI0dVkwNDQ0MFVYN3E3UkFSVURxdFpfeTZ1OU5iN29DU0ZVbE56TEFBTU1IeU5SMVk0Zk9FUDRMRVhwbnd4WV9oRWh4ZUdLai1qcW1zZThZb0pGb0xNWWdnWlZxcDM4MVRiWGtDYUpOVzN3?oc=5",
+   "norm": "sensex nifty seen weaker amid us inflation worries fed caution",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "US economic conditions and Federal Reserve caution can impact tech spending and stock performance.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Sensex, Nifty seen weaker amid US inflation worries, Fed caution - NewsBytes",
+   "topic": "US inflation worries",
+   "ts": "2026-12-31T00:43:01+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10544,7 +10554,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
-  "d0f06aa51e2c133b": 1,
+  "d0f06aa51e2c133b": 2,
   "d1311ea6c1eb0bc0": 2,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
@@ -11557,9 +11567,6 @@
   }
  ],
  "seen": [
-  "1364963c48d7d8e7",
-  "ea3710c86f67f7a7",
-  "77a23e70855336b8",
   "a41b819a175edb9b",
   "cb542e3c82d16a42",
   "222571b30ec1b4f7",
@@ -15556,6 +15563,9 @@
   "dae9aaf97c7a757c",
   "df048dd7e76f939d",
   "51c1aca564afd359",
-  "bf86805969726552"
+  "bf86805969726552",
+  "97c6570202272047",
+  "070e5bef8b32e8d9",
+  "f0424ce3fd990a8e"
  ]
 }
