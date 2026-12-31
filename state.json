@@ -59,92 +59,29 @@
    "ts": "2026-12-31T17:01:32.444238+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase inflation pressures and import bills for countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Guardian)",
+   "title": "Global oil prices rose after reports that Donald Trump is considering fresh military strikes on Iran.",
+   "ts": "2026-12-31T17:45:50.550146+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, and higher crude prices increase import bills and stoke inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXVsVnA5NUhMTndnakhUWW55eXFSc2FEVXNUSTJQWXBLT2FXXzk5LWd6aWRJZ0ZOd3FBT3cyWW9Pbk5zY3Zhc3lWSzZZWklwSEhXa1RndENsMXc2bm1WSWRJeHoyeGpERmN1RGhwaUNucEFLY0pNdkJOTFhrdVV5TDZHcW5ZMEtxQnk5V1FtSDhQN3plVkc4a2toUk9MUmxBY3lNODJhUE1Sdlc0QkFTeWFCUTVSdk4wcjJkVXdB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Global crude oil prices jumped by more than six percent while US natural gas inventories fell.",
+   "ts": "2026-12-31T17:45:50.550146+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import costs for countries like India, which can lead to higher inflation and pressure on the rupee."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d88c904340e3b53d",
-   "impact": 5,
-   "line": "Some Russian oil is selling below fifty dollars a barrel while global Brent oil trades near ninety dollars.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGx5RDhsNE9XRFJadHlPblRERTFrV1pjQ1FkVDBMQTZTalJma3ZHU1lWeW90WEFmZGh3aGxYZ193Z1lyOHNlZ1FGYW9XeDJiVXh3VkE4QWRlVGFTV3JNQUxJMGNBTXI3YlFNaDF3M2w4NFJqTzZ2U3NhVnlZYmxwZ2dZSjJuUU1mbGxIMTNoVUJXdm5rX1ZUTFNOVnA?oc=5",
-   "norm": "some russian crude sells below 50 a barrel while brent trades near 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Varying crude oil prices and heavy discounts affect oil refiners and energy companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "Some Russian crude sells below $50 a barrel while Brent trades near $90 - PrimeXBT",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T18:04:57+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "59c8fd501d072006",
-   "impact": 6,
-   "line": "The US Federal Reserve raised interest rates because inflation remains stubborn.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "norm": "federal reserve raises interest rates citing persistent inflation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Tight global liquidity can increase borrowing costs.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "US economic shifts affect technology spending budgets.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Mahomet Daily"
-   ],
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-29T17:46:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c50b179888ee01ba",
-   "impact": 7,
-   "line": "Crude oil and the Nifty stock index broke a 26-year historical pattern due to a supply shock.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWEZwdFlLdVp3V2VEWmdBeWlNT010Qmw5Z19CRFh2V0RaRTlhYklzTlNLaFp3c0kxU2VxSUtnZTFiTXF4ejduMkxYTjV6elhjbnlyZU5TeU9BbXNUN294NDZiRTdFSkR6cXgtYXVJcm52OGFRdzZCSGpIa2pjMnVoZVlsUHNESW9EYzVmXzIzY0Ztb1dWSUJmbUhiUHpncDBQOGk5eXZ1bHAtYjFfV0FUakR1dGh0TU1QUEVZNzd1WVRlbzdLelpsT0IzTGpKcUZPTjZzNNIB2gFBVV95cUxObGFEOVJ1WDVTMHZ2OGhWYmM5aE01YjNBaTRyeEg2RWthN3Jya1VoeW5NMnZGc21FVmN6Ym93Qk93dDk2OE9CZnRnbXE1dERyQThoWVZZZlZzeGVsN3o0NVAxUXRFTkhISlJaRURjdkt4MmRZTngzRDZnMXl5V016OGtrUDdvdUFVZUozUUpTcXFWWUV0cmVqTDNhUS1QczZLcTZYSnJxbl9kR3lzRy0tZ3lPTlRxMUJ6eDRXbDA0clgxRElrRnR1N1lLRFRIRVFOejFlalFjT2k2Zw?oc=5",
-   "norm": "crude oil and nifty break 26 year pattern as supply shock hits equities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Supply shocks and shipping route tensions negatively impact energy markets.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Crude oil and Nifty break 26-year pattern as supply shock hits equities - Business Standard",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T18:57:02+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10408,6 +10345,84 @@
    "ts": "2026-12-31T17:18:44+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "77020c17756fd255",
+   "impact": 6,
+   "line": "Global oil prices rose after reports that Donald Trump is considering fresh military strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
+   "norm": "oil price jumps after trump said to be weighing up fresh strikes on iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Guardian"
+   ],
+   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T17:04:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7df6f15b31ee4097",
+   "impact": 4,
+   "line": "The US stock market fell on the last day of 2026 as oil prices and bond yields rose.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTczWWIwNUU0QUFSeDBUWWx4WnZtR2R3dTdxcXdiZ2syWFJzZVM5dzN5UTAwZ0pEQVhJN3VNc1V5enJIc2dGeVY2SEQtUFVscUZQeE5nVUIySEluMWh2bVdoRGNKVkFvT0dtSXhSQk82c2pNTFp5bDNGR3Z2VTJUU0JoY3VMTVcxNlU2Nm44WE1PcUpDNHZZSkliWGRZYm9M?oc=5",
+   "norm": "s p 500 slides on final day of 2026 as oil prices and treasury yields jump",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices jumped globally.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "PrimeXBT"
+   ],
+   "title": "S&P 500 slides on final day of 2026 as oil prices and Treasury yields jump - PrimeXBT",
+   "topic": "US markets drop",
+   "ts": "2026-12-31T17:02:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "04a9732221d94a49",
+   "impact": 6,
+   "line": "Global crude oil prices jumped by more than six percent while US natural gas inventories fell.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXVsVnA5NUhMTndnakhUWW55eXFSc2FEVXNUSTJQWXBLT2FXXzk5LWd6aWRJZ0ZOd3FBT3cyWW9Pbk5zY3Zhc3lWSzZZWklwSEhXa1RndENsMXc2bm1WSWRJeHoyeGpERmN1RGhwaUNucEFLY0pNdkJOTFhrdVV5TDZHcW5ZMEtxQnk5V1FtSDhQN3plVkc4a2toUk9MUmxBY3lNODJhUE1Sdlc0QkFTeWFCUTVSdk4wcjJkVXdB?oc=5",
+   "norm": "crude oil surges over 6 us natural gas inventories decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy sector dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Crude Oil Surges Over 6%; US Natural Gas Inventories Decline - Benzinga",
+   "topic": "Crude oil surge",
+   "ts": "2026-12-31T17:30:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11468,17 +11483,6 @@
   }
  ],
  "seen": [
-  "e71f5af47cbea7d6",
-  "704d47e48aa3605c",
-  "d637771e9570bf3a",
-  "ca504fa866713801",
-  "2c49d73a3226b9da",
-  "15c9e89badd357d8",
-  "cb7d9dd51b812731",
-  "9946956ca02c4b63",
-  "9ae669465c1cb35b",
-  "05f465c873309c2c",
-  "e1d563814fdd93e7",
   "5e268c1bf72bda31",
   "31716dad9b021abc",
   "7d5025b252b7f1bd",
@@ -15467,6 +15471,17 @@
   "20d99480d69b1012",
   "97f40293610c4f22",
   "9262ed89ae661f51",
-  "dedeb37fc9c02c3c"
+  "dedeb37fc9c02c3c",
+  "c457a5d6b0fc0544",
+  "45ce107423d8afab",
+  "3e3adc50ab82efd6",
+  "e4daa1ece60e4bef",
+  "49ad3bfb16dce23b",
+  "77020c17756fd255",
+  "efe184d594fe6628",
+  "7df6f15b31ee4097",
+  "c52df02d84cd15c0",
+  "04a9732221d94a49",
+  "598baf53ba7d0344"
  ]
 }
