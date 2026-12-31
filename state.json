@@ -199,81 +199,39 @@
    "ts": "2026-12-31T14:15:50.420345+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in metal prices directly alter input costs for manufacturing and industrial sectors worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2pwUGd4ekljenZDOFBSUm1lUFhGdUhoM3ctRGg0dlpWVmF1aTAxSUZ4Rk9LMWFQV1RsRkgyVVVTWHdBQnBOWm5FN1F5c3hVZGo1bGYzNUtGMGdyUVhxaGpXdVpHMmdkYjZxXzhMQ1c5OUVHeGEwME1udWVUXzRHd1c5Mk8?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "Rising crude oil prices might put pressure on global stock markets.",
+   "ts": "2026-12-31T14:31:12.476981+00:00",
+   "verdict": "negative",
+   "why": "Markets worry that expensive oil will increase business costs and fuel inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RalhzWGtrZ0lyZzE5X0hpRkNFd1ZFLXlnc2lxVTItd05ScnNVVVBjaEZRZ3U3SnltWnAwUkxKeHVva0NVTkRKM05PMnhEdnh6SE1LaTJRZHAwcTAwclhCdG5aT3BEb09TVjBsRThkZnVIczJBeWtCbUptS2g?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (UkrMedia News)",
+   "title": "Global oil prices jumped 5 percent to $88.77 per barrel because of fears about potential military strikes involving Iran.",
+   "ts": "2026-12-31T14:31:12.476981+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its crude oil, so higher global oil prices increase import costs and risk pushing up inflation and fuel prices at home."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQam84cnVDeGxfcjFTM21CTHB6eVROc1U2MEE0VFBkR3JRcWhqaUpFZzlWMW12TEZoMENuVDdCTVNITjlMeWdZVElQWmp1RDhaZk8zMmFKNzUyQ21hR3VjSVBDNHJwMTRRWVZocEF6LXdOSm9ZN2Q0cEpJcXFnSnpXeFhkb0VOREg0SGJ2SER0bVNzY1NEcGRlQWlzZW8tcUxlTGRxZERrYkx4WWFhZWplT1FrUWItSHVfSDVKd1h4ZW5oWFnSAcoBQVVfeXFMT1BDMnYwY1p2OXZzWlNEZWtfeWhpcWpDWGpxc2NoZ2NUd2ZtUVVDY2JCNy1rN2k5TlNzcVZuUi1rY0oxQW96cVVYb0VXUWsyRW94YnJDS0R1bWxRTFVndkhqWXFaSmxqRThIdG9mc0ZxQlZNQkdON1RfZm8yS2RIZWk0M1dSMG1yM0RnRGpJMlBlOHB5YTd4LWRfcFlTQVVkQjNxaFRVU1FBVEVTODUxVjhCWVBLU2dCQjJMLVA5cTZ3Q09UWE0xQnEyQQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "Foreign investors might reduce investments in Indian debt due to high costs and low returns.",
+   "ts": "2026-12-31T14:31:12.476981+00:00",
+   "verdict": "negative",
+   "why": "Markets care because foreign debt inflows help support the Indian rupee and provide liquidity to financial markets. When these inflows slow down, it can create a tighter money supply."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f73b4053ff08ab85",
-   "impact": 3,
-   "line": "Gold prices went up by 0.7 percent to reach $3,618 ahead of a major US central bank meeting.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BU2xtRkh5NS1SN1R4VTNsTEhBRUFZUzJJR3lRVTBOeEczMTlhUzc3dFlGXzZYQ1dDRnlCLTk1MGJVa2hQZzVoT2FHUXY1bVBLTTM1Z0tIVTNPVTRqUHQzUHVWVndvekk3LTBZXzhSR25pVThMbWc?oc=5",
-   "norm": "gold rebounds 0 7 to 3 618 ahead of federal reserve minutes",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Gold Rebounds 0.7% to $3,618 Ahead of Federal Reserve Minutes - BigGo Finance",
-   "topic": "Gold price movement",
-   "ts": "2026-12-29T14:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b8d3427a6a7fca04",
-   "impact": 5,
-   "line": "An expert predicts Brent crude oil prices could rise above 100 dollars in early 2027.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY08xcVIwY2loUzhwTVhqR2g1Q1NWZ2VoYUVSa0I0R0E5bzFoV00zakhBNXZfYWh0RTJidkYyVVVmYldNMUJUMjRfaUp4ZmtDbjFiTjh5NDhPRkZzbTBvc0p4NEJlWnBfbjhOdjNmOFdFZ3l2V1UxaHNtVktCQmVxZV9SNmtOUmlTN2ZGTHhRazRpb045aVJEVUQ3ZUZSRkFVY3RUeGFPM0xnT2VlUk0w?oc=5",
-   "norm": "former george w bush energy adviser brent could top 100 in early 2027 exclusive interview",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices affect oil refining and exploration companies differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Latest news from Azerbaijan"
-   ],
-   "title": "Former George W. Bush energy adviser: Brent could top $100 in early 2027 – EXCLUSIVE INTERVIEW - Latest news from Azerbaijan",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T15:26:32+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0266c42b1b857030",
-   "impact": 5,
-   "line": "Brent crude oil prices increased following new attacks on oil tankers in the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vZXFFN2lLclAwMlhhb0xuSzYtUXNVdVBZaklfOHlKMG5ZTUI2bHJTdTdmb1lIR1hTbVdGTld2VGRyejJhWGljNVFJSmIxZ3F0OGU4d1J4ckwtZEFnUW4wQUtLZXJHYVhSSG9HTjN1MndPQUFuV21VSVJYR2diZw?oc=5",
-   "norm": "brent crude rises amid renewed tanker attacks in strait of hormuz",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude rises amid renewed tanker attacks in Strait of Hormuz - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T15:38:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10489,6 +10447,89 @@
    "ts": "2026-12-31T11:45:20+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "82fa09c59c9b79d8",
+   "impact": 5,
+   "line": "Rising crude oil prices might put pressure on global stock markets.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2pwUGd4ekljenZDOFBSUm1lUFhGdUhoM3ctRGg0dlpWVmF1aTAxSUZ4Rk9LMWFQV1RsRkgyVVVTWHdBQnBOWm5FN1F5c3hVZGo1bGYzNUtGMGdyUVhxaGpXdVpHMmdkYjZxXzhMQ1c5OUVHeGEwME1udWVUXzRHd1c5Mk8?oc=5",
+   "norm": "soaring crude oil prices may weigh on wall street",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil producers benefit from higher prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can hurt vehicle demand and margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Soaring Crude Oil Prices May Weigh On Wall Street - Nasdaq",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T13:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "00c787f7333d277b",
+   "impact": 7,
+   "line": "Global oil prices jumped 5 percent to $88.77 per barrel because of fears about potential military strikes involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RalhzWGtrZ0lyZzE5X0hpRkNFd1ZFLXlnc2lxVTItd05ScnNVVVBjaEZRZ3U3SnltWnAwUkxKeHVva0NVTkRKM05PMnhEdnh6SE1LaTJRZHAwcTAwclhCdG5aT3BEb09TVjBsRThkZnVIczJBeWtCbUptS2g?oc=5",
+   "norm": "brent crude jumps 5 to 88 77 amid iran strike threats as ftse 100 repeats historic record",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "UkrMedia News"
+   ],
+   "title": "Brent crude jumps 5% to $88.77 amid Iran strike threats as FTSE 100 repeats historic record - UkrMedia News",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T12:53:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "18e95708cd9b2050",
+   "impact": 5,
+   "line": "Foreign investors might reduce investments in Indian debt due to high costs and low returns.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQam84cnVDeGxfcjFTM21CTHB6eVROc1U2MEE0VFBkR3JRcWhqaUpFZzlWMW12TEZoMENuVDdCTVNITjlMeWdZVElQWmp1RDhaZk8zMmFKNzUyQ21hR3VjSVBDNHJwMTRRWVZocEF6LXdOSm9ZN2Q0cEpJcXFnSnpXeFhkb0VOREg0SGJ2SER0bVNzY1NEcGRlQWlzZW8tcUxlTGRxZERrYkx4WWFhZWplT1FrUWItSHVfSDVKd1h4ZW5oWFnSAcoBQVVfeXFMT1BDMnYwY1p2OXZzWlNEZWtfeWhpcWpDWGpxc2NoZ2NUd2ZtUVVDY2JCNy1rN2k5TlNzcVZuUi1rY0oxQW96cVVYb0VXUWsyRW94YnJDS0R1bWxRTFVndkhqWXFaSmxqRThIdG9mc0ZxQlZNQkdON1RfZm8yS2RIZWk0M1dSMG1yM0RnRGpJMlBlOHB5YTd4LWRfcFlTQVVkQjNxaFRVU1FBVEVTODUxVjhCWVBLU2dCQjJMLVA5cTZ3Q09UWE0xQnEyQQ?oc=5",
+   "norm": "high hedging costs shrinking yield spreads threaten fpi debt inflows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Slower foreign debt inflows can tighten liquidity and affect funding costs for banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "High hedging costs, shrinking yield spreads threaten FPI debt inflows - The Financial Express",
+   "topic": "Foreign portfolio debt",
+   "ts": "2026-12-31T14:19:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -11548,21 +11589,6 @@
   }
  ],
  "seen": [
-  "1e7fe7139a13fab4",
-  "5507d43fc50c4ca4",
-  "9b8981ec9981cda1",
-  "fd29a311439c151b",
-  "c15c3fd77f872c2f",
-  "2aac6561d6c12ecc",
-  "35eba7ddfe79fbdc",
-  "f55c56c52e3876b7",
-  "bd4edcc799e4efc7",
-  "8d7ead9b8e99ae34",
-  "35e0dfd1a158dee2",
-  "a86bc938462c8e3b",
-  "deb269c737d555de",
-  "3d03b2ba55b0acd8",
-  "78242155fecebacf",
   "aacbc28b7f0c08f9",
   "59a8036bde03c28c",
   "8d3b918c4ed7eff7",
@@ -15547,6 +15573,21 @@
   "af16dd33edd03c84",
   "18b9af575e5db5ff",
   "7d41686748a159c9",
-  "1cada9e8a62c866e"
+  "1cada9e8a62c866e",
+  "56fd7e253a9f856b",
+  "99daa9ea4086774f",
+  "29c107ea2536593d",
+  "05f66a4683f7de31",
+  "7fdda108b938e076",
+  "e89943aea24dfc60",
+  "248a0fd4ab2b20fd",
+  "e9057679e47c8449",
+  "e90d0adfc0d22c7d",
+  "d2a8cfc9865fed53",
+  "53bdf4033feb4254",
+  "771c4a08316825e7",
+  "82fa09c59c9b79d8",
+  "00c787f7333d277b",
+  "18e95708cd9b2050"
  ]
 }
