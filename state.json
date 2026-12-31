@@ -129,35 +129,19 @@
    "ts": "2026-12-31T18:31:20.336078+00:00",
    "verdict": "negative",
    "why": "Changes in US import taxes can alter global metal trade flows and affect metal prices worldwide. Markets care because higher trade barriers can disrupt supply chains for industrial materials."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0hHSEQ3SmMyRVFoMTZZQWdUVTJINWpMWnZQTzRwbjhTX2FPYWdxM202eWlFWEhBMXA2eDcxakxSdUItODlNLTJWZE1XZTdXN0FuLWRPb3JfV3NRVnJWdXFpejdldEloOU4zeThuSXdvdzNpdGhFUVZoN09YcVhuanVob3VGc2xWZlh1WUgwUnpobmI1QS00?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (Ag Bull Trading)",
+   "title": "Crude oil prices surged past 90 dollars as tensions involving Iran escalated.",
+   "ts": "2026-12-31T19:01:28.754347+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import bills, stokes inflation fears, and hurts company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "34ef9e665be254d8",
-   "impact": 5,
-   "line": "Oil prices fell below $90 as the US dollar got stronger.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmlmUkY0V0Y1eU81bHZvbXN5NW1MNmxKRzlHLU9FbmhNeF9mbFdSYzRWajFxMnhGbWpLNENzaWV1N096bzZScWlPUWlfclJrUmhLWks2MGo4YzUza0xjc3QwWDhEd1ZBeENwdDE0NkZQR1hheWZwMkJJYkw0ZU1KSVUtcjJ1M1dMOXlSWVIzV0dkZzBUT29kU1lqUmJFalg1UzNBSVBvUk5nZU1WRkpXMg?oc=5",
-   "norm": "oil prices reverse gains as us dollar strengthens brent under 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Forbes Middle East"
-   ],
-   "title": "Oil Prices Reverse Gains As US Dollar Strengthens, Brent Under $90 - Forbes Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T20:49:58+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10489,6 +10473,42 @@
    "ts": "2026-12-31T17:48:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c42cf0ca6a5b7f32",
+   "impact": 7,
+   "line": "Crude oil prices surged past 90 dollars as tensions involving Iran escalated.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0hHSEQ3SmMyRVFoMTZZQWdUVTJINWpMWnZQTzRwbjhTX2FPYWdxM202eWlFWEhBMXA2eDcxakxSdUItODlNLTJWZE1XZTdXN0FuLWRPb3JfV3NRVnJWdXFpejdldEloOU4zeThuSXdvdzNpdGhFUVZoN09YcVhuanVob3VGc2xWZlh1WUgwUnpobmI1QS00?oc=5",
+   "norm": "brent tops 90 wti surges above 81 intraday as iran tensions escalate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand and increase operational costs.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising transport and input costs squeeze profit margins for consumer goods.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Ag Bull Trading"
+   ],
+   "title": "Brent Tops $90, WTI Surges Above $81 Intraday as Iran Tensions Escalate - Ag Bull Trading",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T18:50:11+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10538,6 +10558,7 @@
   "bbfe339b6ed6a45f": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "d445710ea292fd4c": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
@@ -11549,12 +11570,6 @@
   }
  ],
  "seen": [
-  "e30a552ad3ffd756",
-  "cddcf58887dbcf8c",
-  "0c4b00b1a2b49d9b",
-  "2047daafad520433",
-  "db0e37a21e8cf5d9",
-  "6e7445b086a8a044",
   "7f93bc9a893760d4",
   "8b07fe15e3376176",
   "0ca8a4474bf22871",
@@ -15548,6 +15563,12 @@
   "c7d21c2ac7e9689b",
   "76b40eb4aae68cdd",
   "d39cadd35946f1bc",
-  "d5d22b546f0ac568"
+  "d5d22b546f0ac568",
+  "b0dbdfc38aa4ce8b",
+  "b2fd8dcf0c0d83fc",
+  "e5b69f0c4ed97135",
+  "510b8e60d02c5d71",
+  "7bf2cd0a450c5c94",
+  "c42cf0ca6a5b7f32"
  ]
 }
