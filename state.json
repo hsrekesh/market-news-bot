@@ -10411,11 +10411,40 @@
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Indian markets": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Oil and energy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: RBI and rates": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Rupee and economy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Trade and geopolitics": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: US Fed and global": {
+   "error": "HTTP 503",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T12:01:34.282856+00:00",
- "last_risk_check": "2026-12-31T12:45:58.142882+00:00",
+ "last_risk_check": "2026-12-31T13:46:01.319608+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10465,10 +10494,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-17T15:15:49.356544+00:00"
-  },
   {
    "score": 43,
    "ts": "2026-12-17T16:31:13.798434+00:00"
@@ -11464,18 +11489,13 @@
   {
    "score": 46,
    "ts": "2026-12-31T12:45:58.142882+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-31T13:46:01.319608+00:00"
   }
  ],
  "seen": [
-  "6eeae477b47d4252",
-  "54df1403b9352656",
-  "265b2e505b4803f7",
-  "de835f29ef40279b",
-  "7a8b0cce040b76af",
-  "976a026ee2dab031",
-  "cb0c34536424c462",
-  "b5d3f123670144d2",
-  "f518e091fac6b9db",
   "ccaae64e594fdcdb",
   "adb2cc7e58d31c69",
   "c5bb657141b3ef19",
@@ -15466,6 +15486,15 @@
   "3f8c3d449c65d5be",
   "83fc98b9877c0c4a",
   "f9954bfb7b6a074f",
-  "7941459905ca66ab"
+  "7941459905ca66ab",
+  "6275d87823438315",
+  "70038163d8350980",
+  "6c9c6cbea03c5bdb",
+  "01362e28d38c0d83",
+  "02f22d802698c0dd",
+  "db70317fc29974f5",
+  "0345ea34763c8f57",
+  "c66f271c9d5b07bf",
+  "3a0d0b98694d0776"
  ]
 }
