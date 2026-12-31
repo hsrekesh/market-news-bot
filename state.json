@@ -29,87 +29,29 @@
    "ts": "2026-12-31T16:16:11.317665+00:00",
    "verdict": "mixed",
    "why": "Markets care because any hint of rising interest rates affects the cost of running businesses and the profits of banks."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ2prN05jZGdFSmYtQm80TVVXeXNRVC0ydE9jTzg0alBtemhIYUZpQnFFcXVENElnakkwZVBSRjNvMWdjRmpyeUtoZDNGU1cweUJCUE5DNmxFbVJlZW1hTENYY0tlZVh6b2hkOW01cmRINWpTZWo2bm1HU2NhR0lyckZrQmZRRHM0VEpJUmhUaW8wS2tq?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "US stocks are dropping further because crude oil prices have spiked.",
+   "ts": "2026-12-31T16:31:11.988209+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sudden jump in oil prices can increase costs everywhere, squeezing company profits and stoking inflation [general rise in prices]."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSb3Y3YkEwZjFTU0RtQl9QRTdWbTQzNlFKRFJkSzA5c3otczFYMWJydWlLeFlNSXRiVl9VaDVONUVMekNUX19FNUpXLXkxZ2cyX3p2VnFsSl9KUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TOKENPOST)",
+   "title": "Brent crude oil prices jumped by 5.9 percent in a single day to reach $92 a barrel.",
+   "ts": "2026-12-31T16:31:11.988209+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import bills and inflation risks, putting pressure on corporate profits and stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e79dfc568dcae051",
-   "impact": 3,
-   "line": "The United States Brent Oil Fund reported a loss of $163.8 million in November.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWkhlemlONnpTM0dJMXd1UHIxX2k0LXU3U21CQ0FEV1ZUSlcwX04zZUxzcjRPelNMWHpReWFsdXNGZ2tkSmVGcnhKSnRjUE1DWVp6N0s2V0VtNVYyMVhITzZfX2p1WTd4UUdNdkdoVG9oeV9WNF9mbDlaOWlWN0Q2VkdtbjgyMUN6TXZuYlhzMVRsWHdnSXdvQ0tHS3Z1cUlEZWZleFVtTHhwdXdITXkxQ25HUnBseDNqMDVpLVZzWGptRmFn?oc=5",
-   "norm": "united states brent oil fund reports 163 8 million november loss",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Losses in oil funds reflect downward pressure or high volatility in crude oil values.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "United States Brent Oil Fund Reports $163.8 Million November Loss - TradingView",
-   "topic": "Crude oil funds",
-   "ts": "2026-12-29T17:00:18+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "50a085bd161c9c8f",
-   "impact": 3,
-   "line": "Egypt's crude oil imports jumped by 48 percent in January amidst rising costs.",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhSEI1RGRaU1JHVmpRNDVoUmxWUGpGNWo5OUVwVDhtS0JISDJDUndjb2l4anE0MUVqaWtZcEpDd1FQUmF3XzFkTENR?oc=5",
-   "norm": "egypt s january crude oil imports jump 48 amid rising costs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher import volumes and rising costs reflect changing dynamics in the oil market.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "المنصة | ما رواه الناس"
-   ],
-   "title": "Egypt’s January crude oil imports jump 48% amid rising costs - المنصة | ما رواه الناس",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T15:40:45+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "18a5f327e8b59b98",
-   "impact": 3,
-   "line": "Gold prices dropped as the US dollar strengthened and people focused on Federal Reserve policies.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnhWZnF5RTMxMl9Lc29HcGc1aVpHekhFYjJVZlJHclNxVTVXZTlBazU5YWx2dEQtOEItc25oNU93MEZmNkNsY2w4WUlVZEV3Rjkyb2ZlcjV2c282WmlaeDU1VEg5TlRWaFJHVDlYN3dFSDJMVmR4TjBKMEdFVnRKSWxSRFNpU2c?oc=5",
-   "norm": "gold slips with stronger us dollar and federal reserve policy in focus",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Gold prices slipped globally.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Gold slips with stronger US dollar and Federal Reserve policy in focus - Traders Union",
-   "topic": "Gold price movement",
-   "ts": "2026-12-29T17:07:45+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -4951,7 +4893,8 @@
     "WRAL",
     "The Independent",
     "Washington Times",
-    "Traverse City Record-Eagle"
+    "Traverse City Record-Eagle",
+    "Medafrica Times"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10357,6 +10300,89 @@
    "ts": "2026-12-31T15:43:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "39e2cd0ad4387d7a",
+   "impact": 5,
+   "line": "US stocks are dropping further because crude oil prices have spiked.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ2prN05jZGdFSmYtQm80TVVXeXNRVC0ydE9jTzg0alBtemhIYUZpQnFFcXVENElnakkwZVBSRjNvMWdjRmpyeUtoZDNGU1cweUJCUE5DNmxFbVJlZW1hTENYY0tlZVh6b2hkOW01cmRINWpTZWo2bm1HU2NhR0lyckZrQmZRRHM0VEpJUmhUaW8wS2tq?oc=5",
+   "norm": "u s stocks extending recent pullback as crude oil prices spike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher oil and fuel costs can hurt vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "U.S. Stocks Extending Recent Pullback As Crude Oil Prices Spike - Nasdaq",
+   "topic": "Crude oil spike",
+   "ts": "2026-12-31T15:50:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5d9c89ecbcef8721",
+   "impact": 3,
+   "line": "Crude oil field production hit a record high by the end of the year.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0FPbjhFUlcyZExEVnZoVV9CbUpwb2luS2p5czc2Ymx0aWJ3UlNFcDJVV1Q4Q0pxendyWmh4dC1UQ2VUVlN1aWpieFFBODVxSmNjQ2RqcTFYMDBvTThDOURIeERfdlB0ZE1ScTh3QXNhSl9RXzYzOURRem9FS25fMnE1VGtYcXZRazNjenNZaFZsUTBCR1VJRjZ3c3pnUGV1dm84SlgwWk9KRHBpN1N5RHNyU2E1TkJtSlR6dWtSQlRzVEU?oc=5",
+   "norm": "ending the year on a high week verage of crude oil field production hits record high eia says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Record high production affects global supply dynamics and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "ENDING THE YEAR ON A HIGH – Week verage of Crude Oil Field Production Hits Record High, EIA Says - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T12:59:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4e1fbad49f2cd2d8",
+   "impact": 7,
+   "line": "Brent crude oil prices jumped by 5.9 percent in a single day to reach $92 a barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSb3Y3YkEwZjFTU0RtQl9QRTdWbTQzNlFKRFJkSzA5c3otczFYMWJydWlLeFlNSXRiVl9VaDVONUVMekNUX19FNUpXLXkxZ2cyX3p2VnFsSl9KUQ?oc=5",
+   "norm": "brent crude reaches 92 a barrel after 5 9 daily gain",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TOKENPOST"
+   ],
+   "title": "Brent Crude Reaches $92 a Barrel After 5.9% Daily Gain - TOKENPOST",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T16:00:17+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10376,7 +10402,6 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
-  "39e2cd0ad4387d7a": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10404,6 +10429,7 @@
   "b9d8aa0f1bb4ada4": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
+  "bbfe339b6ed6a45f": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
@@ -11417,21 +11443,6 @@
   }
  ],
  "seen": [
-  "f1e94e04418abe88",
-  "4abd08134407f93e",
-  "c1a539e51d4411c0",
-  "b075ae89228a8ab2",
-  "129009f435c236cc",
-  "aeec828f262bd764",
-  "61fd03ccb47afb6d",
-  "6d9e098ce5202f1c",
-  "6aaa5be223c623a4",
-  "b2d56efd4e1a7712",
-  "47c01fb419f6b7e4",
-  "be5dc72b380876ed",
-  "4665669ce960b958",
-  "052b84303517718a",
-  "fbae2517397d3c2b",
   "f9ed7885de407f61",
   "ca5a3b931b45c473",
   "95ab37588997385f",
@@ -15416,6 +15427,21 @@
   "6d8d76dc37dea8c8",
   "0c62a77fbc5f7728",
   "388d0d0baca128d8",
-  "629dc1a1f2b84af6"
+  "629dc1a1f2b84af6",
+  "5061e043801ff2c4",
+  "90a1db8ee8ccff2b",
+  "b469e155d0d13046",
+  "b097d55e9bd57c04",
+  "b1f581ffc7926b58",
+  "830709342ec01580",
+  "4f2d59e5cd26e929",
+  "96bf3589fde0729a",
+  "94d2cde95dce51dc",
+  "e997b1f7e5cde9ad",
+  "81d942b84aa032e1",
+  "39e2cd0ad4387d7a",
+  "5d9c89ecbcef8721",
+  "dfbb6ebc294b278d",
+  "4e1fbad49f2cd2d8"
  ]
 }
