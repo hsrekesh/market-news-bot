@@ -199,144 +199,19 @@
    "ts": "2026-12-31T07:45:55.897525+00:00",
    "verdict": "mixed",
    "why": "Markets care because changes in raw material taxes directly shift profit margins between different industries, helping suppliers while squeezing manufacturers."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYjNBR0xvU2ExTkdPbVloRmNGRWRGSUxjUFVJQnA3MVNUTDZnSWVxaTZGX0Vpd3ByZ282Uy1lYllFTzBDZ3FySWFpWm9jM3dTbzlWNi1JYnBna0tzYk5mQ1ZyUEh3Y0ppYWhCanhySHljX0pCRXdoNUtvY1EzU3daVm5YTjlyVTlqVEpGWWx2X1pwM0RNWWNvOENHZ2Iwelc5UEFGVmFMQW5KcGNkdjZoWThJTEw5SmhPNGp5MjhrMWR5d01tVXlXVFQ5X2FMUGhvMEs5RTAtQ0hfeGFsenhkdGo0bEdGODdiQlHSAfcBQVVfeXFMT1pnTEYwdUY3RGdsQXg1bk5DZXNVM21lVm5GQ09HMzZGdFE3bE9hbWtOOENaUUU4UkFnU0dLNURnRXotdXBBeWlPWmtrRk1QYUxFeDVDQTQ5VTBsRC1iWmZ2c2thMmdYX1RpUHE2bW1OeU1oWW52Y1k3WGRCcDNIdXRUNFRSNkJPN2hUdjI2cThYdVlRalZJMThnNy04U09KRHZzakNIRFVtWkRTQ29HZWRCdG5FVTl3bDFnS0VJZ1ZBa0d5M3hUcGVyV01TZS1KRzNvWU9tQlgzcU9VYWIxNEJ1UHEyTmNmNzJrSlZZcGtwbWVldUdtUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Outlook Money)",
+   "title": "Crude oil and gold prices opened higher on the MCX on December 31 due to Middle East tensions.",
+   "ts": "2026-12-31T08:01:27.483376+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices can drive up inflation and hurt company profits in energy-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "61e5fcbd69c64259",
-   "impact": 3,
-   "line": "The Indian rupee opened slightly lower at 93.52 against the US dollar.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbnEwbjZvUXMwZUt0N1paZEpRMGYtTHZVX21tYTgyQWVwYXp5V0g5U213R3VHU0RqRXozOXNIU3pDOTFYM0txZFFkdVNzT21XZVVFa3d2azZRNkhDeWdZWXhOQ2t4RFhPVHpCS3dIbnJkSWhqMkh6a2d5LXdoQVNSNndJTDU4Q0dsMHFmRzBhLWR4R1lkSnQ1eVlaSUpPaHVYT3dudVM3bDRpRFVuUDBOdVB2NXRqUjctR3RhRjVNZHVFYzlKZm1nMzVBcWtoTkRmbU5tblBCT095aHBJOUFaXw?oc=5",
-   "norm": "rupee opens 2 paise lower at 93 52 against us dollar crude oil dollar strength weigh",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and a weaker rupee increase import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Rupee opens 2 paise lower at 93.52 against US dollar; crude oil, dollar strength weigh - TradingView",
-   "topic": "Rupee exchange rate",
-   "ts": "2026-12-29T04:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "bf1669765122298b",
-   "impact": 6,
-   "line": "Crude oil prices went up because of attacks near the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzRrY3RtVEtxYU41UGp0b2tQT2U2WjRpUHJOVGNobFBXVzZhZnE0REVoUXByTVBCQ1NNMTZCeW85aVR5c1Bhb25NZy1EZ2FPMlQyS0RyRjZNNk9jeVRnVnFtM2Z0bkhWTUVqajBlVzZUM2V4U183Sm8zYmdLblRXaWpqNW5KQi1XTWZpMVAtaG1TZHpVVEtNU1ZGQXVLWTV4UmJfRlhaTUpwV013SUZTZHFBUFY4WEYzYy1zeg?oc=5",
-   "norm": "oil price forecast crude rebounds as hormuz attacks fuel supply fears",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil Price Forecast: Crude Rebounds as Hormuz Attacks Fuel Supply Fears - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T04:40:27+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a308a279989e5100",
-   "impact": 7,
-   "line": "Crude oil price shocks and geopolitical tensions in 2026 shook India's rupee, bonds, and economy.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2tlYWNHRGduMHZRTFE2Sk51STJTYlJ5R2RRSFdUTkNLdldnWW5TX2dXVFRFYmdXVW5tZmx3cld0Rk51OHhYYXF2RmotQllHNEhZb0UxTG8xcDhRdGNxMHZaeUxDQnJtbHpVRWlNaUFEeDRDZFgtZUprTHFwT2tGMmNFLXBXYlNIYVJlNkI1emtNUQ?oc=5",
-   "norm": "crude oil shocks in 2026 shake india s rupee bonds and economy",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices rose to 91 dollars per barrel due to supply fears.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "Crude oil shocks in 2026 shake India's rupee, bonds, and economy - FlipItMoney",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T05:00:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c53a956cf26334f0",
-   "impact": 3,
-   "line": "Brent crude oil prices received a positive boost according to a market analysis report.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS2gwc0dma1JGM25VbmMyTzdTM1JuRkxhSHd2Q0NlN0pEUnVZNDI2NFRsRkVsUDNnSnBpX0lXRU5XYkw5ZHZyT3dqTUI1MjBwcTVWWUFJTWxkdlFZSGtPWlQ2ZW43dGtjcHloTTRHT2lLRl9TbldTQVg5eFh4ay14T1NTMk9TY0JnMVQ1VDNhODVHUzBLUXp4bndzZTgtN0Z0c09JdW5tT2Z3UlN0cWxBM09fMzJheVVDM3pHbjdtZE1IcjNnNF9sZVhRdElDVWpyaFJHbjdkZ0hsTDVM?oc=5",
-   "norm": "brent crude oil receives a positive boost analysis 29 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "The report notes a positive boost for Brent crude oil.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Brent Crude Oil Receives a Positive Boost – Analysis –29-12-2026 - Economies.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T03:04:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "88d2083d8189f9f2",
-   "impact": 5,
-   "line": "Indian shares are set for a subdued start after attacks in Hormuz lifted crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXVCOTJVS0xFRXhRZzNiV3JhckFreWN6alV5LXI5YXRybVZQYno1MTlNaW4xZ1o5ZjdKY0NhWS1sUUhPdUFpbDduWV84dkYtSHJDdElPa1dXUjE5RjhkVktGZFlKdkMyWlVyNGx3Y2poMFJsVUJOMWxTMmlvTTZEQ2xmRWFSa1RCanpSbXFYTUhrNERDNEIwemV6U0VsRlFONVhfMUNQczRKRDdVOFpxUVk5RU5XUENuYmFWNmlSMDFGR1HSAcgBQVVfeXFMUDFiNnBiaC1GcWRjcnZJOG9ORk5rR1ZqS3VTYk9ONnZnUlp1T2plTTNkY0JBNWJROWlLcnp6Y05UWkxsVmJCWkhDU05TZldyWHA0emtjbXZpeUkzeVlQa2E0RUhfdlRQazRvUUt1NHc4eWNVVHhLYnJoeTdER1l6NWF5Yjh0WmxMdEtoY0hCR1NEU1E5WWx6ODEwTzJGNHgtaGFxWmhOa1BkNG5lYVJLc0lSX3BUcnFqaG9sU2t1aHYxdnprZ0s5M3E?oc=5",
-   "norm": "indian shares likely to see muted start as hormuz attacks lift oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices help oil explorers but hurt downstream oil marketing firms",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Higher fuel prices can discourage vehicle purchases and increase operating costs",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices - Livemint",
-   "topic": "Hormuz Oil Disruption",
-   "ts": "2026-12-29T02:27:38+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10503,6 +10378,124 @@
    "ts": "2026-12-31T07:05:14+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "10e3363da7419aa8",
+   "impact": 3,
+   "line": "The Reserve Bank of India has introduced a structured customer service interface mechanism for cross-border and foreign exchange services.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+   "norm": "cross border and fx services structured customer service interface mechanism with the reserve bank of india rbi",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Better service interfaces could improve foreign exchange handling for financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+   "topic": "RBI customer service",
+   "ts": "2026-12-31T07:45:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5d8eef3bf9726678",
+   "impact": 5,
+   "line": "Crude oil and gold prices opened higher on the MCX on December 31 due to Middle East tensions.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYjNBR0xvU2ExTkdPbVloRmNGRWRGSUxjUFVJQnA3MVNUTDZnSWVxaTZGX0Vpd3ByZ282Uy1lYllFTzBDZ3FySWFpWm9jM3dTbzlWNi1JYnBna0tzYk5mQ1ZyUEh3Y0ppYWhCanhySHljX0pCRXdoNUtvY1EzU3daVm5YTjlyVTlqVEpGWWx2X1pwM0RNWWNvOENHZ2Iwelc5UEFGVmFMQW5KcGNkdjZoWThJTEw5SmhPNGp5MjhrMWR5d01tVXlXVFQ5X2FMUGhvMEs5RTAtQ0hfeGFsenhkdGo0bEdGODdiQlHSAfcBQVVfeXFMT1pnTEYwdUY3RGdsQXg1bk5DZXNVM21lVm5GQ09HMzZGdFE3bE9hbWtOOENaUUU4UkFnU0dLNURnRXotdXBBeWlPWmtrRk1QYUxFeDVDQTQ5VTBsRC1iWmZ2c2thMmdYX1RpUHE2bW1OeU1oWW52Y1k3WGRCcDNIdXRUNFRSNkJPN2hUdjI2cThYdVlRalZJMThnNy04U09KRHZzakNIRFVtWkRTQ29HZWRCdG5FVTl3bDFnS0VJZ1ZBa0d5M3hUcGVyV01TZS1KRzNvWU9tQlgzcU9VYWIxNEJ1UHEyTmNmNzJrSlZZcGtwbWVldUdtUQ?oc=5",
+   "norm": "crude oil prices opened 200 points above on mcx on december 31 amid tensions in the middle east gold above 1500 points",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices opened higher on the exchange.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Outlook Money"
+   ],
+   "title": "Crude Oil Prices Opened 200 Points Above On MCX On December 31, Amid Tensions In The Middle East: Gold Above 1500 Points - Outlook Money",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T04:09:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2c2e6590b4245541",
+   "impact": 3,
+   "line": "US crude oil inventories increased by 1.2% in the week ending December 25.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVGJzeUdXV3ctalQ3VjFEdVBQZWhqbUw1aTIyWGZLQTZsQ0oxb3lCWnUzOGl2bzJxZW5YczF6SUVOVl9xdnZxWV9NNU0wSm5IdjBMV25DUGV3dFZJbGtxT3hYaWoxRS1LY2w3c0RJZ09KQkRUVFJ3Y1dWRkd4N0dvOHVQR09MMWtSSEtmTGN3TE51U3BteHJvLUJR?oc=5",
+   "norm": "us crude oil inventories up 1 2 in week ending dec 25",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in US crude oil inventories influence global oil prices, impacting energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Anadolu Ajansı"
+   ],
+   "title": "US crude oil inventories up 1.2% in week ending Dec. 25 - Anadolu Ajansı",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T07:50:49+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "cdcf29b0da28accd",
+   "impact": 3,
+   "line": "The government announced tariff concessions with New Zealand starting January 1, 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWnVpc0x6VktRcXZsTDFtYWQ1dmZBQTZnclhlSDNYTGlBc3l0OTRUZXlVZzMxN29pSnYtdjQ3bmFKd0x6RGh1QkNiMElYYnF3dzRjc3R0RzFfb1RkZ2czaTJObWRjMVFUVzlINUhYNnFYSW5oSU1nTTd6bHNyNHhNcVBKLXp0SkE2NkZHdC1YQ3N0VEJROFJWaEhHMnRXbVQ5OTB0OXlIUS1VMFVhdWdSQXJxbnNhNWZ1OGNxV01rRVItMzdhTndpRTFMRVN1bDVTcmVOdjhZcFJXRWtJTW1URzBuVFpSMlEwUmh2bGRJaC0?oc=5",
+   "norm": "government notifies second tranche of tariff concessions under india new zealand free trade agreement with effect from 1st january 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "A2Z Taxcorp LLP"
+   ],
+   "title": "Government Notifies Second Tranche of Tariff Concessions under India–New Zealand Free Trade Agreement with effect from 1st January, 2027 - A2Z Taxcorp LLP",
+   "topic": "India New Zealand FTA",
+   "ts": "2026-12-31T07:53:48+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "75c058e87299e79b",
+   "impact": 4,
+   "line": "The government announced the third round of import tax cuts for goods coming from Iceland, Norway, and Switzerland starting January 1, 2027.",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVjBWYVZpdWpwYjFOa280QWkyX0F3NXJzR0VaSVplRTZobVIxeHN1aG1fV2ZkN1JybjNNWVg4T0RSUnRwWHJCOHliVnQwclgxbFVvdzVXbnN4NS1zM3hmbHE3MXJsZVA1WUp2ZlBRamg2V1lUQjUxc3Z5OW9vck5pM2xxSVc1TnFDN1dVVklHM2IzTGVKZUZkTE5lRnFKb3FqOEk5a2VrLTlhbERjaEVPZERrTC04R1hMQXNGSVBPZVZIS2ZBY1RnYmhGdjVRSmZ3TURoQVdETmtZZG83QjZFYkIzNEkxR3NGVzhHdmtvblhWanEweGRJLWN6NS00WE5RcXFTeHFseXYzWlQzQXN4Yw?oc=5",
+   "norm": "government notifies third tranche of tariff concessions for imports from iceland norway and switzerland under india efta tepa with effect from 1st january 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "A2Z Taxcorp LLP"
+   ],
+   "title": "Government Notifies Third Tranche of Tariff Concessions for Imports from Iceland, Norway and Switzerland under India–EFTA TEPA with effect from 1st January, 2027 - A2Z Taxcorp LLP",
+   "topic": "India EFTA TEPA",
+   "ts": "2026-12-31T07:53:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11562,28 +11555,6 @@
   }
  ],
  "seen": [
-  "10a52cc2e6c21173",
-  "c9aa9b7c50bb3ee2",
-  "f324a09844d8f7ab",
-  "e7d99348ebcf2118",
-  "45687b3af2a331b3",
-  "7927e3fc3d1155d1",
-  "eeed1fb57bbcf8e8",
-  "958ab4f338c4ea6f",
-  "783b0f949eb2ebaf",
-  "68a71bb8e1f76b4f",
-  "363e0d6994603afd",
-  "9247fbfa10a60725",
-  "229877a76861795e",
-  "a98858ebf7036cca",
-  "0f99fd52aab3d04a",
-  "8f5331650c5f8701",
-  "f22f31fdad2dae32",
-  "891c88599924f8aa",
-  "a2c9c288163719d7",
-  "bb0e1c871c4e5da2",
-  "22c66916b648667e",
-  "45c73f44d71c84d8",
   "b4976f203b3a2489",
   "1e38a046b1a8b370",
   "efba94909fad1882",
@@ -15561,6 +15532,28 @@
   "761ec5436c4e2c4e",
   "e2481fcb80f6d92c",
   "4306bdf4f29147b5",
-  "1f81935ea1ba100f"
+  "1f81935ea1ba100f",
+  "e301a17aa1c9747b",
+  "d48c1481c18ed9c3",
+  "b4eef390bfce084b",
+  "e9e059207d31f16d",
+  "5b513bf3c663c7d4",
+  "70e085817f748483",
+  "d7caf13cdd69a93f",
+  "778861f89dfe1b85",
+  "41fba0ea1d07da8c",
+  "8faa884cde005195",
+  "253b39175e09f3da",
+  "6b433956efd0ab17",
+  "80bd6487897946e1",
+  "e64879e9bae14a03",
+  "ba4f0e2489434929",
+  "9593206ed490a7de",
+  "10e3363da7419aa8",
+  "5d8eef3bf9726678",
+  "2c2e6590b4245541",
+  "cdcf29b0da28accd",
+  "55e992208a71f99f",
+  "75c058e87299e79b"
  ]
 }
