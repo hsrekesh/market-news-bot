@@ -65,58 +65,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "1952b0e31bc9d3af",
-   "impact": 3,
-   "line": "Global oil prices dropped as Brent crude and diesel profit margins fell to a six-month low.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnRYNTVKQm9mOVF0bXlNajNYZ2NtNTZpYlVCZXhIejZjSGJfWU1LNlFjcTF6R0lvWGVNVEI1SHR2QTQxTHgyeXRQWE9fc2k4a25sWm9EX19XNjVZU2JrV2JlNkswRDhDRFNhWTB0TFIwTE9zTHFnQW1CaG9lbmpVMW9XbG9YZGdaQVlmaVdkNGk2NEc5MlM1Si1qUEtIRzA?oc=5",
-   "norm": "west of suez brent falls lsgo cracks slide to 6 mth low",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude prices and refining profit margins.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent falls, LSGO cracks slide to 6-mth low - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T17:54:53+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fd2bd93e9f51516c",
-   "impact": 5,
-   "line": "Crude oil prices remained steady due to tension in a key shipping route.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEhnYWpjY091NzNJX2FLdVhBWmNSS2xWRGFKN0c2YUJOOGZkUC0tSGVkekZDVWFtRUFGMy1PQzdSSFAtMWpKOXlUQllYOTliN0xSTXVUNkpaVnFtdnJERHVRT0pwWFBES0c1amVPa2tLNmJEUEZzREc5bDg1Qlp0NzJlNWdxUERJRzRNOS1EMW9vdw?oc=5",
-   "norm": "brent steady at 90 amid strait of hormuz tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil companies watch crude prices closely for their import and refining costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Briefs Finance"
-   ],
-   "title": "Brent Steady at $90 Amid Strait of Hormuz Tensions - Briefs Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T18:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "d88c904340e3b53d",
    "impact": 5,
    "line": "Some Russian oil is selling below fifty dollars a barrel while global Brent oil trades near ninety dollars.",
@@ -10037,7 +9985,10 @@
     "News-Press NOW",
     "KTVN",
     "TelegraphHerald.com",
-    "NewsBreak: Local News & Alerts"
+    "NewsBreak: Local News & Alerts",
+    "Anchorage Daily News",
+    "The Tribune-Democrat",
+    "Idaho Press"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10405,6 +10356,58 @@
    "ts": "2026-12-31T17:07:48+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "97f40293610c4f22",
+   "impact": 3,
+   "line": "Sugar prices went up because crude oil prices surged.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0JwNkwtcXdQalgxSGY1SVNQQ1JydXVJS3pJWGJ5RVJQdzNCNHhaQnBKZ3I3UGdzT0stNE5uUDhaTXdBNHVXZjVHVlFIVjItcGhNdlVWQjRadmY1VDVxdUQtN3ZOZXUxeFgzT0FzNWxpN0lvemREWklZZWV6dHNvdUxZUjNicFJLemxFNQ?oc=5",
+   "norm": "sugar prices rebound as crude oil surges",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil surged.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Sugar Prices Rebound as Crude Oil Surges - Barchart.com",
+   "topic": "Sugar and Crude Prices",
+   "ts": "2026-12-31T17:16:28+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "dedeb37fc9c02c3c",
+   "impact": 3,
+   "line": "Federal Reserve meeting minutes may cause wild price swings in silver futures.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXc0RmtpV2dWR1kxSkE3VUNOVFdhVW5NLVhfWHFiQUFMbzB3Zk5QZHFLazZuczVJNTc3MFQ4bWtsNGtXWFpRRGRacHRfTXFZUGY4UkNJTVlRTDRPN1V1M1hXaFRuMmtmeER0Q2xoOF9rZUp5cVhnTllsZWxwVUVwRkdwSlNFRkFZZHk4?oc=5",
+   "norm": "federal reserve meeting minutes may deepen volatility channel for silver futures",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global price swings in silver affect metal trading and related commodities.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Federal Reserve meeting minutes may deepen volatility channel for silver futures - Traders Union",
+   "topic": "Federal Reserve minutes",
+   "ts": "2026-12-31T17:18:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10412,7 +10415,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T15:15:53.605707+00:00",
- "last_risk_check": "2026-12-31T16:16:11.317665+00:00",
+ "last_risk_check": "2026-12-31T17:31:26.200111+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10463,10 +10466,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-18T00:31:03.916112+00:00"
-  },
   {
    "score": 45,
    "ts": "2026-12-18T01:45:46.825953+00:00"
@@ -11462,21 +11461,13 @@
   {
    "score": 50,
    "ts": "2026-12-31T16:16:11.317665+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2026-12-31T17:31:26.200111+00:00"
   }
  ],
  "seen": [
-  "5964f78a3059ca1d",
-  "8d43c05d11b1e183",
-  "30debf51379255f9",
-  "3cd9e897c809e9e7",
-  "4e0abc88ce04d0c7",
-  "baf3d7b3b15502ba",
-  "9413c2d0fbd24e1f",
-  "87372db25407e406",
-  "66b015462773012f",
-  "c60d8f8f591f88a7",
-  "0f55354fd0e9dccb",
-  "22d857bc8c851c48",
   "e71f5af47cbea7d6",
   "704d47e48aa3605c",
   "d637771e9570bf3a",
@@ -15464,6 +15455,18 @@
   "121a8800003366d2",
   "81fa7193fb921562",
   "7d161a623662add9",
-  "4b1f2001a6109ddc"
+  "4b1f2001a6109ddc",
+  "ddd526ea1e2d0eb6",
+  "a8e5cdbf9684c649",
+  "c848ad0b12508329",
+  "1388b691fd4876d1",
+  "4956fcdf58db2edf",
+  "21682853e1ccc911",
+  "5277500e4016d065",
+  "41c3b38496e85a54",
+  "20d99480d69b1012",
+  "97f40293610c4f22",
+  "9262ed89ae661f51",
+  "dedeb37fc9c02c3c"
  ]
 }
