@@ -79,62 +79,29 @@
    "ts": "2026-12-31T17:45:50.550146+00:00",
    "verdict": "negative",
    "why": "Higher crude oil prices increase import costs for countries like India, which can lead to higher inflation and pressure on the rupee."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE1TY29rckJhSml3SWJVZ3pBZy1mZ1RkNjZrXzl3WS10MTE4V2xyeWNiVjc2U2g3clBJR19ieXN5ZjJ4Rm1XYzQzNG4zY2E4MVVSSzNnQ2Jpc28zQ2tCUXhOSDc5YWJfaElKVjBRRmM3QkJwZmZsNEFaLW1BcHRrb0VDTFF3eGw5b01OcXZIS0pwMUhHTWJ1T2pJbGE1RXQ3RnQzRHNPbWhTQWFDaGdrVw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Oil prices face potential increases toward higher targets due to Iran strike risks.",
+   "ts": "2026-12-31T18:16:06.002245+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher crude oil prices increase import costs and stoke inflation fears globally and in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1BrLTQwX3NyNHpZTld5anU4NDg1VVJLZHBzUnlfQ3k3MDZvMlZxcXlENDI0U2t6TjlkNkJPRUFFYXBpbENGWENSOFI5c0trOVRfU3laNkhqRTJVS3N2a2E0X0pLbG11eE9aQTJHZHk2LXZOQXdId05HZUoyVld6UXE2SXdTanp4Tkdn?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Potential US strikes and Middle East conflict are increasing supply risks for crude oil.",
+   "ts": "2026-12-31T18:16:06.002245+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices push up inflation and hurt the country's import bill. This puts pressure on the economy and lowers market confidence."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "492064ce5a0f5329",
-   "impact": 4,
-   "line": "A new trade deal is expected to increase Himadri Speciality's US exports by 15 to 20 percent.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORndiWXhlUGNwTkR1b3J1SngwVW4yd01GM2xLV0E1ZGNvQnZ5dk5HZEFHRnBKQ1JMM1oyam1pUnFFbHVNLUt0NGVsbmdSdVd2R0J1WnFicEk1NzRjRHZmYUZZMHVaTWRVWmxFTXNfSkZ5SVlMRUx5SWVxdlhYcGNGS3dWeFZZVnppbms4R0hsakRpSkwxTWw5ZW1yR0NBcE0tUFRCcE8xNmZ1SUdiNEhPZ1FuaHRNZjd5N2JEd0dZVHlHajV0eGg5SUJ1TVh1ZUx1dkw1THM2ekJRMF9JeUVIV0VmSVN3OE0?oc=5",
-   "norm": "trade deal to lift himadri speciality s us export volumes by 15 20 on tariff certainty says cmd",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Himadri Speciality's export volume growth benefits the broader manufacturing and industrial space.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Trade deal to lift Himadri Speciality’s US export volumes by 15-20% on tariff certainty, says CMD - TradingView",
-   "topic": "Himadri Speciality exports",
-   "ts": "2026-12-29T19:43:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f5285820eb5e55aa",
-   "impact": 5,
-   "line": "Global crude oil prices fell due to a stronger US dollar and plenty of supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkNrSDFlUm1sTEEteFZSQXNlWXZmX0RMUXF5eHh2czhWMkhYd0R1QkhYV3AwcWszRHBqcC12NkFYcWY4WHFrRHZPQ3Y2Q1VjSElJZFdaVXprVUtuX0M1WkNkWjBTaU5XcS1QN2NJWjZXeUcyRHNpOHpHb2lMY18xRWljdk80dEFHZEQ0SDFDcVFEajlxMDUyQmVvQ29sa3JmY3lFYlNBVTNXZw?oc=5",
-   "norm": "crude oil prices decline on dollar strength and ample supplies",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices typically weigh on energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Barchart.com",
-    "Nasdaq"
-   ],
-   "title": "Crude Oil Prices Decline on Dollar Strength and Ample Supplies - Barchart.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T20:15:25+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9925,7 +9892,9 @@
     "NewsBreak: Local News & Alerts",
     "Anchorage Daily News",
     "The Tribune-Democrat",
-    "Idaho Press"
+    "Idaho Press",
+    "Arkansas Business",
+    "Greensburg Daily News"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10421,6 +10390,63 @@
    "title": "Crude Oil Surges Over 6%; US Natural Gas Inventories Decline - Benzinga",
    "topic": "Crude oil surge",
    "ts": "2026-12-31T17:30:34+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "178c7b45e459f528",
+   "impact": 6,
+   "line": "Oil prices face potential increases toward higher targets due to Iran strike risks.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVE1TY29rckJhSml3SWJVZ3pBZy1mZ1RkNjZrXzl3WS10MTE4V2xyeWNiVjc2U2g3clBJR19ieXN5ZjJ4Rm1XYzQzNG4zY2E4MVVSSzNnQ2Jpc28zQ2tCUXhOSDc5YWJfaElKVjBRRmM3QkJwZmZsNEFaLW1BcHRrb0VDTFF3eGw5b01OcXZIS0pwMUhHTWJ1T2pJbGE1RXQ3RnQzRHNPbWhTQWFDaGdrVw?oc=5",
+   "norm": "oil price forecast wti 81 12 85 and brent 89 46 92 upside targets on iran strike risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($81.12) $85 and Brent ($89.46) $92 Upside Targets on Iran Strike Risk - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T17:48:57+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1d86f46f5e9895dd",
+   "impact": 6,
+   "line": "Potential US strikes and Middle East conflict are increasing supply risks for crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1BrLTQwX3NyNHpZTld5anU4NDg1VVJLZHBzUnlfQ3k3MDZvMlZxcXlENDI0U2t6TjlkNkJPRUFFYXBpbENGWENSOFI5c0trOVRfU3laNkhqRTJVS3N2a2E0X0pLbG11eE9aQTJHZHk2LXZOQXdId05HZUoyVld6UXE2SXdTanp4Tkdn?oc=5",
+   "norm": "potential us strikes and middle east conflict deepen supply risk for brent crude oil futures",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil exploration and refining companies may see higher valuation due to rising oil prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can hurt vehicle demand and company margins.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Potential US strikes and Middle East conflict deepen supply risk for Brent crude oil futures - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T18:07:44+00:00",
    "unconfirmed": false,
    "verdict": "negative"
   }
@@ -11484,17 +11510,6 @@
   }
  ],
  "seen": [
-  "ca913cc1ea100f02",
-  "7cb258365cefe5e2",
-  "7a8f3f813ca95ff8",
-  "f70f75396aa1ee59",
-  "da85346ebcce530c",
-  "5c4c55f56ba80fda",
-  "1d95852d7f6aa482",
-  "d87d7aa000801e0a",
-  "4acab1015c11c119",
-  "4144c5d77e2451df",
-  "5b290398528d47cf",
   "6dce95d5590cacc0",
   "111a69bc246e7b80",
   "3e5895a62c770920",
@@ -15483,6 +15498,17 @@
   "bd2bd3050322d567",
   "5fac3bf639bcaebb",
   "5044597c190419bd",
-  "44e9befbff24dca6"
+  "44e9befbff24dca6",
+  "b3da5ce704c99704",
+  "3d05573d5555067f",
+  "a22670df87746f88",
+  "5becbe1e0580a604",
+  "d4bb832443719627",
+  "599173b5b51542a4",
+  "178c7b45e459f528",
+  "1d86f46f5e9895dd",
+  "bbd06cc1179cd5c5",
+  "402f0e0323b6c58d",
+  "6dac46d1527a9a9b"
  ]
 }
