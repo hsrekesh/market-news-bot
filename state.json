@@ -19,81 +19,29 @@
    "ts": "2026-12-31T09:15:53.630330+00:00",
    "verdict": "negative",
    "why": "Markets care because conflict involving Iran threatens global oil supplies, driving up energy costs for net-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUV0SGVUSENJSS1JWlhIaXo0TlNGNENBUVNPcGdVaTRNdncxQnN2Ulo2REVXd01wLUV0VEJQSnhRaVRNWWE4ZWxPX1J5bi1CSnltQWJWR19XUlJWcE1mRm44UzBvbjg5WWtnZFBhZW9DQVhSNmJwZ1hwT1h0NEw0U05kZURyZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "U.S. government borrowing costs rose as global oil prices went up.",
+   "ts": "2026-12-31T09:31:14.772078+00:00",
+   "verdict": "negative",
+   "why": "Higher global bond yields and oil prices usually lead to capital moving out of developing countries like India, putting pressure on local stock markets and the currency."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFZ3RWthNUx4VnZ3M3dfeGdxanZHRUZpZExRUnVBdTZLSkdNc1lmYk5LUjBHYll1VllNeFIyOFRwNF85UkJsWWJWbHV0OFF4RkVSUU1kalY1MlFCY01yZ3VxRFZvZmxCVTRTUEIybHdLV3BQeG0xNkQwbUlMTzVxNzJiRXVwZ3hXVW95b1RxMUdHU2d6aGo4RGRJeTVlQlVNdXlFMWVuVQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "Crude oil prices jumped and U.S. Treasury yields rose after reports that the White House was considering strikes on Iran.",
+   "ts": "2026-12-31T09:31:14.772078+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a conflict involving Iran threatens global oil supplies, which can push up energy prices worldwide and cause inflation to rise."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a7f73023192bbaf6",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty opened nearly flat as crude oil crossed $91 while foreign investor buying provided support.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYVhLRnp4MTNGenlHbldnRUtBLS1fX1JqYVl0Q0hLQ2h0emZHWXFsUHJWM3cyRXA2LW1pRnoxQ3NWNDlmMGhiLUxZUldxS0pQNHpOeGR6SW5ZX3lWWW9FLWZ4Qm9INGdkM3dIMlk1aGZhSGF4RGR4WnBmc2VySXRhSXpDUEVkVC1ReGwwa0JrSkZBX3NmbnFKVGJ0ZTl2MUdWcng4d2xQYU9YSGRlU19EX1Y4WHdvb0dCdHpacVhfRmgtSFQwWFo1QjBvc1lleHp3anfSAdYBQVVfeXFMTnRoTktNSV9aUEp5cm5hRjdXSEdhRlVIWFhLWEFKbWVkMjQ0Y192V1lCbmFXNDJtcGw0aDdCTVRFc3NvcEwtTXE5UndqejJRWHFlUE9VUkllanRpSlVUS0FfbVFHSXZHdVZkWDlOT2hGMUdNTG5WMm9wWXJYenZreXVwaU0xOHpHcTNoME9EbzlELTFhWTVGcVY2Mmx2LUZ4V3lKMy0xWVd4ZHVPTmFuV2JhemgzNm5qX09yS2xaSDNFSGM5ZkNDT0NHckhXcVZOSkhWMDJXdw?oc=5",
-   "norm": "stock market today sensex nifty open nearly flat as crude crosses 91 fii buying offers support",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil crossing $91 directly impacts energy companies and overall import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "News24Online"
-   ],
-   "title": "Stock market today: Sensex, Nifty open nearly flat as crude crosses $91, FII buying offers support - News24Online",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-29T04:25:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "dd737b23226f39a0",
-   "impact": 4,
-   "line": "The Minister of State for Finance stated that foreign money moving out of India does not mean the market is weak.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLU1RY0Jha2M3RGtfQVp2UVN6eGFNTTZEOGFfTjdubmt5anE5MjRQZkZKck13N1BtS240X0ZQRFBPRkxWUDhWWWpwdWVvcUkwcS00cWxyN1dLbnBlU1ItcGowcDJJRUh2X1VwQXI4TjQxQnJiU2k4U1VGTFp1WngyV1NqLWZuYmNxQ2tZR1FxWlBDeENCZHpoYQ?oc=5",
-   "norm": "mos finance fpi outflows aren t a sign of weakness in india s market",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "MoS Finance: FPI outflows aren't a sign of weakness in India's market - FlipItMoney",
-   "topic": "Foreign portfolio investments",
-   "ts": "2026-12-29T05:10:35+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "0296fbba22c51cd7",
-   "impact": 5,
-   "line": "Tamil Nadu has declared all its 38 districts as drought-affected and approved Rs 6,000 crore for relief work.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUF3THNDSTlXUm42SmV4Mm9URDh2Uy1rN0tQeWRvdXZWWTl5ZTdMQVRkY0hfVGpOMW9wakdYbFk2MFRfZ19NQU9kZDBMZDZMUGlpeXdfLUhuYW1EVXFPcUQ2T080Z093YkRIMFZsNzIwd0p2enU3WEc4WXZlLVkzNUNiSlF1aGwtRlZHU25BUDk2cHVPbzlUb1JaQ0MzVjhRZnB2OURCeEpTa0psUDk4OHRneTA?oc=5",
-   "norm": "tamil nadu declares all 38 districts drought affected sanctions rs 6 000 crore for relief",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower rural incomes in Tamil Nadu can reduce spending on everyday consumer goods.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Goa Chronicle"
-   ],
-   "title": "Tamil Nadu declares all 38 districts drought-affected, sanctions Rs 6,000 crore for relief - Goa Chronicle",
-   "topic": "Tamil Nadu drought",
-   "ts": "2026-12-29T06:13:47+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10291,6 +10239,78 @@
    "ts": "2026-12-31T09:05:08+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b0833de1970e03fa",
+   "impact": 3,
+   "line": "The Bombay Stock Exchange issued a notice regarding the payment of market regulator fees and taxes.",
+   "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261231-13/20261231-13.pdf",
+   "norm": "payment of sebi turnover fees across segments including applicable gst",
+   "official": true,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "BSE Notices"
+   ],
+   "title": "Payment of SEBI Turnover Fees across segments including applicable GST",
+   "topic": "SEBI turnover fees",
+   "ts": "2026-12-31T09:30:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "02d5a7a13e694c68",
+   "impact": 5,
+   "line": "U.S. government borrowing costs rose as global oil prices went up.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUV0SGVUSENJSS1JWlhIaXo0TlNGNENBUVNPcGdVaTRNdncxQnN2Ulo2REVXd01wLUV0VEJQSnhRaVRNWWE4ZWxPX1J5bi1CSnltQWJWR19XUlJWcE1mRm44UzBvbjg5WWtnZFBhZW9DQVhSNmJwZ1hwT1h0NEw0U05kZURyZw?oc=5",
+   "norm": "u s treasury yields surge as oil prices rise",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Rising oil prices directly affect the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "U.S. Treasury yields surge as oil prices rise - Traders Union",
+   "topic": "US Yields and Oil",
+   "ts": "2026-12-31T09:12:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "3cd256f7a3c9e6f9",
+   "impact": 6,
+   "line": "Crude oil prices jumped and U.S. Treasury yields rose after reports that the White House was considering strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFZ3RWthNUx4VnZ3M3dfeGdxanZHRUZpZExRUnVBdTZLSkdNc1lmYk5LUjBHYll1VllNeFIyOFRwNF85UkJsWWJWbHV0OFF4RkVSUU1kalY1MlFCY01yZ3VxRFZvZmxCVTRTUEIybHdLV3BQeG0xNkQwbUlMTzVxNzJiRXVwZ3hXVW95b1RxMUdHU2d6aGo4RGRJeTVlQlVNdXlFMWVuVQ?oc=5",
+   "norm": "u s treasury yields rose as oil jumped after a report said the white house was weighing strikes on iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy and oil-producing companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "U.S. Treasury yields rose as oil jumped after a report said the White House was weighing strikes on Iran. - Pluang",
+   "topic": "Middle East tensions",
+   "ts": "2026-12-31T09:27:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10298,7 +10318,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T09:01:22.355310+00:00",
- "last_risk_check": "2026-12-31T08:31:13.257473+00:00",
+ "last_risk_check": "2026-12-31T09:31:14.772078+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10322,6 +10342,7 @@
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
+  "702301df84bf2f8f": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
@@ -10329,6 +10350,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "908f0d067a456fd1": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -10348,10 +10370,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-17T10:45:47.145097+00:00"
-  },
   {
    "score": 44,
    "ts": "2026-12-17T10:45:47.145097+00:00"
@@ -11347,31 +11365,13 @@
   {
    "score": 50,
    "ts": "2026-12-31T08:31:13.257473+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-31T09:31:14.772078+00:00"
   }
  ],
  "seen": [
-  "bb419607a9cfaf22",
-  "d42b4bceb233cb5b",
-  "809c483c878647e8",
-  "32f906392352d4a2",
-  "c897d72a2de8b14b",
-  "147532f058110be3",
-  "d70f806dbc155214",
-  "452758cfc1c3fbbb",
-  "2b8ade6da9b25c3a",
-  "affb852e2052b0b9",
-  "b56f32ac35b37b1f",
-  "ba058ae21010da65",
-  "299ef9afbc7fb5a4",
-  "2998b02599e32784",
-  "6414df65fabde715",
-  "5c84a5629e4c5de8",
-  "3443a925713da5c2",
-  "93ca1cebb638b256",
-  "1d21005893c66a4f",
-  "793f3a5c614c10a3",
-  "4390bc9a394a09dd",
-  "16d79d4d564012b8",
   "c5acc28d16fe4245",
   "33584f872bd71b78",
   "af7685f25996d4f3",
@@ -15349,6 +15349,28 @@
   "6d18015395fc7e21",
   "5c42d3f844648066",
   "517acf1b385681d9",
-  "c3ca7420d1fe5612"
+  "c3ca7420d1fe5612",
+  "6bbf49c51b3e82dd",
+  "4c7989c46125e50b",
+  "64de62c27380398b",
+  "a711f0dc9040fff5",
+  "ba72f0af754108ce",
+  "8f27f6e0e5e42aea",
+  "b4959dc208661c6a",
+  "60d530404d2f792a",
+  "283c8a528c8baa64",
+  "afd92a4634aea06b",
+  "e2f18f04b20c4f68",
+  "39fc30ca733056dc",
+  "d2722bbbf6e98274",
+  "96c36495954bb40b",
+  "ed7881474c083a1b",
+  "9732d0a4c5eb327f",
+  "b73d1123b1c56071",
+  "adfd865d58bfb01c",
+  "b0833de1970e03fa",
+  "02d5a7a13e694c68",
+  "3cd256f7a3c9e6f9",
+  "1cb00b017573db19"
  ]
 }
