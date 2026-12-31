@@ -259,35 +259,19 @@
    "ts": "2026-12-31T14:45:54.794064+00:00",
    "verdict": "negative",
    "why": "Higher oil prices and rising global yields can increase import bills and borrowing costs for emerging economies, affecting market sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjJlY3ExRGNZT1pBWjhsOWh5UElxUUJ3RU5EU045WEJxQk10ODh6RFZNUmlVT1ZJTzNtdGZPMnRTdnRMV3VFdll5R1hnNE1GRFZrLUFPaDVQSjgtd2NrV1B0NXFuR3ZMWS1oOUpDQTNnMUpBY0xLMl9KQ0wwcUxzejJ1YUFUNnVldWZBOHNEMEpfRkJwOERHMzZzMjBWcWZEQmEwZW1Xc3JtWVZxWXJEWHZTZnJKT2RBRndNYnh5ME9GdGtDcEk1NjFCQmpUTXBabGw2QjNTYThOR2xMbzZSNzFxN1ZQS1F5NXlfdmUwcWhiNlRqNjc0eHkxZVXSAYICQVVfeXFMUHRLXy1pdEVud2FHS204WVN1ZERQaGdXX01oeWJoNXJuVXhaeWVkTlk3eHdSVlZzaS1TUzBwaHBsRnl3dWp2VkVoMF96WlJfMkhzUjc5OWJRNDFGbVhId0NVQnBLeHNHcHRtLUNSajFJRUxXOFZGdzItM3hIUXFYVk9fY0xzMi1oczh5d1ZNa09kenVVTmNMYXh1RnhTdV9RYURyQlQxQ3ZSNmFkS01QMmNId2FCN08wYmtOMHA0aHJHV2NtVEpKdUdwWmVfenNCQjFIUEJQaEtXLU01SGtHcWFWdG1aZVp4QkpMUnBUbl9KY0FYX2w3R3U4bFdpaVlQNWF3?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Reserve Bank of India rate hikes created two different stock market trends for private banks and shadow banks.",
+   "ts": "2026-12-31T15:01:30.538007+00:00",
+   "verdict": "mixed",
+   "why": "Investors care because changes in interest rates impact the profitability and stock prices of different types of financial institutions in opposite ways."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6f8d91055ec78236",
-   "impact": 3,
-   "line": "Analysts expect a weekly drop in U.S. crude oil stockpiles.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTBSdFdYN0NLRV8xN0ltZEpYbVJSeVdxMVFhdlBTbTQ0U1prV2RUQkxWbU1VUGo4QnZ5ZTVRM01OVFVoTUNpbUxXQzNmZldFalFLeHpWWmRiS2ROUDNhb0hHTWNLcC1kSFdLYkVTTF9BNHJGUmtSeXZxU09uU0JWcnBYZ1VlNXdxRFBYZVQ4NVhUUmU0MGdoSTFRT0VCZ2FocTVVTEQyNERSbjh3?oc=5",
-   "norm": "analysts see weekly decline in u s crude oil stockpiles",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil stockpiles can sometimes support oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "Analysts See Weekly Decline in U.S. Crude Oil Stockpiles - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T16:40:11+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10522,7 +10506,9 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Barchart.com"
+    "Barchart.com",
+    "Union-Bulletin",
+    "Richmond Register"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10549,11 +10535,38 @@
    "sentiment": 1,
    "sources": [
     "www.marketscreener.com",
-    "Grainews"
+    "Grainews",
+    "Manitoba Co-operator"
    ],
    "title": "ICE Canada Morning Comment : Strong Upswing in Crude Oil Pushes Up Canola, Veg Oils - www.marketscreener.com",
    "topic": "Crude oil prices",
    "ts": "2026-12-31T14:29:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c0e715b48168b09d",
+   "impact": 5,
+   "line": "Reserve Bank of India rate hikes created two different stock market trends for private banks and shadow banks.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjJlY3ExRGNZT1pBWjhsOWh5UElxUUJ3RU5EU045WEJxQk10ODh6RFZNUmlVT1ZJTzNtdGZPMnRTdnRMV3VFdll5R1hnNE1GRFZrLUFPaDVQSjgtd2NrV1B0NXFuR3ZMWS1oOUpDQTNnMUpBY0xLMl9KQ0wwcUxzejJ1YUFUNnVldWZBOHNEMEpfRkJwOERHMzZzMjBWcWZEQmEwZW1Xc3JtWVZxWXJEWHZTZnJKT2RBRndNYnh5ME9GdGtDcEk1NjFCQmpUTXBabGw2QjNTYThOR2xMbzZSNzFxN1ZQS1F5NXlfdmUwcWhiNlRqNjc0eHkxZVXSAYICQVVfeXFMUHRLXy1pdEVud2FHS204WVN1ZERQaGdXX01oeWJoNXJuVXhaeWVkTlk3eHdSVlZzaS1TUzBwaHBsRnl3dWp2VkVoMF96WlJfMkhzUjc5OWJRNDFGbVhId0NVQnBLeHNHcHRtLUNSajFJRUxXOFZGdzItM3hIUXFYVk9fY0xzMi1oczh5d1ZNa09kenVVTmNMYXh1RnhTdV9RYURyQlQxQ3ZSNmFkS01QMmNId2FCN08wYmtOMHA0aHJHV2NtVEpKdUdwWmVfenNCQjFIUEJQaEtXLU01SGtHcWFWdG1aZVp4QkpMUnBUbl9KY0FYX2w3R3U4bFdpaVlQNWF3?oc=5",
+   "norm": "private banks vs nbfc stocks how rbi rate hikes created two contrasting trades on dalal street",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "RBI rate hikes created contrasting market trades for private banks and other lenders.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Private banks vs NBFC stocks: How RBI rate hikes created two contrasting trades on Dalal Street - The Economic Times",
+   "topic": "RBI interest rate",
+   "ts": "2026-12-31T14:49:53+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -10563,7 +10576,7 @@
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T12:01:34.282856+00:00",
- "last_risk_check": "2026-12-31T13:46:01.319608+00:00",
+ "last_risk_check": "2026-12-31T15:01:30.538007+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10613,10 +10626,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-17T16:31:13.798434+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-17T17:45:53.881240+00:00"
@@ -11612,30 +11621,13 @@
   {
    "score": 47,
    "ts": "2026-12-31T13:46:01.319608+00:00"
+  },
+  {
+   "score": 47,
+   "ts": "2026-12-31T15:01:30.538007+00:00"
   }
  ],
  "seen": [
-  "b9470d2dd9a01619",
-  "6e4864ab41c27140",
-  "ccd6d105d931eda6",
-  "f8ac00c5a3448405",
-  "c1acf15aaa944238",
-  "60374ca54c47b0ef",
-  "287202b7e5e7adc3",
-  "409f2b9affff50ca",
-  "7df7582802b9c405",
-  "36d53a6d58c9165a",
-  "109e2facbe806f59",
-  "134cbfb6c203203b",
-  "136d77a6ef6ccff5",
-  "eba4c84119c01a65",
-  "f0cb4ee7b325855f",
-  "167793891f91544d",
-  "4b10521cf5d831e6",
-  "d6f1e3d66dbdb5a8",
-  "29fb13d45df1bca4",
-  "6e5e8a9b4d7f6283",
-  "837013765488e059",
   "5c347b53702d906f",
   "98481e1afbbc7a52",
   "11ecff1a95186228",
@@ -15614,6 +15606,27 @@
   "2b03ccd59d9a776b",
   "315046d651369836",
   "ed85d2ca6e7a1955",
-  "64e2ea27e71269fc"
+  "64e2ea27e71269fc",
+  "6dfa1341190cddb2",
+  "0307b1985d1d25e8",
+  "f5edc1a609dc3ffb",
+  "3f4b33e940ace10a",
+  "81bd7ccdf248d959",
+  "1bc042a00e53cbcc",
+  "452d51214be5f76d",
+  "bb8f73bb0d19ea4c",
+  "2a3ae3ec654150e2",
+  "6d28de4a9b23610d",
+  "1d332faeefa5f958",
+  "ae60374dfaa59b78",
+  "ebfc135b7b624eb9",
+  "aed8998b6481fc33",
+  "67578074da4e8a6a",
+  "5a5ba72c478e6ee9",
+  "54a6c97ed4921c99",
+  "c0e715b48168b09d",
+  "bb75d3fbac3eef92",
+  "b11c95eee3fc8c91",
+  "5c0a142d1a60e1e2"
  ]
 }
