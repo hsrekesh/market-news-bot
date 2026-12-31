@@ -304,27 +304,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "8953a6958f3eeb28",
-   "impact": 4,
-   "line": "Trump has called the US Federal Reserve America's biggest enemy because of its interest rates.",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xZUpSRnNjRlo4dzNLd094ejB5VDktaGpKckJvUkNQSE93dVF5ZzNKVkJkb1hiNUl3WG1PS2FWUUFhOWJoREFOTEdnZzJUWThtWXVzWUVUTThiRFdIUUh1eEFKT1JXR2lud2c?oc=5",
-   "norm": "trump calls federal reserve america s biggest enemy over rates",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "cwibc.co.id",
-    "BeritaJejaring.co.id"
-   ],
-   "title": "Trump Calls Federal Reserve America’s Biggest Enemy Over Rates - cwibc.co.id",
-   "topic": "US interest rates",
-   "ts": "2026-12-28T10:33:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "f55c56c52e3876b7",
    "impact": 5,
@@ -10478,14 +10457,43 @@
    "ts": "2026-12-31T00:00:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "aa6637df96c7208f",
+   "impact": 3,
+   "line": "Indian stock market indices Sensex and Nifty edged up slightly as investors remained cautious ahead of an upcoming US Federal Reserve decision.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLUF4NlBCMmZ4Y3JJT040amh6cFotUEcyMUt0c0xPNEIzUERCYjN4X2ctcC1VLXZKVnFiNzU0WmYyTm5zM0pocTFGc2V3SUN6SWUyZEFLVjRudDhNUE9PQnFxMWtPVUtYRUVENWdGcVRUZTJQRnJRUHptQTljUkhUOE5iN2gyR0pCRTJzWEZBSEtkeFprT1Jsb0pGeXktdFlVRG9RbUt0MXM?oc=5",
+   "norm": "sensex nifty climb marginally higher amid caution ahead of us fed decision mid day",
+   "official": false,
+   "sectors": [],
+   "sentiment": 1,
+   "sources": [
+    "Mid-Day"
+   ],
+   "title": "Sensex, Nifty climb marginally higher amid caution ahead of US Fed decision - Mid-Day",
+   "topic": "US Fed decision",
+   "ts": "2026-12-30T22:36:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
- "health": {},
+ "health": {
+  "RBI Notifications": {
+   "error": "HTTP 418",
+   "fails": 1
+  },
+  "RBI Press Releases": {
+   "error": "HTTP 418",
+   "fails": 1
+  }
+ },
  "initialized": true,
  "last_brief": "2026-12-30",
  "last_digest": "2026-12-30T15:16:03.699520+00:00",
- "last_risk_check": "2026-12-30T17:15:55.854311+00:00",
+ "last_risk_check": "2026-12-31T00:31:16.904934+00:00",
  "last_wrap": "2026-12-30",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10519,7 +10527,7 @@
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
-  "b56db7cabdc0dfb7": 1,
+  "b56db7cabdc0dfb7": 2,
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -10535,10 +10543,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 50,
-   "ts": "2026-12-17T01:31:10.510205+00:00"
-  },
   {
    "score": 52,
    "ts": "2026-12-17T02:01:18.730534+00:00"
@@ -11534,14 +11538,13 @@
   {
    "score": 55,
    "ts": "2026-12-30T17:15:55.854311+00:00"
+  },
+  {
+   "score": 56,
+   "ts": "2026-12-31T00:31:16.904934+00:00"
   }
  ],
  "seen": [
-  "9fd8d727df4a1ba3",
-  "94b2aa32e1000d6c",
-  "f25bed21cce44bfc",
-  "4e3911faf54fd889",
-  "1cac56d9d37c5ab6",
   "bd641816967eab78",
   "69893f56b379db56",
   "d1d2b98723bf6115",
@@ -15536,6 +15539,11 @@
   "be28f037faeeb26f",
   "bb0c21032985f90f",
   "4fdcb55e72eb0c61",
-  "e7598b72a90791e3"
+  "e7598b72a90791e3",
+  "6f0a5e4a45f4bae8",
+  "ac7850422aee7119",
+  "53a4aa7a79288327",
+  "19ea1000f5536782",
+  "aa6637df96c7208f"
  ]
 }
