@@ -10716,12 +10716,12 @@
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "HTTP 408",
-   "fails": 2
+   "error": "HTTP 404",
+   "fails": 3
   },
   "RBI Press Releases": {
-   "error": "HTTP 408",
-   "fails": 11
+   "error": "HTTP 404",
+   "fails": 12
   }
  },
  "initialized": true,
@@ -11780,10 +11780,6 @@
   }
  ],
  "seen": [
-  "1b0191e5c477d8df",
-  "43bb236ab1111bb6",
-  "4285dbdb36a6da92",
-  "734cf5b305666883",
   "974f125f4c9b9250",
   "a6d7c12f77aa7953",
   "7036cda718ad80cb",
@@ -15779,6 +15775,10 @@
   "c2f899936540f9e0",
   "f19c4d7a2422ae2e",
   "d02fc21684e4fe1b",
-  "5e48e9ef6df59434"
+  "5e48e9ef6df59434",
+  "a4616ef4023001d6",
+  "8c9cb73b9eb363cc",
+  "5f129971e5cb2114",
+  "b100540d9d1ebbbd"
  ]
 }
