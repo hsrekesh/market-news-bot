@@ -189,56 +189,29 @@
    "ts": "2026-12-31T21:15:58.016925+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports most of its oil, and higher crude prices increase import bills, weaken the rupee, and stoke inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWd1SXFtb19IcTVFMlBGZGxaSjRobklXd0NwQkd6QkVrRWRfZjBrQXNBVzRkU2dPSmRVR3NzOTNiRXhIVEhSOUlISGFTSkdlSUJBRGZtdEJ0YmxmVXl0M1lDQXNleVVxamZET1RXT2VBUDdxM0tpeTZqM0J2V3IwM0JrSWE0QjVNRnpuNWdaSUhxRnRK?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nasdaq)",
+   "title": "The cost to borrow money long-term rose to a two-month high because crude oil prices jumped sharply.",
+   "ts": "2026-12-31T21:31:11.808499+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and higher bond yields signal increased inflation pressures. This often leads to tighter financial conditions globally and in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWTZIOHI0NGE3S1RkejU2aFBnS3J4QU1yeUFoN21qUnd0T2tLNUw1UWhIMVhpSEdlRmRncTBzcGtBUlJ1T0JoYXVLdXVuRGFHM2hEMExsVE9HVkxqTWFJMl9KTHhTQlZpRmN2V2YwdVI3MUUwcm14VnNGZWdLenE0aEdEdS1ZaVl4TFJYMXdGeVJ6WWZjc2FLUVlGWGNrYTRWRDlVcEd0aVpzd29nRktNTXRjMC1zeE9BM2U1NFlvWjhja0s0RFFBWlB4N1NGTXpxVk1rbThpYnY5VTRFWlBWYk9TV2RkVGxLMmNzbjlsWUNuWVEySVNWZXJlSktiVzV1NGJqODVXcmc1VWhMZVE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Frederick News-Post)",
+   "title": "Global markets slid and oil prices surged as the year 2026 closed.",
+   "ts": "2026-12-31T21:31:11.808499+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and sliding stocks signal higher costs and economic stress globally, which can spill over into India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "fa7daedabdd4fd9f",
-   "impact": 3,
-   "line": "Gold prices remained lower as government borrowing costs rose due to fears of rising prices.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "norm": "gold holds decline as treasury yields climb on inflation risk",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global gold prices can pressure precious metal valuations.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Bloomberg",
-    "Crypto Briefing"
-   ],
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
-   "topic": "Gold and Treasury Yields",
-   "ts": "2026-12-29T23:32:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "bb15969e34f69a28",
-   "impact": 3,
-   "line": "Donald Trump strongly criticized the US central bank, calling it the most dangerous enemy of the United States.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
-   "norm": "furious trump blasts federal reserve as most dangerous enemy of the us",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "NewsBreak: Local News & Alerts"
-   ],
-   "title": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US - NewsBreak: Local News & Alerts",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-29T23:14:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -7698,7 +7671,8 @@
    "sources": [
     "The Week",
     "Daily Excelsior",
-    "bfsi.economictimes.indiatimes.com"
+    "bfsi.economictimes.indiatimes.com",
+    "ET Enterprise AI"
    ],
    "title": "After inflation Re defence in 2026 currency CPI cyber to be key focus areas for RBI in 2027 - The Week",
    "topic": "RBI policy focus",
@@ -9574,7 +9548,8 @@
     "AP News",
     "Boston Herald",
     "BNN Bloomberg",
-    "Tahlequah Daily Press"
+    "Tahlequah Daily Press",
+    "Indianapolis Business Journal"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10598,17 +10573,69 @@
    "ts": "2026-12-31T21:02:05+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "80344bff00a7d2e4",
+   "impact": 6,
+   "line": "The cost to borrow money long-term rose to a two-month high because crude oil prices jumped sharply.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWd1SXFtb19IcTVFMlBGZGxaSjRobklXd0NwQkd6QkVrRWRfZjBrQXNBVzRkU2dPSmRVR3NzOTNiRXhIVEhSOUlISGFTSkdlSUJBRGZtdEJ0YmxmVXl0M1lDQXNleVVxamZET1RXT2VBUDdxM0tpeTZqM0J2V3IwM0JrSWE0QjVNRnpuNWdaSUhxRnRK?oc=5",
+   "norm": "ten year yield spikes to two month high as crude oil prices soar",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices are soaring.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Nasdaq"
+   ],
+   "title": "Ten-Year Yield Spikes To Two-Month High As Crude Oil Prices Soar - Nasdaq",
+   "topic": "Crude oil spike",
+   "ts": "2026-12-31T20:20:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ba11629398863276",
+   "impact": 5,
+   "line": "Global markets slid and oil prices surged as the year 2026 closed.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWTZIOHI0NGE3S1RkejU2aFBnS3J4QU1yeUFoN21qUnd0T2tLNUw1UWhIMVhpSEdlRmRncTBzcGtBUlJ1T0JoYXVLdXVuRGFHM2hEMExsVE9HVkxqTWFJMl9KTHhTQlZpRmN2V2YwdVI3MUUwcm14VnNGZWdLenE0aEdEdS1ZaVl4TFJYMXdGeVJ6WWZjc2FLUVlGWGNrYTRWRDlVcEd0aVpzd29nRktNTXRjMC1zeE9BM2U1NFlvWjhja0s0RFFBWlB4N1NGTXpxVk1rbThpYnY5VTRFWlBWYk9TV2RkVGxLMmNzbjlsWUNuWVEySVNWZXJlSktiVzV1NGJqODVXcmc1VWhMZVE?oc=5",
+   "norm": "markets slides oil prices soar and treasury yields tick higher to close out a turbulent 2026 the frederick news post",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are soaring.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "The Frederick News-Post"
+   ],
+   "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - The Frederick News-Post",
+   "topic": "Oil prices soar",
+   "ts": "2026-12-31T19:22:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 3
+   "fails": 4
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 3
+   "fails": 4
   }
  },
  "initialized": true,
@@ -11667,18 +11694,6 @@
   }
  ],
  "seen": [
-  "7fa42c1778bc757a",
-  "ea825f9152cb5e5f",
-  "1b7303e753432365",
-  "8bd37b64cf99592a",
-  "40beb4f4ea4c9ad5",
-  "15d6ae833b980e85",
-  "2252c29e18d0de5a",
-  "2949d2f522878120",
-  "d0b437efbc494c02",
-  "5381f9bb57eeb55a",
-  "361b217f8e4a9385",
-  "82fb7d8438637584",
   "49129212cad2998a",
   "1ba2252be81dba38",
   "ceaa7e8d612bade5",
@@ -15666,6 +15681,18 @@
   "12d36447b4b2f02d",
   "c861ffc0b6dc6347",
   "eae795c4e93e0804",
-  "934ad952b87f77a3"
+  "934ad952b87f77a3",
+  "c5257535ebf29f0d",
+  "c2ba85bb5c2afe9c",
+  "c8ae68dbff7dbe74",
+  "aea122e46184f8af",
+  "993094e556b862f2",
+  "dd1bd7484cf209af",
+  "69790b21ea60fa64",
+  "80344bff00a7d2e4",
+  "7cfb1037f7ee089f",
+  "ba11629398863276",
+  "462cd6f8b7420076",
+  "7259c1672c09c79b"
  ]
 }
