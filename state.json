@@ -29,35 +29,19 @@
    "ts": "2026-12-31T03:01:28.984542+00:00",
    "verdict": "negative",
    "why": "Markets care because any trouble involving Iran can threaten global oil supplies, pushing up energy prices and hurting economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY1hPNF9wQk9fbm1WXzhtem9zeHI5RkpVbGxyekpoaHRybDVBMmNwUWRYYlk3OVkzRFozUDZ1TWllY3BhRURXUzlYeXJURzZXSXlZcGpDMkN6d1Fwc05ROTlwOG9DREJLT1daMERES0dDQkdMaWZDeG5hM1dSUmFXMmN4V3BQYlZoYTFoVUpVeUFxQmZybk1uTHVkY0JHUWNIc3BlbVFkVldBOFc3eW8ySVlMeTY2NFFITHdvYTAxYkw1VW9JWGtKb1RwZVdGbGFhd3NWVXljT1dPYWF6UUhfd9IB5gFBVV95cUxOVjk5T184UmV0VFkzdTBRV28weUVtYmdUOVd5dDZqSWhGcEZxU1hMNWJVRnlmSW9MdUdqR3FEaUpGWW5UYUZrWHhzVTR2TDVqZ2JyMGRJYVhzWkxvZFFCUVpyOWNNdThha1lESlgzSHlsTUVPVjNzMFlwT0VCNmlLc1FycnUyT3VDbkNfYk1oZTJVZjJJUDJwU0FLWjNwSUEwRVhHUEZ1NkgtcXU1bEVSZmRtUnN1WG9WdWttNk1kTlhNOEg4WEhsbjNyanlLbVhEb203MGFTUk1iNEJBRUFncklyaTVqUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "The Indian stock market index Nifty is set to end the year 2026 with a four percent drop.",
+   "ts": "2026-12-31T03:15:55.050253+00:00",
+   "verdict": "negative",
+   "why": "Markets care about year-end closing figures because they set the baseline mood and valuation for the start of the new year."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "06f4fbc7960e23b0",
-   "impact": 4,
-   "line": "Crude oil prices fell by more than one dollar a barrel following a US strike on Cuba.",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0NUtnbUNmRXc5VkFCRlN4Nmx5VDREUmZqLU9mTDZlNWo3Y3llUDZtOEp0UlVsNWMyazRaNUwzZ0stSkUxSDhjcUg1ZTZNNmY0WnBBag?oc=5",
-   "norm": "oil turns lower after us strike on cuba brent wti fall more than 1 a barrel",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "bloomingbit"
-   ],
-   "title": "Oil Turns Lower After US Strike on Cuba; Brent, WTI Fall More Than $1 a Barrel - bloomingbit",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T15:21:22+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9668,7 +9652,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "Investing.com"
+    "Investing.com",
+    "Yahoo Finance"
    ],
    "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses - Investing.com",
    "topic": "Crude oil prices",
@@ -10140,7 +10125,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "Reuters"
    ],
    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - marketscreener.com",
    "topic": "Rupee pressure",
@@ -10225,6 +10211,32 @@
    "ts": "2026-12-31T02:41:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "353829c0159a0ded",
+   "impact": 6,
+   "line": "The Indian stock market index Nifty is set to end the year 2026 with a four percent drop.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY1hPNF9wQk9fbm1WXzhtem9zeHI5RkpVbGxyekpoaHRybDVBMmNwUWRYYlk3OVkzRFozUDZ1TWllY3BhRURXUzlYeXJURzZXSXlZcGpDMkN6d1Fwc05ROTlwOG9DREJLT1daMERES0dDQkdMaWZDeG5hM1dSUmFXMmN4V3BQYlZoYTFoVUpVeUFxQmZybk1uTHVkY0JHUWNIc3BlbVFkVldBOFc3eW8ySVlMeTY2NFFITHdvYTAxYkw1VW9JWGtKb1RwZVdGbGFhd3NWVXljT1dPYWF6UUhfd9IB5gFBVV95cUxOVjk5T184UmV0VFkzdTBRV28weUVtYmdUOVd5dDZqSWhGcEZxU1hMNWJVRnlmSW9MdUdqR3FEaUpGWW5UYUZrWHhzVTR2TDVqZ2JyMGRJYVhzWkxvZFFCUVpyOWNNdThha1lESlgzSHlsTUVPVjNzMFlwT0VCNmlLc1FycnUyT3VDbkNfYk1oZTJVZjJJUDJwU0FLWjNwSUEwRVhHUEZ1NkgtcXU1bEVSZmRtUnN1WG9WdWttNk1kTlhNOEg4WEhsbjNyanlLbVhEb203MGFTUk1iNEJBRUFncklyaTVqUQ?oc=5",
+   "norm": "live nifty to end 2026 4 down oil below 87 gold at 5 week low opening bell",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil prices fell below $87.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Live: Nifty to end 2026 4% down; Oil below $87, gold at 5-week low | Opening Bell - Moneycontrol.com",
+   "topic": "Year end market close",
+   "ts": "2026-12-31T03:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
@@ -10273,6 +10285,8 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e3a5a677013d3834": 1,
+  "edb6e0f10427a583": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -11283,11 +11297,6 @@
   }
  ],
  "seen": [
-  "d236119549e637ba",
-  "83751b17bea134c1",
-  "7f97ba6df8eaf70e",
-  "043e09ca786459aa",
-  "56fb7167863cfdb6",
   "b31d0f0ff6e4fadf",
   "c7d03309e51decb7",
   "4436d505eceb43e0",
@@ -15282,6 +15291,11 @@
   "a43f3491f28dcfbb",
   "fa92536dee223a2b",
   "5d3e46c2b4fd0f88",
-  "7f18ce8d4f33571c"
+  "7f18ce8d4f33571c",
+  "f57acc296ad16602",
+  "088b7bb2eecd3272",
+  "b600a50b135ee3b7",
+  "353829c0159a0ded",
+  "6ebeff6eb98f3495"
  ]
 }
