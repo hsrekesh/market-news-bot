@@ -65,52 +65,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "958ea47ea83534cc",
-   "impact": 5,
-   "line": "Oil prices rose after two more transport ships carrying oil were struck.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc3R6SDRSQTF6cWZXNFBoaHhJcUZETEZlaE55cWdWWjdLNHN0M09SNlViMEEwNUNMQWxhaEVObVZ3YXFxZy1ldVB6S0xnakNQaWdwSmoyQXFQMUQ5dDRSeUdFUDRkcmZ3cmlFcjVXX2RDMmxLSkxjSVlHU0kxZG1laXpJSTQ5WXIwT1ZRMnkySjF3SGZCQzdxZjZCLWV4a01pM056ZVp6aTVMX21BN05rZnEyNlAzdDVNN2lOdXJjWFZTSHM4RjUwZWx0ZzRONmNZYXJQbDE0R0p0OUk?oc=5",
-   "norm": "why are oil prices ticking higher after another two tankers were struck and will brent hang on above 90",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally lift energy sector values.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "Why Are Oil Prices Ticking Higher After Another Two Tankers Were Struck, and Will Brent Hang On Above 90? - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T18:22:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "26a6f44332fc0053",
-   "impact": 5,
-   "line": "The independence of the US central bank remains a key market focus moving toward 2027.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnZJazAtRndzbzE1cnBJNm9LNGtvejR3X2dKenNPVkE1cEdnZXhpUkYxY24wRkl5aXl1NVc1aDlmNkd5VkktS3phek00cnB5RHpCM1pQNlB5X0EyM3R2TWtodmx0b3ZjUlBVdDBlZWhybmNLN2VnM2JPTVR5czk0YnZuNFRWdm03VDhsRE1kblhnZkhzRmxyYjJrOGRXMHptSmpZd2NYYTg0ZnBiWW1sag?oc=5",
-   "norm": "federal reserve independence remains a key market consideration heading into 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Oil & Gas 360"
-   ],
-   "title": "Federal Reserve independence remains a key market consideration heading into 2027 - Oil & Gas 360",
-   "topic": "Federal Reserve independence",
-   "ts": "2026-12-29T18:49:55+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "1952b0e31bc9d3af",
    "impact": 3,
    "line": "Global oil prices dropped as Brent crude and diesel profit margins fell to a six-month low.",
@@ -10081,7 +10035,9 @@
     "Durango Herald",
     "mypanhandle.com",
     "News-Press NOW",
-    "KTVN"
+    "KTVN",
+    "TelegraphHerald.com",
+    "NewsBreak: Local News & Alerts"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10397,6 +10353,58 @@
    "ts": "2026-12-31T11:45:54+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "81fa7193fb921562",
+   "impact": 3,
+   "line": "Uganda is set to start pumping crude oil for export on January 22.",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRX21fcUt6aTZfZGozRWEtaXFTYzF4WmxxWHRmemEwSjdwanV0QzBNTDllcXRtX19aRm9OYUVqdHUwSGJ4ZUxUVFFGN3g2ZXRrbzRvV2c4di11LXltRUNyQnlFVUJLT0ZZajdxUE5Ja0ItRG1wcVBjQ2djcE00d9IBfkFVX3lxTFBRX21fcUt6aTZfZGozRWEtaXFTYzF4WmxxWHRmemEwSjdwanV0QzBNTDllcXRtX19aRm9OYUVqdHUwSGJ4ZUxUVFFGN3g2ZXRrbzRvV2c4di11LXltRUNyQnlFVUJLT0ZZajdxUE5Ja0ItRG1wcVBjQ2djcE00dw?oc=5",
+   "norm": "uganda to start pumping crude oil for export on january 22 what you need to know",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New crude oil supplies entering the global market can influence international oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Ventureburn"
+   ],
+   "title": "Uganda To Start Pumping Crude Oil for Export on January 22: What You Need to Know - Ventureburn",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T15:31:39+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "7d161a623662add9",
+   "impact": 4,
+   "line": "The US Federal Reserve's outlook may increase funding costs for gold due to policy uncertainty.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYm5jWUVSSkNxa2xwcWhLV2VnYnRwdEFxVWJGak1sM0s4alIyV2pqRzZRTWZVQnhNTXVPdmZZLWRoRkQ1UFc4NnBJOGI3TTVaVEtjZzJRUkdtTGVxSFRFRFp0Wmk0RmhybVpRYVU4MVB2ZDMwMDBiY1k1aWN2THBUdElaRGdWRTdib2c?oc=5",
+   "norm": "federal reserve outlook could deepen funding cost pressures for gold amid policy uncertainty",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Gold funding pressures can affect precious metal market dynamics.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Federal Reserve outlook could deepen funding cost pressures for gold amid policy uncertainty - Traders Union",
+   "topic": "US Federal Reserve",
+   "ts": "2026-12-31T17:07:48+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10410,7 +10418,6 @@
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
-  "121a8800003366d2": 1,
   "1237346e09ba9c45": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
@@ -11458,18 +11465,6 @@
   }
  ],
  "seen": [
-  "c790eded608b6cb3",
-  "dbcba6bdfea723d9",
-  "e94d54ae8d607ff3",
-  "1d46937667de2dd9",
-  "9beb9370fefed48d",
-  "c6f5369df341cbb0",
-  "7619ef409e7766af",
-  "28ec9d8453f5bde3",
-  "8ed3434235825957",
-  "ec49cc8a0fce2672",
-  "877389614acc7158",
-  "df99964a99f1fc10",
   "5964f78a3059ca1d",
   "8d43c05d11b1e183",
   "30debf51379255f9",
@@ -15457,6 +15452,18 @@
   "e1756c552084d4e7",
   "bff4bbddd548327e",
   "6e661a41a231e81e",
-  "3b854948093af9b9"
+  "3b854948093af9b9",
+  "9e80235e22047429",
+  "914157cd48afff88",
+  "ea8abdf988a1582c",
+  "7ea258bf753f04d7",
+  "774296d4d93d7e18",
+  "6f58d86398eb76bb",
+  "1d3319e78fb00445",
+  "e0938f772a8e8cc4",
+  "121a8800003366d2",
+  "81fa7193fb921562",
+  "7d161a623662add9",
+  "4b1f2001a6109ddc"
  ]
 }
