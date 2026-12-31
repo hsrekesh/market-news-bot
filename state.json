@@ -289,35 +289,19 @@
    "ts": "2026-12-31T00:01:37.461151+00:00",
    "verdict": "positive",
    "why": "Markets care because lower crude oil prices can reduce import bills for net importers like India, potentially lowering costs for energy-dependent sectors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWhPQlVESnFNdURISXAzLVYtcGZmNndSRmlUWmhvZ2Z3bEhudWxRREs4eEJkMnZUUzFpOGxxM0xmYmItNUM3RDRXS0s5cnhTZ1A5T0FkbmlSMENBVDBWbUd1RWtVRUJnQjNxWXN5ZHl1a3pVeGd6bHFMeUNsaVdzcV9Pc3BJMkVMSlV4eHJTYnhFODN1eDd4R1lqVXNBLVVIUDhZX3NzN3d2SlgyVkFGaml5YUhhQ3NrQ2tnYkFNSUxSekRPR3RIZzhSVU45emFZaHE0aC1nTEfSAd4BQVVfeXFMUEpGUHpqYktYdUF2d2YtWFdWbUtxeXYxQlNrc0lRMG8tREZFQVFNeU5zQjh6WEtTUGxrVkliWVFsVGNRM00tNUlCcjRnV2VfeEZpWkdqRWk0Z3FHNVhuaC1UVUJpNV9EZzdZeThmcnhlX2NLVXRXcVRpbTVrejNCQW9qc3ZsRkJhWEpxdndacVpTRjUtOVMxMEVTYjZ3LTRlTVJTaEttM2hDX0FGV2t4dFhCLWxpSU54dElxSGpXZ29uVE9YLU5sUFkwLVRYSjQ2NldJRHNrUVhNRXJOY1lR?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "RBI Governor Sanjay Malhotra highlighted key risks to financial stability.",
+   "ts": "2026-12-31T00:16:09.465600+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because warnings from the central bank can signal future regulatory tightening or stress in the financial system."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2822b42f35d59e2e",
-   "impact": 5,
-   "line": "Global crude oil prices fell as tensions in the Middle East eased a little.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXFPbHctbmRHeVhnZlNJWldpal8xN2x4R0psOE5teHBIcW84MEhWX1dUM1otWHFqSlNob1l0YXIwYzJseVU5VDd2QkRLaEdpMlpBWVVxRDZYNEtwdTJQWjIxQVBQdGlGSmhKNDlyYlpIV3pFbTlOQ24wczA5d05XWnhUTjA1d2szZUQ0QXowYzc2dGJRMnQxSUp4eFlkMlVuZ2FlX1hNUnNBTS1HaHp2VlJlNVRDQURTdU56TGVJUFlzZENwMkc00gHMAUFVX3lxTFA4c1EzTWYza2Fwa1VsYnVhVjZnRXRnTTFYNnZqX3FBRjNYdVE4aWk5SGx5Z3p3aXB0d2RZWkF3TWN4VnBPc05vc0hBam5GY3FMSTRkYzNKaWkxbGhFU3JreUFhdVZ5V2FjZEdnSGx1Q0syOVVySHMtUWZxd2RmVXQtcFQ5RXhpVkJoQ3ZxWklqLVBkSy1rZGl1U1h0bmhkYkV5NmdDTFV0d01zbktPNi02MWlDWTdjSkxsSmVDbW03ZGZQYTJjeGJVakJhZQ?oc=5",
-   "norm": "brent and wti weaken as middle east tensions cool slightly",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce input costs or benchmark values for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "rajasthan.economictimes.indiatimes.com"
-   ],
-   "title": "Brent and WTI weaken as Middle East tensions cool slightly - rajasthan.economictimes.indiatimes.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T09:04:44+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10161,7 +10145,8 @@
     "ABC News - Breaking News, Latest News and Videos",
     "myMotherLode.com",
     "WRAL",
-    "The Independent"
+    "The Independent",
+    "Washington Times"
    ],
    "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
    "topic": "Crude oil supply",
@@ -10467,6 +10452,32 @@
    "ts": "2026-12-30T18:27:09+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4fdcb55e72eb0c61",
+   "impact": 5,
+   "line": "RBI Governor Sanjay Malhotra highlighted key risks to financial stability.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWhPQlVESnFNdURISXAzLVYtcGZmNndSRmlUWmhvZ2Z3bEhudWxRREs4eEJkMnZUUzFpOGxxM0xmYmItNUM3RDRXS0s5cnhTZ1A5T0FkbmlSMENBVDBWbUd1RWtVRUJnQjNxWXN5ZHl1a3pVeGd6bHFMeUNsaVdzcV9Pc3BJMkVMSlV4eHJTYnhFODN1eDd4R1lqVXNBLVVIUDhZX3NzN3d2SlgyVkFGaml5YUhhQ3NrQ2tnYkFNSUxSekRPR3RIZzhSVU45emFZaHE0aC1nTEfSAd4BQVVfeXFMUEpGUHpqYktYdUF2d2YtWFdWbUtxeXYxQlNrc0lRMG8tREZFQVFNeU5zQjh6WEtTUGxrVkliWVFsVGNRM00tNUlCcjRnV2VfeEZpWkdqRWk0Z3FHNVhuaC1UVUJpNV9EZzdZeThmcnhlX2NLVXRXcVRpbTVrejNCQW9qc3ZsRkJhWEpxdndacVpTRjUtOVMxMEVTYjZ3LTRlTVJTaEttM2hDX0FGV2t4dFhCLWxpSU54dElxSGpXZ29uVE9YLU5sUFkwLVRYSjQ2NldJRHNrUVhNRXJOY1lR?oc=5",
+   "norm": "rbi governor sanjay malhotra flags key risks to financial stability",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Central bank warnings on financial stability affect lenders and banking sentiment.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "RBI governor Sanjay Malhotra flags key risks to financial stability - The Economic Times",
+   "topic": "RBI financial stability",
+   "ts": "2026-12-31T00:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10508,6 +10519,7 @@
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
+  "b56db7cabdc0dfb7": 1,
   "b9965c73a57aa2a8": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
@@ -11525,11 +11537,6 @@
   }
  ],
  "seen": [
-  "05a726b907215c6a",
-  "9a90ae1891bf6176",
-  "98d20524f1dbbf14",
-  "cab3a36457336593",
-  "652138600b5ab343",
   "9fd8d727df4a1ba3",
   "94b2aa32e1000d6c",
   "f25bed21cce44bfc",
@@ -15524,6 +15531,11 @@
   "e60fee3dd0ddc664",
   "fd2b68e500847f0b",
   "640820d68ff8b092",
-  "6094f63be6793940"
+  "6094f63be6793940",
+  "6537b510c2bd8b7f",
+  "be28f037faeeb26f",
+  "bb0c21032985f90f",
+  "4fdcb55e72eb0c61",
+  "e7598b72a90791e3"
  ]
 }
