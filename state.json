@@ -99,127 +99,29 @@
    "ts": "2026-12-31T04:01:23.918223+00:00",
    "verdict": "mixed",
    "why": "Markets care when stocks, oil, and currency move together because it shows how different parts of the economy interact. However, without more details, it is difficult to draw firm conclusions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOFBYNXVsVkE4NEY0MkdWVlQxOXplTnZBRVhDa0Ffc1hUd0tVMGpLZGx5VWxzekJrXzIxbTctcHhkR3VJSFRadzIwbEZvaWZkcWUwNHNQcmlpZ1dqRHhiS3QxaW1uZUtmcjg1cGkzb2N1TmdIbldsQjgwNkt2RFhzSS1CRnFMYmdfNzk4SkdwZW5aYWg1WE5rUnRTeEtmWV9jQWU1Z1lPbUNoLW9abFpyVmcwaXY0QlVkaWFFUl92UHV2WTNQVjl4eXlQTXFSTGFQRndiUXgwbnREaGZxeTY4bVRXanJPYXJ1YS1jSlA0LWM0QVkwUWNHeNIB-AFBVV95cUxNOFBYNXVsVkE4NEY0MkdWVlQxOXplTnZBRVhDa0Ffc1hUd0tVMGpLZGx5VWxzekJrXzIxbTctcHhkR3VJSFRadzIwbEZvaWZkcWUwNHNQcmlpZ1dqRHhiS3QxaW1uZUtmcjg1cGkzb2N1TmdIbldsQjgwNkt2RFhzSS1CRnFMYmdfNzk4SkdwZW5aYWg1WE5rUnRTeEtmWV9jQWU1Z1lPbUNoLW9abFpyVmcwaXY0QlVkaWFFUl92UHV2WTNQVjl4eXlQTXFSTGFQRndiUXgwbnREaGZxeTY4bVRXanJPYXJ1YS1jSlA0LWM0QVkwUWNHeA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "The year 2026 saw Indian markets impacted by global war, rising oil prices, and interest rates.",
+   "ts": "2026-12-31T04:15:54.430917+00:00",
+   "verdict": "negative",
+   "why": "Markets care about war, oil prices, and interest rates because they directly influence corporate profits and overall economic stability."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVo0QWtMNzB6NTJJNGhkTm9aRVdqYlRJeExDY3EtRTVWdWtJX3pEQ0lwejFES0RSVWcyZVV2Vi1aT2JEUm53ZjdMMU9sV2R4Z19nOHh0bUdhbkttNjIzZElwc3Q2WmdIVGxWTjhWR2pkUTlhTUhIWmM5eUxLNXI2UURYX190Z0hrbnJGUDEzcXF2Q2lFcEdGeUtlcEFMeERpTmZBbXJzOGxhazB5Y0VZRmtybEdWd1c5dnUyMUFENzdsb29Pc2Z2LTFXc0FPMVlwOHFEVHZwTnpHSmxn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (HDFC Sky)",
+   "title": "Global oil prices rose, with Brent crude reaching $87 and WTI climbing 3.4%.",
+   "ts": "2026-12-31T04:15:54.430917+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, which can lead to higher inflation and impact corporate profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "68e9648102240380",
-   "impact": 4,
-   "line": "Trump called the US central bank the most dangerous enemy over its interest rate increases.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1VETm1VaVB0TFJlT2NHbEJYMkdkVkJVSWh6T0lnLXo3OTN5ZHg4ZERUZ2Nucmp5R2xpb3NOVUNDTlZuNHNnb2tMbVM3RFkxamJRaDBQaGZKLW8tdjJMTTlxb2tPYmtEdGVyN0l6a2h5b3NQU25JenVER1l1YzltMERkcmxObEY0RzR1bVI2SkNxbzl0cVBn?oc=5",
-   "norm": "trump calls federal reserve most dangerous enemy over rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Crypto Briefing"
-   ],
-   "title": "Trump calls Federal Reserve ‘most dangerous enemy’ over rate hikes - Crypto Briefing",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-28T18:33:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "c65b0851413b0f56",
-   "impact": 5,
-   "line": "Global oil prices dropped to December lows after comments on Iran from Donald Trump.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1lIdlRLU09Nd2VqZzZhMWdYQWllbDFPSjBfdldnRW8zWDByYUt4OUZ2QnhyUER1NEVnd0tQZEkybXA1eW92QUFFUkk2cmtqcU1FOXhEWW56YlBxeDZrcnkxSVVmWmNUNXkySUIyUHV1dnJOQy1lLVEzeS13ajRWVWVfRWdNcXRxekVhSTRoa3lsX3llYV9USm80YjNoSW9uMFBKbkpST1JveXJ4NElueTdBY01mczRDZloySW1XWmxXT0NjUDZfNHJidTZfbnhYcFFxZA?oc=5",
-   "norm": "oil plunges following trump s words on iran brent crude falls to december lows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "El Constitucional"
-   ],
-   "title": "Oil plunges following Trump's words on Iran: Brent crude falls to December lows - El Constitucional",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T17:26:32+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5ef4d4f5b99ae837",
-   "impact": 3,
-   "line": "Kuwait's Foreign Minister met the OPEC chief to discuss the oil market situation.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQzNFWVhGUjZubzlNeHZRSkRDcmV2ZWlKUnFBX0lOaEMyTjlQN3MxVHd0NUl0SEtUUVIxaVd1dHNxVUxmc1NYdWVTRVNzN3hkV191azFUWjB6MDhRWnFtaXBmT2wyVVJZMjI4U0NlRVI3eDlqZmVVcjZQaUZFaldOaWoxLTVvNkIwNFpHXzJwMnB6SHRoaXQ0c285YjNRMEhwT2JNZ1JGcnTSAawBQVVfeXFMTkRpc3J1NUZLWFZEZnplNmpibGlBbmNXV29xVld6MEtvTG93V1VuR2J1NnZGeFd6TmpZbUNRcEwwSV9xS2ZwdVRFNkt4eVZmczF2bjFIWUZlaVdPaTZ2aDRhUDQ5YkEwOENna0dfM1JuX0k5em9ya3FwbWtfa1NSNGdIN3V5SWd3R0Y4aHQ5SjlCdjlqNExhYmJjQzBpQXlFVDg1dkI3VERWRG5BMg?oc=5",
-   "norm": "fm meets opec chief reviews oil market situation",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "OPEC market reviews can influence global crude oil pricing trends.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "title": "FM meets OPEC chief, reviews oil market situation - Kuwait Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T18:58:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a814446bcc141552",
-   "impact": 5,
-   "line": "US President Donald Trump criticized the Federal Reserve while its chair faces major challenges.",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
-   "norm": "president donald trump just labeled the federal reserve as the country s most dangerous enemy but fed chair kevin warsh has bigger problems to deal with",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "The Motley Fool"
-   ],
-   "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Motley Fool",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-28T18:11:41+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1b0191e5c477d8df",
-   "impact": 5,
-   "line": "Crude oil prices dropped sharply after a sudden overnight price increase.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZEZHlwTFVIT1dfa2VoZmV0RjV6TjlvdFVFbkhyTFotWnc3a252TnBvd1ZyVzI3d29tMzBTMUJUQ1M1WVRVbmJhYjJZb1RUN3hYMXR1QWdGUTYtenA1aGY3TGdhZE1aNGJOYjE2amEyX2hGcXJ0QW1Ec2RPcXp6aG1yRFFBSXRrT2Q5R29qNUsxZw?oc=5",
-   "norm": "crude oil prices pull back sharply after overnight surge",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil prices saw a sharp surge followed by a pullback.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nasdaq"
-   ],
-   "title": "Crude Oil Prices Pull Back Sharply After Overnight Surge - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T19:32:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -9329,7 +9231,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "CNBC TV18"
+    "CNBC TV18",
+    "TradingView"
    ],
    "title": "Sensex Today | Stock Market LIVE Updates: Nifty bulls aim to defend 25,000 on final day of 2026; Oil prices fa - CNBC TV18",
    "topic": "Stock market levels",
@@ -10314,6 +10217,130 @@
    "ts": "2026-12-31T03:47:17+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "8181983c44496bfa",
+   "impact": 5,
+   "line": "The year 2026 saw Indian markets impacted by global war, rising oil prices, and interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOFBYNXVsVkE4NEY0MkdWVlQxOXplTnZBRVhDa0Ffc1hUd0tVMGpLZGx5VWxzekJrXzIxbTctcHhkR3VJSFRadzIwbEZvaWZkcWUwNHNQcmlpZ1dqRHhiS3QxaW1uZUtmcjg1cGkzb2N1TmdIbldsQjgwNkt2RFhzSS1CRnFMYmdfNzk4SkdwZW5aYWg1WE5rUnRTeEtmWV9jQWU1Z1lPbUNoLW9abFpyVmcwaXY0QlVkaWFFUl92UHV2WTNQVjl4eXlQTXFSTGFQRndiUXgwbnREaGZxeTY4bVRXanJPYXJ1YS1jSlA0LWM0QVkwUWNHeNIB-AFBVV95cUxNOFBYNXVsVkE4NEY0MkdWVlQxOXplTnZBRVhDa0Ffc1hUd0tVMGpLZGx5VWxzekJrXzIxbTctcHhkR3VJSFRadzIwbEZvaWZkcWUwNHNQcmlpZ1dqRHhiS3QxaW1uZUtmcjg1cGkzb2N1TmdIbldsQjgwNkt2RFhzSS1CRnFMYmdfNzk4SkdwZW5aYWg1WE5rUnRTeEtmWV9jQWU1Z1lPbUNoLW9abFpyVmcwaXY0QlVkaWFFUl92UHV2WTNQVjl4eXlQTXFSTGFQRndiUXgwbnREaGZxeTY4bVRXanJPYXJ1YS1jSlA0LWM0QVkwUWNHeA?oc=5",
+   "norm": "indian markets in 2026 how war rising oil prices and interest rates affected your money",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rising oil prices directly impact energy companies and costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "Indian markets in 2026: How war, rising oil prices and interest rates affected your money - Moneycontrol.com",
+   "topic": "Indian market year",
+   "ts": "2026-12-31T02:30:50+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4bf6c3f4da9dfe65",
+   "impact": 5,
+   "line": "Global oil prices rose, with Brent crude reaching $87 and WTI climbing 3.4%.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVo0QWtMNzB6NTJJNGhkTm9aRVdqYlRJeExDY3EtRTVWdWtJX3pEQ0lwejFES0RSVWcyZVV2Vi1aT2JEUm53ZjdMMU9sV2R4Z19nOHh0bUdhbkttNjIzZElwc3Q2WmdIVGxWTjhWR2pkUTlhTUhIWmM5eUxLNXI2UURYX190Z0hrbnJGUDEzcXF2Q2lFcEdGeUtlcEFMeERpTmZBbXJzOGxhazB5Y0VZRmtybEdWd1c5dnUyMUFENzdsb29Pc2Z2LTFXc0FPMVlwOHFEVHZwTnpHSmxn?oc=5",
+   "norm": "oil prices today brent at 87 wti climbs 3 4",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "HDFC Sky"
+   ],
+   "title": "Oil Prices Today: Brent at $87, WTI Climbs 3.4% - HDFC Sky",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T03:55:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8f51b0befcbc56ed",
+   "impact": 3,
+   "line": "Crude oil prices are trying to recover from heavily sold-off levels.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3kxVDkwZWctc3plMjJTcWhxUkY2dlZKbDdhd0V6aGFvMjR6MmFUdER5cFlJbi02X19rY1YtYlF0dnh6Yml2bXYyMldkVm5RWmxKcHBPbjFVWkp1ZkJnUnN5bWt2cTRTRDRzeVhpQ1ZJY2MtN3B6ZzVJZkpRYWZVbmV0Zm1hV0dUVmk4VWktYWtodFRXQ3VDTThNdkJZSlB3dlVxQUIwRm9JNHdrcW1GR2pRZnF5enNwRnFMVzRaWk9HX1pUbWZZYzduaVMyRkt3UHZGbzZmX0gtZ1BpUWxQZjln?oc=5",
+   "norm": "crude oil attempts to shake off oversold conditions analysis 31 12 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price attempts to recover from oversold levels.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Economies.com"
+   ],
+   "title": "Crude Oil Attempts to Shake Off Oversold Conditions – Analysis –31-12-2026 - Economies.com",
+   "topic": "Crude oil analysis",
+   "ts": "2026-12-31T02:38:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2d2d00d2a7ec1870",
+   "impact": 3,
+   "line": "A massive fire is currently burning at a crude oil facility in Brazos County.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnJJMlg5b1d3MjU3eFRydWRoV01VWEVBZTROYWpoM25uS3o4ZmZ6ZHRtVjJHRzB3RWdDMS1jWExVMURTOUktaDR5RnJLVk1RZVFIRDRaSlg0cXZrM3M5QXg0akd1WUNFckNyWWx0YmFvNDg0eE1hdnlkUWl5dHkzbi1WOEhfa2g1TDBWdTRvNS0xOXdnbG9fU01yeU1ESlJPYUNFbEd6MWJtcEtIUkFDaVFPa3llQmhkNGoxcVl1R1d5Sk5RQXItekd5RWRIOUwyMnRHMTJMNW51enhkRnlZQU9B?oc=5",
+   "norm": "massive fire continues burning at crude oil facility in brazos county",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Fires at oil facilities can cause temporary supply concerns and price volatility.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "KHOU"
+   ],
+   "title": "Massive fire continues burning at crude oil facility in Brazos County - KHOU",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T04:12:19+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "4320e94f65d5f809",
+   "impact": 3,
+   "line": "The news outlet published its daily stock market preview covering key market indicators like GIFT Nifty and foreign investor data.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORGpnbUh2b09taTdtbEUzYUFFYUlrT1hnd0lNektHMVpxNk9SR3JGa01xR3l2NHZYdEJUOWZJb2JYSnNUMEFSTW5KSHJMbXRGbW5Gc3Q2NDBrOTd3c3VWRjlHNzVCUUdxeG92UldjMG1pNU1mUUd6bDNXcGNCVFhMWHRkcjdMZkg1b2dVVWp2QS1meENMNWR0MlpReW1XM2lFVjVtZUx6V3loM2FlckhxajEzQU9ZRS1ILW90NGxjUm04ZWFhcGlrU0xDZ1hMV2dvc1BCeU5FOUVnak5RTGhGZEFvdFbSAeoBQVVfeXFMTUFzTW11QmltaXE2VWRuelZNRVNGcVdUNzUyQVA3cDlJUUwyeVJFb2NvcWhqbXZkOWIwWVNZVkEzaXZVWktrQ0xyVkMyM2gtYkhJMHRXb2NueHJYcFZpajB5el9POWNEUjVPb1Y2VEE2Z0dXQmxLWnR1ZmNQYnBvSDJnelo3dzJpbHJpaEdyREwxSWpzWW5tWGdteDR2RjJXSHFGbHFLaXRZVnEyQ2hzNnh5MGJWaFlMcEhfb2R6blNZWlc5UVo1bWNTN3l5aGNjZW5vc2xKMTVkaXZwM2ppTFVBWVRIb1ZuXzFn?oc=5",
+   "norm": "stock market today dec 31 gift nifty fii data dow futures nifty prediction",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Stock Market Today, Dec 31: GIFT Nifty, FII Data, Dow Futures & Nifty Prediction - ET Now",
+   "topic": "daily market indicators",
+   "ts": "2026-12-31T01:09:09+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -11373,36 +11400,6 @@
   }
  ],
  "seen": [
-  "8c36ef7891bbbeb8",
-  "fc9ba1490f667512",
-  "b6534379d6f0d24d",
-  "e1d1e8d3cea17790",
-  "70ea41fb363ca7f8",
-  "716d7ff6e4baedb3",
-  "16eec05c18050270",
-  "6a44e1547c01fb0d",
-  "456c7cf4ecdbf2e1",
-  "97fcefeb75062f77",
-  "5f6e08fde28de4c5",
-  "36264fba4c0025d8",
-  "4fe493bb9dcfad8e",
-  "56d598ac7cf17747",
-  "264b21c51b8b0c0d",
-  "4eacd083ec28f673",
-  "db1a9dc17b4b943e",
-  "9fafefb975b9d249",
-  "cda2dcff4ab6c0e3",
-  "e1f0f8e61dc9616d",
-  "3e35dda1ab439c0f",
-  "62d41a30a8daeca1",
-  "08db3bc4f2095262",
-  "e1a5edc5f503e83c",
-  "919dfe21e87709a6",
-  "19cdf4423663a8ea",
-  "5eb84f41cf396855",
-  "1eabf1a702a8b376",
-  "6d7ad8707352a531",
-  "76fe4ff2fa22c3f5",
   "20741e48680a53e4",
   "af14d65469b238bb",
   "4b3d573a4410f653",
@@ -15372,6 +15369,36 @@
   "0536a485fbdeb29b",
   "e571ec6ffd01c24a",
   "e6027e2b50e4a63e",
-  "cf4ef5e5ce9a5681"
+  "cf4ef5e5ce9a5681",
+  "3309aa6ec4a38595",
+  "f2962a54c6551bac",
+  "bf6a770ed0fc14a7",
+  "b4ca13160e718028",
+  "8bd58f7e6d707cb0",
+  "8f859be1af1b9b36",
+  "6c4211c0f165dd26",
+  "589128847a31579e",
+  "4217f1f5f789520c",
+  "4252f7e981b72212",
+  "d97c85ba7ec1c979",
+  "4a134262dc3dc3c2",
+  "a1259a04b13b480f",
+  "e429eab4d48a3afc",
+  "3340274a1774c7b6",
+  "7c0eaf860618e73e",
+  "121d96ae1582db81",
+  "1f0da58ff126a352",
+  "66790cb5950541fe",
+  "ce2adb61011d4097",
+  "554a5349ba015171",
+  "66ded333cf755b69",
+  "8b39820db4d2a2f9",
+  "88b0997873892ea7",
+  "8181983c44496bfa",
+  "4bf6c3f4da9dfe65",
+  "8dda047188204aac",
+  "8f51b0befcbc56ed",
+  "2d2d00d2a7ec1870",
+  "4320e94f65d5f809"
  ]
 }
