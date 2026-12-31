@@ -209,35 +209,19 @@
    "ts": "2026-12-31T21:31:11.808499+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil prices and sliding stocks signal higher costs and economic stress globally, which can spill over into India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFFTWlFSUDRTTWh2WkFRZUZaY0RnOGNBMHJhOGloWjBRNS1qZEZSbVoxZ3dvelcxMWs2ZjNXaEVxQnRfcEdDMWlwVHVWRGVER1IzbDByUXhXZTAyZVpWbENGTTlNWkZfdTJST1Nmek1jUm11R19hN1VzTkJHWWY3T1kwbEdQTXdCcTFrYVRKNTNad3pyUV91U3RsRUZSaFNzamc4?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Barchart.com)",
+   "title": "Stock markets fell globally as crude oil prices jumped due to fears of a war involving Iran.",
+   "ts": "2026-12-31T21:45:52.268743+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices can increase inflation and business costs, which hurts company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b18a4471042a0276",
-   "impact": 5,
-   "line": "Brent crude oil closed below US$90 per barrel on December 29 despite attacks on Gulf oil tankers.",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5",
-   "norm": "brent ends below us 90 on dec 29 despite gulf tanker attacks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil benchmark prices reduce input costs and revenue metrics for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Nation Thailand"
-   ],
-   "title": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks - Nation Thailand",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T23:59:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -9549,7 +9533,8 @@
     "Boston Herald",
     "BNN Bloomberg",
     "Tahlequah Daily Press",
-    "Indianapolis Business Journal"
+    "Indianapolis Business Journal",
+    "Clinton Herald"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10625,17 +10610,43 @@
    "ts": "2026-12-31T19:22:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5e325268f3070f28",
+   "impact": 5,
+   "line": "Stock markets fell globally as crude oil prices jumped due to fears of a war involving Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFFTWlFSUDRTTWh2WkFRZUZaY0RnOGNBMHJhOGloWjBRNS1qZEZSbVoxZ3dvelcxMWs2ZjNXaEVxQnRfcEdDMWlwVHVWRGVER1IzbDByUXhXZTAyZVpWbENGTTlNWkZfdTJST1Nmek1jUm11R19hN1VzTkJHWWY3T1kwbEdQTXdCcTFrYVRKNTNad3pyUV91U3RsRUZSaFNzamc4?oc=5",
+   "norm": "stocks settle lower as crude oil surges on iran war fears",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices surged due to war fears.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Barchart.com"
+   ],
+   "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Barchart.com",
+   "topic": "Crude oil supply",
+   "ts": "2026-12-31T21:28:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 4
+   "fails": 5
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 4
+   "fails": 5
   }
  },
  "initialized": true,
@@ -11694,13 +11705,6 @@
   }
  ],
  "seen": [
-  "49129212cad2998a",
-  "1ba2252be81dba38",
-  "ceaa7e8d612bade5",
-  "4d496eb9d2157196",
-  "dc91d7f1ac203d1e",
-  "bd5ce97d8fad20a7",
-  "575e615eb1f3154d",
   "5a46e97bb568dff5",
   "0a5200f1e1ef2efc",
   "804a79a2e4cae5e2",
@@ -15693,6 +15697,13 @@
   "7cfb1037f7ee089f",
   "ba11629398863276",
   "462cd6f8b7420076",
-  "7259c1672c09c79b"
+  "7259c1672c09c79b",
+  "25c24e706328a046",
+  "5e325268f3070f28",
+  "f62934bab7e73d93",
+  "76c350703e97cf94",
+  "98d926dc6e652126",
+  "70a05eca2e64900e",
+  "9d9951b7ca13f7d1"
  ]
 }
