@@ -129,88 +129,29 @@
    "ts": "2026-12-31T10:01:28.301027+00:00",
    "verdict": "mixed",
    "why": "Markets watch central bank priorities closely to understand future interest rate paths and currency interventions."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkw3MUl4SFl1TkwtRVNlWUFxNGQwVE82NjVFcjl2RzFscDBSTER2N0NMUldQZ1VUcDdjejl3YkV0QjNSczR2WEs2djBHS2IxbllRa1p0MVF4WF9sYzZmMm1Nd0Q0QlZUbzlqblhFV0w2U3loc1FhTUdmNFZwQnZFT21ySjNMbGtSMWFFbTd0MlYzWW1MQ0VCWGFHSmdtd2gxcjVyU3FQM0VBcEQzQXlwWURwS1Z2a0Q4?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (kalkine.ca)",
+   "title": "The article discusses the outlook for US central bank interest rates in the year 2027.",
+   "ts": "2026-12-31T10:15:56.659549+00:00",
+   "verdict": "mixed",
+   "why": "Changes in US interest rates influence global money flows and currency values, including the Indian rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHZKMmZlTm1oZG9XRTRPTHJ0YjZxNGtVdXQzYVdFNWVIQVdLRTJFTWpPelBYTWFwdFA2N2VEZ01yaEgyLWVaY1h0dnAwcF9ZWkQ1alQ2WnFoNlBZa2tMXzNrX3lzd2lJUkhlUDNpR25FelV2Zkx5eDJiS0VlaktoNHMyMjAzUQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (India Briefing)",
+   "title": "An agreement between India and the European Union discusses tariff concessions and market access for electronics.",
+   "ts": "2026-12-31T10:15:56.659549+00:00",
+   "verdict": "positive",
+   "why": "Trade pacts can change costs and profits for businesses operating across borders."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "65b754d6be286d1b",
-   "impact": 7,
-   "line": "Global crude oil prices rose above $91 per barrel following tanker attacks near Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYzdEaE1GNWZDeDRVb21DTE5rWDhTNWg2blFKNEprZXlSZjBBQWwySXhjTzljR0JCMTFXMFZpUm96RkFEbVp3TTEtczI2bm5NUFRwNmEydFdta1pFME9yZWp2RFpiX3o5UVVCSDRvQXVXYnlsMTZKbmpnTHYwZFp5MUFkUHV0eDREUGxwNzROZkZ0dkwzaUdWQWZaRktKZw?oc=5",
-   "norm": "brent recovers above 91 as hormuz tanker attacks raise supply concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream oil companies while squeezing margins for downstream refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -4,
-   "sources": [
-    "PrimeXBT"
-   ],
-   "title": "Brent Recovers Above $91 as Hormuz Tanker Attacks Raise Supply Concerns - PrimeXBT",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T07:02:26+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "80900543c5ac9d55",
-   "impact": 5,
-   "line": "The Indian rupee fell close to a four-week low due to a strong global dollar and foreign investors pulling money out.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWFBUk9YREc0cndGdUloaVctdmxWM2JjVjZXc3I1MWhlU0ZRWi1UdVVuTWRzMTR5SFBneU1ETjFKTjAzT1lsMndiQ3NTb2k4d1NsS19YT0VYUEFIbXpVUGJxU2hrNTUyMXh4aFFIWHVfdG93U3hvc2lBOXZmWnFsamlJUXpJLVB1TDlfY01ZaWUyVEpJVS1BQTZHOGxDRVVUamtWOG1OMFZ6dlJqSkdVdXUzTXZOM1k5YUE?oc=5",
-   "norm": "rupee nears 4 week low as strong dollar and fii outflows weigh on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Weaker rupee makes imported crude oil more expensive.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Rupee Nears 4-Week Low as Strong Dollar and FII Outflows Weigh on Sentiment - Investing.com India",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-29T05:17:21+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "645911103e740922",
-   "impact": 6,
-   "line": "Experts predict that Brent crude oil prices could drop significantly in the near future.",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNW03d3RkM3dDYWZ2dVJSZmd1akpDQlhTcGlCZ25IbHk5MTlVNkQtMmR0TW9tWV9UeXpJU01TNHhlVUdfX2R2SlpYbDVwYm1qX2dPR3MzeGEzX2hDWnFVczcxdmxnQkw4eTVLLWVsNnVoYkNyM1BGWHBnU0g0QzJyVlFYSkJXazh5ZF9QcGl3SUNZdFFuZEtCOU1fdklib2liWjhucW4ySQ?oc=5",
-   "norm": "brent crude may fall up to 30 pc to 63 in near term",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Investment Guru India",
-    "The Rahnuma Daily"
-   ],
-   "title": "Brent crude may fall up to 30 pc to $63 in near term - Investment Guru India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T07:18:28+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10399,6 +10340,72 @@
    "ts": "2026-12-31T08:45:08+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "3a7f8fa85fb3d12e",
+   "impact": 5,
+   "line": "The article discusses the outlook for US central bank interest rates in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkw3MUl4SFl1TkwtRVNlWUFxNGQwVE82NjVFcjl2RzFscDBSTER2N0NMUldQZ1VUcDdjejl3YkV0QjNSczR2WEs2djBHS2IxbllRa1p0MVF4WF9sYzZmMm1Nd0Q0QlZUbzlqblhFV0w2U3loc1FhTUdmNFZwQnZFT21ySjNMbGtSMWFFbTd0MlYzWW1MQ0VCWGFHSmdtd2gxcjVyU3FQM0VBcEQzQXlwWURwS1Z2a0Q4?oc=5",
+   "norm": "federal reserve interest rate outlook what the world economy must watch in 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Federal Reserve Interest-Rate Outlook: What the World Economy Must Watch in 2027 - kalkine.ca",
+   "topic": "US interest rates",
+   "ts": "2026-12-31T09:27:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "9301cd5ccb499c21",
+   "impact": 5,
+   "line": "An agreement between India and the European Union discusses tariff concessions and market access for electronics.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHZKMmZlTm1oZG9XRTRPTHJ0YjZxNGtVdXQzYVdFNWVIQVdLRTJFTWpPelBYTWFwdFA2N2VEZ01yaEgyLWVaY1h0dnAwcF9ZWkQ1alQ2WnFoNlBZa2tMXzNrX3lzd2lJUkhlUDNpR25FelV2Zkx5eDJiS0VlaktoNHMyMjAzUQ?oc=5",
+   "norm": "india eu fta benefits for electronics tariff concessions and market access",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "India Briefing"
+   ],
+   "title": "India-EU FTA Benefits for Electronics: Tariff Concessions and Market Access - India Briefing",
+   "topic": "India-EU FTA electronics",
+   "ts": "2026-12-31T10:12:14+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "f12bc1861e092362",
+   "impact": 3,
+   "line": "The United States has put a 15 percent tax on imported refined copper, but this will have a limited impact on India.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2g4YTlLdV9PMUN1Q1NoTmZ4b1dwX2d3WFh2cUkzNVFQb2FOT05jaUotSDNNSnd5cjhNYjFZUUpHLV9wR0NnVmNJbmtuYTU2SUpKRUNZWVd3d0I3US1SLU41RlRDWVE5VzdGUXhPS2Ria0VZdHVyRnVwWDhuVTF2MHJmcC1fekFrRE9sWW5IVkhXaWduNEJpS1BoLTFzaUlEQVlQcGlvTDFUelhFdWxCcVZjdGx0am9CNllkb2RwYjdLSWo4akw0ZGEwNFY4ZUdha2V1SjVnU2FEaFZUbHRiMTlUUEXSAeoBQVVfeXFMUE93T1E0Qk8yYXZuUDdhM3ZmMDdycnlybE96bGFCRERVTWNWMWpuN2tWNXBrN3RHUG04ZlRQRUwyd3VES3QzY3pKS2ItSU9GQm1DbE5WNjNhT1hPQjZyODd2MDVQU08yOHVGQlZTdm9vSDhoaDdleDh2X2lHS3JjdGpWRVBqV216Mm1JZWJqLVlMbWVtU3YyZGx0MGdtV203dHhTakRPZHVrS2R5NjVpOVJsUEd5X084QWRuaTV1dURrb2FHTFpVSVJPUzJ4RzFJeWtLUnlsMlRqOElMM0xDWXlzNU1LaHp0bEdn?oc=5",
+   "norm": "us imposes 15 tariff on refined copper imports limited impact on india",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US tariff on refined copper may shift global metal trade patterns.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "US imposes 15% tariff on refined copper imports; limited impact on India - Business Standard",
+   "topic": "US copper tariffs",
+   "ts": "2026-12-31T10:01:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10419,7 +10426,6 @@
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
   "2ed8713d92f7a66c": 1,
-  "3a7f8fa85fb3d12e": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10450,12 +10456,15 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "cb8dca361f73fb08": 1,
   "d5a74427ca9602e0": 2,
+  "dfb45eb0db19272c": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "f93d8a0066453758": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11461,19 +11470,6 @@
   }
  ],
  "seen": [
-  "8fa8acc6a848c690",
-  "ed0d3c75de08e1bb",
-  "c2e2c88cd96011ea",
-  "b79b0d3a72656c6e",
-  "f205cb24b1f9469c",
-  "64b429560135884f",
-  "91a6a2878f74f5eb",
-  "c20f10778762f6d8",
-  "7f44d5922a3cfc71",
-  "cda18a3400905887",
-  "cae1ff3425bd10f0",
-  "e5d663452147a720",
-  "6c0be2f0fc105932",
   "9d59209ccfd7f517",
   "6d475dfa7b6b132e",
   "3acb7104a631b2c8",
@@ -15460,6 +15456,19 @@
   "b5ebe5379bab1402",
   "26e414f2a3cab3f4",
   "3ac60d6e6eadc1c5",
-  "70f68fa07afeb254"
+  "70f68fa07afeb254",
+  "ebc3fbf75d41f6c2",
+  "13f76d7a8028b09f",
+  "c1eb65b8332b724c",
+  "5bfd6b3f8e0d5d70",
+  "3fc46ea2e396976a",
+  "7f8a39f96fa07857",
+  "02d79d122b479b20",
+  "f9af75baae552b9b",
+  "43643f3a20a20e4c",
+  "ddcf83e6cebe1ed3",
+  "3a7f8fa85fb3d12e",
+  "9301cd5ccb499c21",
+  "f12bc1861e092362"
  ]
 }
