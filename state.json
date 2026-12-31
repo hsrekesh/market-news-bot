@@ -39,101 +39,19 @@
    "ts": "2026-12-31T03:15:55.050253+00:00",
    "verdict": "negative",
    "why": "Markets care about year-end closing figures because they set the baseline mood and valuation for the start of the new year."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUkxwOHlkMl9WYllwOHZkenJ2TFY3ZEIyXzhFeklBVGlBZ3ppdEQ4ZUtGdDZqY2ljdkRDcWtrNm56ZlVqOWNBSklzNWFGSnhJdHVfZUEtVHczbDdNSlJ4aXNTcEJ2TjBneWJqNUtYLVFRdnAwT05wVXZGT3NVODRWRk4wSFlXU25lVWhWeC1XWU8zMDNWSGV1Z3VfaDZxWHVlTzVvZWFLTzRMM1VoNC12ZldjUFVqOXc1NFNWVGpoSFRCV0pjQklHM1VkUDc5N2k3ajJNZDhYQXVjbTA5dlU1RdIB5gFBVV95cUxOTkVLWGdsN0pnWXpFakVfZTJmazBfS1RvdmdvcDNZZ3hhbDJwVU5ySGgwVTYtV2stSnhIaTQ1cHhFbzB3dmFWUFcyVGQ0eHNoVTAybk5XaTI5NjZCYUVXeVQ2ZzdlRF9zRUI0UVdnVHRmN3BUbHA5SHkzUTZpWkg5VGlwTHZvV3lwN0x3cnZrcXNQQUNRMEg5aUdzV0s3RkFPZ1dLeXU3LTBjc2lyenhwbzA0Z25rcEVNbjFSSFRMQ0xuaXp6RGJTY09WcW5QaTZrSXJuOXFnR0g4ZTlWWjBWSzlHSVp1Zw?oc=5",
+   "sec": "Auto",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "India has reduced import taxes on liquor and cars from the United Kingdom starting January 1 under a trade deal.",
+   "ts": "2026-12-31T03:31:16.280470+00:00",
+   "verdict": "positive",
+   "why": "Markets care because changes in import taxes alter business costs and competition for global goods entering India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "80120f28a99d1a01",
-   "impact": 3,
-   "line": "Brent crude oil prices stayed above $88 despite a U.S. strike on Cuba.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2NiWjNmX29kSDBHRXBOcTFKM0xWZUQ4c3lvSlRxMTRFTjVmM0JzWC1MUDdTeGdPeG41WUdJR3lPQzctamxMVjM5aHNHUWFJYy1DeloyNUZHNDlvMzFzcF9RSUg0M3V4ZjZTSFFYSFFBMTFSaXI1bENzWVVBRzl4cGN3?oc=5",
-   "norm": "brent holds above 88 as oil markets shrug off u s strike on cuba",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices remain stable above $88 despite geopolitical events.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent holds above $88 as oil markets shrug off U.S. strike on Cuba - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T15:37:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f15e5835722301db",
-   "impact": 5,
-   "line": "Crude oil prices fell because tensions involving Iran decreased.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHJNZGVfYWJzMnZzMkthdi1rQkhVUHFueFVTa3pyUUxfS2pyQWRobUYtLXpQaWpDZzlITkJ6UHZyWW1EWXg4aTUwTkJtUmtNS3pYQ2UwWmxGUVpiSWZTYTh5ZGdxVl83cjRveVdKeGhVMGFlS1h5VDdnZWgtc084RmxjTDlkNkQ3ZlE?oc=5",
-   "norm": "how crude oil slipped lower as iran tensions eased",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices slipped lower.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "kalkine.com"
-   ],
-   "title": "How Crude Oil Slipped Lower as Iran Tensions Eased - kalkine.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-28T14:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "e88cdad853310f85",
-   "impact": 3,
-   "line": "Bitcoin's price dropped into the $47,000 range due to a Cuba strike and tighter US monetary policy.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmp5ODV3QjVOV2xqdVAyVXFpWVBEc3JWUlZBU1lqTXoxMUhydVNWMWhlWGN5dWJsaE1mVE1CUy1MVDcxQ1pzd2VnV1RDNDNSSFFQNnRUQmNrSVNhSnJwS3dhMVV0X2RyUG4wYnQtLVdGM3J1UFBsT1g4Q21LR2EyUVp0VXhxOS1OY1lQWUlCTUotaWt3UDUyRWlpZlZDWG5JN2JqR2pBLVNVeThfYkpCZ0tqM2staTFJanptRHE2SGM?oc=5",
-   "norm": "bitcoin plunges into 47 000s as cuba strike and federal reserve tightening cloud us 50 000 outlook",
-   "official": false,
-   "sectors": [],
-   "sentiment": -3,
-   "sources": [
-    "Dimsum Daily"
-   ],
-   "title": "Bitcoin plunges into $47,000s as Cuba strike and Federal Reserve tightening cloud US$50,000 outlook - Dimsum Daily",
-   "topic": "Bitcoin price drop",
-   "ts": "2026-12-28T15:12:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "cc637da43b78f15f",
-   "impact": 5,
-   "line": "Steady third-quarter financial results and possible price increases could benefit listed telecom companies.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmZweXdmSjhvVGltXzNZTVFCS3lIM0xtOFotMWNHbDVVcVVwV096TEh3LXQ4MmcySFp6R19oa1F6MDRscHY4VmZFbmhLTXN4ME12ek5YQkYxMW9LM0E4VjV6SldQVkgxdi04bkV6YU5HVm5hQjFyckdfOGRvM0RPRGtvVkRWNnU0UDJzVlMyMDlOVEM0d2xpYVNJWEM2UGFQOC1WcERpOWJLNmhBekpvYXpJck4wVkZQd000Z2F5RnJYTVpyaExvX0pZWG1FYWI2dGVTb9IB2gFBVV95cUxQM2VmN1ZHeHpmLWM1bnRlX2hLcFRmQWt0VGMtRUIxQjZTT1FzNnVEcVJBZ2ZWMDRJdkl5cWc3dlpCYi1pLWFJMWtyOWoxdVp2bldVNXdlRkxIb25qSWJiM3lOdVhWNUg1cllNWnh6UnVlYkJ5UXZ2YUR0N1FpS1hDQzVfNktrWUxoX3MwRnlNT3ZZTUc1YlJSNEk1MG04cWdEbUFiM3NJSTBiUnlReFQ2ckZGX3lrcHZ5RGlDTGctRkhwYUUxTl9MVlA2NGswMG51NkVHUF96TXp0UQ?oc=5",
-   "norm": "steady q3 earnings potential tariff hikes offer upside to listed telcos",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Steady Q3 earnings, potential tariff hikes offer upside to listed telcos - Business Standard",
-   "topic": "Telecom sector earnings",
-   "ts": "2026-12-28T15:41:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10126,7 +10044,8 @@
    "sentiment": -2,
    "sources": [
     "marketscreener.com",
-    "Reuters"
+    "Reuters",
+    "The Economic Times"
    ],
    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - marketscreener.com",
    "topic": "Rupee pressure",
@@ -10237,6 +10156,109 @@
    "ts": "2026-12-31T03:05:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bfae69c505fe750f",
+   "impact": 4,
+   "line": "Chennai Port and CPCL grew their crude oil handling by 20.8 percent.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNkltZjhQUjYwSlBCeml3TW1raEQ3MWNLLVBHUDlTTGMzb3FqbUFtUC1pbmRDdC11T2ZBMkdXUE9sUVZkcHRrdW82RUJWOTJJMEZLSEluR1RwU29pUnVWX1hHa0k5WThXSkxsSnpWVmxVbEJHMjFJaVdBbGFJYVMyaEFlZTlRdW1uclZTd3gtbEhzN1JUTUJDSmZNazZzRmJDUHdILUsxU0dZQnluNlF1Zkx5OEtNUmlLd2FRLWlNMFVwcVdESmE4S2p2c3Y1dw?oc=5",
+   "norm": "chennai port and cpcl strengthen two decade partnership crude oil handling registers 20 8 growth",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Growth in crude oil handling points to strong operational activity for refineries.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Higher port handling volumes reflect better infrastructure utilization.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "India Shipping News"
+   ],
+   "title": "Chennai Port and CPCL strengthen two-decade partnership; Crude oil handling registers 20.8% growth - India Shipping News",
+   "topic": "Crude oil handling",
+   "ts": "2026-12-31T03:08:17+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "edb6e0f10427a583",
+   "impact": 5,
+   "line": "India has reduced import taxes on liquor and cars from the United Kingdom starting January 1 under a trade deal.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUkxwOHlkMl9WYllwOHZkenJ2TFY3ZEIyXzhFeklBVGlBZ3ppdEQ4ZUtGdDZqY2ljdkRDcWtrNm56ZlVqOWNBSklzNWFGSnhJdHVfZUEtVHczbDdNSlJ4aXNTcEJ2TjBneWJqNUtYLVFRdnAwT05wVXZGT3NVODRWRk4wSFlXU25lVWhWeC1XWU8zMDNWSGV1Z3VfaDZxWHVlTzVvZWFLTzRMM1VoNC12ZldjUFVqOXc1NFNWVGpoSFRCV0pjQklHM1VkUDc5N2k3ajJNZDhYQXVjbTA5dlU1RdIB5gFBVV95cUxOTkVLWGdsN0pnWXpFakVfZTJmazBfS1RvdmdvcDNZZ3hhbDJwVU5ySGgwVTYtV2stSnhIaTQ1cHhFbzB3dmFWUFcyVGQ0eHNoVTAybk5XaTI5NjZCYUVXeVQ2ZzdlRF9zRUI0UVdnVHRmN3BUbHA5SHkzUTZpWkg5VGlwTHZvV3lwN0x3cnZrcXNQQUNRMEg5aUdzV0s3RkFPZ1dLeXU3LTBjc2lyenhwbzA0Z25rcEVNbjFSSFRMQ0xuaXp6RGJTY09WcW5QaTZrSXJuOXFnR0g4ZTlWWjBWSzlHSVp1Zw?oc=5",
+   "norm": "india slashes uk liquor car tariffs from jan 1 under trade deal check the new rates here",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on UK cars change the competitive landscape for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "India slashes UK liquor & car tariffs from Jan 1 under trade deal. Check the new rates here - Business Today",
+   "topic": "UK India trade deal",
+   "ts": "2026-12-31T02:52:59+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "25b75018fc97bd7a",
+   "impact": 3,
+   "line": "A short 48-hour ceasefire has started between Russia and Ukraine following a deadly strike claim.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlhoS1lGazdHalJaMktqUmpIU0ctYXQ2MlBiY28weGVURG9rTGw4bnZMZGVFNmdjbll2YTRtcDhaWDd5VmhGNmhjdEYzRTBrQTV0ZmJXRGRub0Jma2xSMTRUODlsTnEwaTdFclJHMk9uRWNVNDJ1Z01wd085TnFqMnB5d0V1dVZlUUlmWHhwRGd1WGRkcTdIM0o2MUliUGg1T0RiT3FIZUVkU1lwN1Z2aV9KdWZfY3VsbWRn0gHIAUFVX3lxTE9nRDVScDR1ci1MYUYydHVFbkdfWnplVUk0NzNSR2hrQXpyQjd0VGIwalhsVVI3V1Z3M3BHc3VxaExOZGI3Z2RPWGlKUFZEa081bFRXS2NIWEJWcS0wSW5INEJNSTg0T0Y0bV9NLXdFdGFoTzlrUlM4QXd4aGE4TzVNVmVUM3ZSZjRSWXBtLWNZYUR3X0plUm5Ib2tpMXhvR2otZzRnMkdacWJKOVlsTHN2UlUwTk5tanMzMURTaVJoaEFGcWY4YWU0?oc=5",
+   "norm": "russia ukraine 48 hour ceasefire begins as moscow slleges deadly lgov strike",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Outlook India"
+   ],
+   "title": "Russia-Ukraine 48-Hour Ceasefire Begins As Moscow Slleges Deadly Lgov Strike - Outlook India",
+   "topic": "Russia-Ukraine ceasefire",
+   "ts": "2026-12-31T02:27:30+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e3a5a677013d3834",
+   "impact": 4,
+   "line": "The United States is planning to put a 15 percent tax on imported refined copper starting January 1, 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS3lIbGE1YlFjOUhCMXJxVFBsOGtkNmJjU05Oa3FjdjVfR29hUnV1MjBvSDBPQndJVTJ3U0ViQTlDQWdMU2d3SjltMHI3blN5ZUtsRXVFeDE1MU9icG5UaXZRZTdadWszemVIUXkzeXdKNzVka0hZd2VINXFXWF9vWFlxZkJEeGY5NnZVNWdvMlY2dzF4dlViUEtwXy1ObDVjci03Vng0WDFyUmd1ZFRoTG1pZ1lUSXNFbGZkeW9oX25GNUhWMElCdUxtZmFQbWs0UThObS1KbzU5WVcwX2ktQlFVOG9NbWfSAewBQVVfeXFMTW4yYXIweEVudUxxVlFGU1BBREZSOTJTZkNnb252WElDVWdoRFcwWjhvRmVoTGZGWUFuN0hGQVBkb2dKWjlxYVYyRnFNMnhSallteUtoT3lsR2l0YW8yWlI4c0lsZmlXMnRMTXdGZ2oyU1RlZVV4SUoxXzE2WkxDNEUxWVVLSjJYVjJCQXNzR0E3RXZ6ckY1bm5kVUJIU2g3M25jcmlncEVyNVZyamdOZTU0dkE3cmo1T2luQXhWSmZOQ3JmRlpvT2Y2TVl5RDlGLWR6bzB5akdsSkhITEZUS0tVY2Q2NHByZTRLSDc?oc=5",
+   "norm": "us to impose 15 tariff on imports of refined copper from january 1 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US tariffs on refined copper change global trade patterns and affect international metal prices.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027 - The Economic Times",
+   "topic": "US copper tariff",
+   "ts": "2026-12-31T02:57:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
@@ -10285,8 +10307,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "e3a5a677013d3834": 1,
-  "edb6e0f10427a583": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -11297,17 +11317,6 @@
   }
  ],
  "seen": [
-  "b31d0f0ff6e4fadf",
-  "c7d03309e51decb7",
-  "4436d505eceb43e0",
-  "e462e4f817626708",
-  "f0b2bd3aff97a3eb",
-  "62cedc1453580c19",
-  "379103f020be3c62",
-  "9241228ddc082c1c",
-  "64861ef997b420fd",
-  "8e2d94e6c21220c3",
-  "e1ae16bca0e8fbe6",
   "36f591871ab526c0",
   "fa18b15972136ffe",
   "bf7ec583bb687ecc",
@@ -15296,6 +15305,17 @@
   "088b7bb2eecd3272",
   "b600a50b135ee3b7",
   "353829c0159a0ded",
-  "6ebeff6eb98f3495"
+  "6ebeff6eb98f3495",
+  "8c778852c9d076e8",
+  "ce303463f8d8f41d",
+  "7764483556b555c7",
+  "b17a1be9257e1317",
+  "b9a8dce371bd19db",
+  "0808680d0ac3405f",
+  "6eeb4971c234d685",
+  "bfae69c505fe750f",
+  "edb6e0f10427a583",
+  "25b75018fc97bd7a",
+  "e3a5a677013d3834"
  ]
 }
