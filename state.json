@@ -244,58 +244,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "d1eb540bce490a39",
-   "impact": 6,
-   "line": "Brent crude oil prices rose toward $91 per barrel after two oil tankers were attacked near Oman.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTZuUkJCVXpLWVZUSU1VZFEzOHhSM1llUjloWjRvNFE2NGNPZ1hOcHJfT3g1VHNqbXhwQlhHSTNkaWpYbUJtaWI2QXVZanBQaU4tT2Y0dXZtWElrVk1QV2tCM3VWQXY0aEN1Tzh4YVR6TU1tOC1QZDgtblpOU0NBdzdtbEVsLVItMUxlMVBOY3J3cGI5RDJzamtFQQ?oc=5",
-   "norm": "brent crude rose toward 91 after two oil tankers were hit near oman",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices increase revenues for oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Informat.ro"
-   ],
-   "title": "Brent crude rose toward $91 after two oil tankers were hit near Oman - Informat.ro",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T08:49:55+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "26dd411d0a76feee",
-   "impact": 5,
-   "line": "SEBI rolled back certain disclosure rules for foreign portfolio investors, which may attract boutique special situation funds.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWlTcm1TajZDQ0I5QXJIQVpZNXlPbkVJVVdac3RGSlBZTTYtdmduX3FwWGNlenF4dmQ0ZktmZTA0YWFEdzZLa1hsOWtWU04zRVpwY0dtbmlZelhkLWVGQ1ZGZURTdEVBdDU4MXF5R0tlQVB0VllEVzFJMHBCSUtnZjN3SzFOczdOTlZiVV8wV0UxZnZjQ19Dd184SjhhWm9kSHBTYjJBdmZvd3J5LU01NjZBNDZNNnp4NjFqcEU2cFJ4NzZuMUI0WmpmQjZEYlVsemQ5T2ZSTks2TC1fSXFJa1RxNHZKZ9IB6wFBVV95cUxPOWM2VlBSY0RzNDJ2a0JESTNvNVlHSEhjRjRCc1gwR3lQMHc5aHFJcWhjelpzNXNxeGl4eTNqaWFXVGljbElVXzNmT05sQThKTFBaRG5Kbk9jczZDUEN2QjVhYnRDaHpqQmpoMl9JZ3o4VEZ2c1hLbGFMMjhUbU1sYTdsVmFFamdHU05oTlRvd1VRaWk4bkRVT3NjQy1kMkhDQll5Vjg3TndBU2JfSlR2TlIwRXJPVnRZZlpZLVpFZm0zWVZRbVpLRFNReVJ4ckNuck1VZjBkaEdkQm9zdm9vcXNlVGwzWV9hWE1r?oc=5",
-   "norm": "sebi s rollback of fpi disclosure norms may lure back boutique special situation funds",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Easier foreign investment rules can increase overall activity in financial markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "SEBI's rollback of FPI disclosure norms may lure back boutique special situation funds - Moneycontrol.com",
-   "topic": "FPI disclosure norms",
-   "ts": "2026-12-29T09:03:57+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "b99fcbd0e46c2ab9",
    "impact": 3,
@@ -10503,6 +10451,58 @@
    "ts": "2026-12-31T10:06:31+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "c5c1a815048e3f8c",
+   "impact": 3,
+   "line": "The Reserve Bank of India announced the results of a conversion auction for state government bonds.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296",
+   "norm": "result conversion switch auction of state government securities",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Banks hold government bonds, so debt management auctions affect their portfolios.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Result: Conversion/Switch Auction of State Government Securities",
+   "topic": "State Government Securities",
+   "ts": "2026-12-31T11:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "56c185f4e3db5a50",
+   "impact": 4,
+   "line": "India is cutting taxes on UK whisky and cars starting in January 2027.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWtXR3FQSVZaS0pKRndtcGRlQ3BTOVprQU9LWUNCeWlyRGJ2UmxxaVdWeF9INkk0Qk5KSzEwZG9UaTVUaUZ0Q00zQXY3N1dYREZFLVVIQkpBYThZMWNsd1lXSFFuRzJyOFkwRVhUbElULVgzMExRb0hqRFVNV0JJd1g1NTRoSWl3Qk1ocHREOHdWSGJvLVdiR0NqVUpsTTJvdWdrMNIBqgFBVV95cUxQSGU1ZVd5ZTJwQnBpSkFxbEMzOXhRcmhySjJaSzBsX2tiVUMyZkg0UnVoQWlublpySnZiOWpCeXpJUWk1OTRXTXdyaG12OXo3ZUpIVS1oMG50UHdLVlp1M2YwbllIV0tVNXpVRzdZcWZIUGhXam9LSGpVN3BSamhTT01MX0lwUHhyLWxtNlg0a3FmaE0tUmdRdEt5WEQwdG12dHZGRmtRZGFadw?oc=5",
+   "norm": "india cuts tariffs on uk whisky cars from jan 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on UK cars could change competitive dynamics for vehicle sellers.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "India Cuts Tariffs on UK Whisky, Cars from Jan 2027 - Rediff MoneyWiz",
+   "topic": "UK India Tariffs",
+   "ts": "2026-12-31T09:59:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -11564,31 +11564,6 @@
   }
  ],
  "seen": [
-  "28d9866a2ef5282b",
-  "b332c785c8384b73",
-  "a403bdd4db1e2eed",
-  "3c4e24cdb6343c01",
-  "7c52be78821f2bc9",
-  "e962f0ff541c8eee",
-  "4452d626c0784b00",
-  "18e085649a7554d8",
-  "4efc453d6dc023aa",
-  "e4dd65cfec898356",
-  "63fce8d24985dec1",
-  "f7f43c2d924ecba9",
-  "56f689c41f11d327",
-  "a4d331d5b4247bed",
-  "8ff68cbcf05ba70e",
-  "0b4c3af23f7cc7dc",
-  "c51edcd5fe66cbfa",
-  "09d744eab2fcb808",
-  "b9a33df072510c87",
-  "30426e7d15f3cc12",
-  "9f3388c03a56ec39",
-  "a01f78f8b08cf7fc",
-  "27a5e85534f9be6f",
-  "b91409445ad5c65f",
-  "0722c0f818006336",
   "0eef6c085aa6a324",
   "dec5a3df7866ed7b",
   "b7d130c0adefd534",
@@ -15563,6 +15538,31 @@
   "5322dbd5e3da302b",
   "5618182d4754687b",
   "efa7ea46840b10e8",
-  "cb8dca361f73fb08"
+  "cb8dca361f73fb08",
+  "ea04f2efc1a2d2b0",
+  "42ca7f88811b4766",
+  "e9fce1edc5510264",
+  "f462152270232b75",
+  "150b2185005526bf",
+  "b230c4f6d97720af",
+  "e95ba490188da132",
+  "7ca223cbf4c20393",
+  "b93faf6275fd6e69",
+  "e39fa9992bcb2f12",
+  "0b1f5c7d35238b87",
+  "7ba886fa89c0f2ed",
+  "3455b9fbb1abaef4",
+  "4435c8ae0cf58dfa",
+  "fb3e4b6af38f4366",
+  "54cea1b094ac0d0f",
+  "2df9e1dcd319bfac",
+  "22f3b6247217b368",
+  "1a466faef9ce82f0",
+  "c5c1a815048e3f8c",
+  "ddb47e38f1efc74c",
+  "a17920f05b5a4b54",
+  "49540f5ab06fbe9c",
+  "5490063ca78a7083",
+  "56c185f4e3db5a50"
  ]
 }
