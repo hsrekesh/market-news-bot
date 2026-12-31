@@ -1,136 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 5,
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301",
+   "sec": "Banks",
+   "src": "Official source (RBI Press Releases)",
+   "title": "Commercial bank lending and deposit rates saw modest increases toward the end of 2026.",
+   "ts": "2026-12-31T12:15:56.646201+00:00",
+   "verdict": "mixed",
+   "why": "Financial markets track these numbers to gauge the cost of credit in the economy and how banks are pricing their loans and deposits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTW5oczNvZmJ3bGdrMG9DM0d4UUU1RTRrb2hKOV9DaWxmd3o4Q0F4enBQTE1fTjJPTWVMVWw5dDN6ZGR0UXFVWG14QTdmTlRuR0JFcG9yeExlM0lLa3JERmtxZnhJOVg5eXNmRkFzUHNjZXF1Z1cwYlV1Z2gtUEZTcXZDekpMYlNEeTRKUXFadFN6MUk?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Brent crude oil prices climbed by around 5.5 percent during the trading session.",
+   "ts": "2026-12-31T12:15:56.646201+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase costs for companies and can drive up overall inflation in the economy."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ce7c958582cc8916",
-   "impact": 5,
-   "line": "Crude oil prices rose due to problems in Hormuz, while gold and silver prices fell.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5",
-   "norm": "brent and wti crude oil higher on hormuz problems gold and silver continuing lower video",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices are higher due to supply route problems.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXStreet"
-   ],
-   "title": "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video] - FXStreet",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T10:02:46+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "67d136a36a4df974",
-   "impact": 5,
-   "line": "Indian stock markets fell as crude oil rose above 91 dollars and a weaker rupee hurt investor mood.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWViXzVubzRDLWREN1l2ZVNZWjFQdjRNU0pyXzF2RE05UGlHZnRnWXlmYjdwWHZEVmxiNVhtaERaUTdUWlJVMnNoZVRHVEt3RGdObGc0U2dvNjhvRGlUMWVBNE5GX091SzMtYmZXcEpTek5WZUFhSWZ1aWstc0poTHVXTU5zMGJ4TFFTaExfajhfU2xuM1hYRjlMSmRkZFV4VEFpc3dVUkY4NW10bGFmeGJUODhhRl8wV0Yxb1FVSG42UXZCQ1NYVGZZb3N5MWhUZzIwUEU2cmtNeWdxN2h5QTFjOExkUXdORm56d2ZYTQ?oc=5",
-   "norm": "nifty falls 116 points sensex drops 337 points as crude oil crosses usd 91 rupee weakness weighs on sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices aid oil producers but increase raw material costs for oil refiners.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Costlier fuel can discourage vehicle purchases and raise input expenses.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Nifty Falls 116 Points, Sensex Drops 337 Points as Crude Oil Crosses USD 91; Rupee Weakness Weighs on Sentiment - Dalal Street Investment Journal",
-   "topic": "Crude oil rise",
-   "ts": "2026-12-29T10:31:37+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "26c3ffab5e1f70ad",
-   "impact": 4,
-   "line": "The Reserve Bank of India has issued amendment directions for digital banking channels.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-   "norm": "rbi issues amendment directions for entity wise digital banking channels authorisation directions 2025",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New digital channel rules may affect compliance processes.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-   "topic": "Digital Banking Rules",
-   "ts": "2026-12-29T10:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "7b419f1f7263f951",
-   "impact": 3,
-   "line": "The Sensex fell 337 points and the Nifty closed at 25,275 as oil prices and US bond yields rose.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSklJOEpFSy1Ob3pXSjM1ZHZ3UEM2bUphR3RRRmRmLXFwSjNHNWY3dllLUHJIalhRWXJPMVVtRzN0V2RXOUU1YlJVb290YmFyV0Z2LUw0Q0o4YmVqVmpTcUdQLURnSFY4X0w4N3RfMFpzVWJtczJhZEZtMmc2QjBPOUNNYlRfVVM4bWtqNXF5Qkd0ejgzdVRqdTNaVHFITFEyWXZ2UWo5dW5XQTE3RjRLM3pGWUllWjNhT1pFRmE3eEVkNjhoOTdIWnc2RHLSAdIBQVVfeXFMT1gzUS1tNzVtcmhEVmJ3NjRqbWRmMWFTcHFyM0hSMDJhMnppVXlIbmk5eU9HaW5WQ1dUbXRmZ1VHcGN6czZDSHRXYTJvcDBoeGVVM2liaUx5VjVvVHR2N2dsbVlpTkg0OFhwSC1fWUx0Z0pldjdZVkRrbHVMTDBhV0FIS1hpNEMwM0pDTDZCaDEySUIybElBSmVNdHdmV19iZjNILXV3T00zbDhCWHA4d29ZNEhidVBhY0VrZ0dFeFQ4R0Q4YTZPc0s3NUlhM3NNTXBR?oc=5",
-   "norm": "rising oil prices us bond yields drag sensex down 337 points nifty ends at 25 275",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Telegraph India"
-   ],
-   "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275 - Telegraph India",
-   "topic": "Global macro pressures",
-   "ts": "2026-12-29T10:48:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "74524b50e31af6a5",
-   "impact": 6,
-   "line": "A report says crude oil prices may fall by 20 to 30 percent over the next two to three quarters.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWpVU25DVGVJc21NRmttbVpuSHlxWjJrWnBxZHlPUVA4S2U0X0Z1dG9OVUdOVHNfNFVfbTF2ay15OFF1NXFQY0E4OXdHYm41UE1QUWFYRnQyZkt5ejVoTDdWOTVkX1pPNFNkOHpNSzNFS1gxTnRScHNtcTA5Qlg4cmpDUUMydmZsemkzZjZ4WlU3VmpEaXk0ZW1WQjdHcHFVLWctWk12N3FyM3JWR3prSnZKMGl3NW1BQk9Yc2dtS3JhWF9RVElfQ0pPUmxwcGMzTmNPblI3VTR2OHZ6dXRsakR0VVU?oc=5",
-   "norm": "crude oil prices to decline 20 30 from current levels to 63 72 over next 2 3 quarters report",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "ANI News",
-    "The Tribune"
-   ],
-   "title": "Crude oil prices to decline 20–30% from current levels to $63–72 over next 2-3 quarters: Report - ANI News",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-29T11:08:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10231,7 +10122,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "marketscreener.com"
+    "marketscreener.com",
+    "Reuters"
    ],
    "title": "Uganda to start crude oil production on January 22, first shipment in April - marketscreener.com",
    "topic": "Crude oil supply",
@@ -10284,6 +10176,135 @@
    "ts": "2026-12-31T11:37:31+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "70914d2e25298c0b",
+   "impact": 5,
+   "line": "Commercial bank lending and deposit rates saw modest increases toward the end of 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301",
+   "norm": "lending and deposit rates of scheduled commercial banks december 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lending and deposit rates both increased across scheduled commercial banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
+   "topic": "Bank lending deposit rates",
+   "ts": "2026-12-31T12:05:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "9f80178e1db3e5d3",
+   "impact": 4,
+   "line": "The Reserve Bank of India released quarterly data on India's international assets and liabilities up to September 2026.",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
+   "norm": "india s international investment position iip september 2026",
+   "official": true,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Inflows under currency and deposits like FCNR(B) affect bank liquidity.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "title": "India’s International Investment Position (IIP), September 2026",
+   "topic": "India External Position",
+   "ts": "2026-12-31T12:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ec22f5ecb0db9e10",
+   "impact": 3,
+   "line": "Suncor Energy shares dropped due to crude oil price swings and refining margin risks.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR3ZZeGhKSlJEZG1BVmRqaWdwSVZ1MU9lR0I0RmozbkhyRWs2Qi1mWUI2NTZWWTNKZ3N3T0NPdmlfYUptdnd1QndpQm4xazFNVjkwTlJaRUpONlFzcTl5MXNCdXU1M0dmSm90T1hFQjZfcWRWdERnSU5MU1dLbHRUMHJxQUhhbm54bnZMbUJLbURUZjl1OEFvUGtubnhYR2ptR3NxcHVuWDF4TVMxa1hlcUZpdjItYko0VjJBTXQ4ejVCS25RYTQ0dDBVb1Zqa3JRZmN2OQ?oc=5",
+   "norm": "suncor energy shares retreat as crude oil volatility and refining margin risks pressure investor confidence",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil volatility and refining margin risks pressure energy company shares.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "kalkine.ca"
+   ],
+   "title": "Suncor Energy Shares Retreat as Crude Oil Volatility and Refining Margin Risks Pressure Investor Confidence - kalkine.ca",
+   "topic": "Crude oil volatility",
+   "ts": "2026-12-31T11:49:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "956e18107471e6a4",
+   "impact": 5,
+   "line": "Brent crude oil prices climbed by around 5.5 percent during the trading session.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTW5oczNvZmJ3bGdrMG9DM0d4UUU1RTRrb2hKOV9DaWxmd3o4Q0F4enBQTE1fTjJPTWVMVWw5dDN6ZGR0UXFVWG14QTdmTlRuR0JFcG9yeExlM0lLa3JERmtxZnhJOVg5eXNmRkFzUHNjZXF1Z1cwYlV1Z2gtUEZTcXZDekpMYlNEeTRKUXFadFN6MUk?oc=5",
+   "norm": "brent crude climbs around 5 5 as trading remains below key moving averages for the session",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can impact vehicle demand and operating costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent crude climbs around 5.5% as trading remains below key moving averages for the session - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2026-12-31T12:12:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "2ed8713d92f7a66c",
+   "impact": 4,
+   "line": "A new trade deal between India and the US provides tax relief and export opportunities for Indian gem and jewellery makers.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTEgyMEZsZnUzMjFvb3ZEN0R0ZzNHaUhhLTNLTWVmV0o3Z0lVY1U1X0JMdU8wR29RME05Tm9zTVppMzQtcmtuUjV1ckJpSmtieHRLWUJQVmwxSlA2elJZVG1xQXJvd1RnZy1WSG1OWmxxS25icmVmbml5MHVNWG80cWJNRGRxNnQzMHk3bV9WVDV2S0dMNF9CVFA3Rmo1dmJxeGxNNXdOcERIcEJMQ0R2YnVnbGFmRnF3bGNSRQ?oc=5",
+   "norm": "india us deal offers tariff relief and export opportunities for gem jewellery exporters",
+   "official": false,
+   "sectors": [],
+   "sentiment": 4,
+   "sources": [
+    "The Retail Jeweller India"
+   ],
+   "title": "India-US deal offers tariff relief and export opportunities for gem & jewellery exporters - The Retail Jeweller India",
+   "topic": "India US trade deal",
+   "ts": "2026-12-31T09:08:04+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
@@ -10303,7 +10324,6 @@
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
-  "2ed8713d92f7a66c": 1,
   "3b91dd4d724aa70c": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
@@ -10324,7 +10344,6 @@
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9f80178e1db3e5d3": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11345,26 +11364,6 @@
   }
  ],
  "seen": [
-  "d4eb1ed395bf19cc",
-  "fd09b304bb746db9",
-  "39d34d8c57cbe1dd",
-  "d59e5eeacaf699f7",
-  "91131da1e7a76291",
-  "d74752adf8f332fd",
-  "d26270c0b730c0f6",
-  "42a433243e7b0695",
-  "c9fdf77231372d2e",
-  "f3c891613a21b259",
-  "17a0e1e5530d2289",
-  "8415a5611892905b",
-  "cfc96a61e0dede62",
-  "693ac69d71b2c6a5",
-  "ad97db81f1729215",
-  "5a0ded42199314bd",
-  "0917379b5894e140",
-  "1e577c6c8237f0e2",
-  "29d2c7a1edb37aba",
-  "1bab9521c451c0f5",
   "67809dca4ee61eae",
   "52feb79cf84bcdc8",
   "ffe48f67d77628bb",
@@ -15344,6 +15343,26 @@
   "2e6263841614ced2",
   "4c2cea5eca01020d",
   "72e96c3e3ff2f4ac",
-  "509ec58acb9e33d2"
+  "509ec58acb9e33d2",
+  "40e9590d8db1b4e1",
+  "70f9addfa0385bc9",
+  "6ee06f28e5ef58b4",
+  "1218c1f4f216e971",
+  "8f561f43df7fa8c1",
+  "5baac5d7179187fc",
+  "eac93ceb1441c1fa",
+  "2c1b75f7287426d4",
+  "cff6edec906dcfc3",
+  "90c2a50e9350d189",
+  "0642dbe9bd8ce3d5",
+  "bf6f2a6245c3d17c",
+  "1b7a4c80a4b80470",
+  "44dbad80b58c6dc1",
+  "70914d2e25298c0b",
+  "9f80178e1db3e5d3",
+  "2801fd423c166221",
+  "ec22f5ecb0db9e10",
+  "956e18107471e6a4",
+  "2ed8713d92f7a66c"
  ]
 }
