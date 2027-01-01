@@ -289,61 +289,29 @@
    "ts": "2027-01-01T00:46:04.091238+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices threaten to increase inflation and borrowing costs globally, which hurts economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (재경일보)",
+   "title": "The United States central bank has outlined plans for more interest rate increases by the year 2027.",
+   "ts": "2027-01-01T01:15:54.184112+00:00",
+   "verdict": "negative",
+   "why": "Global financial markets care because higher US interest rates can pull foreign money away from emerging economies like India. This affects currency exchange rates and borrowing costs worldwide."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WeVdFQ1dQSDhuQkVKUkFNUU9UMDRXT2RQc21xSUNqcV9WVEJnVDBWeWRMMlBCSXk3N0xQQ0NvYW94cE9aQ29aTElqRWJTZFl1ZFY1dnhXaER2QQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (www.tokenpost.com)",
+   "title": "WTI crude oil prices increased by 3.88 percent to reach $80.60 per barrel.",
+   "ts": "2027-01-01T01:15:54.184112+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import bills and inflation pressures for importing nations like India. This affects overall economic stability and corporate profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ea93dd7b96a93a3f",
-   "impact": 5,
-   "line": "Global oil prices fell below expected levels even with fresh tensions in the Middle East.",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb0xTTXpIVkJmZTJYeF9MaFdrSEJ0QXlsNzlfeVVkSHJ6MnJyYVYzOWo0X3NGWDROdENnbWlqekdZN08wdWFuQzBDSUl5TnJEOEZhZk1ZMjB2NW5FYW1HREh4YUFoMUswUjI3cFNNWEZIS3JhQnpiN21Sc09DbWhjUEtRVjV0QVRwWlRNQXF0N0Z5eTRBOW9vSk10enFKdVlVTTZSVkRubklkb1VHaUdQTWJTVDFLM0RMOGU2Zk5aSGw5TTExVzd3U2tFdmlCRDhLd0tnY3VMaGhxNFRlbTZ6NHVpYzVYbmJEY0x2aGJvVG9jOTlHRmEzbUI0M1Nra0V2X1NJQ21jNUpvengxblUta19xNlY4OGRGeWVMMkdCRFplQdIBpwJBVV95cUxNZzdBOHAwSGxpeW9FbGNDWkUyTDhLZE5KZUxqa3k4Z2VLQVh6aExPMFVfZ1N3bS12Qk4zMzdQOVZLd0dUemVHcnJHWFFNSlVtOHJBenBrWjk1TmRLVHM1X2FfeHhJMGJEeGhvMVdDX0h3U2syS2pTZHRpZEM2Y2Y1NDcwc1V2cHE4cGVUU25HSzRwczVXSE1xVERMeWVBbHc1YTFiQUtsSDQxNjZWeTVSWnVrRzUxdDJEYUFIMGtuNTZMbzAxWHRjV01mRTNpUkNoQzk1Yl9UUlMtTnFzMXlVUVFvNElYSUdhcGF3SVYzdEpjWmhmY29OQkNJMEtxNHNDZjdvNmhKTDRuZWx5ZWNHaUN4X2IwcTV1Y1huOHh3UUJDdFFKM1Vr?oc=5",
-   "norm": "oil prices slip despite fresh tensions in middle east wti tumbles below 80 brent crude trades below 9",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Oil prices slip despite fresh tensions in Middle East; WTI tumbles below $80, Brent crude trades below $9 - The Times of India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T02:17:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1a50e481d95e254a",
-   "impact": 3,
-   "line": "Stock market indicators suggest a slightly positive opening for Indian indices today.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU2pGeFlGV21NNFlYM2NQWnRXR3pURGpRUjNlRzc5ZlhYX2JxYndKb2l3ZWsyYjNZTW9sRnUzRjNPVzFZdzlkd1lGV2FTbGgwaE9xUno1dDk2YUJXdjFzUHRSM2NnMmE0X2IyR0s5WHBmakhQeFE4RDdLeGFmU3dWeDRmby1nR0FPbGxTSW1sS3dHMmh5MWczMUt5NFBHczNjNkN3UzNXclNIeUQ2ejF6dHJFMlNBU0wxYVJmdzRFNFE4SUpHbFR1ekVvbzN6dm1YT0prZ0I5SUFDZjRGSURRa2JBLU1wb1puNXJkR1NGQmdTeEpvM0xLQTdYc29Ud9IBgwJBVV95cUxNU0MwVDl4Y245LU91ektRQXl5MGxaUGQ0SHNIQ2NJOHdfLTBIUXJmbTNSWmNQTlFFOVRBRVUtNkVJNkNIUjczWmpSQng5RjFVSlpvcXVDam9MOUkwNGNlNkxJWndqLW9KRndXdVZMVmozTkVmMG9zdG90MWlYTEFqZjNGaFhwOGVNTmRxRjNaOURVRy1DYlQwTkFlcC1Pa2p6Rm11c3pVUjFjMXhCMnFhaGZKSFpzVkdzeTZPdWpCbTRiZENSaExyeGhhMC10QUxMUXVSRnVUU0lQSEtoVklPX2czOTRFVXVCcndMS1p1QkRLM3FxVnl0dkpwZ0h5NWNaQ1lB?oc=5",
-   "norm": "gift nifty gains today signals mildly positive start for sensex nifty crude oil eases asian markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil prices eased, which generally benefits energy consumers and broader market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "GIFT Nifty gains today, signals mildly positive start for Sensex, Nifty; crude oil eases, Asian markets... - Moneycontrol.com",
-   "topic": "Market opening signals",
-   "ts": "2026-12-30T02:26:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10733,17 +10701,69 @@
    "ts": "2027-01-01T00:10:55+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "123d544f96b22d79",
+   "impact": 5,
+   "line": "The United States central bank has outlined plans for more interest rate increases by the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+   "norm": "federal reserve outlines path for additional interest rate hikes by 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global rates can tighten liquidity and increase borrowing costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "재경일보"
+   ],
+   "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 - 재경일보",
+   "topic": "US interest rates",
+   "ts": "2027-01-01T00:05:04+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ea4a733069baa0f0",
+   "impact": 6,
+   "line": "WTI crude oil prices increased by 3.88 percent to reach $80.60 per barrel.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WeVdFQ1dQSDhuQkVKUkFNUU9UMDRXT2RQc21xSUNqcV9WVEJnVDBWeWRMMlBCSXk3N0xQQ0NvYW94cE9aQ29aTElqRWJTZFl1ZFY1dnhXaER2QQ?oc=5",
+   "norm": "wti crude oil rises 3 88 to 80 60 a barrel in daily trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "www.tokenpost.com"
+   ],
+   "title": "WTI Crude Oil Rises 3.88% to $80.60 a Barrel in Daily Trading - www.tokenpost.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T01:01:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "HTTP 404",
-   "fails": 10
+   "error": "TimeoutError: The read operation timed out",
+   "fails": 11
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 19
+   "fails": 20
   }
  },
  "initialized": true,
@@ -11802,15 +11822,6 @@
   }
  ],
  "seen": [
-  "8342fee2b2e564e5",
-  "d2fe1dda4a41a7d9",
-  "362a3e5195932f4c",
-  "b8406ed4ad4b264b",
-  "1e24c877a9bd0c5e",
-  "fef1ddb7d7584535",
-  "4ab72ea574003c07",
-  "ffd89a4d11ab1eac",
-  "895fb36fce336cc7",
   "a8c2b24eb3183e81",
   "b76f45ab150d6bd6",
   "c1d45ec08145da8a",
@@ -15801,6 +15812,15 @@
   "a618096be244c1e7",
   "fe00f531870a0037",
   "4187005d191d1327",
-  "e7894b5a6c504dae"
+  "e7894b5a6c504dae",
+  "5c443aa5b110aff3",
+  "3ca7f0d8706119eb",
+  "d070c42dc5430aa8",
+  "dba4af07013bae6a",
+  "123d544f96b22d79",
+  "640661dab20c6b40",
+  "ea4a733069baa0f0",
+  "2bca7770c936cbaa",
+  "e3933a5282c79221"
  ]
 }
