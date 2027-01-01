@@ -69,112 +69,29 @@
    "ts": "2027-01-01T17:15:51.021208+00:00",
    "verdict": "mixed",
    "why": "Markets care about currency values because a weaker rupee makes imported goods and fuel more expensive, affecting inflation and corporate costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNmdHF0VC1wZnB0dzFBeTlJcjZ6ZWZyWXFzV3RwUG5rWUZ4Q0k4d2hJQmlycEEtNmJXbGpNZ1BxV3RibGtzTjNfMXRncUxUczlLSVVFaXIxRF9EZTVSYmljYVJaQktOUXhzRUZxd2ZyOUlmTG41ZlpqYllPY2l2aTdTQ3RRVHRycGlzeG9pcy15cmhFU1U0ZWtUUmpuQ0pYR21zYkVyZHJxQ1Njem5rMDhnYnZaQjlMVVpGVmV4RQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Iraq has started pumping crude oil again for exports through its pipeline to Turkey.",
+   "ts": "2027-01-01T17:31:36.255244+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a steady supply of crude oil from major producers like Iraq helps prevent sharp spikes in global oil prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUTlKM2NoczdfelJFeG9xaXdlUzZwWkZIWWlTeF9BeVZQQ181MS1kRzJVemNoOGQwYmRTU2JGczRRZDM3T3R5YXpsWmdhMlJ3M1BERGk0dTRHWm4xeTROVjFhQVVZZ0JoR19XRDlBdHROcDUwZ0VtQXF5NmcwdWFYb1lMbUgzMVhrOWYzdGxnOWFaSExYcWdGMDRRaTdQYUpkQlRJRGs1d0FWdUJaUjQzcVBGc2xIU25lMVFERWI4Q0Jjd9IBxwFBVV95cUxPYklId0dmMVl5cl9wLVVKUURxNGZsbzBIUzVHb0VZX1ZtLS13X3dsaWpYQndfQ09weXlqTFFBb3d4ZE1rSFJ5ZklMRVBXUVlobUJYd3hwekt1WjJ5WWFWZF9mcEhHcFI0SUlKQTNBQW1wUlM2VWU2M3ZrSTNzdU1tYWttREFQSVlWOTlPTmMwa1VwVTRIMGhRQWZRbWV6TElzU3N6M2hCdXVzUTBFQVpEV3lYazcxTThMM2R3Q0hBSEstVzNkNjFR?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Foreign and domestic institutional investors started 2027 by selling more Indian shares than they bought.",
+   "ts": "2027-01-01T17:31:36.255244+00:00",
+   "verdict": "negative",
+   "why": "Markets care because heavy selling by major institutional players can cause stock prices to fall."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ecb778b2c4c42b56",
-   "impact": 5,
-   "line": "Global oil prices dropped more than two percent after US crude inventories surged.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXhpdmF2WTNnbW1WVDFpT0ViekRuTVhUTmVBQkFHU0lQeVRXUnBCNEVCQkdYYkUtbnh5VXFwZ2xkRzg1eUlzRXduZl81b1RrZ0tTRzdvZDQ0ME01bExiRDFwd3AtdUdFcnRtQVJLWUNtZFVGeUdqaWtQYnAtZ1I4WUk4OGY4RGh3NmFZUFVzUXZka25KaXBWbkx4MGR6dC1scEt0RDlJbnJSb29nYjdpSDVSZGlzWUU?oc=5",
-   "norm": "oil prices fall more than 2 as us crude inventories surge despite 44 brent rally in 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Falling global oil prices typically pressure energy and oil-producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Share Talk"
-   ],
-   "title": "Oil Prices Fall More Than 2% as US Crude Inventories Surge, Despite 44% Brent Rally in 2026 - Share Talk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T14:22:42+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "edb6ac75a80544f2",
-   "impact": 5,
-   "line": "US crude oil inventories rose by 5.0 million barrels, much higher than the expected 0.5 million barrels.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNk5taUZjeWJHOHJYQUREYThMS0xNdlVxc2dSaTBFWjRuZVpjeW5USFFYVWFuUlNBSGNCU1RBS3l3Q3Zvb2hFOWIxSkt0YWVDN0VLMEN4ZEJNM043aWpIbzltN2NPMGw5ZkhpcEdkLTBpQ21jcElCbDduUjI2X2dYRTZaUjdnWHUzakRidlpmQjVjT0VUbl9nQl83LTZPblhHRzFsRTBBeDJyT0RQYUVIMURSSEktZ0ZBQjFlZ1pNckR2M0o4Z05saEU5TXNIdmo4ODBLRl9KajFIZ2RydVZFSWFTdGVneS1KOEtUb3c4NngwM1NUckRycg?oc=5",
-   "norm": "us eia crude oil inventories 5 0 mln barrels in latest week from previous week vs 0 5 mln markets expected",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US oil inventories can lower global crude prices, impacting oil producer revenues.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "US EIA CRUDE OIL INVENTORIES +5.0 MLN BARRELS IN LATEST WEEK FROM PREVIOUS WEEK (VS. +0.5 MLN MARKETS EXPECTED) - TradingView",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "28fec3e7aab20b4a",
-   "impact": 4,
-   "line": "The US Treasury said Iran has not been able to load crude oil onto ships since August.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObVZXNlIwblNUZDV5WWRnTjZ6LWpHVGdMRk9NWC1zUHY1YnhUOTdKbWNWVkRBU3cyVl9vZGtwbW9BWlJaWEk0Z1dVVUd0MHkzVlUzQ3JmdV9MMFFxU1FScTQzUHdCeWRpOHAzc1NGTWtEWEY5Z2pYNGRMSXEzU29GZUlvWThjN2NCN0JnQkNIN0tvcHl3aGFqNHVxN01DTHJLVzBGWGd5U19uQUloTjlsRHFUOVFKajdudDFOU0ZJMU5fVXc?oc=5",
-   "norm": "us treasury says iran has been unable to load crude oil onto vessels since august",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Higher crude prices can help oil drillers but hurt fuel retailers",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Fears of costlier fuel can weigh on vehicle purchase decisions",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Kurdistan24"
-   ],
-   "title": "US Treasury Says Iran Has Been Unable to Load Crude Oil onto Vessels Since August - Kurdistan24",
-   "topic": "Iran Oil Supply",
-   "ts": "2026-12-30T15:18:54+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "58f1f8a8187a987f",
-   "impact": 3,
-   "line": "Political friction involving Donald Trump and the US Federal Reserve is expected to intensify.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUdMWUE2TEpkbkJTeUlOSC1iYXgyZEMzbVktVU92UU5hY25Wckhyd3huNjRhX3JEY0NVZG5mV0RuakhxbXJ3aF9RT25HdDU4bEJULS0xcUhfODNPRWZZM295ME9KOEd6aTBCWk13M1E0bC1tU0tmTEcycDRFeEhhNVFIMHA0aHY3QWF2Y09hLUxHNzFIVF9nWmc2X0Q?oc=5",
-   "norm": "trump s fight with the federal reserve is about to get more complicated",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "www.thewealthadvisor.com"
-   ],
-   "title": "Trump’s Fight With The Federal Reserve Is About To Get More Complicated - www.thewealthadvisor.com",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T14:49:38+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10252,7 +10169,8 @@
    ],
    "sentiment": 1,
    "sources": [
-    "The Week"
+    "The Week",
+    "ETLegalWorld"
    ],
    "title": "Regulatory framework in place to tackle cyber incidents RBI Governor - The Week",
    "topic": "RBI cyber security",
@@ -10565,17 +10483,115 @@
    "ts": "2027-01-01T14:11:14+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2248550d8db8efcf",
+   "impact": 3,
+   "line": "MCX is launching Crude Oil Lite futures for smaller businesses starting January 18.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc2RkQ1VJbEdDdGhZZk1zWVlqU2hid2RQUjMyUkRERXBsRXhfMVgzeXJiUVlQZlVTMDBITFVWQlI1UGE1MHR4N1RFNzZhUENoOFh5c0tnN09Ya3RjN1ZFNTFYZXJscjJMTEVGYzZIcjdRLTV0dUN4bFhQVjJKZTJlSXlqeF9vRW1sSFF2Vy1hTFdKX0dFbnJOQU95bU1jU19JQWdIU0lBWUMtQjl4d3JZcnFxdk9BTEFFT3Npc081TXJvRHdLUGt4SmRVN0RyQndfZmfSAdcBQVVfeXFMUE5QT0ZLZGl1WVd3REFQSXN6Wk45UTFmdklxelJ3TTdoU3FqVVlqcnlkczh2OHVPS3JrNnR3SXNCRG1TdHNtVjV5aUdYMC10bG45UXA1bUhLRWV3TkIyRDdiVGRYV09XQ0NzaC16RkFia01YQUpTa3lFQkVrOWpEUGVvX3lkMW1vMkx5S0JKT1g1M0lOR1FOcEZDYmFwV2Y3WS0yME5OcEVMQkNMTF9oRkNpWXlGUUk5ejlqZjVDUUkyUXhiTW94X1I2UWRuc0FXZFZiR1RaQXc?oc=5",
+   "norm": "mcx to launch crude oil lite futures for smaller businesses on jan 18",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New crude oil futures contract introduced for smaller businesses.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "MCX to launch Crude Oil Lite futures for smaller businesses on Jan 18 - Business Standard",
+   "topic": "Crude oil futures",
+   "ts": "2027-01-01T17:24:24+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "32fb80c41f780bc2",
+   "impact": 5,
+   "line": "Iraq has started pumping crude oil again for exports through its pipeline to Turkey.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNmdHF0VC1wZnB0dzFBeTlJcjZ6ZWZyWXFzV3RwUG5rWUZ4Q0k4d2hJQmlycEEtNmJXbGpNZ1BxV3RibGtzTjNfMXRncUxUczlLSVVFaXIxRF9EZTVSYmljYVJaQktOUXhzRUZxd2ZyOUlmTG41ZlpqYllPY2l2aTdTQ3RRVHRycGlzeG9pcy15cmhFU1U0ZWtUUmpuQ0pYR21zYkVyZHJxQ1Njem5rMDhnYnZaQjlMVVpGVmV4RQ?oc=5",
+   "norm": "iraq resumes crude oil pumping for export purposes via pipeline to turkey oil minister says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Resumed oil exports improve supply flow and operational activity for energy transport.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Iraq Resumes Crude Oil Pumping for Export Purposes Via Pipeline to Turkey, Oil Minister Says - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:32:29+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "68bd5709ad2368c9",
+   "impact": 3,
+   "line": "Gold prices dipped because of a strong US dollar and firm signals from the US central bank.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2FuRkJvaUpvNWNyN2QxWjN2UHE1WlJLQXA5ampZNkdpdEhPUElPV1dzV2s2OGgyZ09URmYwOGMxSDltemQySUlSUXNjcmdRNDRUdXFxSzRaUXNlcnV4eWFOUDE4SjBId3dCYlExemJ1ODhTR1JoUlJEN2lMZkctNUhCMXlYRDJqWGZJaw?oc=5",
+   "norm": "gold edges lower as hawkish us federal reserve tone and strong dollar remain in focus",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Gold edges lower as hawkish US Federal Reserve tone and strong dollar remain in focus - Traders Union",
+   "topic": "Gold price movement",
+   "ts": "2027-01-01T17:12:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "80048e4a03937393",
+   "impact": 5,
+   "line": "Foreign and domestic institutional investors started 2027 by selling more Indian shares than they bought.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUTlKM2NoczdfelJFeG9xaXdlUzZwWkZIWWlTeF9BeVZQQ181MS1kRzJVemNoOGQwYmRTU2JGczRRZDM3T3R5YXpsWmdhMlJ3M1BERGk0dTRHWm4xeTROVjFhQVVZZ0JoR19XRDlBdHROcDUwZ0VtQXF5NmcwdWFYb1lMbUgzMVhrOWYzdGxnOWFaSExYcWdGMDRRaTdQYUpkQlRJRGs1d0FWdUJaUjQzcVBGc2xIU25lMVFERWI4Q0Jjd9IBxwFBVV95cUxPYklId0dmMVl5cl9wLVVKUURxNGZsbzBIUzVHb0VZX1ZtLS13X3dsaWpYQndfQ09weXlqTFFBb3d4ZE1rSFJ5ZklMRVBXUVlobUJYd3hwekt1WjJ5WWFWZF9mcEhHcFI0SUlKQTNBQW1wUlM2VWU2M3ZrSTNzdU1tYWttREFQSVlWOTlPTmMwa1VwVTRIMGhRQWZRbWV6TElzU3N6M2hCdXVzUTBFQVpEV3lYazcxTThMM2R3Q0hBSEstVzNkNjFR?oc=5",
+   "norm": "fiis and diis begin 2027 as net sellers for indian equities",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Broad market selling by institutions can pull down heavyweight banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "FIIs and DIIs begin 2027 as net sellers for Indian equities - Moneycontrol.com",
+   "topic": "institutional investor selling",
+   "ts": "2027-01-01T16:28:15+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 26
+   "fails": 27
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 26
+   "fails": 27
   }
  },
  "initialized": true,
@@ -11634,18 +11650,6 @@
   }
  ],
  "seen": [
-  "cd9cca1758830aad",
-  "247d6973a8a07515",
-  "a39b09dad253e44d",
-  "25e8e1a97cc67858",
-  "7509448b7d56c5c7",
-  "441874dea5e2f063",
-  "169a95c505cf92bc",
-  "52d52fc4d50e7fed",
-  "9f656dd97898189c",
-  "948a5f9f52105a25",
-  "73e064394fdfd165",
-  "557d9b30e8c2fdad",
   "60a0d942296503a3",
   "5b44a41e47390426",
   "90ec7472eb39f743",
@@ -15633,6 +15637,18 @@
   "06b2da703bbb9888",
   "7b750343638f36d9",
   "bd278b260b9b5918",
-  "7a36acc658bf7ea4"
+  "7a36acc658bf7ea4",
+  "cd80991c1e4e903a",
+  "a2e0ea646eeea993",
+  "6bb10e645dbda6fb",
+  "a895cbe59f38fb61",
+  "04f5343054f7c388",
+  "687c5f3d1a71d873",
+  "a52fea0892ecd9b0",
+  "b29a1b2633f111d4",
+  "2248550d8db8efcf",
+  "32fb80c41f780bc2",
+  "68bd5709ad2368c9",
+  "80048e4a03937393"
  ]
 }
