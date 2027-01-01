@@ -89,61 +89,19 @@
    "ts": "2027-01-01T17:31:36.255244+00:00",
    "verdict": "negative",
    "why": "Markets care because heavy selling by major institutional players can cause stock prices to fall."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVFBaZjN2S2UyblhwMDBHYUdtRXBRb05DZl9BaTlPbFZHWEhnSkUtdGFINi1nY1Y2a0xnME93QXJWemhzMm1QT0JLOEtlVzByYlBvNEFqbW4zMUQtXy1uUVo5TTQ1bGJkYWNfc3lfa0g2QlRjSi1FSjVGeWEwRXM2OXRFVkVGNjN2T2NTR1NmcExEMXJmTnZ4cGhZc3BXOVAtVExvWC1XcnUtQThUQUtrRFNfejhxNlZLRnRiSVE5ano4azd6eDJfNHlfX3JwV3JjV3g4WNIB2gFBVV95cUxPeEpBa1lMS2VhNVJSeUtjVWNQY21KUW5QaExfdGFfMnY4OEtJaEJ6REkwZENWd09Ma1NDN2FqZWtMLUhYTmNBdXZrUFdoWkxBcXFPdExtUnBFZWttTUZDdGRjWnA1eWRMdkl4YjJNQVZzVUVDRmVCcDVmbG5DODItdHp2VVpoSVZCalIwaHV2aV93a3VMQXA1aDJha19IYWhmVF9Nc084Zmw5M25yVlhOZG9kdlRiYk9fQzhyYV9kLVZfZW5naV9Id3UxOGRjR2FPWWUwcnZnWEh3dw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Local mutual funds invested more money into new share sales than foreign investors in 2026.",
+   "ts": "2027-01-01T17:45:51.017509+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a strong shift toward local funds means Indian stock prices are better supported by domestic savings rather than unpredictable foreign money."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7558c18c0459fe05",
-   "impact": 4,
-   "line": "Total crude oil stocks in the United States increased in the week ending December 25.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHBqX2liSlAwYWtxMzdPcGp5UU9GMzlHNVVuOWRxWlprM09pTTRzVllWSU55MmNuX1F3N0VWZVc4OWFGdjZqQnBtZnhIbm1qY216V2dtQ3RqdEc2aTVjS0VpWDdENmJJZ3dGeFdkQ25RYXFsZDdacmRtLW9JY1VvcGVnd2NSanVEWnpydUVDMW0wRzIzMXE4YTJBaWdlWHlSaml4blJZcVlUdVl4?oc=5",
-   "norm": "us total crude oil stocks increase in week ended dec 25",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US crude oil inventory levels affect global energy markets and oil pricing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "US Total Crude Oil Stocks Increase in Week Ended Dec. 25 - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:43:18+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "466b7004ec046897",
-   "impact": 4,
-   "line": "Brent crude prices have softened, but risks remain for Indian oil companies like IOC and BPCL.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmFvOC1PdHM0bU9xOGstV2drS0VqSmdjdnQ0QVBOdF9BTkVRNVE4T0lOSE5jMEZSZ3NFemVRaVFzUE1XVmE2cnY2M1IwdFVIbEhHZW9tb2ROUF9fbEtBUnA1SkZ6OFA5SlowdXJoNWJzTU9xcDB1dlpjcVlKU3Yyc0g3a1NuRExBOVhpanRfeG5sNmVVb3NLdkNuR01kY0tmSzdJWnRpbENmd2x3elE?oc=5",
-   "norm": "omc stocks brent softens but risks remain for ioc bpcl",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower Brent crude helps refining costs, but persistent risks keep the outlook mixed for oil marketing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Univest"
-   ],
-   "title": "OMC Stocks: Brent Softens, but Risks Remain for IOC, BPCL - Univest",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T10:02:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10581,17 +10539,57 @@
    "ts": "2027-01-01T16:28:15+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "16efef18c42e6b22",
+   "impact": 5,
+   "line": "Local mutual funds invested more money into new share sales than foreign investors in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVFBaZjN2S2UyblhwMDBHYUdtRXBRb05DZl9BaTlPbFZHWEhnSkUtdGFINi1nY1Y2a0xnME93QXJWemhzMm1QT0JLOEtlVzByYlBvNEFqbW4zMUQtXy1uUVo5TTQ1bGJkYWNfc3lfa0g2QlRjSi1FSjVGeWEwRXM2OXRFVkVGNjN2T2NTR1NmcExEMXJmTnZ4cGhZc3BXOVAtVExvWC1XcnUtQThUQUtrRFNfejhxNlZLRnRiSVE5ano4azd6eDJfNHlfX3JwV3JjV3g4WNIB2gFBVV95cUxPeEpBa1lMS2VhNVJSeUtjVWNQY21KUW5QaExfdGFfMnY4OEtJaEJ6REkwZENWd09Ma1NDN2FqZWtMLUhYTmNBdXZrUFdoWkxBcXFPdExtUnBFZWttTUZDdGRjWnA1eWRMdkl4YjJNQVZzVUVDRmVCcDVmbG5DODItdHp2VVpoSVZCalIwaHV2aV93a3VMQXA1aDJha19IYWhmVF9Nc084Zmw5M25yVlhOZG9kdlRiYk9fQzhyYV9kLVZfZW5naV9Id3UxOGRjR2FPWWUwcnZnWEh3dw?oc=5",
+   "norm": "domestic mfs committed 27 895 cr to ipo anchors in 2026 overtaking fpis",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Domestic MFs committed ₹27,895 cr to IPO anchors in 2026, overtaking FPIs - Business Standard",
+   "topic": "Mutual funds IPO investment",
+   "ts": "2027-01-01T17:31:49+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7a04c71a3c812779",
+   "impact": 3,
+   "line": "India has introduced a second round of tax cuts on British spirits.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkdzaURVVFlENENGdXNlczlIdUpXTmtlOE1FcUV3R2RLNTJfX194c2N5T29USUE0ZzMyck9yb0R3T2NNZ1ctdzUyRllEYUR3Y2dIZGtlYnQ1T2NNSW1JTGxmRU0teWNINXZYS3VTNnpKWFZCYzA2bS1FX1NWRDBlX3VVUHVESU1OZlZMbVJBNXdYMkQ0NjBGRDdVOVd3X2x5QXd3TVhqdUVMQS1ralJIN9IBtgFBVV95cUxNbzVtcjc1eGt6X19KSUFGajVPM3N5dUhnQkdGQXVPYjlwY1VfQ3ZTT1g5MnY0eng1ODFfLVZFS2VWODJTcFhHVHJZYnlkbG1zR2NrcUQ0ZTRWVkJYOW9fUzQxUlUzc2pxemdCbm9JREF5bTFwRkZTRlhYUVFCOF9ITjk3Z054RVpiZDZmbkJkX1dMZ29NcmY2dkVMMDhZbVhCRDFpRE5GRE9lc1IzS0c2SEd3UkVtUQ?oc=5",
+   "norm": "india rolls out a second round of tariff cuts on british spirits",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Rolls Out a Second Round of Tariff Cuts on British Spirits - Vinetur",
+   "topic": "UK India spirits tariffs",
+   "ts": "2027-01-01T16:44:38+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 27
+   "fails": 28
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 27
+   "fails": 28
   }
  },
  "initialized": true,
@@ -11650,24 +11648,6 @@
   }
  ],
  "seen": [
-  "60a0d942296503a3",
-  "5b44a41e47390426",
-  "90ec7472eb39f743",
-  "2c1a978ca2cf4010",
-  "bae8249f32d962d6",
-  "ffad0f9a59983608",
-  "a7470a14da8994f2",
-  "531a33c5d166705a",
-  "22b805b2f1b40a1a",
-  "735118e45605b230",
-  "4f907869ff52b04e",
-  "72793933aa1107e5",
-  "d5794878115601e0",
-  "7c86e49937805aa2",
-  "ddafb812e4348574",
-  "5c7eaa32e7160969",
-  "decaaf223b53f596",
-  "209ba2f98ea9eaed",
   "9b77c3d3fb1b5b41",
   "2abc87735b2658c8",
   "f282192d7496fc16",
@@ -15649,6 +15629,24 @@
   "2248550d8db8efcf",
   "32fb80c41f780bc2",
   "68bd5709ad2368c9",
-  "80048e4a03937393"
+  "80048e4a03937393",
+  "267f9f55baea9854",
+  "9ee53b96e144ba1d",
+  "cb32b88827216b2b",
+  "073d0a5636d7b19d",
+  "cc77f7605f481a7b",
+  "9ef7dc37c1ad0070",
+  "2008440ed3ee45c7",
+  "8454522519dd581b",
+  "67e9637ddd1b1232",
+  "404ce4a822719797",
+  "1b98ecde48c7b8d2",
+  "aee0939fedc669dc",
+  "374001c46f4239ad",
+  "1f8132b0665c54f8",
+  "d62089879f10a1a5",
+  "16efef18c42e6b22",
+  "9649e73bc7d013fd",
+  "7a04c71a3c812779"
  ]
 }
