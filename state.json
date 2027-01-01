@@ -34,34 +34,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "e30a1b0db8349e1e",
-   "impact": 5,
-   "line": "The Reserve Bank of India Governor stated that strong policy steps will help lower price pressures.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDl3Wkd3Z0k1QzhPenVSYXVaME9JZVpUVlk0cG5zNWljNGRVUWtBMFZCbHBZZ1FldXZwYTJOc0l1VC1sSnVLT2hvVWNoTnpnTlFzSkFBRGFrdzlDWTlHdjhPRk81NThKMDByZi04TkpRay1RT2J1NURfU3prNEkzclRYeHozWWgtUGR4TnZKdFROLTVUUjBCYllKWDZ4aENuUG1Fc2FoaGNna2Zua3dVUGRjdURyMHlIWTFBUGEwVGw3MTZON2lyZw?oc=5",
-   "norm": "decisive monetary policy govt measures to help ease inflationary pressures rbi guv",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower inflation expectations can influence future interest rate decisions by the central bank.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Press Trust of India",
-    "bfsi.economictimes.indiatimes.com",
-    "thekashmirimages.com"
-   ],
-   "title": "Decisive monetary policy, govt measures to help ease inflationary pressures: RBI Guv - Press Trust of India",
-   "topic": "RBI inflation outlook",
-   "ts": "2026-12-30T11:38:02+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "1bfdc76887b29470",
    "impact": 5,
@@ -8996,7 +8968,8 @@
    "sources": [
     "DT Next",
     "The New Indian Express",
-    "Deccan Herald"
+    "Deccan Herald",
+    "Rediff.com"
    ],
    "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DT Next",
    "topic": "Crude oil rally",
@@ -10529,17 +10502,37 @@
    "ts": "2027-01-01T12:42:27+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d4e365cd7030cc83",
+   "impact": 3,
+   "line": "The U.S. Federal Reserve faced an eventful year in 2026 and expects a similar 2027.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+   "norm": "2026 was eventful year for federal reserve 2027 could be much of the same",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Baltimore Sun"
+   ],
+   "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
+   "topic": "Federal Reserve policy",
+   "ts": "2027-01-01T13:10:10+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 9
+   "fails": 10
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 9
+   "fails": 10
   }
  },
  "initialized": true,
@@ -10564,7 +10557,6 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
-  "5a959670c52f3c25": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -11598,24 +11590,6 @@
   }
  ],
  "seen": [
-  "9ee9c439598895cf",
-  "b56c4834876510c9",
-  "8d2ad15b8f5828ed",
-  "85a76ed99f80d358",
-  "7c834ba5123a8265",
-  "6babc10c5458c74e",
-  "ec64839e1aff7fe8",
-  "7b419f1f7263f951",
-  "74524b50e31af6a5",
-  "69fa5659e2f2687a",
-  "7e3317241e2b4a1f",
-  "a5803b8bcb1aaf12",
-  "cac4621a8f8c3b72",
-  "47365b1d664ccd24",
-  "70ada13824b4ed8c",
-  "0bd6b94435224cb0",
-  "9ee156c697866141",
-  "2251bca51a18c248",
   "eee79e5de7072332",
   "e7a1ed2c7afda1d5",
   "91f6f5b9a57a2ffe",
@@ -15597,6 +15571,24 @@
   "6d139d46a0e4e1e2",
   "12f23d01d1d9c376",
   "fed099c2890a179e",
-  "882271b7e996a5e3"
+  "882271b7e996a5e3",
+  "cc3b6466fa673852",
+  "43073ee3995ac622",
+  "fab3b17672f8d427",
+  "2729dbcb532309a0",
+  "fda4c14a40e6d40f",
+  "0419cc9fc4e6acf7",
+  "74263b2ed7c62c3c",
+  "b481635c884e73df",
+  "3fd1f35ba93f1dab",
+  "71ffb5febb7f450a",
+  "e6542a5f60beaae3",
+  "77bedbaa4f61ffe2",
+  "7118b9f6609743f8",
+  "16b67a8675bd193e",
+  "c26812f6d8423708",
+  "4cbf8e7bb02922ba",
+  "d4e365cd7030cc83",
+  "5a959670c52f3c25"
  ]
 }
