@@ -129,114 +129,39 @@
    "ts": "2027-01-01T18:31:13.066652+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase import costs for India, which can weaken the rupee and push up inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Brent crude oil prices jumped after an attack on Iran's South Pars field.",
+   "ts": "2027-01-01T18:45:55.991969+00:00",
+   "verdict": "negative",
+   "why": "Markets care because an attack on a major oil field threatens global oil supplies, pushing prices higher and raising the cost of energy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVhWV0dBMjNucnZ6RkhPZWhhZnNBZWVpZXN4WGdoUkFGYkEwODRnYUNqRlZ5LUxqcGp3VnBlelBFLXVhMTY4YlNBZVRvY1JPMERKeTEyazZqTkpnLXhxbVRfOHgtWnptakdkcmpaN2FYd2I5WGhxMnhBclp1VzVGTWxjOU1oSVdiU3hnWGQ5RjZEMHdMZy1qaUVRamN6bEVralBYLU9NUGFnVlBhZk4zaDB6TXA3dmtRTXc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "The UAE plans to boost its oil production to more than 5 million barrels per day next year.",
+   "ts": "2027-01-01T18:45:55.991969+00:00",
+   "verdict": "positive",
+   "why": "Changes in oil supply affect crude oil prices, which directly impact India's import bill and inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzZsdVBYMlNNcVJSSk13TXI2OEtuWmpHc01pRDNKMUU4RkhhOW82UzdpeFVuTnExdGwwNmVvaHR2ZjVIdTZaVmt2TEZzWGV4TXluS1pmM2JxVEpOZjE0ZGwzNC1oXzhBVjRCR2lBMndBd0YxNUl4cTdfdFZhYXhtQTlfYlNrQXFNS2Y4dkxnSU1QUlNFXzY0ck15dkk1bmNnWW1wUw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "JP Morgan expects crude oil prices to stay high in the low $100s even if key shipping routes reopen.",
+   "ts": "2027-01-01T18:45:55.991969+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import bills, stokes inflation, and puts pressure on company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "ccaba1868da09f0f",
-   "impact": 5,
-   "line": "A review of 2026 highlights US-Iran conflict, Hormuz turmoil, and OPEC fractures affecting oil markets.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk1sR0YxNzNpbEgzeW9OQnVFYk1WV29nTFF5NVlDR2tONlpENWpRcFFfX0JaeXVxbEk3NmdRWGZBUTJGYmw5LVZnSm51WjBVWFBDRE9XbU81RUJTcFdXMm5SdFRtd3hLZVZrTmVRb0VfSW1Yd0pwdjRicmFaUzZhclV4ZDh6UFNTa1pIYmV2eU82VDhUZ2ZXbnA3Vno2QkE?oc=5",
-   "norm": "us iran war hormuz turmoil opec fractures 2026 in review al monitor",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical turmoil and OPEC fractures directly affect oil supply and energy company dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Al-Monitor"
-   ],
-   "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review - Al-Monitor",
-   "topic": "Middle East oil turmoil",
-   "ts": "2026-12-30T15:59:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "449429bcf97ab16e",
-   "impact": 5,
-   "line": "Crude oil inventories surged more than expected.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUU2TFkzNkRtSW1nbmtiaHZrcF94emViTEN5MWpESXF4N3lZdGQ4X29yOGVPaURLUklVdFM0RHVYUTk4czRzSFM0WHowbklveFdHb3kycE9ObFNMeUVBTjFfcG1tV1VDejgyMmxkVlE2SWlOUzludmxWQlNBbTUxWEMxTmk1M3I1MFNQQ2xyNTV1QzRXZkk4MjM1T3JQVjBTQ05TZ2l0bmVzSFQtNHROS3A4clE?oc=5",
-   "norm": "crude oil inventories surge exceeding expectations",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher inventories and potentially lower oil prices can impact energy company earnings.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Investing.com"
-   ],
-   "title": "Crude Oil Inventories Surge, Exceeding Expectations - Investing.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:32:52+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8133dcb09efbc7e2",
-   "impact": 3,
-   "line": "US crude oil imports dropped by 0.335 million barrels for the week ending December 25.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT05HbnpRTmRuTklEU2dyLVpiTG9OMWw2Z2pJUFRYaHZBNVU5S19vZzRQZllsa0VhN25peVRJZVBaLWZCRkVzamhhZUpMRGtkRDdXbFhsVVhHOW1RUXFGcFhrWGdaSnJvWkZUdElMX1VpeS1Ob2tFZzZDMjU1djVtbGhmZFg3dldmMnRLMVcxSXFQNy1XRFE?oc=5",
-   "norm": "us eia crude oil imports change dec 25 0 335m prev 1 276m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Shifts in US crude oil imports can influence global oil prices and domestic energy company costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Imports Change (Dec/25) -0.335M (Prev. 1.276M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5f0906ce853aa6d4",
-   "impact": 4,
-   "line": "U.S. crude oil stockpiles unexpectedly rose by 5.0 million barrels.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFB4UjU3aE42aXNrMWRSM0wxNjExWG9Ra3NFM09lTUE4ekFXSXNGb1c2dE9jTHFkcWsyY2M3dGYwTWt4dnRsUEJJbDNkVVA4NmlNQ1VoTXJ2MTQxdXVFM2pPdU9JYXpIUTd3V09Rdk9ZTHk1MXRvVENHX05iZk9FUlpnTmZkenhmNjFOejlnMmw0bmgxZFVDdA?oc=5",
-   "norm": "u s crude oil inventories unexpectedly jump by 5 0 million barrels",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher U.S. oil inventories can pressure global crude prices downwards.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Nasdaq",
-    "Oil & Gas 360"
-   ],
-   "title": "U.S. Crude Oil Inventories Unexpectedly Jump By 5.0 Million Barrels - Nasdaq",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10256,7 +10181,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "EnergyNow"
+    "EnergyNow",
+    "EnergyNow.com"
    ],
    "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow",
    "topic": "Crude oil supply",
@@ -10609,17 +10535,131 @@
    "ts": "2027-01-01T15:01:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2ce849a7ae338f4f",
+   "impact": 7,
+   "line": "Brent crude oil prices jumped after an attack on Iran's South Pars field.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+   "norm": "brent crude oil price jumps after attack on iran s south pars field",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can increase vehicle operating costs and impact demand.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:10:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "95e91715eb89b5a0",
+   "impact": 4,
+   "line": "OPEC states that global demand for oil will not peak soon as countries prioritize energy security over climate goals.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1FFeG5nSXJ1cXN6N3drQ3RPZFRsUFd6VzlJNXltT204bW9obVlQWEFvOHQ4WDBhSC02NXUtS29CNlZzS2lNRWh6WGM1TFBpUS1MS3hjYVRuMFVaRkZxclFEbmtiaHdYZV9MUHNfVmFpNUtYX3N3R3ZqR3c2Vlc4ZFE5TENWQjBGcnFaLUZjU29VeVNYcU1v?oc=5",
+   "norm": "opec sees no peak oil demand as energy security beats climate",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Sustained oil demand affects oil refining and exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs driven by strong oil demand can dampen vehicle sales.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "OPEC Sees No Peak Oil Demand as Energy Security Beats Climate - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:11:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9eda1c030affb3e5",
+   "impact": 5,
+   "line": "The UAE plans to boost its oil production to more than 5 million barrels per day next year.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVhWV0dBMjNucnZ6RkhPZWhhZnNBZWVpZXN4WGdoUkFGYkEwODRnYUNqRlZ5LUxqcGp3VnBlelBFLXVhMTY4YlNBZVRvY1JPMERKeTEyazZqTkpnLXhxbVRfOHgtWnptakdkcmpaN2FYd2I5WGhxMnhBclp1VzVGTWxjOU1oSVdiU3hnWGQ5RjZEMHdMZy1qaUVRamN6bEVralBYLU9NUGFnVlBhZk4zaDB6TXA3dmtRTXc?oc=5",
+   "norm": "uae s post opec expansion push to lift oil output above 5 million bpd next year iea says",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher production volumes meet fluctuating global oil price trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:18:03+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b8d4b6b493e62f19",
+   "impact": 6,
+   "line": "JP Morgan expects crude oil prices to stay high in the low $100s even if key shipping routes reopen.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzZsdVBYMlNNcVJSSk13TXI2OEtuWmpHc01pRDNKMUU4RkhhOW82UzdpeFVuTnExdGwwNmVvaHR2ZjVIdTZaVmt2TEZzWGV4TXluS1pmM2JxVEpOZjE0ZGwzNC1oXzhBVjRCR2lBMndBd0YxNUl4cTdfdFZhYXhtQTlfYlNrQXFNS2Y4dkxnSU1QUlNFXzY0ck15dkk1bmNnWW1wUw?oc=5",
+   "norm": "jp morgan sees brent staying in low 100s even if hormuz reopens in june",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "JP Morgan Sees Brent Staying in Low $100s Even if Hormuz Reopens in June - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T13:31:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 31
+   "fails": 32
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 31
+   "fails": 32
   }
  },
  "initialized": true,
@@ -11678,15 +11718,6 @@
   }
  ],
  "seen": [
-  "c91bfa96ced75be3",
-  "37caf96380e757c9",
-  "15ba870d4c4a88b0",
-  "9682ede44ff7b915",
-  "2c5ac6069bc0efa1",
-  "51bbe48f78e4766c",
-  "f66db6ce75c7def7",
-  "48f4c8587513bb8f",
-  "87a954afcb5960be",
   "36e525d96730b122",
   "1e5eb2ee6d3b2e78",
   "7830dfbfea6b57af",
@@ -15677,6 +15708,15 @@
   "91f2a11e6d248e48",
   "654254560241c335",
   "3b8b3c79b9ae43ef",
-  "c820a3f3616be4d4"
+  "c820a3f3616be4d4",
+  "c2bdbeef4cc7ac8f",
+  "c16e6da5cdfecbcd",
+  "25c65ae36f108cf1",
+  "5b72111252bad0a2",
+  "2ce849a7ae338f4f",
+  "57bc712f9d68d7c8",
+  "95e91715eb89b5a0",
+  "9eda1c030affb3e5",
+  "b8d4b6b493e62f19"
  ]
 }
