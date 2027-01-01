@@ -169,29 +169,19 @@
    "ts": "2027-01-01T08:15:50.527180+00:00",
    "verdict": "mixed",
    "why": "Markets care about commodity trends because oil movements influence inflation, manufacturing costs, and trade balances."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU1BTM20xaWN1bXpLcURKcG5VakE5bGlhZkpRaUJ1d3RSbFFFS0pzanpQbENDWW8wLUpwQnNSUFg4RUswU19kaFMyQkEta2VkSVVyX3VPeXNPcGhNTzlKSUVhSGFCNXVJN1RnaDhKRXlkWjlCaWZSdF9ZdG1VUVphMml0ZDVmSEZpUmZBdGJIWVYyczhOWS11UVVTZ0VBRVNldjlaaUhZWTV5X3dhTC1DTkJZQmFZS3VFd2VqbldDZ01NRlk3cFJEVHFKc1RvcERubE52dC1aZndtLTluM2tPLVliSjN2QzRyb1AzVVAzajc3S0dpTlh6dEYzNm9ZVXPSAf8BQVVfeXFMT1NQUzNtMWljdW16S3FESnBuVWpBOWxpYWZKUWlCdXd0UmxRRUtKc2p6UGxDQ1lvMC1KcEJzUlBYOEVLMFNfZGhTMkJBLWtlZElVcl91T3lzT3BoTU85SklFYUhhQjV1STdUZ2g4SkV5ZFo5QmlmUnRfWXRtVVFaYTJpdGQ1ZkhGaVJmQXRiSFlWMnM4TlktdVFVU2dFQUVTZXY5WmlIWVk1eV93YUwtQ05CWUJhWUt1RXdlam5XQ2dNTUZZN3BSRFRxSnNUb3BEbmxOdnQtWmZ3bS05bjNrTy1ZYkozdkM0cm9QM1VQM2o3N0tHaU5YenRGMzZvWVVz?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Tribune)",
+   "title": "A report says India's trade deficit could widen to 1.3 percent of GDP if crude oil averages 90 dollars per barrel in FY27.",
+   "ts": "2027-01-01T08:45:49.888780+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher oil prices increase import costs, which can weaken the Indian rupee and push up inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "0ee894e8e3087a26",
-   "impact": 6,
-   "line": "Market regulator SEBI approved major reforms, including a one lakh rupee minimum application for small company share sales.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFNNcG9md2VjZXFQb2tCdWFOSGNQdVFNMldOdVFaU3NUc2JibXlRSlVqUHdmaURZNVh2LVZFelRxYmloQTZPdlRSaTI4cnVURXQzdGhxMC1qQlY3MjhCNDQxdkFrMkdvY1g1TWFhWkloYWJQRk9lYnlYMHFOdmZ1VnZR?oc=5",
-   "norm": "sebi s big reforms 1 lakh minimum sme ipo application fpi disclosures and market infrastructure governance overhaul approved",
-   "official": false,
-   "sectors": [],
-   "sentiment": 1,
-   "sources": [
-    "SCC Online"
-   ],
-   "title": "SEBI’s big reforms: ₹1 lakh minimum SME IPO application, FPI disclosures and market infrastructure governance overhaul approved - SCC Online",
-   "topic": "SEBI market reforms",
-   "ts": "2026-12-30T08:30:11+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10659,17 +10649,43 @@
    "ts": "2027-01-01T08:02:02+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "63df8814f7a54851",
+   "impact": 5,
+   "line": "A report says India's trade deficit could widen to 1.3 percent of GDP if crude oil averages 90 dollars per barrel in FY27.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU1BTM20xaWN1bXpLcURKcG5VakE5bGlhZkpRaUJ1d3RSbFFFS0pzanpQbENDWW8wLUpwQnNSUFg4RUswU19kaFMyQkEta2VkSVVyX3VPeXNPcGhNTzlKSUVhSGFCNXVJN1RnaDhKRXlkWjlCaWZSdF9ZdG1VUVphMml0ZDVmSEZpUmZBdGJIWVYyczhOWS11UVVTZ0VBRVNldjlaaUhZWTV5X3dhTC1DTkJZQmFZS3VFd2VqbldDZ01NRlk3cFJEVHFKc1RvcERubE52dC1aZndtLTluM2tPLVliSjN2QzRyb1AzVVAzajc3S0dpTlh6dEYzNm9ZVXPSAf8BQVVfeXFMT1NQUzNtMWljdW16S3FESnBuVWpBOWxpYWZKUWlCdXd0UmxRRUtKc2p6UGxDQ1lvMC1KcEJzUlBYOEVLMFNfZGhTMkJBLWtlZElVcl91T3lzT3BoTU85SklFYUhhQjV1STdUZ2g4SkV5ZFo5QmlmUnRfWXRtVVFaYTJpdGQ1ZkhGaVJmQXRiSFlWMnM4TlktdVFVU2dFQUVTZXY5WmlIWVk1eV93YUwtQ05CWUJhWUt1RXdlam5XQ2dNTUZZN3BSRFRxSnNUb3BEbmxOdnQtWmZ3bS05bjNrTy1ZYkozdkM0cm9QM1VQM2o3N0tHaU5YenRGMzZvWVVz?oc=5",
+   "norm": "if brent crude avg usd 90 barrel in fy27 indias current account deficit may widen to 1 3 of gdp report",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices increase costs for oil-related companies and the broader economy.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "If Brent crude avg USD 90/barrel in FY27, Indias current account deficit may widen to 1.3% of GDP: Report - The Tribune",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-01T08:37:43+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 41
+   "fails": 42
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 50
+   "fails": 51
   }
  },
  "initialized": true,
@@ -11727,15 +11743,6 @@
   }
  ],
  "seen": [
-  "246690f82b4a0360",
-  "5cd1f962e3414dd1",
-  "670148b221addbe6",
-  "6a88bbab66e3c3c8",
-  "67191ede4cdb8b2d",
-  "262545c86dcd1a37",
-  "b406f5bae8f1a227",
-  "b41954aaa30e70ac",
-  "ebc3199362d0d00d",
   "17a4d95ffe504486",
   "ba322f5879e07e6a",
   "62aa569bb54e8361",
@@ -15726,6 +15733,15 @@
   "4da652cf0c553a7d",
   "c7d721d1d5c29fa6",
   "99f26cdef58da49c",
-  "84cf04ee84ed7d3e"
+  "84cf04ee84ed7d3e",
+  "d10d63c82285d95c",
+  "4ca776f45f7b83c2",
+  "5611ec5fbddd172f",
+  "b2b0b7b67ac74125",
+  "98b4e9867eee6d0f",
+  "b19e16fdec737239",
+  "5d7555fc5de11662",
+  "375b92d8d3b5adc2",
+  "63df8814f7a54851"
  ]
 }
