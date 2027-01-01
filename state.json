@@ -99,35 +99,19 @@
    "ts": "2027-01-01T17:45:51.017509+00:00",
    "verdict": "positive",
    "why": "Markets care because a strong shift toward local funds means Indian stock prices are better supported by domestic savings rather than unpredictable foreign money."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBiSW5RbGlRaFlRRnVMVlVDQ2s0VWNTakVUd3VNbVRvMzJsYWxCaW5tWkFDLVFxMy1wblJ1MUV3N3ozay1KMmZ5dEctc3N5Rzhxc1kyVjMyRFhvRDZOUllwQTRoX2ZWNDUwSFh4T1RlbHpuYmRiQjl0WDhGZ0x3SFJCcEtkdElZMDg1N184QW5uZWYyaWZWT2IxcE1uSm1wZ1pRaUJxY3BPSUVzNGc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TradingNEWS)",
+   "title": "Crude oil prices are rising significantly due to risks related to Iran.",
+   "ts": "2027-01-01T18:01:28.530422+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase energy and manufacturing costs, which can fuel inflation and slow down economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "e9402c058caffc27",
-   "impact": 3,
-   "line": "U.S. crude oil stockpiles recorded a large weekly increase.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWE04dW9QY0xRNWx2X1ZLN1YxWk9STHVLN1NHRk1wWVMyaEREVHZhN0pORmpqZW9VMW9RX2dNUUtDTjcyeEhkS1lDMW53TERNV3ZPUmhfbEFqRGsxdEZmajV3ZU9ERGV3cDREYzZ4dDIwX1VZMVMyemptbWl0YVN1WTV5YWtLNVpnaE14MmN2REtzbUpLTlpGMWNkM0VwZ2pBNWc?oc=5",
-   "norm": "u s crude oil stockpiles post large weekly increase",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher U.S. oil stockpiles can put downward pressure on global crude prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "WSJ"
-   ],
-   "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase - WSJ",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T16:11:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10579,23 +10563,49 @@
    "ts": "2027-01-01T16:44:38+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "0eddc9fa3cc1c5b3",
+   "impact": 7,
+   "line": "Crude oil prices are rising significantly due to risks related to Iran.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBiSW5RbGlRaFlRRnVMVlVDQ2s0VWNTakVUd3VNbVRvMzJsYWxCaW5tWkFDLVFxMy1wblJ1MUV3N3ozay1KMmZ5dEctc3N5Rzhxc1kyVjMyRFhvRDZOUllwQTRoX2ZWNDUwSFh4T1RlbHpuYmRiQjl0WDhGZ0x3SFJCcEtkdElZMDg1N184QW5uZWYyaWZWT2IxcE1uSm1wZ1pRaUJxY3BPSUVzNGc?oc=5",
+   "norm": "oil price forecast wti 80 87 5 9 86 11 brent 90 33 7 1 94 80 upside targets on iran risk",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration and production companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "TradingNEWS"
+   ],
+   "title": "Oil Price Forecast — WTI ($80.87, +5.9%) $86.11, Brent ($90.33, +7.1%) $94.80 Upside Targets on Iran Risk - TradingNEWS",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T17:58:59+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 28
+   "fails": 29
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 28
+   "fails": 29
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T15:15:51.237379+00:00",
- "last_risk_check": "2027-01-01T16:46:00.158022+00:00",
+ "last_risk_check": "2027-01-01T18:01:28.530422+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10646,10 +10656,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 43,
-   "ts": "2026-12-19T00:31:07.088923+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-19T01:45:57.774924+00:00"
@@ -11645,16 +11651,13 @@
   {
    "score": 59,
    "ts": "2027-01-01T16:46:00.158022+00:00"
+  },
+  {
+   "score": 58,
+   "ts": "2027-01-01T18:01:28.530422+00:00"
   }
  ],
  "seen": [
-  "9b77c3d3fb1b5b41",
-  "2abc87735b2658c8",
-  "f282192d7496fc16",
-  "de15d280f2d6b7ea",
-  "dee21476c87078c2",
-  "bc2965c2538a2f3e",
-  "a2b96bf50121143c",
   "712780ea9bc46771",
   "3ee938024dd58274",
   "2a75d215f31c0ea7",
@@ -15647,6 +15650,13 @@
   "d62089879f10a1a5",
   "16efef18c42e6b22",
   "9649e73bc7d013fd",
-  "7a04c71a3c812779"
+  "7a04c71a3c812779",
+  "43f28ecd3d20d490",
+  "209ba2f98ea9eaed",
+  "21adb95d2ff5e1c8",
+  "ca5515f2917e81c4",
+  "0eddc9fa3cc1c5b3",
+  "0d660c734854553e",
+  "ce34056deab275fb"
  ]
 }
