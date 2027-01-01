@@ -19,35 +19,19 @@
    "ts": "2027-01-01T15:45:54.499313+00:00",
    "verdict": "positive",
    "why": "Markets care because removing hurdles for foreign investors encourages more money to flow into Indian stocks, boosting liquidity."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSm92SnFXWlg3OUNaUmxlRnF6bTJMMzJZWW52T1NYeDRpOVdNRGVzVUNCcnVCcERvbXhxX0ltcmZ2eEFsbEpXYWNBU3ZleUpwXzJ0LXN2Tng5OWhMWHZ0NVJ3VEZRQ3NDU2tiOG81VE9MbnRsMWZKczJONVpVWFg1ZkhIVUZVa1pnRWFsMjJIYnpTaDdSWXBBRDBuLXJJNl9IUEl0eHpkckFlM3dfbVJGT0RsUG95YkRsa1pObWVvckxaOW_SAcgBQVVfeXFMTnNXMzZJU3FGc3NOOVFvdkxJTWdwTk9iN2ZBNGxlWXdyVXpvbkpKc0NLZno1RkhUMGtRMFdHYVlpXzYyOS1Jc0VRMXF1Z0cxWW05Rk5JSW5ycFBmbXlBbjJsSkJXUkVEWDhxamJkdHlBMmN0RHllVWExRTdRdkd2OV9jeW1melhlS25oU1JWeVhhOWIxVGw0SXQtdldMU0o3UXNzd2lCelhNSUEwaU16dlNmNnRNZ1RyNzh0ODIwRmwxZHA4aEdYRjg?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Telegraph India)",
+   "title": "Market regulator Sebi has relaxed rules for foreign portfolio investors by removing extra disclosure requirements.",
+   "ts": "2027-01-01T16:01:26.028234+00:00",
+   "verdict": "positive",
+   "why": "Markets care because easier rules can encourage more foreign money to enter Indian stock exchanges, boosting market activity."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a6eb6b92fdbf6f89",
-   "impact": 5,
-   "line": "Short-term market interest rates are moving faster than the central bank's repo rate.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYl9COW1KdUxHR3REbmZqcU5sSElJa0V2ZnlSQWs4VTJhRjIxNWMxS29mOUE5d0JDNGNKUkdjZzZDcXRpMmlSMG1lZ0xHZFFUR2NiMkQwMzM3R1FQY2V0bmthSE8xaTNiWDVlU1lPOXV6Y0t2TVlUdlYza1BqZ0NESWZxQldKclNuY0lnQkZpVDl3Y1A4UFliTmZRSGI3YWNVakxyNVVIZWViU3JVOXB1Ukc1SmpjU0FzN0RpNFFsRGtCQkEyYm9TcHRyXzgwRHRfeGVLM0NGb9IB3AFBVV95cUxQNzBFQVRrZE5yX3ByYjREajh3UkJvYnJQTzVWdnE0cWZCQjBfYVRjZzdSV1BPWkpBbWEtejZBQ1gtTnhqWDZSZzlNc2VZRzlXLUxuc0ZFNUJRNWVucDZfci1vRWhhVXFIemZIeDJoNzR3STl6MGRaRVptU0c0RE56UEZodUhlR1E0eUN6Yk1TTHRXcUd1ajg3SXlEUHlTRUpyakhRTGZKaTdEb3dLUzEtT0N6czJua0NZcXMzc3RqU014bU8wZ3dIa2pFNGdwNlg4ZnR4aGxkZjVZa3Bz?oc=5",
-   "norm": "short term market rates outpace repo rate amid uneven policy transmission",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Uneven transmission affects how banks manage their borrowing and lending costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "Short-term market rates outpace repo rate amid uneven policy transmission - Business Standard",
-   "topic": "Short-term market rates",
-   "ts": "2026-12-30T13:28:16+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10509,17 +10493,43 @@
    "ts": "2027-01-01T14:09:34+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "e25cc5b0b26963e7",
+   "impact": 5,
+   "line": "Market regulator Sebi has relaxed rules for foreign portfolio investors by removing extra disclosure requirements.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSm92SnFXWlg3OUNaUmxlRnF6bTJMMzJZWW52T1NYeDRpOVdNRGVzVUNCcnVCcERvbXhxX0ltcmZ2eEFsbEpXYWNBU3ZleUpwXzJ0LXN2Tng5OWhMWHZ0NVJ3VEZRQ3NDU2tiOG81VE9MbnRsMWZKczJONVpVWFg1ZkhIVUZVa1pnRWFsMjJIYnpTaDdSWXBBRDBuLXJJNl9IUEl0eHpkckFlM3dfbVJGT0RsUG95YkRsa1pObWVvckxaOW_SAcgBQVVfeXFMTnNXMzZJU3FGc3NOOVFvdkxJTWdwTk9iN2ZBNGxlWXdyVXpvbkpKc0NLZno1RkhUMGtRMFdHYVlpXzYyOS1Jc0VRMXF1Z0cxWW05Rk5JSW5ycFBmbXlBbjJsSkJXUkVEWDhxamJkdHlBMmN0RHllVWExRTdRdkd2OV9jeW1melhlS25oU1JWeVhhOWIxVGw0SXQtdldMU0o3UXNzd2lCelhNSUEwaU16dlNmNnRNZ1RyNzh0ODIwRmwxZHA4aEdYRjg?oc=5",
+   "norm": "sebi eases fpi norms scraps extra disclosure rules for overseas investors",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier foreign investment rules can increase overall market activity and capital flows.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Telegraph India"
+   ],
+   "title": "Sebi eases FPI norms, scraps extra disclosure rules for overseas investors - Telegraph India",
+   "topic": "Foreign Portfolio Investment",
+   "ts": "2027-01-01T15:24:58+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 20
+   "fails": 21
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 20
+   "fails": 21
   }
  },
  "initialized": true,
@@ -11578,19 +11588,6 @@
   }
  ],
  "seen": [
-  "29d01018d3afb126",
-  "41fb74753dd679e6",
-  "2b281c87ca8d4f0d",
-  "34346078cb9447df",
-  "a71db70e821c05ac",
-  "5198eeaf70654646",
-  "ae0f0b4596e49c42",
-  "3fcfdc7081d52bfe",
-  "74aee52050236049",
-  "c0237fc16e6d11f3",
-  "c52f3815ad7135db",
-  "a78c563b20d7d88f",
-  "28e3ce5c82249acd",
   "0aa4ece4e94d0d21",
   "dbada4d4f2e04a93",
   "93d19f4349267eb2",
@@ -15577,6 +15574,19 @@
   "cc84ceb555119261",
   "6e0ba13322a3b9fb",
   "16c821b559a5b7a3",
-  "0c080798783cb7d7"
+  "0c080798783cb7d7",
+  "9f3e9472244476dc",
+  "58298e18359f10af",
+  "3902d40f6ac9544a",
+  "fd44e03cd66383f9",
+  "12af54338a18b5d5",
+  "73e682ad03c8bfc2",
+  "a50f6b186f6b4f3c",
+  "4dd178cbc3eb6f17",
+  "2659315840e34b2a",
+  "498a14e1211e5aa1",
+  "4f1f4ec6ed1d40a0",
+  "1f15f68085b1b3d7",
+  "e25cc5b0b26963e7"
  ]
 }
