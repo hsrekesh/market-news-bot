@@ -199,35 +199,19 @@
    "ts": "2027-01-01T20:15:52.824346+00:00",
    "verdict": "negative",
    "why": "Higher oil prices and geopolitical tensions raise concerns about energy supply costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TU2pLaHktUzdhcVI0MEpSbXZLNjQ0NXBKckZQUnRpUlR5X0d4UmRfanhmZjJ0NGxiOFVvZk9QZUNOR1loVVppYjFPRXRxajZfbDNuZG9SLVE4eFZUWWxDTHlvX091MURPb1ZMdXZQV2I?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "The article discusses how Brent crude oil prices reacted to twelve major turning points of the Iran war.",
+   "ts": "2027-01-01T22:15:49.390038+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil price reactions during wars because disruptions can raise energy costs worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "7164be94769c5bf4",
-   "impact": 5,
-   "line": "The US dollar reached a 22-month high against the euro ahead of key Federal Reserve documents.",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ1MmRWMVdEbHFPNHE1NzQ0NnFXb01DSXEtdVF4NnhHTHkzOFAteFlmTFJuaXFYankwSnFnM1J2NGNYcEZhN3RKMmo3Z21oUnhheHJZcmNabzBTYkhzbHlpMnRVLWlKTU1uTlVGQjA1RnpIamtrWFVOOTJSOUhZMkFINDlVWkI3VHpmUWNEZjhfWklpUDdRZUtHMzNVbGExNnh1NVdsdU9MTmkzS2lvWVlTR0o5TkR2eTFCTmtvRmh3M2dPdG5WN3A2VHgtSXJVQ0ZHeDhOWk50aFVKNDhkb3VHcmVBUlRLSVRMNlJaZlBnRE9aNXJRSUdwZ0N5UUhxUlJ6c19aSXZ6TEJQUnJPRmJoTk9TM1RmVC00TVNHOGgzQ3p0VdIBvAJBVV95cUxNUmREbGZwY2RaaDc2VzE4LWFYYV9VWHZWb190TTY3MDdhS0l6LWZEM2pSQkhnX2lSazR4eTcxZnowd0EtZ01qXzJEcmNhWEp5TDhrNXFtYUV5b09xcGdJd0o3UmEtUEZJMmRBRTJNOUloRWR1aTJsYUFDNEdQckl2aUpJNkNpdzZib184Q3lzMHcyM3JROUNvM3B3S2VjZkNuMkpTYnl0MFZ0UXNRX0pFNGo1N1RLYjUtVGdHTkFQLVgxdkZ0eE5ocmxvVXd5czduM21zWjczcG1HQkNQang0WXBXRjhvTXQ0SFhzajQzTnNlSnBMc20tWVVOeUhtSTBoLVZab0pGM3dLdzNENjVQdnIxNFdGUS1YU0dKbm9WQm5CRTNRcHFOUmREVXBQUTcyU2ZMbFVnd3gyZzht?oc=5",
-   "norm": "fed minutes today us dollar jumps to 22 month high against euro ahead of federal reserve key documents u",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Indian IT companies earn a large share of their revenue in US dollars.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times",
-   "topic": "US dollar strength",
-   "ts": "2026-12-30T18:01:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10698,17 +10682,43 @@
    "ts": "2027-01-01T19:07:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d8453460607a96a9",
+   "impact": 5,
+   "line": "The article discusses how Brent crude oil prices reacted to twelve major turning points of the Iran war.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TU2pLaHktUzdhcVI0MEpSbXZLNjQ0NXBKckZQUnRpUlR5X0d4UmRfanhmZjJ0NGxiOFVvZk9QZUNOR1loVVppYjFPRXRxajZfbDNuZG9SLVE4eFZUWWxDTHlvX091MURPb1ZMdXZQV2I?oc=5",
+   "norm": "how brent crude reacted to twelve turning points of the iran war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price reactions to war directly impact energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "How Brent crude reacted to twelve turning points of the Iran war - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T20:25:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 46
+   "fails": 47
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 46
+   "fails": 47
   }
  },
  "initialized": true,
@@ -11767,15 +11777,6 @@
   }
  ],
  "seen": [
-  "c7f19b4a36c7dfff",
-  "ab30b127a62cb942",
-  "c80cfea616545bea",
-  "0b0f09c51afaa661",
-  "461d230187cfb76b",
-  "40fba5202ce5400b",
-  "f113ac5aa2e09a36",
-  "f4e26b643f64fd48",
-  "6ec80d5004344ae4",
   "43b315cafc4d7271",
   "6a59dd529930a328",
   "363fbc084c2b500c",
@@ -15766,6 +15767,15 @@
   "953a5d4832de97e7",
   "8dbeb5d56591e407",
   "189cd623a0f9d02b",
-  "91bc1389d8d6a023"
+  "91bc1389d8d6a023",
+  "aa33cf8732814730",
+  "3584cbbda9cc3153",
+  "560ada4a480b05bc",
+  "d40cb0bf7692971e",
+  "ed80aa599b26e36a",
+  "cc41cf21b9d93427",
+  "04fd419f9cfff67d",
+  "3868fe01924ee13a",
+  "d8453460607a96a9"
  ]
 }
