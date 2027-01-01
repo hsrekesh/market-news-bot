@@ -189,36 +189,19 @@
    "ts": "2027-01-01T19:15:53.789417+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil and a weak currency can increase inflation and hurt company profits in India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Brent crude closed at $90.33 while the UK pulled its staff from Iran.",
+   "ts": "2027-01-01T20:15:52.824346+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices and geopolitical tensions raise concerns about energy supply costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "6a6f35ff132f8872",
-   "impact": 4,
-   "line": "The US stock market fell while crude oil supplies in the US increased.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEVIVTRnSjhpRGZTSngyM1hWanU0RjNmU2Fkam9iOGZaR1VzdDA0dml0RTMxNE9uLVVoTnZOdnpVSGhsOHhjQ1FKUVM4YVJ4WnR4U3JfR1JBb0xwNmJQSlhWTW9pX1pZNkJiOXJmZDlrZlF2M1ZNOWRaR3hSdHdSYXpsWUtuWWNKeGV6aVJhOFNrTTYtY2EzQ3RJWTN5SXZiZmFJZWlHcHFQWGZRYlgzWXRicF9CVlZo?oc=5",
-   "norm": "dow dips over 300 points us crude oil inventories rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Rising US crude inventories affect global energy market dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Benzinga",
-    "scanx.trade"
-   ],
-   "title": "Dow Dips Over 300 Points; US Crude Oil Inventories Rise - Benzinga",
-   "topic": "US crude oil",
-   "ts": "2026-12-30T17:10:05+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10684,45 +10667,43 @@
    "ts": "2027-01-01T13:31:25+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2d3a63e078459b12",
+   "impact": 6,
+   "line": "Brent crude closed at $90.33 while the UK pulled its staff from Iran.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5",
+   "norm": "brent crude price 90 33 last close uk pulls iran staff",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T20:07:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 1
-  },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 37
+   "fails": 38
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 37
+   "fails": 38
   }
  },
  "initialized": true,
@@ -11781,22 +11762,6 @@
   }
  ],
  "seen": [
-  "b8d3427a6a7fca04",
-  "9a7240ca556754c8",
-  "42df22755db37ed7",
-  "35edb79753088ec8",
-  "8cc78ad05948be44",
-  "c4d55b686bdc5a1e",
-  "a8b1c74d02197584",
-  "4fa6ecd8bb715c7e",
-  "e7e09a7c26a94d01",
-  "352220f7fe65acf3",
-  "8660199768977f71",
-  "2ae72cfbf571278a",
-  "eada8301bd52b33a",
-  "0266c42b1b857030",
-  "7d851a9fc9256606",
-  "8cbd9e50cb8db671",
   "3cb7bc74b40fcef6",
   "827ba4a33b13452c",
   "edd572c16bba6c5f",
@@ -15780,6 +15745,22 @@
   "f816f125827848a0",
   "9d75be52111c30cb",
   "ff52e449b797320b",
-  "c253de35016cde0d"
+  "c253de35016cde0d",
+  "ef7f7b9822794996",
+  "be65d57c43df2f3b",
+  "4eb9caf96b28cae2",
+  "d19070506bdaf27d",
+  "812fbda3f89137da",
+  "d25777dcdf0c7147",
+  "2e00f3e88f99604f",
+  "ee1e21570c146f05",
+  "ea6f6a6c8a60db2c",
+  "df2d9d62fc2f803d",
+  "4289fb6b2e0a6da9",
+  "a86d2d35b6e5a509",
+  "3a12ce2b0faa5aaa",
+  "203bea04f1911ddb",
+  "2d3a63e078459b12",
+  "e32e4fe5de106533"
  ]
 }
