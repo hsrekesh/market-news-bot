@@ -149,87 +149,29 @@
    "ts": "2027-01-01T04:15:49.683007+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude oil prices increase import bills and inflation risks for oil-importing countries like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHNsSnloWXB1T21WUHg4UXdrRjhQODlfQ3d3b2ZYdlZpTzdzeWp4dWIycGdGLUhiSk1lZ2xScXJVMHRZb0FlZTJUOUtmaERFblVDZElsQkZxYnkyVzctMGlNdGlaVXJwTHgybHpCU0lHVmxMd0lTQmZfQ2xKTFByRXhiWlQyNFNzdkxlUHZjUG9ON2VXOEpXLVE3QkVBcTQ5Sm1SWV9xalUxeFlLZEVfa21jRnZ6blk10gG_AUFVX3lxTE4xWGdKQXFiWFMyYk9SYnRKMzhSazliTVQ3T0FBdFFmLThULUlUZWw0SmxuUTVpVGV1d1l3SWdhdlFBVHpCWDE1QUJ4Q0xIM1B6UWxkOUVNNzNrOG82UG1BWWQ3OUZDMkpJU0FPZkVYU1ZOYVNzNWNXazFtSk0wUTVsaHRNU090eE5vYm93bjlycnphZDhuM1dQWVpMVjluamRCRk9IM0dPUS1FLVRYdmxGa3NSMVdXZXVCQ015dTI0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BusinessLine)",
+   "title": "The Sensex fell by 318 points due to rising crude oil prices and US bond yields.",
+   "ts": "2027-01-01T04:31:09.276112+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil prices and US yields can drain money from Indian stocks and hurt the broader economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVRJQWtzcl9qaDdLNmdmQ0xBUlo2MFA4LW9vdEdJVGpjSzlFR1ZaNXpqUm1rX0JUOHF6U1BqOTdsT04wN092bldhX0V1cE1iV2ZaYnZqb2ZvUmZ5bkQ0a09vWmFDT1pFNC1kQnBDbnNaX015STZaLVU4YTFSSndiM29pcEhTaXVyaUJ1ck1ja3FzakNjb25KSjBuU3phQUZKa0YzcXBQWQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "The Indian stock market indices, Sensex and Nifty, opened lower at the start of 2027.",
+   "ts": "2027-01-01T04:31:09.276112+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weak opening sets a cautious tone for trading and reflects immediate investor worries about external factors like oil and yields."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "6c02d4762f6a4696",
-   "impact": 7,
-   "line": "Indian stock markets rebounded with the Sensex jumping due to lower crude oil prices and foreign money inflows.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU40cmdyRDNhekc3cFpQV3M1ajBDYWlnTTV1Q2wwRW92SEViSGQ2c2ltLXlFc2ZTNHBqd19qREZ6bld3anlRd0FTbVZlQ1NJY1JOWXJJUUdHYjRzMGtYT2pWa1lnX1Fyakw4NTE4aDNrMXpOY1dGblZraVk0N0VUaXFraHF3N3ZOUTJhM1hUbUNIWHhBS2RzcmlieXlxOUROQmw3UGg3UzJuQVQ2aVd0SFZ6MNIBuAFBVV95cUxPRnVqd19xSHZsYUZDQllyT3pXbG42TlhQWFhYQ1VJblVHdUV6YUdzN0dPd2pnYVZIS3VaNlNEa1N5ZXJzT3hZVXl1aFoxQnUxVjhaQ0FlVHBTYWdSWWxIMWx3bnFkcDRFZWRVeGQxVTh1eVMzczdYZWJJXy1JQzhKNHBrbXZKZUlLaGNuX19ZRWdJMWt6MURwSkxxYy1ZYWJiLWFoN191a2otSEVBaTh2M3c5N1dlLWtW?oc=5",
-   "norm": "stock markets rebound sensex jumps on lower crude fii inflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil prices ease cost pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Rediff MoneyWiz"
-   ],
-   "title": "Stock Markets Rebound: Sensex Jumps on Lower Crude, FII Inflows - Rediff MoneyWiz",
-   "topic": "Stock market rebound",
-   "ts": "2026-12-30T04:29:09+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "7363900597e62e3f",
-   "impact": 5,
-   "line": "An expert says Indian markets might do better in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcE9KcC1UUFFmZDczQjcycWVnRXFsTXE3Rk5qRHVoU0tlRmJuOWZ1UjdKY2l1TWpEdG9TZGNYNl9HcVpBSDJkcUUyZHppQWVEdXNObWRJQUdkMkZfOEZvU2JtT3JNSzZkU0lqWE1aMjVBdFVSSG9qdTRtVEczOURNVnVBVGlvSkl0bmxqVGJycktrU3pKNXlZNzlVc2lzZUZvLU5YeWFtSk5MalNFYTUyMXV5YzBnVWZqSDFfQzVkRHA5LWR1ZE56aWpLUjc3ZHVRMUkzQTRwRllrUHVRcHdlUnFPeUpXSnhNLVNaUG5PWm03d9IB9wFBVV95cUxNZ1d6SE85UjJQbGU1U29VS0tPNFpxUmNqV1dILV9LMDJfdjYtcEhSZDRxVGYxTENNYk5idldPNGpvcjFvdGNXMV9GNW9tdjhjaFBYaXp0aXdqVVQ1SGF4WUpKTGpnUF9XYV9fU2M4RWdBRjFXU2g0ZVhXR2VsVHRBWlJsYnJJblBDZ0sxMmNzVDZMMVpEQjNVMERJTXNaT1Z6azN1aHc2OV9pVVoyZEV2NVhtLXg2OVI3eHBSTjNFY2NsMV9zcFg3b0RiUUE2YXhRNXdhNjgzSlIwUXNQUzF3bGpQbTgzLUJrQy14dmVmY3VVZzgxdnBz?oc=5",
-   "norm": "indian markets may perform better in 2027 crude oil central bank actions key triggers expert",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil is cited as a key trigger for market performance.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Business Today"
-   ],
-   "title": "Indian markets may perform better in 2027; crude oil, central bank actions key triggers: Expert - Business Today",
-   "topic": "Indian market outlook",
-   "ts": "2026-12-30T04:52:24+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "fd20531dbddd21cb",
-   "impact": 7,
-   "line": "Indian stock markets rose as the Sensex jumped 565 points and the Nifty crossed 25,400.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkdXTU5VUTh0N1RRWHg1bGR2M0I0a0xocXlpbXpBREltUlExa1BMaDhnNGlkZlkyTnQ3U3U5N2hYWGV6cWh1U2kzQ3lyS0Jpb0JfMzBrQnBIbjQyOUJUN3RWbkU3bzZOanpLLXFOa2dJQXZSZ0ZhQTR2ZU00Q1NHUk1NWC11LXphcVVvNW9WN0VrQjRORTFJbDRpYTdvVWgwOU9xUmN3SkVRTEFIdEdzNEVyVWUxaEFJejNERVk5ZXJMeE1NTWQ0dElmTFk2enVrZEpVR0tKdDJUUHNEZU8zTVY1cFh4WE81QkVUYWk3cHUyQVJQRzd3UnJnR0l1Wk9OR0JIdA?oc=5",
-   "norm": "sensex jumps 565 points nifty reclaims 25 400 amid fii inflows lower crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil prices support energy-related market sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "Sensex jumps 565 points, Nifty reclaims 25,400 amid FII inflows, lower crude oil prices - Dailyhunt",
-   "topic": "Indian Stock Market",
-   "ts": "2026-12-30T05:48:59+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10462,7 +10404,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Moneycontrol.com"
+    "Moneycontrol.com",
+    "TradingView"
    ],
    "title": "Rupee opens weaker at 93.50 as dollar strength, crude oil rally keep pressure on currency - Moneycontrol.com",
    "topic": "Rupee value decline",
@@ -10598,17 +10541,95 @@
    "ts": "2027-01-01T04:10:43+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "f950d5327bad22ed",
+   "impact": 6,
+   "line": "The Sensex fell by 318 points due to rising crude oil prices and US bond yields.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHNsSnloWXB1T21WUHg4UXdrRjhQODlfQ3d3b2ZYdlZpTzdzeWp4dWIycGdGLUhiSk1lZ2xScXJVMHRZb0FlZTJUOUtmaERFblVDZElsQkZxYnkyVzctMGlNdGlaVXJwTHgybHpCU0lHVmxMd0lTQmZfQ2xKTFByRXhiWlQyNFNzdkxlUHZjUG9ON2VXOEpXLVE3QkVBcTQ5Sm1SWV9xalUxeFlLZEVfa21jRnZ6blk10gG_AUFVX3lxTE4xWGdKQXFiWFMyYk9SYnRKMzhSazliTVQ3T0FBdFFmLThULUlUZWw0SmxuUTVpVGV1d1l3SWdhdlFBVHpCWDE1QUJ4Q0xIM1B6UWxkOUVNNzNrOG82UG1BWWQ3OUZDMkpJU0FPZkVYU1ZOYVNzNWNXazFtSk0wUTVsaHRNU090eE5vYm93bjlycnphZDhuM1dQWVpMVjluamRCRk9IM0dPUS1FLVRYdmxGa3NSMVdXZXVCQ015dTI0?oc=5",
+   "norm": "sensex sheds 318 pts as crude oil us yields weigh",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil pressure weighs on the sector",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Sensex sheds 318 pts as crude oil, US yields weigh - BusinessLine",
+   "topic": "Sensex market drop",
+   "ts": "2027-01-01T04:14:23+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "489654ff685ff00f",
+   "impact": 5,
+   "line": "The Indian stock market indices, Sensex and Nifty, opened lower at the start of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVRJQWtzcl9qaDdLNmdmQ0xBUlo2MFA4LW9vdEdJVGpjSzlFR1ZaNXpqUm1rX0JUOHF6U1BqOTdsT04wN092bldhX0V1cE1iV2ZaYnZqb2ZvUmZ5bkQ0a09vWmFDT1pFNC1kQnBDbnNaX015STZaLVU4YTFSSndiM29pcEhTaXVyaUJ1ck1ja3FzakNjb25KSjBuU3phQUZKa0YzcXBQWQ?oc=5",
+   "norm": "sensex nifty open 2027 lower amid oil and yield concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil concerns weighed on the broader market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Sensex, Nifty open 2027 lower amid oil and yield concerns - NewsBytes",
+   "topic": "market opening decline",
+   "ts": "2027-01-01T04:27:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "26b6bdd7787a8f23",
+   "impact": 3,
+   "line": "Uganda will start exporting crude oil in January, according to its President.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1U2RXVJVS1va0Z3eUwwZkVNUnY4bFZ2eEZDdWVmOWpWeG9IZ3cyR0x4bm51NjNnaTk0SXppemlFR1BDQjE2MTZ5OGlpUlZNMVNQRXhibHRqMm51X1ZhaEMzb3JYZDczR0czRUNLNVVoRWI3VmpxQ09QVEpWdUw4WFRZQWxESC1GU3BoMEV1ZnZWU2Z1YWZoNS1Eb2hRNm9tMmJidXFEMlllM0NJREZvVkRhN3lYMGR2SmNpaw?oc=5",
+   "norm": "uganda to begin crude oil exports in january president the pioneer bhubaneswar newspaper",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New crude oil supply enters the global market, which can influence overall oil prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Magzter"
+   ],
+   "title": "Uganda to begin crude oil exports in January: President | The Pioneer Bhubaneswar - newspaper - Magzter",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T04:08:47+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 24
+   "fails": 25
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 33
+   "fails": 34
   }
  },
  "initialized": true,
@@ -11666,20 +11687,6 @@
   }
  ],
  "seen": [
-  "06bfe03a186facf9",
-  "6331498d85356354",
-  "0a1e7a998d749aa8",
-  "8a42e5b965586faa",
-  "f27b5815424c6553",
-  "5a511cca723227ff",
-  "3c93358a8e744e30",
-  "62b8cea685707511",
-  "6e1039a577a5c3c5",
-  "c8296e6021543722",
-  "bb7d6db53c56e904",
-  "23273ffd39cddd8e",
-  "318c69fc5c674b05",
-  "2a2d915e15f75fa4",
   "8f2e66a181012659",
   "3b04a600e5698486",
   "0a5f69986a7c6e42",
@@ -15665,6 +15672,20 @@
   "fc67910afb01012d",
   "672eb3efb8e366ae",
   "c886b6cf15f0e34f",
-  "5b98696cb4888313"
+  "5b98696cb4888313",
+  "ed7fcadbcf946c77",
+  "e89cc650c6d0ab93",
+  "9b1826bb17cae113",
+  "40ad60fc53ad5dde",
+  "3d629c08dc29a9ea",
+  "780eb9d2b6bb7a36",
+  "9e81b7003512948c",
+  "26207297c58990a7",
+  "a4749a190d9bc791",
+  "3ca46a9f5f704e5c",
+  "f950d5327bad22ed",
+  "68c6aacd53c851f6",
+  "489654ff685ff00f",
+  "26b6bdd7787a8f23"
  ]
 }
