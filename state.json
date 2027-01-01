@@ -9,61 +9,29 @@
    "ts": "2027-01-01T12:45:50.788470+00:00",
    "verdict": "positive",
    "why": "Markets care about future forecasts because they help shape the mood and expectations of investors trading shares."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPejJPYzBkUlEwSENVMnJWWDVzNHBGalZSVURKS2FPdGZkSDU0T1dQbnJPak82RXhWWFcwSF9IcWY0VmZaY1dtdE8xQ2hKb2RsQWNjWHhJdXpicDh0aTU4WVMxN0RPV0YyTGFTR1MzY29JZDd5WHJYeEpJSFNpbU8zRTZHQzltcEFPb2dBMHFQWUl2elg3cll3MjFSdWVIZThpYVpGV0hXQTM4NHI2MGc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (EnergyNow.com)",
+   "title": "Crude oil prices surged heavily in 2026, with WTI gaining 41% and Brent gaining 48%.",
+   "ts": "2027-01-01T13:01:27.792260+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import bills, stokes inflation fears, and hurts company profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcnFYLWl5Yl9jWTlNb0U0WnpoSjdnemJpOWpTcFozNEtFMGFGOUxOU2V0aTRacC1VS1IzS2N3VVBybDBqT05kVy1GZk12Z3BOX1VZYjNIaTVNajEyRjk2YU1GRThaamxSWG8xd0pxa0ZYOS11U29NeVZXVjV3QXpjRkNNR1FiWDY3d19GbFRiVG5wRk5RYllZUVNTM0p3VFY0MHFpSDRmY0haTkxJYkxKSmRQREE1VkVnZVdZVHgyZEpBbmhvQVpwM2ZhZ2puZzFnRml2c08xREdITmRzbWtackk0WmlVZktXOUowUGVIektHMllGMjdRd3puTmVuVkpnMmNmStIBigJBVV95cUxQWm9LMzMwUEVYLW5oWU53RnJiaTJEV0JXcU1abFdCQTRuV2FCS2sycmtRRUNIU1JfRG1XYmdWNTNPdVFtOFFGYXV3THR6MWVwMElIQ25BUEtxSGRJRHVJTGlzbjMxVzZNSVQwMWZXS3JzUE4waVR0QkJISWV5UHA5QllEbmFUcUpSdnJtbjZ1VHh5ZW56QU9uTlZ4dDJUM0FCNGg4dUZPN3U4LTM2cU1YNkFSenFlUHh3WS1vOTVPejdUZUV4TlcyMGljR28td0MySU8zeThmZmdmM1R4bGVTeGd6dUZMUnRJUHF4TFZsSFNZYUYzQmlTejE5MEFvMnpvaGNMcHRkNDlsdw?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "SEBI removed extra disclosure rules for foreign portfolio investors, making it easier for them to invest.",
+   "ts": "2027-01-01T13:01:27.792260+00:00",
+   "verdict": "positive",
+   "why": "Markets care because easing rules can attract more foreign investment into Indian stocks and bonds."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "50b799482355b1f7",
-   "impact": 5,
-   "line": "The RBI Governor has shared policy steps to keep price rises within the target range.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ05vZzN5VEJKQ25RVGRhTi0zMmRfYmFXdl9lNHY4aW5PQ09qRU1vTkVnVVVRcWV3Q3dFdTJnWGVfdy1fM3otOFd0ejUyR0Z4RjFHcGJsYzlUUUE3WWFBdVRjQUZCcm85YXdSTzVqVkdGVDZDeG12ZWVWY25LVUozbUt5RHVDczFDYWNJcFdBX3NDREFFVmVQSFd0NndkYW9QeGc?oc=5",
-   "norm": "rbi governor outlines policy steps to guide inflation within target range",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Central bank policy steps directly affect lending rates and banking liquidity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "FlipItMoney"
-   ],
-   "title": "RBI Governor outlines policy steps to guide inflation within target range - FlipItMoney",
-   "topic": "RBI policy steps",
-   "ts": "2026-12-30T12:13:01+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "7ecd40a0c5efeea7",
-   "impact": 4,
-   "line": "Russia launched 55 missiles and nearly 350 drones at Ukraine ahead of a planned New Year ceasefire.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdEtBSnFyMGRlVy1jQVdaTXNfanV0QlRXVWhVRXpfXzdORFJrS205OHdVZV9nQVNNbXlubWttekZieEVEREVVOEV3bkFYTzlvdF9WQk1EUTRkVXMwQmdTekUyWS1HbHpxOU9sLWdvWWRqUFc4OVVrMWlsNUIzZWxZRmhBLTc0dWdDX3FRMmdteWdMM3ducXNaTXdQei05Uk5KblhmN21KTGljSXE1N1pHT3VVZzRna2pwcFNnSXV4UGV0ME96Q0J4cEtxb2tXNFh5aVpBS0hsQzdnaDBrNk5sMkpNek5nVHNvLVVweDRaX1TSAfYBQVVfeXFMTkt0WVppOUFMbEJuNWZVNW9rcXlMa0MtWmRMeWxHVFk0V1VZaVNWYTFZZHVDanVNX0ZzUUNpVzVvQTRYSklPSDBGNU9JbXFtcU9xeVVMdUNhLUhUdFNBVnItRFBPSVN6Um1xclpBWXMtM3AwZVBpRVZFUnZRSGlaeDhSbnJCaDJFNERCeFNJa2t0dWJiVUNMbnl6eThmTDBtY0FHZHhIVGhGak9Ebm80c3JDNEp6VG5WLXFLVjVUMmd5Nmd6VGlpQXFtbmIyeEllZ2J3elVLNmRVOXNOcnM5bUx3cTFIc1dPai1RbWNrcGVLdVpCR1FB?oc=5",
-   "norm": "russia launches 55 missiles nearly 350 drones at ukraine ahead of new year ceasefire",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global conflicts often cause worries about oil and energy supply chains.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "Russia launches 55 missiles, nearly 350 drones at Ukraine ahead of New Year ceasefire - The Times of India",
-   "topic": "Russia Ukraine conflict",
-   "ts": "2026-12-30T11:45:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10510,23 +10478,74 @@
    "ts": "2027-01-01T11:50:39+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fed099c2890a179e",
+   "impact": 7,
+   "line": "Crude oil prices surged heavily in 2026, with WTI gaining 41% and Brent gaining 48%.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPejJPYzBkUlEwSENVMnJWWDVzNHBGalZSVURKS2FPdGZkSDU0T1dQbnJPak82RXhWWFcwSF9IcWY0VmZaY1dtdE8xQ2hKb2RsQWNjWHhJdXpicDh0aTU4WVMxN0RPV0YyTGFTR1MzY29JZDd5WHJYeEpJSFNpbU8zRTZHQzltcEFPb2dBMHFQWUl2elg3cll3MjFSdWVIZThpYVpGV0hXQTM4NHI2MGc?oc=5",
+   "norm": "oil enters 2027 after massive year end rally wti gains 41 and brent 48 in 2026",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly increase revenues for energy and oil production companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising fuel prices can dampen vehicle demand and increase production transport costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026 - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T11:32:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "882271b7e996a5e3",
+   "impact": 5,
+   "line": "SEBI removed extra disclosure rules for foreign portfolio investors, making it easier for them to invest.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcnFYLWl5Yl9jWTlNb0U0WnpoSjdnemJpOWpTcFozNEtFMGFGOUxOU2V0aTRacC1VS1IzS2N3VVBybDBqT05kVy1GZk12Z3BOX1VZYjNIaTVNajEyRjk2YU1GRThaamxSWG8xd0pxa0ZYOS11U29NeVZXVjV3QXpjRkNNR1FiWDY3d19GbFRiVG5wRk5RYllZUVNTM0p3VFY0MHFpSDRmY0haTkxJYkxKSmRQREE1VkVnZVdZVHgyZEpBbmhvQVpwM2ZhZ2puZzFnRml2c08xREdITmRzbWtackk0WmlVZktXOUowUGVIektHMllGMjdRd3puTmVuVkpnMmNmStIBigJBVV95cUxQWm9LMzMwUEVYLW5oWU53RnJiaTJEV0JXcU1abFdCQTRuV2FCS2sycmtRRUNIU1JfRG1XYmdWNTNPdVFtOFFGYXV3THR6MWVwMElIQ25BUEtxSGRJRHVJTGlzbjMxVzZNSVQwMWZXS3JzUE4waVR0QkJISWV5UHA5QllEbmFUcUpSdnJtbjZ1VHh5ZW56QU9uTlZ4dDJUM0FCNGg4dUZPN3U4LTM2cU1YNkFSenFlUHh3WS1vOTVPejdUZUV4TlcyMGljR28td0MySU8zeThmZmdmM1R4bGVTeGd6dUZMUnRJUHF4TFZsSFNZYUYzQmlTejE5MEFvMnpvaGNMcHRkNDlsdw?oc=5",
+   "norm": "sebi scraps additional disclosure rules for fpis offers major compliance relief to foreign investors",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "SEBI scraps additional disclosure rules for FPIs, offers major compliance relief to foreign investors - The Economic Times",
+   "topic": "FPI disclosure rules",
+   "ts": "2027-01-01T12:42:27+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 8
+   "fails": 9
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 8
+   "fails": 9
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T12:15:49.342531+00:00",
- "last_risk_check": "2027-01-01T11:46:09.601953+00:00",
+ "last_risk_check": "2027-01-01T13:01:27.792260+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10545,6 +10564,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5a959670c52f3c25": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10576,10 +10596,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-18T14:15:59.218912+00:00"
-  },
   {
    "score": 44,
    "ts": "2026-12-18T15:31:08.713622+00:00"
@@ -11575,29 +11591,13 @@
   {
    "score": 59,
    "ts": "2027-01-01T11:46:09.601953+00:00"
+  },
+  {
+   "score": 59,
+   "ts": "2027-01-01T13:01:27.792260+00:00"
   }
  ],
  "seen": [
-  "22008fead8cad2df",
-  "d470e8431a365998",
-  "da80de7108d20df2",
-  "77731473c1f17f81",
-  "26c3ffab5e1f70ad",
-  "a7e3196696438f35",
-  "e9430604b397064b",
-  "0c0f23236389c59c",
-  "4d36a5743449af0f",
-  "f693773c418a9369",
-  "913bc3a34c09b43b",
-  "d16d08f49e3c698b",
-  "175c77a447f7730a",
-  "ed6fbe9879066ae0",
-  "62b167ba385a4bf8",
-  "89b0b4b0e5eb52e1",
-  "c793f6e3f8e85618",
-  "b5ab19d6676f178c",
-  "099576f0a6cd3bc2",
-  "91f24ed1cfcc34f7",
   "9ee9c439598895cf",
   "b56c4834876510c9",
   "8d2ad15b8f5828ed",
@@ -15577,6 +15577,26 @@
   "00f3377b32487c81",
   "9e6495ea40139ccb",
   "b51f1b5d607179e3",
-  "93bfeb80647baa97"
+  "93bfeb80647baa97",
+  "e0c727dcddba4f5e",
+  "ac747e76d4fe9050",
+  "3f9d76a4ad90e71c",
+  "08a40e6c4d324771",
+  "faf1cb0ee132802a",
+  "766f3a159dca9d01",
+  "1fa50a440f3ac73b",
+  "13ec32d83bff3ca1",
+  "2cc1175d2142373b",
+  "81bd14ce112e0feb",
+  "ab691f2eadd2dab9",
+  "69b38cb0331036be",
+  "5d05fa1feaf59dd8",
+  "c6956fcc97ea8854",
+  "4401804ffca8d037",
+  "cf4f78f8032554bf",
+  "6d139d46a0e4e1e2",
+  "12f23d01d1d9c376",
+  "fed099c2890a179e",
+  "882271b7e996a5e3"
  ]
 }
