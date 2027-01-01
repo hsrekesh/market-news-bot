@@ -43,7 +43,7 @@
  ],
  "initialized": true,
  "results_fail": 0,
- "last_results_check": 1798771552.449913,
+ "last_results_check": 1798773436.7968378,
  "results_source": "BSE official RSS feeds",
  "last_tune": "2026-12",
  "tuning_log": [
@@ -56,40 +56,40 @@
  "regime": {
   "mode": "uptrend",
   "since": "2026-12-14",
-  "candidate": "sideways",
-  "count": 1,
+  "candidate": null,
+  "count": 0,
   "history": [],
   "last": {
-   "nifty": 25078.65,
-   "ma50": 24894.37,
-   "ma200": 24026.97,
+   "nifty": 25309.9,
+   "ma50": 24937.64,
+   "ma200": 24033.38,
    "above50": true,
    "above200": true,
    "ma50_rising": true,
-   "swing5": 0.57,
-   "vix": 13.39,
-   "vix_5d_chg": 0.07,
-   "breadth": 51
+   "swing5": 0.71,
+   "vix": 13.37,
+   "vix_5d_chg": 2.3,
+   "breadth": 55
   }
  },
  "watchlist": [
   "TATACONSUM.NS",
-  "HINDALCO.NS",
-  "SHRIRAMFIN.NS",
-  "BAJFINANCE.NS",
+  "BAJAJ-AUTO.NS",
+  "BRITANNIA.NS",
+  "ULTRACEMCO.NS",
+  "TCS.NS",
   "ASIANPAINT.NS",
-  "TATASTEEL.NS",
-  "NTPC.NS",
-  "SUNPHARMA.NS",
-  "JSWSTEEL.NS",
-  "HDFCBANK.NS",
-  "POWERGRID.NS",
-  "INDUSINDBK.NS",
+  "HINDALCO.NS",
+  "APOLLOHOSP.NS",
+  "EICHERMOT.NS",
   "KOTAKBANK.NS",
-  "MARUTI.NS",
-  "TCS.NS"
+  "SUNPHARMA.NS",
+  "BAJFINANCE.NS",
+  "SHRIRAMFIN.NS",
+  "HEROMOTOCO.NS",
+  "M&M.NS"
  ],
- "last_morning": "2026-12-31",
+ "last_morning": "2027-01-01",
  "fund_cache": {
   "AXISBANK.NS": {
    "ts": 1797218195.446176,
@@ -218,15 +218,15 @@
    }
   },
   "BAJAJ-AUTO.NS": {
-   "ts": 1797218205.2457945,
+   "ts": 1798773421.8273852,
    "data": {
     "metrics": {
      "pe": {
-      "value": 21.7,
+      "value": 21.62,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 21.7,
+      "value": 21.62,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -250,7 +250,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.47,
+      "value": 1.44,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -260,48 +260,48 @@
     },
     "companyName": "Bajaj Auto",
     "industry": "Recreational Products",
-    "percentChange": "1.68",
+    "percentChange": "3.90",
     "yearHigh": "12470.00",
     "yearLow": "8624.90",
     "news": [
      {
+      "title": "From Eternal, Titan to SBI: Which Nifty stock delivered the highest returns for Indian stock market investors in 2026?",
+      "link": "/market/stock-market-news/from-eternal-titan-to-sbi-which-nifty-stock-delivered-the-highest-returns-for-indian-stock-market-investors-in-2026-11798442233205.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Stocks to buy tomorrow: Lupin, HAL, Groww, Bajaj Auto; check price targets",
+      "link": "/market/stock-market-news/stocks-to-buy-tomorrow-lupin-hal-groww-bajaj-auto-check-price-targets-11797428731089.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "link": "/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
+      "link": "/market/stock-market-news/auto-stocks-buy-hold-or-sell-kotak-revises-targets-for-tvs-motor-hero-motocorp-and-bajaj-auto-what-lies-ahead-now-11797409212085.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Top 10 best-selling two-wheelers in November 2026: Splendor leads as Activa sales jump 11%",
+      "link": "/auto-news/top-10-best-selling-two-wheelers-in-november-2026-splendor-leads-as-activa-sales-jump-11-11797398911526.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Mutual funds reshuffle portfolios: Which large-, mid-, small-cap stocks did fund managers buy and sell in November 2026?",
+      "link": "/money/personal-finance/mutual-funds-reshuffle-portfolios-which-large-mid-small-cap-stocks-did-fund-managers-buy-and-sell-in-november-2026-11797327839622.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "A small win and a big loss for two-wheeler makers in Centre's new safety push",
+      "link": "/industry/manufacturing/india-abs-rule-for-two-wheelers-11797243042504.html",
+      "source": "IndianAPI"
+     },
+     {
       "title": "Eternal becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto; shares hit 52-week high  | Buy, sell or hold?",
       "link": "/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "New Bajaj Pulsar NS125 could get TFT display, USD forks and rear disc brake: What to expect",
-      "link": "/auto-news/new-bajaj-pulsar-ns125-could-get-tft-display-usd-forks-and-rear-disc-brake-what-to-expect-11796799952935.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Can Gen-next at TVS, Bajaj and JK Tyre drive the family legacy forward?",
-      "link": "/auto-news/can-gen-next-at-tvs-bajaj-and-jk-tyre-drive-the-family-legacy-forward-11796723208094.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
-      "link": "/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Bajaj Dominar 400 gets TFT display and USB Type-C port in India; check new price",
-      "link": "/auto-news/bajaj-dominar-400-gets-tft-display-and-usb-type-c-port-in-india-check-new-price-11796275112184.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Nervous November for auto sales. Soft demand for PVs, two-wheelers is a worry",
-      "link": "/market/mark-to-market/november-auto-sales-soft-demand-pvs-two-wheelers-worry-11796267869711.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "BSE, Eternal, Titan, SBI among 18 Nifty 50 stocks that rallied 10–43% in 2026; what's driving gains?",
-      "link": "/market/stock-market-news/bse-eternal-titan-sbi-among-18-nifty-50-stocks-that-rallied-10-43-in-2026-whats-driving-gains-11795607425766.html",
-      "source": "IndianAPI"
-     },
-     {
-      "title": "Best adventure touring bikes under  <span class='webrupee'>₹</span>5 lakh: Himalayan 450, KTM 390 Adventure and more",
-      "link": "/auto-news/best-adventure-touring-bikes-under-rs-5-lakh-himalayan-450-ktm-390-adventure-and-more-11795514800721.html",
       "source": "IndianAPI"
      }
     ],
@@ -1993,15 +1993,15 @@
    }
   },
   "BRITANNIA.NS": {
-   "ts": 1797995834.0675478,
+   "ts": 1798773426.1922975,
    "data": {
     "metrics": {
      "pe": {
-      "value": 48.66,
+      "value": 48.4,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "pb": {
-      "value": 48.66,
+      "value": 48.4,
       "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
      },
      "roe": {
@@ -2025,7 +2025,7 @@
       "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
      },
      "div_yield": {
-      "value": 1.87,
+      "value": 1.92,
       "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
      },
      "current_ratio": {
@@ -2035,7 +2035,7 @@
     },
     "companyName": "Britannia Industries",
     "industry": "Food Processing",
-    "percentChange": "-1.46",
+    "percentChange": "-1.47",
     "yearHigh": "6269.90",
     "yearLow": "4500.00",
     "news": [
@@ -2721,13 +2721,105 @@
     "promoter_pct_latest": 54.67,
     "promoter_pct_change": -0.03
    }
+  },
+  "TCS.NS": {
+   "ts": 1798773433.202494,
+   "data": {
+    "metrics": {
+     "pe": {
+      "value": 4.52,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "pb": {
+      "value": 4.52,
+      "from": "/companyProfile/peerCompanyList[0]/priceToBookValueRatio"
+     },
+     "roe": {
+      "value": 45.79,
+      "from": "ics/mgmtEffectiveness[13]/Return on average equity - trailing 12 month"
+     },
+     "net_margin": {
+      "value": 18.52,
+      "from": "keyMetrics/margins[4]/Net Profit Margin % - 1st historical fiscal year"
+     },
+     "debt_equity": {
+      "value": 0.1,
+      "from": "ics/financialstrength[3]/Total debt/total equity - most recent quarter"
+     },
+     "rev_growth": {
+      "value": 10.22,
+      "from": "/keyMetrics/growth[1]/Revenue growth rate, 5 year"
+     },
+     "eps_growth": {
+      "value": 4.38,
+      "from": "/keyMetrics/growth[0]/EPS Change %, TTM over TTM"
+     },
+     "div_yield": {
+      "value": 2.67,
+      "from": "/valuation[1]/Current Dividend Yield - Common Stock Primary Issue, LTM"
+     },
+     "current_ratio": {
+      "value": 2.23,
+      "from": "eyMetrics/financialstrength[9]/Current ratio - most recent fiscal year"
+     }
+    },
+    "companyName": "Tata Consultancy Services",
+    "industry": "Software & Programming",
+    "percentChange": "1.87",
+    "yearHigh": "3336.70",
+    "yearLow": "1976.00",
+    "news": [
+     {
+      "title": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
+      "link": "/market/stock-market-news/reliance-and-adani-led-wealth-creation-in-2026-who-will-top-the-charts-in-2027-11797416534241.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "A billion-dollar cybersecurity business takes shape at Infosys",
+      "link": "/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Investors seek new winners in India as blue-chip bets unravel",
+      "link": "/market/stock-market-news/india-stock-market-winners-losers-in-2026-11798612225566.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Tata Group's 2026 roller coaster:  <span class='webrupee'>₹</span>3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
+      "link": "/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Amid cybersecurity boom, IT firms scout for a new growth lever",
+      "link": "/market/mark-to-market/cybersecurity-growth-indian-it-firms-revenue-opportunities-11798350912838.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Why H-1B approvals surged for Infosys and TCS even as registrations plunged over 90%: All you need to know",
+      "link": "/companies/news/why-h-1b-approvals-surged-for-infosys-and-tcs-even-as-registrations-plunged-over-90-all-you-need-to-know-11798383392757.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+      "link": "/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+      "source": "IndianAPI"
+     },
+     {
+      "title": "IT giants Infosys, TCS see over 90% fall in new H-1B registrations after Trump imposed $100,000 fee — what data reveals",
+      "link": "/companies/news/it-giants-infosys-tcs-see-over-90-fall-in-new-h-1b-registrations-after-trump-imposed-100-000-fee-what-data-reveal-11798338518450.html",
+      "source": "IndianAPI"
+     }
+    ],
+    "promoter_pct_latest": 71.77,
+    "promoter_pct_change": 0.0
+   }
   }
  },
  "indianapi_usage": {
-  "month": "2026-12",
-  "used": 42,
-  "today": "2026-12-31",
-  "today_used": 2
+  "month": "2027-01",
+  "used": 3,
+  "today": "2027-01-01",
+  "today_used": 3
  },
  "plans": [
   {
@@ -3384,7 +3476,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.23,
-   "nr1": 0.24
+   "nr1": 0.24,
+   "r5": -0.91,
+   "nr5": -1.52
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -3430,7 +3524,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -0.42,
-   "nr1": 0.24
+   "nr1": 0.24,
+   "r5": -5.14,
+   "nr5": -1.52
   },
   {
    "sym": "CIPLA.NS",
@@ -3458,7 +3554,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -1.11,
-   "nr1": -0.96
+   "nr1": -0.96,
+   "r5": -2.85,
+   "nr5": -0.85
   },
   {
    "sym": "TECHM.NS",
@@ -3472,7 +3570,9 @@
    "verdict": "WARN",
    "regime": "uptrend",
    "r1": -3.61,
-   "nr1": -0.96
+   "nr1": -0.96,
+   "r5": -0.66,
+   "nr5": -0.85
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -3500,7 +3600,9 @@
    "verdict": "BLOCK",
    "regime": "uptrend",
    "r1": -1.15,
-   "nr1": -0.96
+   "nr1": -0.96,
+   "r5": -2.25,
+   "nr5": -0.85
   },
   {
    "sym": "TECHM.NS",
@@ -3804,7 +3906,9 @@
    "sent": null,
    "fund": 67,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 3.87,
+   "nr1": 0.92
   },
   {
    "sym": "SHRIRAMFIN.NS",
@@ -3816,7 +3920,9 @@
    "sent": null,
    "fund": 60,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": 2.91,
+   "nr1": 0.92
   },
   {
    "sym": "BAJFINANCE.NS",
@@ -3828,7 +3934,9 @@
    "sent": null,
    "fund": 80,
    "verdict": "BLOCK",
-   "regime": "uptrend"
+   "regime": "uptrend",
+   "r1": -1.01,
+   "nr1": 0.92
   },
   {
    "sym": "ASIANPAINT.NS",
@@ -3837,6 +3945,66 @@
    "close": 2419.89990234375,
    "overall": 45,
    "tech": 8,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "TATACONSUM.NS",
+   "name": "Tata Consumer",
+   "date": "2026-12-30",
+   "close": 1057.199951171875,
+   "overall": 32,
+   "tech": 8,
+   "sent": null,
+   "fund": 67,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BAJAJ-AUTO.NS",
+   "name": "Bajaj Auto",
+   "date": "2026-12-31",
+   "close": 10840.0,
+   "overall": 95,
+   "tech": 92,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "BRITANNIA.NS",
+   "name": "Britannia",
+   "date": "2026-12-30",
+   "close": 4519.89990234375,
+   "overall": 45,
+   "tech": 8,
+   "sent": null,
+   "fund": 100,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement",
+   "date": "2026-12-31",
+   "close": 11590.0,
+   "overall": 38,
+   "tech": 30,
+   "sent": null,
+   "fund": 50,
+   "verdict": "BLOCK",
+   "regime": "uptrend"
+  },
+  {
+   "sym": "TCS.NS",
+   "name": "TCS",
+   "date": "2026-12-31",
+   "close": 2518.89990234375,
+   "overall": 75,
+   "tech": 59,
    "sent": null,
    "fund": 100,
    "verdict": "BLOCK",
