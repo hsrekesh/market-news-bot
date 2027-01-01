@@ -10561,39 +10561,39 @@
  "health": {
   "News: Foreign investors": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "News: Indian markets": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "News: Oil and energy": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "News: RBI and rates": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "News: Rupee and economy": {
-   "error": "HTTP 429",
-   "fails": 1
+   "error": "HTTP 503",
+   "fails": 2
   },
   "News: Trade and geopolitics": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "News: US Fed and global": {
    "error": "HTTP 503",
-   "fails": 1
+   "fails": 2
   },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 24
+   "fails": 25
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 24
+   "fails": 25
   }
  },
  "initialized": true,
