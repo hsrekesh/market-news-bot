@@ -309,36 +309,19 @@
    "ts": "2027-01-01T01:15:54.184112+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import bills and inflation pressures for importing nations like India. This affects overall economic stability and corporate profit margins."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (CEO Economy)",
+   "title": "Global oil prices jumped by 7 percent as tension between the US and Iran escalated.",
+   "ts": "2027-01-01T01:31:21.232001+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a sudden spike in crude oil prices threatens to push up inflation and hurt company profits in energy-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "1820867082ec9670",
-   "impact": 4,
-   "line": "Global oil prices dipped even after fresh attacks on Saudi Arabian energy facilities.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdklVSnZUSGNwb3ZPcGxtN0pRNlNQTC1ZeEpjRUpXYkw5c0VpNmNkYnVaSXFhVWRXZTBndDIwMjNxc3lNaHdBOFVIeHFNdTVjQTNlck5ESEJlMEVrcFl3VWYzRzlHS0g3THpXMzFXM0ZfRUhXbDdMaUk4a3NMcDNLV2FWUER0andYcXRFRlp6S2Z2dFZWZVBjQk83Z0QwajB6UjdNV24zTnZEellSNW5pRTF5MjJXaURYWnRtMzZTOUNEQmRIMTJQWmpuZ0JhNHA5R3FFSUlMdWtrWkxjMXB5QVJCd9IB6AFBVV95cUxPUTBzWVpFZnJJb3FjNEx5VWRMZ1RuMU85dlcxQjdrN1dQSGx3NkZKQWk2M0lQRllOeVNNclM1N05aTWliRUloYTFiSGw1eXZ6d0hjOUhfUHFHMXJ4c2dxN0w1ZGdwUVN4N1p2STB6ZUhheW5zRWFRLXNOaENGUThWOVFzcWxGR0lDUk15Ykd0OTdnaUR2dHJTdjRiWklmUkVkS19hanhuUm5IMWktbHVZSVNSRmVoWVA2MjZZTG0xTG92U3F5NzBpVzZrNUxvX1FzNW5wcW5XdGFCdnFEVTdQRkpkR0tqQzVW?oc=5",
-   "norm": "oil prices dip despite fresh houthi strikes on saudi energy facilities",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices dipped despite supply-related attacks on Saudi energy facilities.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Economic Times",
-    "Business Standard"
-   ],
-   "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T02:08:06+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10413,7 +10396,8 @@
    "sentiment": -3,
    "sources": [
     "The Frederick News-Post",
-    "Terre Haute Tribune-Star"
+    "Terre Haute Tribune-Star",
+    "WPTF"
    ],
    "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - The Frederick News-Post",
    "topic": "Oil prices soar",
@@ -10753,23 +10737,49 @@
    "ts": "2027-01-01T01:01:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "211533216a2d997b",
+   "impact": 7,
+   "line": "Global oil prices jumped by 7 percent as tension between the US and Iran escalated.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+   "norm": "oil jumps 7 as trump weighs new iran strikes and tehran says it is ready for war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices surged due to geopolitical tensions.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "CEO Economy"
+   ],
+   "title": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\" - CEO Economy",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T00:58:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "TimeoutError: The read operation timed out",
-   "fails": 11
+   "error": "HTTP 404",
+   "fails": 12
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 20
+   "fails": 21
   }
  },
  "initialized": true,
  "last_brief": "2026-12-31",
  "last_digest": "2026-12-31T15:15:53.605707+00:00",
- "last_risk_check": "2027-01-01T00:31:12.600198+00:00",
+ "last_risk_check": "2027-01-01T01:31:21.232001+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10812,6 +10822,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "ea3da2cfe0169618": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -10820,10 +10831,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 45,
-   "ts": "2026-12-18T02:01:11.764133+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-18T02:45:54.350262+00:00"
@@ -11819,17 +11826,13 @@
   {
    "score": 55,
    "ts": "2027-01-01T00:31:12.600198+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2027-01-01T01:31:21.232001+00:00"
   }
  ],
  "seen": [
-  "a8c2b24eb3183e81",
-  "b76f45ab150d6bd6",
-  "c1d45ec08145da8a",
-  "588cf17b113d147e",
-  "8701f2c5ade375a7",
-  "baa2c4393bfd528f",
-  "fe21bdca1ea9778d",
-  "71c1804e08620975",
   "cfcb7cbcb8fc3f51",
   "b2ed43fee9b08b2b",
   "a88253e83297e192",
@@ -15821,6 +15824,14 @@
   "640661dab20c6b40",
   "ea4a733069baa0f0",
   "2bca7770c936cbaa",
-  "e3933a5282c79221"
+  "e3933a5282c79221",
+  "6f28515c0420e4ba",
+  "3b99dac6f0bf467e",
+  "b2145fd1a980f407",
+  "3c70409496fa52e8",
+  "5f9c2690dd2b1203",
+  "034c907df06da30c",
+  "cb2e76688d7bc5ec",
+  "211533216a2d997b"
  ]
 }
