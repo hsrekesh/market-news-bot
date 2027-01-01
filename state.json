@@ -179,35 +179,19 @@
    "ts": "2027-01-01T19:01:27.169349+00:00",
    "verdict": "negative",
    "why": "Markets care because unexpected trade taxes from major economies like the US can hurt the export revenue of Indian manufacturing firms."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczJMVUw1b3RWOXJDVUdOUV9kVjBQT0tkMjRwTW96NXJwQVhzbmNtS1V2ZUN0d3FLLVRwbC1mMVJBY0J2ak9FbzFPRzc4OW5CWFVNZWVibEhtZ2lfOFVZWXo5emxRb014bEUzem9aZnh4THM5LWU4VmRhdUhWZHhWY2VfZC1CZTVfdEdKZko2QlNfTXZncE1ZalA0RTRyQkJ0bEl1d1IwZGJQaUVPYVIwYmg2Z21BZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Indian Awaaz)",
+   "title": "Indian stock markets started the year 2027 cautiously due to rising crude oil prices and a weak rupee.",
+   "ts": "2027-01-01T19:15:53.789417+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil and a weak currency can increase inflation and hurt company profits in India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0a668928192959b8",
-   "impact": 5,
-   "line": "US crude oil stockpiles rose much more than expected.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTFaX3RKMUlKT0VTSFo2andkSHFEMWRubzZ6aGl6NGd0eDNZbExjRXRSZW50SlBuazVoMVNJTndIdFBTYWNDeEtwRVlldnI5SUhuS1Y2WC02dEpJaWxIVlZiT04zNXdFZ0M3XzlRRW9MVDRST2ZmbkRESWM0WnIzTjYtekJFRlFFUW1uNGtzcDUzYUNRTC05Sm4wUjd5a2Z6RENj?oc=5",
-   "norm": "us eia crude oil stocks change dec 25 4 960m vs exp 0 5m prev 0 828m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US crude inventories can weigh on global oil prices, affecting energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "US EIA Crude Oil Stocks Change (Dec/25) 4.960M vs. Exp. -0.5M (Prev. 0.828M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10674,17 +10658,43 @@
    "ts": "2027-01-01T18:44:35+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "749a6f9b52f529cc",
+   "impact": 5,
+   "line": "Indian stock markets started the year 2027 cautiously due to rising crude oil prices and a weak rupee.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQczJMVUw1b3RWOXJDVUdOUV9kVjBQT0tkMjRwTW96NXJwQVhzbmNtS1V2ZUN0d3FLLVRwbC1mMVJBY0J2ak9FbzFPRzc4OW5CWFVNZWVibEhtZ2lfOFVZWXo5emxRb014bEUzem9aZnh4THM5LWU4VmRhdUhWZHhWY2VfZC1CZTVfdEdKZko2QlNfTXZncE1ZalA0RTRyQkJ0bEl1d1IwZGJQaUVPYVIwYmg2Z21BZw?oc=5",
+   "norm": "sensex nifty begin 2027 on cautious note as crude oil surge weak rupee weigh on markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil surge impacts energy costs and oil companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "The Indian Awaaz"
+   ],
+   "title": "Sensex, Nifty Begin 2027 on Cautious Note as Crude Oil Surge, Weak Rupee Weigh on Markets - The Indian Awaaz",
+   "topic": "market open caution",
+   "ts": "2027-01-01T13:31:25+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 33
+   "fails": 34
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 33
+   "fails": 34
   }
  },
  "initialized": true,
@@ -11743,10 +11753,6 @@
   }
  ],
  "seen": [
-  "38d5610082581d11",
-  "ea6f82f22f7a38cc",
-  "8e524de95fd90aaf",
-  "005267964332e38c",
   "068aaef11db5047b",
   "1ca38537df4f3202",
   "2b3c19e4eb6bc2b0",
@@ -15742,6 +15748,10 @@
   "98b045e065c15c08",
   "560bf7dcba7d3340",
   "97cacfdd406e6bfc",
-  "164a9bb134864b98"
+  "164a9bb134864b98",
+  "ad33659df8085e12",
+  "f69b653b6884571b",
+  "194c2bd40f3feba1",
+  "749a6f9b52f529cc"
  ]
 }
