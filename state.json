@@ -1,84 +1,37 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUlI0dXR5RDZGdl9SdC1TZ1FwanNoeE9UOFM0alR2UHFaSEJZM3dZcTVpdVdDVHZ1c0pIZWFkMmE2UkxEQzNKVWJKQjl4NjNPbDVRbC11Qm4wYTE2amU5Z3Y4VEQtUHhiS1RIZlVYeU1pMTV4SU1Lb0luWWVEZlJ2UF91LTZ5aE12ZDgzZHZtYXVjbGduV2o0V2JHRHZEb1RVRlYyOVAzVHpEalczakpEUGNDRER2ekJiUXUyenppSTdKT3BZdmc2MGZkQzQ0T00wbFRteDFiQUxFTkJPTnpILWpaeWtRcm9RV2JjSTlKVWc2cUNiM1ZWMTNnS2RETThRdm5oeGZn0gGLAkFVX3lxTFB2OVNGb1Z0VlRKRldiZmZ2ek9qQmZUbFFIWnd2ZE1zRWFONDNGNG9KeHNhbUFyYTZqVElsSkw4YUZSRHpLZjcwa1hyd1FzdEhodDVSNTlRVGMzc3BvSElRU3dDN1J0U01xOVNWZnBaLWc5TldSMzlKS3RSNEdRWmNUMC1JUlVDQVFvRG5TaTdDVWNaaE1pME4ySjVKU0lKN1ZubVZnT3k2bGR4TjhoTl9fd2w2M2RiUjNndEVrb21kODNXUXotMWlIQnZ3c0dUWHpFd2wxaTVLQ2xoVDFMSTBqNGQyUkRJeGFIUnJ3TGRlMWVxN2t2SjVWaTZFNkw3d3V5eFJBMVVCTGpxTQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Stock markets dropped and crude oil prices rose as the US considered new attacks on Iran.",
+   "ts": "2027-01-01T02:45:50.144483+00:00",
+   "verdict": "negative",
+   "why": "India imports most of its oil, so expensive crude increases import bills and risks stoking inflation, which worries stock markets."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORllNcWs3aHFGVUVsOS1BWXhnRGhxSUQ4bnZiUWZoOXgwSmdEOVpVMkx2TWlwV0JmeGJHZkxBQy1EakZ1NVctNGt0TC1IU1dENENWVTRPUDJ2T0FHZ2toSXlVZTRSTWtQNVBOVkFDZmxZT3V4LXduWkF4c0JwY1J6Rk90VGd5N0laMXRpT1dGdkYyQnUzcWcyWGhpSnp1MUNkTWVDYm1YdXZCRGVVRkpIcWJ4eVFETHM1ZnppcENoYVlGT2hrNGc?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (Dalal Street Investment Journal)",
+   "title": "Stock markets are heading for a weak start as global crude oil prices surged over 7 percent to cross $90.",
+   "ts": "2027-01-01T02:45:50.144483+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase the import bill for India, which puts pressure on the country's economy and company profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDdMUWxHYXFTTjdhbGdtMlU5VWx0ZlU5Uzc1a0h5N004V01FZTFZS3RJYXhCdzVaUWdiLWd4QUFlZHlZei13TVlMaXFham50V01NcjZGR2pqTWlBWWo4MXc2azk1bkpiVVBiUlRmMnEzTVpTSmk1eFB0TVhvRURDRkpSWHM5eHFWamYtWUxCZ3NNLUVEY202QXh3RTJuTENRNHRscWF1RUNQaU84X2NzTUUzZHEzTmxrYTJuT1lRcHdTTEl2NEx1VjlvcEs0UnJRdDBN0gHYAUFVX3lxTE1EN2JKMzhzczBPUVo1d29DbFM2T29Oc1pYcFFhTEtZQzlqaWlCaUFiRUxoOWN3OHQwdllFZ1JqU01RM1VPOWEtUmJqWHcyRk9GQnVvYm0yS3pkbHRtTjVVTDBBbnVyM3J1QkZmZWtmQ2t3Vlp3R0JQRlRtb1NxS1dsbnh4ZFAyMmdxY2FkTDMxVHoyVmhIbW5zX2JMVXQyOWgxWkFHUktpdjBxWjF0VW9lRFhSQlprX011S21WLWVHTHIzc25rd1J4elVBSEItQ3dpb2hVMnZoTA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Stock market analysts predict a careful start to the year 2027 for the Nifty50 index because global oil prices are rising.",
+   "ts": "2027-01-01T02:45:50.144483+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices can increase costs for companies and push up inflation in importing countries like India."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "2769284e3fc08a7b",
-   "impact": 5,
-   "line": "The Reserve Bank of India has eased dollar restrictions for oil refiners as the rupee has stabilized.",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRTRMSFhraW9SdjY0Mlc3NUJvdFFXNXRzZEtPTUVrNXl4Q2lKQTZjWUxBSEhJQWM0ODZHTW0tZVpXM1Q2OWJpenA2NDdFYnFGWDNYT1h6NmJ0Unc0ME9xU0RLNTBrVGl1NS1EQWpSQnpiNTNqeGI3VUZudzBiMkMtcVU2ZkViVDFRc3NuM0pxS0R5aFFNcTQ4QmZlNkE5UUo1U1E1WnpLLUpyUVFqcGc4Y0ZCSW44ZDdGVmdyTzYtclAyc0Q5NDNoWFg4TVVEbTVYZlZDN1pTRmQyMTF6TjBwUEozZ3VCbHBqbjJXempTUXY3Mm04cWpXOGtmeGVKQXZvc1FaamhxQjHSAY4CQVVfeXFMTjZCUEdoN1A0SS0zT0JpUlhBWFFmRGxzaWphRjByVDQ1OXBMVG5ZLURubzVKeERuTUNoSU8yYjdtNEhWUFN2ZXlFN0Q5UjVBRzR5eFNob1JKbm1OT0tlY2NKZGM3TlFDNUhzUzlFZUpiTEo5SS1jWWJBQ2FTQXlFTXU3MDhOMGZOcDBjTEpPbVBvSlFtSDBXSEdrS0hZTkpfQmFTQ1YxWWRFdjlGYTR1Y1ppMHEzOC02eFZtQmpSQnk0ajlQa0didndjRXNwcWF1ei05U1Y2S0ZRV211OWhfTW4zSWxzRElOVjlVMjU1Q3FLTFM3eHJhVkx1X0t3dUpvNVVIWW9kZXZQbXRQQ29n?oc=5",
-   "norm": "rbi eases dollar curbs for oil refiners as rupee stabilises shifts 70 buying to open market",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil refiners have more flexibility in buying dollars from the open market.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "RBI eases dollar curbs for oil refiners as rupee stabilises, shifts 70% buying to open market - The Times of India",
-   "topic": "RBI dollar curbs",
-   "ts": "2026-12-30T03:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f0932f76e956d720",
-   "impact": 3,
-   "line": "Financial markets are watching to see if major stock indices can bounce back at the start of the new trading series.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdTBKdWZISEwyRlkzZnFicFVQdEJwT05QZkNnU3dSWDExcE9sT0J0QnRMSWR0RzluUmxZSk1kc1AwMTdjU0x3RWUtUXV5STA0RDR2am5ZTUNhWEZXd2hCWW44RHBRdnFoVXRzQmk3UWh3Nmp1aDBDT0cyWHd1R1Y4THZST2NfWlJtNUNaM3BHNjJMYWtNRHF4cUhoTEZHQ1hERV9McUN6T0Z6ajBKVU43OUpKeDhVZlVSV1c1RXdmS0UwYWdKVG1EQm04Z0MtcTZxYUZIaWpVVVRHQzF3RHZITjMxUzJlS0ZBM25aaVR5SjdvUdIB9wFBVV95cUxNa1ZtV2IwSzNxdVJ1RzJEckFwMVNLRlk1T0N4WEVDeW9GbVprRjV3ZzhCRzZNcDBZSWJxWFB6UWQycmx6VVFNUjhmRGU5dnN4Um80ZHRfQzdTaEowT3VzbmJYT1lvWS1DeVpuNnFPTTVhZGU1TUFqM1dubmoteW9ka0ZTOThWdEpOMGVCUnV2c2Z6eXgtZEVra2piMDJNMTdlNWZNSUpibmhzZmhnTmYzMzBmNGVoTU9sbDhMcUJwYVY5NGZaS0UyRElIS2d4U3dTZnN0V000Snc2a3ZPTjh0dHNOalFKVmtyVXd5QmhTWE4xcFJMYVZN?oc=5",
-   "norm": "trading plan can nifty 50 bank nifty stage a rebound on the first day of the january f o series",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Bank Nifty index performance depends on overall trading sentiment.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Trading Plan: Can Nifty 50, Bank Nifty stage a rebound on the first day of the January F&O series? - Moneycontrol.com",
-   "topic": "Stock market trading",
-   "ts": "2026-12-30T02:39:26+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "d1bb755c36192b1e",
-   "impact": 5,
-   "line": "Gold prices are facing their worst year in 13 years due to rising US Treasury yields caused by inflation fears.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUR5UXZsNVplNDZsenFOaGtvVVIzckgycWdneGhoTnd2QU8zLTV6VWtlUnVpVXlOMmtDOE9Nd1REWG9IUXd4MDBfeDdTRXYzYjdscWdHb0hDUEJmY0Vmb28zeFdZNU9IM1VWOXgxaHRjd1NyZVNGakZTOC02RTF5QnFnNnJSQlNXQVhjWGkwb09GWXZ0VnY2TUFXN1R5dDRvWEZMdjM0Ti0tOGQ5djE5X0pQYlY?oc=5",
-   "norm": "gold faces worst year in 13 years as inflation fears drive up us treasury yields",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global gold prices weigh down precious metal values.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "联合早报"
-   ],
-   "title": "Gold faces worst year in 13 years as inflation fears drive up US Treasury yields - 联合早报",
-   "topic": "Gold price decline",
-   "ts": "2026-12-30T02:23:04+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10432,23 +10385,106 @@
    "ts": "2027-01-01T02:16:31+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "cd5251fefcdfde5c",
+   "impact": 7,
+   "line": "Stock markets dropped and crude oil prices rose as the US considered new attacks on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUlI0dXR5RDZGdl9SdC1TZ1FwanNoeE9UOFM0alR2UHFaSEJZM3dZcTVpdVdDVHZ1c0pIZWFkMmE2UkxEQzNKVWJKQjl4NjNPbDVRbC11Qm4wYTE2amU5Z3Y4VEQtUHhiS1RIZlVYeU1pMTV4SU1Lb0luWWVEZlJ2UF91LTZ5aE12ZDgzZHZtYXVjbGduV2o0V2JHRHZEb1RVRlYyOVAzVHpEalczakpEUGNDRER2ekJiUXUyenppSTdKT3BZdmc2MGZkQzQ0T00wbFRteDFiQUxFTkJPTnpILWpaeWtRcm9RV2JjSTlKVWc2cUNiM1ZWMTNnS2RETThRdm5oeGZn0gGLAkFVX3lxTFB2OVNGb1Z0VlRKRldiZmZ2ek9qQmZUbFFIWnd2ZE1zRWFONDNGNG9KeHNhbUFyYTZqVElsSkw4YUZSRHpLZjcwa1hyd1FzdEhodDVSNTlRVGMzc3BvSElRU3dDN1J0U01xOVNWZnBaLWc5TldSMzlKS3RSNEdRWmNUMC1JUlVDQVFvRG5TaTdDVWNaaE1pME4ySjVKU0lKN1ZubVZnT3k2bGR4TjhoTl9fd2w2M2RiUjNndEVrb21kODNXUXotMWlIQnZ3c0dUWHpFd2wxaTVLQ2xoVDFMSTBqNGQyUkRJeGFIUnJ3TGRlMWVxN2t2SjVWaTZFNkw3d3V5eFJBMVVCTGpxTQ?oc=5",
+   "norm": "stock market live gift nifty drops 100 pts brent tops 90 as trump weighs new attack on iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Stock Market LIVE: GIFT Nifty drops 100 pts; Brent tops $90 as Trump weighs new attack on Iran - Business Standard",
+   "topic": "Middle East tension",
+   "ts": "2027-01-01T02:31:26+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1dab056025b70697",
+   "impact": 7,
+   "line": "Stock markets are heading for a weak start as global crude oil prices surged over 7 percent to cross $90.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORllNcWs3aHFGVUVsOS1BWXhnRGhxSUQ4bnZiUWZoOXgwSmdEOVpVMkx2TWlwV0JmeGJHZkxBQy1EakZ1NVctNGt0TC1IU1dENENWVTRPUDJ2T0FHZ2toSXlVZTRSTWtQNVBOVkFDZmxZT3V4LXduWkF4c0JwY1J6Rk90VGd5N0laMXRpT1dGdkYyQnUzcWcyWGhpSnp1MUNkTWVDYm1YdXZCRGVVRkpIcWJ4eVFETHM1ZnppcENoYVlGT2hrNGc?oc=5",
+   "norm": "pre market update gift nifty signals weak start brent crude surges 7 1 above 90",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil exploration and production companies benefit from higher oil prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs can reduce consumer spending and demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Dalal Street Investment Journal"
+   ],
+   "title": "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90 - Dalal Street Investment Journal",
+   "topic": "Crude oil surge",
+   "ts": "2027-01-01T02:34:16+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d098e6093ebc414c",
+   "impact": 5,
+   "line": "Stock market analysts predict a careful start to the year 2027 for the Nifty50 index because global oil prices are rising.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDdMUWxHYXFTTjdhbGdtMlU5VWx0ZlU5Uzc1a0h5N004V01FZTFZS3RJYXhCdzVaUWdiLWd4QUFlZHlZei13TVlMaXFham50V01NcjZGR2pqTWlBWWo4MXc2azk1bkpiVVBiUlRmMnEzTVpTSmk1eFB0TVhvRURDRkpSWHM5eHFWamYtWUxCZ3NNLUVEY202QXh3RTJuTENRNHRscWF1RUNQaU84X2NzTUUzZHEzTmxrYTJuT1lRcHdTTEl2NEx1VjlvcEs0UnJRdDBN0gHYAUFVX3lxTE1EN2JKMzhzczBPUVo1d29DbFM2T29Oc1pYcFFhTEtZQzlqaWlCaUFiRUxoOWN3OHQwdllFZ1JqU01RM1VPOWEtUmJqWHcyRk9GQnVvYm0yS3pkbHRtTjVVTDBBbnVyM3J1QkZmZWtmQ2t3Vlp3R0JQRlRtb1NxS1dsbnh4ZFAyMmdxY2FkTDMxVHoyVmhIbW5zX2JMVXQyOWgxWkFHUktpdjBxWjF0VW9lRFhSQlprX011S21WLWVHTHIzc25rd1J4elVBSEItQ3dpb2hVMnZoTA?oc=5",
+   "norm": "nifty50 analysts flag a cautious start to new year 2027 as brent soars",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher Brent crude prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars - Business Standard",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T02:27:02+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 16
+   "fails": 17
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 25
+   "fails": 26
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T02:31:16.343511+00:00",
- "last_risk_check": "2027-01-01T01:31:21.232001+00:00",
+ "last_risk_check": "2027-01-01T02:45:50.144483+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10498,10 +10534,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 42,
-   "ts": "2026-12-18T04:01:25.225735+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-18T05:01:35.247428+00:00"
@@ -11497,25 +11529,13 @@
   {
    "score": 55,
    "ts": "2027-01-01T02:01:47.121011+00:00"
+  },
+  {
+   "score": 51,
+   "ts": "2027-01-01T02:45:50.144483+00:00"
   }
  ],
  "seen": [
-  "2d7a4d1c42ca35b1",
-  "20d20b9d2fc5c83a",
-  "d39fc8c431e2f29a",
-  "85d76693bf68858c",
-  "74bf327532f2804c",
-  "8c4cb1ab9e8f5898",
-  "af63fc6cfdb2d2bb",
-  "d95a2b1278a95d92",
-  "2b49894cca0d3cca",
-  "2ccda7ae9b4248a1",
-  "1b2d93e291e03056",
-  "f30a1ece7a42c63c",
-  "d2585def0552ae7f",
-  "3e1d8f28dee360fc",
-  "c272802487f9e9cd",
-  "2b88def71c0074a1",
   "fedc1ab815f14d63",
   "c30d635e5af24a28",
   "1abe07a1c8f18a8f",
@@ -15499,6 +15519,22 @@
   "ddc8baf4fed7427a",
   "554a836d622a16d7",
   "beac67fdc721eb8f",
-  "39681e4983651968"
+  "39681e4983651968",
+  "ec6aa1383c1b652b",
+  "1005e464486914d2",
+  "a3056648965726fb",
+  "9d36eb07023b2564",
+  "8bd42a8cfd4c235c",
+  "62281fa2413d9d26",
+  "736ab8757ec7f985",
+  "cfc2d222c53f06bc",
+  "a43506ecf21fe646",
+  "6f48c6e870c8cd91",
+  "b230b680275ef8c3",
+  "59c69b4b4d6417dc",
+  "cd5251fefcdfde5c",
+  "1dab056025b70697",
+  "3c4cd42bc8ae1800",
+  "d098e6093ebc414c"
  ]
 }
