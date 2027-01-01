@@ -29,35 +29,19 @@
    "ts": "2027-01-01T02:45:50.144483+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices can increase costs for companies and push up inflation in importing countries like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Moneycontrol.com)",
+   "title": "Indian stock markets are expected to open weak following a sharp drop in global markets and rising crude oil prices.",
+   "ts": "2027-01-01T03:01:27.831426+00:00",
+   "verdict": "negative",
+   "why": "Financial markets care because higher global energy prices and falling international stock markets usually hurt investor confidence and push domestic share prices down."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "511c76a033dbfdbe",
-   "impact": 5,
-   "line": "Indian stock market indices Nifty and Sensex rose following a drop in global oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDlvYWVDdGZSX25maDNiMzZ5Z0M3UG4teWIydEZKQVNQS21uT1ZCUG9ya3F6TDVCcldNXzVnaGpibV9BWjFiR0tvdHJTbmNyR1BZejdGckQ4VURrYlVGeDJqZHpneUVhc2Jra3lJTjZId1BNcG5kUUVXbDlsazNVQlptQ0dFS0hQcjJIMm1oZVBXdnJsc184VmozN2hZOUR3UlVTNmJra0VjdmZNSVRrMzgwSjdWV2R1M2JucE9DZHE?oc=5",
-   "norm": "indian stocks rise as nifty and sensex gain amid drop in oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Mentioned alongside a drop in oil prices and rising indices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Indian Stocks Rise as Nifty and Sensex Gain Amid Drop in Oil Prices - Investing.com India",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T03:54:05+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10468,17 +10452,43 @@
    "ts": "2027-01-01T02:27:02+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "d4d82efa0e585382",
+   "impact": 7,
+   "line": "Indian stock markets are expected to open weak following a sharp drop in global markets and rising crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5",
+   "norm": "gift nifty down 150 pts sensex nifty may open on a weak note brent crude surges 7 wall street slides",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices impact refining and overall energy market dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "title": "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides - Moneycontrol.com",
+   "topic": "global market decline",
+   "ts": "2027-01-01T02:55:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 17
+   "fails": 18
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 26
+   "fails": 27
   }
  },
  "initialized": true,
@@ -11536,18 +11546,6 @@
   }
  ],
  "seen": [
-  "fedc1ab815f14d63",
-  "c30d635e5af24a28",
-  "1abe07a1c8f18a8f",
-  "e4fb17dfd08e199f",
-  "7a176b767c63176f",
-  "74059a408ecaf6fb",
-  "5f2bd4c815b73729",
-  "2d64a605734fb794",
-  "3199cb33e6fc71fc",
-  "59816649529f6d7f",
-  "e529a93a44ce2306",
-  "087ee1e815eb38bd",
   "203e414320fd91a3",
   "7f1007ae25475336",
   "5672d7e08aaacd7d",
@@ -15535,6 +15533,18 @@
   "cd5251fefcdfde5c",
   "1dab056025b70697",
   "3c4cd42bc8ae1800",
-  "d098e6093ebc414c"
+  "d098e6093ebc414c",
+  "21efd7e44f8f5eae",
+  "daeccc262a8c3257",
+  "9f26d95a1e97ea2f",
+  "e0e5e83a82b5d225",
+  "bea3a4ff1aa07277",
+  "e6326acb0b91b5d8",
+  "18941743fca7fe87",
+  "0c646df5248722bc",
+  "b1f6a49b3985276c",
+  "12a097d8a23c881b",
+  "d4d82efa0e585382",
+  "15da9a0a24239611"
  ]
 }
