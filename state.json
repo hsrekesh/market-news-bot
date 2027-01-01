@@ -99,29 +99,19 @@
    "ts": "2027-01-01T06:31:09.753664+00:00",
    "verdict": "negative",
    "why": "Markets care because security breaches or system failures can disrupt banking operations and lead to heavy financial and reputational losses."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1B4MnROTzJta296OFF4X2VSNFVkb09yV0FpNUo1a1p1bDNua29USWFfTmRNRXdKSUNIYUNEV2xmUS1wSlZMRWd5REpGUWdJMVF5cWJhdmZxdFVmMi1QUlNZR0d4WDY1OWdLQ29kUldQWHMwWld6YnZGdDZuUXo3R0twaWJaNFdpa0dSd0hWSHNhMUd4QUU3YllKeThWM2FLNWVQV1FEVTh0WEM0UE1OVFpDQ0xSVzU0ZFJPbVZRTGs1NlU1MU5vZ1p30gHPAUFVX3lxTE93MjZ1bVJuUkwyWlkxVjRoa0Fwd2NIX2hDRVZkY20tV1FfSTliZjZkU3FCTWpFcU1zbk11TS1DZ1hpMWR4QThEY2ZyT0Y0UVBnNUppbXVRaEpkWk1BLWZuazB3VzdSRm5RVnNTQ0YtM1RhZXNEa3k0MHgyNXl6YWE1UTYtZng5YVZ0aFVqZlZ6ekpORk9UYXFWTHBBanZWMHU0SGVyYnNzVm5Uc3dLZ1R5NVVWUmlZLXpHWXhPNXVGZXBpRThDUXR2LXFKVk9jRQ?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (CNBC TV18)",
+   "title": "The RBI governor stated there is no fixed path for future interest rate hikes or reforms.",
+   "ts": "2027-01-01T07:01:27.522263+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the central bank's stance dictates the direction of interest rates, which directly influences borrowing costs for businesses and consumers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "f7aaf5a5d042a10d",
-   "impact": 3,
-   "line": "The Securities and Exchange Board of India has removed specific rules numbered 22(6) and (7) from the Foreign Portfolio Investor Regulations of 2019.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObjExT2lmaWYyNktIMjUtNnliTDFETkk1UjlDMk94dXBSYjc0Y2d0Q2d1X0RfX3VZNkI4d0l2UGdaWVp1bkItSXNwWVh6U1FaR3l0dWVwWWItVGltRXJoSHBGSUgzZ1cwTDJxSjVFY2RNbmlwOVRWUzJwOGJ3VjlycE50dVc?oc=5",
-   "norm": "sebi omits regulation 22 6 and 7 of fpi regulations 2019",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "TaxGuru"
-   ],
-   "title": "SEBI Omits Regulation 22(6) and (7) of FPI Regulations, 2019 - TaxGuru",
-   "topic": "FPI Regulations Change",
-   "ts": "2026-12-30T08:16:59+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10522,7 +10512,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "CNBC TV18"
+    "CNBC TV18",
+    "LinkedIn"
    ],
    "title": "AI is making bank cyberattacks faster and more sophisticated: RBI Governor - CNBC TV18",
    "topic": "banking cyber security",
@@ -10569,17 +10560,48 @@
    "ts": "2027-01-01T06:31:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "dac0a326b7d37ff6",
+   "impact": 5,
+   "line": "The RBI governor stated there is no fixed path for future interest rate hikes or reforms.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1B4MnROTzJta296OFF4X2VSNFVkb09yV0FpNUo1a1p1bDNua29USWFfTmRNRXdKSUNIYUNEV2xmUS1wSlZMRWd5REpGUWdJMVF5cWJhdmZxdFVmMi1QUlNZR0d4WDY1OWdLQ29kUldQWHMwWld6YnZGdDZuUXo3R0twaWJaNFdpa0dSd0hWSHNhMUd4QUU3YllKeThWM2FLNWVQV1FEVTh0WEM0UE1OVFpDQ0xSVzU0ZFJPbVZRTGs1NlU1MU5vZ1p30gHPAUFVX3lxTE93MjZ1bVJuUkwyWlkxVjRoa0Fwd2NIX2hDRVZkY20tV1FfSTliZjZkU3FCTWpFcU1zbk11TS1DZ1hpMWR4QThEY2ZyT0Y0UVBnNUppbXVRaEpkWk1BLWZuazB3VzdSRm5RVnNTQ0YtM1RhZXNEa3k0MHgyNXl6YWE1UTYtZng5YVZ0aFVqZlZ6ekpORk9UYXFWTHBBanZWMHU0SGVyYnNzVm5Uc3dLZ1R5NVVWUmlZLXpHWXhPNXVGZXBpRThDUXR2LXFKVk9jRQ?oc=5",
+   "norm": "there is no preset monetary policy path rbi governor on rate hikes rupee and reforms",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Uncertainty over future interest rate paths impacts loan pricing and margins.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Property demand is sensitive to future borrowing costs and interest rate changes.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "CNBC TV18"
+   ],
+   "title": "‘There is no preset monetary policy path’: RBI governor on rate hikes, rupee and reforms - CNBC TV18",
+   "topic": "RBI monetary policy",
+   "ts": "2027-01-01T06:43:11+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 34
+   "fails": 35
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 43
+   "fails": 44
   }
  },
  "initialized": true,
@@ -11637,17 +11659,6 @@
   }
  ],
  "seen": [
-  "c54e6c85de0f6b79",
-  "681cb87bd74572fa",
-  "c5a128da5280da57",
-  "a4de8cabfe6ade16",
-  "48770aab91f6e40c",
-  "b54438ad3dea8742",
-  "33839301ec7c7a8b",
-  "2ba25e043364192b",
-  "591c9680ae2f865c",
-  "c16db559913d0606",
-  "386f0bee16ac0ce5",
   "57be3a2b5b9428b5",
   "49b408b679010c3b",
   "6698db6339dc354d",
@@ -15636,6 +15647,17 @@
   "620b8a3a6eb8b2cd",
   "9fb7724a62a96d15",
   "f24e9fee76d22e0e",
-  "32576ddc9f8d9564"
+  "32576ddc9f8d9564",
+  "2c518bc602554254",
+  "07b11a7a2e4f5328",
+  "4631ddf76dc114f3",
+  "ba2ce44ee39553d9",
+  "8a789ded7d3af881",
+  "9deba39b75f26ae7",
+  "d7d715da0d1fe5b1",
+  "57c7ee36e29cc63f",
+  "40885f1af993031d",
+  "dac0a326b7d37ff6",
+  "1f9dd39bac3dd559"
  ]
 }
