@@ -1,84 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "corporate",
-   "id": "e1cf396fa0378df5",
-   "impact": 4,
-   "line": "An industry body has asked the government for tax changes to help local manufacturing.",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObkl0Ti1Qclk5Nm9FZlhlUzNDdmxmblBNNk9ZM1NCYVhmR09Ec2pZdWJlSzFEYVdXTTBVczNyQlhuY3BxYWt2WlVPZVgwa0d2QmUycVV0VHZaQy1aWFYtSmowUmdfWE5RdVhkRU4xcE5zSkVPNzVFN0NialFtektkRUNBOXVxTGFIVzNlZFZZV0ZrdTFHUFZydDM3V3Y5cWtsV2Zqd0JIbkhqN2l3YmFFUHIwMUJLZE9IZ05LS0xxWFE4eWZYLU5pWXBZX0F5SlY5VC1QVzBtVHpHdWI3WmZOTlZsRkV6Tzk0dm1GR1BhTzJTY2ZXeFF2X3lRU0hha1BIQUFr0gGIAkFVX3lxTE5feFFfdm0tT3JDdGg3ZHFLZTRPbzF5SUtWUkNXUy1aMmQyMTRqWGhLU0FmTHRzaklmY1dkUTlTWFFSRDBaQU5uMzEwM1JBNmg5Skk3aS1SMUNYU2hUb1B1MllXTFdWeUhaWkY1V0h2aW5qdnpzTFllVUVEMjhNWHlzWmxWNVZ2bUxSd0pUV0NLdDMzZzB1Q2Fabl94WTVSU3lvUDRsT1lQVGhybV8tN2F1b3d6TjJkMHhUWkYzUEp1NjRJVmxtSU41U1BiMDFxU0lDZVNZUTlpUE5YcFpzTzBVNm5JdGFqSS1uWjVnTEdWT3BXNHd4M0k1MEVGY3lXSUF2Nm5pbElmdw?oc=5",
-   "norm": "budget 2027 phdcci seeks customs duty changes tariff structures to boost domestic manufacturing",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Local manufacturing push can increase factory setups.",
-     "sector": "Infra"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "electronics.economictimes.indiatimes.com"
-   ],
-   "title": "Budget 2027: PHDCCI seeks customs duty changes, tariff structures to boost domestic manufacturing - electronics.economictimes.indiatimes.com",
-   "topic": "Budget 2027 tax proposals",
-   "ts": "2026-12-30T07:03:30+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "481758ae6a67f545",
-   "impact": 4,
-   "line": "Brent crude faces selling pressure with oversold conditions limiting immediate price recovery.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXVpczcyU0JoVWNaWWFiX3FOMTJtRUtSay1sdGxwM3B3N1hjdzNnajNoMUpnakt3Y2VnRWlOVWptd2U5UGlfU0JMVFZHUzl4UnBHNG5LNzREdkgwQ0ZqeG1xRjYzRXo5MDBrM2dfa0EzLXphRmpwOUt5MjBZdmhaeTdNOFlmUGFFNXZfYlhDXzZDdw?oc=5",
-   "norm": "brent crude price outlook seller pressure dominates as oversold conditions limit immediate rebound",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Selling pressure on crude oil directly impacts energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude price outlook: Seller pressure dominates as oversold conditions limit immediate rebound - Traders Union",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-30T09:18:32+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "41da2eac5d3a396e",
    "impact": 5,
-   "line": "Global crude oil prices face ongoing downward pressure as sellers continue to dominate the market.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamlwSmhrZ2xTTXF5bEpoekNybndDeWhSV09VYkJkVUw0MElKVklqNFZid3puNkdEMzg2VEI5ZDF3RkZwRmhqamNpZDNVRExPTkktejhtWVA5YkNOTEhRQmhReTZaMkpwMFNTZ3haXy0zM3RHdlFDTFlfRGFYeUxBWklEM2RXa0lHbTVZWmNYUTJLQQ?oc=5",
-   "norm": "wti crude oil price outlook sellers remain dominant as downside momentum persists",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "WTI crude oil price outlook: Sellers remain dominant as downside momentum persists - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T09:29:39+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjRjZVdIX05TVUxDaTlRQWJYVkhMY0p4a0JQVUJBLV9LaHNFVEg3LVpMWEhYYzBIdzN3SUdiRmJwNXZILWE0WHpGQW4yZEt4SzJodnZyTHNHTlVjSFRUN3pXTnYxaWcyYU1pNUI5OTNGSlZNWFV3dmJVQzZvWVdveXNpTDhFdnVMbEFYWkFTMV91Nk92YXA2YS1FSlhkbVMyVS1MMThKYzluSzBaWTh0NlBGcnZlN0NiTHBJWmZacHh6dHFLcG5xdXUwOEtmS19OVjVOWXd1WnVjQW5kN3huTk1sUy1LaGE0UUZoSHAtVFhIWUZkM0wtVDVBekQ4QdIBgwJBVV95cUxNQ01MeW1rWmRzdi04b1VUakpQcXNfZDJqdkJjbGRvWFhlMHNhNFF0U25qUTN1T2RGUzVtRnpiM0tiLU5KSEpwby1EOVdzZVBWenliRERmdnRvU3NOazN5ZlhlWXROVjF4S1VzOEhmb1duWjB2dDFabTd6S3RlU0p2dUU5UDBPYjNfS0Zrel9MWnZOT1lpQnU0VWpYZGJoeHlabFI5TDdLR24tZldveXNfY3NKdnpSdjQwZmlTTS1sUmljSWVsdkFFTDlYMVBxTXN1Q3owMmNzWGdMTTlfZ1c5Q1JQcFZYeWQwT0xCeDl6WkFlWm9DcWV3TnJlblZnamhmNUY0?oc=5",
+   "sec": "IT",
+   "src": "UNCONFIRMED - single source (Asianet Newsable)",
+   "title": "Wall Street experts expect the US Federal Reserve to cut interest rates in 2027.",
+   "ts": "2027-01-01T09:15:50.378174+00:00",
+   "verdict": "mixed",
+   "why": "Global interest rate expectations affect foreign investments and currency values in emerging markets like India."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10499,17 +10432,89 @@
    "ts": "2027-01-01T08:45:41+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "574333274651efb0",
+   "impact": 5,
+   "line": "Wall Street experts expect the US Federal Reserve to cut interest rates in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjRjZVdIX05TVUxDaTlRQWJYVkhMY0p4a0JQVUJBLV9LaHNFVEg3LVpMWEhYYzBIdzN3SUdiRmJwNXZILWE0WHpGQW4yZEt4SzJodnZyTHNHTlVjSFRUN3pXTnYxaWcyYU1pNUI5OTNGSlZNWFV3dmJVQzZvWVdveXNpTDhFdnVMbEFYWkFTMV91Nk92YXA2YS1FSlhkbVMyVS1MMThKYzluSzBaWTh0NlBGcnZlN0NiTHBJWmZacHh6dHFLcG5xdXUwOEtmS19OVjVOWXd1WnVjQW5kN3huTk1sUy1LaGE0UUZoSHAtVFhIWUZkM0wtVDVBekQ4QdIBgwJBVV95cUxNQ01MeW1rWmRzdi04b1VUakpQcXNfZDJqdkJjbGRvWFhlMHNhNFF0U25qUTN1T2RGUzVtRnpiM0tiLU5KSEpwby1EOVdzZVBWenliRERmdnRvU3NOazN5ZlhlWXROVjF4S1VzOEhmb1duWjB2dDFabTd6S3RlU0p2dUU5UDBPYjNfS0Zrel9MWnZOT1lpQnU0VWpYZGJoeHlabFI5TDdLR24tZldveXNfY3NKdnpSdjQwZmlTTS1sUmljSWVsdkFFTDlYMVBxTXN1Q3owMmNzWGdMTTlfZ1c5Q1JQcFZYeWQwT0xCeDl6WkFlWm9DcWV3TnJlblZnamhmNUY0?oc=5",
+   "norm": "wall street economists predict federal reserve interest rate cuts in 2027 despite officials expecting hikes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US interest rate shifts can impact technology company earnings and client spending.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Asianet Newsable"
+   ],
+   "title": "Wall Street Economists Predict Federal Reserve Interest Rate Cuts in 2027 Despite Officials Expecting Hikes - Asianet Newsable",
+   "topic": "US Federal Reserve rates",
+   "ts": "2027-01-01T09:07:46+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "589153439067585e",
+   "impact": 3,
+   "line": "The upcoming Budget for the financial year 2028 may avoid a major tax overhaul.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVF6R1ZSMXFlMENDbGlkb0RISkJieUpUNVAySUprVlExQWlYeEw1SGZ0OWhUenVWZHVGWWdBTWhqc29NbzljUzZZVWNyTjFkeXZvOTBjYTVLcWNTNVA4ZkItX3U2bmVrUGVhbFlNaE55MU5DS1pqOWZTelZEZ0tuUEJBR3lrOFZKbHZXM0ZRY3R6aE5rcU1TOU9UOFlXZFlXc2FzLTNkUWNXdTRtSDFMREVkWVJXSGFpUDdxMEo3bWU2VGJKVUY0RUdZR2_SAdMBQVVfeXFMTndUbGhkM05oZHZ6dlFCeEt4SUhDMkpNYVhBOXRQZjB5VGhhdTZvWmtVSWhpTkRqZW1YTldTWUFZdTQzZlFTSjlrRlhyUmpfNTYzRlkyRVVSSHpXc2REYWtiQTVkNl9qdFZPUDRKNWt0UHVFN1pyeWRGbnVXYktXMkMyYndOaVEzdktXbHJVaF9CX2h2X0NVMTgzZlZLZmh3eE1BSFY3ejh6WEttMks0bzdjOHgybVpkWnRCc1FYUmVVQ3BCazlTTTVYczNzcDZnam5qWQ?oc=5",
+   "norm": "budget fy28 may skip broad tariff overhaul stick to input duty cuts",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "BusinessLine"
+   ],
+   "title": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts - BusinessLine",
+   "topic": "Budget FY28 tariffs",
+   "ts": "2027-01-01T07:55:34+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "e54f727f0124d180",
+   "impact": 3,
+   "line": "India has changed tax concessions on certain cars, commercial vehicles, and food products coming from the UK.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcVJJYWlXYUZ0MDhESXZ3am9tWS1NNDFpYzJPVXZBdGpuWEU5U2N1R2VxcG9NZ1Y2MUo5WllUeUh2NXQxYU15VkI4S1J4RWU0WEdJS29YZnpoY3RWejlpQkQyWmhpMmZXdkZVSlV0dUFEb2ltWExxeEppdkZ1TmdUcFl3V21OTkJTMWl1X2NrQnBiNXZnUTZZSV9LS3Q4QXIxcGpjOG4wNnRnY3lkR1pmT1VfVlpmcWVCQVFCWnJWb3d5VGxFZ2sxVnRKWV9tUTJieFFEUjBQVERna1lPQURBX2JMZUk?oc=5",
+   "norm": "india revises revises ceta tariff concessions for uk origin cars commercial vehicles and food products",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariff concessions for UK-origin cars and commercial vehicles were revised.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "KNN India"
+   ],
+   "title": "India Revises Revises CETA Tariff Concessions for UK-Origin Cars, Commercial Vehicles and Food Products - KNN India",
+   "topic": "UK India Trade",
+   "ts": "2027-01-01T08:51:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 43
+   "fails": 44
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 52
+   "fails": 53
   }
  },
  "initialized": true,
@@ -10521,6 +10526,7 @@
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
+  "10bd7fd92f19ad7b": 1,
   "1237346e09ba9c45": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
@@ -10533,7 +10539,6 @@
   "45215f08a918506a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
-  "589153439067585e": 1,
   "599e3532d388e311": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
@@ -10550,6 +10555,7 @@
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
+  "abc971bf3f38f5f9": 1,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
   "b9d8aa0f1bb4ada4": 1,
@@ -11568,18 +11574,6 @@
   }
  ],
  "seen": [
-  "28f019b1a203d0dc",
-  "d98bf31ed86650fe",
-  "65b754d6be286d1b",
-  "80900543c5ac9d55",
-  "645911103e740922",
-  "a3ca7373696feeaf",
-  "3ae6f58fcaff7aad",
-  "e3a321c5041848f8",
-  "507c775b08aed05e",
-  "4d75b665217b4510",
-  "0da3aab945d346a3",
-  "9e68bd57262068e0",
   "4b620cc261716d58",
   "81b3f81044a55e37",
   "e05aa59ebdf2f2fd",
@@ -15567,6 +15561,18 @@
   "eea45932cd0363e2",
   "31cb75a52d6dc6cf",
   "c17c8d5969321ef2",
-  "4cd484711e163e0f"
+  "4cd484711e163e0f",
+  "8f5bb15e881becf7",
+  "0def0376c65c2d36",
+  "f6cd49f2aecc22f5",
+  "0812e7699834bfd6",
+  "1fc1943561b1350e",
+  "44fee9ce452c957f",
+  "d6600d59b7303f2b",
+  "9c45bd1bdb77b0dc",
+  "7565b8c8f8d2cf31",
+  "574333274651efb0",
+  "589153439067585e",
+  "e54f727f0124d180"
  ]
 }
