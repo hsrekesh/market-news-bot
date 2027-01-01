@@ -1,57 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "corporate",
-   "id": "2cf72eb29952c4dd",
    "impact": 5,
-   "line": "A drop in India's effective tariff rate could boost the local textiles and apparel sector.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVVVRktfc3dKNzhXZ1d2aDhpWUxHbF94dFc3SzRqYWhNQUVTSTIydmJnN2RMYzhZZjBwTjRONjcyaHZHT0FqY2JjWTdtekwyVS1rN2ZwaGtSNFRXOFBsSk55U1VCaGIzMjNNczBHU3RoWkxrSGdoRm81NzdWYUNlbllzQm9GbnU3Y1FPeFZwbG9xQlQ2ejEyVHRNYWk0X1JqdXE5NkkxR0Z4Tmw2blgtODllTFpYT3RHLWI4?oc=5",
-   "norm": "drop in india s effective tariff rate could provide a boost to textiles and apparel",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "WWD"
-   ],
-   "title": "Drop in India’s Effective Tariff Rate Could Provide a Boost to Textiles and Apparel - WWD",
-   "topic": "India tariff rates",
-   "ts": "2026-12-30T13:05:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "9b223662bfe4e055",
-   "impact": 4,
-   "line": "Gold, silver, and crude oil prices dropped sharply on the Multi Commodity Exchange, while copper, lead, and zinc saw gains.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNG5vSDRCUl8zN3IwQmlvQVhsdEpOOUdDODNZYU5KazBvVWJaSjJQY2ZnaUZWQkxlN0FIR0pQYUNOTURmQW94VGlyTW1CS0RGZkVFVFdneS1OTGNDMl9PbnBidWdpRE9fbzJzLXZBQ1ZJNnFoaVlKZVoyUHZoaktvb0lDd0hXQ1pWMjdmVlExamsyU1U?oc=5",
-   "norm": "gold silver and crude oil slide sharply on mcx copper lead and zinc post gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices slid sharply on MCX.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Gold and silver slid while copper, lead, and zinc posted gains.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Hindusthan Samachar English"
-   ],
-   "title": "Gold, Silver and Crude Oil Slide Sharply on MCX; Copper, Lead and Zinc Post Gains - Hindusthan Samachar English",
-   "topic": "Commodity Prices Movement",
-   "ts": "2026-12-30T13:25:50+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXliZU9JUmw4WnA1TWEyV3p1QnFaTjByRUZ6TlVaTTJaYTl2SzVWRzlrbXhwVmd0RWIxWFF5Uk96aGZabTJLVVBXWEVISlliYUxCd1JQdjNEeTI0cEdEdEcxRXpseWk5dmo4ay1sZGx2R1BVd3V1andQMFluOEFBVnMzQVVKdFdPMmdjM3VURjM2N2ZyNXBjZWVWc0puVzBRUXEzUWlkSlBiYVlOaHpVNkRmYlBxRVBN0gG-AUFVX3lxTFBzb3RBbmEtMmFFZ01EWjRmQmxTR19DSnRqUkJ3ZDkzQko0WU16ak5yWGlUSUlTZTdMMGNtUVBRcWhMTmV3a0ZRV3JPaFk3NnZDcXpTY3B3dDdnUk82TFpmVEtDNXFxOEVmYmd4U2pDRjYxZllkbEVqZEhTb250aXBOcFd3Mk1teDhvczlmXzVpS20wZ0ticFZWR05GTDFFT3FJR0wtb1d0X2ZHd29CUExvZGNVR0dsRm9QcnNfVHc?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Lokmat Times)",
+   "title": "Market regulator SEBI has removed extra disclosure rules for certain foreign investors to make compliance easier.",
+   "ts": "2027-01-01T15:31:14.195911+00:00",
+   "verdict": "positive",
+   "why": "Markets care because fewer rules and easier paperwork can attract more money from overseas investors into Indian shares."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10488,23 +10448,80 @@
    "ts": "2027-01-01T13:21:01+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "b20b05ff0121b080",
+   "impact": 3,
+   "line": "The RBI Governor stated that a regulatory framework is in place to tackle cyber incidents.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNlhKdEdNdXVWaUhGekxGSGtDVFNCMnFZMzhyNS12eFRHM2ZJM2VwcU5VTXFOUWRSVmdoY2lvU1Y0U2xCUTVQdXJCQm9SeUIzSlN2OGc0WUplQVM0V1hDcnByQTZXbUxEU2I0U0gzWk95Xy03a1JKb3NIamlxSUVZVFBscXhuazNyOFpVa3g5bmFnV1duTWdiNmlTSVRMQ0MxVnhfZjZubkUwTFEydDFSbGY4VkNoeUg2ZjBXaFZmTFJBQkxPalpXNdIBzgFBVV95cUxOTGM2RjFTNlFJaGU1ZHVmaW85OExiMWRhNmpvaVRDZzBSb1RyeDQwZnJzb2t1SkRabTRGOEhSQmpqLWlFRkZ5cDg1LTJkS2tLa3dKbHEwTnFQbG9KNHpNczh0dWhSSHN3akw1WkNadkJUN2Y4cTMzV0xaRUJ1cEF4bU05aFpXaWxKNzFfcFdDVG5tTklDUkc4MGNoaFFwdXhTQ0ZwYTRLNEUwMjI2anBFeTU2VWpsRkJ6cGk3TFpudWdYdEV0ZGxtUGNBeU5MZw?oc=5",
+   "norm": "regulatory framework in place to tackle cyber incidents rbi governor",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Clear security rules help protect banking operations from cyber attacks.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "up",
+     "reason": "Focus on cyber security creates demand for technology and security services.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Week"
+   ],
+   "title": "Regulatory framework in place to tackle cyber incidents RBI Governor - The Week",
+   "topic": "RBI cyber security",
+   "ts": "2027-01-01T12:15:09+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c8f2d7dcf4d690e3",
+   "impact": 5,
+   "line": "Market regulator SEBI has removed extra disclosure rules for certain foreign investors to make compliance easier.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXliZU9JUmw4WnA1TWEyV3p1QnFaTjByRUZ6TlVaTTJaYTl2SzVWRzlrbXhwVmd0RWIxWFF5Uk96aGZabTJLVVBXWEVISlliYUxCd1JQdjNEeTI0cEdEdEcxRXpseWk5dmo4ay1sZGx2R1BVd3V1andQMFluOEFBVnMzQVVKdFdPMmdjM3VURjM2N2ZyNXBjZWVWc0puVzBRUXEzUWlkSlBiYVlOaHpVNkRmYlBxRVBN0gG-AUFVX3lxTFBzb3RBbmEtMmFFZ01EWjRmQmxTR19DSnRqUkJ3ZDkzQko0WU16ak5yWGlUSUlTZTdMMGNtUVBRcWhMTmV3a0ZRV3JPaFk3NnZDcXpTY3B3dDdnUk82TFpmVEtDNXFxOEVmYmd4U2pDRjYxZllkbEVqZEhTb250aXBOcFd3Mk1teDhvczlmXzVpS20wZ0ticFZWR05GTDFFT3FJR0wtb1d0X2ZHd29CUExvZGNVR0dsRm9QcnNfVHc?oc=5",
+   "norm": "sebi removes additional disclosure framework for fpis eases compliance",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier foreign fund flows can boost market activity and banking sector sentiment.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "Lokmat Times"
+   ],
+   "title": "SEBI removes additional disclosure framework for FPIs, eases compliance - Lokmat Times",
+   "topic": "FPI compliance rules",
+   "ts": "2027-01-01T12:22:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 18
+   "fails": 19
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 18
+   "fails": 19
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T15:15:51.237379+00:00",
- "last_risk_check": "2027-01-01T14:15:51.718269+00:00",
+ "last_risk_check": "2027-01-01T15:31:14.195911+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10512,6 +10529,7 @@
   "07b5ca3a8f211dd4": 1,
   "1237346e09ba9c45": 1,
   "15ca2945b50e9a07": 1,
+  "1983e56b19bd9a54": 1,
   "19f5f102ecbaf4ab": 1,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
@@ -10554,10 +10572,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-18T16:46:09.330303+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-18T17:50:58.443556+00:00"
@@ -11553,22 +11567,13 @@
   {
    "score": 59,
    "ts": "2027-01-01T14:15:51.718269+00:00"
+  },
+  {
+   "score": 59,
+   "ts": "2027-01-01T15:31:14.195911+00:00"
   }
  ],
  "seen": [
-  "d50ece3b67603a59",
-  "76dbd225137fdb91",
-  "e24877307e94a743",
-  "4e6c63bd66990b03",
-  "748f46c9556b2c9f",
-  "4a1b6adee94e0585",
-  "b02162754330fa66",
-  "57487374c9be6cc2",
-  "5110e7139cb9ca0b",
-  "29828d323693381f",
-  "0e824d9b0d9e197e",
-  "50dfc53e7ea7041c",
-  "bceebb7668cdfb63",
   "01c12eb53d99b471",
   "2a842c0541dc8bf3",
   "240710d287e4a601",
@@ -15555,6 +15560,19 @@
   "ceaf220a692ddbc3",
   "773ad8e7df881c00",
   "815ee85c7f5f764e",
-  "925a9bad1e9b49c9"
+  "925a9bad1e9b49c9",
+  "4428c632f4a2375c",
+  "eec38dbff3de4733",
+  "2c86d570eddb6f0f",
+  "b656f51cf929f82c",
+  "4cba9ed94b660b39",
+  "e8d362ee0616b42e",
+  "ca15699bff2b79be",
+  "0ff9bf0bdc9e44c9",
+  "6b607d1af9639940",
+  "a1aebff39ddc77d2",
+  "8b3b53ee871b1bb7",
+  "b20b05ff0121b080",
+  "c8f2d7dcf4d690e3"
  ]
 }
