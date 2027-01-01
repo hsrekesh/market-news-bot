@@ -159,61 +159,29 @@
    "ts": "2027-01-01T18:45:55.991969+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases import bills, stokes inflation, and puts pressure on company profits."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRnpzT2t0UWdlMG5qYldxTDc4Y0p1UHhlQ1JrS0pyRnFXd0FIUEplRUlaZkcwaDJfamlqWnlxU1h0bWo2T2dUVm8yQkpFNm9XRlhCaFhWNDdaNHBYUHJVUUpuYlJjQjJ2Z1NlQzhRN0dRaWxGVVhobmt5aFAzOHNXanNoZ0NaY205VzdMaFlNUHcyWHlGYmhLRmlmWlZrTUFyTGVVVUY0cDRxWkVINGxhbWs1RWZvQ0pnaXVOWkR4aU1pTHpX?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Jamaica Gleaner)",
+   "title": "US central bank records show officials leaning toward more interest rate hikes due to inflation worries.",
+   "ts": "2027-01-01T19:01:27.169349+00:00",
+   "verdict": "negative",
+   "why": "Global investors watch US interest rates closely because higher rates there draw money away from emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTzhUc0lBWFJCNU5RMzkwRVVGOUtDUi1Oal8zNjB5OFNsQ3AwYy1TRXZpb2NyRk91QldqN2FqUWpHNzlSLXlZc3BuM0xrZWhrMzVMX2M4Wnh5dGFSM3JUYjJlSV9FcHV6djB3MlJVdFNvVDBOWV9BOW1VX0VpRnhINmlNR3o1Qnp5MDVTRk5tU1g?oc=5",
+   "sec": "Metals, Infra",
+   "src": "UNCONFIRMED - single source (informalnewz)",
+   "title": "The US has placed a 15% tax on refined copper imports, which has affected Indian cable company shares.",
+   "ts": "2027-01-01T19:01:27.169349+00:00",
+   "verdict": "negative",
+   "why": "Markets care because unexpected trade taxes from major economies like the US can hurt the export revenue of Indian manufacturing firms."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fee6fb651745a015",
-   "impact": 3,
-   "line": "US crude oil storage levels at Cushing dropped slightly by 0.039 million barrels.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm9LeE1aVjBtLXF1eHBXM1VQNElOaF9jMnlZWjRJbUFENWF1MnBLdG1PWGN0X3VCc1hFTWozTExoaHk3cmd0ZEFuaVEzMHJOZ09sY1hCb3BvSWZHYUdYWlIxLWluZUM1eTJvV2lzU1NnMGJ2clo5TzdKQ3plQVBNckY3ODBXTjhsRmVuQlc3Z04zSmVDOVdlcmNlYw?oc=5",
-   "norm": "eia cushing crude oil stocks change dec 25 0 039m prev 1 218m",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude inventories can influence global oil pricing dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Newsquawk"
-   ],
-   "title": "EIA Cushing Crude Oil Stocks Change (Dec/25) -0.039M (Prev. 1.218M) - Newsquawk",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "02b150598b7de1e8",
-   "impact": 3,
-   "line": "Tidewater stock dropped after crude oil prices fell due to a surprise increase in stored oil.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOW5qeEhqV0FnbUN5YTFQYUVWeU9UTTVYZ29NdmFFdU1VWThHM0xiRmxKNlE4TldydHhzWmpfVlJnemRzbDhYZWppOWVGelNMVTdJUlhyT2Q5bEFmOERZdDBzTWs0LWIwS0lYLXB6d0lMRE1IVkJ4dVZBMG1CUVlYblU4Y3prUTlkTkxyUGhTSkJzQ0w1WlZ1VTZnTHdPYVdZRVdEQVljcU1Yd0lXWHZqTzRBX1E4T2M?oc=5",
-   "norm": "tidewater nyse tdw stock slips today as crude oil eases on a surprise inventory build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices and falling stock values for energy-related firms.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "kalkine.com"
-   ],
-   "title": "Tidewater (NYSE:TDW) Stock Slips Today as Crude Oil Eases on a Surprise Inventory Build - kalkine.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:16:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10649,17 +10617,74 @@
    "ts": "2027-01-01T13:31:40+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "98b045e065c15c08",
+   "impact": 6,
+   "line": "US central bank records show officials leaning toward more interest rate hikes due to inflation worries.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRnpzT2t0UWdlMG5qYldxTDc4Y0p1UHhlQ1JrS0pyRnFXd0FIUEplRUlaZkcwaDJfamlqWnlxU1h0bWo2T2dUVm8yQkpFNm9XRlhCaFhWNDdaNHBYUHJVUUpuYlJjQjJ2Z1NlQzhRN0dRaWxGVVhobmt5aFAzOHNXanNoZ0NaY205VzdMaFlNUHcyWHlGYmhLRmlmWlZrTUFyTGVVVUY0cDRxWkVINGxhbWs1RWZvQ0pnaXVOWkR4aU1pTHpX?oc=5",
+   "norm": "fed december meeting minutes show strong lean to more rate hikes heightened inflation concern",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher global interest rates can lead to tighter liquidity and pressure on funding costs.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Jamaica Gleaner"
+   ],
+   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Jamaica Gleaner",
+   "topic": "US interest rates",
+   "ts": "2027-01-01T18:39:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "164a9bb134864b98",
+   "impact": 5,
+   "line": "The US has placed a 15% tax on refined copper imports, which has affected Indian cable company shares.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTzhUc0lBWFJCNU5RMzkwRVVGOUtDUi1Oal8zNjB5OFNsQ3AwYy1TRXZpb2NyRk91QldqN2FqUWpHNzlSLXlZc3BuM0xrZWhrMzVMX2M4Wnh5dGFSM3JUYjJlSV9FcHV6djB3MlJVdFNvVDBOWV9BOW1VX0VpRnhINmlNR3o1Qnp5MDVTRk5tU1g?oc=5",
+   "norm": "us 15 tariff on refined copper shakes indian cable stocks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Directly impacted by US import taxes on copper.",
+     "sector": "Metals"
+    },
+    {
+     "direction": "down",
+     "reason": "Cable stocks tied to infrastructure face negative pressure.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "informalnewz"
+   ],
+   "title": "US 15% tariff on refined copper shakes Indian cable stocks - informalnewz",
+   "topic": "US copper tariff",
+   "ts": "2027-01-01T18:44:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 32
+   "fails": 33
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 32
+   "fails": 33
   }
  },
  "initialized": true,
@@ -11718,13 +11743,6 @@
   }
  ],
  "seen": [
-  "36e525d96730b122",
-  "1e5eb2ee6d3b2e78",
-  "7830dfbfea6b57af",
-  "3ff13649491a822c",
-  "42c67487acb9423d",
-  "055fc5d8f88604e7",
-  "7e8755d04b4eb888",
   "38d5610082581d11",
   "ea6f82f22f7a38cc",
   "8e524de95fd90aaf",
@@ -15717,6 +15735,13 @@
   "57bc712f9d68d7c8",
   "95e91715eb89b5a0",
   "9eda1c030affb3e5",
-  "b8d4b6b493e62f19"
+  "b8d4b6b493e62f19",
+  "6b69a3011fcde760",
+  "53070dd5f396493c",
+  "299f6b8867c4bf6c",
+  "98b045e065c15c08",
+  "560bf7dcba7d3340",
+  "97cacfdd406e6bfc",
+  "164a9bb134864b98"
  ]
 }
