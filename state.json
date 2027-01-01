@@ -59,64 +59,29 @@
    "ts": "2027-01-01T03:15:51.222703+00:00",
    "verdict": "mixed",
    "why": "Markets closely watch central bank statements to understand the future path of interest rates. Lower perceived cost to growth could mean the central bank feels comfortable keeping rates higher for longer if needed."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTGc3Q0QteDRJZmI1SXp3UVhsSmVIekJienhVV3pyaFRjQ2hrejBlN29KVkV0X3g3UXg5alh5RVFLOG5BNWNzYjY2bFF6YVdxcWt0bmtvS2UzQThMeHlOU0VpUWNGbWthcThhQ3NqZzRzc0R5Q3o2ZUIzZW9pd0dVMGRrM2g1bXZQdXRjRmxXOXNHS3VGSFhQZkM1ZHc2Rk1fRi1ZWE1yWWNnSmZveUdlWXhKQXZCbE9qN09kNmJycGVOSHVub3BiQm4tUTlISEk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Investment Guru India)",
+   "title": "Indian stock markets are expected to open lower today because crude oil prices are rising.",
+   "ts": "2027-01-01T03:31:08.815010+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising crude oil prices increase costs for businesses and the country's import bill, which hurts overall economic sentiment."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGs2dTV0Rm9zc2J1cFd4Z1k1bDhzMUNkNmhWNlVvdElHMnJwWGliZ0M0X0NJYnFqVFdjeGt0bjdtcWlxV0swM1Mxa1JKNE40dmNLazk1UDNUNlV3cVhzYWNDZzJkdHNjdzVwQm9GRG80WWIyZXQ0LTNmb0h5ai1pZGM4NmpBS0l1ckd3ZmlVWGhqYUMteWp1TmM0aWJ0TXFrWW5SXzVTeWZOTEdqWVdv?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Bloomberg.com)",
+   "title": "The head of the Reserve Bank of India expects little damage to economic growth from a recent rate hike.",
+   "ts": "2027-01-01T03:31:08.815010+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because central bank decisions on interest rates affect borrowing costs across the entire economy."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "b7df9cfd63cdaaeb",
-   "impact": 3,
-   "line": "Indian stock markets are expected to open on a positive note today.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDdnLUxBNlluZmQ3SzFxM0JYWjlISTl6a1JNdDNXTjJYZGpjdWZ3LTdJMmtGdklUTnhrc3VLRG9QMW9sTDVFTUxBZUJCLVRYOWdoNVZWbXllaXYtVWwxT0VUNzM0QXpkTVJ0OVNMcjAxSzZObUdxcUZlckRfZkwzaVljdUMxMnM5c2w0aHYzX0paUENVVXAzQ2NIaGpUWjh2VS1TajdzbDc1SkNqcHlqdTNoYnNSa084YXV4QXhKX0Y4YnNsZmtFTVJzMDlXM3ZySWJ0cER3d3VGd0lObkw3NQ?oc=5",
-   "norm": "pre market 30 december 2026 gift nifty signals positive start as traders track crude oil and global cues",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Traders are actively tracking crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Kotak Neo"
-   ],
-   "title": "Pre-Market 30 December 2026: GIFT Nifty Signals Positive Start as Traders Track Crude Oil and Global Cues - Kotak Neo",
-   "topic": "Pre-market trading cues",
-   "ts": "2026-12-30T02:40:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "311aa498f7a87be4",
-   "impact": 6,
-   "line": "Indian stock markets bounced back strongly in early trading due to lower global crude oil prices and money coming in from foreign investors.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb3dBZHNNeV9XbGpKVFo2SVJyczFTZFpqSXJaSnphZWRFdDB6eXo4VDlWTDlsSnBLaTR5VC1rRGNocnhzcnh4WXhMcjBmakVKTTAzeS1MVlZFaWViWDNBZEFiM19NeW5zeE5UaW9HMU5ETmJKUFdXYTFxNkJGSC0tQ0JjeUNOQkJscHM1SVpEbFRwV1U0QjIzU3NrdG5zZ2xlc1hTZGRXVXlia0Q3SWwzVElhWkJaZ1JVOGoyb1J3cEJhOXVDclMwWk1uTjFmRFlkbk5wTEVPVjV3eHZXZDh3X3h30gHvAUFVX3lxTFBuN0l2cmVYY3NVaktoSThmci13Qk5hX3JTYW5uV2Z2NDNONXZBbDFQc2F4T0E1VVBHdzRqbjlLczBUSDAyNnRiR3BjdXNzSjlWM2FrWmx5MnJoQ0xUVVI0c3J5LWFndFpvclRUc0pMOFdhNWZuREJ2QnlvYk14Ni11YUpsMW1zQ0luakxBUkkwNDZ4V0d4Z3ozcUQxYmJUaWk4SnRXQVYwQU03ZmtVVXRDM3I3ajJtcDdYM1NLSTlnRzNOcUpQbEtva3lqSjhNbjFQTzhINzJ2RF9iTjQ0ZU8yYy1zeF8yTzczOWlHRDdn?oc=5",
-   "norm": "stock markets rebound sharply in early trade amid easing crude oil prices foreign fund inflows",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Benefiting from easing crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "The New Indian Express",
-    "The Tribune",
-    "Hindustan Times",
-    "The Hindu"
-   ],
-   "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows - The New Indian Express",
-   "topic": "Stock market rebound",
-   "ts": "2026-12-30T04:30:54+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10511,17 +10476,69 @@
    "ts": "2027-01-01T03:03:44+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a21cd4c084fd0b1c",
+   "impact": 5,
+   "line": "Indian stock markets are expected to open lower today because crude oil prices are rising.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTGc3Q0QteDRJZmI1SXp3UVhsSmVIekJienhVV3pyaFRjQ2hrejBlN29KVkV0X3g3UXg5alh5RVFLOG5BNWNzYjY2bFF6YVdxcWt0bmtvS2UzQThMeHlOU0VpUWNGbWthcThhQ3NqZzRzc0R5Q3o2ZUIzZW9pd0dVMGRrM2g1bXZQdXRjRmxXOXNHS3VGSFhQZkM1ZHc2Rk1fRi1ZWE1yWWNnSmZveUdlWXhKQXZCbE9qN09kNmJycGVOSHVub3BiQm4tUTlISEk?oc=5",
+   "norm": "opening bell markets likely to make gap down opening amid rising crude oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Rising crude oil prices and negative market sentiment impact the broader market and energy sector costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Investment Guru India"
+   ],
+   "title": "Opening Bell : Markets likely to make gap-down opening amid rising crude oil prices - Investment Guru India",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-01T03:24:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "4db900b2d108c7ac",
+   "impact": 5,
+   "line": "The head of the Reserve Bank of India expects little damage to economic growth from a recent rate hike.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGs2dTV0Rm9zc2J1cFd4Z1k1bDhzMUNkNmhWNlVvdElHMnJwWGliZ0M0X0NJYnFqVFdjeGt0bjdtcWlxV0swM1Mxa1JKNE40dmNLazk1UDNUNlV3cVhzYWNDZzJkdHNjdzVwQm9GRG80WWIyZXQ0LTNmb0h5ai1pZGM4NmpBS0l1ckd3ZmlVWGhqYUMteWp1TmM0aWJ0TXFrWW5SXzVTeWZOTEdqWVdv?oc=5",
+   "norm": "rbi chief sees limited hit to india s growth from rate hike",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Interest rate changes directly affect bank lending and deposit rates.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike - Bloomberg.com",
+   "topic": "RBI interest rate",
+   "ts": "2027-01-01T03:11:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 19
+   "fails": 20
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 28
+   "fails": 29
   }
  },
  "initialized": true,
@@ -11579,14 +11596,6 @@
   }
  ],
  "seen": [
-  "e2a8d6a1b0ffe38e",
-  "21d7d6db80878c10",
-  "27e299314e6dd619",
-  "48bb4e200f5340e9",
-  "fcaf83a31134b6d7",
-  "fd8f64c834d57a3a",
-  "3a31cf5a345d7efd",
-  "76f1c8ae009acd51",
   "78005c2f784fda1c",
   "52a6776f16fd191d",
   "1c3d9521959c5cea",
@@ -15578,6 +15587,14 @@
   "9516ede820cda937",
   "9e3be42bcf761b37",
   "14221bb811b73389",
-  "d07416e5a5e6f85d"
+  "d07416e5a5e6f85d",
+  "2d0d0a95bfc3444c",
+  "8ae9132550feb0f4",
+  "15561ee36ee29d81",
+  "502262e6113b0a58",
+  "9f20b7dece65675c",
+  "57b01180eb299dd9",
+  "a21cd4c084fd0b1c",
+  "4db900b2d108c7ac"
  ]
 }
