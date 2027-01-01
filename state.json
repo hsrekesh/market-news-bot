@@ -10475,7 +10475,8 @@
    ],
    "sentiment": 0,
    "sources": [
-    "CNBC TV18"
+    "CNBC TV18",
+    "LinkedIn"
    ],
    "title": "‘There is no preset monetary policy path’: RBI governor on rate hikes, rupee and reforms - CNBC TV18",
    "topic": "RBI monetary policy",
@@ -10664,17 +10665,17 @@
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 40
+   "fails": 41
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 49
+   "fails": 50
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T05:45:51.415083+00:00",
- "last_risk_check": "2027-01-01T07:16:01.554123+00:00",
+ "last_risk_check": "2027-01-01T08:31:09.845602+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10724,10 +10725,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 35,
-   "ts": "2026-12-18T09:45:52.474368+00:00"
-  },
   {
    "score": 37,
    "ts": "2026-12-18T10:45:48.070110+00:00"
@@ -11723,29 +11720,13 @@
   {
    "score": 60,
    "ts": "2027-01-01T07:16:01.554123+00:00"
+  },
+  {
+   "score": 59,
+   "ts": "2027-01-01T08:31:09.845602+00:00"
   }
  ],
  "seen": [
-  "276f2308148a197c",
-  "b5655eb4898377ca",
-  "3c63ecab335d4129",
-  "01af8efc536a8743",
-  "61aaa8dd898a2692",
-  "06636736a1c52ecb",
-  "9db00a5898ef8a24",
-  "c0c2791f8f1128f6",
-  "30dcc2b7e91e575d",
-  "981560d5098c8634",
-  "f8986e9d2cc5f920",
-  "9e88f341906141ca",
-  "c314a719970fb5ee",
-  "a7f73023192bbaf6",
-  "c4127f77de4268b4",
-  "dd737b23226f39a0",
-  "0296fbba22c51cd7",
-  "3ce6218a7fa4b144",
-  "6dc8589e42629ef2",
-  "49c2d6702a7884a6",
   "246690f82b4a0360",
   "5cd1f962e3414dd1",
   "670148b221addbe6",
@@ -15725,6 +15706,26 @@
   "f6849817814bd6ee",
   "c71adad3b9d17b1c",
   "4bbc3249bbaf3788",
-  "9fdd556a9f81c694"
+  "9fdd556a9f81c694",
+  "db8d817d92316e2f",
+  "79dbd9a14842b7f2",
+  "f1848b3059bc4779",
+  "61bc6f45150fe5c1",
+  "a79cc4c241139e3e",
+  "5f00cde5ea5c9b05",
+  "272ec3053e689234",
+  "310cc3289c62bf1a",
+  "cc4f37c30a611de6",
+  "3a3b0a067b71442f",
+  "4bc233be7c2c5edd",
+  "032ef23da03a0c5d",
+  "29e6091588f679f4",
+  "311d943d9f27bc24",
+  "1fee312c21ff78b5",
+  "c9801086ddf42ac7",
+  "4da652cf0c553a7d",
+  "c7d721d1d5c29fa6",
+  "99f26cdef58da49c",
+  "84cf04ee84ed7d3e"
  ]
 }
