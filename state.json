@@ -219,29 +219,19 @@
    "ts": "2027-01-01T22:45:49.300334+00:00",
    "verdict": "negative",
    "why": "Markets care because hostilities between Russia and Ukraine can disrupt global supply chains, particularly for energy and food items."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnppUllkQVVPRTl6a0VtVDNpckdTeHVQZElGYnZ0M1huWTU0VGhEMmR3dld1Um1jNm5CN0xuNW91V1FpTUNrT2JVajVTb1haOVp0UU1nczVvQ2liMElONXMxd3NVQ2pvR1RBQmJINE9hcDVYWUFucEYwOTlDMUhJYVhGNmJINjhy?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BBN Times)",
+   "title": "Global oil prices slipped back to 90 dollars after touching 91 dollars following a fatal attack in the Hormuz region and Iran setting terms.",
+   "ts": "2027-01-01T23:01:28.924138+00:00",
+   "verdict": "negative",
+   "why": "Markets care because security disruptions in major oil transit routes like Hormuz threaten global energy supplies and push up fuel costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "f8470f460878391d",
-   "impact": 4,
-   "line": "Wall Street fell as investors awaited the release of the Federal Reserve meeting minutes.",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZ3A5Rl80Qk1ZOW1mZUpQaERFVXVjdF9PQ292ZHg5aUFramlIRjBBSHJBbGxKeTZDajFNdWM1Tk00aWJoeTdpdHFXdDNaRGN5XzlFNkV6cXk1NGNpLUtIQ2FFWTVGSm9HNjBRbkRPUFUySXlLWWlUWA?oc=5",
-   "norm": "mercati globali wall street in calo in attesa del verbale della federal reserve",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "TradingView"
-   ],
-   "title": "Mercati globali, Wall Street in calo in attesa del verbale della Federal Reserve - TradingView",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T16:13:22+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10717,17 +10707,47 @@
    "ts": "2027-01-01T22:25:33+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "41fb74753dd679e6",
+   "impact": 6,
+   "line": "Global oil prices slipped back to 90 dollars after touching 91 dollars following a fatal attack in the Hormuz region and Iran setting terms.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnppUllkQVVPRTl6a0VtVDNpckdTeHVQZElGYnZ0M1huWTU0VGhEMmR3dld1Um1jNm5CN0xuNW91V1FpTUNrT2JVajVTb1haOVp0UU1nczVvQ2liMElONXMxd3NVQ2pvR1RBQmJINE9hcDVYWUFucEYwOTlDMUhJYVhGNmJINjhy?oc=5",
+   "norm": "oil price today brent slips back to 90 after topping 91 as hormuz attack kills sailor and iran sets terms",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil price fluctuations impact oil companies and energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "BBN Times"
+   ],
+   "title": "Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms - BBN Times",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T21:38:47+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
+  "News: Indian markets": {
+   "error": "HTTP 429",
+   "fails": 1
+  },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 49
+   "fails": 50
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 49
+   "fails": 50
   }
  },
  "initialized": true,
@@ -11786,15 +11806,6 @@
   }
  ],
  "seen": [
-  "dfc9c868386926fd",
-  "89c25bae7c32f8e0",
-  "f011e009431be413",
-  "e2c0f1c6d7d173f4",
-  "06982cfd40c1af0f",
-  "677326e9cc09c438",
-  "016b099fc07bc2dd",
-  "0cfac713aacb29f3",
-  "dc86c2c06b9a2971",
   "b211158b39866a4b",
   "a9e1d1810f1c8e4f",
   "504669968c8c4f63",
@@ -15785,6 +15796,15 @@
   "e7ee1ee86403807d",
   "a3d6289965024dbd",
   "4cef4e014298cd86",
-  "a15851d4ac1a1270"
+  "a15851d4ac1a1270",
+  "d40ae71b03e1cd9f",
+  "52ca5abf3216d17a",
+  "ae7a677ed54b5ede",
+  "532b14c9149916e1",
+  "8d79ef8a912dd923",
+  "1ee705b4037bf6ef",
+  "253fd82bb8c1ed36",
+  "41fb74753dd679e6",
+  "48f4c9c68b21a2a6"
  ]
 }
