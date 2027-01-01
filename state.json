@@ -324,58 +324,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "4e61583d0ef77cbd",
-   "impact": 5,
-   "line": "GIFT Nifty indicates a strong opening for Indian stock markets.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG5ZYUthR0NJU2UzOGU5TnQ0ZHY0M3o0bl9VQmlXY29Wbmk0MEFHVmN0UVhPNHFOQXFEeGcxNjBMN3BERXVpS2daRlc0M2JoS0JiWUZiVkhRb3RkWWJydUE2Tkp6b205RTVTeGhqSE1RalpTeHZxX3JEVFJRU0VVMTh2d182Mnp4bU9xMWJXZl9SVzZVSmxJU09PRWZ6VmtaN2pNeUZVTVdWS0QzYzlR?oc=5",
-   "norm": "live gift nifty signals strong start kospi drops 1 8 brent crude at 86 50 bbl",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Brent crude is trading at $86.50 per barrel.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "IndiaIPO"
-   ],
-   "title": "LIVE: GIFT Nifty signals strong start; Kospi drops 1.8%, Brent crude at $86.50/bbl - IndiaIPO",
-   "topic": "market opening signals",
-   "ts": "2026-12-30T02:34:42+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2169428d78a42054",
-   "impact": 5,
-   "line": "An article discusses crude oil market conditions and supply chokepoints in 2026.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2M4ZmdMeHRfZlpha1FlTFRiR1pINUpHaGxPRUZvUWZKeWRaVkloYkJ5N3NiREJ1M3VjVzMwWG1BLWtMWTBNWE5fNC1YWU8zZDZfRmI2Nm1wcU1LT2dFTnFvdjc1LXM3YlRVNEVxMXRiRXR0b2hQUHhVVzhqSmFXTEpTTFVtOHZvS0NEUktjWnI0cjkzTXFIN0dqa1ZVd9IBowFBVV95cUxQNDJNbXNicGpCMTA5aHhwNWQzSWU0ZWpqUW9wSnlMUkFPYjM4czNGSDJRWFA0M25BaGJNSU8zMUZMYTVCUHRlbmJLWFZfVWRsdGdRU2U3S0JwczdtQkRiRHVEYVphVHUxcVl2Y1NEeHlaMDRYemNNcy14dVRXM3p2bV94ZWYyRllNeHVDTnQybXc5azBQQjU1TnBYN0JrSW5DTUhj?oc=5",
-   "norm": "crude oil 2026 the year of the chokepoint",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil supply discussions directly impact energy companies and refiners.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "title": "Crude Oil | 2026—the Year of the chokepoint - Moneycontrol.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T02:48:33+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "monetary_policy",
    "id": "58956c55360cdbb3",
    "impact": 4,
@@ -10763,17 +10711,63 @@
    "ts": "2027-01-01T00:58:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ea3da2cfe0169618",
+   "impact": 3,
+   "line": "Five key factors including Gift Nifty, fiscal deficit, and oil prices are set to drive the stock market today.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQXIwRXBiSU04YUlNOEFsQWVUZWdoUE5iVGtaYmswVUNXVkt5eU9BbG9JOTZIdGNlbUlVU0x6cGZVNWpjYmNxcXdvcGVIX1J3S0x3LWlzWFFZQWFEdDgwTjRkY2JlcnFIdTdITV9jaEVfZlkybW8zZVRwY3ZacGxSVmJENjdmOHhjdHk1d1oteWV3bFpwWGxqSHZRSnFrWngyOTJ2SlNpMFBDLURkamI4Q291Rm1JSEtpa2Y3Mk8zUS1QWE9ua3hsaG56eWNfUURzbkxseHhTQzlxRmRhallSUjA1RE9YSl9xWVgySkRJMnU4dHRVOFHSAf4BQVVfeXFMT3dObFBjdC1pV3NRSjBuY2RnLU1Qd0I3NE5sZG4yR2sxR05wSTc0YmsyaG9YdXVZNllUcjRwSl9pMDhiaHA4cU9wNEUzOVZ6azFDbnR6Wm5JT0N4ZnFSS1FKMFd2bWJ5R2lNMlZCNDViM21yaGZiY090aS1NMkRTNzNFTGxQZDdaSHk2NXJUZEpqeHoxaWpSdFBQQmVsYzR3cU02NU5jT2xkSnNERlgxeEdsM2tZcXJtb2JuTkYzUmU3dThyMU1lajIxOFZLel94VjB3UVIxZDZObzkyNTAxTElnMTNkejItUG05Y0ZJRlFoREdpbF9ac3RZT2QzRVE?oc=5",
+   "norm": "stock market today gift nifty fiscal deficit to oil prices five key factors that may drive sensex nifty 50 on january 1",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "Stock Market Today: Gift Nifty, Fiscal Deficit To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On January 1 - NDTV Profit",
+   "topic": "Daily Market Triggers",
+   "ts": "2027-01-01T01:16:19+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "833222ebb8abd2fe",
+   "impact": 3,
+   "line": "The United States increased taxes on cars coming from Canada, and Canada promised to fight back.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0ZtZFhWa1dUNV9PODJaRnlKNE5ZTGVRbFBYcTlUZjFJN1NXUlNHaDd6VVY2MTh3TXJiMTRkMnFkV2thTWRhVzJfbVVPYi00eXlWb016bzJackVpZVNlUEE2azJpWWVHSHFwUjJlZDU2TlNYa251MjNCaFlUNi1hdWNhOHVVT3JheXFfNXAtQ3FxcTY1ZEhkcnlIQ1I3ZzFiMDdBUGZkckJnOTJC?oc=5",
+   "norm": "us raises tariff on canadian cars canada warns of counter measures",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Tariffs on cars between the US and Canada could disrupt North American vehicle supply chains.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "www.thehawk.in"
+   ],
+   "title": "US raises tariff on Canadian cars, Canada warns of counter-measures - www.thehawk.in",
+   "topic": "US Canada tariffs",
+   "ts": "2027-01-01T01:40:06+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 12
+   "fails": 13
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 21
+   "fails": 22
   }
  },
  "initialized": true,
@@ -10822,7 +10816,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ea3da2cfe0169618": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -11833,17 +11826,6 @@
   }
  ],
  "seen": [
-  "cfcb7cbcb8fc3f51",
-  "b2ed43fee9b08b2b",
-  "a88253e83297e192",
-  "5e06f06eb062e402",
-  "48fef2d73b93018f",
-  "28c99a050cfc5242",
-  "71af28f058c3f7bf",
-  "c7956760e40cc599",
-  "0b6f051ccc618916",
-  "59f2d79f112d9d78",
-  "bb19d2d1416ef6f2",
   "1b507cf0f24909f8",
   "f4c59cee3c2019db",
   "91c8582c979c0a23",
@@ -15832,6 +15814,17 @@
   "5f9c2690dd2b1203",
   "034c907df06da30c",
   "cb2e76688d7bc5ec",
-  "211533216a2d997b"
+  "211533216a2d997b",
+  "0e68704b5107c64d",
+  "ba60c59f7a3c4427",
+  "b861cd34e42c29ab",
+  "eab1c6bbc2efeb63",
+  "3f4337e9f0be6829",
+  "42b27c61c482f7c8",
+  "42ffc55e42930c2c",
+  "3e6b261fd248b743",
+  "87ad97c9be5d2bf2",
+  "ea3da2cfe0169618",
+  "833222ebb8abd2fe"
  ]
 }
