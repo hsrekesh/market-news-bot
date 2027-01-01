@@ -279,56 +279,19 @@
    "ts": "2026-12-31T23:31:18.513345+00:00",
    "verdict": "negative",
    "why": "Markets care because a sudden jump in oil prices increases costs for energy-importing nations and stokes worries about inflation and higher borrowing costs."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Nation Thailand)",
+   "title": "Global oil prices jumped by 7 percent after reports that Trump is considering fresh strikes on Iran.",
+   "ts": "2027-01-01T00:46:04.091238+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices threaten to increase inflation and borrowing costs globally, which hurts economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "2925331e2c58a3fc",
-   "impact": 4,
-   "line": "Asian stock markets dropped slightly as investors waited for the US Federal Reserve's meeting notes.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmU5NWFVdHlQX1lsUUw1T3BnaWVESzNGaDJJNEJzZnRES0RaUVljZURrNHo3WmFQaS1BM3ZIekRfdHM2YnBHejZnWEhMSk85Vm1UcWEzaVNPSWxNYzJ5LXhUNzdOeUNrOVNqa19pVkR0aFEzUWlUcDlMd1htV21JQTBMQWZ6S1RKS0lJd25mdGZSSHAyREs4?oc=5",
-   "norm": "asian shares slip as investors await federal reserve minutes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "Global Banking & Finance Review",
-    "Finimize"
-   ],
-   "title": "Asian Shares Slip as Investors Await Federal Reserve Minutes - Global Banking & Finance Review",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T01:36:39+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7a800d9da91cbfdf",
-   "impact": 5,
-   "line": "Crude oil prices stayed below 90 dollars per barrel as higher supplies balanced out new geopolitical attacks.",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVGlCZ0ZyclE4OHRCNk1ibTh4TDdWLWZHc2lqQWdnMks1aXRPZzVaQzhVZ1RyLUlzQWdhODFBdDJlNjJUM2d1WW1GM1diNjVCbEZyT0ZpZko1RkxCNlpKblEyTlRFVk44eVh6WTNPR05XME0yUUFfQU5CRDZHNGxTd2JSSUY4V05XbVFEb3hRU3NSU2JqWFN2VlBid24wTFVEMjhGNXBoX3VreUJCOHlnSmxJSzNZcG5JQnZ2cGNyRjNQczNPWXhGRVcxODFhckRrWGM5UmM5bzIyMDZwUE5lck1DQnhZRGphN2Z6UkdyQmdWZ3pHRmZHOG03ZmUtUHFuM3ZLeVplb0tMdVlOZXB2MnYyTS1EbG9VWGoxMNIBogJBVV95cUxNM2ZFLTBKVm1PS0N1VnYwUjNwTFlRb2I5TE8xWGlnN3VvV2xvTTFLNE1oWDVNWDZxeWkwdUVRdFFQNmRQSGJKY2szMHZrTlgxMDZzdUdyOWFSRXNOZ0J1N3hjeVdFWHpOS0tMVkp1Yy1mLUVWNkJoVlNSbXJSb1lGMDAtazNOMGduLTlfMG83bE9ubk9NSzNfczNUZlRDUzA1cDRiaFlhUkEzT3lyYlcwTkRzSTFGYXFlakt5ZjRjQlc3T3BIVUkxX2ZJYy1FdEhxRTdYd0wzM3dqakREa0lmTDFqandqZ0FoYjVHcTdqYmhsRTVaRFpuSE5Fc3lac083THlHWHdzVW9jWWY5QXU2ZWhtNVl1QkU1RkE5MUpDTjcydw?oc=5",
-   "norm": "oil price today december 30 brent below 90 as rising inventories offset fresh attacks experts decode",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude prices affect oil producers and refiners differently.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "Oil Price Today (December 30): Brent below $90 as rising inventories offset fresh attacks; experts decode - The Economic Times",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T02:16:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10723,17 +10686,63 @@
    "ts": "2026-12-31T22:00:41+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "fe00f531870a0037",
+   "impact": 7,
+   "line": "Global oil prices jumped by 7 percent after reports that Trump is considering fresh strikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5",
+   "norm": "oil prices jump 7 as trump considers fresh strikes on iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Nation Thailand"
+   ],
+   "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran - Nation Thailand",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T00:25:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "4187005d191d1327",
+   "impact": 3,
+   "line": "Expert Diane Swonk says the US Federal Reserve faces a very tough job amid ongoing economic shocks.",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BbnZVUVNBU0ptMjd4VWMyLWluWTM3eE1CNlYyd1Fka3ozX1VGalY2SDZaV1JWWkU5QzM4a3pEUDl4Tk42eHdCaFBmam5tQ184dWlSTXJnR3BIcHFtVHZKM2QtZ3RyYWhHRjRVUTBseWZTcHZPTDNIakNnM3A?oc=5",
+   "norm": "federal reserve job is no win as shocks continue diane swonk says",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Federal Reserve job is no-win as shocks continue, Diane Swonk says - Traders Union",
+   "topic": "US Federal Reserve",
+   "ts": "2027-01-01T00:10:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 8
+   "fails": 9
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 17
+   "fails": 18
   }
  },
  "initialized": true,
@@ -11792,14 +11801,6 @@
   }
  ],
  "seen": [
-  "ef436c4b5c74ad73",
-  "ea98babb867b69d3",
-  "3c3b7322dfdf82bc",
-  "3342ffef244a4a45",
-  "3c5fcd165112b21e",
-  "d750df54fe2a4411",
-  "0dd90a48690f669a",
-  "57ae0d71ca2855bb",
   "603cb42bc652a660",
   "8342fee2b2e564e5",
   "d2fe1dda4a41a7d9",
@@ -15791,6 +15792,14 @@
   "5aa1456e597d0303",
   "a18962d3b2967fc1",
   "ffed34f869b7a29c",
-  "7cadd34c3c900a49"
+  "7cadd34c3c900a49",
+  "7c16febcde9c7ecf",
+  "7cc51b9f98eeb171",
+  "424a2d1cdc987e83",
+  "5dfc3387712eb3f1",
+  "b0ad498a4cefb1da",
+  "a618096be244c1e7",
+  "fe00f531870a0037",
+  "4187005d191d1327"
  ]
 }
