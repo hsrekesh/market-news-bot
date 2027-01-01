@@ -29,92 +29,19 @@
    "ts": "2027-01-01T13:01:27.792260+00:00",
    "verdict": "positive",
    "why": "Markets care because easing rules can attract more foreign investment into Indian stocks and bonds."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YX2IyZEdXS09YUEkwT0QwUGtDdms2ZFhmb0Z2S1hfQkc2RjAxM3d5OHU2TldnQ3VRelM0ZmxmZHp0T3IySFJsLTdMcE95d2lvVWR0bEZjVTBpdmVJMmpsZFpIX1RUTlVGQmc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Crude oil prices ended the year at $90.33 per barrel after 22 ships were hit.",
+   "ts": "2027-01-01T13:31:10.756268+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive crude oil increases import bills for oil-importing countries like India, stoking inflation and putting pressure on the local currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1bfdc76887b29470",
-   "impact": 5,
-   "line": "The Reserve Bank of India has warned about risky gold loans given by non-bank finance companies as defaults increase.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWURubWc0ZkZ3emtBQnZMZVVJRk4yMFMyMmdGQzlXckg3U2tLa1BPRDZYeDlrNWg0STJlcTljZDd4TmhwbFR2TExRTW1pSXlaSnlKdHpBYTExOGJpUFhmWms2eTk1STBZUC1OaThhX0huSHhvN3VmUkxDLWRMYVNzNlhXd3FxYWhyaU5PSjJqUENaOU5lTzExSnBQcnFOVktpb0xsSDN3UTR5MXpJNmRXVTlXN2hOX09VeGxVTWZUS3ZBMU53N2JZV3V5NE9jbjZYVDFQYzV6cDQ0Sy1TNFBrMExqSHVMZjBCMnB3em1PZENXT3FRb3h5X9IB_gFBVV95cUxPLUwxV0lXbXRGOWpDQ1ZjZTRRWHVBWFItQ1d4cnd3SWtxVGtIVkRJRFA1WmlvUzQ3U1BwZ19GOGdITzFFeEJad0Z5LTRGRFI1SEFjUHdwNjNZVjR6ZVBYc2F2cFdZaDBfaVItQVFqeXgwNjVtbzh4VFNBSVp5dmhXcmtDYzIwdkFpc211UVdpMTE5YTJNUGd3NU43ajdyMUM4ZWltdXNhVXZsQ2syS251aTJHelk2dkY0VExSYzRleTY4eUF0LUxoTzV1VlNzTG5jQ0VieDZ2ZWxfb3FVaXJJcW5uWW40OTVvT1JDRjZFbWhzQW5XeFk5UVZ5bHVvQQ?oc=5",
-   "norm": "rbi flags risky gold lending by nbfcs as defaults rise and gold prices correct",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Risk concerns in lending and rising defaults affect financial sector sentiment.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "RBI flags risky gold lending by NBFCs as defaults rise and gold prices correct - The Economic Times",
-   "topic": "Gold lending risks",
-   "ts": "2026-12-30T12:28:07+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "57d70150e20d2860",
-   "impact": 5,
-   "line": "Global oil prices dropped by over 2 percent due to rising crude stockpiles in the United States.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUZYaXBPOHJlSVR5Umg2SzdMb0kwRC1LOVJrcm9oaFp4NFk1VDh4N1hYSzZJYTFCanZ3eEFxdWkzeEJoNTc5eWtHRHBYWjJCcWFPSDMtdzRzZHB3WU0xRkRILVVQdGwzOUhSZW54dm9DbWhuV1dYUnNnYzR0TTdIYUxrZWtBa1hPSlozUGJCRUVSaFhUOTJhQmNWVkVlb3BWeDlBY3RQMEYxYVhxekhxdFRmaUZkcm9jTjVmSG1WMElmSTEyY3A4?oc=5",
-   "norm": "oil prices fall more than 2 as surging u s crude inventories outweigh middle eastern supply risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for oil producing companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "title": "Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks - EnergyNow.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T11:27:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "098d9a15d5c8f951",
-   "impact": 5,
-   "line": "Global crude oil prices for Brent and WTI fell by about 2% each today.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2hVYmhiUlg1TU02N2hURTFZVmloejNLcnVzZTJqdmFRX0R1WDZtakl2a1ZqNDRRZV9FejNaazlmNGNBSnN3V3NsQVUtZFdmM1ZCal9FM2thZ2czclhneF9tS20zS0V0Q0o5eGFaVEhmdk13ZXItRkZkR0VfYnhrWVd4TWNxczhRWDI5cThQb2wwWTQ?oc=5",
-   "norm": "chart of the day brent and wti lose around 2 today",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce the revenue of upstream oil exploration companies.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "up",
-     "reason": "Lower fuel costs and better economic conditions can support vehicle demand.",
-     "sector": "Auto"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "XTB.com"
-   ],
-   "title": "Chart of the day: Brent and WTI lose around 2% today - XTB.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-30T11:36:19+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10475,7 +10402,8 @@
    ],
    "sentiment": -4,
    "sources": [
-    "EnergyNow.com"
+    "EnergyNow.com",
+    "EnergyNow"
    ],
    "title": "Oil Enters 2027 After Massive Year-End Rally – WTI Gains 41% and Brent 48% in 2026 - EnergyNow.com",
    "topic": "Crude oil supply",
@@ -10522,17 +10450,95 @@
    "ts": "2027-01-01T13:10:10+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "2f03c0a8f02a7d82",
+   "impact": 6,
+   "line": "Crude oil prices ended the year at $90.33 per barrel after 22 ships were hit.",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YX2IyZEdXS09YUEkwT0QwUGtDdms2ZFhmb0Z2S1hfQkc2RjAxM3d5OHU2TldnQ3VRelM0ZmxmZHp0T3IySFJsLTdMcE95d2lvVWR0bEZjVTBpdmVJMmpsZFpIX1RUTlVGQmc?oc=5",
+   "norm": "oil price situation week 53 2026 22 ships hit brent ends the year at 90 33 dollars",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Oil price situation, week 53/2026: 22 ships hit, Brent ends the year at 90.33 dollars - globaloilshock.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T11:27:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3da0172f79fa4d7d",
+   "impact": 3,
+   "line": "The RBI Governor discussed India's plans to tackle cyber threats and digital fraud.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSEFPVVotWVp5NzZRU0xuNXFHYzR4a3lrS0dUUTZtSTE3a21URHY5S1pyQVVHaUhOUUx5Y1V5dVRYX29IZTI5N2ZGUzZuNDN5N2FOZHBkVU9SaUxsNFAxb2U1bDgwSDgtcUxlU21PWHhteldldUlwaVNsVVhWLWIyVlpMNHFjRXVGYU9uMDBKNHkxT25nRk9ENzN2ZnJiWVJMNGIzUmM0SVIyRl9KV2VONFJZOUNYRE9jcGdqT1BKRS1XUGlDYWh2eFZOT1dkbUFpU1JyYzFBdHdkYm1lV1hlWVBxUzPSAeoBQVVfeXFMTUN6dHhFR3UxdnNRN3pKRjBWbkltVDItODI5M2lOeWlDZEpob1lYVW8xVEZLX3piZHNFdWVfMDBMeW15MmVnVUVUX3hzZGVaNkU2SmFMZFd6MWliSjZReXlpYWxxSGJHQlNjUGY5LXJLbTRxandWZF94V0dtMlQ3MktWbW5zTnFWTmVpVmdWckhpM3BnZVB6Uk4tTUNlOXJjUWNFWU1iN3JHYVpVaVVjeDJnZ29NNWMtZmVWeGZ4Qi1NX2M2UlFDYno4TXRUc2JZak5SSjh3WWhRTl9TSWU2RnRJaGhEb1RjR1h3?oc=5",
+   "norm": "how does india plan to tackle cyber threats and digital fraud rbi governor says we have put in",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Stronger cybersecurity measures help protect banks from financial and operational losses due to fraud.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "How does India plan to tackle cyber threats and digital fraud? RBI Governor says, 'We have put in...' - Livemint",
+   "topic": "Digital Fraud Prevention",
+   "ts": "2027-01-01T13:11:40+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "57034adbaab159f6",
+   "impact": 3,
+   "line": "The news discusses key risks, crude oil, and inflation trends for the 2027 stock market outlook.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdTVHMkVPbTVpR2NFTjZKZXoxYW96aWlLTWF5NlpSN3llUFJxcWJoMzBFbzJBenpURXotR2ppTmlFNnpsSEdwbk1JcnprV3dJckk3V2ttel8xcjhMYnNwdGtlTk9VVGI2OWczOHI0YlcwZmpnVXF0OG1XOUJzbWxUVjZMcjBpdkc4bXlBd1d0TVRiYWl6eUtsODRvM3RSdXhMZzdvZkxzRGduU2NxTEVNT1ZlbG5fVi1pMzJzbEZTTkgzUjc4bElBMUUtX1N0OEVRTWlxR0tTY1M0NWxuOGMwS0hmWE9ZY05BZ0dpX3hUamFnWXktWFHSAfsBQVVfeXFMTVpXRWZVWTRjdkFNbnJibk1xWUxxNVFJZFc4QkJJMTk4aHhRYnZnRFJJRG5NNlZmNWtNS3dsckF5RW43TjEwN2VvT25rdXo1V24wZGhBdkFUQjc5MHZhTGhSQlMyaXVYeVZxc0tSNTRKUGx2Xy1OeVB1MXhJX2FRVnFRcXJVd1FTSTJiME9BTGNQYnI0aGZMZDJtbGlPLTlkanl4NVVSTEFZdHQ1Z1BfZnlXRFRQdzJ5ZlNQWGE1QUVOejBOUGtTc3dUWGN0VGp1VnRqSTNBYWcyakszZ3UycWl2amJlZ0NwcVF0RXNJa2ZiNXBWYVNNOUdEVE0?oc=5",
+   "norm": "stock markets outlook 2027 key risks crude oil and inflation trends investors need to watch",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil trends directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "Stock Markets Outlook 2027: Key Risks, Crude Oil And Inflation Trends Investors Need To Watch - Business Today",
+   "topic": "Stock Markets Outlook",
+   "ts": "2027-01-01T12:30:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 10
+   "fails": 11
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 10
+   "fails": 11
   }
  },
  "initialized": true,
@@ -11590,31 +11596,6 @@
   }
  ],
  "seen": [
-  "eee79e5de7072332",
-  "e7a1ed2c7afda1d5",
-  "91f6f5b9a57a2ffe",
-  "4d357cffbb9be3d0",
-  "5bf43bbd73316fde",
-  "151edbd5ff37d0cd",
-  "58d260d2f8ded624",
-  "c5096fe0431dcada",
-  "f9bd3a564f1cf9f2",
-  "daa49416d87f4bdb",
-  "e4325875ca999370",
-  "6cb4a1ca15e875cd",
-  "376729b8451eccc8",
-  "52cf83a1d27677c7",
-  "714168be053b85c2",
-  "2e5e09164cfa436f",
-  "9dc0be246dc8585e",
-  "f129ca74c2e6bb25",
-  "d9c0803142687cf1",
-  "8501a2400de814c3",
-  "ba326fc6a878577c",
-  "fbbd8aaad61ca87a",
-  "e4e3c41be1e185f3",
-  "b320e6b1ce602daa",
-  "e692cf91809a34ff",
   "8b555d539f7fe2da",
   "db0c6b3265a9febf",
   "e05bc7cd9130d9ba",
@@ -15589,6 +15570,31 @@
   "c26812f6d8423708",
   "4cbf8e7bb02922ba",
   "d4e365cd7030cc83",
-  "5a959670c52f3c25"
+  "5a959670c52f3c25",
+  "2e0daec2eac56e56",
+  "c1720e513f316b7a",
+  "786f9afda343825f",
+  "e79c41b707d51908",
+  "d9ef4348e85c947a",
+  "04500f7910c59f9c",
+  "13b80365c858392c",
+  "cd8bdfb6238d22bf",
+  "72ddb6d7e49c06c7",
+  "db04839e7b38da6a",
+  "aeb51a9049c60ac4",
+  "aeefc971a6e0605d",
+  "99555f253dde7400",
+  "3c11a389eb8a290e",
+  "960e17df3edba5f0",
+  "bcd872668d90e88e",
+  "bee55017e9853edb",
+  "2b9ae79fc985c83e",
+  "03cf2c52a9bd6f23",
+  "fa20d472a454ca0a",
+  "2f03c0a8f02a7d82",
+  "3da0172f79fa4d7d",
+  "57034adbaab159f6",
+  "2e84c25101cd080d",
+  "ebb3f3b933bb1ede"
  ]
 }
