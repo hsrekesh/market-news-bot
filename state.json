@@ -29,88 +29,39 @@
    "ts": "2027-01-01T10:31:09.745165+00:00",
    "verdict": "negative",
    "why": "Markets watch oil prices closely because they influence fuel costs, inflation, and corporate expenses."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFZzZDZkcXNubUlhYkRQbkxCOHFWMEhUY1Z5a0paSGFPTFBXMWM1SWFVTXVVUTB1cHVNLWZhRFpQdF9wRlNwTEFCa2JOWDdJMUd3Uk5mMk9YZ1dxRVBuSlI3d25icGRORDRHcjNSQ3BpaW9tX3NoZHJ5QTVZcG1SZkpmMDI5b1d2aEhqWmdqNmdtUkJsaFlr?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Newsband)",
+   "title": "Indian stock market indices Sensex and Nifty recovered their early losses.",
+   "ts": "2027-01-01T11:01:27.207332+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in major stock indices show the daily mood of investors. Oil price changes also affect companies and the broader economy."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVy1KYlkySm5kV0dvOEtPcVlYR1JuOUtYdG5uc1lkSlc0UmduU29YQ3pEcHhUSGxHMkRfYmtvOTk1SW5ReDFUR0dua2JOR19rYW9DdURBOVFBWWF4NWc2VjhFNF9QcGxoMlVNdlAtUmJLTmdQMEhRYnJhZHRocDVoeXh6dXZXeGNTUTY5dUd3c2VzaGRxc05OOTd5THRadmJYVnpnX2kzQzXSAa4BQVVfeXFMTXplRk9iM0NtTGNNVFY3bGF4ZXBLSmZTNmpHS0FmeV9heGdRQklCeEdOWFZ6X09NOTF4RUtZQ3Bnd0dhUFA2bnlNU3pzc0syQnV2YWd2MEtBOVFWRC1tV05FVXZKbW80cC1wb0RRRGJwM2RVcWduVUtFSGpDQjJtdVdSLV9wR1ZYSEw1WjNhNmJ3ZzRLRHhYVERxdU5ERWI1OERGZFROVTdJMEJDejhB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Rediff MoneyWiz)",
+   "title": "Indian stock markets opened the year 2027 with a negative trend because crude oil prices surged.",
+   "ts": "2027-01-01T11:01:27.207332+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its oil, so expensive crude increases costs for companies and puts pressure on the economy."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2NaaWZjQ3lndWozdnRpNDBjbHJnYTlLMW1wdjBGQWh6WWJKcmRnSmZGa0dfTWpmb2lPTHpCTERJNEtUUEpaZkN3YkxfNEhHcWRFczhRdnVxX3FVYllKSHlpRWd1bFJyNnFVN0VsREgzNDNmRjhKRUgyUURUY19NMVZ6YlhRQ0tvOWNWMVN6UFBfZGxXTi1ic3ZHcnlMRUgyRlRjcDNQRkFRWUlGOU1uenVNMTJOcEs3bTAzbHdEZGI4UXRB?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (KNN India)",
+   "title": "Fuel prices in India remain high even though global crude oil costs dropped significantly.",
+   "ts": "2027-01-01T11:01:27.207332+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because high fuel costs keep inflation sticky, leaving less room for the central bank to lower interest rates and boost economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "96f80f8b19aa4ac7",
-   "impact": 3,
-   "line": "Global oil prices fell because of an increase in American crude oil reserves.",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeXRtSDRKajZic2s4aEpNTTg0bkx3NWxydTlMUEhKTThfVkFfVm5pYlZJdHJOaDRZMUx2a05IR3NKVkNuS1ZBT2tNNTh4czFHWS1hZXhkM25ITG5uNk90b1J2bTFheFJXaUFBYmI3c0dSR0d4S1UtUGU0ZW00Znc?oc=5",
-   "norm": "brent declines as us crude stocks rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices reduce the realization value for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "www.engine.online"
-   ],
-   "title": "Brent declines as US crude stocks rise - www.engine.online",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T10:17:37+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "58b3f5f9e8b451ad",
-   "impact": 5,
-   "line": "Global crude oil prices dropped to $88.15 a barrel because the United States has more stored fuel than expected.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhQWkFyZXVXMzk0Zmw2SUhPcmJHUkZscldwWDJhVU5XX0xVRFl3TFZrcHVMU1FHcC1ER1NYLWFMSVNIVEJpY0IxczFPNjVuWi1vQkdlUVpFc2lVUGx4ZVpuM2dqZXVWdWdnYkwxVG13ZFRTRXlSZE1oT0J3UjNuanAwZElwUGwxQ0xPRlljZkllQ2c?oc=5",
-   "norm": "brent falls to 88 15 as us stockpiles overshadow geopolitical risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Energynews.pro"
-   ],
-   "title": "Brent Falls to $88.15 as US Stockpiles Overshadow Geopolitical Risks - Energynews.pro",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T10:39:42+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "03db3db5715ed8ce",
-   "impact": 5,
-   "line": "Indian stock markets closed lower as the falling rupee worried investors.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXJEekFuSlpNYzBoQklWazJIV2diaXl2NjFPUkZleG84bHJRM2g5bF9sQ01BOTlCakV6R3NVTkN5U0NUTzJmV09LLUUyZG5kS083anRURno2T0RIZFZVVkllMVllb3M0WUhmVzBwbkR1SDBIZy1QdkVLLWNjV0dwMmljcWpYdHEwUXRscTBLeWRDMFBid1FCalVuU1ktbTU3UWpSd29NMlFLb0szdmhydjhxd05GMUZFMjRzUno3RFc5bGI3MUJmV1pDbDNyRzdkZ2R4SmVieTJ5V2RSZEV3R0lFN3hEaTRKZG1tTWtYcGc3OURPdGRqMFN30gH6AUFVX3lxTE8tckR6QW5KWk1jMGhCSVZrMkhXZ2JpeXY2MU9SRmV4bzhsclEzaDlsX2xDTUE5OUJqRXpHc1VOQ3lTQ1RPMmZXT0stRTJkbmRLTzdqdFRGejZPREhkVlVWSWUxWWVvczRZSGZXMHBuRHVIMEhnLVB2RUstY2NXR3AyaWNxalh0cTBRdGxxMEt5ZEMwUGJ3UUJqVW5TWS1tNTdRalJ3b00yUUtvSzN2aHJ2OHF3TkYxRkUyNHNSejdEVzlsYjcxQmZXWkNsM3JHN2RnZHhKZWJ5MnlXZFJkRXdHSUU3eERpNEpkbW1Na1hwZzc5RE90ZGowU3c?oc=5",
-   "norm": "sensex falls 623 points nifty slips 0 78 by closing as rupee weakness weighs on investor sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Broader market fall and currency weakness impact overall sentiment.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "The Tribune",
-    "Magzter"
-   ],
-   "title": "Sensex falls 623 points, Nifty slips 0.78% by closing as rupee weakness weighs on investor sentiment - The Tribune",
-   "topic": "Stock Market Fall",
-   "ts": "2026-12-30T10:32:35+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "inflation_growth",
@@ -4579,7 +4530,8 @@
    "sources": [
     "Gujarat Samachar",
     "Pragativadi",
-    "ET Manufacturing"
+    "ET Manufacturing",
+    "Manufacturing Today India"
    ],
    "title": "Trump Imposes 15% Tariff on Refined Copper Imports, Trigger… - Gujarat Samachar",
    "topic": "US copper tariffs",
@@ -10532,17 +10484,96 @@
    "ts": "2027-01-01T10:21:24+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "8859b17ee6ab8d0a",
+   "impact": 5,
+   "line": "Indian stock market indices Sensex and Nifty recovered their early losses.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFZzZDZkcXNubUlhYkRQbkxCOHFWMEhUY1Z5a0paSGFPTFBXMWM1SWFVTXVVUTB1cHVNLWZhRFpQdF9wRlNwTEFCa2JOWDdJMUd3Uk5mMk9YZ1dxRVBuSlI3d25icGRORDRHcjNSQ3BpaW9tX3NoZHJ5QTVZcG1SZkpmMDI5b1d2aEhqWmdqNmdtUkJsaFlr?oc=5",
+   "norm": "sensex nifty recover early losses as oil prices surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices surged.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Newsband"
+   ],
+   "title": "Sensex, Nifty recover early losses as oil prices surge - Newsband",
+   "topic": "Stock market recovery",
+   "ts": "2027-01-01T10:46:51+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "8fff319244b41e82",
+   "impact": 7,
+   "line": "Indian stock markets opened the year 2027 with a negative trend because crude oil prices surged.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVy1KYlkySm5kV0dvOEtPcVlYR1JuOUtYdG5uc1lkSlc0UmduU29YQ3pEcHhUSGxHMkRfYmtvOTk1SW5ReDFUR0dua2JOR19rYW9DdURBOVFBWWF4NWc2VjhFNF9QcGxoMlVNdlAtUmJLTmdQMEhRYnJhZHRocDVoeXh6dXZXeGNTUTY5dUd3c2VzaGRxc05OOTd5THRadmJYVnpnX2kzQzXSAa4BQVVfeXFMTXplRk9iM0NtTGNNVFY3bGF4ZXBLSmZTNmpHS0FmeV9heGdRQklCeEdOWFZ6X09NOTF4RUtZQ3Bnd0dhUFA2bnlNU3pzc0syQnV2YWd2MEtBOVFWRC1tV05FVXZKbW80cC1wb0RRRGJwM2RVcWduVUtFSGpDQjJtdVdSLV9wR1ZYSEw1WjNhNmJ3ZzRLRHhYVERxdU5ERWI1OERGZFROVTdJMEJDejhB?oc=5",
+   "norm": "indian stocks start 2027 bearish amid oil price surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Rediff MoneyWiz"
+   ],
+   "title": "Indian Stocks Start 2027 Bearish Amid Oil Price Surge - Rediff MoneyWiz",
+   "topic": "Crude oil surge",
+   "ts": "2027-01-01T10:57:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "896ef7db4cca912d",
+   "impact": 5,
+   "line": "Fuel prices in India remain high even though global crude oil costs dropped significantly.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2NaaWZjQ3lndWozdnRpNDBjbHJnYTlLMW1wdjBGQWh6WWJKcmRnSmZGa0dfTWpmb2lPTHpCTERJNEtUUEpaZkN3YkxfNEhHcWRFczhRdnVxX3FVYllKSHlpRWd1bFJyNnFVN0VsREgzNDNmRjhKRUgyUURUY19NMVZ6YlhRQ0tvOWNWMVN6UFBfZGxXTi1ic3ZHcnlMRUgyRlRjcDNQRkFRWUlGOU1uenVNMTJOcEs3bTAzbHdEZGI4UXRB?oc=5",
+   "norm": "india s fuel costs remain high despite 35 fall in brent crude from october peak",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Global crude prices fell sharply, but domestic fuel prices remain elevated.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "High fuel costs can weigh on vehicle demand and operating expenses.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "KNN India"
+   ],
+   "title": "India's Fuel Costs Remain High Despite 35% Fall In Brent Crude From October Peak - KNN India",
+   "topic": "Fuel cost disconnect",
+   "ts": "2027-01-01T09:06:55+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
-  "RBI Notifications": {
-   "error": "HTTP 404",
-   "fails": 50
-  },
-  "RBI Press Releases": {
-   "error": "HTTP 404",
-   "fails": 59
+  "News: US Fed and global": {
+   "error": "HTTP 429",
+   "fails": 1
   }
  },
  "initialized": true,
@@ -11600,32 +11631,6 @@
   }
  ],
  "seen": [
-  "ddd9d1441c2251c5",
-  "747f1007142e2db9",
-  "344525f0767b911a",
-  "2409cb84814e6821",
-  "f6f883c863a64c3e",
-  "522ec3a5a50a26ae",
-  "6edf54e164e3c288",
-  "99f10e18ced39d9f",
-  "ee465c6addb55974",
-  "5b9207512af1043b",
-  "c8352ec4a9dcfeff",
-  "0042472b07ec849e",
-  "f1dec0d3ca7d6043",
-  "970b1b15fb71a3a7",
-  "26dd411d0a76feee",
-  "76de175a34dbd93d",
-  "6abe77e415423480",
-  "7ee59ad1f2968e37",
-  "1f15342ef7e67c85",
-  "42ab85a80ce4ad21",
-  "48a9e340e42a2c55",
-  "86071cc1c845a794",
-  "edcc3179338036b8",
-  "394a22ec7f8124b4",
-  "29e62151150070d5",
-  "bfd515ada4c369e4",
   "4658191a06f97c41",
   "b99fcbd0e46c2ab9",
   "e49fa42a1a93e16e",
@@ -15599,6 +15604,32 @@
   "6f85b7b189d0c4e7",
   "cfb014bc57005da9",
   "fc675bc6f10dd797",
-  "4baa9497297f9689"
+  "4baa9497297f9689",
+  "5c447f2ec046b6e7",
+  "bfce4618237237ee",
+  "4756a50843edc8ef",
+  "c9f27566c5ae061f",
+  "ce27189a71f9be5e",
+  "eee14db28f15eb0c",
+  "7bafdd247872f745",
+  "8986999efa2cef78",
+  "9e6e207553a83751",
+  "49d6fb5ff159c427",
+  "f9bef3db9f73b09d",
+  "9e5400ef991b42ed",
+  "27658c0b9b0525ff",
+  "7a784a1cd27ebb42",
+  "2fce7b35965e60ea",
+  "0f2a57c417b64734",
+  "6156891093110a36",
+  "a795df511dd359ba",
+  "ccc9df69c3ee4a14",
+  "c38075d430c05696",
+  "ef4bded2543cb440",
+  "a6e04acc3d9ba03f",
+  "8859b17ee6ab8d0a",
+  "8fff319244b41e82",
+  "896ef7db4cca912d",
+  "b2a5ab77074c27a4"
  ]
 }
