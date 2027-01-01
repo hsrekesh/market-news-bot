@@ -239,40 +239,19 @@
    "ts": "2027-01-01T05:16:04.387028+00:00",
    "verdict": "negative",
    "why": "Markets care because India imports most of its oil, and higher crude prices increase costs for the country and businesses."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0ZjZUJ1X3VycUxJcWY1UWZJQ292YmxtM05ZRWFxdGhZM1JXVW0zWXdFNWswVm44SHBNUTJCS3BqaHZRV0ZWcFhwRTNaQm85SzlBTHVzRXpSVzdjOTZKdHgycGNkazM3WE9PZ2FSN0s4Y3UwSEhfYWpUbHBybUEyQ25YZnAyZWFjazVSVmxaQnJpdGdwVlVFNDA5d3N5YUNwTUFxZDRCWjVoTWFjdGhObWpqazFsMFBWenk5RE9PdkZHVC1LMWU4UmpTem5pUi1NNERj0gHYAUFVX3lxTE93ZExzMVZXdkRwdWpPUFVZd1JPMGNFZk55OUdwWEN6aE5nN2ZpcHBlUU1sUjg5ZUZ4cHVyb1JTSzBXbkl1V0ZValhnVVVteG1wOEU1d0F5eHdwMWFWY2hjNWxJNC1valdyWXFRb1JFRGd1bzVwcUYtWmlUOHNPSVNYYURGREYzbzh6bTU1SDlYSW9DbmVjTXlKSTB5YXVqem5UQ1FPWjNGYUNpR3p1SlNxN0dfS1FnSHQxZFlrbnYyd0d3T3M0NF9md1VtUHUtREdZMFFrWmwweA?oc=5",
+   "sec": "Energy, Banks",
+   "src": "UNCONFIRMED - single source (Deccan Chronicle)",
+   "title": "Indian stock markets opened the new year lower as rising crude oil prices crossed ninety dollars due to US-Iran tensions.",
+   "ts": "2027-01-01T05:31:09.815325+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports most of its crude oil, making higher prices a threat to the country's economic stability."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "dfc5ded13920c8b1",
-   "impact": 4,
-   "line": "A review of the 2026 commodity market shows crude oil, coal, and zinc prices rising while gold and silver fell.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMERyRmNncVNlSzBRQXlpai1jQlNjT0ozMV96VmF2WmxwYTBhcmU3RTFOV2tNZllnU0tCT2tXempadjNpYlJ6NHhTTmdfX2VHQnZOTElqMTZYdWVLcG9FUTFfR1QwQkVjOTVVZFMtZzFEckRncDJ2RmxBNU1lYk5rbVo5czZRSFJtcklXQ3NvNzRCelNici1SX1ZXRzdmTkxZeEl2UE1nQnJzY0Y5dVU2Q1A2MDlndHZ3YlE0RFNyQk84Zkt5OWZ2Smtn0gHPAUFVX3lxTFBoMXdOcEVWR0s3VG91MTdQOU1aN0JOWVF4NWtNX3FMa0o2NlNkLXFrVFlmOEtIaXdMc0JpZ0h5dy03SVhKbVIzUHQtVnFFVnNuTGhWX3NLek5Kb3U5Wm1oRXVvdWdNMXo2TUZEOXl2Um1oRlhteFJwWWdPV1prRHY4Y3ZaRm8yMV9raXFvVDVvSmhFc2xKM2pmcEpDN2cyd3Y0MGVrMnhMREVYSGpud2ViM3RtMzA5MThaQ0hDUW1OSVByOEVteUlUT09Rbm1zNA?oc=5",
-   "norm": "commodity market review 2026 crude oil coal and zinc gain as gold silver prices fall",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Crude oil and coal prices gained during the year.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Zinc gained while gold and silver fell.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Commodity market review 2026: Crude oil, coal and zinc gain as gold, silver prices fall - CNBC TV18",
-   "topic": "Commodity market review",
-   "ts": "2026-12-30T06:13:03+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -4792,7 +4771,8 @@
    ],
    "sentiment": -2,
    "sources": [
-    "The New Indian Express"
+    "The New Indian Express",
+    "Deccan Chronicle"
    ],
    "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge - The New Indian Express",
    "topic": "Rupee value drop",
@@ -10704,17 +10684,48 @@
    "ts": "2027-01-01T04:42:46+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "cdb3dd02dd4d9f75",
+   "impact": 7,
+   "line": "Indian stock markets opened the new year lower as rising crude oil prices crossed ninety dollars due to US-Iran tensions.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0ZjZUJ1X3VycUxJcWY1UWZJQ292YmxtM05ZRWFxdGhZM1JXVW0zWXdFNWswVm44SHBNUTJCS3BqaHZRV0ZWcFhwRTNaQm85SzlBTHVzRXpSVzdjOTZKdHgycGNkazM3WE9PZ2FSN0s4Y3UwSEhfYWpUbHBybUEyQ25YZnAyZWFjazVSVmxaQnJpdGdwVlVFNDA5d3N5YUNwTUFxZDRCWjVoTWFjdGhObWpqazFsMFBWenk5RE9PdkZHVC1LMWU4UmpTem5pUi1NNERj0gHYAUFVX3lxTE93ZExzMVZXdkRwdWpPUFVZd1JPMGNFZk55OUdwWEN6aE5nN2ZpcHBlUU1sUjg5ZUZ4cHVyb1JTSzBXbkl1V0ZValhnVVVteG1wOEU1d0F5eHdwMWFWY2hjNWxJNC1valdyWXFRb1JFRGd1bzVwcUYtWmlUOHNPSVNYYURGREYzbzh6bTU1SDlYSW9DbmVjTXlKSTB5YXVqem5UQ1FPWjNGYUNpR3p1SlNxN0dfS1FnSHQxZFlrbnYyd0d3T3M0NF9md1VtUHUtREdZMFFrWmwweA?oc=5",
+   "norm": "sensex nifty open 2027 in red as crude oil surges above 90 on us iran tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Crude oil price surge and supply worries impact the sector.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Banking stocks declined as overall markets opened in the red.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Deccan Chronicle"
+   ],
+   "title": "Sensex, Nifty Open 2027 in Red as Crude Oil Surges Above $90 on US-Iran Tensions - Deccan Chronicle",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T05:23:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 28
+   "fails": 29
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 37
+   "fails": 38
   }
  },
  "initialized": true,
@@ -11772,15 +11783,6 @@
   }
  ],
  "seen": [
-  "6f29538de70a5b1b",
-  "35e39283a04b6c3b",
-  "e5cb455665c559ed",
-  "836b40ae32f2996f",
-  "1083e8e8f52ff719",
-  "db5d6cccfab7edac",
-  "2dc8cdc3b38a123f",
-  "85c80ce3baf98b5a",
-  "9846d4a995e53f1e",
   "ed5008a9d151c123",
   "43b0d546e2b6c8e6",
   "6de7162196337714",
@@ -15771,6 +15773,15 @@
   "df23a28b66e21828",
   "bcd14fe9103cfb70",
   "7fdb4e9a4389970f",
-  "a2819dea6f0de7df"
+  "a2819dea6f0de7df",
+  "a4f8275ec77a5fd6",
+  "cc657bc23312877b",
+  "a6e752ad9a00b853",
+  "a449fb1b4a74c5ba",
+  "6a9e26a48249943c",
+  "2db6828f2fc66995",
+  "6d9f81594e092853",
+  "cdb3dd02dd4d9f75",
+  "34888deea58a074c"
  ]
 }
