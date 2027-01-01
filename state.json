@@ -1,58 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "93898de0f08a1090",
    "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty fell for consecutive sessions as people waited for the RBI policy decision.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQzJobUk5ci1PcGRzeGxiUHk3NnlQT3hpTHZBQ3d4ZFVfRjZOOTVfQzk2OUNZNld0ZWlsallDMl9uMTdNMldoYnJYMmRvWjJUOUdpbjhjZ0hIeDR2LWtka2JZQUN1VzdTdXZwZFZrakV3TXd4RXZucmcybExmSTc0QXBMMUpRd1l6Mk1Bb2RfR0dYZnE4Rmc?oc=5",
-   "norm": "sensex nifty extend losing streak ahead of rbi policy decision",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Market caution ahead of the central bank policy decision typically weighs on bank stocks.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "INDIA New England News"
-   ],
-   "title": "Sensex, Nifty Extend Losing Streak Ahead of RBI Policy Decision - INDIA New England News",
-   "topic": "RBI interest rate",
-   "ts": "2026-12-30T09:55:33+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "255a8ba2b4676915",
-   "impact": 3,
-   "line": "Bad weather pushed up vegetable oil prices, but falling crude oil prices kept those increases in check.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUkhPd2pFaHdpU29NNHFqX2s3UllrZHIzQVZ2aHp5WHBqU1g5b0ZnanI1cmNZTVRrSnJIRjFZWmlQbmdnLTEzelhIVUJDZGdfLWoxXzJYMHRLZG1rS3J4UWJ6UFpXdl9FNHA2NW5vTXlDQU92N1EtdlVWakstZlIxWEdHVDAzcExGOTFZemxGSTRQU1I2RXN6VFhoZV9ONVVIZ3A0eUQyMl9SYndYZENYWDU0aw?oc=5",
-   "norm": "weather risks support vegetable oil prices but cheaper crude oil limits gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Vegetable oil is a key raw material for packaged foods and soaps.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "УкрАгроКонсалт"
-   ],
-   "title": "Weather risks support vegetable oil prices, but cheaper crude oil limits gains - УкрАгроКонсалт",
-   "topic": "vegetable oil prices",
-   "ts": "2026-12-30T12:05:10+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVBRYlZZcmdWU2d5YkZ3M2tYSkZxcHhJY3IxR0hIb3RXQXFySHNaejBrcVZTVXMtZjZJczVDYVVfODVxZ2xKSVpnTU9TMDBzV0tEOGNGcGhzd2dYbUQ2aTI5ZDVPRFdYMHBUdkFOR0pjTzkxaElyaUJqdWhrY0RHc3NSSHQtM3R0RWU3NVJBcVJES2EzeDE1dXpFN2JYNlR4ZHVYLXJJdDNKYUJWbXpWVEN2TzlXdFdwYmpj0gHCAUFVX3lxTFBvd1p3aVUydHpTcU90eEhLMjlyZ1Y4MFUwWlBfWk05cmsxNkhJWlZ2QWM3YjFYSEFsTjNWUjQyOVJNYXJOWGRRZzRueGo5UVVlTXFkR2E3SG9zUVdDX01GOGowVHQyYTlJQmFjN2kzemdzeGxXdklYNnVRWWp1bENNZTMzMnpROGRHYWdCVlNEOUx1dlRkSmxCS1BvWXY0bm4zZmdhcGpBZnNfY0VQdV9QNmVBY1pVLUJVYk1PSVZfVy1B?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (The Financial Express)",
+   "title": "Experts have shared five major predictions for the stock market in the year 2027.",
+   "ts": "2027-01-01T12:45:50.788470+00:00",
+   "verdict": "positive",
+   "why": "Markets care about future forecasts because they help shape the mood and expectations of investors trading shares."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10499,17 +10458,69 @@
    "ts": "2027-01-01T10:16:57+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "9e6495ea40139ccb",
+   "impact": 4,
+   "line": "RBI Governor Sanjay Malhotra assured that strong cyber safeguards are active following recent bank service outages.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUG1vcUMyMlpVaGIwMV9maWY1NVQtNE13eGRmRG1pczhhSzEwbVdJM3ZMcmg4M0hxZEFoRkhXeHNQTFEtTUpHMldtOGFuQmRSMktZU3lnOUY5cG4wcWtaLUxBUTI1VlVwVW85RHFiVUU3aWdMLVNnem53SHpBQXpaejF2Z2EyZjUtN25RNTdnX0lKdDdtQ0VhbE9zWktJRFVKVkQ0OGcyNmlaMHBUVzBjZUxWTkFIeGVrYThtc0hia1lGQTNUelVIT0tabm40Zk5TaUJ2ekUwcWZ4N0Y3TTZyV09XNFFtUUpPQXBF0gHwAUFVX3lxTE44ZDNJc0lGUTJNQlBDbmU5WHBIeG9XSWVyWnNKVkllSWNTZFAxV1JJakV5ZHRFMGxrSUtwaHl6c09IV2hFMGN0SVYtOENaUHZZSXFTbUl0amhDdGEtaU5xelBLSGRwVTR1eW03OGgzb01lcXB0SDZKemZsTkx4QkM4QVZyaXFhdUZpdXd5NktqNmpMUjFMdzB3bXU0Q3FUYXRKZWM2LXQ2b0tIdEVBMlpKcW1rWnF4T2hqZXlIaHNkeEd5alRlcVVJcEZXZnJoVkpveVdzc295dkJPY0dHbjBZYXFrcU90RzNuaGtoT190TQ?oc=5",
+   "norm": "rbi governor sanjay malhotra says cyber safeguards in place as bank outages raise concerns",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Recent outages raise concerns, but official reassurance helps stabilize confidence.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "RBI Governor Sanjay Malhotra says cyber safeguards in place as bank outages raise concerns - The Economic Times",
+   "topic": "Bank Cyber Safeguards",
+   "ts": "2027-01-01T12:14:57+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "93bfeb80647baa97",
+   "impact": 5,
+   "line": "Experts have shared five major predictions for the stock market in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMVBRYlZZcmdWU2d5YkZ3M2tYSkZxcHhJY3IxR0hIb3RXQXFySHNaejBrcVZTVXMtZjZJczVDYVVfODVxZ2xKSVpnTU9TMDBzV0tEOGNGcGhzd2dYbUQ2aTI5ZDVPRFdYMHBUdkFOR0pjTzkxaElyaUJqdWhrY0RHc3NSSHQtM3R0RWU3NVJBcVJES2EzeDE1dXpFN2JYNlR4ZHVYLXJJdDNKYUJWbXpWVEN2TzlXdFdwYmpj0gHCAUFVX3lxTFBvd1p3aVUydHpTcU90eEhLMjlyZ1Y4MFUwWlBfWk05cmsxNkhJWlZ2QWM3YjFYSEFsTjNWUjQyOVJNYXJOWGRRZzRueGo5UVVlTXFkR2E3SG9zUVdDX01GOGowVHQyYTlJQmFjN2kzemdzeGxXdklYNnVRWWp1bENNZTMzMnpROGRHYWdCVlNEOUx1dlRkSmxCS1BvWXY0bm4zZmdhcGpBZnNfY0VQdV9QNmVBY1pVLUJVYk1PSVZfVy1B?oc=5",
+   "norm": "5 big 2027 market predictions nifty at new highs fii comeback and more",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Broader market optimism often lifts major banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "The Financial Express"
+   ],
+   "title": "5 big 2027 market predictions: Nifty at new highs, FII comeback and more - The Financial Express",
+   "topic": "market predictions 2027",
+   "ts": "2027-01-01T11:50:39+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 7
+   "fails": 8
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 7
+   "fails": 8
   }
  },
  "initialized": true,
@@ -10547,7 +10558,6 @@
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
   "9aba62657bac4ddf": 1,
-  "9e6495ea40139ccb": 2,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
   "ac649e20e7f13197": 2,
@@ -11568,17 +11578,6 @@
   }
  ],
  "seen": [
-  "3f989a1a2c30c102",
-  "4c7fcca777376227",
-  "fe4fb6b212fe860f",
-  "ac2626e5ae20dbcb",
-  "3e4424ce28f0d743",
-  "eff1c016442f2750",
-  "183123aab4450faf",
-  "13f378a7ece52590",
-  "b9d65314a293a4bf",
-  "35537b1b2e4fe0e7",
-  "c6649d0e35586488",
   "22008fead8cad2df",
   "d470e8431a365998",
   "da80de7108d20df2",
@@ -15567,6 +15566,17 @@
   "af50cbcab6b31d20",
   "5b4a101249ffcb14",
   "0cc22fe951b2a45b",
-  "bb9e59dabcd9cd2a"
+  "bb9e59dabcd9cd2a",
+  "19c0da4f18511189",
+  "c2c29edcf486a44d",
+  "f021ab06b7d0cc23",
+  "b229c8bed1dfd62f",
+  "944fd4d7d576ac49",
+  "7583f70c8c0c5bbd",
+  "75c8ea20e47db2b5",
+  "00f3377b32487c81",
+  "9e6495ea40139ccb",
+  "b51f1b5d607179e3",
+  "93bfeb80647baa97"
  ]
 }
