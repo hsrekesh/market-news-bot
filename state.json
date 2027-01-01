@@ -24,58 +24,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "84cb27ca5940cf8c",
-   "impact": 5,
-   "line": "Global oil prices fell after a large increase in US crude oil supplies.",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX09QdW13ZEotXzM1VTVSNlpOa3IzS0NvX1pMRzA5U182TVFMUlFKaTlyN0ljNlAtWXQtaXRBY2JjUVlRb2NBZ25pNEkxZ19VNDdrUlpXMEhhby1jYVNsVHlwOTBQMHU4UGt6TjEzbWQ2V1ItNUlrT1pYN2dmSlY4cjBGRGdLaHU2Ny13LVc2Zkl2N3Nz?oc=5",
-   "norm": "brent and wti fall after large us crude stock build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude prices reduce the valuation and revenue metrics for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Invezz"
-   ],
-   "title": "Brent and WTI fall after large US crude stock build - Invezz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T09:48:59+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "0402fa3f7d249e47",
-   "impact": 5,
-   "line": "Crude oil prices face selling pressure after a report showed a large increase in US oil supplies.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZyTk5pa0dnczU1VFJoc3dyNEFfeEtWT3B0R2ZmUlpEN1pyWWt6T29zaDZ6SUdYNjdLYUo0WVBpeDdmLXhqRzB5cUpxU04wMGZwS0wxaE5VNVo2V1lQaGd5OWJSSzBpeUd1UEtMeGI4Yk1HUWJqMTc2aFBfaG93OXhxYnJBT3lBb09Pb0VSWUxsQ2lPUFotSEhDLUxFbVNfRzRfR3pVdVRuZE53UGh4NlRVSS0yMjZDdXlFVGFmdldZVWpZ?oc=5",
-   "norm": "oil news crude oil sellers press after api reports 8 5 million barrel build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Rising crude oil stockpiles put downward pressure on oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "FXEmpire"
-   ],
-   "title": "Oil News: Crude Oil Sellers Press After API Reports 8.5 Million-Barrel Build - FXEmpire",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T09:57:12+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "fec06db457376cdd",
    "impact": 5,
@@ -10520,17 +10468,69 @@
    "ts": "2027-01-01T09:18:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9302758e162224bd",
+   "impact": 3,
+   "line": "The EACOP project has set January 22 for the first flow of Uganda crude oil.",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81RmVRM1hBQ1Y2eDNPOEFQLWhXbk5jQk5oeFV0NmZrSkRLYWU2V2RTdzNwcE9XUjd3ZGtZN0JkSjZMVnBwRXRiRUxZVDlNNTVoWGFwS3A2RjRlODZDb2RTbUthUHpXaU1oLWQ00gFzQVVfeXFMT3VJb1JnWWNKWHFGM25aZmdTM0xQOEZaakF4dzJ0dENkcmFNTDQ3VXc0Wk91ZzJfdnl1VDFIdzlDRW1DLXozUHoxT3lJSThOdmtGWUpER29DbExxUzNKQ3kwOXRkODJRQXNvUkRBTnI1MXJXVQ?oc=5",
+   "norm": "eacop sets january 22 for first flow of uganda crude oil pumps africa pan african pump water",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "New crude oil flows affect global energy supply dynamics.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Pumps Africa Magazine"
+   ],
+   "title": "EACOP Sets January 22 for First Flow of Uganda Crude Oil | Pumps Africa | Pan-African Pump, Water & - Pumps Africa Magazine",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T05:30:29+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "f7af85cfbf96c3ab",
+   "impact": 3,
+   "line": "Global crude oil prices are staying steady within a narrow range.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRFN4ZERqNXNxYk9IVEpJSHQ4ODhMSndnbTRFa1Rkc1ZyamZIRUtlTFV2NnNVN2paT1B3VUkyaTJyT0ExZHpYMkxkZ0ZGYUdrNTZGRkJZcW9XbGNaUWR1c3dtU0w0THJvU19lTEs4c0JGU21sZlR5UlhpUUhxa1NJV3JpVURYUEk3SE9aQ0FQRzU?oc=5",
+   "norm": "wti crude oil remains range bound amid consolidation near key levels",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices are consolidating without a clear directional trend.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "WTI crude oil remains range-bound amid consolidation near key levels - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T09:34:31+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 45
+   "fails": 46
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 54
+   "fails": 55
   }
  },
  "initialized": true,
@@ -10570,7 +10570,6 @@
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
-  "abc971bf3f38f5f9": 2,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
   "b9d8aa0f1bb4ada4": 1,
@@ -11589,20 +11588,6 @@
   }
  ],
  "seen": [
-  "18311042c17452a4",
-  "4840ea9512876827",
-  "777e91e0c5da0e79",
-  "edbe7b3c28ebfd60",
-  "8aa3edd3fc14410b",
-  "1f26ded2cbb7d8ea",
-  "4e6c8b629ef303cd",
-  "680abbc838d312c1",
-  "428944c6be796168",
-  "286b152d27fe800e",
-  "270033deccedbee6",
-  "2b5cdf15091bb568",
-  "586fcbb5d5805563",
-  "9e4574019fca91a3",
   "54351cee2f5976a8",
   "005466a7722a8e23",
   "568a0cda1571da6d",
@@ -15588,6 +15573,20 @@
   "10bd7fd92f19ad7b",
   "6931ee569c50bcbb",
   "831fc8655a7d3232",
-  "7ef60011d17b4d8c"
+  "7ef60011d17b4d8c",
+  "bb066fc9432c8ea3",
+  "9d692b679909b957",
+  "a6c2fc3d977ecfa5",
+  "9e8035cdf34b73fb",
+  "7372fa2c346dd266",
+  "05410a9b5755f362",
+  "d70850114dd47ead",
+  "ac813b29b491a70c",
+  "383265ecc3c844f2",
+  "3f24d8dfd40205a3",
+  "2c4680b393715707",
+  "abc971bf3f38f5f9",
+  "9302758e162224bd",
+  "f7af85cfbf96c3ab"
  ]
 }
