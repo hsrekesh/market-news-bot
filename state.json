@@ -39,58 +39,29 @@
    "ts": "2027-01-01T03:01:27.831426+00:00",
    "verdict": "negative",
    "why": "Financial markets care because higher global energy prices and falling international stock markets usually hurt investor confidence and push domestic share prices down."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQVQxQVhHU2o1clA5NTBCZkFwS3piZnZDcldfLVRBTGRDTVdJc3B3c1FDZzF2OVJFdkJkV0gxNmJQLUVwYXUydnZXTk9MamliRjFsaVUzcDl3REpSdnFyQnRhME1VemdOMS1HN0ptTmdOQzRZTTZ5NGYyVTJRQ0YxRFBRVVZfWFFGekRpNHhpM2VmTURTNzI4YUtBbHh6bDFEdnZLaTFZVkU4T2xiNWUyYnRWZXNiVUlTVG9wakp3MVE5QVdjSnZPV0JPXzlDWnJxdXlzb1JoYThFWElHMVBReERPSVBBS1RVY2VLMzF0ZmxCc0VVY1BoSnRfZFlXX09UNWw4MWd1TUpkNFZ3dmtwaHVR0gGXAkFVX3lxTFBLM0NuZ3NVYURWazRTNFFFOV9XZkJacEtZNGU0VndCUzB5VXNTUThqNzRkc3Z4Z014QUxXYXN5WmVqc3hGaVlNX0NVaWcwYTh4UUZKUXhOazZMcF94VkpiNlczc0tRQnJtbEd4RjJURTJMbTFGVmFYT2djVU5STVZVazVhZGhSVHpEOWVLQk50V21mVzRwakNOWXNwdzJ3OHJEU0FORGxDRVM0TDA3N3RaYjR2QTAzalpaVzlxZUpiMEZFT29NeldQRlRpSkZYQ0FFWThwNTZsQnBFR1I4cDlpRHYtdDBFVU5BMzhUYUVHY0ltd2dTckw2TzR5cHZYS3lYTHZmVjdhVGdDZW8tSzlPSTBhU3A4SQ?oc=5",
+   "sec": "Energy, Auto",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "Global oil prices jumped 7 percent to reach $90 per barrel as political tensions between the US and Iran escalated.",
+   "ts": "2027-01-01T03:15:51.222703+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase import bills for India, putting pressure on the rupee and raising inflation concerns."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHlwYkJCNkkxZVVpVklMc193N3hCc2gyclhPd1A4T24yLTJQRkNYNVJVZFVLdzBhMTlWeFMwdjZJVEtHTHo0WldkV1czQ2JHeTh3Zk13Mk9LeTJEV1dnNm9rbWEyX3pRZ3JlUENDMHo1bTFVaG1nQUNYTmYyR2xrbjU3N2M5YlY2Q1poQUotTVRrWUxYUGlpWEc3aGJzMHlKRjUxMTZ0UjZYY2dWV3BRckpwMlVSSzl6?oc=5",
+   "sec": "Banks, Realty",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "The head of India's central bank stated that the growth cost of raising interest rates has been low.",
+   "ts": "2027-01-01T03:15:51.222703+00:00",
+   "verdict": "mixed",
+   "why": "Markets closely watch central bank statements to understand the future path of interest rates. Lower perceived cost to growth could mean the central bank feels comfortable keeping rates higher for longer if needed."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "5e00950c7db1b968",
-   "impact": 5,
-   "line": "Indian stock market indices Sensex and Nifty opened higher due to foreign investments.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZVZMcDFzbVJ1bHo3R0hQVFEzcGl5aldIZlM3QUR5N2RqTjA5NlBuMWI4Q1BHYWxiTVVIWnNEV0RXd2hkNkpXaldMSDRuTjh6UFZCMzk2dmFnWVdCSTNVV0VOdUN1UExQOHdUUmMyUUh0R2FOcHY3Y0pFVTVYT1FJZkhuNlU1UFNyQWZxdXc0SU8ycTNyX2FPTGcwN2RMMk84eXZsSVZZOE9DQ2QtajFNemwyTW5CYzZpeW5fYUN4TGYyUWxWeGlJVTRqTm83WVE?oc=5",
-   "norm": "sensex nifty open higher amid continued fii inflows global rate concerns cap gains",
-   "official": false,
-   "sectors": [],
-   "sentiment": 2,
-   "sources": [
-    "ANI News",
-    "The Tribune",
-    "bfsi.economictimes.indiatimes.com",
-    "cfo.economictimes.indiatimes.com"
-   ],
-   "title": "Sensex, Nifty open higher amid continued FII inflows; global rate concerns cap gains - ANI News",
-   "topic": "Stock market opening",
-   "ts": "2026-12-30T03:55:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "16c287b3156e3000",
-   "impact": 6,
-   "line": "Indian stock markets opened higher as falling crude oil prices cheered investors.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNXpVU1ZiU0dKcHJ4dFhwajNJNWFMaDdPYWVkYkRXenVKelctZWlKZnlUQVpwN2U5YkdSRFhvaEJEQ2loWE4xSWxPcE5HNzZOUFB0OVdTaUFrWGxaMnhlV1hzZUd5dkdrVC1lV3c3RjJqRnc4S1hMQVpMR0ZaazBQTkNIZ0kzb3FNQmxuelVLR3UtdlFnb0w0akY4VVE1NjAwZUxLOU53ZXhWWFRqMWZzcVpuWlAzT19EZWxQY3ZyMTA4bDlGYXhNdzh3WlNaWG1lU3hrWnFDSkhRRlZzQXdONmUwc29tTG5qZUl2amR4Yw?oc=5",
-   "norm": "opening bell sensex rises 423 points nifty gains 119 points as falling crude oil prices lift market sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil prices lift overall market sentiment and energy-related expectations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dalal Street Investment Journal"
-   ],
-   "title": "Opening Bell: Sensex Rises 423 Points, Nifty Gains 119 Points as Falling Crude Oil Prices Lift Market Sentiment - Dalal Street Investment Journal",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-30T04:07:12+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10478,17 +10449,79 @@
    "ts": "2027-01-01T02:55:49+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9e3be42bcf761b37",
+   "impact": 8,
+   "line": "Global oil prices jumped 7 percent to reach $90 per barrel as political tensions between the US and Iran escalated.",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQVQxQVhHU2o1clA5NTBCZkFwS3piZnZDcldfLVRBTGRDTVdJc3B3c1FDZzF2OVJFdkJkV0gxNmJQLUVwYXUydnZXTk9MamliRjFsaVUzcDl3REpSdnFyQnRhME1VemdOMS1HN0ptTmdOQzRZTTZ5NGYyVTJRQ0YxRFBRVVZfWFFGekRpNHhpM2VmTURTNzI4YUtBbHh6bDFEdnZLaTFZVkU4T2xiNWUyYnRWZXNiVUlTVG9wakp3MVE5QVdjSnZPV0JPXzlDWnJxdXlzb1JoYThFWElHMVBReERPSVBBS1RVY2VLMzF0ZmxCc0VVY1BoSnRfZFlXX09UNWw4MWd1TUpkNFZ3dmtwaHVR0gGXAkFVX3lxTFBLM0NuZ3NVYURWazRTNFFFOV9XZkJacEtZNGU0VndCUzB5VXNTUThqNzRkc3Z4Z014QUxXYXN5WmVqc3hGaVlNX0NVaWcwYTh4UUZKUXhOazZMcF94VkpiNlczc0tRQnJtbEd4RjJURTJMbTFGVmFYT2djVU5STVZVazVhZGhSVHpEOWVLQk50V21mVzRwakNOWXNwdzJ3OHJEU0FORGxDRVM0TDA3N3RaYjR2QTAzalpaVzlxZUpiMEZFT29NeldQRlRpSkZYQ0FFWThwNTZsQnBFR1I4cDlpRHYtdDBFVU5BMzhUYUVHY0ltd2dTckw2TzR5cHZYS3lYTHZmVjdhVGdDZW8tSzlPSTBhU3A4SQ?oc=5",
+   "norm": "oil prices jumps as trump weighs fresh strikes against iran brent soars 7 to 90 per barrel",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for energy and oil exploration companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can lower vehicle demand and increase operational costs.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Oil prices jumps as Trump weighs fresh strikes against Iran; Brent soars 7% to $90 per barrel - The Times of India",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T03:10:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "d07416e5a5e6f85d",
+   "impact": 5,
+   "line": "The head of India's central bank stated that the growth cost of raising interest rates has been low.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHlwYkJCNkkxZVVpVklMc193N3hCc2gyclhPd1A4T24yLTJQRkNYNVJVZFVLdzBhMTlWeFMwdjZJVEtHTHo0WldkV1czQ2JHeTh3Zk13Mk9LeTJEV1dnNm9rbWEyX3pRZ3JlUENDMHo1bTFVaG1nQUNYTmYyR2xrbjU3N2M5YlY2Q1poQUotTVRrWUxYUGlpWEc3aGJzMHlKRjUxMTZ0UjZYY2dWV3BRckpwMlVSSzl6?oc=5",
+   "norm": "growth sacrifice from rate hikes low india cenbank chief tells times of india",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher interest rates influence loan and deposit pricing.",
+     "sector": "Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Property demand can be sensitive to borrowing costs.",
+     "sector": "Realty"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India - Reuters",
+   "topic": "RBI interest rate",
+   "ts": "2027-01-01T03:03:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 18
+   "fails": 19
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 27
+   "fails": 28
   }
  },
  "initialized": true,
@@ -11546,18 +11579,6 @@
   }
  ],
  "seen": [
-  "203e414320fd91a3",
-  "7f1007ae25475336",
-  "5672d7e08aaacd7d",
-  "8122347d9410a0bc",
-  "8e08c9d246c43c14",
-  "fd5c8edd15373f95",
-  "94283c4e36932300",
-  "2f41f9467a1eface",
-  "1e581f435997315c",
-  "6682b85e0078682a",
-  "e336108e37331630",
-  "2b3d42a526da3343",
   "e2a8d6a1b0ffe38e",
   "21d7d6db80878c10",
   "27e299314e6dd619",
@@ -15545,6 +15566,18 @@
   "b1f6a49b3985276c",
   "12a097d8a23c881b",
   "d4d82efa0e585382",
-  "15da9a0a24239611"
+  "15da9a0a24239611",
+  "4baf736e6c3e6775",
+  "9cdea2d035e4cc7e",
+  "c30d635e5af24a28",
+  "c267c6edad5f211e",
+  "0a1caf7a2f4055e5",
+  "c61b00a138275211",
+  "ce5954c4164ca404",
+  "c2fbf06e82780b85",
+  "9516ede820cda937",
+  "9e3be42bcf761b37",
+  "14221bb811b73389",
+  "d07416e5a5e6f85d"
  ]
 }
