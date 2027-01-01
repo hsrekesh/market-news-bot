@@ -199,55 +199,29 @@
    "ts": "2027-01-01T04:45:48.876031+00:00",
    "verdict": "negative",
    "why": "Markets worry that rising oil prices will increase costs for businesses and stoke inflation, hurting overall profits."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5",
+   "sec": "Energy, Banks",
+   "src": "UNCONFIRMED - single source (PSU Watch)",
+   "title": "Indian stock markets opened the year 2027 lower as crude oil prices surged above $90.",
+   "ts": "2027-01-01T05:01:25.771193+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for India, potentially raising inflation and hurting company profits, which worries stock market investors."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTU5ekk1VE1DR2xuVVpqU1RkRnNsTU90cE9vOEN3NmdQUlhrcWg5UVVoX0wyZjlmWk1uVEQ3ZTJpZkpjaGQ1WnQ1TmhfTTJRNkp1RmhKZE1lZU1pZVFZMGFtN3hUdmsxdFgwX3dyTGtuVkRZUU5DcGpfWU5XX0pEeUNuLUFNeGpYeE5oZGFrVzBMaTlzZjkwd3RCai0?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "The Indian rupee dropped to 93.90 against the US dollar as global oil prices surged.",
+   "ts": "2027-01-01T05:01:25.771193+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imported items and oil more expensive for the country, increasing overall costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "5a1c9ce6ca623bca",
-   "impact": 6,
-   "line": "The US central bank is releasing its meeting notes tonight, and markets expect a possible rate increase next month.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlhNS1RjRWp4Z0hQQ0xMTFYwaHBXUFVWTG9tU0k5MHphb2k1X3k1T28zZnBnVEpjT2dTVzgtVE9BZzd5VVY1TzB0NUxnTkpCS2gzeHBkR0l1MlFSRDdHWEdIOFNzSlhDYUo1c1hVQ0hRN0ExSG9wbHQ3VXpVTWtPV2R5SGNYTEU4RC1xTGRMYXlaYkMxTmI2aGl4dE8?oc=5",
-   "norm": "at 3 a m tonight the federal reserve s final meeting minutes of the year may reveal the pace of interest rate hikes with markets pricing in roughly an 85 probability of a rate increase in january",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global rate hikes can lead to tighter liquidity and foreign fund outflows from Indian markets.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January. - 富途牛牛",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T06:11:39+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "318585ac288c4d50",
-   "impact": 5,
-   "line": "The Indian stock market opened higher with support from foreign investors.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlFXT3ptYWxqR0F6akd5b0Nmejg2bTFsOE1NWFZjcDdjaGZ0Vk9JNENWZkxRM2t4RTQwZC1YVkRjbGduTWVUSGZxQXJtajQ2MF9DejBZdEZxb1VOZzUwYU5CbEF3U1NLNFdIQ1BVeU8tSXNHcUtDYkduUEpIU0Z0UVlhd2o3dk50RXhlWXJ6SUM5WE84d1k1dUhyWm84OW1aSEhiQl9QSEltNG5OcmF1YTZTSHFFOURmWWlyYldMcVVkcEttY3hpTXRhMG9fMThoOE5iRktR0gHaAUFVX3lxTE82dkUzakVMM2VNN0ZTZnJUUWIzbkRiUDE5RHBTN0ZqTWV0SE9xUWIyTEpScFlsMkc5eERNaTYzVDVIdDBhcjB5TEdHQW93RE9xdnBDSk04RF83Y1c5Qi1TYnNhWnVkMXB4UDI0aHdjcUdvakxxU0tRNzRMZjVRU1JHOEhmRVJZTWkyT2pMZjF5LWlJY0ljVUNyNkxyU19JX0llT04tTE01SEoyWjl1elhqZzFTSExaLUR2eVFhM05ZWXhqOFA3d01mYlpWb3g0eHhzMDdwUG5Va2VR?oc=5",
-   "norm": "stock market today sensex opens 162 points higher nifty above 25 322 as fii inflows support market",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "News24Online"
-   ],
-   "title": "Stock market today: Sensex opens 162 points higher, Nifty above 25,322 as FII inflows support market - News24Online",
-   "topic": "Stock market opening",
-   "ts": "2026-12-30T04:34:26+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10586,7 +10560,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "DT Next"
+    "DT Next",
+    "The New Indian Express"
    ],
    "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DT Next",
    "topic": "Crude oil rally",
@@ -10645,23 +10620,80 @@
    "ts": "2027-01-01T04:09:04+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "713e27ad95c7a170",
+   "impact": 7,
+   "line": "Indian stock markets opened the year 2027 lower as crude oil prices surged above $90.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5",
+   "norm": "sensex nifty open 2027 lower as crude oil surges above 90 oil marketing banking stocks decline",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil marketing companies declined due to surging crude oil prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Banking stocks declined as the overall market dropped on economic worries.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "PSU Watch"
+   ],
+   "title": "Sensex, Nifty open 2027 lower as crude oil surges above $90; oil marketing, banking stocks decline - PSU Watch",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T04:37:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "afa066be8e443b21",
+   "impact": 7,
+   "line": "The Indian rupee dropped to 93.90 against the US dollar as global oil prices surged.",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTU5ekk1VE1DR2xuVVpqU1RkRnNsTU90cE9vOEN3NmdQUlhrcWg5UVVoX0wyZjlmWk1uVEQ3ZTJpZkpjaGQ1WnQ1TmhfTTJRNkp1RmhKZE1lZU1pZVFZMGFtN3hUdmsxdFgwX3dyTGtuVkRZUU5DcGpfWU5XX0pEeUNuLUFNeGpYeE5oZGFrVzBMaTlzZjkwd3RCai0?oc=5",
+   "norm": "indian rupee falls to 93 90 as oil prices surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices and demand impact energy and oil refiners.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Indian rupee falls to ₹93.90 as oil prices surge - NewsBytes",
+   "topic": "Rupee and oil prices",
+   "ts": "2027-01-01T04:52:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 26
+   "fails": 27
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 35
+   "fails": 36
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T02:31:16.343511+00:00",
- "last_risk_check": "2027-01-01T03:45:58.578585+00:00",
+ "last_risk_check": "2027-01-01T05:01:25.771193+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10711,10 +10743,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-18T06:16:01.139034+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-18T07:31:05.206657+00:00"
@@ -11710,21 +11738,13 @@
   {
    "score": 61,
    "ts": "2027-01-01T03:45:58.578585+00:00"
+  },
+  {
+   "score": 58,
+   "ts": "2027-01-01T05:01:25.771193+00:00"
   }
  ],
  "seen": [
-  "7f071b70df7f0de2",
-  "6d31be68e212256b",
-  "a6677d4a957e3c26",
-  "a3bef8cb5f68eb4b",
-  "457d5986ac4948b8",
-  "f92e13ad6f146575",
-  "6c2ac16d6cd715c0",
-  "bfc7a718f731c3e8",
-  "d95484ff7253b8a9",
-  "7b9f9886a3795f6b",
-  "60c329217569716e",
-  "decd7d800927a1c1",
   "dead5619544e6d48",
   "05d48d6444b68848",
   "dbff20d7ff06acbb",
@@ -15712,6 +15732,18 @@
   "4619a5caddb30bb9",
   "733ee39d8dc7e3aa",
   "a059b8fc21537037",
-  "b2ff8291fc4dc833"
+  "b2ff8291fc4dc833",
+  "ffa4d775bc6dc372",
+  "cd900cd7b57fad6d",
+  "49172f85f0dac2a2",
+  "c0fabdf807235136",
+  "11f264bcd28957cc",
+  "36c699b0044644cb",
+  "286e0e1d5e2245c8",
+  "21b413420e7bc56f",
+  "86175e8a79c20562",
+  "713e27ad95c7a170",
+  "afa066be8e443b21",
+  "a6467cba64e7aa7c"
  ]
 }
