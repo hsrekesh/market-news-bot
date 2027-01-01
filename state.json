@@ -324,32 +324,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "58956c55360cdbb3",
-   "impact": 4,
-   "line": "RBI released data on overnight money market operations and bank liquidity positions as of December 29, 2026.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-   "norm": "money market operations as on december 29 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Ample liquidity ensures smooth functioning of bank operations and stable short-term borrowing costs.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "Money Market Operations as on December 29, 2026",
-   "topic": "RBI money market operations",
-   "ts": "2026-12-30T03:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "af095a677ae3d89e",
    "impact": 5,
@@ -10757,21 +10731,41 @@
    "ts": "2027-01-01T01:40:06+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "a3813bc887997a2e",
+   "impact": 3,
+   "line": "Polycab shares face a new cost backdrop for copper after a US tariff.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTlWQlhGYTVOY3paLXpfbVhVQjFfZmdybjZFODh1VFJyVEZJeFJ1by1PcTQyY2x2R2VKNkx5bVNVSjROVlphOW1uSFlucEtLUFdwcjZway1iRHpObHR0dDdRSTdhUmR0ZFFWV0tOM0Zfb1ktSGs0ZkJ6X1dqNGk4VTVpbWxlZkxla0hlU3YwWW1abUNjV3FLVi1PeVhwQzVXMUpuRW9qaE9xY0ZDM1ZFdlJMX21ma1lJejhB?oc=5",
+   "norm": "polycab stock faces new copper cost backdrop after us tariff",
+   "official": false,
+   "sectors": [],
+   "sentiment": -2,
+   "sources": [
+    "AD HOC NEWS"
+   ],
+   "title": "Polycab stock faces new copper-cost backdrop after US tariff - AD HOC NEWS",
+   "topic": "Polycab copper costs",
+   "ts": "2027-01-01T01:49:05+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 13
+   "fails": 14
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 22
+   "fails": 23
   }
  },
  "initialized": true,
- "last_brief": "2026-12-31",
+ "last_brief": "2027-01-01",
  "last_digest": "2026-12-31T15:15:53.605707+00:00",
  "last_risk_check": "2027-01-01T01:31:21.232001+00:00",
  "last_wrap": "2026-12-31",
@@ -10824,10 +10818,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 42,
-   "ts": "2026-12-18T02:45:54.350262+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-18T04:01:25.225735+00:00"
@@ -11823,16 +11813,13 @@
   {
    "score": 55,
    "ts": "2027-01-01T01:31:21.232001+00:00"
+  },
+  {
+   "score": 55,
+   "ts": "2027-01-01T02:01:47.121011+00:00"
   }
  ],
  "seen": [
-  "1b507cf0f24909f8",
-  "f4c59cee3c2019db",
-  "91c8582c979c0a23",
-  "4b04999e9dd45df3",
-  "80f7c18525f61098",
-  "3e648b72238b7389",
-  "0956daf776cb2bc5",
   "04781639cc113d58",
   "20cb2b6622bd113f",
   "7e65224bff989672",
@@ -15825,6 +15812,13 @@
   "3e6b261fd248b743",
   "87ad97c9be5d2bf2",
   "ea3da2cfe0169618",
-  "833222ebb8abd2fe"
+  "833222ebb8abd2fe",
+  "838de4dbcb677410",
+  "51c44f45c41761c5",
+  "dbe690144b804277",
+  "02c919db94ba5108",
+  "ee669a077e16736f",
+  "5553a932e3bc048e",
+  "a3813bc887997a2e"
  ]
 }
