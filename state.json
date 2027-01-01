@@ -109,35 +109,19 @@
    "ts": "2027-01-01T18:01:28.530422+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase energy and manufacturing costs, which can fuel inflation and slow down economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQi01NXRzSnNMbXlpb2ZYYUZsSjlKMU1yWWQ4eWczZ2lfVURaZ05CM3NHRjQtNkNlV3RFUEdNeFNoOVd4Z3MxYkItTGpmc3E0ZTE3eE9CUHBNeTJmT0MzMGJjdUN6SVFsRzRxcUJ3MTAtbGppQWRIRWNoaHNIM0hjdW54djZiVlBOMFRxSmZB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Worries about oil supply issues and political tensions are keeping oil prices supported.",
+   "ts": "2027-01-01T18:15:49.943645+00:00",
+   "verdict": "negative",
+   "why": "Markets care because oil price changes affect inflation and import costs, especially for countries like India that buy oil from abroad."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "1a946bf5177c57ab",
-   "impact": 3,
-   "line": "A US central bank official warned that automated software could cause sudden mass withdrawals from banks.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVm9fcWxHT1dwLWlkS05mbFlSNnpScEpKYkpRRWdoSlhJaF85Y0hkTjQ3bEVQX2hpS2pndjhCUHFoci1YR0lWNmd6azNXZy13SkROOEhPQi1qMWVIZEkyUnRqMGhqNWZISlhzQ0JfcmxiVHdsVDZRekVZTDNBOU5UcjZaY0pIZ290aEZ6VlI0Z2c1WVREczgxSFRVVFNveVo3clY1dDBxdmtRaEE2TUhVd0lB?oc=5",
-   "norm": "federal reserve governor warns ai agents could trigger bank runs",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Regulatory concerns over technology risks affecting deposits.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Federal Reserve Governor warns AI agents could trigger bank runs - NewsBytes",
-   "topic": "AI banking risks",
-   "ts": "2026-12-30T15:43:25+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10589,17 +10573,43 @@
    "ts": "2027-01-01T17:58:59+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ff9685f86e874e92",
+   "impact": 5,
+   "line": "Worries about oil supply issues and political tensions are keeping oil prices supported.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQi01NXRzSnNMbXlpb2ZYYUZsSjlKMU1yWWQ4eWczZ2lfVURaZ05CM3NHRjQtNkNlV3RFUEdNeFNoOVd4Z3MxYkItTGpmc3E0ZTE3eE9CUHBNeTJmT0MzMGJjdUN6SVFsRzRxcUJ3MTAtbGppQWRIRWNoaHNIM0hjdW54djZiVlBOMFRxSmZB?oc=5",
+   "norm": "supply disruption concerns support brent crude sentiment with geopolitical uncertainty shaping oil markets",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil sentiment supports energy sector pricing.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Supply disruption concerns support Brent crude sentiment with geopolitical uncertainty shaping oil markets - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T18:08:35+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 29
+   "fails": 30
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 29
+   "fails": 30
   }
  },
  "initialized": true,
@@ -11658,20 +11668,6 @@
   }
  ],
  "seen": [
-  "712780ea9bc46771",
-  "3ee938024dd58274",
-  "2a75d215f31c0ea7",
-  "6fa797a979974da7",
-  "c9d360eef202b099",
-  "7a33d15e94ac4839",
-  "62211f6b98d2db70",
-  "ea3799fe8d759bac",
-  "b2614c3c52d6b6e0",
-  "90feaadfa5453169",
-  "b6b4125258f99ac3",
-  "49d5ef745b9b6ad1",
-  "b57c2904eb81b650",
-  "40826b5b23f37cb9",
   "cc243d6a6430f9d6",
   "10d82deeabda4242",
   "f75476898e0722ba",
@@ -15657,6 +15653,20 @@
   "ca5515f2917e81c4",
   "0eddc9fa3cc1c5b3",
   "0d660c734854553e",
-  "ce34056deab275fb"
+  "ce34056deab275fb",
+  "8b2a556bf1327bee",
+  "8d48984426baaa60",
+  "37810982b849bfe9",
+  "0ed90e5448eb7251",
+  "85d68757f24c91b2",
+  "19ccfa44913345d2",
+  "10041beb17d21bfb",
+  "3d872d671ab1f06c",
+  "f116f7567431b259",
+  "5c0f30c805b62fa3",
+  "f4e0d4bd6ece98e2",
+  "d8942d7896cc57ab",
+  "074a0939d8eb3a33",
+  "ff9685f86e874e92"
  ]
 }
