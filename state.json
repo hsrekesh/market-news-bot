@@ -1,138 +1,57 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "currency",
-   "id": "bf1203ec4ac44c39",
    "impact": 5,
-   "line": "The Reserve Bank of India has eased rules on US dollars for government-owned oil refining companies as the local currency stabilises.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGJQZlVwWXFrWVZGZ0hKVTJSOVBsWGh3TkJ6XzYzeGJmMGNSNGFaRGVaSXVDMEluYlBmYW1jcGNqNjRsUWpLWEc4b1ppVVNRNWVCV1RhV2M4Z3hNZ2EtVDZncG5kSmtBZXBZTi13UEVpZHVPUktXTHJxX01USGpHYU9PWXVkdWl1Z201Um9vYWdPZVI2WG9SWXpBc2R4Z19EZWFMUFN1SXlQUVU?oc=5",
-   "norm": "rbi eases dollar rules for state run oil refiners as rupee stabilises",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "State-run oil refiners benefit from eased dollar regulations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "India News Network",
-    "SiliconIndia",
-    "TradingView"
-   ],
-   "title": "RBI Eases Dollar Rules for State-Run Oil Refiners as Rupee Stabilises - India News Network",
-   "topic": "RBI dollar rules",
-   "ts": "2026-12-30T04:27:45+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY2FlTUR0VFBmWmdsWkpzUWhoTlFQazBaSW1SN2ZnNkVPME1XWXl1a1N3Zk5raUdDNTgtTWl3dDhQZ1l2THFxZ2oxRjhCYnYtcncwWkNjbFg5MWdzWGpNLUYtc0t5MUpOZVFxcmVXTWNnY0lzRUVqelRxTjdoNllBQnBBLTZzbkhEOEF6WFFNa0NmdDJuYjBJUzk2YWtFM2E5dzJjZHQ4dTd1anRyQjdGdXdVUmxGRG43LWxaRjQ2Z29WODlyaHRDTzZZdElMalJGV1dpLTM1NmE1T2lEUklaWWhIeUZVT0VBeW9hZUNtUjZleXRxVVZSNG81bmdud3Zrc0hfSGxENlRaZXdqRTg0b1AtcHc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Dailyhunt)",
+   "title": "Crude oil prices dropped by 5.6 percent, causing shares of oil-sensitive companies like IndiGo, HPCL, Indian Oil, and Asian Paints to rise.",
+   "ts": "2027-01-01T06:01:23.283550+00:00",
+   "verdict": "positive",
+   "why": "Markets care because lower crude oil prices mean lower operational costs for transport and manufacturing companies, which can improve their profits."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "28f424367e600029",
-   "impact": 5,
-   "line": "Crude oil prices dropped below $90 due to slow holiday trading and focus on the Strait of Hormuz.",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpdUphd21LWFFTT3REUTBJSXVLTEhaNmhCSk1YbnU5V3NEenFmWTZGaDJDZVdlalZoMlZ5cnZDMzB2QXFMUmRCb3E0aEJoTHB5cmVBb2RraEJuRndEU0E?oc=5",
-   "norm": "crude oil prices fall below 90 amid thin holiday trading situation in the strait of hormuz takes center stage",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Sunsirs"
-   ],
-   "title": "Crude Oil: Prices Fall Below $90 Amid Thin Holiday Trading; Situation in the Strait of Hormuz Takes Center Stage - Sunsirs",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T03:16:48+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "1629e6eaa5d7e3f0",
    "impact": 6,
-   "line": "Indian stock market indices Sensex and Nifty surged after a positive start driven by Asian markets and oil.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODhQdHJfdEFia3EzUkpRbExzenF0UkxpWnBNeGtsN1Q1MWhYOWNCV1RxaDgtYmphN0w1RlgweEo0SDZEdVA4R0luOHg0c20yNU94dERGUG5reGdEMGlwV3JJTGdJYVBDSEJvdWl5ZktiVElCU2M2eDZzeXRKRzFRMzFxUTcwTEJLNFFQOEdjYmpMOUNuQ083cHNfV08xRW5CNEUyRkY5RDlMVThKZ0thckg0MTdJcTQ?oc=5",
-   "norm": "market open report today sensex nifty surge after positive start as asia oil lift sentiment",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil sentiment lift",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "HDFC Sky"
-   ],
-   "title": "Market Open Report Today: Sensex, Nifty Surge After Positive Start As Asia, Oil Lift Sentiment - HDFC Sky",
-   "topic": "market open surge",
-   "ts": "2026-12-30T05:24:16+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUNoUUw2NUhmeUhfX3NJQlhFSUQ1elRscmRNanUtckw0d2JzQ1g2anZhNGpuekR6MkhZQm1PVFN4WUhGeHM2M2tPWkJhN1hxejdqTm5VV0NidXVEREpFVldqcW9FMFJ2a3NxZzlhTFFJTnpzSjBtV2lWSzY3Q3pDbGxJdHhzTi13Q3JTUW1B?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FlipItMoney)",
+   "title": "The Indian rupee fell to 93.50 against the US dollar due to a strong dollar and rising crude oil prices.",
+   "ts": "2027-01-01T06:01:23.283550+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weaker rupee makes imports like oil costlier, which can stoke inflation and increase costs for businesses."
   },
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "26b1bee8a2bd05b3",
-   "impact": 4,
-   "line": "The US has struck Cuba, raising questions about whether India's oil import bill will increase due to crude oil price changes.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlEyRjFHSU1kUEJWaHNmR2FnWHNVa3kwUTduRzg4dWJKeHFMODNCVGdFNVFhQ0Fvc0NuelUtTEYzNWk5b0VUaExSWXNNLTZ2SkplNEtscGJZUExWN3FKWTZFMVlkMDlkeEsycjI0VW9OdmpJZkFZdVpiUTBjdThlZERJUHNKeFFDS3dMMVJaSmtOM3NUeDN4eFJ4bnF0eDRvazBFWEtFaEhPVUcwTlFMTlVzWlV2NWFIVW9qdkhVZTd2Q1AxVGhsQlhOdnk5VzA4ZW1CMEJRSnkxN0Fh0gHiAUFVX3lxTFBqYmFKUERaRFJMNFV6aTRwZlNocm5WT1c4akEwbWplY0R1ZjBBbGdHdU5fSEZWWkxFa3lqTkFwaDNzY3E1b0dNZFMwTWktOThleEFCckQ0QmxMZXNQdHJBa1hGeTQySUhqcjNvVTc1SzZRT0Y5MmozcmRTX0lUUTRPRzhTaFNKU1k3Z0JMdzJmQnlLbHZMTmloSlZRNUlnMmpMREthWHROZHF5eHc4Q0xxNDRNOFdhMWFoMzk5SVR2Z3BGNW9SZ2RkbDhoRHVXUmxBR0c1WkpaYVJDMXlpRm1BWUE?oc=5",
-   "norm": "us strikes cuba could india s oil import bill get bigger crude oil prices trump",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price fluctuations impact energy companies and import costs.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Business Standard"
-   ],
-   "title": "US strikes Cuba: Could India’s oil import bill get bigger? | Crude oil prices | Trump - Business Standard",
-   "topic": "US strikes Cuba",
-   "ts": "2026-12-30T06:47:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "c5af7032a6592ffe",
    "impact": 5,
-   "line": "Indian oil refiners could slow down the recovery of the Indian rupee.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdENuRFh1eWVjaEZqcHNEeHNqRU5USng0VFFlYURhVUpmX3BDZGIxUXdZSnBUV0NNcTE1Yks0aDBEUjlFWUdhM2FuaXdqZWY3UHNxS2p0WnlySHE3QjdlZmpnY2VEOW9BWGkxMlJhQmEyWkdmUGU3a0xDVllPWXhPSm1KaEF2MElkclFzay11SkNxUC11cjZjX0Y5X25pT0FOSm9Pd0NLMnZ5RnRL0gGyAUFVX3lxTE1FbkMyWWJsMVRRZkdXdXRkdWRNcnlZNS1RZVE1UU1kS2JLSnAzU2VLUjVrYXY4cHNMcmN4U3VZaHhoSkEtS3gySUt5Znl2ZmFyMVRrM19OMTVpamxfbnpMd0lkcUJmdTJuRjhBZ2k3cXBGcTlOclVHVGRCdFI4WW4xOGViZmp6aFExLW1PY0xTU19Ub0FRNnpIMXRCOEFRclo1cWVUUG0wcjBwX3B6NHR5Snc?oc=5",
-   "norm": "india s oil refiners could derail the rupee s recovery",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Refiners buy crude oil which impacts currency demand.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "title": "India's Oil Refiners Could Derail the Rupee's Recovery - Crude Oil Prices Today | OilPrice.com",
-   "topic": "Rupee and oil",
-   "ts": "2026-12-30T07:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeEg3bTg0d29FWmFWQmN4MnBvcXJ4Zng1QUdnM2lKc2dBLUU1eWRiMHVIOVBKVG1jRUMxRnd5LTRGZlpKc3lyRVZpVTdxNExRNzVyeExvRmNpM3BOdjdCNjhwNS1LdHg1X3k5RGV4WnFYOXRLNmZETXU4SlMtYUdMQTBfQklxaEZyMHJPTFlDSEF6alExWVA2Q0lNQ2o2RmNKVkQ2TmZNVVV0cFRQcjR1S0FWZHFDVlhRczNxSjlpRTJJN1hlRWFObHlCd0lYUC1TNnFZYV9yaDN6QS1aS2t1aVRyMjZ3NDQ5VFM40gHwAUFVX3lxTFBEUFAyNHNJN2ZUUHE4TmRhVkdiQUxIUlJDZkN4a0VaZUxaWlNTZEo4MFBjbWRhaTdYdTJMWHFiOGhNZEl0YUQ2RS03R0YxRG14UC05VHhsWUtUQlZINERBMG05bEk1UjhiaVVJYWlaTmpVMkRpZk83MmNmc1RaWndxb2RFeU5QNjhfMFpqYmNqR3J4bHlTemlwR05LYkw1X0ZKLVU4ckhBNG1SQTVXMzBCTFFsTGtGbjNVbnFCNnBzYzRLMi1pRGN2RTdvcldZSmlJOGYzZ1JydVhwdWNhMlpWak5DVGlid3lSTjg1SW5SQg?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Free Press Journal)",
+   "title": "Indian stock market indices began the new year on a weaker note.",
+   "ts": "2027-01-01T06:01:23.283550+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a weak start to the year can reflect broader investor caution regarding global factors like crude oil prices."
   },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlFwYW1RZC00ZDhGS3AyMHZERmRESzRBRmRwck1UOVZCQllwOF9iOEUtaXhvclB2ZWNkbzl0TTBLUjBnc1E0eWUyQmpwNmRZdTFqNTQyYXRoZ3VobjVJS0Q2VEJsTUJYMkMxYkQxSUNPS0Rramx4bUlCcHZVQS1MUFdCYmtVUko5bURfX2V5WFdzV0NaTjN5YzVEemRxVjliZHZOTGRGTE41MUtpaGpJVjNuUTVPSjdhaU51VmNfNXViY1RwSkpfd3VB?oc=5",
+   "sec": "Energy, Banks",
+   "src": "UNCONFIRMED - single source (Univest)",
+   "title": "Brent crude oil prices jumped 7 percent to reach $90 due to fears of an Iran war.",
+   "ts": "2027-01-01T06:01:23.283550+00:00",
+   "verdict": "negative",
+   "why": "Markets care because India imports a large share of its crude oil, making the economy vulnerable to sudden price spikes that drive up inflation and costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb29DZjJQQTJQZVBLSVRyRnM2RlBnaUJvdzA3TjIyM1dubzEzM3BJMzg4bllfc3BpRzBhckg4Z09uaUpjTTZHTURqNXZMcGJ4eWhRQkVtOVU2SjdvVzJrQUxHZVJZSGRSaHM4Q09YY2F0eGsxeFE0Wk1UTEtTb3BhYkVNay1KdWt0SDJkaElNdWhDejNDcFpLd1dXclVPMlNuVjhWNl9nSlE4b0hBMFFSQ0Ezdi1nVUd4NmxjN2ZUZklrQ3kzSFNUYzJURmdRSktOS2liRNIB2gFBVV95cUxOdlZZdEkzcFRKcTByY0R2M3Vmc0RQTGJ6VU96T21fbkhMTUNwQ0dMYnI0dFl6MTBiNURadFdLS2ZCQ1FiX3c5SXJOUkNBN3RtaDVMak5QS3JZdWo0UE9PLXd6Z1VyckRYdTRYeUFZZEg1TEM0Q2dwZWtENDRjODJLRXB6R1BQTVVDVlkwWDdiekV2YzFQWk1LR0pjSXNGdlVSLWstZUl3LTJZMDh3OWpadmlZbHllNERmMUdnTzlnQlhHdUotUHB2QjNWVGJPb2lTdWQtWTBkOTZHQQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Week)",
+   "title": "India and Canada are discussing a trade deal involving tariff reductions.",
+   "ts": "2027-01-01T06:01:23.283550+00:00",
+   "verdict": "positive",
+   "why": "Markets care because trade deals can open new markets for exporters and change the cost of imported goods, affecting company revenues."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "corporate",
@@ -10452,17 +10371,146 @@
    "ts": "2027-01-01T04:07:37+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "eeb30b1238681183",
+   "impact": 5,
+   "line": "Crude oil prices dropped by 5.6 percent, causing shares of oil-sensitive companies like IndiGo, HPCL, Indian Oil, and Asian Paints to rise.",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY2FlTUR0VFBmWmdsWkpzUWhoTlFQazBaSW1SN2ZnNkVPME1XWXl1a1N3Zk5raUdDNTgtTWl3dDhQZ1l2THFxZ2oxRjhCYnYtcncwWkNjbFg5MWdzWGpNLUYtc0t5MUpOZVFxcmVXTWNnY0lzRUVqelRxTjdoNllBQnBBLTZzbkhEOEF6WFFNa0NmdDJuYjBJUzk2YWtFM2E5dzJjZHQ4dTd1anRyQjdGdXdVUmxGRG43LWxaRjQ2Z29WODlyaHRDTzZZdElMalJGV1dpLTM1NmE1T2lEUklaWWhIeUZVT0VBeW9hZUNtUjZleXRxVVZSNG81bmdud3Zrc0hfSGxENlRaZXdqRTg0b1AtcHc?oc=5",
+   "norm": "crude oil prices drop 5 6 indigo hpcl indian oil asian paints other oil sensitive stocks rise here s why",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower crude oil prices benefit oil marketing and consuming companies like HPCL and Indian Oil.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 4,
+   "sources": [
+    "Dailyhunt"
+   ],
+   "title": "Crude oil prices drop 5.6%: IndiGo, HPCL, Indian Oil, Asian Paints, other oil-sensitive stocks rise; here's why - Dailyhunt",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-01T02:53:18+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "2702e067ec011d2c",
+   "impact": 6,
+   "line": "The Indian rupee fell to 93.50 against the US dollar due to a strong dollar and rising crude oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUNoUUw2NUhmeUhfX3NJQlhFSUQ1elRscmRNanUtckw0d2JzQ1g2anZhNGpuekR6MkhZQm1PVFN4WUhGeHM2M2tPWkJhN1hxejdqTm5VV0NidXVEREpFVldqcW9FMFJ2a3NxZzlhTFFJTnpzSjBtV2lWSzY3Q3pDbGxJdHhzTi13Q3JTUW1B?oc=5",
+   "norm": "rupee slips to 93 50 amid strong dollar and crude oil surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude oil prices and a weaker rupee increase import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "FlipItMoney"
+   ],
+   "title": "Rupee slips to 93.50 amid strong dollar and crude oil surge - FlipItMoney",
+   "topic": "Rupee depreciation",
+   "ts": "2027-01-01T05:46:51+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b96e58bceeeb19fd",
+   "impact": 5,
+   "line": "Indian stock market indices began the new year on a weaker note.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeEg3bTg0d29FWmFWQmN4MnBvcXJ4Zng1QUdnM2lKc2dBLUU1eWRiMHVIOVBKVG1jRUMxRnd5LTRGZlpKc3lyRVZpVTdxNExRNzVyeExvRmNpM3BOdjdCNjhwNS1LdHg1X3k5RGV4WnFYOXRLNmZETXU4SlMtYUdMQTBfQklxaEZyMHJPTFlDSEF6alExWVA2Q0lNQ2o2RmNKVkQ2TmZNVVV0cFRQcjR1S0FWZHFDVlhRczNxSjlpRTJJN1hlRWFObHlCd0lYUC1TNnFZYV9yaDN6QS1aS2t1aVRyMjZ3NDQ5VFM40gHwAUFVX3lxTFBEUFAyNHNJN2ZUUHE4TmRhVkdiQUxIUlJDZkN4a0VaZUxaWlNTZEo4MFBjbWRhaTdYdTJMWHFiOGhNZEl0YUQ2RS03R0YxRG14UC05VHhsWUtUQlZINERBMG05bEk1UjhiaVVJYWlaTmpVMkRpZk83MmNmc1RaWndxb2RFeU5QNjhfMFpqYmNqR3J4bHlTemlwR05LYkw1X0ZKLVU4ckhBNG1SQTVXMzBCTFFsTGtGbjNVbnFCNnBzYzRLMi1pRGN2RTdvcldZSmlJOGYzZ1JydVhwdWNhMlpWak5DVGlid3lSTjg1SW5SQg?oc=5",
+   "norm": "equity indices start new year on weaker note sensex falls over 300 points nifty near 25 200 as brent crude",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Influenced by Brent crude dynamics affecting market sentiment.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Free Press Journal"
+   ],
+   "title": "Equity Indices Start New Year On Weaker Note: Sensex Falls Over 300 Points, Nifty Near 25,200 As Brent Crude - Free Press Journal",
+   "topic": "equity market start",
+   "ts": "2027-01-01T04:51:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "651ae7bb28e2e576",
+   "impact": 8,
+   "line": "Brent crude oil prices jumped 7 percent to reach $90 due to fears of an Iran war.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlFwYW1RZC00ZDhGS3AyMHZERmRESzRBRmRwck1UOVZCQllwOF9iOEUtaXhvclB2ZWNkbzl0TTBLUjBnc1E0eWUyQmpwNmRZdTFqNTQyYXRoZ3VobjVJS0Q2VEJsTUJYMkMxYkQxSUNPS0Rramx4bUlCcHZVQS1MUFdCYmtVUko5bURfX2V5WFdzV0NaTjN5YzVEemRxVjliZHZOTGRGTE41MUtpaGpJVjNuUTVPSjdhaU51VmNfNXViY1RwSkpfd3VB?oc=5",
+   "norm": "brent crude price jumps 7 to 90 on iran war fears india impact",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Oil marketing companies declined due to higher crude prices.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Banking stocks fell as broader markets opened lower on oil concerns.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Univest"
+   ],
+   "title": "Brent Crude Price Jumps 7% to $90 on Iran War Fears: India Impact - Univest",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T03:26:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "3c85cc41b6c00476",
+   "impact": 5,
+   "line": "India and Canada are discussing a trade deal involving tariff reductions.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb29DZjJQQTJQZVBLSVRyRnM2RlBnaUJvdzA3TjIyM1dubzEzM3BJMzg4bllfc3BpRzBhckg4Z09uaUpjTTZHTURqNXZMcGJ4eWhRQkVtOVU2SjdvVzJrQUxHZVJZSGRSaHM4Q09YY2F0eGsxeFE0Wk1UTEtTb3BhYkVNay1KdWt0SDJkaElNdWhDejNDcFpLd1dXclVPMlNuVjhWNl9nSlE4b0hBMFFSQ0Ezdi1nVUd4NmxjN2ZUZklrQ3kzSFNUYzJURmdRSktOS2liRNIB2gFBVV95cUxOdlZZdEkzcFRKcTByY0R2M3Vmc0RQTGJ6VU96T21fbkhMTUNwQ0dMYnI0dFl6MTBiNURadFdLS2ZCQ1FiX3c5SXJOUkNBN3RtaDVMak5QS3JZdWo0UE9PLXd6Z1VyckRYdTRYeUFZZEg1TEM0Q2dwZWtENDRjODJLRXB6R1BQTVVDVlkwWDdiekV2YzFQWk1LR0pjSXNGdlVSLWstZUl3LTJZMDh3OWpadmlZbHllNERmMUdnTzlnQlhHdUotUHB2QjNWVGJPb2lTdWQtWTBkOTZHQQ?oc=5",
+   "norm": "india canada cepa what the trade deal tariff reductions could mean for indian exports",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Week"
+   ],
+   "title": "India-Canada CEPA: What the trade deal, tariff reductions could mean for Indian exports - The Week",
+   "topic": "India Canada trade",
+   "ts": "2027-01-01T05:29:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "HTTP 404",
-   "fails": 30
+   "error": "TimeoutError: The read operation timed out",
+   "fails": 31
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 39
+   "fails": 40
   }
  },
  "initialized": true,
@@ -10481,7 +10529,6 @@
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
   "3b91dd4d724aa70c": 1,
-  "3c85cc41b6c00476": 1,
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
@@ -11521,20 +11568,6 @@
   }
  ],
  "seen": [
-  "843c30be590b968e",
-  "8c1afc0f86a38f96",
-  "4566f95dc007103a",
-  "dab41f68d57dbc53",
-  "660f271f9937d908",
-  "4d04ef5ca398aed3",
-  "bb1f914d9ef1b01a",
-  "017bdc8c452e1cd5",
-  "52d8506b75bc8724",
-  "8afc1338f42dc075",
-  "1d425278f662e1e8",
-  "dcd85b1bf763719e",
-  "dc67659cd969deb8",
-  "0d559ff8f0b26cf4",
   "238c20bbd105f8c2",
   "be16d8f8981ce8f8",
   "f204a9c6691b2673",
@@ -15520,6 +15553,20 @@
   "31d7b6c84dd1b5d9",
   "ce136af6f9e7ab84",
   "0198c2aaa02ff134",
-  "6582b945a5685ae9"
+  "6582b945a5685ae9",
+  "7a8353ae27242b11",
+  "bd2b974f6b762282",
+  "47a033f6cff93e85",
+  "5310e533ffa0893b",
+  "e4c24eb4a4138916",
+  "a6ca81f9f3d90ca6",
+  "fb25337adde10d23",
+  "005ee94ce3e4b8b2",
+  "66adca0b9bb7a80c",
+  "eeb30b1238681183",
+  "2702e067ec011d2c",
+  "b96e58bceeeb19fd",
+  "651ae7bb28e2e576",
+  "3c85cc41b6c00476"
  ]
 }
