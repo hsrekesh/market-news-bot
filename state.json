@@ -204,32 +204,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "7e27035a53ce2a36",
-   "impact": 3,
-   "line": "Occidental Petroleum stock fell because crude oil prices dropped after a rise in supplies.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZFBJXzZXcm1QbkF0SWZMdGYtZHQta25MUXc1bGtfZkY4emdyeG9JWDBFSUR6UTgtZEZIZmdqQzdKVlUyWjQ0ZjVtNkw3Ujd2aFYwWTlqcnd4OTQzZm1uRnRKZ0Y1S1pUR3pySU1Na216dXJTeUo3dmsydWVQaENEVzF2eFhFMEFpOXVfeHJxdjdhTUZnbDJHUlhvVGFTVEMyN0d3Vlk2V3dHX2ZzMmxaQzUyV051N1V3N2ZR?oc=5",
-   "norm": "occidental petroleum nyse oxy stock slips today as crude oil eases after inventory build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices and falling stock values for energy companies like Occidental Petroleum.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "kalkine.com"
-   ],
-   "title": "Occidental Petroleum (NYSE:OXY) Stock Slips Today as Crude Oil Eases After Inventory Build - kalkine.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:16:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
    "category": "currency",
    "id": "7164be94769c5bf4",
    "impact": 5,
@@ -10693,17 +10667,48 @@
    "ts": "2027-01-01T20:07:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "11c3f5d433988864",
+   "impact": 4,
+   "line": "The BSE Sensex slipped 0.12% to 82,154.55 on the first trading day of 2027 as Brent crude passed $90.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQkpXS3hVOG5oN09wSlZnTHB2X0FPNDQxMWR5bC1weVBOMFhzY3d5ZXFPb1ZrTEd3bGlkRDEtOWdydmR3ZjBnejhFS2poVUpTYWVGYzB4TkMtaU41Znd3VzE1RXk1N1haSEJzTHFidVVEWGFnb2JxRTJjckVVM21sTDZzNEF1T0ltTDdNMGd3TTVSamYwYTVmelVrSXBtN1g0MW8zQ0QxMzZOVWNaZV81cTBuN0ZOci1CVnJrNW1kSXJ3d1VtQjlZc2hfa0loZXY1Y0luTzBFWmhIdEEzVkR2YW5RaWcyd25PWkJuNA?oc=5",
+   "norm": "bse sensex slips 0 12 to 82 154 55 on first trading day of 2027 as brent tops 90 and psu banks fall amid us cuba tensions",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "PSU bank shares fell during the trading session",
+     "sector": "PSU Banks"
+    },
+    {
+     "direction": "mixed",
+     "reason": "Brent crude prices rose past $90",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "BBN Times"
+   ],
+   "title": "BSE SENSEX Slips 0.12% to 82,154.55 on First Trading Day of 2027 as Brent Tops $90 and PSU Banks Fall Amid US-Cuba Tensions - BBN Times",
+   "topic": "Stock Market Decline",
+   "ts": "2027-01-01T19:07:46+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 40
+   "fails": 41
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 40
+   "fails": 41
   }
  },
  "initialized": true,
@@ -11762,14 +11767,6 @@
   }
  ],
  "seen": [
-  "e0ef86e6b3472f75",
-  "3a7995dabd4cef15",
-  "c2922af628cbe15d",
-  "96aca8da7a11cf7c",
-  "a597bcd429f477c5",
-  "04d26846adc483b2",
-  "6e380e75803c0b2a",
-  "eb569a00e94de283",
   "bbf68b86c948fbe2",
   "f80de44c0aac54cc",
   "a0944671b3fa8ee0",
@@ -15761,6 +15758,14 @@
   "44d3c5a9d783293d",
   "67c35846a2f92e93",
   "81ab99397556059a",
-  "0c6f04201413b9c4"
+  "0c6f04201413b9c4",
+  "abdd8a26f8a6aba6",
+  "b77022ac74def115",
+  "201aba11ec17d9fd",
+  "3f49b8d3a9ab8f1a",
+  "c281c2b5bd774ebd",
+  "7c26bd6b984dc1ca",
+  "11c3f5d433988864",
+  "7aaabaa28784e97b"
  ]
 }
