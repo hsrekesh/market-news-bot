@@ -114,32 +114,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "markets_regulation",
-   "id": "39252e1da2248f39",
-   "impact": 5,
-   "line": "Indian stock markets rose due to foreign investments and lower oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmdodnlXQTl3dXhzNXVjMnRteWZWYzhUeTdwVWdwRVd1SXFNN2hYSlhYemxiSlJCUDdpMU45UFNJOVI3cVpXR2ZCVVdibjN4bjY1Z0pKMlJMN0FtY2lzb1BTamlFVkxaNjNLMFRXMU1XS3FZOF9nT1VhT2toRDl0bmRwWTZXZXFQTDR6T3Nn?oc=5",
-   "norm": "indian equities rise amid fii inflows oil dips",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Oil dips can lower input costs for energy companies or affect oil-related stocks.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Cliff News"
-   ],
-   "title": "Indian Equities Rise Amid FII Inflows, Oil Dips - The Cliff News",
-   "topic": "Indian Equities Rise",
-   "ts": "2026-12-30T07:17:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "75ccff4950ac4b35",
    "impact": 5,
@@ -10591,23 +10565,49 @@
    "ts": "2027-01-01T06:43:11+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7fd9e6ce1821bdb9",
+   "impact": 3,
+   "line": "USA crude oil stocks rose by 5 million barrels week on week.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUEhPM1Jrc08xTXBqS2RIRVJtTkVqN1JqX1BQODJDcHItc1piek5oa2JRbVduVkk0Zl8wSWJXZU1RRzdDNGtkMWlnd09Zc3hETzlRekFRZ3A4UHdxalV6ZFpKWGVpQ2UwR2xRZHhCWEEwRFlEUE1vSEpwS0hZNkdiX2xKWHJodDVZZ1Vxc1pDbVFVdGY3cnRjQUNZUnlhQmJDY2JTc3F3Y2E0Z0E?oc=5",
+   "norm": "usa crude oil stocks rise 5mm barrels week on week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Rising crude inventories in the US can influence global oil pricing trends.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Rigzone"
+   ],
+   "title": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week - Rigzone",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T07:00:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 35
+   "fails": 36
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 44
+   "fails": 45
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T05:45:51.415083+00:00",
- "last_risk_check": "2027-01-01T06:15:48.876626+00:00",
+ "last_risk_check": "2027-01-01T07:16:01.554123+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10657,10 +10657,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 38,
-   "ts": "2026-12-18T08:31:06.935837+00:00"
-  },
   {
    "score": 35,
    "ts": "2026-12-18T09:45:52.474368+00:00"
@@ -11656,22 +11652,13 @@
   {
    "score": 61,
    "ts": "2027-01-01T06:15:48.876626+00:00"
+  },
+  {
+   "score": 60,
+   "ts": "2027-01-01T07:16:01.554123+00:00"
   }
  ],
  "seen": [
-  "57be3a2b5b9428b5",
-  "49b408b679010c3b",
-  "6698db6339dc354d",
-  "6a2a23a12ac7336e",
-  "d316a2a1572ea2cc",
-  "56d5dabc2be6badf",
-  "ae6379add05fa4a1",
-  "89d68fd482132535",
-  "88515a78be655168",
-  "f84c4b60825917da",
-  "bae4cf387e4884ab",
-  "0c7f6fcc6e020660",
-  "5418157be06443d5",
   "25aa954b25270b03",
   "86bfb8afb98b9f7e",
   "09d7bf50d1dad7bc",
@@ -15658,6 +15645,19 @@
   "57c7ee36e29cc63f",
   "40885f1af993031d",
   "dac0a326b7d37ff6",
-  "1f9dd39bac3dd559"
+  "1f9dd39bac3dd559",
+  "a933719caadadf7e",
+  "b43fd54a5ee68806",
+  "a867d9347e77959e",
+  "6f0078acf4f90a36",
+  "7ca839207008b023",
+  "0bbdf02964d96a7d",
+  "09b376ee91590841",
+  "1fb759269be7398f",
+  "f7d1dc5cb21b8f6a",
+  "54f0709793a57246",
+  "20336b9342d3d270",
+  "a2ec8eeb0e2452b5",
+  "7fd9e6ce1821bdb9"
  ]
 }
