@@ -9,61 +9,19 @@
    "ts": "2027-01-01T09:15:50.378174+00:00",
    "verdict": "mixed",
    "why": "Global interest rate expectations affect foreign investments and currency values in emerging markets like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
+   "sec": "Energy, Metals",
+   "src": "UNCONFIRMED - single source (bloomingbit)",
+   "title": "Oil prices, copper prices, and treasury yields surged at the start of the new year due to inflation fears.",
+   "ts": "2027-01-01T09:31:10.165992+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising oil and commodity prices push up overall inflation, which can lead to higher interest rates globally. This affects borrowing costs and investment flows into emerging markets like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "468096267ad47734",
-   "impact": 5,
-   "line": "Global oil prices dropped by over one percent after American crude stockpiles increased.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeXRBaUFpc0NjNVZOSW9xeU9vaDRGSENmX2JYQlVyeWtaZHpUYlRVTmtXLWxGM3pLbWNHU25DNWw4Sm5nV3RvYlpiamVtYU43Yk5OU2oyTDcxaFVLRThFdmY0MkplZFZBYUlfMjRnRmszQTJJSU1Xb0RGU0EzV3dLQTJOZFBWeW5VaGRVRHp1WEJHYnB3X2NZNHJVRE1RQ21uTXIw?oc=5",
-   "norm": "oil prices fall over 1 as us crude inventories rise",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for oil producing and exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "grafa.com"
-   ],
-   "title": "Oil Prices Fall Over 1% as US Crude Inventories Rise - grafa.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T08:00:21+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "aee1427fadaf8548",
-   "impact": 3,
-   "line": "Global crude oil prices have softened, but Indian fuel retailers still face challenges.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXJUVWdLRVNJVG5EOTk5V25keXJpdXpoVFc4dTBZNTdleHlnUFFkbV9VZTJybXBMSG44STlETDdqQ2RCZXl2OFc1YmpuY1RIakhvMzFLYThMUGVkVllmNVN0TUFNaHhjNnRxUWxqYnpNclNWZEVqdGtJTDZQQVdOZWtyQnRQLXI2bnRnRFI0eDhtY2haYWsyYThHNlcyN1FlQ29vZ2V3MHlWRW93YWfSAbMBQVVfeXFMTURDM09fczVpOWJyUjRZeXA2LUhxUGJEN0VtWHktX1h1MnZOQ0VNNUF2TXRQdWQ0d0VzUjM5RGpUMEQ2VFA3cVpIaDhCY2NseUhEbnA4MnBhYVp6VXo3TVF5d0pPNU5nSUJxZWFrUkt5TkZMd29aUXN0SmFoRnJ2Vl9rbTh2SFhmdExjNXVyWGYzaE5NUnpCTU5PYkJNN3ppb1BNY3BNdWpWeFEyV3hwb3lLLW8?oc=5",
-   "norm": "brent softens but omcs are not out of the woods",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Lower crude prices are generally good, but retailers still face underlying pressures.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "Brent softens, but OMCs are not out of the woods - Livemint",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T09:32:12+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10497,11 +10455,69 @@
    ],
    "sentiment": 0,
    "sources": [
-    "KNN India"
+    "KNN India",
+    "MenaFN"
    ],
    "title": "India Revises Revises CETA Tariff Concessions for UK-Origin Cars, Commercial Vehicles and Food Products - KNN India",
    "topic": "UK India Trade",
    "ts": "2027-01-01T08:51:59+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "10bd7fd92f19ad7b",
+   "impact": 5,
+   "line": "Oil prices, copper prices, and treasury yields surged at the start of the new year due to inflation fears.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NDB5OW5BcnFIbFd5a3JJNGE2VjItTGxXaDBIMGlIeUF0TFdDLXNvMndOcDR5a0dINmx5aXpJVGRsdkhCb18xdlFVeGJGUEdVNDI0VA?oc=5",
+   "norm": "oil copper and treasury yields surge at start of new year as trump driven inflation fears spread",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices surged globally.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Copper prices surged at the start of the year.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "bloomingbit"
+   ],
+   "title": "Oil, Copper and Treasury Yields Surge at Start of New Year as Trump-Driven Inflation Fears Spread - bloomingbit",
+   "topic": "Trump-Driven Inflation Fears",
+   "ts": "2027-01-01T09:08:14+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "831fc8655a7d3232",
+   "impact": 3,
+   "line": "Kyiv reports civilian casualties during a New Year ceasefire in the Russia-Ukraine war.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbnNNUmZBUUF3dUJaSXJFMHpWTUVWeWRWanhKMTJfNFkxYlpHdHRjcm03MFJRN0t2VFdUOGxJdlduNFdwaXQ0VnlNSnh2UE1wNUhyUTJjNjVsUVg5VkJFNHo1dFhXQ1BNeDJGdnlHWDVqVjkxRE9LVzdzclZ3S3BkYzB5eE9wZ21YWjA4Z09OZDlwRF9hNnVaTHMwQjI0cE9XNHBqcGRhSU1yMTRaUHFBeWtVVEdvNjAxZEhTaXlVcHlqYUJDWjFRczg0VXpTX1pvVzNKaHFDRXVSSjVGY09NeURGQVUwdVd3dUJNV3JaTzA5WlBJ0gH6AUFVX3lxTE4wclQ2T3Z3TmItMkhCcVRQaHA4bUxlc1FuMGJUNmdUSXhMdnpJakp4dl84dEVBWVFTYXJpZFpldm9iamI2QVVRTzBZT3FfS3N0MW1vOEtFMzYyM2EtVkdWbEp2djVza0tqN3F1VDZja0taMGUwWG1KSUFTNnZ2Z1JObXIxRzRaTnNURTdxbjFDQ3BZaWFFa0tyU3dUTzhsc1ZUWVhFYmZUZ2ZyZDJqQmtmMW1xVkdGalBWOG55RmpIRG5CMnhXeHlZcjNIVzRQaWw4eHgyTlRXc2JNUVZwVE03Wlhya0pZeVY3QzlmVFdWTGUySkNSQ0ZjZVE?oc=5",
+   "norm": "russia ukraine truce kyiv reports 6 civilians killed 15 injured amid new year ceasefire",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions in Europe can create volatility in global energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Russia-Ukraine truce: Kyiv reports 6 civilians killed, 15 injured amid New Year ceasefire - The Times of India",
+   "topic": "Russia-Ukraine conflict",
+   "ts": "2027-01-01T09:18:00+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
   }
@@ -10510,23 +10526,22 @@
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 44
+   "fails": 45
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 53
+   "fails": 54
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T09:01:26.560319+00:00",
- "last_risk_check": "2027-01-01T08:31:09.845602+00:00",
+ "last_risk_check": "2027-01-01T09:31:10.165992+00:00",
  "last_wrap": "2026-12-31",
  "retries": {
   "056fa9b0753195ec": 1,
   "057d83e665aa83b3": 1,
   "07b5ca3a8f211dd4": 1,
-  "10bd7fd92f19ad7b": 1,
   "1237346e09ba9c45": 1,
   "15ca2945b50e9a07": 1,
   "19f5f102ecbaf4ab": 1,
@@ -10555,7 +10570,7 @@
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
-  "abc971bf3f38f5f9": 1,
+  "abc971bf3f38f5f9": 2,
   "ac649e20e7f13197": 2,
   "b9965c73a57aa2a8": 1,
   "b9d8aa0f1bb4ada4": 1,
@@ -10572,10 +10587,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 37,
-   "ts": "2026-12-18T10:45:48.070110+00:00"
-  },
   {
    "score": 37,
    "ts": "2026-12-18T11:01:18.963800+00:00"
@@ -11571,29 +11582,13 @@
   {
    "score": 59,
    "ts": "2027-01-01T08:31:09.845602+00:00"
+  },
+  {
+   "score": 59,
+   "ts": "2027-01-01T09:31:10.165992+00:00"
   }
  ],
  "seen": [
-  "4b620cc261716d58",
-  "81b3f81044a55e37",
-  "e05aa59ebdf2f2fd",
-  "e0202736d59123c3",
-  "7fbeb2b5178dd2f2",
-  "f5492f1d017680d9",
-  "54be7abb395baeb1",
-  "8d5ceef153f363f6",
-  "9d682e20d3d646f5",
-  "cd02c4c1283dda73",
-  "f91e14c3e0301d38",
-  "28fbcf2a11710d0c",
-  "7586210af4ddb2bb",
-  "f94991e61c1b4fd3",
-  "0b131d36490cf2aa",
-  "8037866a351458de",
-  "f1329b12d8e42935",
-  "e506512393ccff55",
-  "c12e4dba27a7b31c",
-  "aa2bbb5d06a989c3",
   "18311042c17452a4",
   "4840ea9512876827",
   "777e91e0c5da0e79",
@@ -15573,6 +15568,26 @@
   "7565b8c8f8d2cf31",
   "574333274651efb0",
   "589153439067585e",
-  "e54f727f0124d180"
+  "e54f727f0124d180",
+  "9c4ce905d888af60",
+  "4bea94f63afde9c3",
+  "bfd0984d7e4ac91c",
+  "f5fe65bd94367d20",
+  "1e075018d253cd36",
+  "941681c42dab63d8",
+  "6e4de1e8f26ffcc6",
+  "a6afa1eef943c0fb",
+  "24482103d48cea0b",
+  "559fdb390926de77",
+  "ea3869c66e7a687d",
+  "d58bdc3230c05d9b",
+  "820a5a55713c6a85",
+  "ed2a03ad1ec53f97",
+  "c3f6250b11d7305b",
+  "915743fed7cdc9e9",
+  "10bd7fd92f19ad7b",
+  "6931ee569c50bcbb",
+  "831fc8655a7d3232",
+  "7ef60011d17b4d8c"
  ]
 }
