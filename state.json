@@ -39,35 +39,19 @@
    "ts": "2027-01-01T13:31:10.756268+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive crude oil increases import bills for oil-importing countries like India, stoking inflation and putting pressure on the local currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdEUxbGpnSHhCSzFNWm9HaEw1LXlpbEhUYjBMdUNjcjhEUmY5al81Nnc4Y3NqWDR2b2p6eHpxRUo0RXJ4VjlDc0JWb0tQSEYzLXZxeGE0TUxMUllCLTBtWmVzRTM4c2MyR0lnem1DQWVzSjFXYkpTWFltc1VfZUR4NDZtQmlXckhlVklKNnRSRGN0SU0wZjFrSDNxWTRDVXFDajk5TWhMR0dSSGs1MjRqR09DRnJhZVVyYUxfWlBqOGtVckRuRW82UVI5M2x2NEM1UWZnWNIB2gFBVV95cUxOWnpVeDFVdDljYUtBektOakFlMUZXa040RFc4bGd6LUl4TEw2RXpMbkp0bjRvOVppNWZLRWNONHBoVUVIMkFlRzQ5NXQ2QWhOVlNsblRPa2xqbk1uM3czZmphbTVfUEg5VGYyekRncjNlSi1YUGd6elBha1hFMlpxNklZb213UndSZHhWQ1RUZnBkazNfX08zd3pGUWNoUkUxRXRrQm5YczdNMnhqZ3JTS0NaSXpvOXQ0Um5vQjR5RWphcy01VnZ5R3lHbFVrblp2ekJJWEJ0NWZtZw?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (Business Standard)",
+   "title": "Market regulator Sebi has withdrawn the extra disclosure rules for certain foreign investors and ODI subscribers.",
+   "ts": "2027-01-01T14:15:51.718269+00:00",
+   "verdict": "positive",
+   "why": "Markets care because easing rules for foreign investors can encourage more overseas money to flow into Indian stocks."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "inflation_growth",
-   "id": "3cbf1c9a7dc1b861",
-   "impact": 4,
-   "line": "Malaysian palm oil prices increased even though crude oil prices went down.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkhORHVCODZvZTl5MjVpcmxHRU1BNG16UkhwU1dGSFhoNHJjRnNCSHRYWXpnZllMYzVLVFRKVGZCVlNhMEZHRHNYVndyUU1NRGlfRk1aOFlFYXpWeVlwclJ4emhFcGh4VEdOeDB5Vk5CMTV3MXdJRlZZV1NwX01zY3VrUWdta2tvSUJwNXB1TjExd1gxLTluMnc4OVBRckt5VzU4?oc=5",
-   "norm": "malaysian palm oil prices rise despite a drop in crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher palm oil costs can squeeze profit margins for food and consumer goods companies.",
-     "sector": "FMCG"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "УкрАгроКонсалт"
-   ],
-   "title": "Malaysian palm oil prices rise despite a drop in crude oil prices - УкрАгроКонсалт",
-   "topic": "Palm oil prices",
-   "ts": "2026-12-30T12:49:28+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "currency",
@@ -10529,23 +10513,49 @@
    "ts": "2027-01-01T13:42:32+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "ec99d122828c2a9a",
+   "impact": 5,
+   "line": "Market regulator Sebi has withdrawn the extra disclosure rules for certain foreign investors and ODI subscribers.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdEUxbGpnSHhCSzFNWm9HaEw1LXlpbEhUYjBMdUNjcjhEUmY5al81Nnc4Y3NqWDR2b2p6eHpxRUo0RXJ4VjlDc0JWb0tQSEYzLXZxeGE0TUxMUllCLTBtWmVzRTM4c2MyR0lnem1DQWVzSjFXYkpTWFltc1VfZUR4NDZtQmlXckhlVklKNnRSRGN0SU0wZjFrSDNxWTRDVXFDajk5TWhMR0dSSGs1MjRqR09DRnJhZVVyYUxfWlBqOGtVckRuRW82UVI5M2x2NEM1UWZnWNIB2gFBVV95cUxOWnpVeDFVdDljYUtBektOakFlMUZXa040RFc4bGd6LUl4TEw2RXpMbkp0bjRvOVppNWZLRWNONHBoVUVIMkFlRzQ5NXQ2QWhOVlNsblRPa2xqbk1uM3czZmphbTVfUEg5VGYyekRncjNlSi1YUGd6elBha1hFMlpxNklZb213UndSZHhWQ1RUZnBkazNfX08zd3pGUWNoUkUxRXRrQm5YczdNMnhqZ3JTS0NaSXpvOXQ0Um5vQjR5RWphcy01VnZ5R3lHbFVrblp2ekJJWEJ0NWZtZw?oc=5",
+   "norm": "sebi withdraws additional disclosure framework for fpis odi subscribers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Easier foreign investment rules can increase trading volumes and activity for financial institutions.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Business Standard"
+   ],
+   "title": "Sebi withdraws additional disclosure framework for FPIs, ODI subscribers - Business Standard",
+   "topic": "FPI disclosure framework",
+   "ts": "2027-01-01T13:28:30+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 13
+   "fails": 14
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 13
+   "fails": 14
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T12:15:49.342531+00:00",
- "last_risk_check": "2027-01-01T13:01:27.792260+00:00",
+ "last_risk_check": "2027-01-01T14:15:51.718269+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10564,6 +10574,7 @@
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
+  "5aeccef2511193ea": 1,
   "5e3d1a2e914ec8ac": 1,
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
@@ -10587,7 +10598,6 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ec99d122828c2a9a": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -10596,10 +10606,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 44,
-   "ts": "2026-12-18T15:31:08.713622+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-18T16:46:09.330303+00:00"
@@ -11595,18 +11601,13 @@
   {
    "score": 59,
    "ts": "2027-01-01T13:01:27.792260+00:00"
+  },
+  {
+   "score": 59,
+   "ts": "2027-01-01T14:15:51.718269+00:00"
   }
  ],
  "seen": [
-  "fc23d9205aa06f77",
-  "d7b6b80b54cf7b92",
-  "feb53f2ff9737dd8",
-  "9d9f56ad8cb42dde",
-  "5d0c3d447cf95783",
-  "7b2b30e15c08738e",
-  "ec9b15aed8e7cdbd",
-  "02df2be92a226076",
-  "8997ea6bae551314",
   "75d85bc0cac6f615",
   "433eca51a8cda25c",
   "ba40e55890133bec",
@@ -15597,6 +15598,15 @@
   "339d35ebba143396",
   "66ab839019232476",
   "11c11a58dfb9495c",
-  "04e994aa6840ab0a"
+  "04e994aa6840ab0a",
+  "4ec28b79454f8a64",
+  "237962681ec7920f",
+  "75da5be484c434a7",
+  "494567715135dab1",
+  "22bb038ac66a5b8f",
+  "6832a3e5ba406b33",
+  "6f6e347e7ea9e2d3",
+  "79becb5b386e42e4",
+  "ec99d122828c2a9a"
  ]
 }
