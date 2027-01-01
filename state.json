@@ -209,36 +209,19 @@
    "ts": "2027-01-01T22:15:49.390038+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil price reactions during wars because disruptions can raise energy costs worldwide."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm9rQU5NUGw0LXpfMWhvX2RmR0pGWV9pMHlsTEJaNmhpTjVsSlE1aHZ3dml0YVB2bEdpcFprdk5wckpPcU51QWFNajVmb0prNGZzTURNaU1jejgxNlRMUHZrbnlMZDFMM2dzN1lNelJOeWV2WEpOLVdoRWd1T1o4YU9oczQ5YWVQMVdOdm1mNE9aTld2NlHSAZ4BQVVfeXFMTUlrcWJpUUR1cnJFWXN0emNYbXEzRmEybklXdFp0NmZDdHduN3hVT2VaS0dtSG1DV1NFRzNIM1R2Q1lLbm1wbF96cUVJQ1A0d3dhTG9aNjdoSk9mcnRKcjZVQ21rM0RONDZqV1NPNVFieVFlWFlsRHg4emZnMDQ2TTVNUlpwX205VDh2VFBIOUJMWHN2cHI5SnVoU3lKbEE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV)",
+   "title": "The temporary New Year ceasefire between Russia and Ukraine has officially ended.",
+   "ts": "2027-01-01T22:45:49.300334+00:00",
+   "verdict": "negative",
+   "why": "Markets care because hostilities between Russia and Ukraine can disrupt global supply chains, particularly for energy and food items."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "18bf403bbfe81193",
-   "impact": 3,
-   "line": "Ukrainian leader Zelenskyy demanded more air defense and tougher sanctions following a massive Russian attack.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0JnYkZSNE8wNkJCTks4MkRsdXRzaEh1UUNIbUdEc09tSXFGNFJ1YmFyOFdYUzM4YXFudHJCdTdRWk51UjMwRXpQZy10S1U5NVhFUE13RndDSmdXWXVkTHo5N1hoYzVBanlXa0tCMFBDSlpBV3RrQ09LVVY3Y2k1SlBRSzBKeWh5WXlrcUthSnRQRUxxX1gzRUJwR2hKWWlyNHFvWUVxTzczMHkzMkR5cTJPM3NuSDZ2bVRyWVVSazBQUEJHOFRVLW9ibklXeHVsckc0dngtTUQ1R3RhSUdFdGdpWEE2b3fSAdQBQVVfeXFMTVRvc1NCY3ZFMG5YcVI0ZnhsZU10ajNpc2NPY2Vtb3FUeHhMWTRBM1NHdkdabHFaOE9jdzNKUjlmbmdnVUpmU25ZLWE4WGxiMURSUmh3ZXRBdDRuRV9BdXN4MUtNYXVCdjE3NHpja3lSUl9Jb0J2VXllTFdLZEVUUVRQSGduV3JONXdfY3lkd0duSVJUNHh5dHNwNlJqTVl2RE5XRWhTQWZmUXJ3bkt1amlMNW5xcndCbVdIRkg0Ni02b0lZVlRLZS13blhfeVFIazdsLWE?oc=5",
-   "norm": "zelenskyy calls for more air defence tougher sanctions after massive russian attack on ukraine",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Geopolitical tensions in Europe can sometimes cause swings in global crude oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Tribune",
-    "Lokmat Times"
-   ],
-   "title": "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine - The Tribune",
-   "topic": "Russia Ukraine war",
-   "ts": "2026-12-30T17:22:15+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10708,17 +10691,43 @@
    "ts": "2027-01-01T20:25:26+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "a15851d4ac1a1270",
+   "impact": 5,
+   "line": "The temporary New Year ceasefire between Russia and Ukraine has officially ended.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm9rQU5NUGw0LXpfMWhvX2RmR0pGWV9pMHlsTEJaNmhpTjVsSlE1aHZ3dml0YVB2bEdpcFprdk5wckpPcU51QWFNajVmb0prNGZzTURNaU1jejgxNlRMUHZrbnlMZDFMM2dzN1lNelJOeWV2WEpOLVdoRWd1T1o4YU9oczQ5YWVQMVdOdm1mNE9aTld2NlHSAZ4BQVVfeXFMTUlrcWJpUUR1cnJFWXN0emNYbXEzRmEybklXdFp0NmZDdHduN3hVT2VaS0dtSG1DV1NFRzNIM1R2Q1lLbm1wbF96cUVJQ1A0d3dhTG9aNjdoSk9mcnRKcjZVQ21rM0RONDZqV1NPNVFieVFlWFlsRHg4emZnMDQ2TTVNUlpwX205VDh2VFBIOUJMWHN2cHI5SnVoU3lKbEE?oc=5",
+   "norm": "new year ceasefire between russia and ukraine ends",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Geopolitical tensions can create volatility in global oil and gas prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NDTV"
+   ],
+   "title": "New Year Ceasefire Between Russia And Ukraine Ends - NDTV",
+   "topic": "Russia Ukraine ceasefire",
+   "ts": "2027-01-01T22:25:33+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 48
+   "fails": 49
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 48
+   "fails": 49
   }
  },
  "initialized": true,
@@ -11777,14 +11786,6 @@
   }
  ],
  "seen": [
-  "d26aab9a1a97106d",
-  "04a3a035f76d2159",
-  "ab1a3c3712ea901b",
-  "15f97ac0501c876e",
-  "ae826e1fb94e801e",
-  "74e67f8fee98de5c",
-  "6f8d91055ec78236",
-  "57f875e96c7fc41a",
   "dfc9c868386926fd",
   "89c25bae7c32f8e0",
   "f011e009431be413",
@@ -15776,6 +15777,14 @@
   "0afd9aada6c043a5",
   "e6f8189fb03c6296",
   "b821694f11a07397",
-  "b8394a0079c4ec95"
+  "b8394a0079c4ec95",
+  "3a69e618a8e70263",
+  "c8745a44551954cf",
+  "b7eaf2fcba09634b",
+  "a320f046c4fa1c13",
+  "e7ee1ee86403807d",
+  "a3d6289965024dbd",
+  "4cef4e014298cd86",
+  "a15851d4ac1a1270"
  ]
 }
