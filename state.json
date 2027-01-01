@@ -59,88 +59,19 @@
    "ts": "2027-01-01T16:31:12.913957+00:00",
    "verdict": "negative",
    "why": "Markets care because rising raw material costs squeeze corporate profits, which can negatively impact the stock prices of manufacturing and cable companies."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmtPZkVKeEI3MXQtdFhHNEU3eWxYbGtIcnBEUDNaRE5aMnpOZFhSRjdfZlZfU0o3VnhQN0llWHcxNTRZdDlpZGFwci1YTlJBTDlPSVhYTnJZZ0FjX3ZPYnltT1BpS1RsMzdwZVcwUVZES1RjM3YxdXZKN1RvcWJlY0ZEamhTQXlqS2VuTzN2SkFVbkJlcGpDZDREMDVYMEJISmpCb1FZa3F4MTdnMF9RNGFsdlNIc2tNakV2aERSeWFiQUF3am1HbG5UT0NUaHJSRGV3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Informist)",
+   "title": "The value of the Indian rupee in 2027 depends on money from abroad, oil prices, and central bank reserves.",
+   "ts": "2027-01-01T17:15:51.021208+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about currency values because a weaker rupee makes imported goods and fuel more expensive, affecting inflation and corporate costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "840158f18584f3a3",
-   "impact": 5,
-   "line": "Pipelines bypassing the Strait of Hormuz serve as vital routes for Middle East crude oil.",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
-   "norm": "pipelines bypassing strait of hormuz provide critical outlets for middle east crude oil u s energy information administration eia gov",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Alternative oil pipelines affect crude oil transit safety and availability.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "U.S. Energy Information Administration (EIA) (.gov)"
-   ],
-   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T14:03:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "78045372c79440a6",
-   "impact": 5,
-   "line": "A news report discussed crude oil prices and what investors should watch next.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0w5SWlkdE82UzlFWG52czVGN21NUEwzN1hxOTlielpzWnA2MVIzMm5kRDRlX21SSjRkaTIyNnJSUVBzazNVSnJsYkFWbnp2OTRpQXJMMXdQVzVFWVdFcExSdHROb3VKMFhCd210bDZycm5BTTZXYlJwYUh2UXA5ZGxPQWxTbU9lQ0Q3M1FYTkZOenNfSGJ4WV9UT01rOWVfYlRCX0toSUJueF9nU2lHNGx5eVhnZmlGbG1IanpyVXc?oc=5",
-   "norm": "crude oil prices today what s driving wti and what investors should watch next",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "General discussions on crude oil prices affect energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "24/7 Wall St.",
-    "Yahoo Finance"
-   ],
-   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T14:54:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "8fd120b7e24d8686",
-   "impact": 5,
-   "line": "Morgan Stanley predicts the US Federal Reserve will raise interest rates three times in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjhUekd5OGpzdFNfMGwtcUpVVG5RQWdRNExURzZqU25IZjNpNk1FZWcyb0VrTTFabE1YUHhjNUFOWFZTOTUxMlhRQlB3Rk1iREtRcnJ6Tm8wUmRUMmIzV2l0Qmo3VGRVdG5ERHhlOEk0X3VWY2JiN01maS1MMlNKaHBkY2F6ZVB4TXZ5NmN5eDlFeEJ3OElYVkc1VnNjdks5ckdCY2NB?oc=5",
-   "norm": "morgan stanley forecasts three federal reserve rate increases in 2027 as inflation remains above target",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "US interest rate changes can affect global tech spending budgets and currency values.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "title": "Morgan Stanley Forecasts Three Federal Reserve Rate Increases in 2027 as Inflation Remains Above Target - Yahoo Finance",
-   "topic": "US interest rates",
-   "ts": "2026-12-30T14:24:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -6419,7 +6350,8 @@
     "Troy Record",
     "Los Angeles Times",
     "Dallas News",
-    "Hot Springs Sentinel Record"
+    "Hot Springs Sentinel Record",
+    "GreenevilleSun.com"
    ],
    "title": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026 - Barchart.com",
    "topic": "Oil and market turbulence",
@@ -10555,45 +10487,95 @@
    "ts": "2027-01-01T14:56:44+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "06b2da703bbb9888",
+   "impact": 5,
+   "line": "The value of the Indian rupee in 2027 depends on money from abroad, oil prices, and central bank reserves.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmtPZkVKeEI3MXQtdFhHNEU3eWxYbGtIcnBEUDNaRE5aMnpOZFhSRjdfZlZfU0o3VnhQN0llWHcxNTRZdDlpZGFwci1YTlJBTDlPSVhYTnJZZ0FjX3ZPYnltT1BpS1RsMzdwZVcwUVZES1RjM3YxdXZKN1RvcWJlY0ZEamhTQXlqS2VuTzN2SkFVbkJlcGpDZDREMDVYMEJISmpCb1FZa3F4MTdnMF9RNGFsdlNIc2tNakV2aERSeWFiQUF3am1HbG5UT0NUaHJSRGV3?oc=5",
+   "norm": "rupee outlook for 2027 hinges on foreign inflows crude oil prices and rbi reserve rebuilding",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil prices directly affect energy companies and import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Informist"
+   ],
+   "title": "Rupee outlook for 2027 hinges on foreign inflows, crude oil prices and RBI reserve rebuilding - Informist",
+   "topic": "Rupee outlook 2027",
+   "ts": "2027-01-01T15:06:25+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bd278b260b9b5918",
+   "impact": 3,
+   "line": "China has started storing crude oil again, which gives it more options to export fuel.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanRVNUlpcXJSZzBBYW5qeEl2NE1Xb09rbzh0dk1lUlV6VGNGNHNYdFpZYUlZTnJIS0lCRjhGU2JqSFd6MDBoZF92N0Z2R1hNTzR4NE00MUJyenhNT2s1SXJmd0lEcTNmbHp5dnVCY3JqOGRKUl94Y3lUNkVzQjZ1OHhPQXNhVzJuN0RlZEJHcGNyQmYxOUlPcGhMd0RYUGpreFE?oc=5",
+   "norm": "china resumes storing crude oil giving it fuel export options russell",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Changes in global crude storage and fuel export options can influence energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "China Resumes Storing Crude Oil, Giving it Fuel Export Options: Russell - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:10:47+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "7a36acc658bf7ea4",
+   "impact": 3,
+   "line": "Saudi Arabia's crude oil exports reached a seven-month high in September according to data.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXNHNEd5QUlhbFFuNHpKTTRXcU5TUTJOTzNZVW96UldNcVFHWlpjTVRiOW9XRmQwSmFqclVYdktJU1U4cV9oWlB3ZHJwaWFONENkOGtQN1BvTTF0cUVUYlNzR3ZkSnJZcU1MbkVRZHF6UkVnSUFFazE1aGhzbVdSVnN5bC1tOE5zYVpaSTM4Y3FZY21EZmlJZk9ZVzE5Nzd6SjQyTkZR?oc=5",
+   "norm": "saudi crude oil exports rise to seven month high in september data shows",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Fluctuations in global crude supplies impact oil-related companies and energy costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "title": "Saudi Crude Oil Exports Rise to Seven-Month High in September, Data Shows - EnergyNow.com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T14:11:14+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: Indian markets": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: Oil and energy": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: RBI and rates": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: Rupee and economy": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: Trade and geopolitics": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
-  "News: US Fed and global": {
-   "error": "HTTP 503",
-   "fails": 2
-  },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 25
+   "fails": 26
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 25
+   "fails": 26
   }
  },
  "initialized": true,
@@ -11652,36 +11634,6 @@
   }
  ],
  "seen": [
-  "642ed58d3e882227",
-  "d9e1334079c26171",
-  "c86798f2d8961bbc",
-  "c7cbfe26ab301420",
-  "945e837d3c5135b8",
-  "337101a9efda09ec",
-  "270c1749f0440d98",
-  "0e88006d5d295d5b",
-  "bdfb8fba99010e77",
-  "8d92b8b141f6b085",
-  "6bbf1b2df9f7b64e",
-  "ee6191b8ff700602",
-  "9ffcf6f3f19cfcfd",
-  "3bc8bb6a9e8ec35d",
-  "82f707d3d082098b",
-  "52ccc4723e47d320",
-  "61a16905660f90f2",
-  "259ad46c4cbe34f6",
-  "08b849f752cfdc7c",
-  "85b6abdb75c2710d",
-  "6c284f10ff40049f",
-  "e22d67f784ba1682",
-  "cef2d7f07b90ac21",
-  "e9ee7b75539e2f11",
-  "63e848e519e62a99",
-  "287cd2e967673eb1",
-  "578c9b6c46503b16",
-  "6f20f63253895226",
-  "4473549fa5c14620",
-  "c982e9ba49c26f01",
   "cd9cca1758830aad",
   "247d6973a8a07515",
   "a39b09dad253e44d",
@@ -15651,6 +15603,36 @@
   "a33cb6e1d18f7970",
   "6e19dfa6a14358d1",
   "b36a37260336cd94",
-  "de000bc6d1822caf"
+  "de000bc6d1822caf",
+  "a75ace6caedd9176",
+  "db725aa4931cdd1e",
+  "f38917c062b2b144",
+  "d0315f8c684cecc5",
+  "3a659212b12b4907",
+  "2e4c892671945377",
+  "534d52cba1f5ef9d",
+  "9d1fe886c23beec2",
+  "77039821b11f8691",
+  "712d39f30eecbd10",
+  "3dc7712c08b46837",
+  "eb6db9a7268c6983",
+  "002e66ee0b88f591",
+  "1e5ed1ac1412ef02",
+  "69dfaa07dd95dec4",
+  "8bd6c4c7bb19f38b",
+  "6406d7c37f1f208a",
+  "edb6dff851ea86bc",
+  "432af6f8f461cfce",
+  "fd35d86a6842c9ce",
+  "f556ed88491c124c",
+  "d14b7755f688daa5",
+  "d1fb40cc0fc0ae99",
+  "5740ca3effa6565d",
+  "a0a82643dd102fda",
+  "4cdd0156022117ce",
+  "06b2da703bbb9888",
+  "7b750343638f36d9",
+  "bd278b260b9b5918",
+  "7a36acc658bf7ea4"
  ]
 }
