@@ -119,35 +119,19 @@
    "ts": "2027-01-01T18:15:49.943645+00:00",
    "verdict": "negative",
    "why": "Markets care because oil price changes affect inflation and import costs, especially for countries like India that buy oil from abroad."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1RsenJNV09POWd4M1dMN3BFM0QtR2t1end3X2NyOEFHQ3FfTXdMYUpoYXBoMDduZGJoR2cwRkJGTEJTQXl5MldKLVowdEFvU0RIdjJTaVYzRnBqTTg1WlQ1UTY0NHN4UVhYY0g2YUUyVGN6Vjc2cmJ5NnpQTE1wdDF4Qk1jNGp4RVlmU2VFY09EM3Q1?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ET EnergyWorld)",
+   "title": "Brent crude crossing 90 dollars per barrel impacts the Indian economy.",
+   "ts": "2027-01-01T18:31:13.066652+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs for India, which can weaken the rupee and push up inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "39d74270c8d6c646",
-   "impact": 5,
-   "line": "US crude oil inventories rose by 4.960 million barrels, defying expectations of a drop.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVXNFd2prd2hHczRwYUZhcGtRNDIwNVp0NGZaalhacjhZX0loMjFwZlNQU2FQNHFfLThPeExRNVExaWF3T0t0cDBSa0dqNDk0RnVweTF6VGd5LXJkQzhrY0d5OWpLZFB2SGxVbVhBQXdQSjA1elZ2NHp2WEd6dlBITkR2QkMtUEE1UVhUcy1OYVo4SmRZbUptTUtn?oc=5",
-   "norm": "us crude oil inventories rise 4 960m vs 2 100m expected",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher US crude inventories can put downward pressure on global oil prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "investingLive"
-   ],
-   "title": "US crude oil inventories rise 4.960M vs -2.100M expected - investingLive",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T15:39:15+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10599,17 +10583,43 @@
    "ts": "2027-01-01T18:08:35+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "c820a3f3616be4d4",
+   "impact": 7,
+   "line": "Brent crude crossing 90 dollars per barrel impacts the Indian economy.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1RsenJNV09POWd4M1dMN3BFM0QtR2t1end3X2NyOEFHQ3FfTXdMYUpoYXBoMDduZGJoR2cwRkJGTEJTQXl5MldKLVowdEFvU0RIdjJTaVYzRnBqTTg1WlQ1UTY0NHN4UVhYY0g2YUUyVGN6Vjc2cmJ5NnpQTE1wdDF4Qk1jNGp4RVlmU2VFY09EM3Q1?oc=5",
+   "norm": "90 per barrel brent crude impact on india tag energy",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher crude costs can impact oil-sensitive companies and profit margins.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "ET EnergyWorld"
+   ],
+   "title": "$90+per+barrel+brent+crude+impact+on+india | Tag | energy - ET EnergyWorld",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-01T15:01:40+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 30
+   "fails": 31
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 30
+   "fails": 31
   }
  },
  "initialized": true,
@@ -11668,12 +11678,6 @@
   }
  ],
  "seen": [
-  "cc243d6a6430f9d6",
-  "10d82deeabda4242",
-  "f75476898e0722ba",
-  "b33ec6acc032acd5",
-  "1b0b817ca717f7ee",
-  "c52c86ba76a2a6d3",
   "c91bfa96ced75be3",
   "37caf96380e757c9",
   "15ba870d4c4a88b0",
@@ -15667,6 +15671,12 @@
   "f4e0d4bd6ece98e2",
   "d8942d7896cc57ab",
   "074a0939d8eb3a33",
-  "ff9685f86e874e92"
+  "ff9685f86e874e92",
+  "c3bf8a2a5e948361",
+  "36c6c7181fa855d3",
+  "91f2a11e6d248e48",
+  "654254560241c335",
+  "3b8b3c79b9ae43ef",
+  "c820a3f3616be4d4"
  ]
 }
