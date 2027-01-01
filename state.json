@@ -39,81 +39,29 @@
    "ts": "2027-01-01T16:15:51.290496+00:00",
    "verdict": "negative",
    "why": "Markets care because a sharp rise in gold loans points to financial stress among ordinary families, which can reduce their ability to buy other goods and services."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjhYTWUzSVVkdm1hV25xRHQ5OVcySVFHMFFvbXV1YzRlWmx1VGM4ckI4dzZaNC1tZEdCUUpxb2x5cnA1WFpBajNib01wM01WRTFJRHk1TGNwUjk4MVhfYU9kTWRDYjNSalo2QjlWLTlPVHFyWVpXYzJnRG13X09xaGU2LUR1MDFSTkoycVZzWkthNmxFbnlWUzlMS2MtVzdDZm00R25lTUZnVzFta01sWjVGbTJIYllRMXRiQ0R3LVBXU1J4cVAyRQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (EnergyNow)",
+   "title": "An article discussed differences between oil benchmarks and the Iran war.",
+   "ts": "2027-01-01T16:31:12.913957+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because conflicts involving oil producers can disrupt supply and raise fuel prices. Higher oil prices can push up inflation in importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTXRRV3ZETFJ3RlVPcWpZcndxNVBiVnBUY3pTaTdZZ1l5c3BCa2RwZE9UWDd3bm0xS2JhcFdNTHFDWUxlc0FFOXdGVGIzN0E3NWVoenlpNWVVNGNSaHp0NVZKaU82ek1IXzlJelhDT2ZaeUp4eV90ZzFYSFI5cjJ3bjJET0VfQ2gzNDF6azlQaHZOZWwzMVFuNEFpLW9UQml6eVhYVzBrWHZJTk9QQ0NrY2EzVnJ4cmdkeG9hMkZhM1VQUVdwYnM3WFFWNFpCcl90WmdFdGRhZlY5NVNxdVFlS0pucXEzNDZhSE5FNTlxdkRZbXBMaW1Hanh30gH_AUFVX3lxTE5RcHJvYno0d2t6bE1pbFpxbXcxVkJpbzhJOU9PVUxaUklWT1h0emFvcFV1dkpxWkZPZXExSUY5ZVRYSGtha1pUc1R6Sl95TXRaZE5jMkJLdTJZc2NXOGMyejZDS3JoNkNqQ1pYOW5LQlFBRmN5TkFON0JOZjI3WjRpam1SSmJzd2cwWjlPWkVOck96UUxJQnVIRzN4SEk5UjRJSUJvV0wwSlUxSGllMHZGWktHRlg4U1FDT1RUWXp2SWJpWEJXNFZsRTJyUHJ0Q09MMEpIcFQ5ckotWTZqMzRiR3ZEYlNwc1BjcnphaDZ1SHY5aUJiaGU4MUE0dkFmRQ?oc=5",
+   "sec": "Infra",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "US President Trump's proposed copper tariff could push up raw material costs for Indian cable companies.",
+   "ts": "2027-01-01T16:31:12.913957+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising raw material costs squeeze corporate profits, which can negatively impact the stock prices of manufacturing and cable companies."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "6abbe8529399079e",
-   "impact": 5,
-   "line": "US inflation remains high, meaning the US central bank may keep borrowing costs elevated for longer.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
-   "norm": "us inflation stays hot why the federal reserve may keep interest rates higher for longer",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign funds moving out of emerging markets can pressure local financial institutions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "kalkine.ca"
-   ],
-   "title": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer - kalkine.ca",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T13:58:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5d2903846efbac9b",
-   "impact": 3,
-   "line": "Crude oil price trends depend heavily on China's future demand.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOWkzWWN3M1ZSek9wYm5KdVlxRjFLQ0pkVnM4VkYtc3dUbnl2ak9RQ3pvNm5ZUnV2OTByVU11Yll1V1IyNUhnSnJxNHhpekd5dlBCMzdiMzNrc3hOb2NvZk1rRDh4Z0laeDF6dWt6bnZrUnpWR25nTm1xNXNKOUQwSGhJRXhjN3c5UndOLUhEMzJXNDhFM2RFV2xFbFNYLU90dTVhX3h4ZllzZ01CcW9pUlVVNG9nSDZZb21QRUN1NmhJMkVUcnppaUJFVEZEelUzelMybEFlWnc3UU9mc1BDSFF3?oc=5",
-   "norm": "brent s outlook hinges on china s oil demand forecast as of 30 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil demand trends affect energy companies and fuel pricing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "LiteFinance"
-   ],
-   "title": "Brent's Outlook Hinges on China's Oil Demand. Forecast as of 30.12.2026 - LiteFinance",
-   "topic": "Crude oil demand",
-   "ts": "2026-12-30T12:13:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "corporate",
-   "id": "41556eb5161999e8",
-   "impact": 3,
-   "line": "An industry body has asked the government for tax and customs duty changes for electronics in the upcoming Budget.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFE5VE1IaTFDUC15UGZTOU5JSVMwUjlOUlRFdEJjcTRHd0txU3otRFlnMTVuODRSSENQZlVHZlZ1VnVVby1yZ0JjbEV3VW9pQlpLU1F4eWxFak8ydFVpR3AyR2RaMEpyWlFzaDdybmhHTHNJVnNodGtMRlZhVGtkMzJkaHV5SXoySTkycVJzdFBBQWlVcDhFVkVlVVl1Z1Q2dGV5M0NHNUQ4TVpyLUZkdVJ1Ylk0MnhLeDFRZVpTRQ?oc=5",
-   "norm": "consumer durables electronics need customs duty tariff classification measures in budget industry body",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "tennews.in"
-   ],
-   "title": "Consumer durables, electronics need customs duty, tariff classification measures in Budget: Industry body - tennews.in",
-   "topic": "Consumer electronics budget",
-   "ts": "2026-12-30T14:24:18+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10529,17 +10477,95 @@
    "ts": "2027-01-01T13:32:29+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6e19dfa6a14358d1",
+   "impact": 5,
+   "line": "An article discussed differences between oil benchmarks and the Iran war.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjhYTWUzSVVkdm1hV25xRHQ5OVcySVFHMFFvbXV1YzRlWmx1VGM4ckI4dzZaNC1tZEdCUUpxb2x5cnA1WFpBajNib01wM01WRTFJRHk1TGNwUjk4MVhfYU9kTWRDYjNSalo2QjlWLTlPVHFyWVpXYzJnRG13X09xaGU2LUR1MDFSTkoycVZzWkthNmxFbnlWUzlMS2MtVzdDZm00R25lTUZnVzFta01sWjVGbTJIYllRMXRiQ0R3LVBXU1J4cVAyRQ?oc=5",
+   "norm": "core differences between west texas intermediate wti and brent crude and the affect of the iran war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil conflicts affect global crude prices and energy company stocks.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "EnergyNow"
+   ],
+   "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T13:04:26+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "b36a37260336cd94",
+   "impact": 5,
+   "line": "US President Trump's proposed copper tariff could push up raw material costs for Indian cable companies.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTXRRV3ZETFJ3RlVPcWpZcndxNVBiVnBUY3pTaTdZZ1l5c3BCa2RwZE9UWDd3bm0xS2JhcFdNTHFDWUxlc0FFOXdGVGIzN0E3NWVoenlpNWVVNGNSaHp0NVZKaU82ek1IXzlJelhDT2ZaeUp4eV90ZzFYSFI5cjJ3bjJET0VfQ2gzNDF6azlQaHZOZWwzMVFuNEFpLW9UQml6eVhYVzBrWHZJTk9QQ0NrY2EzVnJ4cmdkeG9hMkZhM1VQUVdwYnM3WFFWNFpCcl90WmdFdGRhZlY5NVNxdVFlS0pucXEzNDZhSE5FNTlxdkRZbXBMaW1Hanh30gH_AUFVX3lxTE5RcHJvYno0d2t6bE1pbFpxbXcxVkJpbzhJOU9PVUxaUklWT1h0emFvcFV1dkpxWkZPZXExSUY5ZVRYSGtha1pUc1R6Sl95TXRaZE5jMkJLdTJZc2NXOGMyejZDS3JoNkNqQ1pYOW5LQlFBRmN5TkFON0JOZjI3WjRpam1SSmJzd2cwWjlPWkVOck96UUxJQnVIRzN4SEk5UjRJSUJvV0wwSlUxSGllMHZGWktHRlg4U1FDT1RUWXp2SWJpWEJXNFZsRTJyUHJ0Q09MMEpIcFQ5ckotWTZqMzRiR3ZEYlNwc1BjcnphaDZ1SHY5aUJiaGU4MUE0dkFmRQ?oc=5",
+   "norm": "explained how polycab kei and rr kabel could face margin pressure as trump s 15 copper tariff sends prices soaring",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Higher input costs from expensive copper can hurt profitability for cable and electrical infrastructure companies.",
+     "sector": "Infra"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring - Livemint",
+   "topic": "Copper tariff impact",
+   "ts": "2027-01-01T16:08:07+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "corporate",
+   "id": "de000bc6d1822caf",
+   "impact": 3,
+   "line": "India has reduced import taxes on certain British whiskies and wines from Australia and New Zealand.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRTVoZ1J4SXZHMXN6U01xOHY1STl5ekJIc1ZHZG9XTFgxN2c3ckJqX3N4YlJlWjhXVDc1UXNqcmsxMlRkTUJwbHFqWVgtWl9wYk9PZFJFUm5VMjNla1BHQXh3MWRwRGVPS01vZWRpNzJfNjF1ZEpBMEpxempDaGRJUmR5Nm1DRzRvN2FIV004RXhzbWd6VDJMVFJEeUlmalhLZzdUaVJ0dHFpdzgwNWJrd3JOTDJjSzRPak9tTXlEN2NIMHBtMUZ5YzdzUHhGZ9IB0wFBVV95cUxPMUNoV3Q3VjNkTjZ0RldYM3lodGFUdi1kaDBFYVZ0MzBFVWpjcURRT2hTVVl4T3hEU2ZoV0FoNDQwSUNLNDFwZDdFRnhsWXhNWGhEX2o0bWY5UXo0aUNxc1hMWWRkLUw4bEozRU5HbE0wd29PRzNfb2E4RlVHWDlKdVFhOTVOU3VfMy1Sb2dwb2JXX3l5eUpyM2ppb3dTWmowMFJxWW5lWFlXRXpzY1BnNFdFS0hTVk5pTHJYbHBKaktkZmw2b1lzOWxsY1dvY2xFU21z?oc=5",
+   "norm": "india cuts tariffs on select british whiskies and wines from australia and new zealand",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Lower import tariffs on select alcoholic beverages can benefit companies involved in beverage distribution and retail.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "Vinetur"
+   ],
+   "title": "India Cuts Tariffs on Select British Whiskies and Wines From Australia and New Zealand - Vinetur",
+   "topic": "import tariff cuts",
+   "ts": "2027-01-01T14:56:44+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 22
+   "fails": 23
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 22
+   "fails": 23
   }
  },
  "initialized": true,
@@ -11598,21 +11624,6 @@
   }
  ],
  "seen": [
-  "0d3437713fcab00b",
-  "8bb87dd607dff528",
-  "f8099df5a3200b9b",
-  "5e0bc5c48592c25b",
-  "432af6f8f461cfce",
-  "34e72491ec87bf6a",
-  "7526283bda3afecf",
-  "42f0a569adf4ed78",
-  "a79f224fdc852863",
-  "1f3d4f5c27f4c8e4",
-  "257dbb716092fd3f",
-  "d0421ba5b5d9e7dc",
-  "afeb0a60b6102c7c",
-  "3db5d271bf86d623",
-  "1dd5da1e6fcccc8c",
   "642ed58d3e882227",
   "d9e1334079c26171",
   "c86798f2d8961bbc",
@@ -15597,6 +15608,21 @@
   "29228f4f4b5b051c",
   "dbee654533079d3f",
   "626b9a19924cf497",
-  "a4a3df8d01295124"
+  "a4a3df8d01295124",
+  "202075ba83a02932",
+  "e09ab11383c89e06",
+  "15683390566a6fbd",
+  "f24fcdce34f4fa8e",
+  "ee71034bbbb0068e",
+  "445fba047da0fdee",
+  "0ca7a66434ba9662",
+  "b69e8bfc637f57cd",
+  "6f7d4802056518ed",
+  "4b0efdca4ca5ff84",
+  "76c1fdadf21b6a08",
+  "a33cb6e1d18f7970",
+  "6e19dfa6a14358d1",
+  "b36a37260336cd94",
+  "de000bc6d1822caf"
  ]
 }
