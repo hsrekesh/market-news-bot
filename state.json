@@ -19,35 +19,19 @@
    "ts": "2027-01-01T09:31:10.165992+00:00",
    "verdict": "negative",
    "why": "Markets care because rising oil and commodity prices push up overall inflation, which can lead to higher interest rates globally. This affects borrowing costs and investment flows into emerging markets like India."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmRQWXlGa29peWltUXpaSjdNanlkalJxSGxCbzJJVE10SWp3dWlaNjVJakQtYTNZc3JoZW5wYlk0WThNN2V3aUY3V1dIamhEVEFnX1VwUnlCcTZPMUV0Q3NaNHUtM1dNODRJX20yODJ5dDRKUEZuMWp5WmVGVnV2NXRZQTd5eGpabVA1RllB?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Pluang)",
+   "title": "Brent crude oil prices rose by more than 6 percent to near 90 US dollars.",
+   "ts": "2027-01-01T10:31:09.745165+00:00",
+   "verdict": "negative",
+   "why": "Markets watch oil prices closely because they influence fuel costs, inflation, and corporate expenses."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "fec06db457376cdd",
-   "impact": 5,
-   "line": "The Reserve Bank of India reported that the country's financial system remains strong and resilient against global risks.",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
-   "norm": "rbi releases the financial stability report december 2026",
-   "official": true,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Report shows strong balance sheets, improved asset quality, and good capital buffers.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "title": "RBI releases the Financial Stability Report, December 2026",
-   "topic": "RBI Financial Stability",
-   "ts": "2026-12-30T10:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10522,17 +10506,43 @@
    "ts": "2027-01-01T09:34:31+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "a078268db7871349",
+   "impact": 6,
+   "line": "Brent crude oil prices rose by more than 6 percent to near 90 US dollars.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmRQWXlGa29peWltUXpaSjdNanlkalJxSGxCbzJJVE10SWp3dWlaNjVJakQtYTNZc3JoZW5wYlk0WThNN2V3aUY3V1dIamhEVEFnX1VwUnlCcTZPMUV0Q3NaNHUtM1dNODRJX20yODJ5dDRKUEZuMWp5WmVGVnV2NXRZQTd5eGpabVA1RllB?oc=5",
+   "norm": "brent rose more than 6 to near us 90 after rep",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude prices generally benefit energy and oil exploration companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Pluang"
+   ],
+   "title": "Brent rose more than 6% to near US$90 after rep... - Pluang",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T10:21:24+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 48
+   "fails": 49
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 57
+   "fails": 58
   }
  },
  "initialized": true,
@@ -11590,25 +11600,6 @@
   }
  ],
  "seen": [
-  "f596b82cee816b76",
-  "d82f15accd082aa5",
-  "d8026c6039fe9326",
-  "d830223f6bf6c212",
-  "0e6d734880b75ce4",
-  "e99723bba831aa06",
-  "20851403ab450efa",
-  "53bfac704c5d2193",
-  "a58f192cbad49398",
-  "c9e77914d42a45a8",
-  "6e2594d25a16e804",
-  "913d64ef994af534",
-  "78c6b5389c657952",
-  "7703011fb26717c3",
-  "09cf0cb07f875afc",
-  "e9b72a3f87c86b1b",
-  "46f10be78b4be5a2",
-  "ea40b61026dc71fc",
-  "a12f2c47a2b2299d",
   "36c3a1616b423ff6",
   "794f389048545e04",
   "07008accf6f6a561",
@@ -15589,6 +15580,25 @@
   "6c89ba9edca10132",
   "b20b9121340cc9d4",
   "5eaf02b6da529feb",
-  "73bf5146d89cec1d"
+  "73bf5146d89cec1d",
+  "18b1c12251cfee91",
+  "f6eb0bd480d734a4",
+  "94482287f51ee83f",
+  "a15e4f0da9fde270",
+  "7331eece5a705c13",
+  "49c2a15293898635",
+  "6082ce61c7b121c7",
+  "4e48a6871988c180",
+  "1527d95cda7cf10e",
+  "df1640b39173e598",
+  "a644dd6d3fd86b88",
+  "3e34de0bd7799509",
+  "618402d443bb8685",
+  "1cd24cb8fc74b19f",
+  "d779f142c9b9a588",
+  "3791d871982b619c",
+  "167b58dbcf5b37b8",
+  "788df022834f6575",
+  "a078268db7871349"
  ]
 }
