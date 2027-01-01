@@ -44,32 +44,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "1028759f0b73256a",
-   "impact": 5,
-   "line": "Brent crude oil prices dropped by nearly 5% due to negative technical market signals.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWRGMmdocGxxdm5LNHByT0JnLVpsa0RNSWcwODBGMHlrNk9kbjdITC1adGN1Q0R6QUxVMkFVUFNWdXdaUEM5Y3l0YVdvZ0RhVjJ4YkJwWUlkNWpLMGx0TUppNmpzRUdZbHc1TUpqNWVRZFQ2ZUh4YjNzSDN5cDZVQnNmaEhOSVlUU3dpeS1HLTJ4WmM?oc=5",
-   "norm": "brent crude slides nearly 5 as technicals stay negative",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude slides nearly 5% as technicals stay negative - Traders Union",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-30T12:07:33+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "inflation_growth",
    "id": "3cbf1c9a7dc1b861",
    "impact": 4,
@@ -10529,17 +10503,43 @@
    "ts": "2027-01-01T12:30:12+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "04e994aa6840ab0a",
+   "impact": 4,
+   "line": "Tariffs on Scotch whisky and British cars are dropping under an India-UK trade agreement.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDRuaTh6dll5eGxTMHRxS2pCTHJTWnJPQ0F2bFpsbm1LYlRkUk9OdTFQamdOUXBGRnFFVkk1cGVfRTctYXdCUVB0VWFfd2JIRGNYbEJxTk5mVzd4b0E4amZVWFJrZTNoelVXZDJmTlVhVHB0My1la2kxdXc3VnhuYktHVVR2OXZ0UFItVXQwa0xDRGJIWF9rZi1ROXFFczQ3MklzcFdfWm9hR3UzUjJ2MmdEaWVjSF9VcWlmNkQ3NEhpU2o4R1VjRNIBzAFBVV95cUxOdnlsMkpGc3VyUHZnRUZiZVB2TlJvZVFHMnppQlQ2RHotN1lJWlpLd2NPS1J2S2xWNFZ1dVZhUHBNUFJXZDZxeTlyWFYtbVFjVmR2M0pjbFV3clNONk1oRWFXNTdNYnNnTzhTQWlMNm4zVHF1czJfdzRfbE5NY3MxV2ZlWTVtSGtuR3pxcnp2NTJVVGg3SGVLeGY5QjY5MTJFZl9TaU1kWFRMR3k5d2tqMkdRbEN5RWh6WWR5dGhWV185ellPUmVPMFd1QVg?oc=5",
+   "norm": "india uk trade agreement scotch whisky british car tariffs to drop starting january 1",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Lower tariffs on British cars change import competition.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Tribune"
+   ],
+   "title": "India-UK trade agreement: Scotch whisky, British car tariffs to drop starting January 1 - The Tribune",
+   "topic": "India UK trade",
+   "ts": "2027-01-01T13:42:32+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 12
+   "fails": 13
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 12
+   "fails": 13
   }
  },
  "initialized": true,
@@ -10587,7 +10587,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
-  "ec99d122828c2a9a": 1,
+  "ec99d122828c2a9a": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -11598,20 +11598,6 @@
   }
  ],
  "seen": [
-  "c417d81be8faa1b2",
-  "2547f3dbdc761252",
-  "c46ed03b1f82b9de",
-  "e021eadaff1711de",
-  "5e1c372698a44c69",
-  "e46b58605a161355",
-  "f748fa0992485047",
-  "9e3deee425f4c6dc",
-  "761572f01da58a76",
-  "e49f8a8013ac4a46",
-  "2848431855b7cc36",
-  "728c574f58a1cecd",
-  "5390a945aa8d1ea9",
-  "ff0acde94709583b",
   "fc23d9205aa06f77",
   "d7b6b80b54cf7b92",
   "feb53f2ff9737dd8",
@@ -15597,6 +15583,20 @@
   "209a933315d5474f",
   "97e3ca0002555569",
   "d0810755b8e3c3bd",
-  "28c25534431b1afd"
+  "28c25534431b1afd",
+  "b4a3a0d68f61662c",
+  "bf1ab9322ff60276",
+  "f8679faefd0b7609",
+  "45b3fe9df9418266",
+  "ad90a7945fa238ef",
+  "42091933ca7a04cb",
+  "4d6b25c4c0368cf3",
+  "c3259f72b88a2f0d",
+  "ff7180e818f227b7",
+  "b95adfe6d2e7c072",
+  "339d35ebba143396",
+  "66ab839019232476",
+  "11c11a58dfb9495c",
+  "04e994aa6840ab0a"
  ]
 }
