@@ -159,29 +159,19 @@
    "ts": "2027-01-01T07:45:48.778977+00:00",
    "verdict": "negative",
    "why": "Markets care because higher oil prices increase inflation pressures and raise operating costs for businesses across many sectors."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dkd0xKUWtjMFM3LXl1Q29IM09OakJSZ2htTHhpNWpXeVRFTHQwRW16RWRFNDN0RWRHR3NxTnVtaERTdlFKanQweGI5UnFXNUVqUjNsTnJuLTRPSGJxSnREa0w5SmRpcWNqeGlybC00dEdfVk5ubWduX01qSjJ2R0dQU2lzOGJNR3c3U3ozaEpZMG1Yc2JaazhNSEZOQ0Vtc1JrVw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (联合早报)",
+   "title": "Crude oil led commodity gains in the year 2026 while precious metals saw a steep plunge.",
+   "ts": "2027-01-01T08:15:50.527180+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about commodity trends because oil movements influence inflation, manufacturing costs, and trade balances."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "fdba27eabf8b84b8",
-   "impact": 5,
-   "line": "The proposed India-EU trade deal discusses a 4 percent tax cut on yarn against an 11 percent cotton duty.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaVFJQzFpRktZOGhnT2toMjd0UWpqU0h1bjRHbUJoN1FQd1NxNW9sOGNwX2RDVldkNGU2aWJFU2d5dmIwUGg5dnNaLVJGSHY0TGFyeXpMa3VWMnVhM2ZoVG1INVMyMk9mYjJSWjlTc1FKTTNJSGMybENhZ2hyazNSXzdnZ1VDcnlLTG1XRFZ4LUNnRTNKUkc5bUhidEZQYVlybEZfbHd6cHFJdUVodEJOSFhZN1ZKSXRMSFJzNWJFQndlVkRxSHh6UENoRVdZYW5LMzdDUA?oc=5",
-   "norm": "india eu fta could a 4 tariff cut on yarn offset an 11 cotton duty",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Fibre2Fashion"
-   ],
-   "title": "| India-EU FTA: Could a 4% tariff cut on yarn offset an 11% cotton duty? - Fibre2Fashion",
-   "topic": "India-EU FTA",
-   "ts": "2026-12-30T07:45:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -8808,7 +8798,8 @@
    ],
    "sentiment": -4,
    "sources": [
-    "PrimeXBT"
+    "PrimeXBT",
+    "Money Morning"
    ],
    "title": "Brent crude jumps 7% to $90.33 as Trump weighs renewed Iran strikes - PrimeXBT",
    "topic": "Crude oil supply",
@@ -10641,17 +10632,43 @@
    "ts": "2027-01-01T07:31:22+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4bbc3249bbaf3788",
+   "impact": 5,
+   "line": "Crude oil led commodity gains in the year 2026 while precious metals saw a steep plunge.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dkd0xKUWtjMFM3LXl1Q29IM09OakJSZ2htTHhpNWpXeVRFTHQwRW16RWRFNDN0RWRHR3NxTnVtaERTdlFKanQweGI5UnFXNUVqUjNsTnJuLTRPSGJxSnREa0w5SmRpcWNqeGlybC00dEdfVk5ubWduX01qSjJ2R0dQU2lzOGJNR3c3U3ozaEpZMG1Yc2JaazhNSEZOQ0Vtc1JrVw?oc=5",
+   "norm": "crude oil leads commodity gains in 2026 as precious metals plunge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil led commodity gains in 2026.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "联合早报"
+   ],
+   "title": "Crude oil leads commodity gains in 2026 as precious metals plunge - 联合早报",
+   "topic": "Crude oil gains",
+   "ts": "2027-01-01T08:02:02+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "HTTP 404",
-   "fails": 39
+   "fails": 40
   },
   "RBI Press Releases": {
    "error": "HTTP 404",
-   "fails": 48
+   "fails": 49
   }
  },
  "initialized": true,
@@ -11709,18 +11726,6 @@
   }
  ],
  "seen": [
-  "acd12b3fc4c2813f",
-  "6daec344a903ed43",
-  "b4c1717da454bdf7",
-  "6481572246181f73",
-  "1748eeb0e94235f3",
-  "8119034ae6b30113",
-  "ac1585c905a4da41",
-  "eb2150b47b7bf90a",
-  "a202102cc1cc422d",
-  "a3408a02e5684dc8",
-  "e5765cb2f99d226e",
-  "7b7277e23605a39e",
   "276f2308148a197c",
   "b5655eb4898377ca",
   "3c63ecab335d4129",
@@ -15708,6 +15713,18 @@
   "41ffc5cd027fb78b",
   "763a33ca3f3a145e",
   "e31deab000eddb56",
-  "e34c1226b60062d8"
+  "e34c1226b60062d8",
+  "634039aa7d51a7c4",
+  "b12990bf31b39c58",
+  "66b5d5a109b01c82",
+  "3c9ada4d5ffdf579",
+  "7c342d670728bfe6",
+  "439db6f5e7623648",
+  "a26c5cd53b43412d",
+  "8865a12feebae820",
+  "f6849817814bd6ee",
+  "c71adad3b9d17b1c",
+  "4bbc3249bbaf3788",
+  "9fdd556a9f81c694"
  ]
 }
