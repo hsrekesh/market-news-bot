@@ -59,140 +59,29 @@
    "ts": "2027-01-02T13:45:51.952712+00:00",
    "verdict": "negative",
    "why": "Higher oil prices widen India's trade deficit and feed into inflation. That hurts investor sentiment and creates pressure on corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbEgybTZjZmpSRVVCN19SblpKMkhmZ2c5ZG1jZ3lMdFhrQ05XeEFia0hSOEhqRjB5VVc2MU5LMGNhVGV5c1pnc0paam1Za1EzdlBXZE9VdWZNQ0o3OFRMRGFPbFI1NHZrWXc1VzAxcDlRS3lmOWFuTUtVMTJib3YxWmJsRGdwTnFMZ2M3QlVKRnA1a3BWZEJQWE81cGEzY0FvWVNJM0QwUVZlUEdxdHRISHkwYXE5RXdDMFVhMGpYUlJFWjgxVFZ1Zk9YSkRuYjg0QmU0UmZOcXJFUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Benzinga)",
+   "title": "Crude oil futures jumped despite a warning from Trump to Iran.",
+   "ts": "2027-01-02T14:01:26.433439+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because rising crude oil prices can increase inflation pressures and import costs for oil-importing countries like India."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjlwaF9yWlA4ZTh1c0Q5eU1zbmJkaVBzTU5HdVJZdmczQzV4bDM0d3lwRk5McjU0czRrazl4bWFRamZaV1R5S0l1S0NiVkpUY2FHbV9JUWpyUzVwLTdvU2s1bG85QnBaUGdaUlM5RFA3TG5qX19Jaks3SlRIb2p0amh6c25BRjMwTmZLUFlOLVFBREU?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (RBC-Ukraine)",
+   "title": "Global oil prices jumped sharply following United States military strikes against targets in Iran.",
+   "ts": "2027-01-02T14:01:26.433439+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices widen India's trade deficit and increase the cost of doing business. This usually weakens the rupee and dampens overall stock market sentiment."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "currency",
-   "id": "f5e04b639c23be15",
-   "impact": 5,
-   "line": "The Indian rupee fell by 14 paise against the US dollar due to rising crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5",
-   "norm": "rupee falls 14 paise to 93 85 against us dollar amid crude oil surge",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher crude oil prices and a weaker rupee increase costs for energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The New Indian Express",
-    "Deccan Chronicle"
-   ],
-   "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge - The New Indian Express",
-   "topic": "Rupee value drop",
-   "ts": "2026-12-31T04:13:48+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "d64d6af02f3fd77f",
-   "impact": 4,
-   "line": "The RBI Governor stated that cyber risks are testing financial stability.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGtLOXpGVGZCUmJQZjJtVVIzUl9TSHNlS0ZqWFpCZWpXNVRYNmZ6SXBsYWNNZjByZ3M0TkY2cDhnaEdCT19kNUYxTFQwOFdWMmpLWlBfV0lMaW9HdTN1aXZaYkZJb2c5SnJKeXlFbElBMks2TzFpdFpKQjNaWk8xT0pqUjBtZXJpY2RVc2t2ZjZOcHdoRlJfaTJhUWVHeGJvRGhhTmFLMUVaZTNO0gG6AUFVX3lxTFBqc3JkNjJBcGN4OUFFblZTNjhHQms3eWVWRzRiM2ZDeUxRUUdDNXhsMVd0NHlNSklFVTFXX01mZjJ3LUxiSkJnSVZxS3hjNk8tX0p3R1h0MVRsanczYjF4SENVZDY2M2NWX1ZrN0dhSlRCVk82WGJROUg3SW1rUVdMaFo4VEw1b1M3NEU5SzVKYXl4dERLZUtWellBeG00OVlLWjRHNFhuQ20tUXVreWNRcTVIYUNIejVIdw?oc=5",
-   "norm": "cyber risks test financial stability says rbi governor",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Increased focus on cyber risks may require higher spending on digital security.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "The New Indian Express"
-   ],
-   "title": "Cyber risks test financial stability, says RBI Governor - The New Indian Express",
-   "topic": "RBI cyber security",
-   "ts": "2026-12-31T04:12:14+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d9a77caa7e317f32",
-   "impact": 5,
-   "line": "Indian stock markets are expected to open higher on the last day of 2026, helped by lower global crude oil prices.",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPdXBuSnNDWC1YZ1ZLRmFZUk41YWN1UWRPZ1ZUdzlJcW9DZzJuVTl3dkN3aHduNEtwT0tSdGN3dkVFNVVyYWt0LXZCYVFPcWlVOUpZUFdrNWpoT1ZCNUZiVFdvZFNRSjlNMzJRS3BfMkNZMkZkLUFSX0tpSGFjZm5JYU9oNVVCbUU4WG9UVWRvUWNqYXZ4cFY1cDJYRm1DVzZYSkx6ZjhDNVFjNUl0M1laZ190NTVtU0V2czZMNS1DS2pKdjczMVUxYUU1VGx1djZUR1E4RlEwRXRYRHg0WEI5N00wbklkUkFuODE0UU9CLVpiWnJDWVJJRkl4WWhNVS1CRUdPbzJTaFJmcmN1anlONlIxRW91U1FWd1Vr?oc=5",
-   "norm": "gift nifty futures signal positive open for final day of 2026 on dec 31 amid a 4 2 pullback in crude oil prices",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude oil prices improve overall economic conditions.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "GIFT NIFTY futures signal positive open for final day of 2026 on Dec 31 amid a 4.2% pullback in crude oil prices - Dailyhunt",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-31T03:28:43+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "d1808f13cbabcd02",
-   "impact": 3,
-   "line": "Global crude oil prices rose slightly after experiencing recent declines.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXdjVklxUWl6cW1IQW9MZnZsVkhJWC1Pc29ZbFRkLTVxWjcycklEdmV0TGxkM1ZHU1h4Z2F2NUoxN25QQU8tSkk0dkZzUEtKODBTdmgxNjhzcXF5NWRPQnE2S1RZM0hBX19YY3NxY3l1UFVRQWRVa3dfU0NpSzRtMTNBRkZDOW5qeGowc1RzZXFQbzA4UDZFdW1VMkw3eE9LX3Q4aQ?oc=5",
-   "norm": "us crude oil turns higher after recent declines as brent gains",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally relate to energy sector movements.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "US Crude Oil Turns Higher After Recent Declines as Brent Gains - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T04:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "004c402fd4e64f35",
-   "impact": 5,
-   "line": "Global crude oil prices rose again after dropping during December.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWW1fejlzTE9CNUlxSHpCV1YyV1dGVFRTdzNCekFKRTkyUnN4TUc1bkRfOGdENDdTTkpjNDAtMEZvazg3R1NtX19OcXpZTVZHYXI0MzFoTXVLT3BwaFc4UWZKaE1LNVRkcVhnel9Hb2NOVVNfQkRDWm8zTFRYalo2SVUzNVhpSS05dGkyMmZKYmpJNFplRWc?oc=5",
-   "norm": "brent crude oil rebounds following december retreat",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally impact energy sector dynamics.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Kalkine"
-   ],
-   "title": "Brent Crude Oil Rebounds Following December Retreat - Kalkine",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T04:20:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10624,23 +10513,163 @@
    "ts": "2027-01-02T12:08:29+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bee58bfa5c8f7a4d",
+   "impact": 5,
+   "line": "Crude oil futures jumped despite a warning from Trump to Iran.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbEgybTZjZmpSRVVCN19SblpKMkhmZ2c5ZG1jZ3lMdFhrQ05XeEFia0hSOEhqRjB5VVc2MU5LMGNhVGV5c1pnc0paam1Za1EzdlBXZE9VdWZNQ0o3OFRMRGFPbFI1NHZrWXc1VzAxcDlRS3lmOWFuTUtVMTJib3YxWmJsRGdwTnFMZ2M3QlVKRnA1a3BWZEJQWE81cGEzY0FvWVNJM0QwUVZlUEdxdHRISHkwYXE5RXdDMFVhMGpYUlJFWjgxVFZ1Zk9YSkRuYjg0QmU0UmZOcXJFUQ?oc=5",
+   "norm": "perpetual crude oil futures jump despite trump warning iran against energy attacks",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil futures reflect rising oil prices which directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Benzinga"
+   ],
+   "title": "Perpetual Crude Oil Futures Jump Despite Trump Warning Iran Against Energy Attacks - Benzinga",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T13:30:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9070c581929e56db",
+   "impact": 7,
+   "line": "Global oil prices jumped sharply following United States military strikes against targets in Iran.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjlwaF9yWlA4ZTh1c0Q5eU1zbmJkaVBzTU5HdVJZdmczQzV4bDM0d3lwRk5McjU0czRrazl4bWFRamZaV1R5S0l1S0NiVkpUY2FHbV9JUWpyUzVwLTdvU2s1bG85QnBaUGdaUlM5RFA3TG5qX19Jaks3SlRIb2p0amh6c25BRjMwTmZLUFlOLVFBREU?oc=5",
+   "norm": "oil prices surge after us strikes on iran rbc ukraine",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude producers benefit from higher selling prices while fuel marketing companies face higher input costs",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Rising fuel prices can discourage people from buying new vehicles",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher transport and packaging costs hurt profit margins for everyday consumer goods",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "RBC-Ukraine"
+   ],
+   "title": "Oil prices surge after US strikes on Iran - RBC-Ukraine",
+   "topic": "Middle East crude",
+   "ts": "2027-01-02T13:53:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "monetary_policy",
+   "id": "52e6eb8e1a5ed3bd",
+   "impact": 4,
+   "line": "The Reserve Bank of India kept the interest rate on Floating Rate Savings Bonds at 8.05 per cent for January to June 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTJuUU90WV9MYmc3c2lLb3N0SWFoTDZhYk1hbExaLWlJWm9kTDc4VkRKU05IZTUyUkFOYlVYTUVYMFFydnlaTDZUeThISERFZndUSTc1emkxV0xucU5rNnA1MmhsbUMwUFBjRmJzYVNLUnRFdzRnVDFYN2tYTEZKUXVBbXBhV2pnS3dxQUlCSnpQV3JtU0YyanhOeUtka05sOTJXVGNqRW02YU5vM3RhcXB1T0YxU1N5NlRiVHZrdnV6STDSAdABQVVfeXFMTlpYTkVTakg2dzdBYlAtcTJqb1gtNU43bExJeU52dlB2eXo0cG9fR0lORlRpSXNGbDF4Y0lHQU1VSFVjdEg2T0ZxaV9sS2NER3ZpS0hpVjlDSm9nMnAtd2dHOXd4cUFBckpHSV9TRlg4S0pOb1VvZHVRalpDbC12U0xQeXRuNGRxWnVlbU00UWVTR3FvTlJ5bzdZQUloaDdzVGNXSUQ3eW9jdk12Qm11NDZwN0tIcXdtdzd3T3BrMTdQTTY5V2NqWVY1ZUVRdDRtQw?oc=5",
+   "norm": "rbi keeps floating rate savings bonds interest rate at 8 05 per cent for january june 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Government savings bonds compete with bank fixed deposits for public savings.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "Outlook Money"
+   ],
+   "title": "RBI Keeps Floating Rate Savings Bonds Interest Rate At 8.05 Per Cent For January-June 2027 - Outlook Money",
+   "topic": "RBI savings bonds",
+   "ts": "2027-01-02T09:08:42+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "469e2c0f034b02ad",
+   "impact": 4,
+   "line": "A 15% US tariff on copper started on January 1, pushing copper prices and US Treasury yields higher.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkdtUVIwbHBWX19OLTh2azZnTE1QLUM4eEhPeTd0LUd1eTVobDB3dF9TUGNPWFZGNF9kMTJkUTBkajhlaGhWTVdTOVdwVWYtX29EMDBXTFlnQ0tOQmc0WW92azlfLXlQYTJjQ3NqOUlmNEtBWWtGVF91bGdPNGJJTTJqNGxzdjZqbU9uTGx0TEQ0QWxDVE9zT1NxWjNoV0xIZUl5dXhB?oc=5",
+   "norm": "us 15 copper tariff took effect jan 1 copper spiked and treasury yields rose",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Copper prices jumped, which helps primary metal producers but increases costs for manufacturers using copper.",
+     "sector": "Metals"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "ValueWalk"
+   ],
+   "title": "US 15% copper tariff took effect Jan. 1; copper spiked and Treasury yields rose - ValueWalk",
+   "topic": "US Copper Tariff",
+   "ts": "2027-01-02T08:20:06+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "640747c2638be06b",
+   "impact": 4,
+   "line": "Foreign and domestic investors recorded a net sell-off of ₹1,899 crore to start 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1J5ZEV2LVpORnowaGp6b0dvTExpRW5HekoxMXBMUHIyLUw4Wmw3bFF4WS0zQk5md0RLTXJocDYtOUpLbEZwQmJrOWFDdmk5aUJlQ2J5UWdpbW5IVmhRc2RxckFYT3pSaWRpSjJUZm9YVEQzbmVsakpPeFRkTUtTTzh3?oc=5",
+   "norm": "fii dii data 1 899 crore sell off opens 2027 fiis net buy 6 469 crore in a week",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Large institutional buying and selling affects overall market liquidity and banking shares.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 1,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "title": "FII DII Data: ₹1,899-Crore Sell-Off Opens 2027; FIIs Net Buy ₹6,469 Crore in a Week - NiftyTrader",
+   "topic": "FII DII trading activity",
+   "ts": "2027-01-02T09:57:41+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 111
+   "fails": 112
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 111
+   "fails": 112
   }
  },
  "initialized": true,
  "last_brief": "2027-01-02",
  "last_digest": "2027-01-02T12:01:24.287727+00:00",
- "last_risk_check": "2027-01-02T13:01:17.532622+00:00",
+ "last_risk_check": "2027-01-02T14:01:26.433439+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10658,7 +10687,6 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
-  "469e2c0f034b02ad": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10683,7 +10711,6 @@
   "b9d8aa0f1bb4ada4": 1,
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
-  "bee58bfa5c8f7a4d": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
@@ -10695,10 +10722,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-19T15:15:49.876876+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-19T16:31:06.006229+00:00"
@@ -11694,19 +11717,13 @@
   {
    "score": 54,
    "ts": "2027-01-02T13:01:17.532622+00:00"
+  },
+  {
+   "score": 54,
+   "ts": "2027-01-02T14:01:26.433439+00:00"
   }
  ],
  "seen": [
-  "a7c8501bc09396c0",
-  "863190206b211769",
-  "06b0a378e53f3414",
-  "5168b30cb27c25c8",
-  "5f456b147e419cb6",
-  "148701b271b52927",
-  "2aaf31ef07a0f5d5",
-  "bf1203ec4ac44c39",
-  "deb1f12a74108629",
-  "0742c7ae520feb60",
   "5b05ee89a1cf8a80",
   "b283454356064a23",
   "28f424367e600029",
@@ -15696,6 +15713,16 @@
   "48436a0cecdd167e",
   "e1da4cf8787ae2e6",
   "e0d10649c0562540",
-  "704b99e10fbe70f4"
+  "704b99e10fbe70f4",
+  "8cbe35ece3d5944e",
+  "c420764df1763e7b",
+  "aa95109ba1baffb9",
+  "cd69e3e35077c75d",
+  "ec23b2cffabecd38",
+  "bee58bfa5c8f7a4d",
+  "9070c581929e56db",
+  "52e6eb8e1a5ed3bd",
+  "469e2c0f034b02ad",
+  "640747c2638be06b"
  ]
 }
