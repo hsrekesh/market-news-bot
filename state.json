@@ -269,35 +269,19 @@
    "ts": "2027-01-02T01:15:51.101025+00:00",
    "verdict": "negative",
    "why": "Markets care because military conflict involving Iran threatens crucial oil supply routes like Hormuz, pushing global energy costs higher."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKR0dMWDM1T1hyT2JqMTZPVlpBczZhdFJIZ0NBRmFkZHoxQkhrOGdybmZFTHItYS1NUGZxUjdVTUxiR2s3MFV5UTBoRFRncXZ5dk1yX3pObVVRQQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (TOKENPOST)",
+   "title": "Brent crude perpetual price on a digital platform has climbed above $95.",
+   "ts": "2027-01-02T02:15:52.710029+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because higher oil prices increase import bills and inflation risks for energy-importing countries like India."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a8070c04e30dca0a",
-   "impact": 7,
-   "line": "Brent crude oil prices gained nearly 45% in 2026 as global supply and demand dynamics shifted.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcU9vakV5eHlJRGdiRGt0b2ZTdTdFSjNXNUlsNjhVbEtnX0t2ZVlEU1U1LVdyR3AtbEQ0VG5WZFk2VTZlSXVEazFMa3RtUTJORkxDb0I1WkNhT2ZpMDJKc2FpWmdxRkMyUjdjQnNSVDRGckhPTElfQVBIRXJzd1NCaVNBSk95eEpleWpLbk9lbGo4bVpONWtBVEhSanpkQTB4MHE1R3NaWGduSGc?oc=5",
-   "norm": "oil markets in 2026 brent gains nearly 45 as supply and demand dynamics shift",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally boost the revenues of oil exploration companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Forbes Middle East"
-   ],
-   "title": "Oil Markets In 2026: Brent Gains Nearly 45% As Supply And Demand Dynamics Shift - Forbes Middle East",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T17:17:46+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10761,17 +10745,43 @@
    "ts": "2027-01-02T01:04:56+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ae8a4e49baae4025",
+   "impact": 5,
+   "line": "Brent crude perpetual price on a digital platform has climbed above $95.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKR0dMWDM1T1hyT2JqMTZPVlpBczZhdFJIZ0NBRmFkZHoxQkhrOGdybmZFTHItYS1NUGZxUjdVTUxiR2s3MFV5UTBoRFRncXZ5dk1yX3pObVVRQQ?oc=5",
+   "norm": "hyperliquid brent crude perpetual climbs above 95",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly relate to the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "TOKENPOST"
+   ],
+   "title": "Hyperliquid Brent Crude Perpetual Climbs Above $95 - TOKENPOST",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T02:01:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 63
+   "fails": 64
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 63
+   "fails": 64
   }
  },
  "initialized": true,
@@ -10803,6 +10813,7 @@
   "6dee51885784ee2e": 1,
   "6fc88b75c2f58060": 1,
   "71f2ea525b22bebe": 1,
+  "74f6890611628ff6": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
   "799f776d73fd8439": 1,
@@ -11830,11 +11841,6 @@
   }
  ],
  "seen": [
-  "2a71c51698933e2b",
-  "f5f50377ea1276e8",
-  "958ea47ea83534cc",
-  "8d96e05dbf25db14",
-  "26a6f44332fc0053",
   "1952b0e31bc9d3af",
   "fd2bd93e9f51516c",
   "d88c904340e3b53d",
@@ -15829,6 +15835,11 @@
   "dae216cb39d2b0c9",
   "71d45a9eec6a94e8",
   "2dcbb17838f7fc5d",
-  "7a73c15a9fa879e0"
+  "7a73c15a9fa879e0",
+  "d78051dc005ae274",
+  "b0dd56ed8a0d75ed",
+  "4705753b8ff13976",
+  "b5c71c54078092de",
+  "ae8a4e49baae4025"
  ]
 }
