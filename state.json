@@ -109,61 +109,29 @@
    "ts": "2027-01-02T08:15:51.634037+00:00",
    "verdict": "negative",
    "why": "Markets care because selling by major investors can signal caution and lead to falling stock prices."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamV6dzVpYXBfMTEwT2w5QUNFQlRzYldkMVItZGhUdDlLeE9IY3FhT2hsNlZlQXlJMnhUeWZPWHVRMVFGRWFTRlFvRkdkSmJDMVEtNXVUWGNPMEVaYmZsZWEtT25iVUJQSENqNE1VeVotT1lXZDd0MWp1ZE1WSzBicUoxTE83NHYzTDZrdU1Hb3ZNdmpwVU1KQURjOUZ4WVVzRmJnNWJ2YWI0Mkh1cWpZcWNIN1BrSlIxYzdTZU04eEZ0bGExN1ZpT9IBzgFBVV95cUxOZDdMQmZNOV8wZDcwR0JNTEdSTzN0T2pqNTM4YlotUFBqUWNWT2p3U0Zidml6cmhxaGFoRVRLRU9oUFZtakZLaEhVVVYyeWREeHlua0luSHRzQXhjaEVDSlRTbElRVEdYMU9NTC03T0lYcFc0YmpqX0ZubERISnhIRmlsdGVfVEpxZGJKbWRvR1dldlh6RlgzYVlWVDk1SGRoZVEzNzdNNVhPUzN4OWJmSFBRa0ZoQVRicWNWZ2djbjdaSW5VazU2bkp2QTB0QQ?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Local mutual funds invested more money into new share sales than foreign portfolio investors in 2026.",
+   "ts": "2027-01-02T08:31:08.763818+00:00",
+   "verdict": "positive",
+   "why": "Markets care because a shift from foreign funds to domestic mutual funds means local retail savings are increasingly shaping company listings and market stability."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHItR1BXQWJ4cUFoNDFGRVN3UDB3RUpCTkZlQU91MmREMG1Wb183UHgtQzVndFZpbEZmaFBuSWxTT2RtczNWYnNXNTdPX3piQ1lKazdlMEM3SU56UmVXNmMzeVM3blZwVHBuWkYtY09ZZ0ZzRDJoUjBCUlhRWlFQTmxZeGZmYnNqd3lwTzU5dmNzcVk1VUVjbFNUS2R6elZvZXcxVEhic0VZWmJNbmlsQ0g4aDlWMUd6OUNxZkRjcHdTN0NoY1E?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (BW Businessworld)",
+   "title": "Foreign and domestic institutional investors have put fresh money into Indian share markets.",
+   "ts": "2027-01-02T08:31:08.763818+00:00",
+   "verdict": "positive",
+   "why": "Markets care because combined buying by both foreign and local big players provides strong financial backing and pushes stock prices up."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "global_macro",
-   "id": "f0424ce3fd990a8e",
-   "impact": 5,
-   "line": "Indian stock markets are expected to open lower due to concerns over US inflation and caution from the US central bank.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDRVUFVUbEEyQ2pibWF6czBYOGhQaGdST3dYN0Y1ZjItSmpnMmlwd0V2TEpobXFwMFRDSEZmVU9DNEk0SHI0dVkwNDQ0MFVYN3E3UkFSVURxdFpfeTZ1OU5iN29DU0ZVbE56TEFBTU1IeU5SMVk0Zk9FUDRMRVhwbnd4WV9oRWh4ZUdLai1qcW1zZThZb0pGb0xNWWdnWlZxcDM4MVRiWGtDYUpOVzN3?oc=5",
-   "norm": "sensex nifty seen weaker amid us inflation worries fed caution",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "US economic conditions and Federal Reserve caution can impact tech spending and stock performance.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Sensex, Nifty seen weaker amid US inflation worries, Fed caution - NewsBytes",
-   "topic": "US inflation worries",
-   "ts": "2026-12-31T00:43:01+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "f4a379d4e3c0a483",
-   "impact": 3,
-   "line": "Multiple crude oil tanker explosions caused a massive fire and evacuations in Brazos County.",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVEpiQVpYREo5MjNsdDk2Y3BUQ18ySVhGVFZVU3Z5WlVEOHhOMklFNTJoZV80V3ZQdXJTZ25IaG9COHpvcGJIa3FsczNseUFjWXZYZ2JvMHlXeGlsYjJIMzlhb2RuUzI5d0YyM3dvNDZHVHVrdTduRi10dTdwM0ZjSE5pdU14S2YzdnRLaEV5U01mbzBLQm5LWl9PTVAzdEx4cFgxTS1OWHE3RkMxWXJ1RFJma1FNQkw1UnpxZ3VVSXdnY0lnYTVNUHVPWkdiT0tKV1RueS0yaDd5d3FsXzd6U2dEb1d4bnlham5wNkZZN0NBaFBNTk5TaExsM055T29Ic05FZEJ0aWRuOF9BMVM1dmlmMHlDLTlwMmYyRVlJV09DTWxaTlJsdHdR?oc=5",
-   "norm": "officials give update on massive fire and evacuation orders following multiple crude oil tanker explosions in brazos county",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Local oil tanker explosions can cause short-term supply concerns and price volatility.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "KHOU"
-   ],
-   "title": "Officials give update on massive fire and evacuation orders following multiple crude oil tanker explosions in Brazos County - KHOU",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T01:06:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10589,17 +10557,63 @@
    "ts": "2027-01-02T07:04:13+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "cd40ba708e85802d",
+   "impact": 5,
+   "line": "Local mutual funds invested more money into new share sales than foreign portfolio investors in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamV6dzVpYXBfMTEwT2w5QUNFQlRzYldkMVItZGhUdDlLeE9IY3FhT2hsNlZlQXlJMnhUeWZPWHVRMVFGRWFTRlFvRkdkSmJDMVEtNXVUWGNPMEVaYmZsZWEtT25iVUJQSENqNE1VeVotT1lXZDd0MWp1ZE1WSzBicUoxTE83NHYzTDZrdU1Hb3ZNdmpwVU1KQURjOUZ4WVVzRmJnNWJ2YWI0Mkh1cWpZcWNIN1BrSlIxYzdTZU04eEZ0bGExN1ZpT9IBzgFBVV95cUxOZDdMQmZNOV8wZDcwR0JNTEdSTzN0T2pqNTM4YlotUFBqUWNWT2p3U0Zidml6cmhxaGFoRVRLRU9oUFZtakZLaEhVVVYyeWREeHlua0luSHRzQXhjaEVDSlRTbElRVEdYMU9NTC03T0lYcFc0YmpqX0ZubERISnhIRmlsdGVfVEpxZGJKbWRvR1dldlh6RlgzYVlWVDk1SGRoZVEzNzdNNVhPUzN4OWJmSFBRa0ZoQVRicWNWZ2djbjdaSW5VazU2bkp2QTB0QQ?oc=5",
+   "norm": "mutual funds overtake fpis in 2026 ipo anchor investments",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "Mutual funds overtake FPIs in 2026 IPO anchor investments - The Economic Times",
+   "topic": "IPO anchor investments",
+   "ts": "2027-01-02T04:20:46+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "c52d84798fca3158",
+   "impact": 6,
+   "line": "Foreign and domestic institutional investors have put fresh money into Indian share markets.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHItR1BXQWJ4cUFoNDFGRVN3UDB3RUpCTkZlQU91MmREMG1Wb183UHgtQzVndFZpbEZmaFBuSWxTT2RtczNWYnNXNTdPX3piQ1lKazdlMEM3SU56UmVXNmMzeVM3blZwVHBuWkYtY09ZZ0ZzRDJoUjBCUlhRWlFQTmxZeGZmYnNqd3lwTzU5dmNzcVk1VUVjbFNUS2R6elZvZXcxVEhic0VZWmJNbmlsQ0g4aDlWMUd6OUNxZkRjcHdTN0NoY1E?oc=5",
+   "norm": "fiis turn net buyers with rs 64 7 bn inflows diis maintain december buying momentum",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "General market inflows usually benefit major financial institutions and banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "BW Businessworld"
+   ],
+   "title": "FIIs Turn Net Buyers With Rs 64.7 Bn Inflows, DIIs Maintain December Buying Momentum - BW Businessworld",
+   "topic": "institutional investor flows",
+   "ts": "2027-01-02T03:22:01+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 89
+   "fails": 90
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 89
+   "fails": 90
   }
  },
  "initialized": true,
@@ -11658,13 +11672,6 @@
   }
  ],
  "seen": [
-  "b52fe94b54017300",
-  "eaf1e6898cf3e205",
-  "794c23f148a26c94",
-  "d8607fe27d89ba2d",
-  "d60b3b1d6e224d88",
-  "16a6acfabd493857",
-  "e12ac7aa28acc027",
   "48235bbeb1d24298",
   "137f76ca4af09906",
   "8137adbdca944e67",
@@ -15657,6 +15664,13 @@
   "2edbbdfeb42a52f3",
   "18c5059eb011f883",
   "5611efc06e8f9e59",
-  "9054e535bcb222dd"
+  "9054e535bcb222dd",
+  "1c9c70d760c68d49",
+  "26b3846c022812dc",
+  "6ad177c26e5c74e3",
+  "9aa589211be754e1",
+  "63ff3a10dbc1f33e",
+  "cd40ba708e85802d",
+  "c52d84798fca3158"
  ]
 }
