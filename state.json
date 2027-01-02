@@ -1,26 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "0536a485fbdeb29b",
-   "impact": 5,
-   "line": "A news program discussed expectations for US central bank interest rate hikes and inflation for 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90R0I5emktaEhYN2ZoUklQVXRxY2tvd1FHMncxd29xM1hPa1paTElWbmhRMVhyYW9yWjBoUkk4cmU5WjU1M0pJY1ZhUWlldVAzOV90cGdmTVNEb29fOE9Eam5vaDdJZ9IBa0FVX3lxTE9IaktObTd1UWtLZzNyWUVmRldJNkZNOU5GRzZRdkp1TWhfVE1oa19md3FMU2R5LU9POUNzSTVrOGtVeUpYMDZCbW5yM3VtMkVFV2hyYW1GUkJOak1GQ3NDMG9NenNFSHItU25J?oc=5",
-   "norm": "federal reserve interest rate hike odds and inflation outlook for 2027 fox 10 talks",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "FOX 10 Phoenix"
-   ],
-   "title": "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-31T03:44:27+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX3h4ZTh3LTNDb3VEOV9MckRUTzloY2U0WW9NMGlSdmdTejlNTC1EMEFaWjYxSTc2Y1lzSjA1UHFoNlhlTm1QOTJQVXZXNkxNVVN2YkxFclZkMEt6cGw0VDROMHVTRkhvN3p5VDZrRFBMUm1RZDdNUDBzZzVuX2RLRlVzanN1Nzc2dktQZk5UWWR0UjNxcU1rR25LRDFZT25nbm92ZFFTbmhlOElZQVc3N0lYUGxXZHAxZGJSR2taSVU4QdIBxwFBVV95cUxOZ05aMno4NkNrZXBEbnpDLVJDVHlGWXdFQTFvQkpRdWtHamRaMmtJTk01UUJMQTNERTBJZk1wYUdmeFZOcTQ4UWwzcEJLQ00ybG81SUEwLVNLNVd0dVFFajNidjh4WU1nMVB5cTdTUmNEaGthNFNQQ0tneFZGSW4zM2xDOWJvZnZWWXBpc2pTbnpTc2xrOGVuZkp2Y0FwYjFWQndiRUlPREtxUTlwNy1vQTlrNENmaEwwT1RSODJZWHZDSU5XVk8w?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (ET Now)",
+   "title": "The US-Iran war creates economic risks for India through oil and currency pressures.",
+   "ts": "2027-01-02T12:15:50.392127+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a widening war threatens vital energy imports, weakens the rupee, and drives up inflation in India."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10530,17 +10521,43 @@
    "ts": "2027-01-02T11:09:41+00:00",
    "unconfirmed": false,
    "verdict": "positive"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "c890059cfd51cfee",
+   "impact": 8,
+   "line": "The US-Iran war creates economic risks for India through oil and currency pressures.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX3h4ZTh3LTNDb3VEOV9MckRUTzloY2U0WW9NMGlSdmdTejlNTC1EMEFaWjYxSTc2Y1lzSjA1UHFoNlhlTm1QOTJQVXZXNkxNVVN2YkxFclZkMEt6cGw0VDROMHVTRkhvN3p5VDZrRFBMUm1RZDdNUDBzZzVuX2RLRlVzanN1Nzc2dktQZk5UWWR0UjNxcU1rR25LRDFZT25nbm92ZFFTbmhlOElZQVc3N0lYUGxXZHAxZGJSR2taSVU4QdIBxwFBVV95cUxOZ05aMno4NkNrZXBEbnpDLVJDVHlGWXdFQTFvQkpRdWtHamRaMmtJTk01UUJMQTNERTBJZk1wYUdmeFZOcTQ4UWwzcEJLQ00ybG81SUEwLVNLNVd0dVFFajNidjh4WU1nMVB5cTdTUmNEaGthNFNQQ0tneFZGSW4zM2xDOWJvZnZWWXBpc2pTbnpTc2xrOGVuZkp2Y0FwYjFWQndiRUlPREtxUTlwNy1vQTlrNENmaEwwT1RSODJZWHZDSU5XVk8w?oc=5",
+   "norm": "oil stock market rupee the economic fallout india could face from us iran war",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Threats to crude oil, LPG, and LNG supplies increase costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "ET Now"
+   ],
+   "title": "Oil, stock market, rupee: The economic fallout India could face from US-Iran war - ET Now",
+   "topic": "US-Iran war impact",
+   "ts": "2027-01-02T11:48:41+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 104
+   "fails": 105
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 104
+   "fails": 105
   }
  },
  "initialized": true,
@@ -11602,22 +11619,6 @@
   }
  ],
  "seen": [
-  "9f18f9013dd118c7",
-  "3354af105ef7b6ef",
-  "0a768fea09a81ade",
-  "78db544a95c7d74d",
-  "c0ae9dd0314b0696",
-  "d15cbbd804f69924",
-  "66ea77deffbb95b5",
-  "8763d990a69be959",
-  "c1c26b50a0c859cd",
-  "408f369f34f052a9",
-  "a346b1435d21882a",
-  "379e89f036d2474d",
-  "2b279fc461815977",
-  "a152316b85d2a85b",
-  "6c02d4762f6a4696",
-  "7363900597e62e3f",
   "2a5945abe6d1c670",
   "23c676e11373463a",
   "77323fa282a18dec",
@@ -15601,6 +15602,22 @@
   "1840fc4a1524d930",
   "5b3c857e807ee5fa",
   "3a170c18f7cbd717",
-  "383443c87e04b9e2"
+  "383443c87e04b9e2",
+  "e1d88fbb990e2924",
+  "2142e78d3fb3b448",
+  "8f5c32a9972aa132",
+  "75e40d313cb512de",
+  "cf25216bae83667f",
+  "9da9b61272d952f0",
+  "9a0c598549fccc7e",
+  "a91bd084f4b3492a",
+  "41a6e304db2b21ad",
+  "a0d9fa73d913f406",
+  "f4c0530abeb18c43",
+  "6b503d7bd1dc3e29",
+  "2bc1526238b543f3",
+  "2c6b0854eb6249ce",
+  "39cc5ae8622abc89",
+  "c890059cfd51cfee"
  ]
 }
