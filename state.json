@@ -89,35 +89,19 @@
    "ts": "2027-01-02T07:45:50.144716+00:00",
    "verdict": "negative",
    "why": "Markets care because higher crude oil prices increase import costs for countries like India, which can drive up domestic inflation and pressure the currency."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYXVhSThfTnNHR2xsRjE2Y3NQUUdhbjU0dXR1QkRJZkRaRHloUTFhUkd1QURqQXJiUjREWmZvajhPSVVEVVlpZ2dCSUU1azZlaG9hR3lLd1NBdzRQTjAydzI3TTdiQm9DTWgzYkpNZjQ0dXhIb2ZHb292MVAwRU9nMGxkdzhzZWlac293T1NLb3lzdUFiZ2pBc1dvYTRPVDU3TzhIZlg0QWpWUTJWcENXNEZpX3NKRlVCbkJ0X1lXdWd2eTF4ZzkwVnprd205ckVGM1BPYmFXVi1YU29aME5jNWVXOTRMNGdIbjdGalJDQk5sM3FLanpnRWZMdXQ2X3FFeGwzRDg4TnFTcEN3Z2fSAZMCQVVfeXFMTjNtMHZXb1g3U3EybGQ0X2dIRjJkQzJBR21fNm9TdEh0SERiWWZOaXRNdV9CMXBLLTZ1YnhSQUJzdHc3SnNEOEZUNW5aaUdOWmZ1TXlGUy1xNWtfbWNRYXYzRkRXWDgydVdRX29ZRDFPSmIyUUZSd0tFQ25Qai1CYy1tc3R2NERfQi1rNEQxZHRRMDc1SWItSnNLYUowb1hmaUc3OFl3QkVaaGs4ZnR6ZGVkQXNYT1oyY2pFNHZ1SEZKQmtacXlZWl9YWlM5Y2o2VjlWZFpkeFF1LU04LXhJSGpydHBpNmVaNWRXaGNyTjZGRHBPNDJLWUE4OVlQcWlOWU5uUEdmWGJ5OEp3VUhkRVVkZ1k?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Livemint)",
+   "title": "A report lists key money factors to watch in 2027, including the 8th Pay Commission, gold, oil, and interest rates.",
+   "ts": "2027-01-02T08:01:19.232770+00:00",
+   "verdict": "mixed",
+   "why": "Markets and individuals care because factors like interest rates, oil prices, and government pay commissions directly influence living costs, business profits, and overall economic growth."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "51c1aca564afd359",
-   "impact": 6,
-   "line": "The US central bank is leaning toward raising interest rates further due to ongoing inflation risks.",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lTldRdS03VG96dkFDMGZsbzlPa2FnZ3A0ZHhNMXZpbVliTDI4UldrcGZCVk45UTBndEU4Q18zWlNRTDlLRlVUeFpVaE1XNnl3emNXQ28ycEl3akM1TXRJT3V3?oc=5",
-   "norm": "federal reserve leans toward further rate hikes citing persistent inflation risks",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign investors pulling funds from Indian markets can create liquidity pressures.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "재경일보"
-   ],
-   "title": "Federal Reserve leans toward further rate hikes, citing persistent inflation risks - 재경일보",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T23:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10491,7 +10475,8 @@
    ],
    "sentiment": -3,
    "sources": [
-    "Reuters"
+    "Reuters",
+    "The Straits Times"
    ],
    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
    "topic": "Crude oil supply",
@@ -10575,17 +10560,37 @@
    "ts": "2027-01-02T07:31:12+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "other",
+   "id": "ae861160d22bf5d5",
+   "impact": 5,
+   "line": "A report lists key money factors to watch in 2027, including the 8th Pay Commission, gold, oil, and interest rates.",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYXVhSThfTnNHR2xsRjE2Y3NQUUdhbjU0dXR1QkRJZkRaRHloUTFhUkd1QURqQXJiUjREWmZvajhPSVVEVVlpZ2dCSUU1azZlaG9hR3lLd1NBdzRQTjAydzI3TTdiQm9DTWgzYkpNZjQ0dXhIb2ZHb292MVAwRU9nMGxkdzhzZWlac293T1NLb3lzdUFiZ2pBc1dvYTRPVDU3TzhIZlg0QWpWUTJWcENXNEZpX3NKRlVCbkJ0X1lXdWd2eTF4ZzkwVnprd205ckVGM1BPYmFXVi1YU29aME5jNWVXOTRMNGdIbjdGalJDQk5sM3FLanpnRWZMdXQ2X3FFeGwzRDg4TnFTcEN3Z2fSAZMCQVVfeXFMTjNtMHZXb1g3U3EybGQ0X2dIRjJkQzJBR21fNm9TdEh0SERiWWZOaXRNdV9CMXBLLTZ1YnhSQUJzdHc3SnNEOEZUNW5aaUdOWmZ1TXlGUy1xNWtfbWNRYXYzRkRXWDgydVdRX29ZRDFPSmIyUUZSd0tFQ25Qai1CYy1tc3R2NERfQi1rNEQxZHRRMDc1SWItSnNLYUowb1hmaUc3OFl3QkVaaGs4ZnR6ZGVkQXNYT1oyY2pFNHZ1SEZKQmtacXlZWl9YWlM5Y2o2VjlWZFpkeFF1LU04LXhJSGpydHBpNmVaNWRXaGNyTjZGRHBPNDJLWUE4OVlQcWlOWU5uUEdmWGJ5OEp3VUhkRVVkZ1k?oc=5",
+   "norm": "8th pay commission gold oil rupee ai spending interest rates and more key factors to watch for your money in 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027 - Livemint",
+   "topic": "2027 Financial Outlook",
+   "ts": "2027-01-02T07:46:27+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 86
+   "fails": 87
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 86
+   "fails": 87
   }
  },
  "initialized": true,
@@ -11644,15 +11649,6 @@
   }
  ],
  "seen": [
-  "ea93dd7b96a93a3f",
-  "1a50e481d95e254a",
-  "1820867082ec9670",
-  "4e61583d0ef77cbd",
-  "0667aadb91677cbb",
-  "1aacea56d17a527a",
-  "fe0504370648948f",
-  "8898ca7a27225720",
-  "6ffcb86e63279fca",
   "5a429179e53ae81b",
   "6fe6ca997a432ac4",
   "56be96191b971286",
@@ -15643,6 +15639,15 @@
   "6aee62715373c6e8",
   "382d629e4a26e17c",
   "da03cb629a06f67d",
-  "d4c0e4528137fc37"
+  "d4c0e4528137fc37",
+  "5075f2a90b922113",
+  "b74a5e0e63fcb50c",
+  "78bfc3108e1eb498",
+  "9bfaca28d0392d56",
+  "5ccb4d32f0a23be4",
+  "0335fa8b8929e1b7",
+  "12b3a8c2291e76a7",
+  "ae861160d22bf5d5",
+  "41f234c9967e8dc6"
  ]
 }
