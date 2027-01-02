@@ -239,35 +239,19 @@
    "ts": "2027-01-02T00:01:29.619096+00:00",
    "verdict": "negative",
    "why": "Markets care about oil prices because they directly affect inflation, the cost of manufacturing, and the country's import bill."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wM2hTVkhLNjBPaUlORURIVkN6NGVQTkIyN1JiYzBGaGlhcVBReHI3alR6UFRsVWQ5RTlqYk11NVRXWXFhVWo4WE1URkNORmc5Slk1MHJQSUJPR1JtUE5SV1U4RVF2MTk0UXJQYXQ3RVd5aDEydFc2Q0pB?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (LiveChennai)",
+   "title": "Gold prices dropped by almost two percent following a US Federal Reserve rate hike.",
+   "ts": "2027-01-02T00:15:52.954417+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because US interest rate decisions change the direction of global money flows, directly affecting metal prices worldwide."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "8ec97e76f3c8b104",
-   "impact": 5,
-   "line": "Global crude oil prices fell further as Brent crude extended its losses.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDRGZTZuOFlUUjhhRkdlTEN4U1RIdjJscTBjOHJYcWdKT3JHSHdSNzJOU0Y4SVYyU3o3bEtQN3hic0FZN0FpeE9xU1ZzcWxiRDJZS1d5eTdONmZXdVluTFk1cW42bjBuWkQyZnlKX2pkckg1WXBjdFlrYl80OUVNZGVxUm9yNWp0dGxGSlFLVWNRX0xIV0dGNU1SVUVJUUs5?oc=5",
-   "norm": "west of suez brent extends losses lsgo cracks below 40 b",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower global crude oil prices reduce revenue for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "Quantum Commodity Intelligence"
-   ],
-   "title": "West of Suez: Brent extends losses, LSGO cracks below $40/b - Quantum Commodity Intelligence",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T18:58:38+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10748,17 +10732,37 @@
    "ts": "2027-01-01T21:51:49+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "7e6a332f5d1fea36",
+   "impact": 5,
+   "line": "Gold prices dropped by almost two percent following a US Federal Reserve rate hike.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wM2hTVkhLNjBPaUlORURIVkN6NGVQTkIyN1JiYzBGaGlhcVBReHI3alR6UFRsVWQ5RTlqYk11NVRXWXFhVWo4WE1URkNORmc5Slk1MHJQSUJPR1JtUE5SV1U4RVF2MTk0UXJQYXQ3RVd5aDEydFc2Q0pB?oc=5",
+   "norm": "gold prices fall nearly 2 after us fed rate hike what it means for gold buyers in india",
+   "official": false,
+   "sectors": [],
+   "sentiment": -1,
+   "sources": [
+    "LiveChennai"
+   ],
+   "title": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India - LiveChennai",
+   "topic": "Gold price fall",
+   "ts": "2027-01-01T20:42:37+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 54
+   "fails": 55
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 54
+   "fails": 55
   }
  },
  "initialized": true,
@@ -11817,9 +11821,6 @@
   }
  ],
  "seen": [
-  "50a085bd161c9c8f",
-  "317c66bc1151b714",
-  "a60b050fd2c2a34b",
   "65e2347ceaa794b5",
   "40f3043bb13c8f0f",
   "e1682d65ffeb5ef6",
@@ -15816,6 +15817,9 @@
   "9afd5934e4ebb8e7",
   "955be2c8e045fc81",
   "9e0895150a55b680",
-  "ce3ca39745aff8c3"
+  "ce3ca39745aff8c3",
+  "d0223ff7db769b29",
+  "7e6a332f5d1fea36",
+  "aa159d41b20307d5"
  ]
 }
