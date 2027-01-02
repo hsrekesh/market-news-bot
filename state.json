@@ -99,36 +99,19 @@
    "ts": "2027-01-02T08:01:19.232770+00:00",
    "verdict": "mixed",
    "why": "Markets and individuals care because factors like interest rates, oil prices, and government pay commissions directly influence living costs, business profits, and overall economic growth."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjhUYnkwbC1peDdRUUNPVnJydUJiNzRXem1PVy1xUGJMYUFWZjFKRTNpd0M4WTdSeXFZbEdQUGVBUlZuUFJsZUJvV0JKbGZtRHA2Rk92eDFTMXJLZWkzOTg3TFJvTWlxSGZ1WEU1cE9GZGlNRzFic0NjSDhTRGlZZXIxSWxQU2YwNXJYRU9SSk5DUQ?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "Both foreign and domestic institutional investors started 2027 as net sellers in the stock market.",
+   "ts": "2027-01-02T08:15:51.634037+00:00",
+   "verdict": "negative",
+   "why": "Markets care because selling by major investors can signal caution and lead to falling stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "bf86805969726552",
-   "impact": 5,
-   "line": "The Indian stock market is trading on the final day of 2026 with Nifty trying to hold a key level.",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYkNUTVVBVVBqeW5VZjRWYUVOZ25RbmNrZmFNVDdJOFIzbi1wZFUtdEJ5TXFjS25rci00M0V2dDBqTXMwQkRIWXZhYk1sZDFNOXJabHA2SmdoTHJVM1ZleG5YWUR4cGJhdmVPWEgyQmpVdkZ6eTF3YkVoN2pzd3VxMG9jTzJ3bnpNajFmdXZiODI2WDd6VlBobkpkNmt3MnNuMjBKdEd1enFNU2l1UGk2QXdEczEwVExCQzVOQWZRUW1aaEdoTHpNWm1WYzcyLVc4aHFVZ3EyNUQzRGxBLUJIcktGMkFNbGdTSzlYczVhOFAtZ3JDcmdNYXVFR1RXX0UwM0lpbDgwYmbSAY4CQVVfeXFMTTZhVFpGS0x1N0dUYUZmTmtVNl82MXk3UGN1enFpajZRQUxzOHFKd2oxSnFHVk1CZmlDQ05MenRZTmxYaHRUdWE1ck5nZVRTYVR3ZW1CVVhmRmxPZ2VRUzJDMDU3anlsM3hGSlM1MEZhbnFJR2E5RHp4RExkbGhoRzFiUkxBX09UWW50eGFaVXlOYnBEYmEtbUtCVnhZREVlYW54MmJ4QzY3X0dJb0JxSkdnVGFzdFVVTTlOWUlYUWZJbDdDVm1tcEtsME9iRTJRekZyV3dzZkJJN3dkaW1BWDEyMTFWd05RRU5odGZnOVU2THhHTWFsQ1dZcXByMHJhSHpHMEFhcDFuSHNRVVJR?oc=5",
-   "norm": "sensex today stock market live updates nifty bulls aim to defend 25 000 on final day of 2026 oil prices fa",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Oil prices are facing changes alongside market trading.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "CNBC TV18",
-    "TradingView"
-   ],
-   "title": "Sensex Today | Stock Market LIVE Updates: Nifty bulls aim to defend 25,000 on final day of 2026; Oil prices fa - CNBC TV18",
-   "topic": "Stock market levels",
-   "ts": "2026-12-31T00:34:54+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10580,17 +10563,43 @@
    "ts": "2027-01-02T07:46:27+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "2b0de245d44b1b44",
+   "impact": 5,
+   "line": "Both foreign and domestic institutional investors started 2027 as net sellers in the stock market.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjhUYnkwbC1peDdRUUNPVnJydUJiNzRXem1PVy1xUGJMYUFWZjFKRTNpd0M4WTdSeXFZbEdQUGVBUlZuUFJsZUJvV0JKbGZtRHA2Rk92eDFTMXJLZWkzOTg3TFJvTWlxSGZ1WEU1cE9GZGlNRzFic0NjSDhTRGlZZXIxSWxQU2YwNXJYRU9SSk5DUQ?oc=5",
+   "norm": "fiis and diis start as net sellers in 2027",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "General selling by major institutions can weigh on the banking sector.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "FIIs and DIIs start as net sellers in 2027 - NewsBytes",
+   "topic": "institutional investor selling",
+   "ts": "2027-01-02T07:04:13+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 87
+   "fails": 88
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 87
+   "fails": 88
   }
  },
  "initialized": true,
@@ -11649,12 +11658,6 @@
   }
  ],
  "seen": [
-  "5a429179e53ae81b",
-  "6fe6ca997a432ac4",
-  "56be96191b971286",
-  "384c97b1b9969f04",
-  "b39126ad4c36608d",
-  "6782036836ee57d9",
   "ed3b37338bfeefc0",
   "2169428d78a42054",
   "3ddcd5150ed41b5b",
@@ -15648,6 +15651,12 @@
   "0335fa8b8929e1b7",
   "12b3a8c2291e76a7",
   "ae861160d22bf5d5",
-  "41f234c9967e8dc6"
+  "41f234c9967e8dc6",
+  "c76234489ed3d238",
+  "29b95eb3e4e417ec",
+  "a48b169fd335028a",
+  "218fe191a28943ba",
+  "efd19424d7c579ff",
+  "2b0de245d44b1b44"
  ]
 }
