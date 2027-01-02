@@ -89,35 +89,19 @@
    "ts": "2027-01-02T10:01:22.974235+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import bills for India, raising fuel and manufacturing costs across the board."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Brave New Coin)",
+   "title": "US crude oil prices jumped sharply as military strikes involving Iran escalated.",
+   "ts": "2027-01-02T10:15:51.319232+00:00",
+   "verdict": "negative",
+   "why": "Markets care because expensive oil increases import bills for oil-importing countries like India, stoking inflation and hurting company profits."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "7240a990bdfc0dda",
-   "impact": 5,
-   "line": "Brent crude oil prices ended the year 2026 higher as traders prepared for the new year.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNckszT3p2N1hFdWM3UTY0bkZyWTFYYk83WHNUVENvaDFEV2k3R0pIZC1zVGR4SmN3ekdqYVJRODNiVDlEUGR0d0lubGw1Rkw3RTY1S1NiV1kzVF93VzFJSVJuTGplemJPMkZqZHFHb3hNNG5xc3ZSWVFEaGNYWWtIRjMzbzZpM0RzTmRSd0w2R0E1QlBFS0ZTS2pSTmFiZF82WXp3bw?oc=5",
-   "norm": "brent crude ends 2026 higher as traders brace for 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude oil prices generally benefit energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "NewsBytes"
-   ],
-   "title": "Brent crude ends 2026 higher as traders brace for 2027 - NewsBytes",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T01:59:48+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10593,23 +10577,43 @@
    "ts": "2027-01-02T07:21:43+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b7503958025a7713",
+   "impact": 8,
+   "line": "US crude oil prices jumped sharply as military strikes involving Iran escalated.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
+   "norm": "us crude oil price surges as iran strikes escalate nasdaq 100 faces potential 10 000 point correction",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Brave New Coin"
+   ],
+   "title": "US Crude Oil Price Surges as Iran Strikes Escalate; NASDAQ 100 Faces Potential 10,000-Point Correction - Brave New Coin",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T10:02:36+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
- "flash_log": [
-  "2027-01-02T09:01:23.406981+00:00"
- ],
+ "flash_log": [],
  "health": {
-  "News: Foreign investors": {
-   "error": "HTTP 429",
-   "fails": 1
-  },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 96
+   "fails": 97
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 96
+   "fails": 97
   }
  },
  "initialized": true,
@@ -10625,7 +10629,7 @@
   "15ca2945b50e9a07": 1,
   "1983e56b19bd9a54": 1,
   "19f5f102ecbaf4ab": 1,
-  "19f8e41483e2134f": 2,
+  "19f8e41483e2134f": 3,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
@@ -10640,7 +10644,9 @@
   "63121390eab5080e": 1,
   "6418bb7b1c1b9e1c": 1,
   "6dee51885784ee2e": 1,
+  "6f2e7f667d901259": 1,
   "6fc88b75c2f58060": 1,
+  "704b99e10fbe70f4": 1,
   "71f2ea525b22bebe": 1,
   "74fb9c0785624bad": 1,
   "770c509a4950b036": 1,
@@ -10648,6 +10654,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "975bcef54272bd6e": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -11670,11 +11677,6 @@
   }
  ],
  "seen": [
-  "e6caf00397c2e620",
-  "e625113d37024324",
-  "5f2454d761393043",
-  "e72b382242666656",
-  "b3174befd9d8453c",
   "7a604662cd0838e8",
   "87578496753aeec6",
   "bd16d09d0984ab77",
@@ -15669,6 +15671,11 @@
   "cf92fdd51a0b5c6f",
   "63f8f2556075d8f6",
   "c4d7d531f7ae23b0",
-  "91309c6c1cf771ee"
+  "91309c6c1cf771ee",
+  "4fcfc3035dc88849",
+  "9a86b1549a76fd4c",
+  "ecf40ede0b52e109",
+  "b7503958025a7713",
+  "1505345ad1dbf825"
  ]
 }
