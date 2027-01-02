@@ -39,30 +39,19 @@
    "ts": "2027-01-02T07:01:20.280813+00:00",
    "verdict": "negative",
    "why": "Markets care because the Persian Gulf and Gulf of Oman are crucial routes for global oil transport, and any blockage threatens oil supplies."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1sTGxiSzBLSU1fYU9tM0JSZ0REam13VHRYQjFOcW04MU8zX3JIYlhjNHhrbWxrWDZqd1gwUjRBdF8zdGVrSmNuamVJWFNGTzNISlo1Nlc0OENoZ3E3S05NcFVHWDFGZWtVMFZvN1RPdmVyZ3A0dG9uaXNVa0FrbzhNb0JiU3g2VnVlMXZybjNvODFoUU1XYjRESjMxaF9feUw2ZDdDcnI?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (FXDailyReport.Com)",
+   "title": "Crude oil prices surged by 7 percent after fresh military strikes by the US and Israel on Iran.",
+   "ts": "2027-01-02T07:15:59.490847+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, putting pressure on inflation and the currency."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "fd2b68e500847f0b",
-   "impact": 5,
-   "line": "The US Federal Reserve released meeting minutes pointing to more interest rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5",
-   "norm": "federal reserve meeting minutes point to more rate hikes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "The Hill",
-    "Indianapolis Business Journal"
-   ],
-   "title": "Federal Reserve meeting minutes point to more rate hikes - The Hill",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T22:53:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10515,23 +10504,49 @@
    "ts": "2027-01-02T06:37:14+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "6e928fdc5138415b",
+   "impact": 8,
+   "line": "Crude oil prices surged by 7 percent after fresh military strikes by the US and Israel on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1sTGxiSzBLSU1fYU9tM0JSZ0REam13VHRYQjFOcW04MU8zX3JIYlhjNHhrbWxrWDZqd1gwUjRBdF8zdGVrSmNuamVJWFNGTzNISlo1Nlc0OENoZ3E3S05NcFVHWDFGZWtVMFZvN1RPdmVyZ3A0dG9uaXNVa0FrbzhNb0JiU3g2VnVlMXZybjNvODFoUU1XYjRESjMxaF9feUw2ZDdDcnI?oc=5",
+   "norm": "crude oil perpetual futures surge 7 after us israel launch new strikes on iran",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for domestic oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "FXDailyReport.Com"
+   ],
+   "title": "Crude Oil Perpetual Futures Surge 7% After US, Israel Launch New Strikes on Iran - FXDailyReport.Com",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T04:07:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 83
+   "fails": 84
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 83
+   "fails": 84
   }
  },
  "initialized": true,
  "last_brief": "2027-01-02",
  "last_digest": "2027-01-02T05:45:47.919351+00:00",
- "last_risk_check": "2027-01-02T06:15:49.287823+00:00",
+ "last_risk_check": "2027-01-02T07:15:59.490847+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10582,10 +10597,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-19T08:45:46.952177+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-19T09:45:49.207850+00:00"
@@ -11581,21 +11592,13 @@
   {
    "score": 53,
    "ts": "2027-01-02T06:15:49.287823+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2027-01-02T07:15:59.490847+00:00"
   }
  ],
  "seen": [
-  "67ced63ff1bdbaca",
-  "29c45b5e18a1fc93",
-  "f72a041d9c8baa6f",
-  "319cdbbb7b4774b9",
-  "34cb7465b4ae3d5b",
-  "2845f0220b74d8bf",
-  "d7c5175b9a2abbc5",
-  "fef8e9911b9aa56d",
-  "ea2f114b30a9c7f6",
-  "ba0c69ab0753ff54",
-  "4306e6e1dc7bd2fb",
-  "97289855fda9a56f",
   "92db5f9a4b3af540",
   "276d1c95e34b4b67",
   "17820fca07cd9c1e",
@@ -15583,6 +15586,18 @@
   "7c51292084b60e05",
   "c4e9d15bef233555",
   "3f1efb15815573a0",
-  "ec7ebb0a46500187"
+  "ec7ebb0a46500187",
+  "98607e7e90f683da",
+  "2f5c74116e027c25",
+  "8a3e344982f9f256",
+  "e496942b89b21ce3",
+  "c74b7d7dfd40ec6e",
+  "8ed7f8322980ef57",
+  "855fe9fbe7011776",
+  "570e686f96d5e009",
+  "fe2e4956860c8a65",
+  "6e928fdc5138415b",
+  "3203608edc67426d",
+  "969db91f1153d31f"
  ]
 }
