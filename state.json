@@ -259,35 +259,19 @@
    "ts": "2027-01-02T01:01:30.866861+00:00",
    "verdict": "negative",
    "why": "Markets care because attacks involving Iran and the Hormuz region threaten global oil supplies and push up energy costs."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GcW11ZnZfSzN3VGlKV2ZZZmJGMjlBVndFY0ZiZDNvVGdjZUJobEJtV2pwZEFobWZVbHk4WWxLcnhCc0tQOVV3ampxaGNvZi1MQjVFQkNfN2hTeTRlT0lpT0VDbTkzbkdPWm9IQUpYOU44VnFZdXc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BigGo Finance)",
+   "title": "Trump orders new airstrikes on Iran, causing Brent crude oil prices to jump more than five percent.",
+   "ts": "2027-01-02T01:15:51.101025+00:00",
+   "verdict": "negative",
+   "why": "Markets care because military conflict involving Iran threatens crucial oil supply routes like Hormuz, pushing global energy costs higher."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "13faba87a02d8715",
-   "impact": 5,
-   "line": "Almost all US central bank members expect more interest rate increases ahead.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdDJBRmtzRmVrODNzUm9oRXNHaTUzUHV3cW9WSUM5bFlvWHFLT0xQcVZCclh4cmxIRHBJUGxJM2FGUml2WXd0NlhGMVVHYUpWWm9hYVhxMkNIWnBUVUFtMUVwUC05T0Rza0QzTGtISDNmSnFCTXJRZjA3aG5QMjBaRzY1ajRhRHloWk9VYzhxcnNLN21JRWVuMm5oMHJpU24waUd0SVFBSVNvOGRyOEVfaUktY2t0dXU5dFI2R0NaSkw0M3psZ0xlc3hrVQ?oc=5",
-   "norm": "almost all fed monetary policy committee participants see more rate hikes likely",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global rates can tighten liquidity conditions.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Almost all Fed monetary policy committee participants see more rate hikes likely - Investing.com India",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T19:09:48+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10762,17 +10746,43 @@
    "ts": "2027-01-01T23:26:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5429388bb85b1a39",
+   "impact": 7,
+   "line": "Trump orders new airstrikes on Iran, causing Brent crude oil prices to jump more than five percent.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GcW11ZnZfSzN3VGlKV2ZZZmJGMjlBVndFY0ZiZDNvVGdjZUJobEJtV2pwZEFobWZVbHk4WWxLcnhCc0tQOVV3ampxaGNvZi1MQjVFQkNfN2hTeTRlT0lpT0VDbTkzbkdPWm9IQUpYOU44VnFZdXc?oc=5",
+   "norm": "trump orders new round of airstrikes on iran brent crude jumps more than 5 in after hours trading",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices directly impact energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "title": "Trump Orders New Round of Airstrikes on Iran; Brent Crude Jumps More Than 5% in After-Hours Trading - BigGo Finance",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T00:55:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 58
+   "fails": 59
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 58
+   "fails": 59
   }
  },
  "initialized": true,
@@ -11831,9 +11841,6 @@
   }
  ],
  "seen": [
-  "37dd8014f0c08a6d",
-  "3f9f1654de1af76f",
-  "7970a5086fcc6d06",
   "18a5f327e8b59b98",
   "36e62d17aa62b057",
   "5122f169b46ddede",
@@ -15830,6 +15837,9 @@
   "b43291fc7f80bcf7",
   "959c56c9eddf7952",
   "5e897500de036096",
-  "1ef64b65e5181807"
+  "1ef64b65e5181807",
+  "9e4d8cd6ee81f1ce",
+  "1cc8c92543d1d944",
+  "5429388bb85b1a39"
  ]
 }
