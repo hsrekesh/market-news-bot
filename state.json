@@ -35,32 +35,6 @@
   {
    "alerted": false,
    "category": "oil_energy",
-   "id": "8f51b0befcbc56ed",
-   "impact": 3,
-   "line": "Crude oil prices are trying to recover from heavily sold-off levels.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3kxVDkwZWctc3plMjJTcWhxUkY2dlZKbDdhd0V6aGFvMjR6MmFUdER5cFlJbi02X19rY1YtYlF0dnh6Yml2bXYyMldkVm5RWmxKcHBPbjFVWkp1ZkJnUnN5bWt2cTRTRDRzeVhpQ1ZJY2MtN3B6ZzVJZkpRYWZVbmV0Zm1hV0dUVmk4VWktYWtodFRXQ3VDTThNdkJZSlB3dlVxQUIwRm9JNHdrcW1GR2pRZnF5enNwRnFMVzRaWk9HX1pUbWZZYzduaVMyRkt3UHZGbzZmX0gtZ1BpUWxQZjln?oc=5",
-   "norm": "crude oil attempts to shake off oversold conditions analysis 31 12 2026",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil price attempts to recover from oversold levels.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Economies.com"
-   ],
-   "title": "Crude Oil Attempts to Shake Off Oversold Conditions – Analysis –31-12-2026 - Economies.com",
-   "topic": "Crude oil analysis",
-   "ts": "2026-12-31T02:38:09+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
    "id": "2d2d00d2a7ec1870",
    "impact": 3,
    "line": "A massive fire is currently burning at a crude oil facility in Brazos County.",
@@ -10582,17 +10556,43 @@
    "ts": "2027-01-02T12:37:08+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "inflation_growth",
+   "id": "8772ec2da7003e99",
+   "impact": 4,
+   "line": "The government revised import tariff values for gold, silver, and edible oil starting January 1, 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNGhuMDdrb2o2dHpDc3RQVk1xNjBUWU16SmpCZ1VEcE9UUE9Ob0hPNlVOemRmX0ZwNWlMM1ZLdFVSTjIyWnN2MWV4WkpCN1IzYWhsNllwd2RsLWRwTUJHdDQ3TW55bHNSN25pcGp4ZGtIQ09hN0xJMEtfY1U5UXJwcEtOUGhIakNoWWlPMTVheHhqS05RYTVidE5xajgzX0cwSW5hVHpBdWJqTENycUpDQTA4WHFmblk1ZE5PT0U0OHctZUdkemdReWhhdEl4dVVFblg2aUVtdThtV09VUk94SmVmV2hWWDNYZ013QXB5eXlPWU5mcDcxLXRDaXBWMDJTU2Q0NExiQzNxUdIBjwJBVV95cUxOOWFkaTJXWGNCM0ZJeHRURXo0Z3J2RG9LVkxLY0hOdjhlWmJtbzA4bFZpdVBTQ0h4cnVvSXZ2VzlELUNwa0xYQ1dKYmQ2WWJQQlFpVVhCZnVESUd6OWdfSUZQUjFQUHlmX1N1UXlONHkxNDhQNVpJVVA0SlBpOVR0dWZiX3RUYWp4YzhkZHk4VGtxREd5YWM5V3I1QWtxV05zZ1dQQU1zX09LVm1CMFhGc1JSRk9iUkE2aXpla2I2emxOQUN5djh4OU44N0ZPbmFxMVFodVh5VmoyanhzOWlBUFRPOGl6Yy1ZZlExN3hSckdkRFNvRE44dHJvR2VxQzdrX3k4RkJjUERyT3ZOMEpR?oc=5",
+   "norm": "cbic revises gold silver and edible oil import tariff values from 1 january 2027 what it means for your pocket",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Edible oil import values affect raw material costs for consumer goods companies.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Livemint"
+   ],
+   "title": "CBIC revises gold, silver and edible oil import tariff values from 1 January 2027: What it means for your pocket - Livemint",
+   "topic": "import tariff values",
+   "ts": "2027-01-02T08:38:44+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 108
+   "error": "TimeoutError: The read operation timed out",
+   "fails": 109
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 108
+   "fails": 109
   }
  },
  "initialized": true,
@@ -10632,6 +10632,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "99cc4167fe034786": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -11653,13 +11654,6 @@
   }
  ],
  "seen": [
-  "d2c2cbb040b18646",
-  "381eda0a9dcf74c2",
-  "b0e22442f89b79e5",
-  "dfc5ded13920c8b1",
-  "e206881c667a2148",
-  "1b143a3ce7816eb5",
-  "e0a96c66da7fb106",
   "7ff9fb8c91b930d8",
   "a56908961b113683",
   "262079b9fac00d28",
@@ -15652,6 +15646,13 @@
   "4ee00eb30ae05699",
   "6c1be811538e3dba",
   "5df0e9d084f2033e",
-  "fed8dac3d17bba27"
+  "fed8dac3d17bba27",
+  "176b35f199b3eb06",
+  "d301b9b9b9d92641",
+  "5b029755671f13c4",
+  "f4129ed33b4fe651",
+  "46fff8e9efa377bd",
+  "ed31610228bf30ae",
+  "8772ec2da7003e99"
  ]
 }
