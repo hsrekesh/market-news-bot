@@ -29,30 +29,19 @@
    "ts": "2027-01-02T04:31:08.933570+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for countries like India, fueling inflation and hurting corporate profit margins."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDd1a0dKY1htbXFUakR6am1lZVlKYmhBai1NbmZnaW5NcFlycjA3WlFydDVnb3YzLWtFSXl5anoySXdhU0tGSjJSY0c3ZnhadjNZZDFTQ2ZEZmd2NWEzYy1LWmJhWExNQmtHN1NTVnNVOXBUcFd1NDRuWThxTWFZeVRtaUZQV0ZHRDZ1cElwcUFEeWs2ZUtxQkNzejVRVzA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (NewsBytes)",
+   "title": "Indian stock market indices closed lower and the rupee weakened.",
+   "ts": "2027-01-02T04:45:49.371262+00:00",
+   "verdict": "negative",
+   "why": "Markets care when major stock indexes drop and the local currency weakens because it reflects investor mood and currency pressure. A weaker currency can make imports more expensive for the country."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "8667cf6bce2f11ea",
-   "impact": 5,
-   "line": "The US Federal Reserve released the official record of its December 8-9 policy meeting.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGl3SVJBRDVHdFhuVTdYcFBOeHhRT0NWRnpUSGVYaUVhekdfMmFzMEZPTzhlRV8xd0xDSU9hdUFGNjJtNWhicjg0QmczRm1OeXltT2ZPOUIwenRtREVEbUItWmZzODNrcnBTUThieVZ1aVFlcnNrWkc1M3BLN1BLdU81SFc1cldi?oc=5",
-   "norm": "federal reserve releases minutes from dec 8 9 meeting",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Mirage News",
-    "TOKENPOST"
-   ],
-   "title": "Federal Reserve Releases Minutes From Dec. 8-9 Meeting - Mirage News",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T19:02:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "corporate",
@@ -10521,17 +10510,37 @@
    "ts": "2027-01-02T04:20:49+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "currency",
+   "id": "f2be2284cd356355",
+   "impact": 5,
+   "line": "Indian stock market indices closed lower and the rupee weakened.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDd1a0dKY1htbXFUakR6am1lZVlKYmhBai1NbmZnaW5NcFlycjA3WlFydDVnb3YzLWtFSXl5anoySXdhU0tGSjJSY0c3ZnhadjNZZDFTQ2ZEZmd2NWEzYy1LWmJhWExNQmtHN1NTVnNVOXBUcFd1NDRuWThxTWFZeVRtaUZQV0ZHRDZ1cElwcUFEeWs2ZUtxQkNzejVRVzA?oc=5",
+   "norm": "sensex nifty end lower while rupee slips to 93 55",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "NewsBytes"
+   ],
+   "title": "Sensex, Nifty end lower while rupee slips to ₹93.55 - NewsBytes",
+   "topic": "Stock market decline",
+   "ts": "2027-01-02T04:37:29+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 73
+   "fails": 74
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 73
+   "fails": 74
   }
  },
  "initialized": true,
@@ -11590,19 +11599,6 @@
   }
  ],
  "seen": [
-  "a2af62fd43c928c6",
-  "53ed62744f453067",
-  "c01f3db460cf4ac6",
-  "1ab327b3493f7e8b",
-  "0833c2365bf3c43e",
-  "ee5bf6c8294741b7",
-  "5ae9124b42fcc593",
-  "f6d014fe266fa221",
-  "d589205d5c87b812",
-  "ce41d8cba3f78675",
-  "62609d78df04ae6f",
-  "219c889d5b14c784",
-  "c5970bcf4c32522a",
   "4dec8b5b15509541",
   "aba06823bc89117d",
   "0da205885828cf95",
@@ -15589,6 +15585,19 @@
   "6e97b793fe1828e1",
   "4848585c13cfb9d2",
   "d35df4712e4dc795",
-  "bfc3b6161ebd6fc1"
+  "bfc3b6161ebd6fc1",
+  "baf307e57bb4d387",
+  "e859c14e10c970a1",
+  "498829a45e72d379",
+  "2a6827cc13973e96",
+  "3339562f318970f4",
+  "2fe2aef9faff6e18",
+  "98f0013691bcfcb9",
+  "9d313b0651f1dcb5",
+  "9b6afe76b58129ee",
+  "27ca95bb9aee3a97",
+  "cf9304d9ecef5442",
+  "27ceed0e6e50d8a4",
+  "f2be2284cd356355"
  ]
 }
