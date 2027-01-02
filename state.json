@@ -10607,19 +10607,47 @@
  ],
  "flash_log": [],
  "health": {
+  "News: Foreign investors": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Indian markets": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Oil and energy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: RBI and rates": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Rupee and economy": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: Trade and geopolitics": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
+  "News: US Fed and global": {
+   "error": "HTTP 503",
+   "fails": 1
+  },
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 97
+   "fails": 98
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 97
+   "fails": 98
   }
  },
  "initialized": true,
  "last_brief": "2027-01-02",
  "last_digest": "2027-01-02T08:45:51.430514+00:00",
- "last_risk_check": "2027-01-02T09:31:07.639854+00:00",
+ "last_risk_check": "2027-01-02T10:31:28.544787+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10675,10 +10703,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-19T11:46:01.763443+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-19T13:01:34.791543+00:00"
@@ -11674,6 +11698,10 @@
   {
    "score": 53,
    "ts": "2027-01-02T09:31:07.639854+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2027-01-02T10:31:28.544787+00:00"
   }
  ],
  "seen": [
