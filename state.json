@@ -9,55 +9,19 @@
    "ts": "2027-01-02T12:15:50.392127+00:00",
    "verdict": "negative",
    "why": "Markets care because a widening war threatens vital energy imports, weakens the rupee, and drives up inflation in India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HdnpJcU16a19SR01qVk0xdVZFVmFMSU1Gc0xtSUtZeUhEQms3UjByOXcxR3Q2S2xGTmszQnpEdUhTQUpCY2xLT3B0UlNJVFc5WGI2OEVKaw?oc=5",
+   "sec": "Energy, IT",
+   "src": "UNCONFIRMED - single source (헤럴드경제)",
+   "title": "In 2026, semiconductors and crude oil were top global assets while gold recorded its steepest drop in 13 years.",
+   "ts": "2027-01-02T12:31:11.527613+00:00",
+   "verdict": "mixed",
+   "why": "Global asset price movements in energy and technology set the cost structure for industries worldwide. Markets watch these shifts to gauge global demand and economic health."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "markets_regulation",
-   "id": "e571ec6ffd01c24a",
-   "impact": 5,
-   "line": "Indian stocks started the day higher even as oil prices rose and the rupee became weaker.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjVJNFhEUkowdWdjbWRrUUZnY011UGlMY3dvZldhcXV4b1pNcWVBRTlta3p1RUlPUXAycVhjbnFzUmtKckYxSWxTQnRaLUt4RzNDZVFyamRVc0lQZkRaUnRaS2Z6bHFfQnJDeHd5MUlNa0g1T2NPVl90UXZVR1h0aHFCU25ERGJqZ3pWRWRST01qcUNkZkt3MWxTTmtCMm4zd0RnTEdONzJhM2t6aEUxMkdyWTYzbmdtRmRR?oc=5",
-   "norm": "indian stocks open higher as oil prices surge and rupee weakens",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Oil prices are surging.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Investing.com India"
-   ],
-   "title": "Indian Stocks Open Higher as Oil Prices Surge and Rupee Weakens - Investing.com India",
-   "topic": "Indian market opening",
-   "ts": "2026-12-31T03:59:20+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "e6027e2b50e4a63e",
-   "impact": 4,
-   "line": "Fundstrat expects the US Federal Reserve to loosen policy, pushing the S&P 500 stock index to 8,900 points next year.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFYyM1ltMVh6TUZyeWhFWE5ER29tck9JM0xrekJkTFJFbTlqc0hGQjBzU2ptMWFkUnN5VXd1U0dfcmtidFQwbUxNMW9KUUVadnNiY2hCU2pQak1oaHN4cFVfdlRxcGlMOGJwN1RydmtxTDVCRXBUNFEzUk05b3VUZE9SZW02bVhaTUIxZUtiekY3eUNta0JPWTM5R0Jja3lRSkVsd1VJSUFJU3VMUUt6cXFR?oc=5",
-   "norm": "fundstrat anticipates a loosening of federal reserve policy with the s p 500 projected to reach 8 900 points next year",
-   "official": false,
-   "sectors": [],
-   "sentiment": 3,
-   "sources": [
-    "Moomoo"
-   ],
-   "title": "Fundstrat anticipates a loosening of Federal Reserve policy, with the S&P 500 projected to reach 8,900 points next year. - Moomoo",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-31T02:52:02+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "geopolitics",
@@ -10547,17 +10511,74 @@
    "ts": "2027-01-02T11:48:41+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "c75830ec55dc6ec7",
+   "impact": 5,
+   "line": "In 2026, semiconductors and crude oil were top global assets while gold recorded its steepest drop in 13 years.",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HdnpJcU16a19SR01qVk0xdVZFVmFMSU1Gc0xtSUtZeUhEQms3UjByOXcxR3Q2S2xGTmszQnpEdUhTQUpCY2xLT3B0UlNJVFc5WGI2OEVKaw?oc=5",
+   "norm": "semiconductors crude oil topped global assets in 2026 as gold posted steepest drop in 13 years",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil topped global assets in 2026.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "up",
+     "reason": "Semiconductors topped global assets in 2026.",
+     "sector": "IT"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "헤럴드경제"
+   ],
+   "title": "Semiconductors, crude oil topped global assets in 2026 as gold posted steepest drop in 13 years - 헤럴드경제",
+   "topic": "Global Asset Performance",
+   "ts": "2027-01-02T09:40:00+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "970d0fed7338c259",
+   "impact": 3,
+   "line": "Iran's President stated that sanctions and violence will fail to achieve their goals.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXFmRnJZUDc4REhtb2Y5b0FlMHhTR3VqM1RXMjRMc0VpU2lUa3Brb1F0LXFjZkR5bWpWVDJQVzFLa3REV3AtZ3dmZEpMRkZoN0ctNXpycS1GMzdHSmdUR2czRF9zVWpHNnI2elpuM2phV1JnS1I5YjVMa3BvdHpQWW5RMmdpNG5RS19iTzZ1UFZSRFFSSzdNNEV3TGIzeEpMVjVVRkJXeWJfa0M2?oc=5",
+   "norm": "iran president pezeshkian states sanctions and violence will fail to achieve goals",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Comments on sanctions by leaders of oil nations can create uncertainty in energy markets.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 0,
+   "sources": [
+    "Sahi"
+   ],
+   "title": "Iran President Pezeshkian States Sanctions And Violence Will Fail To Achieve Goals - Sahi",
+   "topic": "Iran sanctions and politics",
+   "ts": "2027-01-02T10:56:12+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 105
+   "fails": 106
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 105
+   "fails": 106
   }
  },
  "initialized": true,
@@ -11619,16 +11640,6 @@
   }
  ],
  "seen": [
-  "2a5945abe6d1c670",
-  "23c676e11373463a",
-  "77323fa282a18dec",
-  "f5682e988d0287b9",
-  "f0469249e1b10862",
-  "06ec5934dda40e65",
-  "43e8efd85cc6530c",
-  "45a51b5449917638",
-  "7d5711e67582c9e1",
-  "6e6998386263be3c",
   "b7aee5a98ae21be9",
   "19665d23166d10ea",
   "c26da3f6848f229b",
@@ -15618,6 +15629,16 @@
   "2bc1526238b543f3",
   "2c6b0854eb6249ce",
   "39cc5ae8622abc89",
-  "c890059cfd51cfee"
+  "c890059cfd51cfee",
+  "317d2ab27ee13fb7",
+  "b0aa37535bb0b44b",
+  "e10737a207bf9f1c",
+  "e892318ed1db878a",
+  "2dcd779c4eeb7666",
+  "53c0d54c944682a1",
+  "26fb17cb560f7d8f",
+  "f99fc050523ecec6",
+  "c75830ec55dc6ec7",
+  "970d0fed7338c259"
  ]
 }
