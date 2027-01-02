@@ -29,35 +29,19 @@
    "ts": "2027-01-02T13:01:17.532622+00:00",
    "verdict": "negative",
    "why": "Markets care because expensive oil increases import bills, stokes inflation, and weakens the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjl1ZFJIc01sX1hRMXJQZVV0dEtQaW8tZFlFanQxUEVzQ0JoenN2R001RUxuZHRRcEVYWVREREJYRmJfSXRuZDI0bk9QLXlka0xvNUlaVWxLQ09GRDAyWjF0MkVEU1F6WWx6dVZpSkJLV0dSYUxSZF9hM1cyMTlvVnJ1cnRmN0ZXSDJKZ1J0TUo5VmpPWkRzYWJubmZ5b19iNE9OaW1heDR3SmZ00gGyAUFVX3lxTE1HU25ncmtkbWg5YnRhYXlEY3pQYmhkR2tpSmFVenZFTVR4b2dEU2ZGZ3ZZSkhNRlVWOUs0ZTU4XzIzbzlsZ2RQRWlNSFdfRXIzZUJsMWRmbGZIMWFRWnlmdEoxUG9yNGZQMkdmcWRicUVlUmRROXV0VkYta3FmX1lSbU1NTTBXbG5MV2RGTjVySlpzQnVQUUJWQzhzSnY0ci11dkNtdGtGZ1hETVEweVVaUlE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Inshorts)",
+   "title": "The RBI Governor supported the five-year stock market listing deadline rule, while Tata Sons resists selling shares publicly.",
+   "ts": "2027-01-02T13:31:08.951611+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because the enforcement of strict listing rules on massive business groups like Tata Sons sets a major regulatory precedent for the entire corporate sector."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2d2d00d2a7ec1870",
-   "impact": 3,
-   "line": "A massive fire is currently burning at a crude oil facility in Brazos County.",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnJJMlg5b1d3MjU3eFRydWRoV01VWEVBZTROYWpoM25uS3o4ZmZ6ZHRtVjJHRzB3RWdDMS1jWExVMURTOUktaDR5RnJLVk1RZVFIRDRaSlg0cXZrM3M5QXg0akd1WUNFckNyWWx0YmFvNDg0eE1hdnlkUWl5dHkzbi1WOEhfa2g1TDBWdTRvNS0xOXdnbG9fU01yeU1ESlJPYUNFbEd6MWJtcEtIUkFDaVFPa3llQmhkNGoxcVl1R1d5Sk5RQXItekd5RWRIOUwyMnRHMTJMNW51enhkRnlZQU9B?oc=5",
-   "norm": "massive fire continues burning at crude oil facility in brazos county",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Fires at oil facilities can cause temporary supply concerns and price volatility.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "KHOU"
-   ],
-   "title": "Massive fire continues burning at crude oil facility in Brazos County - KHOU",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T04:12:19+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10582,17 +10566,37 @@
    "ts": "2027-01-02T08:38:44+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "fbdcb16131b0e50f",
+   "impact": 5,
+   "line": "The RBI Governor supported the five-year stock market listing deadline rule, while Tata Sons resists selling shares publicly.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjl1ZFJIc01sX1hRMXJQZVV0dEtQaW8tZFlFanQxUEVzQ0JoenN2R001RUxuZHRRcEVYWVREREJYRmJfSXRuZDI0bk9QLXlka0xvNUlaVWxLQ09GRDAyWjF0MkVEU1F6WWx6dVZpSkJLV0dSYUxSZF9hM1cyMTlvVnJ1cnRmN0ZXSDJKZ1J0TUo5VmpPWkRzYWJubmZ5b19iNE9OaW1heDR3SmZ00gGyAUFVX3lxTE1HU25ncmtkbWg5YnRhYXlEY3pQYmhkR2tpSmFVenZFTVR4b2dEU2ZGZ3ZZSkhNRlVWOUs0ZTU4XzIzbzlsZ2RQRWlNSFdfRXIzZUJsMWRmbGZIMWFRWnlmdEoxUG9yNGZQMkdmcWRicUVlUmRROXV0VkYta3FmX1lSbU1NTTBXbG5MV2RGTjVySlpzQnVQUUJWQzhzSnY0ci11dkNtdGtGZ1hETVEweVVaUlE?oc=5",
+   "norm": "rbi governor backs 5 yr listing deadline as tata sons resists ipo rule has existed for some time it s not new inshorts",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "Inshorts"
+   ],
+   "title": "RBI governor backs 5-yr listing deadline as Tata Sons resists IPO | 'Rule has existed for some time, it's not new' | Inshorts - Inshorts",
+   "topic": "Tata Sons IPO",
+   "ts": "2027-01-02T13:15:17+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
-   "error": "TimeoutError: The read operation timed out",
-   "fails": 109
+   "error": "not well-formed (invalid token): line 1, column 54",
+   "fails": 110
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 109
+   "fails": 110
   }
  },
  "initialized": true,
@@ -10644,6 +10648,7 @@
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
+  "e1da4cf8787ae2e6": 1,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
   "f3516d15da184854": 2,
@@ -11654,11 +11659,6 @@
   }
  ],
  "seen": [
-  "7ff9fb8c91b930d8",
-  "a56908961b113683",
-  "262079b9fac00d28",
-  "8544dba869e69336",
-  "d4e8c7ed12e6be32",
   "2c9b18bf6a8dd4b3",
   "dbfc04ece832ee71",
   "b6e9a0ec92cf1bc2",
@@ -15653,6 +15653,11 @@
   "f4129ed33b4fe651",
   "46fff8e9efa377bd",
   "ed31610228bf30ae",
-  "8772ec2da7003e99"
+  "8772ec2da7003e99",
+  "bdd39497d182b66a",
+  "4cb7893bb109e02e",
+  "0e0528658a69958f",
+  "3b63f46d0b1d1220",
+  "fbdcb16131b0e50f"
  ]
 }
