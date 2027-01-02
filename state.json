@@ -10758,17 +10758,17 @@
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 55
+   "fails": 56
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 55
+   "fails": 56
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T15:15:51.237379+00:00",
- "last_risk_check": "2027-01-01T18:01:28.530422+00:00",
+ "last_risk_check": "2027-01-02T00:31:14.380736+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10819,10 +10819,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 42,
-   "ts": "2026-12-19T01:45:57.774924+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-19T02:01:21.566836+00:00"
@@ -11818,16 +11814,13 @@
   {
    "score": 58,
    "ts": "2027-01-01T18:01:28.530422+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2027-01-02T00:31:14.380736+00:00"
   }
  ],
  "seen": [
-  "65e2347ceaa794b5",
-  "40f3043bb13c8f0f",
-  "e1682d65ffeb5ef6",
-  "abd1d5ec0efbd302",
-  "47776012ae8845f9",
-  "3f811516b35da696",
-  "fde3f3ec55663973",
   "8bd7ee7443e0960e",
   "5dbda16504503738",
   "9f571edc4b5456e7",
@@ -15820,6 +15813,13 @@
   "ce3ca39745aff8c3",
   "d0223ff7db769b29",
   "7e6a332f5d1fea36",
-  "aa159d41b20307d5"
+  "aa159d41b20307d5",
+  "e71185f838a4904d",
+  "4ce4e83522bfb90d",
+  "0c9b71a5a714d66d",
+  "9db2cbd031462553",
+  "7a951ed15c53e4cb",
+  "9e4d967840660c45",
+  "4c111d8aae8c446d"
  ]
 }
