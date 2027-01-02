@@ -59,106 +59,29 @@
    "ts": "2027-01-02T05:15:48.971337+00:00",
    "verdict": "negative",
    "why": "Markets care because geopolitical conflicts cause sudden jumps in safe-haven assets and currency depreciation, affecting imports and inflation."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Tm4wbTZmdnhjR1NNVFNuNnAxYnN0bnVGWkxHM0tad1JhdVFaYkZ6YmhiVWJRcERfQmRROFpLaU44NXByc0w4SXVoSEtaUFJUNndFbA?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (뉴스1)",
+   "title": "The government is checking crude oil supplies after U.S. airstrikes on Iran.",
+   "ts": "2027-01-02T05:31:08.481768+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks in major oil-producing regions can disrupt supplies and push up oil prices, affecting importing countries like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVBb3FKdXh0YnpIRVdhYTlaVHQwYkNyM0VyOUZOZTJLc01aaXltX0hqUUxuekoxSV9EcXFBQ3cwQXl5TUJMalZRdGlVQWRsSmV3cjZQcEQxY2g0UnkzZkVmcm1ERDR3MC1HZ2huQ09FalNodDlrdmZiV3JGYm9Qeko4LWluelExaUJZUXBXTzE?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (DD News)",
+   "title": "Tariff cuts under the India-EU Free Trade Agreement are likely to start by mid-2027.",
+   "ts": "2027-01-02T05:31:08.481768+00:00",
+   "verdict": "positive",
+   "why": "Markets care because trade agreements can change business costs and export volumes for multiple industries trading with Europe."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "ec77ee26527c40b1",
-   "impact": 5,
-   "line": "The US Federal Reserve has signaled that it may raise interest rates further to control price increases.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
-   "norm": "fed signals more us interest rate rises to keep inflation in check",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Foreign investors may pull money out, affecting market liquidity.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Times"
-   ],
-   "title": "Fed signals more US interest rate rises to keep inflation in check - The Times",
-   "topic": "US interest rates",
-   "ts": "2026-12-30T20:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "7c8ab2dc3aa75458",
-   "impact": 7,
-   "line": "US central bank records show officials support more interest rate hikes due to high inflation risks.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2djRW5UYnFCRDVWVVhJM052eHFZa3hYOVhDeXdIdUpKd2YwcWc1LThTVXlTM3d5MHJPVjJvNFFxaFV6WTdNR0dQUDRadVlxejV5MkJZd05WZ2xDWGlDZ2t2cmtWWVo2ZUxHQVdJa0FOQ2ZQWXlXeHVUaFJnTkp0LVNFOGZpczF2TGI5VnBPaWRHNjNqZUI0aDJ5TEZ0NDEtc3R5eFF5b1dvMk1QRmpZ?oc=5",
-   "norm": "minutes from the federal reserve meeting indicate that upside risks to inflation remain elevated with nearly all officials supporting further interest rate hikes",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates and potential capital outflows put pressure on domestic financial conditions.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "Global macroeconomic tightening can affect client spending budgets in overseas markets.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "富途牛牛"
-   ],
-   "title": "Minutes from the Federal Reserve meeting indicate that upside risks to inflation remain elevated, with nearly all officials supporting further interest rate hikes. - 富途牛牛",
-   "topic": "US Federal Reserve rates",
-   "ts": "2026-12-30T20:45:44+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "86c9468379bea3aa",
-   "impact": 3,
-   "line": "Uganda's president announced that the country will start pumping crude oil exports in January.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2N1MWsyNE53Q1Jvc2s4aGVnczdnZEdEVkJZd0pYVFN4em9xNDNiVnA0Ui1va1ZMWmdVSHZ4anNpbVNFVl9rdFJVTkFoSDdidUpBQ1l3bHVLYno5Y2FiSmZSLWtNR1JPMDA2aDJLdjBHdDJqRHNNcWxrdmlMZXlLYWFVdXBKXzU5OUdBWTBtdG1zUUxieUpwSVQyc1lndWwzc0tmWEVmNXFLT2FiVS1EdE5uNzhxa2ZDZy1V?oc=5",
-   "norm": "uganda to begin pumping crude oil exports in january president says",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "New global oil supply can impact international crude pricing.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "巴士的報",
-    "The Seattle Times",
-    "Oskaloosa Herald",
-    "Ottumwa Courier",
-    "Bozeman Daily Chronicle",
-    "thecanadianpressnews.ca",
-    "The Batesville Daily Guard",
-    "ABC News - Breaking News, Latest News and Videos",
-    "myMotherLode.com",
-    "WRAL",
-    "The Independent",
-    "Washington Times",
-    "Traverse City Record-Eagle",
-    "Medafrica Times",
-    "Jamaica Gleaner"
-   ],
-   "title": "Uganda to begin pumping crude oil exports in January, president says - 巴士的報",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T20:43:41+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10561,17 +10484,89 @@
    "ts": "2027-01-02T05:01:34+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "bb3f8c4676e154f0",
+   "impact": 6,
+   "line": "The government is checking crude oil supplies after U.S. airstrikes on Iran.",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Tm4wbTZmdnhjR1NNVFNuNnAxYnN0bnVGWkxHM0tad1JhdVFaYkZ6YmhiVWJRcERfQmRROFpLaU44NXByc0w4SXVoSEtaUFJUNndFbA?oc=5",
+   "norm": "government conducts emergency crude oil checks after u s airstrikes on iran preparing all available measures",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Crude oil checks and Middle East tensions directly impact energy companies and fuel costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "뉴스1"
+   ],
+   "title": "Government Conducts Emergency Crude Oil Checks After U.S. Airstrikes on Iran: 'Preparing All Available Measures' - 뉴스1",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T04:46:31+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "3243b469e07a67cc",
+   "impact": 4,
+   "line": "Foreign and domestic institutional investors sold shares worth ₹1,899 crore on the first day of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZFlCdnowdkZ1SUxfSHpKYXhhWUdtRkEwc2pPZ3ZoNnlpSXcyeXlBVjlGM01CYklONGxSbFp5TjN4NnJZOHdza2FpSEFWQXZ3WVQycWVuMm9uVENXN1EwSnVuclpocm5ZeTlXLU1vZ2syVC1GVFM3WTJiU2U0LWpwZTczZTNUZG85NGROUVdsZE9waTE4eWh6dXVVUDR1NVp6RWkzeUZIX1NlNWtvTzh1UjVBYzUyM1JNZFhYUHozdF9ScVEteWc0T3dabEhkcE4tUTdzWmRVVkxZTjlGTUxGeG03dXU5dw?oc=5",
+   "norm": "fii dii activity turns negative on day one of 2027 as both investor groups sell 1 899 crore in indian equities",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "down",
+     "reason": "Broad selling by institutional investors affects major heavyweight stocks like banks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "FII DII Activity Turns Negative on Day One of 2027 as Both Investor Groups Sell ₹1,899 Crore in Indian Equities - Kotak Neo",
+   "topic": "FII DII Selling",
+   "ts": "2027-01-02T05:13:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "global_macro",
+   "id": "b7828f23ea93c446",
+   "impact": 5,
+   "line": "Tariff cuts under the India-EU Free Trade Agreement are likely to start by mid-2027.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVBb3FKdXh0YnpIRVdhYTlaVHQwYkNyM0VyOUZOZTJLc01aaXltX0hqUUxuekoxSV9EcXFBQ3cwQXl5TUJMalZRdGlVQWRsSmV3cjZQcEQxY2g0UnkzZkVmcm1ERDR3MC1HZ2huQ09FalNodDlrdmZiV3JGYm9Qeko4LWluelExaUJZUXBXTzE?oc=5",
+   "norm": "india eu fta tariff cuts likely to be implemented by mid 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 3,
+   "sources": [
+    "DD News"
+   ],
+   "title": "India-EU FTA tariff cuts likely to be implemented by mid-2027 - DD News",
+   "topic": "India EU FTA",
+   "ts": "2027-01-02T04:17:05+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 76
+   "fails": 77
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 76
+   "fails": 77
   }
  },
  "initialized": true,
@@ -11630,28 +11625,6 @@
   }
  ],
  "seen": [
-  "686dce5154c1f60a",
-  "c77089d4b42a1c38",
-  "e734dc6ec5a099ce",
-  "525b37f7017765c8",
-  "a6f37dafa894f95b",
-  "28c80b7e95978218",
-  "0b8193c1d529c9f3",
-  "b57b7d9d176ac614",
-  "9b660f01225bbaac",
-  "784bbef4d105e19b",
-  "241b063f77455671",
-  "e07a19ba4e6649be",
-  "2ef0fed4f375bf81",
-  "073ecd9dcec8f2ed",
-  "726c9deccec16fb9",
-  "b4ed28a462194772",
-  "78fb86fa8925e6de",
-  "7d49367114f7bd50",
-  "a1f0a62f615b6275",
-  "6776ed04d9c391d8",
-  "d3eecb21d2da30b4",
-  "7f3301b87e915f1d",
   "e76e1c6fde3632ee",
   "c3db7f376cf8cb97",
   "5ed0452d2e2c7ed4",
@@ -15629,6 +15602,28 @@
   "1f257d6933e70f3b",
   "32ab878b06af1f7b",
   "c1c428c434c17557",
-  "4d4ab16bd7fbe7c0"
+  "4d4ab16bd7fbe7c0",
+  "d723a98938e7a843",
+  "a4c6d4efa0d9750d",
+  "8ad55ad3ea2ff4d1",
+  "88df7889f0fdf3aa",
+  "2b6be5511df3545d",
+  "9bf31eef0c08d733",
+  "59bfb74924297c28",
+  "9250478dd4b155d8",
+  "ccc72b5c4f0a745d",
+  "54792f2c2bffb740",
+  "f160a3391d6ad9ea",
+  "b8020e8351f73e61",
+  "6f9e5e820624f2c4",
+  "afbc2a260c0359f9",
+  "4688fc6b739b4bc1",
+  "a60f41174705799f",
+  "313d22bfabbb4050",
+  "8b9ed8c4accb1169",
+  "4546a185406caf11",
+  "bb3f8c4676e154f0",
+  "3243b469e07a67cc",
+  "b7828f23ea93c446"
  ]
 }
