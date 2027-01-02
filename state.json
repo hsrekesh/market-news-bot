@@ -1,32 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "5a151c5890cc0ace",
-   "impact": 4,
-   "line": "U.S. crude oil stockpiles rose by 5 million barrels, defying forecasts of a decline.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S2VPTHppaDB0M3JVTm9zX3VTZkVqWnVHNm9hTW5KTzhyX3pRTmloZmY4MVFIX2tBNExwaDV1RmItSTducVlPSDRWcHNteXlxYmNZcmFaTkcyMTUxeHRHMzFWUlRvaE5oYW9aNkpyLWprVXZQVE9F?oc=5",
-   "norm": "u s crude oil stockpiles rise by 5 million barrels defying forecasts of a decline",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher stockpiles can push oil prices down.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 2,
-   "sources": [
-    "Quartz"
-   ],
-   "title": "U.S. crude oil stockpiles rise by 5 million barrels, defying forecasts of a decline - Quartz",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T19:27:49+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObTNlVHI3YkhackhQUTBPalVoem9hVTJpb1FETlFacUExN1o1VmpWM2pSUzNoSFVfWjdsUmNpVllzMjdIRDhSNWE4T19ZMUZQUGpKazRaMU0wZEpTYXB4cmFjY2JqbGZJcE1qTk5BSEZVNlMtWmp6Qmtnd3A4cWsxcmo4bmU?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Analyst Robin Brooks predicts Brent crude oil could briefly touch $100 before falling back.",
+   "ts": "2027-01-02T03:01:39.398519+00:00",
+   "verdict": "negative",
+   "why": "Oil price spikes increase import costs for countries like India, putting pressure on inflation and the local currency."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10478,17 +10463,43 @@
    "ts": "2027-01-02T01:37:18+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "77d9673c645ac0ae",
+   "impact": 5,
+   "line": "Analyst Robin Brooks predicts Brent crude oil could briefly touch $100 before falling back.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObTNlVHI3YkhackhQUTBPalVoem9hVTJpb1FETlFacUExN1o1VmpWM2pSUzNoSFVfWjdsUmNpVllzMjdIRDhSNWE4T19ZMUZQUGpKazRaMU0wZEpTYXB4cmFjY2JqbGZJcE1qTk5BSEZVNlMtWmp6Qmtnd3A4cWsxcmo4bmU?oc=5",
+   "norm": "brent price prediction robin brooks believes brent will reach 100 at worst then fall back quickly",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Oil price volatility affects energy companies and overall fuel import costs.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent price prediction: Robin Brooks believes Brent will reach $100 at worst, then fall back quickly - Traders Union",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T01:56:03+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 66
+   "fails": 67
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 66
+   "fails": 67
   }
  },
  "initialized": true,
@@ -11547,8 +11558,6 @@
   }
  ],
  "seen": [
-  "57ab3a08b7142af5",
-  "baf0b241d1ccc1ff",
   "f1995ee84bce5a37",
   "375549dfef52d7a2",
   "3d591802e6a76e89",
@@ -15546,6 +15555,8 @@
   "db3a838d2f4a6adb",
   "7d3d242ddea16799",
   "650cf9902c45e845",
-  "1f307288ef168185"
+  "1f307288ef168185",
+  "144c8053959f9660",
+  "77d9673c645ac0ae"
  ]
 }
