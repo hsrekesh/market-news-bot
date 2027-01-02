@@ -249,35 +249,19 @@
    "ts": "2027-01-02T00:15:52.954417+00:00",
    "verdict": "mixed",
    "why": "Markets care because US interest rate decisions change the direction of global money flows, directly affecting metal prices worldwide."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYS1OcUZoanN1TXhDUHctLXlPc25weVhyVzhwNVc4Y0FRWGl2Ui12OW91RmxyQ3dXRXQ4c2xaQ0hRbUNlcVZjMFZYV3FUZ0RHdG1iZ0FmWDBKZTdWYkQ0UURKOVh6N241ZjlwbWVQSWhLaW9KeDNvdmpWTXA3U0FpWDVmMjZ4bjctdEIxS3JscGxzdWNtYTdKbXRudTE5N0dTaHpJRVIwNjVZeEdtaGNvaTd5Z0NRQ2l3M1U3UDc4NU1FM05rc0hzajAweFI5aktVRDAtM05fbw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (BBN Times)",
+   "title": "Brent crude oil stands at $90.33 as the US and Israel strike Iran while markets are closed.",
+   "ts": "2027-01-02T01:01:30.866861+00:00",
+   "verdict": "negative",
+   "why": "Markets care because attacks involving Iran and the Hormuz region threaten global oil supplies and push up energy costs."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "4e7dc2364390e82d",
-   "impact": 4,
-   "line": "Global oil prices fell as US oil stockpiles grew, despite ongoing tensions in West Asia.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVN5bzBYR3JtQXJwNXBOdkFEcmxvUHJQeXJPRGdabXJBN2M4Mmg1c0lBOGVlbElyX05aSEtFTzJmRDdjWlhaTm1nR1NwUndiOHRhTDV0NkxNZmZLWldQcExHNmJtNS1jbDRJMzlWMVphNWdRZzRTRDE3b1dQVkhhemFyWm9mWmc?oc=5",
-   "norm": "brent crude trades lower with us crude stockpile build amid persistent west asia tensions",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices can impact earnings of oil exploration and production companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Traders Union"
-   ],
-   "title": "Brent crude trades lower with US crude stockpile build amid persistent West Asia tensions - Traders Union",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T18:43:53+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10752,17 +10736,43 @@
    "ts": "2027-01-01T20:42:37+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "5e897500de036096",
+   "impact": 7,
+   "line": "Brent crude oil stands at $90.33 as the US and Israel strike Iran while markets are closed.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYS1OcUZoanN1TXhDUHctLXlPc25weVhyVzhwNVc4Y0FRWGl2Ui12OW91RmxyQ3dXRXQ4c2xaQ0hRbUNlcVZjMFZYV3FUZ0RHdG1iZ0FmWDBKZTdWYkQ0UURKOVh6N241ZjlwbWVQSWhLaW9KeDNvdmpWTXA3U0FpWDVmMjZ4bjctdEIxS3JscGxzdWNtYTdKbXRudTE5N0dTaHpJRVIwNjVZeEdtaGNvaTd5Z0NRQ2l3M1U3UDc4NU1FM05rc0hzajAweFI5aktVRDAtM05fbw?oc=5",
+   "norm": "oil price today brent stands at 90 33 as us and israel strike iran with markets closed until sunday night",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "BBN Times"
+   ],
+   "title": "Oil Price Today: Brent Stands at $90.33 as US and Israel Strike Iran With Markets Closed Until Sunday Night - BBN Times",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-01T23:26:18+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 57
+   "fails": 58
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 57
+   "fails": 58
   }
  },
  "initialized": true,
@@ -11821,12 +11831,6 @@
   }
  ],
  "seen": [
-  "fb6d556caf00f420",
-  "52e6c57de3d50895",
-  "e140038d7a46b0c3",
-  "e1836a22ab5df141",
-  "66a7fa72242b7b60",
-  "d36e032b5b8a24d1",
   "37dd8014f0c08a6d",
   "3f9f1654de1af76f",
   "7970a5086fcc6d06",
@@ -15820,6 +15824,12 @@
   "282fcd4287a6c159",
   "0bf452e609398094",
   "1c021d8109392a58",
-  "b1211d1c841f8a40"
+  "b1211d1c841f8a40",
+  "b2a9d94eccd061ab",
+  "0a879f18ef2df3c2",
+  "b43291fc7f80bcf7",
+  "959c56c9eddf7952",
+  "5e897500de036096",
+  "1ef64b65e5181807"
  ]
 }
