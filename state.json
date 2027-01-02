@@ -84,32 +84,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "oil_energy",
-   "id": "1d8f7503db3472f5",
-   "impact": 5,
-   "line": "Oil-sensitive shares like HPCL, IndiGo, Indian Oil, and Asian Paints may rise after international crude prices fell sharply.",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORWZxZzZ6c0JNTjdvbkR3UGtmTnFGa1BEN2hublJtMmsyQ0tNNE9waEh4R21nTkd3Ml9YRHkyLXhvcFVUdHdHMU9DOVJLVlFYM2hBUEJUSThpcVZBT1RjaUlPeW54bElGNTlzNXQ1d29qbHoteEM1dGF1YjRhSUNneEZmMFRqdnlJR2YwUDRVNVJ6VC1UWXBBVXNsUnRLN3Y3aWNtNlUtSVo3TzFOaFNMb2dKLXlEbHZCcVJmeHN6bVV6UTBqWGlMejZiS1ZRSTlNZWl4QlB5MVlnMDUtU05rRkp3c0lNRUxDWHBYSWV3NnlhS1ZBQ1N1ekNoc1pQVy02VmN0d3BOZUFPWDdWNnpTUFpUN0xnWWJnN1hrTUFGUQ?oc=5",
-   "norm": "hpcl indigo indian oil asian paints oil sensitive stocks likely to gain as brent crude prices tumble 4 2 in one day",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Lower crude prices reduce operating and input costs for oil refiners and fuel retailers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 4,
-   "sources": [
-    "Dailyhunt"
-   ],
-   "title": "HPCL, IndiGo, Indian Oil, Asian Paints: Oil-sensitive stocks likely to gain as Brent crude prices tumble 4.2% in one day - Dailyhunt",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-31T03:09:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
    "category": "markets_regulation",
    "id": "bbbddd1b6631dd72",
    "impact": 5,
@@ -10653,17 +10627,37 @@
    "ts": "2027-01-02T09:57:41+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b59131d43a9a4f6e",
+   "impact": 3,
+   "line": "Analysts are discussing whether rising oil prices could disrupt Bitcoin's price recovery in the year 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNmJySy16bXpPN01SV05KR0NISVdmTUJGc1BZR0p5Qk4yVkcxdUlvMlhSbTcxX0hBdFNLWjlXNXBrd1QzdTFqbnBzUm52ZnVZY1hkcW5seG02Nk5PZ1MyTG5IeHRsNVh5RUtyRFozVEY0SmE0UlFPWERWcldtY0pVZjBqSnJlV0dPeVRONk9rZnNBc2FPb0xCQXNuSzEtNHVneUpsRnc4VGNKWHBTNUVITWtySHR6V3NBRnlHTldqQnhmZw?oc=5",
+   "norm": "will rising oil prices threaten bitcoin s price recovery in 2027",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "TradingView"
+   ],
+   "title": "Will Rising Oil Prices Threaten Bitcoin’s Price Recovery in 2027? - TradingView",
+   "topic": "Oil and Bitcoin",
+   "ts": "2027-01-02T12:38:57+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 113
+   "fails": 114
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 113
+   "fails": 114
   }
  },
  "initialized": true,
@@ -10687,6 +10681,7 @@
   "3fd1ef356aafdbd2": 1,
   "414195dda1c02e0f": 1,
   "45215f08a918506a": 1,
+  "4681a6ca1a25115a": 1,
   "4fd64a01cb089b4d": 1,
   "51fe4f27c648e85e": 1,
   "599e3532d388e311": 1,
@@ -10702,7 +10697,6 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "99cc4167fe034786": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -11724,18 +11718,6 @@
   }
  ],
  "seen": [
-  "1e5a8ecc4fd931ef",
-  "faeb9202280f46bb",
-  "ee9cd402f7d5a5d2",
-  "6d44ed3822174779",
-  "ccea843286d820d7",
-  "38c8c41059647347",
-  "8e29092919417091",
-  "5bf8a265bd897092",
-  "e1ef2ff739ed78dd",
-  "3f58e96cc294bae7",
-  "1f8cb6a3aa947ee4",
-  "84e3b1bc045660db",
   "c5af7032a6592ffe",
   "4db13ac3ae568d82",
   "8628190cb24033f7",
@@ -15723,6 +15705,18 @@
   "17f60c9038a5c650",
   "7b1f247f6291e968",
   "14c622e283e74610",
-  "481914a22531daef"
+  "481914a22531daef",
+  "2c53c7d322b463d0",
+  "061edfd7facebd98",
+  "3cd07abd498ccf61",
+  "90896dd145b22038",
+  "cfa13c69f1f3c421",
+  "06bc413a245cd622",
+  "8fc9760395d2c73c",
+  "8df2db855f03facd",
+  "0c899e85e124ef23",
+  "dc97f3d1c47cf68c",
+  "99cc4167fe034786",
+  "b59131d43a9a4f6e"
  ]
 }
