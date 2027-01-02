@@ -19,61 +19,29 @@
    "ts": "2027-01-02T09:01:23.406981+00:00",
    "verdict": "negative",
    "why": "Markets care because rising energy proxies signal higher future fuel costs, which can increase overall inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcVZOVVZpT2JnSW1nczVsVEc5R3M2QzJkNm4xX2tRMi1JSDVNOGlzaHpkRGlHN2NuNEhQNnp6Qk5iSW8xUnhiYVVDS3ZlVHNzUDdWUXYyeVlJR1RKRjZZR2FXdVJ2V1hRU25pWkEzNFZhZ1dlV3JYWjhlMXlLTG5pRXlYNVVsbi1iYzQyNnRRVXF2bFNCRGZsV2sxU1FCS0lQQXRyZ3pZX25ta3V6TnAyT0FieDNGS05tRk5qYzlkRFo2X3lSVHRZbFUtaGliVi10eUM2WnJmSHJFZ1dReXliNWlxOWx0YWlleDk2WlFYZmt5ejFhYVdWcTltei1ydFNzRGMtS0dkeE1Belo20gGSAkFVX3lxTE0zWXJXcU9BR0dEeTBQTVgzQ2xVNTQ3eEl5RTVralVUQ2cyUEdnT0ZZbWk1OUk1aXJ3Z25ZRFl0ZFBybjZRVE9ra1Z5NmstdlZKTUNja3ZEaFg0U0RfdjRtRDhReFAtcVBCbXcyM25lZG5sZmR0WVY2T0JmMV9acVE2YV82bl9VaWIxOUZaa0htNlVFU1N5VFdsb2h1YTdna1ZFVVRtY3V2bHAwZmlZdUxzUl9hS2Y0ajE4Q3ZBQjg1LW9iYUdZaElZWUZYSDVrdkdhU1djS0JUZXRwSU1uVnMxaWxXTEZJLVVLUk14SVhWMlczcGlKOGdBVmIxMVUtRHNBbklnR2xtZlc2V1lkaWU0Ync?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Times of India)",
+   "title": "The business audio briefing covers rising oil prices, RBI digital push, and exporter troubles.",
+   "ts": "2027-01-02T09:15:47.115061+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because changes in oil prices and central bank policies directly impact business costs and inflation."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjAtcnk4bkN4akRKaER1cHVkY2FGZFNqUFhCYzVpZ3BOR0hUT1RXYzBwelRMNERJaGYwTVZTMmNCa3Z3dEtIejFIaHBWYU9aUnpWdjVJSWwyYW81VmlSWFNtelRIQ3ZySXYxNmtRX3hRVmhTTTJqVzdlTTg1cmxRXzhrWmtvY1pI?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (조선일보)",
+   "title": "The government is considering bringing back a price limit on gasoline due to a jump in oil prices.",
+   "ts": "2027-01-02T09:15:47.115061+00:00",
+   "verdict": "mixed",
+   "why": "Markets care about oil price changes and government price controls because they affect energy costs and inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "fb0b3c1d536304c0",
-   "impact": 6,
-   "line": "Brent crude oil prices climbed past 85 US dollars per barrel in the final trading session of 2026.",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ER25xZHJpZllxbUhUTm5QRm9xNXBlVmJBTWxobXM4aXJOMlRZMnhLMDlINVNYNHdkQzZxbWZuOGxsSmFGU1lj?oc=5",
-   "norm": "brent crude oil prices climbs above us 85 in 2026 s final trading session",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "up",
-     "reason": "Higher crude prices generally benefit upstream energy companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "Ada Derana"
-   ],
-   "title": "Brent crude oil prices climbs above US$85 In 2026's final trading session - Ada Derana",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-31T01:37:26+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "a7a84a87e1ecc974",
-   "impact": 5,
-   "line": "Global crude oil prices dipped to eighty-six dollars per barrel.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZjlJSHFHaGdzeENna0k5T01JcGpTR29DQ3N2ZHNDQnN6VjhSTXJRZVEyY0VSX2xrVjRKNDZSV1BabC1EX0F3d0RIS0M5cC1nRlhySEhYMmFFR1ZVa1NBZWV5RzB1WllNZXFKRXVNQW5ONlpoTzY2RURfeXg0ZHhpRGZOeWxRSF8tMHc0SWlfWUtpQzc3V1VDWVlndVFwZmpKX1Y1d1FLVkE0WDZRNEpBbnpfM0NKZEZNMVBDMFpWLThHRG92NzBROU1R0gHPAUFVX3lxTE9ZTmswb0JkRUJrWExOMDRhQ3I3UUpwRmJpZTRIQnJZOWFpeXU0cHlQQll5enhEWmcxd0FSaTR0MDMtNkFoSHMyYUxJZFJDa0ZsRnJEUFJIUVlPY3g0anBQUHN0bnRlQzRyTm5GU3YwR2VPY1NtZWxpSElJckRkVXJsUUZSNHE0ejc4NGhRcjVJdERiS3hSd0lfcDVXRG9XWUhNMTl1emw0eEl6OWJOVkVUTnI5anByMlJoUHRtdGNhT05jLWRiLVFOYUtONTdlZw?oc=5",
-   "norm": "brent slips to 86 even as oil heads for biggest annual gain in five years",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Global crude oil prices slipped to eighty-six dollars.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "title": "Brent slips to $86 even as oil heads for biggest annual gain in five years - CNBC TV18",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-31T01:37:07+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10497,6 +10465,58 @@
    "ts": "2027-01-02T08:25:45+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "819b73d2b1db1a63",
+   "impact": 5,
+   "line": "The business audio briefing covers rising oil prices, RBI digital push, and exporter troubles.",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcVZOVVZpT2JnSW1nczVsVEc5R3M2QzJkNm4xX2tRMi1JSDVNOGlzaHpkRGlHN2NuNEhQNnp6Qk5iSW8xUnhiYVVDS3ZlVHNzUDdWUXYyeVlJR1RKRjZZR2FXdVJ2V1hRU25pWkEzNFZhZ1dlV3JYWjhlMXlLTG5pRXlYNVVsbi1iYzQyNnRRVXF2bFNCRGZsV2sxU1FCS0lQQXRyZ3pZX25ta3V6TnAyT0FieDNGS05tRk5qYzlkRFo2X3lSVHRZbFUtaGliVi10eUM2WnJmSHJFZ1dReXliNWlxOWx0YWlleDk2WlFYZmt5ejFhYVdWcTltei1ydFNzRGMtS0dkeE1Belo20gGSAkFVX3lxTE0zWXJXcU9BR0dEeTBQTVgzQ2xVNTQ3eEl5RTVralVUQ2cyUEdnT0ZZbWk1OUk1aXJ3Z25ZRFl0ZFBybjZRVE9ra1Z5NmstdlZKTUNja3ZEaFg0U0RfdjRtRDhReFAtcVBCbXcyM25lZG5sZmR0WVY2T0JmMV9acVE2YV82bl9VaWIxOUZaa0htNlVFU1N5VFdsb2h1YTdna1ZFVVRtY3V2bHAwZmlZdUxzUl9hS2Y0ajE4Q3ZBQjg1LW9iYUdZaElZWUZYSDVrdkdhU1djS0JUZXRwSU1uVnMxaWxXTEZJLVVLUk14SVhWMlczcGlKOGdBVmIxMVUtRHNBbklnR2xtZlc2V1lkaWU0Ync?oc=5",
+   "norm": "business news audio briefing 2 jan 12 pm oil prices soar rbi digital push exporter woes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Oil prices are soaring.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -1,
+   "sources": [
+    "The Times of India"
+   ],
+   "title": "Business News Audio Briefing | 2 Jan, 12 PM: Oil Prices Soar, RBI Digital Push & Exporter Woes - The Times of India",
+   "topic": "Oil Prices Soar",
+   "ts": "2027-01-02T06:33:01+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "1ff5df122e89987b",
+   "impact": 5,
+   "line": "The government is considering bringing back a price limit on gasoline due to a jump in oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjAtcnk4bkN4akRKaER1cHVkY2FGZFNqUFhCYzVpZ3BOR0hUT1RXYzBwelRMNERJaGYwTVZTMmNCa3Z3dEtIejFIaHBWYU9aUnpWdjVJSWwyYW81VmlSWFNtelRIQ3ZySXYxNmtRX3hRVmhTTTJqVzdlTTg1cmxRXzhrWmtvY1pI?oc=5",
+   "norm": "government considers reintroducing gasoline price cap amid oil price surge",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Price caps and oil surges directly affect energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "조선일보"
+   ],
+   "title": "Government Considers Reintroducing Gasoline Price Cap Amid Oil Price Surge - 조선일보",
+   "topic": "Gasoline Price Cap",
+   "ts": "2027-01-02T08:02:24+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [
@@ -10505,11 +10525,11 @@
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 92
+   "fails": 93
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 92
+   "fails": 93
   }
  },
  "initialized": true,
@@ -10547,6 +10567,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "91309c6c1cf771ee": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
   "9ff197509c232072": 1,
@@ -10556,6 +10577,7 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
+  "bf990e6f2de64c19": 1,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
@@ -10563,6 +10585,7 @@
   "f3516d15da184854": 2,
   "f8e8e4ab41fcc2c5": 1,
   "f8f66f2935ba8533": 1,
+  "fed8dac3d17bba27": 1,
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
@@ -11568,14 +11591,6 @@
   }
  ],
  "seen": [
-  "2769284e3fc08a7b",
-  "f0932f76e956d720",
-  "d1bb755c36192b1e",
-  "ee623f127da175d9",
-  "0d42b789f89f8ceb",
-  "12ad45bcf62e5431",
-  "2190683e0072da82",
-  "3e67c9c6d6fdac76",
   "6a097f421e89cf98",
   "6808004f5224cd37",
   "3728cc8dc7958de2",
@@ -15567,6 +15582,14 @@
   "3bad448c343a703d",
   "2ebf113989a1a771",
   "794843070e5e05e4",
-  "9346db3549ea3334"
+  "9346db3549ea3334",
+  "0a3900a3e9e28969",
+  "67b099fd3d4a254a",
+  "685064a38edc33ec",
+  "77445293d3085b81",
+  "d3ff89b186e96f3e",
+  "819b73d2b1db1a63",
+  "1ff5df122e89987b",
+  "b176e9db55ea99e9"
  ]
 }
