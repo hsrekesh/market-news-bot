@@ -1,26 +1,17 @@
 {
- "digest_queue": [],
- "events": [
+ "digest_queue": [
   {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "6fa0bda55b7b3830",
-   "impact": 4,
-   "line": "The US Federal Reserve released meeting minutes showing concerns about inflation.",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcGdQTEpaQ2NvWGZ6Y0J0d2RpTm1PZUZiM2VSd1VRTnVMMkRDNExyWG1sdG5iQUdNdzNjdkJLQ29HNmdKZEc5R1lINHJwQ1BlLUxYck5TR3FCSnc?oc=5",
-   "norm": "federal reserve minutes offer insight into inflation concerns",
-   "official": false,
-   "sectors": [],
-   "sentiment": 0,
-   "sources": [
-    "Fox Business"
-   ],
-   "title": "Federal Reserve minutes offer insight into inflation concerns - Fox Business",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-30T20:56:36+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT2l5a2lMWFhJQktOUlpmVFZON3lzWl9jbFRCVzRjNFZyUHA0dWsyZmdBSUtJM3YtQWxBT2cySmFla3JhRnNrV0NjbXhUVVNaazVrVkVUN2FSSDd5c2xoS0ZnYUFPb0hVNzdESkR6M0JtMWRGd3NwNm9lT3pyVlZJa1ktYkljNDY4VFU5YkxDbTk3QTJMQ1ZmbWw1MW9LdUdqVjFrSDR2d3BPTEhZR09XYzc3Q0p1RlBFaWUxcUxFLTdNNXBjVm93V1ZuVUxmQWNKall3NktEQ2Y1cHBFQ0Q1UFhKRkZyQU5KYnh6LXE3N2V3QzA?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (CAclubindia)",
+   "title": "Market regulator SEBI removed the extra disclosure framework for Foreign Portfolio Investors.",
+   "ts": "2027-01-02T06:45:49.672040+00:00",
+   "verdict": "positive",
+   "why": "Financial markets care because reducing rules and paperwork for overseas investors can make investing in India simpler, potentially attracting more foreign money."
+  }
+ ],
+ "events": [
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10463,17 +10454,37 @@
    "ts": "2027-01-02T00:30:50+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "735256b23733740b",
+   "impact": 5,
+   "line": "Market regulator SEBI removed the extra disclosure framework for Foreign Portfolio Investors.",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT2l5a2lMWFhJQktOUlpmVFZON3lzWl9jbFRCVzRjNFZyUHA0dWsyZmdBSUtJM3YtQWxBT2cySmFla3JhRnNrV0NjbXhUVVNaazVrVkVUN2FSSDd5c2xoS0ZnYUFPb0hVNzdESkR6M0JtMWRGd3NwNm9lT3pyVlZJa1ktYkljNDY4VFU5YkxDbTk3QTJMQ1ZmbWw1MW9LdUdqVjFrSDR2d3BPTEhZR09XYzc3Q0p1RlBFaWUxcUxFLTdNNXBjVm93V1ZuVUxmQWNKall3NktEQ2Y1cHBFQ0Q1UFhKRkZyQU5KYnh6LXE3N2V3QzA?oc=5",
+   "norm": "sebi circular no ho 19 34 14 3 2025 afd pod2 i 29589 2027 additional disclosure framework for fpis removed",
+   "official": false,
+   "sectors": [],
+   "sentiment": 2,
+   "sources": [
+    "CAclubindia"
+   ],
+   "title": "SEBI Circular No. HO/19/34/14(3)2025-AFD-POD2/I/29589/2027 - Additional disclosure framework for FPIs removed - CAclubindia",
+   "topic": "FPI disclosure rules",
+   "ts": "2027-01-02T05:18:00+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 81
+   "fails": 82
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 81
+   "fails": 82
   }
  },
  "initialized": true,
@@ -11532,16 +11543,6 @@
   }
  ],
  "seen": [
-  "4119bc40d028d475",
-  "4a67e57bc0ccba85",
-  "a8bbe25b2dbf4164",
-  "571eb8ef8c68836b",
-  "4feccf4b484a8a47",
-  "fa2e82e0763db96b",
-  "bac4181042d799e4",
-  "923d8495399996ee",
-  "3c2a1bc2cbd3ea61",
-  "ace70c175c03f1d9",
   "d3e129098e703f69",
   "cd3130e03cb52dce",
   "254819a5b1a0c8f6",
@@ -15531,6 +15532,16 @@
   "ca5c446afe0a0707",
   "a8aa9578d6427e97",
   "9ed6da306373c0db",
-  "cd472220ad98ac95"
+  "cd472220ad98ac95",
+  "11ff29e40ffa9b9c",
+  "267a7c32243c1d0e",
+  "6bc16960504ccac3",
+  "9541596fee075326",
+  "3cee16c5b526adf9",
+  "e4ee7c5ad1e28097",
+  "a155348d32bd768c",
+  "fc8096921948e33c",
+  "c58074df84e13af2",
+  "735256b23733740b"
  ]
 }
