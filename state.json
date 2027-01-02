@@ -39,55 +39,29 @@
    "ts": "2027-01-02T09:15:47.115061+00:00",
    "verdict": "mixed",
    "why": "Markets care about oil price changes and government price controls because they affect energy costs and inflation."
+  },
+  {
+   "impact": 7,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNDdiWVhLR0tzUDZJMTJZUnJ2Zm51SGpod213czVxQlFTVUdBZWlHaGxYUWF2WTZVSEtROXNqektCVUx3cVF5cDlZdy1mU1JtT2JRVWVvSkJpdXZwdGM1OFJYRU9SODQ4VEFIV3U1NEdELV9ZdGs5MlZfTXpXUTRuaVRYV2tfcmZHUTNnOXRzakFkSzZ2Rm9Lc2FTVzhFbFdnWnlVb01MTQ?oc=5",
+   "sec": "Energy, Auto, FMCG, Banks",
+   "src": "UNCONFIRMED - single source (IraqiNews)",
+   "title": "US oil prices jumped nearly 8% over the weekend as the conflict involving Iran escalated.",
+   "ts": "2027-01-02T09:31:07.639854+00:00",
+   "verdict": "negative",
+   "why": "Higher crude oil prices increase costs for Indian companies and can prolong market weakness. It also threatens to raise inflation and put pressure on the rupee."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUk1uakRvaS05MUVmWndGVl9UVGhGLWp6ZlRGQmlYMjVXSlRJeUJUczU0ZGkyVXJKWlYtaW8xcy1xMVJMMmVIVG1pcHplWGlKMC1IaWo5aVJCSlJIYzRhaHdqLWlPY2M2MGpxQzBZbjlrblhZejVMa3VuME53MzduN2J5Zmg5SVN6SUE4Ukpta3pPOGtXNzlsdFhQVnRaaG5UTmYtVEFGNnhvOVRQWFZzcVNVRGxYODZXSjNIUnh3UnV3SFdFWWYtd3Y1TlVvNnR6RFVCaDUzdUZvMl9rRmVkak1GaDlZNk1fYl90VzFUWVRVZDdZTFNiUtIB_gFBVV95cUxNUjR4WHEwUnRmdGl6cnJ2bUZKZ3BfdzU2M1NhbE12c01XaXg1ZXU5eGREa1B0dU5CVmxWc1RoSW1IZWJ4NDhaUXREb3F6ZS0yUkZlWkFMeE1LNDlmVUlhekpFVTc3RDlZQnJ5V1diOUNXRlFDNG9oX3ZhQjBzY1VjYmxTMlpibnJNblphWGZPSlJMNWRCVHFTRWE3cVlvUXhuNm1RUWxZekttTUJrWW9ocTV3c3N2N2laS25aMExLZ3NJZnNybzZOTTR6Q2ttRzFucmpCTTFuekhlTzhpQXVuRWZMMnl4UjJZQ2xQaVlvNGR0aDBiZ1JWSkhBVERJdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (The Economic Times)",
+   "title": "Foreign investors put Rs 6,469 crore into Indian shares, but tensions between the US and Iran raise questions.",
+   "ts": "2027-01-02T09:31:07.639854+00:00",
+   "verdict": "mixed",
+   "why": "Markets care because money coming in from large foreign investors usually pushes stock prices up, while sudden political tensions can make them pull their money out quickly."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "cc5c05b31a00c7d2",
-   "impact": 5,
-   "line": "The US Federal Reserve signaled more interest rate hikes in 2027 due to rising inflation concerns.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0tTLVRwb3pySmdXZi14QW1VU2FnY3hxSmw5Z1hpRGN1M2ItdnBfUW1TNXVOeHc5ei05LUFtMlUtNlY1SGstX3JGYk1OTF9kLUtSZ1JwZ2RzcW5ZWS03Y3U2OGFCWWNoNFJFQlRIRUNWbjViV2h4TllwWFZSU2FKU2pBaGlZTHJWQkh4ekNVRUhZWDB5Z0g1anpzRnI4VDl1NW12SDlYeGVfM0NOX0hQUHVWN291dEhNSlB0cWpUZkwtUW1QdndQZGRDZk44ck1qYVdfODRjZVBqUmkybXBpUFBsSDRDazRxcElnVHpLc1A?oc=5",
-   "norm": "federal reserve signals more interest rate hikes in 2027 as inflation concerns intensify",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global tightening can lead to tighter liquidity conditions locally.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Proactive financial news"
-   ],
-   "title": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news",
-   "topic": "US Federal Reserve",
-   "ts": "2026-12-31T00:30:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "8a0362901a6f8e7c",
-   "impact": 5,
-   "line": "US Federal Reserve meeting minutes suggest more interest rate hikes could be needed in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
-   "norm": "us federal reserve december meeting minutes takeaways why policymakers believe more rate hikes may be needed in 2027",
-   "official": false,
-   "sectors": [],
-   "sentiment": -2,
-   "sources": [
-    "Livemint"
-   ],
-   "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-   "topic": "US interest rates",
-   "ts": "2026-12-31T01:49:31+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10517,6 +10491,73 @@
    "ts": "2027-01-02T08:02:24+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "b06030a12c883e4d",
+   "impact": 7,
+   "line": "US oil prices jumped nearly 8% over the weekend as the conflict involving Iran escalated.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNDdiWVhLR0tzUDZJMTJZUnJ2Zm51SGpod213czVxQlFTVUdBZWlHaGxYUWF2WTZVSEtROXNqektCVUx3cVF5cDlZdy1mU1JtT2JRVWVvSkJpdXZwdGM1OFJYRU9SODQ4VEFIV3U1NEdELV9ZdGs5MlZfTXpXUTRuaVRYV2tfcmZHUTNnOXRzakFkSzZ2Rm9Lc2FTVzhFbFdnWnlVb01MTQ?oc=5",
+   "norm": "us oil prices jump nearly 8 in weekend trading as iran war escalates",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "Higher oil prices help crude extractors but hurt fuel retailing profit margins",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Costlier fuel can make running vehicles more expensive and dampen consumer demand",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher diesel and raw material costs increase freight expenses and pinch margins",
+     "sector": "FMCG"
+    },
+    {
+     "direction": "down",
+     "reason": "Inflation risks from high oil can delay interest rate cuts",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "IraqiNews"
+   ],
+   "title": "US oil prices jump nearly 8% in weekend trading as Iran war escalates - IraqiNews",
+   "topic": "Crude oil surge",
+   "ts": "2027-01-02T09:24:39+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "bf990e6f2de64c19",
+   "impact": 5,
+   "line": "Foreign investors put Rs 6,469 crore into Indian shares, but tensions between the US and Iran raise questions.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUk1uakRvaS05MUVmWndGVl9UVGhGLWp6ZlRGQmlYMjVXSlRJeUJUczU0ZGkyVXJKWlYtaW8xcy1xMVJMMmVIVG1pcHplWGlKMC1IaWo5aVJCSlJIYzRhaHdqLWlPY2M2MGpxQzBZbjlrblhZejVMa3VuME53MzduN2J5Zmg5SVN6SUE4Ukpta3pPOGtXNzlsdFhQVnRaaG5UTmYtVEFGNnhvOVRQWFZzcVNVRGxYODZXSjNIUnh3UnV3SFdFWWYtd3Y1TlVvNnR6RFVCaDUzdUZvMl9rRmVkak1GaDlZNk1fYl90VzFUWVRVZDdZTFNiUtIB_gFBVV95cUxNUjR4WHEwUnRmdGl6cnJ2bUZKZ3BfdzU2M1NhbE12c01XaXg1ZXU5eGREa1B0dU5CVmxWc1RoSW1IZWJ4NDhaUXREb3F6ZS0yUkZlWkFMeE1LNDlmVUlhekpFVTc3RDlZQnJ5V1diOUNXRlFDNG9oX3ZhQjBzY1VjYmxTMlpibnJNblphWGZPSlJMNWRCVHFTRWE3cVlvUXhuNm1RUWxZekttTUJrWW9ocTV3c3N2N2laS25aMExLZ3NJZnNybzZOTTR6Q2ttRzFucmpCTTFuekhlTzhpQXVuRWZMMnl4UjJZQ2xQaVlvNGR0aDBiZ1JWSkhBVERJdw?oc=5",
+   "norm": "fiis pump rs 6 469 crore into indian equities will us iran tensions reverse the buying trend",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "mixed",
+     "reason": "US-Iran tensions can impact global oil supplies and prices.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": 2,
+   "sources": [
+    "The Economic Times"
+   ],
+   "title": "FIIs pump Rs 6,469 crore into Indian equities: Will US-Iran tensions reverse the buying trend? - The Economic Times",
+   "topic": "Foreign investor flows",
+   "ts": "2027-01-02T09:01:52+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [
@@ -10525,17 +10566,17 @@
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 93
+   "fails": 94
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 93
+   "fails": 94
   }
  },
  "initialized": true,
  "last_brief": "2027-01-02",
  "last_digest": "2027-01-02T08:45:51.430514+00:00",
- "last_risk_check": "2027-01-02T08:24:26.544965+00:00",
+ "last_risk_check": "2027-01-02T09:31:07.639854+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10567,6 +10608,7 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
+  "8f5fdfc649ec0361": 2,
   "91309c6c1cf771ee": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
@@ -10577,7 +10619,6 @@
   "ba2f5e9be92deba0": 1,
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
-  "bf990e6f2de64c19": 1,
   "bf9cfdb04ba5a58d": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
@@ -10589,10 +10630,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-19T10:45:49.324759+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-19T11:46:01.763443+00:00"
@@ -11588,19 +11625,13 @@
   {
    "score": 53,
    "ts": "2027-01-02T08:24:26.544965+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2027-01-02T09:31:07.639854+00:00"
   }
  ],
  "seen": [
-  "6a097f421e89cf98",
-  "6808004f5224cd37",
-  "3728cc8dc7958de2",
-  "c8d26c1f2b3d34a9",
-  "dc11557382b3bc27",
-  "4816f33ae187ff8d",
-  "45c22be282b3e2ca",
-  "80e8157858a8c7a8",
-  "919e5dc76449183e",
-  "8a68b6bff3777bb6",
   "a2e5b3cb7fef80c5",
   "cb86e697f1a67bb1",
   "94a21d481285b0ad",
@@ -15590,6 +15621,16 @@
   "d3ff89b186e96f3e",
   "819b73d2b1db1a63",
   "1ff5df122e89987b",
-  "b176e9db55ea99e9"
+  "b176e9db55ea99e9",
+  "90688b9d88b1622c",
+  "300b2d3a9a0444e3",
+  "7d0fa2ff550a81f7",
+  "ccb4f83d4b4f82a5",
+  "0a4160af9b68de88",
+  "dd2070a1d742ad92",
+  "b06030a12c883e4d",
+  "6bdef216d1571fd6",
+  "659932f964664233",
+  "bf990e6f2de64c19"
  ]
 }
