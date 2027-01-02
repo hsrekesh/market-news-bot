@@ -229,30 +229,19 @@
    "ts": "2027-01-01T23:01:28.924138+00:00",
    "verdict": "negative",
    "why": "Markets care because security disruptions in major oil transit routes like Hormuz threaten global energy supplies and push up fuel costs."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcE9UNHB6SE9CQmdtYWtRY01xX0NsU0NGWXdtMVZ4MzdpWVhnUmdlWnRuZFFwZHpRVDE4ZkZYVnRjdkVsLWs5cXJpLU0xc3dVV3BiNHJ2QmZVUQ?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (globaloilshock.com)",
+   "title": "Crude oil prices are reported with Brent at $90.26 and WTI at $80.64 per barrel on January 1, 2027.",
+   "ts": "2027-01-02T00:01:29.619096+00:00",
+   "verdict": "negative",
+   "why": "Markets care about oil prices because they directly affect inflation, the cost of manufacturing, and the country's import bill."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "38fe8bb04c7d0e15",
-   "impact": 3,
-   "line": "World stock markets fell slightly as people waited for the US central bank meeting notes.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMVZuSDJnVnFmb0ZvVTJLckltX04tMFVNWER3amx1ejNncmlIbFhnS2RHRld6QzJpVk9EMW1iTnhnY3VuUXFCNzN0QjVCRUIxQmpUVmFqa0Z5QW1kX25kWTYxejd3ODJNTk84V3RVZV9SNHgwdW5lR2ltaEVKSDNhcDd5dWhMQ3FoSEViVVNza2xncDlXQjJ6Vmg5SEVjd2QtQko3X1dRN25IdEJXdEVwTDUyUWxYaWRKUDJTVHE4ZDRuSUp0TnVqSjlXc3puNjNDMERuQUx6VFZEbFBYTV9ZZDF0RzVySFVOaFFuZms3M3U1b2FyTHc?oc=5",
-   "norm": "global wall street shares slip ahead of federal reserve minutes",
-   "official": false,
-   "sectors": [],
-   "sentiment": -1,
-   "sources": [
-    "The Lufkin Daily News",
-    "TradingView"
-   ],
-   "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes - The Lufkin Daily News",
-   "topic": "Federal Reserve minutes",
-   "ts": "2026-12-30T16:12:04+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10733,17 +10722,43 @@
    "ts": "2027-01-01T21:38:47+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "ce3ca39745aff8c3",
+   "impact": 5,
+   "line": "Crude oil prices are reported with Brent at $90.26 and WTI at $80.64 per barrel on January 1, 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcE9UNHB6SE9CQmdtYWtRY01xX0NsU0NGWXdtMVZ4MzdpWVhnUmdlWnRuZFFwZHpRVDE4ZkZYVnRjdkVsLWs5cXJpLU0xc3dVV3BiNHJ2QmZVUQ?oc=5",
+   "norm": "oil price today 1 jan 2027 brent 90 26 wti 80 64 gos",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil benchmark prices directly impact the energy sector.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -2,
+   "sources": [
+    "globaloilshock.com"
+   ],
+   "title": "Oil Price Today, 1 Jan 2027: Brent $90.26, WTI $80.64 | GOS - globaloilshock.com",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-01T21:51:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 53
+   "fails": 54
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 53
+   "fails": 54
   }
  },
  "initialized": true,
@@ -11802,17 +11817,6 @@
   }
  ],
  "seen": [
-  "be55f05ab1794dc0",
-  "7ae94488e6c5d3e7",
-  "bdcffec2bcbeb202",
-  "13e02836d9d98c04",
-  "d27e462c6bd754e4",
-  "9ab01b444cbcda2d",
-  "b75e4f8dae3939b9",
-  "93ca7983e322a9d8",
-  "bfc94218668d2919",
-  "e79dfc568dcae051",
-  "a2c96b97d3dacada",
   "50a085bd161c9c8f",
   "317c66bc1151b714",
   "a60b050fd2c2a34b",
@@ -15801,6 +15805,17 @@
   "b86137e7452e7952",
   "dcef657939a9994c",
   "1c8d35550ff8daa5",
-  "52b63a770e0574a9"
+  "52b63a770e0574a9",
+  "1a438826f1f37d49",
+  "d4265f845fd1e5c5",
+  "a0438bcd22801302",
+  "3184e8cea07f4e26",
+  "e8b8a86d9e65c842",
+  "f9351672a3199b9d",
+  "21c5f0af0e520311",
+  "9afd5934e4ebb8e7",
+  "955be2c8e045fc81",
+  "9e0895150a55b680",
+  "ce3ca39745aff8c3"
  ]
 }
