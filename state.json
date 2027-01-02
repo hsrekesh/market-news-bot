@@ -9,61 +9,29 @@
    "ts": "2027-01-02T03:01:39.398519+00:00",
    "verdict": "negative",
    "why": "Oil price spikes increase import costs for countries like India, putting pressure on inflation and the local currency."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaV96UUxtTjdyZnNOY1VXdDY4bG9DTjYwSG9GbnhXV1pRTWwtMERRZmJsM2toVEk3VXVlTEtFT2J5VWNXODdaREZhMTZiWDhmczRUNDB0QU1MVVlWOTQwRVctcVFIWkpKS1pHR2dnNmdsS0FXMU5ad3o2eFptRHNyTjRkNnZTZDBWWkZLeHFVOGFKb2piOUZ1ZkFUbkdLbU9iUlY5cFdSRnRBeFZiWnNISlN1QVNvWHZXbW5OSC1fQVVoeG03Ql9nb2E1SzRMT0VFcmtSRjM2T2laWEFh0gHkAUFVX3lxTE9uZ0RoQWlqalVISDNMSEczUUI1bE5OWmZvUVBkNXhrVVo0VjJiZXNQbFJqX01WN3NrMEI2dkZvWk1ERzluUm9JQmV1ZUdmSFA5Qmp0eHFKcFJQWEU1ZzlleUlaaWNkSHpMSUlpTVdPQXFlbmFRVzVCNkxWcktLVlRNZThCcXNCYWVLZFVSUTBzeHB1YTNLV0k0STJSQzlEX0ROS284T1kwZ3dUR0ZueG90Tkd3dk5oZjUyem9uNkwtU2JtX21DdW5vN3A3dTRLVkJqdmZyTWZHU0lMWWFOSTVhM2RFdw?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (NDTV Profit)",
+   "title": "A renewed US-Iran war and rising global crude oil prices threaten the Indian economy and rupee.",
+   "ts": "2027-01-02T04:31:08.933570+00:00",
+   "verdict": "negative",
+   "why": "Markets care because a war involving the US and Iran threatens global oil supplies, pushing up energy costs for major importers like India."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlnaXBFOE10R2hFcnhNODh2TkNwLXltRDVJQ2cxZkwzZkJNNHFiSXZlekpHLUdHbmhhTDlhZ3FjUTR0LTVMQzFGU19wTVNPclFoQ0Zqb1poeXlublVQck42RGhkZTZLS3Z2SnA0UGlSYjRsb2pkeG0zMzhCMzhvYURJNWJ1UUJx?oc=5",
+   "sec": "Energy, Auto, FMCG",
+   "src": "UNCONFIRMED - single source (조선일보)",
+   "title": "The U.S. and Israel resumed airstrikes on Iran, pushing crude oil prices toward $100.",
+   "ts": "2027-01-02T04:31:08.933570+00:00",
+   "verdict": "negative",
+   "why": "Higher oil prices increase import costs for countries like India, fueling inflation and hurting corporate profit margins."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "dfab3609e958ebf6",
-   "impact": 5,
-   "line": "WTI crude oil prices fell below 77 dollars after an inventory build.",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLV83SWxqeWRESXo3dkNUdVZCdk9ONHhJdWNyWVB4WEFfOGJENzBTcDVKU0Z2QlZObFVxRFBFLXl6VTR1alA5a3pRUVhXTEdYQ2xqdGZQYWVQbTVCNTZPMWxFbVRsZUg5MkZMazZFeVN0dDVRWHUzZGEtQjNlUm1yY0dJbEZkSE92TkNua1RScnRQLVhXX0QzRVJ0N1hiTjVXLWVwSFk0LXhha2lGWjBtcGV4dlNZWHp5d0FPb3dqV0dZUHo0M3VGODJZNTczZDFNbWswZGVlM2JyZklGeHdqUWU4NXRKaEtVcHAxLUVocE1ZdF9LckxhdWFoZmJqSEV2N3JicWwta3VROGdPTGo0bzVmOFZmN2R2UVdQU1hVbjJMUQ?oc=5",
-   "norm": "cme wti crude oil futures drop below 77 on inventory build",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices impact the revenues of oil-producing and exploring companies.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "www.marketscreener.com"
-   ],
-   "title": "CME : WTI Crude Oil futures drop below $77 on inventory build. - www.marketscreener.com",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T19:55:05+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "a640a8ddf19ff1db",
-   "impact": 5,
-   "line": "The US central bank hinted at more interest rate increases in the year 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzA1NzA5Q2FMSFFqMUYwRXhIM2tHNnF2bjZNZ1lqVFpXSWNXRTUyM19ocU5NV2J6V1hTMWdPaTBzUmVZV2R2ckRvM0xwdTdsQllfSUdjRVhGazNETWkyTEcwd2dJR0FMaGJaZVMzalVjMFZYNXBHVGFXUndLMVZnT1lBY1BPc2tBdUYtLVAybjVEVzc2eEZyZzBOSDNkNnI2VGw1X2RiUEZHcXhJZGEydWNyVkoxTnJkT2VJ?oc=5",
-   "norm": "fed minutes signal more rate hikes ahead in 2027",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Higher global interest rates can tighten financial conditions and impact foreign fund flows.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Proactive financial news"
-   ],
-   "title": "Fed minutes signal more rate hikes ahead in 2027 - Proactive financial news",
-   "topic": "US interest rates",
-   "ts": "2026-12-30T19:50:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10491,17 +10459,79 @@
    "ts": "2027-01-02T01:56:03+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "6e97b793fe1828e1",
+   "impact": 8,
+   "line": "A renewed US-Iran war and rising global crude oil prices threaten the Indian economy and rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaV96UUxtTjdyZnNOY1VXdDY4bG9DTjYwSG9GbnhXV1pRTWwtMERRZmJsM2toVEk3VXVlTEtFT2J5VWNXODdaREZhMTZiWDhmczRUNDB0QU1MVVlWOTQwRVctcVFIWkpKS1pHR2dnNmdsS0FXMU5ad3o2eFptRHNyTjRkNnZTZDBWWkZLeHFVOGFKb2piOUZ1ZkFUbkdLbU9iUlY5cFdSRnRBeFZiWnNISlN1QVNvWHZXbW5OSC1fQVVoeG03Ql9nb2E1SzRMT0VFcmtSRjM2T2laWEFh0gHkAUFVX3lxTE9uZ0RoQWlqalVISDNMSEczUUI1bE5OWmZvUVBkNXhrVVo0VjJiZXNQbFJqX01WN3NrMEI2dkZvWk1ERzluUm9JQmV1ZUdmSFA5Qmp0eHFKcFJQWEU1ZzlleUlaaWNkSHpMSUlpTVdPQXFlbmFRVzVCNkxWcktLVlRNZThCcXNCYWVLZFVSUTBzeHB1YTNLV0k0STJSQzlEX0ROS284T1kwZ3dUR0ZueG90Tkd3dk5oZjUyem9uNkwtU2JtX21DdW5vN3A3dTRLVkJqdmZyTWZHU0lMWWFOSTVhM2RFdw?oc=5",
+   "norm": "us iran war what the renewed conflict means for brent crude petrol prices indian rupee and inflation",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices increase revenues for domestic oil producers.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "title": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation - NDTV Profit",
+   "topic": "US-Iran conflict",
+   "ts": "2027-01-02T04:16:55+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "4848585c13cfb9d2",
+   "impact": 8,
+   "line": "The U.S. and Israel resumed airstrikes on Iran, pushing crude oil prices toward $100.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlnaXBFOE10R2hFcnhNODh2TkNwLXltRDVJQ2cxZkwzZkJNNHFiSXZlekpHLUdHbmhhTDlhZ3FjUTR0LTVMQzFGU19wTVNPclFoQ0Zqb1poeXlublVQck42RGhkZTZLS3Z2SnA0UGlSYjRsb2pkeG0zMzhCMzhvYURJNWJ1UUJx?oc=5",
+   "norm": "u s and israel resume airstrikes on iran oil prices may exceed 100",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices benefit energy producers.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel prices can reduce vehicle demand.",
+     "sector": "Auto"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher transport and packaging costs squeeze profit margins.",
+     "sector": "FMCG"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "조선일보"
+   ],
+   "title": "U.S. and Israel Resume Airstrikes on Iran, Oil Prices May Exceed $100 - 조선일보",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T04:20:49+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 72
+   "fails": 73
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 72
+   "fails": 73
   }
  },
  "initialized": true,
@@ -11560,21 +11590,6 @@
   }
  ],
  "seen": [
-  "b02c8165bae07a1f",
-  "f5c4977e9ad6de37",
-  "c369338dd5d685a8",
-  "8a2924d33d38d2ca",
-  "af6e21dfaf748217",
-  "e6fe9597ad9e4045",
-  "32d74487139c3cc6",
-  "43731f45fca5e9c2",
-  "4782fecf8aa01f82",
-  "c6e2223ac2f56d43",
-  "9a13e462f4bbc6f9",
-  "fd82d0c3fd6b5b55",
-  "b8664a3b5c8938b9",
-  "6236cb10cc2f1145",
-  "ae45e913d749ec67",
   "a2af62fd43c928c6",
   "53ed62744f453067",
   "c01f3db460cf4ac6",
@@ -15559,6 +15574,21 @@
   "b69c6344223eabdf",
   "90a46cb60d3aed52",
   "70764d993183caf6",
-  "b73422dc8318387f"
+  "b73422dc8318387f",
+  "7586592bf0c8a4e7",
+  "cf978b9505097a43",
+  "dd08903514ff43d1",
+  "1e5b7240e3ce24ab",
+  "ffa750300c1d5cfd",
+  "f4fd8fcca479ba71",
+  "0788f2e84ea9256b",
+  "67d4b8b40e2b6dae",
+  "4e6193d0aa7a3e53",
+  "5383332e4d9549ee",
+  "453fa7779822a01e",
+  "6e97b793fe1828e1",
+  "4848585c13cfb9d2",
+  "d35df4712e4dc795",
+  "bfc3b6161ebd6fc1"
  ]
 }
