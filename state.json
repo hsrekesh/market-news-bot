@@ -49,61 +49,29 @@
    "ts": "2027-01-02T07:15:59.490847+00:00",
    "verdict": "negative",
    "why": "Higher oil prices increase import costs for countries like India, putting pressure on inflation and the currency."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Reuters)",
+   "title": "New attacks on Iran have pushed up global oil prices.",
+   "ts": "2027-01-02T07:31:07.175195+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices increase import costs and stoke inflation, which hurts economic growth."
+  },
+  {
+   "impact": 6,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlFFUXI2b0YwYi05ajJDTlFxaVNnQWhVeEplVFdNTDROT3pQamZ1ZUI5ODVLMmd5ZlNXUXIwamNfZkdmWUwyaUV4azZDcU5lbHVqS1Y1dVVBb2ZyRG01NkdUVGY3djdFdl96ZEtDd1NZaUtYTEdVX2t6NEVvMEcwc3pjZ2pLYU1sSmFwN3ZkRGVONzM4RDJvRWpKdTRLMlozd3A1SEs0N0RYZWQ4a3kxSzJiZ2pubWwtVi01aXJjUDE4ZE9RUWpmRFQ4ZVdSV3FRSzNOay1hUlBWd0E?oc=5",
+   "sec": "",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "The US-Iran war could make gold more expensive in India due to rising global prices and a weakening rupee.",
+   "ts": "2027-01-02T07:31:07.175195+00:00",
+   "verdict": "negative",
+   "why": "Markets care because geopolitical conflicts disrupt currencies and safe-haven assets like gold, creating uncertainty for investors and importers."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "640820d68ff8b092",
-   "impact": 5,
-   "line": "Global oil prices dropped by more than one percent.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN19xeEdmZDdLSm5vRzBCa2RzLTNFX0xqZ2paX0Q3SGpSeUFNanN5c2JocHF0OGlONU5pUWVOOU4xTXJ6RlpQOVU0cEx0c0Z4ZDF5YkJMSUN6cFVVSXl2b0hJZU1rT1lHdWZ5cjRkaVdvSmZ5QmJGcEhfSzZtbG5KRDJMNnJhX2Nibjl6QjRLaGpLQkh5QnNmamVqelJ3LUxFbVJ1ZUJDUkFiSUJtTHZ2YTNyMFg2ZlU1LVhkUm44RDJjRTFVY1JwLTd5TGJqQzhM?oc=5",
-   "norm": "oil prices fall more than 1 as treasury yields rise us inventory build and geopolitical risks weigh on markets",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenue for oil producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 1,
-   "sources": [
-    "Tekedia"
-   ],
-   "title": "Oil Prices Fall More Than 1% as Treasury Yields Rise, US Inventory Build and Geopolitical Risks Weigh on Markets - Tekedia",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-30T18:27:09+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "monetary_policy",
-   "id": "4fdcb55e72eb0c61",
-   "impact": 5,
-   "line": "RBI Governor Sanjay Malhotra highlighted key risks to financial stability.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbWhPQlVESnFNdURISXAzLVYtcGZmNndSRmlUWmhvZ2Z3bEhudWxRREs4eEJkMnZUUzFpOGxxM0xmYmItNUM3RDRXS0s5cnhTZ1A5T0FkbmlSMENBVDBWbUd1RWtVRUJnQjNxWXN5ZHl1a3pVeGd6bHFMeUNsaVdzcV9Pc3BJMkVMSlV4eHJTYnhFODN1eDd4R1lqVXNBLVVIUDhZX3NzN3d2SlgyVkFGaml5YUhhQ3NrQ2tnYkFNSUxSekRPR3RIZzhSVU45emFZaHE0aC1nTEfSAd4BQVVfeXFMUEpGUHpqYktYdUF2d2YtWFdWbUtxeXYxQlNrc0lRMG8tREZFQVFNeU5zQjh6WEtTUGxrVkliWVFsVGNRM00tNUlCcjRnV2VfeEZpWkdqRWk0Z3FHNVhuaC1UVUJpNV9EZzdZeThmcnhlX2NLVXRXcVRpbTVrejNCQW9qc3ZsRkJhWEpxdndacVpTRjUtOVMxMEVTYjZ3LTRlTVJTaEttM2hDX0FGV2t4dFhCLWxpSU54dElxSGpXZ29uVE9YLU5sUFkwLVRYSjQ2NldJRHNrUVhNRXJOY1lR?oc=5",
-   "norm": "rbi governor sanjay malhotra flags key risks to financial stability",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Central bank warnings on financial stability affect lenders and banking sentiment.",
-     "sector": "Banks"
-    }
-   ],
-   "sentiment": -1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "title": "RBI governor Sanjay Malhotra flags key risks to financial stability - The Economic Times",
-   "topic": "RBI financial stability",
-   "ts": "2026-12-31T00:00:00+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
   {
    "alerted": false,
    "category": "global_macro",
@@ -10530,17 +10498,63 @@
    "ts": "2027-01-02T04:07:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "22964c8e2f8625ed",
+   "impact": 6,
+   "line": "New attacks on Iran have pushed up global oil prices.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "norm": "renewed attacks on iran put fresh upward pressure on oil prices",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Reuters"
+   ],
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T07:02:00+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "753766378aa0fd70",
+   "impact": 6,
+   "line": "The US-Iran war could make gold more expensive in India due to rising global prices and a weakening rupee.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlFFUXI2b0YwYi05ajJDTlFxaVNnQWhVeEplVFdNTDROT3pQamZ1ZUI5ODVLMmd5ZlNXUXIwamNfZkdmWUwyaUV4azZDcU5lbHVqS1Y1dVVBb2ZyRG01NkdUVGY3djdFdl96ZEtDd1NZaUtYTEdVX2t6NEVvMEcwc3pjZ2pLYU1sSmFwN3ZkRGVONzM4RDJvRWpKdTRLMlozd3A1SEs0N0RYZWQ4a3kxSzJiZ2pubWwtVi01aXJjUDE4ZE9RUWpmRFQ4ZVdSV3FRSzNOay1hUlBWd0E?oc=5",
+   "norm": "us iran war why gold in india could become more expensive as global prices rise and the rupee weakens",
+   "official": false,
+   "sectors": [],
+   "sentiment": -3,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens - Kotak Neo",
+   "topic": "US Iran War",
+   "ts": "2027-01-02T07:16:44+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 84
+   "fails": 85
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 84
+   "fails": 85
   }
  },
  "initialized": true,
@@ -11599,18 +11613,6 @@
   }
  ],
  "seen": [
-  "92db5f9a4b3af540",
-  "276d1c95e34b4b67",
-  "17820fca07cd9c1e",
-  "f54f1048c2df2ff4",
-  "1298e872f723a874",
-  "9d1902f0879e3f67",
-  "a5de6c24a698a96b",
-  "456405a245416dc0",
-  "f452742e2dbb66ca",
-  "35f9937459a17966",
-  "f4b81bf33db62f1e",
-  "f7977c4bfe911acf",
   "cafe82ad3f21fefb",
   "968be27d17584e07",
   "e49eb1f64008ecf8",
@@ -15598,6 +15600,18 @@
   "fe2e4956860c8a65",
   "6e928fdc5138415b",
   "3203608edc67426d",
-  "969db91f1153d31f"
+  "969db91f1153d31f",
+  "94291696142cbaa0",
+  "a2a40ea181cdab7d",
+  "debb0c3eb925832d",
+  "f5fa7f263cae73c4",
+  "2ce55bb1e09dfe35",
+  "9b7c712473f46ae0",
+  "debac82c84a73aed",
+  "877341a125f76140",
+  "a591c0e82d335789",
+  "b2990709d8f6c4b8",
+  "22964c8e2f8625ed",
+  "753766378aa0fd70"
  ]
 }
