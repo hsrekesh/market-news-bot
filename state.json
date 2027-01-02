@@ -274,37 +274,6 @@
  "events": [
   {
    "alerted": false,
-   "category": "monetary_policy",
-   "id": "c6cb54962de18c02",
-   "impact": 5,
-   "line": "Meeting notes from the US central bank show worries about rising prices and possible further interest rate increases.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFN2WnAtX2tHZ1RSN055OHBIMklNYTk4R0FGWE13SlF5ODQzUktwOWJ2NG1NWFAxS05wU0w1cklqeHRjOWVSdGk4a2phc2FZdWZFNDBEczZQLU1VSTJXYzNsN2thbzBOVHp2bFk3VEkySm5zUmVlSTRwVWc3d3llM0RYV2pVcWk3YUltbmQ1b3lvcW1sRU1RTkJ2enkxd0wxd3d0MzZ2cmpoUUV50gGyAUFVX3lxTE9mUFZkS09heV91Ni1zY0M2ZExtSUNZb01QWVZ0d0tmd2twbnlxYmltZmJNX1lZTVc4TXZpTmVxc2hWeGFSMzRrNE5BSDVIdkNGbjZFcGg5eFNjWFdWU0xHVXRZbklVT2FwMDFLU0wyckxJTWFlSzBrcExEOEI0SEF3OEdCQmtHWWlCQUpHT3F5SGt4X1JyVzhheENKaXlieDRmRkMyb1JPbHFNVFV3SHhoNUE?oc=5",
-   "norm": "fed minutes signal more rate hikes heightened inflation concerns",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Global rate hikes can trigger capital outflows and tighter liquidity.",
-     "sector": "Banks"
-    },
-    {
-     "direction": "mixed",
-     "reason": "US economic shifts directly impact software company earnings from American clients.",
-     "sector": "IT"
-    }
-   ],
-   "sentiment": -2,
-   "sources": [
-    "The Korea Times"
-   ],
-   "title": "Fed minutes signal more rate hikes, heightened inflation concerns - The Korea Times",
-   "topic": "US interest rates",
-   "ts": "2026-12-30T19:15:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
-  {
-   "alerted": false,
    "category": "oil_energy",
    "id": "a8070c04e30dca0a",
    "impact": 7,
@@ -10772,23 +10741,43 @@
    "ts": "2027-01-02T00:55:00+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "1cad292944043ccc",
+   "impact": 3,
+   "line": "The government has revised the import tariff values for gold and silver starting January 1.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnBoQ1ZlUmhPYjFrbEhGVF9iaXdDeXk4OTZGTmdiLUh1Q0ZjTXlRR1hHMVBGMkE0clNJY1FlMFM0SDVKMlhNeG5xY2xlUl9ZQlNKVndlWEtsMzhzN3B0cjBrdV9nTjV6eTNFaTNYNTdaWU1pVXlTa3lIX184Q2lGS05XeEVWQTRjWGxwcVRuQU0zRE5FS0ZkZHo1d3l6NHVDZ1FlRDFsZHJUSjhGMVoyRlA3OThLRDVkQnNnLW5B?oc=5",
+   "norm": "cbic revises gold silver import tariff values from january 1 check new rates",
+   "official": false,
+   "sectors": [],
+   "sentiment": 0,
+   "sources": [
+    "India Shipping News"
+   ],
+   "title": "CBIC revises gold, silver import tariff values from January 1; check new rates - India Shipping News",
+   "topic": "gold silver tariff",
+   "ts": "2027-01-02T01:04:56+00:00",
+   "unconfirmed": false,
+   "verdict": "mixed"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 59
+   "fails": 60
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 59
+   "fails": 60
   }
  },
  "initialized": true,
  "last_brief": "2027-01-01",
  "last_digest": "2027-01-01T15:15:51.237379+00:00",
- "last_risk_check": "2027-01-02T00:31:14.380736+00:00",
+ "last_risk_check": "2027-01-02T01:31:30.975903+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10839,10 +10828,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 42,
-   "ts": "2026-12-19T02:01:21.566836+00:00"
-  },
   {
    "score": 42,
    "ts": "2026-12-19T03:01:20.895268+00:00"
@@ -11838,16 +11823,13 @@
   {
    "score": 53,
    "ts": "2027-01-02T00:31:14.380736+00:00"
+  },
+  {
+   "score": 53,
+   "ts": "2027-01-02T01:31:30.975903+00:00"
   }
  ],
  "seen": [
-  "18a5f327e8b59b98",
-  "36e62d17aa62b057",
-  "5122f169b46ddede",
-  "9f5198f08ab6fac8",
-  "76c220dabe49f187",
-  "abf83acf4c6ec848",
-  "466255f9c1701d53",
   "b960c32dee4a4c53",
   "7c1083ef9957d407",
   "13af0aaf7e249ab3",
@@ -15840,6 +15822,13 @@
   "1ef64b65e5181807",
   "9e4d8cd6ee81f1ce",
   "1cc8c92543d1d944",
-  "5429388bb85b1a39"
+  "5429388bb85b1a39",
+  "901c92787aff6427",
+  "49c2d6702a7884a6",
+  "c0f4de1e77f59a0a",
+  "d7f6c91f8b839d31",
+  "b8efa03904740248",
+  "f64316e47ac185f0",
+  "1cad292944043ccc"
  ]
 }
