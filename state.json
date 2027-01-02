@@ -59,40 +59,19 @@
    "ts": "2027-01-02T09:31:07.639854+00:00",
    "verdict": "mixed",
    "why": "Markets care because money coming in from large foreign investors usually pushes stock prices up, while sudden political tensions can make them pull their money out quickly."
+  },
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDM1bjhkSlZPYkFuOC16V2NLOGNjbDV5T2djVkhOOW53TnJpTE1uRGVyakFxbVNaMmo3M0hyM0tWY1FlUzgzbU1vTTFMZUM3X29mazl1UVhqV0wzcW9nbnFrWnY0VDFXdXBZbkwzQ3Nwd0ZTLVlKM2pSM0FtZWRWUmt5ZXJxZU51OFZBMTg1QkNfSU5VVUYtakJ6ZXBzR0drcUFTemFmNGJkNzJBUV9lSTdJS3YtMTVWNlhRODROVWhzXzBpdGlOZkd5Q0F6d2dKaHc?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Business Today)",
+   "title": "Fresh US and Israel attacks on Iran raise fears about how the Sensex and Nifty will react on Monday.",
+   "ts": "2027-01-02T09:45:50.314265+00:00",
+   "verdict": "negative",
+   "why": "Markets care because military conflicts in key oil-producing regions can quickly disrupt global energy supplies, weaken the rupee, and drive up inflation."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "795aa44323c453ba",
-   "impact": 5,
-   "line": "Crude oil and major metals prices dropped recently.",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzFjWkJWOVBOMXZrQ1pqVXlLY3pTSTY1ZUV5UVJGTi05RDI0NU5EbjdTdjM5Y0xjNndUQlZoSTNSQUw2RlVNbmN1YU1VT2RicldHSDd2QTRfaWlaeDFNUmdrbGhfTWhQUHh6NS1fanB1Tnc1cU1GaGdEM19Bd2VRaE9BQmZaeGtLT09IQ2MyWllJRzkwaF9SM3poUlJvZXUwS1ZISnYta3NyakdEZnoyVnBzMTk3MXRvU1pCcHZXQno4ek5pOFkzVUM4SWRJUzJOTVBSV3FzNjFrNDVqTlpGQ3VObFlrOG9rWGlIRjkyUUc3djVkMXBZTmpMZXp2dTQ4SW5GZzl1N0lYZw?oc=5",
-   "norm": "crude oil falls 5 days base metals mostly decline lme aluminum and tin lead losses gold and silver drop",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Crude oil prices fell for five days.",
-     "sector": "Energy"
-    },
-    {
-     "direction": "down",
-     "reason": "Base metals like aluminum and tin led losses alongside drops in gold and silver.",
-     "sector": "Metals"
-    }
-   ],
-   "sentiment": -3,
-   "sources": [
-    "Shanghai Metals Market"
-   ],
-   "title": "Crude oil falls 5 days; base metals mostly decline, LME aluminum and tin lead losses; gold and silver drop. - Shanghai Metals Market",
-   "topic": "Commodity price decline",
-   "ts": "2026-12-31T00:23:00+00:00",
-   "unconfirmed": false,
-   "verdict": "negative"
-  },
   {
    "alerted": false,
    "category": "markets_regulation",
@@ -10558,6 +10537,32 @@
    "ts": "2027-01-02T09:01:52+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "8f5fdfc649ec0361",
+   "impact": 8,
+   "line": "Fresh US and Israel attacks on Iran raise fears about how the Sensex and Nifty will react on Monday.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDM1bjhkSlZPYkFuOC16V2NLOGNjbDV5T2djVkhOOW53TnJpTE1uRGVyakFxbVNaMmo3M0hyM0tWY1FlUzgzbU1vTTFMZUM3X29mazl1UVhqV0wzcW9nbnFrWnY0VDFXdXBZbkwzQ3Nwd0ZTLVlKM2pSM0FtZWRWUmt5ZXJxZU51OFZBMTg1QkNfSU5VVUYtakJ6ZXBzR0drcUFTemFmNGJkNzJBUV9lSTdJS3YtMTVWNlhRODROVWhzXzBpdGlOZkd5Q0F6d2dKaHc?oc=5",
+   "norm": "us israel launch fresh attacks on iran how sensex nifty may react on monday",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices driven by Middle East conflict.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Business Today"
+   ],
+   "title": "US-Israel launch fresh attacks on Iran: How Sensex, Nifty may react on Monday - Business Today",
+   "topic": "US-Iran conflict",
+   "ts": "2027-01-02T08:57:32+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
  "flash_log": [
@@ -10566,11 +10571,11 @@
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 94
+   "fails": 95
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 94
+   "fails": 95
   }
  },
  "initialized": true,
@@ -10586,6 +10591,7 @@
   "15ca2945b50e9a07": 1,
   "1983e56b19bd9a54": 1,
   "19f5f102ecbaf4ab": 1,
+  "19f8e41483e2134f": 1,
   "1d4fb4ccd613357e": 1,
   "1f7c1f786d67e719": 1,
   "2a05ee6d01bc60db": 1,
@@ -10608,7 +10614,6 @@
   "8103d7e789452d0b": 1,
   "82e1137289954a45": 1,
   "8770d6c3026de17f": 1,
-  "8f5fdfc649ec0361": 2,
   "91309c6c1cf771ee": 1,
   "9aba62657bac4ddf": 1,
   "9fb6e2960343223d": 1,
@@ -10620,6 +10625,7 @@
   "bb02b4488d4a83f2": 1,
   "bf75acd4b05020e4": 2,
   "bf9cfdb04ba5a58d": 1,
+  "c4d7d531f7ae23b0": 1,
   "d5a74427ca9602e0": 2,
   "ee73408efaa7668b": 1,
   "f1ec0a0540db1e6e": 3,
@@ -11632,14 +11638,6 @@
   }
  ],
  "seen": [
-  "a2e5b3cb7fef80c5",
-  "cb86e697f1a67bb1",
-  "94a21d481285b0ad",
-  "318937429a69c248",
-  "4a6703abd0401bcc",
-  "4336cf7e06518088",
-  "dcd5329c17906bb1",
-  "523b7b7106d44927",
   "095d9f902a71dd3c",
   "b8aa07b548f6c586",
   "8424569aa0f5ba80",
@@ -15631,6 +15629,14 @@
   "b06030a12c883e4d",
   "6bdef216d1571fd6",
   "659932f964664233",
-  "bf990e6f2de64c19"
+  "bf990e6f2de64c19",
+  "d53f2529e897b12f",
+  "310e00fb78ec3c16",
+  "9c5cfb2a2e4969f6",
+  "0f29ad80366918f6",
+  "99ce7834e1e99180",
+  "549554d8c4dbfc1b",
+  "41ab9759c5264846",
+  "8f5fdfc649ec0361"
  ]
 }
