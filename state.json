@@ -1,85 +1,27 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "impact": 8,
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTRXVW9xdF8tNFVOQVNPOEY2Ti1lWXh4YTFtVEVtMDluNUQxeWxrOXFFRWpNcVlwTFl1MEQ0UFJMX280bVRyUUlOblFOVzFQOVhsTVlsVmwwRXlqSlFGRGFGQTJIcE84bUdlUGtacDVJTWlRUlB1b2d6MUNIbmZoMWZMZ1lvcjNfSGtxcG1JWnYtOTNmc0hSMk1yMHZTWkVmQ3BUdWtsTE9UdHdOdExnYm9wbmtvWWJqQ19UT1B3bDFXWlFLWFd1WUtmOHFsSUtOTVVGd2x0M2lianlFclZjeGF3?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Kotak Neo)",
+   "title": "Renewed US-Iran strikes threaten to raise oil prices, weaken the rupee, and increase inflation in India.",
+   "ts": "2027-01-02T09:01:23.406981+00:00",
+   "verdict": "negative",
+   "why": "Markets care because higher oil prices and a weaker rupee increase inflation and costs for India, threatening economic stability and corporate profits."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVk96a2VYSXNuNzluUDNBU0YzdHpFM05KYmZ4bWp6SUNIZjZaNTRwbTdhQUUyQmx5eHZqUklyYlI3UFhWZ1Q1eUxJVUJTb1FIeGk0UUY0MjRyVjBQQThLR3VDUHIzcThRSW5ueTdFV3dIbDRhRGM5WnE5X0h5Nlh3ZWdn?oc=5",
+   "sec": "Energy",
+   "src": "UNCONFIRMED - single source (Traders Union)",
+   "title": "Crude oil proxy prices on crypto exchanges surged over 8%, moving closer to $98 and $89.",
+   "ts": "2027-01-02T09:01:23.406981+00:00",
+   "verdict": "negative",
+   "why": "Markets care because rising energy proxies signal higher future fuel costs, which can increase overall inflation."
+  }
+ ],
  "events": [
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "d1311ea6c1eb0bc0",
-   "impact": 5,
-   "line": "A New Year ceasefire has begun between Russia and Ukraine.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemViV09XcFc5bU1EY0M3SjhWVlY0NHpPTU1QREs4T0VpSnNqVTR3amY4RzFqald2TjItZlJUZmxPalFyR2JNWTVlMjA2NzYtb1dQUFBRaWVNOTU2d3ppd0dfalZnLUdkYUtJWldyTmZndjdja2VRRVV0Y1B0TGRkdkJVWGg1OWhFaWhKZUdKY25ZTUwwbkpJX9IBoAFBVV95cUxQZ3ZyRWN3elNvQ3FOZUxpcWFubFM5RExEekpHTkctRHc2TmV0Wi1maTF2OHk5R2FGenZTUFEyTFFDb3lHWU5DdFJNSUVqcWRyXzI0YVFqNHoxNDhFTVNYOERDcXlVSXl0WVNUaUQxY1VidGlxSFdvNkptbThfOXRpLUVJNWN4OWNHV0RSN0xFUjJoQTZnN3dsd0htdGRPSmhI?oc=5",
-   "norm": "new year ceasefire between russia and ukraine begins",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Peace developments can impact global oil and commodity supply expectations.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "NDTV"
-   ],
-   "title": "New Year Ceasefire Between Russia And Ukraine Begins - NDTV",
-   "topic": "Russia Ukraine Ceasefire",
-   "ts": "2026-12-30T21:32:27+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "b4ec0e79829dbc6b",
-   "impact": 5,
-   "line": "Global oil prices are heading for their biggest yearly gains since 2021 despite dropping in December.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0o0TUhITGZvZEVxemY5UWY4U0FZcXNzdXBKZjl0UFpjVlY0M1ZSdDlPbG1sNjFLU0gzVkZYWlpHbHNRWUxQanprMm1NYmZlWF9ub1I2aDJRX28wOHk3Z2pRdjRjYllDU0JXS1dteDFDUWtZZnJoZ3dYQTBEN0J5cmJEZTMyWU5hS3JweU9uNWd2Z1VseVl0Tks5c3U3dWtRZ0VEU0FoRWlUQk9kTlNQVlB1RTNRZW1GaWhTcjdnSktvWjQ?oc=5",
-   "norm": "brent wti set for biggest annual gains since 2021 despite december losses",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Crude oil benchmarks show annual gains despite December losses.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 0,
-   "sources": [
-    "Investing.com",
-    "Yahoo Finance"
-   ],
-   "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses - Investing.com",
-   "topic": "Crude oil prices",
-   "ts": "2026-12-31T01:07:30+00:00",
-   "unconfirmed": false,
-   "verdict": "mixed"
-  },
-  {
-   "alerted": false,
-   "category": "geopolitics",
-   "id": "7af5cd45c3faf1a3",
-   "impact": 5,
-   "line": "A short-term ceasefire has started between Russia and Ukraine.",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRmtUZjJEclRXLVh3R1g0VTl3WDJ4Q2ozYkZHdHREZTV6RUdVaHBtX1pLOHdJSHNFX0JIQWJNUllqeHVXZV9vZ2hkSzNSNTZvSVo3N0UyTjdaRjhId19saS1jY3ZUdzRObEl0ZGRyUG1nR2d0SXpkcE0wS2dzRTJ6UmpheWxLUjhKQW9PUWg5QU9fMXRDOW43bE1KUDdmVWg4ZUo3ZFpOX0gzb1hCbVEyMU1IWldnZGEzZGIxNFhNVnVlWHpndzdmNVdoOEVlczc3ODBOeUhJemhwcTFpcGVMS9IB5gFBVV95cUxPcUVJa2FIdzY5RFlVMVVPOW50bHhQQUpRN3NGb0pzMmhnZ1AtQTdKZHJ2alFtU2dPVFJUNk9KTTZiX3ZlbHVyYXoySVNjSHVwc0c2UlkwQlcwM3RuejJISFpZa1Jrc19xVFJBZ2J2UEw4RHZhdW5mYk4wa0hBdDI2QzNRUWFDQTJUSDZ3bHEwMkw4THZTNXZPUEtJbTA5NGZ0NmJMSFh4Qng5Ukk2RzBiUGYxai1nR3NYZHI3VVlLM0VycU9oVGgtZzJQcVdHQnRNR3ZidXFmOW5pNDN0VE9MYk9rWTRfQQ?oc=5",
-   "norm": "us backed 48 hour ceasefire between russia and ukraine comes into effect",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "mixed",
-     "reason": "Ceasefires can sometimes calm global oil supply fears, affecting energy prices.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "The Times of India"
-   ],
-   "title": "US-backed 48-hour ceasefire between Russia and Ukraine comes into effect - The Times of India",
-   "topic": "Russia Ukraine ceasefire",
-   "ts": "2026-12-31T01:10:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "oil_energy",
@@ -10472,17 +10414,102 @@
    "ts": "2027-01-02T08:28:23+00:00",
    "unconfirmed": false,
    "verdict": "mixed"
+  },
+  {
+   "alerted": false,
+   "category": "geopolitics",
+   "id": "2ebf113989a1a771",
+   "impact": 8,
+   "line": "Renewed US-Iran strikes threaten to raise oil prices, weaken the rupee, and increase inflation in India.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTRXVW9xdF8tNFVOQVNPOEY2Ti1lWXh4YTFtVEVtMDluNUQxeWxrOXFFRWpNcVlwTFl1MEQ0UFJMX280bVRyUUlOblFOVzFQOVhsTVlsVmwwRXlqSlFGRGFGQTJIcE84bUdlUGtacDVJTWlRUlB1b2d6MUNIbmZoMWZMZ1lvcjNfSGtxcG1JWnYtOTNmc0hSMk1yMHZTWkVmQ3BUdWtsTE9UdHdOdExnYm9wbmtvWWJqQ19UT1B3bDFXWlFLWFd1WUtmOHFsSUtOTVVGd2x0M2lianlFclZjeGF3?oc=5",
+   "norm": "us iran war how renewed strikes could affect brent crude petrol prices the rupee and inflation in india",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Crude oil prices may rise due to supply fears from the conflict.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -4,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "US-Iran War: How Renewed Strikes Could Affect Brent Crude, Petrol Prices, the Rupee and Inflation in India - Kotak Neo",
+   "topic": "US Iran War",
+   "ts": "2027-01-02T08:56:28+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
+  },
+  {
+   "alerted": true,
+   "category": "oil_energy",
+   "id": "794843070e5e05e4",
+   "impact": 9,
+   "line": "Brent crude oil surged to $126 per barrel in 2026 due to West Asia conflict disrupting supplies.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeTl2dGxuc2diS1pCR2t1Um9yb2I4cThQVjZrbjdrSXRvMjU2ek1BYjdQNVFQRWwxM2ZsV0o0WEdrNTMxRHNKdnd6TWFCamJxZFhGT2FJZ044Z1EwN3R2Wm44TkFadmhEeGJjTThid1lFZDdhQ2REcVlOUTFzWnBDMENkcEt5aG5TbWNtYkNQWXAyWmlVVzRFeVZnUDk2R2I2VmlFbmhTMVJzMFFDMjhSQ3p5aGlhOC1NZnY5THNjZG9KVWx0ZEZjbC1YOEo4eF92cDg4cXZwcWNzajc1VXlnOG9oajVCM09oRG9JQTdB?oc=5",
+   "norm": "energy markets in 2026 brent crude surges to 126 as west asia conflict disrupts supplies and shapes 2027 outlook",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher crude oil prices generally benefit energy companies.",
+     "sector": "Energy"
+    },
+    {
+     "direction": "down",
+     "reason": "Higher fuel costs and inflation can reduce consumer demand for vehicles.",
+     "sector": "Auto"
+    }
+   ],
+   "sentiment": -5,
+   "sources": [
+    "Kotak Neo"
+   ],
+   "title": "Energy Markets in 2026: Brent Crude Surges to $126 as West Asia Conflict Disrupts Supplies and Shapes 2027 Outlook - Kotak Neo",
+   "topic": "Crude oil supply",
+   "ts": "2027-01-02T08:50:19+00:00",
+   "unconfirmed": true,
+   "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "oil_energy",
+   "id": "9346db3549ea3334",
+   "impact": 5,
+   "line": "Crude oil proxy prices on crypto exchanges surged over 8%, moving closer to $98 and $89.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVk96a2VYSXNuNzluUDNBU0YzdHpFM05KYmZ4bWp6SUNIZjZaNTRwbTdhQUUyQmx5eHZqUklyYlI3UFhWZ1Q1eUxJVUJTb1FIeGk0UUY0MjRyVjBQQThLR3VDUHIzcThRSW5ueTdFV3dIbDRhRGM5WnE5X0h5Nlh3ZWdn?oc=5",
+   "norm": "brent and wti proxies on crypto exchanges rise over 8 nearing 98 and 89 respectively javier blas notes",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Higher oil prices generally benefit upstream energy companies.",
+     "sector": "Energy"
+    }
+   ],
+   "sentiment": -3,
+   "sources": [
+    "Traders Union"
+   ],
+   "title": "Brent and WTI proxies on crypto exchanges rise over 8%, nearing $98 and $89, respectively, Javier Blas notes - Traders Union",
+   "topic": "Crude oil prices",
+   "ts": "2027-01-02T08:25:45+00:00",
+   "unconfirmed": false,
+   "verdict": "negative"
   }
  ],
- "flash_log": [],
+ "flash_log": [
+  "2027-01-02T09:01:23.406981+00:00"
+ ],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 91
+   "fails": 92
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 91
+   "fails": 92
   }
  },
  "initialized": true,
@@ -11541,14 +11568,6 @@
   }
  ],
  "seen": [
-  "ffe7a5916c12011b",
-  "afaf4c5c1c8197c0",
-  "bcefff176c543349",
-  "a8832ae775450abc",
-  "ba55f32e24b5dc45",
-  "58956c55360cdbb3",
-  "b414a98b0e1585db",
-  "af095a677ae3d89e",
   "2769284e3fc08a7b",
   "f0932f76e956d720",
   "d1bb755c36192b1e",
@@ -15540,6 +15559,14 @@
   "de8adf5f0b5ffe71",
   "1804d5bea278d728",
   "288fc7a9e5a96780",
-  "3141f53e7a006264"
+  "3141f53e7a006264",
+  "8e529c307f1bb163",
+  "45ef495fd3e698b8",
+  "1988d9c4061ff64f",
+  "ef61852900ced7e4",
+  "3bad448c343a703d",
+  "2ebf113989a1a771",
+  "794843070e5e05e4",
+  "9346db3549ea3334"
  ]
 }
