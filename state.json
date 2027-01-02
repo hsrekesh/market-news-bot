@@ -259,35 +259,19 @@
    "ts": "2027-01-02T11:31:08.441157+00:00",
    "verdict": "negative",
    "why": "Markets care about crude oil prices because they directly impact inflation and import bills, especially for energy-importing nations like India."
+  },
+  {
+   "impact": 5,
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2Q4ZFFvXy1DN1A0cnBaYk03YURFUEtDU0xxWk5uRTFxVlAwLUstdWM0MkRhWHBOU1UwRVpnOFNzd3c0RDRXeGZCWUZsZ0lpbkZUUkJObG1ZTkJYNHgtVDhZWjZFSnFKREdHcVZVbDZoNE85SlN6b3QwNnFhcU5NLUdTNEc3cGFja19iSGYtUmZwZk1Tbmk5MmlCdHBOUjJIcGhLSHFCNEsxdGYwLWFabHBUdnBlVDlST0ZMRFpRLXQwYnhGaU5yY3lfQTI?oc=5",
+   "sec": "Banks",
+   "src": "UNCONFIRMED - single source (scanx.trade)",
+   "title": "Foreign and domestic investors both bought Indian shares during the last week of December.",
+   "ts": "2027-01-02T11:45:49.508552+00:00",
+   "verdict": "positive",
+   "why": "Markets care because buying from both foreign and domestic investors provides strong support to stock prices."
   }
  ],
  "events": [
-  {
-   "alerted": false,
-   "category": "oil_energy",
-   "id": "2b5348fc1898545d",
-   "impact": 5,
-   "line": "Crude oil stockpiles unexpectedly jumped by 5 million barrels, causing international oil prices to drop over 2.6%.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSeHRPSUZqclFJQUYtalNSWHlPaGlOVEttVUhYUWh4a3NYSjlRcndZaU91WlAzby1XcjVlLWNvRV9iMmdhQXBwY0V2UG93LV9hTXJEWE8za2VLRGxGMm5Ydy14cUYyZUZ3MHZCY3RzQTVxUkJyT0E?oc=5",
-   "norm": "crude inventories unexpectedly surge 5 million barrels brent and wti both plunge more than 2 6",
-   "official": false,
-   "sectors": [
-    {
-     "direction": "down",
-     "reason": "Lower crude oil prices reduce revenues for energy producers.",
-     "sector": "Energy"
-    }
-   ],
-   "sentiment": 3,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "title": "Crude Inventories Unexpectedly Surge 5 Million Barrels; Brent and WTI Both Plunge More Than 2.6% - BigGo Finance",
-   "topic": "Crude oil supply",
-   "ts": "2026-12-31T03:35:00+00:00",
-   "unconfirmed": false,
-   "verdict": "positive"
-  },
   {
    "alerted": false,
    "category": "monetary_policy",
@@ -10790,23 +10774,49 @@
    "ts": "2027-01-02T07:58:14+00:00",
    "unconfirmed": false,
    "verdict": "negative"
+  },
+  {
+   "alerted": false,
+   "category": "markets_regulation",
+   "id": "437248daf67e5cf9",
+   "impact": 5,
+   "line": "Foreign and domestic investors both bought Indian shares during the last week of December.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2Q4ZFFvXy1DN1A0cnBaYk03YURFUEtDU0xxWk5uRTFxVlAwLUstdWM0MkRhWHBOU1UwRVpnOFNzd3c0RDRXeGZCWUZsZ0lpbkZUUkJObG1ZTkJYNHgtVDhZWjZFSnFKREdHcVZVbDZoNE85SlN6b3QwNnFhcU5NLUdTNEc3cGFja19iSGYtUmZwZk1Tbmk5MmlCdHBOUjJIcGhLSHFCNEsxdGYwLWFabHBUdnBlVDlST0ZMRFpRLXQwYnhGaU5yY3lfQTI?oc=5",
+   "norm": "weekly fii dii data 28 dec 1 jan fiis turn buyers diis also net buyers",
+   "official": false,
+   "sectors": [
+    {
+     "direction": "up",
+     "reason": "Institutional buying generally supports heavy-weight banking stocks.",
+     "sector": "Banks"
+    }
+   ],
+   "sentiment": 3,
+   "sources": [
+    "scanx.trade"
+   ],
+   "title": "Weekly FII-DII data (28 Dec-1 Jan): FIIs turn buyers, DIIs also net buyers - scanx.trade",
+   "topic": "Foreign institutional investment",
+   "ts": "2027-01-02T11:09:41+00:00",
+   "unconfirmed": false,
+   "verdict": "positive"
   }
  ],
  "flash_log": [],
  "health": {
   "RBI Notifications": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 102
+   "fails": 103
   },
   "RBI Press Releases": {
    "error": "not well-formed (invalid token): line 1, column 54",
-   "fails": 102
+   "fails": 103
   }
  },
  "initialized": true,
  "last_brief": "2027-01-02",
  "last_digest": "2027-01-02T08:45:51.430514+00:00",
- "last_risk_check": "2027-01-02T10:31:28.544787+00:00",
+ "last_risk_check": "2027-01-02T11:45:49.508552+00:00",
  "last_wrap": "2027-01-01",
  "retries": {
   "056fa9b0753195ec": 1,
@@ -10860,10 +10870,6 @@
   "ff79ced04a6c52c9": 1
  },
  "risk_history": [
-  {
-   "score": 41,
-   "ts": "2026-12-19T13:01:34.791543+00:00"
-  },
   {
    "score": 41,
    "ts": "2026-12-19T14:15:49.087680+00:00"
@@ -11859,17 +11865,13 @@
   {
    "score": 53,
    "ts": "2027-01-02T10:31:28.544787+00:00"
+  },
+  {
+   "score": 54,
+   "ts": "2027-01-02T11:45:49.508552+00:00"
   }
  ],
  "seen": [
-  "dbe98febb6499257",
-  "024ef0ec7c9a8d7b",
-  "99a532b5b8d02364",
-  "886be9a1b3652ab9",
-  "d2a1d031723e295c",
-  "e0797cec06e38fe9",
-  "90ab6f0fa42ca7a4",
-  "c5dcf1dc0cc1518a",
   "9099b69ac923a9c9",
   "801e0c7d5b412934",
   "6292da1c976a1edb",
@@ -15861,6 +15863,14 @@
   "9c12df76f2e2c1cd",
   "c2d0b9da8de8cf18",
   "3ebcc9a1948286cc",
-  "97fb20ea245be1cc"
+  "97fb20ea245be1cc",
+  "413176d3b62211e6",
+  "84b901a05990c7dc",
+  "3842a09101aa87f1",
+  "6effe49b110dec96",
+  "6c53fb66e2f4c41c",
+  "437248daf67e5cf9",
+  "7d1349ed6b382f95",
+  "0bfd6be07757d26c"
  ]
 }
